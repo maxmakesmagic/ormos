@@ -2,7 +2,6 @@
 id: 4nz3a8bk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-12-veerapat-sirilertvorakul-vs-bernard-mok
 title: 'Round 12: Veerapat Sirilertvorakul vs. Bernard Mok'
 published: '2002-03-31'
 column_slug: event-coverage

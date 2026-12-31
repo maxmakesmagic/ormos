@@ -2,7 +2,6 @@
 id: xmxvdft4
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-05-12'
 column_slug: null

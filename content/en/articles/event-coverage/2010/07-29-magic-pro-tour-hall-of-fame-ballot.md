@@ -2,7 +2,6 @@
 id: hqgtxk5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-29-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2010-07-29'
 column_slug: event-coverage

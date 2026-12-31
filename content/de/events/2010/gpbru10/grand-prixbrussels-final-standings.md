@@ -2,7 +2,6 @@
 id: q224bmmk
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-final-standings
 title: 'Grand Prix–Brussels: Final Standings'
 published: '2010-03-28'
 column_slug: null

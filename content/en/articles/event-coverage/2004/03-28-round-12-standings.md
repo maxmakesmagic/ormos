@@ -2,7 +2,6 @@
 id: 756rkqgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-12-standings
 title: Round 12 Standings
 published: '2004-03-28'
 column_slug: event-coverage

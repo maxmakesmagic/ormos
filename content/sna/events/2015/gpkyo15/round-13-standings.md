@@ -2,7 +2,6 @@
 id: vcs1rezs
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-04-19'
 column_slug: null

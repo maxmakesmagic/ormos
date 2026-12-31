@@ -2,7 +2,6 @@
 id: yfetfc6p
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-03-18'
 column_slug: null

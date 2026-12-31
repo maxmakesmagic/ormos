@@ -2,7 +2,6 @@
 id: szvfh8q6
 kind: event
 lang: en
-path: /en/events/2003/engnat03/finals-michael-groves-vs-artturi-bjork
 title: 'Finals: Michael Groves vs Artturi Bjork'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 555cynr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-20-grand-prix-louisville-2013-day-2-coverage
 title: Grand Prix Louisville 2013 Day 2 Coverage
 published: '2013-10-20'
 column_slug: event-coverage

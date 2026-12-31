@@ -2,7 +2,6 @@
 id: k8cp9m3v
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/grand-prix-minneapolis-round-10-results
 title: Grand Prix Minneapolis Round 10 Results
 published: '2012-05-20'
 column_slug: null

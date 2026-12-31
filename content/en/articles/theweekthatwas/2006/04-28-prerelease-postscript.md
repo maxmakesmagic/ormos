@@ -2,7 +2,6 @@
 id: 16jhkcqe
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/04-28-prerelease-postscript
 title: Prerelease Postscript
 published: '2006-04-28'
 column_slug: theweekthatwas

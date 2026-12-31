@@ -2,7 +2,6 @@
 id: y3ccja96
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-25-shatter-again
 title: Shatter Again
 published: '2008-12-25'
 column_slug: feature

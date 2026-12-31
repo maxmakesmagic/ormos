@@ -2,7 +2,6 @@
 id: 66gy7xt0
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/03-02-return-of-the-splicers
 title: Return of the Splicers
 published: '2017-03-02'
 column_slug: card-preview

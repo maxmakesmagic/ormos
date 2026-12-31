@@ -2,7 +2,6 @@
 id: 4krdby7m
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

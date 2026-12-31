@@ -2,7 +2,6 @@
 id: dq4s246j
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2000/01-01-round-14-standings
 title: Round 14 Standings
 published: '2000-01-01'
 column_slug: event-coverage

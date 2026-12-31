@@ -2,7 +2,6 @@
 id: mfgvm91p
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-08-05'
 column_slug: null

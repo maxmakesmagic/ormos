@@ -2,7 +2,6 @@
 id: tcy3apen
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/12-16-a-planeswalkers-guide-to-zendikar-goblins
 title: 'A Planeswalker’s Guide to Zendikar: Goblins'
 published: '2009-12-16'
 column_slug: savortheflavor

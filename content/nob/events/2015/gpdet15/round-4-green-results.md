@@ -2,7 +2,6 @@
 id: 573bae28
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-4-green-results
 title: ROUND 4 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ht3a1ehx
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-26-elves
 title: Elves!
 published: '2009-03-26'
 column_slug: feature

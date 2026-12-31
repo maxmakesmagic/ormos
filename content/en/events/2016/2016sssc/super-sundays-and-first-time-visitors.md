@@ -2,7 +2,6 @@
 id: 8jc590sp
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/super-sundays-and-first-time-visitors
 title: Super Sundays and First-Time Visitors
 published: '2016-01-23'
 column_slug: null

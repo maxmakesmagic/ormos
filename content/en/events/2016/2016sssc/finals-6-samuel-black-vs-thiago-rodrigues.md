@@ -2,7 +2,6 @@
 id: rj0j6zda
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/finals-6-samuel-black-vs-thiago-rodrigues
 title: 'Finals: (6) Samuel Black vs. Thiago Rodrigues'
 published: '2016-01-24'
 column_slug: null

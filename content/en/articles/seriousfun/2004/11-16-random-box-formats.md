@@ -2,7 +2,6 @@
 id: d2w1mzm1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/11-16-random-box-formats
 title: Random Box Formats
 published: '2004-11-16'
 column_slug: seriousfun

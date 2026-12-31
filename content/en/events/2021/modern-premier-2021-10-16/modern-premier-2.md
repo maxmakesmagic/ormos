@@ -2,7 +2,6 @@
 id: hq6750m8
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2021-10-16/modern-premier-2
 title: Modern Premier
 published: '2021-10-16'
 column_slug: null

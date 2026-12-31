@@ -2,7 +2,6 @@
 id: dwf1gezq
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-13-2004-invitational-card-concepts
 title: 2004 Invitational Card Concepts
 published: '2004-05-13'
 column_slug: arcana

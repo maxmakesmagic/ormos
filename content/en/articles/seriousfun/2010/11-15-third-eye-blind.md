@@ -2,7 +2,6 @@
 id: wwe05x1z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-15-third-eye-blind
 title: Third Eye Blind
 published: '2010-11-15'
 column_slug: seriousfun

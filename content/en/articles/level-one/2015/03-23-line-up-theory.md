@@ -2,7 +2,6 @@
 id: pzmvy6dc
 kind: article
 lang: en
-path: /en/articles/level-one/2015/03-23-line-up-theory
 title: Line-Up Theory
 published: '2015-03-23'
 column_slug: level-one

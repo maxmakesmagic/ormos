@@ -2,7 +2,6 @@
 id: tnkxw4bv
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-card-of-the-day-march-2010
 title: Card of the Day - March, 2010
 published: '2010-03-01'
 column_slug: feature

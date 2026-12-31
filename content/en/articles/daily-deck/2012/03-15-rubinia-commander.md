@@ -2,7 +2,6 @@
 id: nm73p9hn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-15-rubinia-commander
 title: Rubinia Commander
 published: '2012-03-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 6wtdtw9g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/07-19-seeing-red
 title: Seeing Red
 published: '2004-07-19'
 column_slug: makingmagic

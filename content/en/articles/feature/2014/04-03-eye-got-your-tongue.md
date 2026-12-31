@@ -2,7 +2,6 @@
 id: 7pj8zyqn
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-03-eye-got-your-tongue
 title: Eye Got Your Tongue?
 published: '2014-04-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8s497jdb
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-11-nova-vs-gatas-brilhantes
 title: 'Pro Tour Atlanta Round 11: Nova vs. Gatas Brilhantes'
 published: null
 column_slug: null

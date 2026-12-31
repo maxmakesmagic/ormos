@@ -2,7 +2,6 @@
 id: 6x4twnag
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-03-precognitive-perception
 title: Precognitive Perception
 published: '2019-01-03'
 column_slug: card-preview

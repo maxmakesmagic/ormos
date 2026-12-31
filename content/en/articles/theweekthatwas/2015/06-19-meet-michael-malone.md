@@ -2,7 +2,6 @@
 id: 02dn2qmh
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/06-19-meet-michael-malone
 title: Meet Michael Malone
 published: '2015-06-19'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 108ggkz2
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2018-02-28'
 column_slug: null

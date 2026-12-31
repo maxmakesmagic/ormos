@@ -2,7 +2,6 @@
 id: e18p2m6e
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-pod-1-antoine-ruel
 title: 'Draft Report: Pod 1 鍛冶 友浩&Antoine Ruel'
 published: null
 column_slug: null

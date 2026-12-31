@@ -2,7 +2,6 @@
 id: msdvszea
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2019-08-25/modern-challenge
 title: Modern Challenge
 published: '2019-08-25'
 column_slug: null

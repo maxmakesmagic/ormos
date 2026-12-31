@@ -2,7 +2,6 @@
 id: e3trbnzp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/11-08-the-m-files-theros
 title: 'The M Files: Theros'
 published: '2013-11-08'
 column_slug: latestdevelopments

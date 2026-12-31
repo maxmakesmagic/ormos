@@ -2,7 +2,6 @@
 id: 3vgatjm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-thirteen-feature-match-robert-dougherty-vs-david-rood
 title: 'Round Thirteen Feature Match: Robert Dougherty vs. David Rood'
 published: '2003-10-19'
 column_slug: event-coverage

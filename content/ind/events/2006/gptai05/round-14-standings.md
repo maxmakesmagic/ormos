@@ -2,7 +2,6 @@
 id: jwnwcw3g
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

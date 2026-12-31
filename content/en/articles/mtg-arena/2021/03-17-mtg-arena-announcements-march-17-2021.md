@@ -2,7 +2,6 @@
 id: 97wcmftb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/03-17-mtg-arena-announcements-march-17-2021
 title: MTG Arena Announcements, March 17, 2021
 published: '2021-03-17'
 column_slug: mtg-arena

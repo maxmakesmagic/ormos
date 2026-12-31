@@ -2,7 +2,6 @@
 id: q92m5kt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-8-green-results
 title: Grand Prix Paris Round 8 Green Results
 published: '2011-02-12'
 column_slug: event-coverage

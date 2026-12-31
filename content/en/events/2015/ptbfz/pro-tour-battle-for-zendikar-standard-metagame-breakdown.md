@@ -2,7 +2,6 @@
 id: 4hwa6kee
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/pro-tour-battle-for-zendikar-standard-metagame-breakdown
 title: Pro Tour Battle for Zendikar Standard Metagame Breakdown
 published: '2015-10-16'
 column_slug: null

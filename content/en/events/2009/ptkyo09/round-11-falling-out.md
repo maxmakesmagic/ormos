@@ -2,7 +2,6 @@
 id: gbnvnp54
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-11-falling-out
 title: 'Round 11: Falling Out'
 published: '2009-02-28'
 column_slug: null

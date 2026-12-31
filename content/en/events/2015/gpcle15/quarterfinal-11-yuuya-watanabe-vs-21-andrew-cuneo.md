@@ -2,7 +2,6 @@
 id: wchaakvw
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/quarterfinal-11-yuuya-watanabe-vs-21-andrew-cuneo
 title: 'QUARTERFINAL: (11)YUUYA WATANABE VS (21)ANDREW CUNEO'
 published: '2015-03-16'
 column_slug: null

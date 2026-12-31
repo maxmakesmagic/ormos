@@ -2,7 +2,6 @@
 id: 7tj4ayn2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-day-2-recap
 title: Day 2 Recap
 published: '2003-09-13'
 column_slug: event-coverage

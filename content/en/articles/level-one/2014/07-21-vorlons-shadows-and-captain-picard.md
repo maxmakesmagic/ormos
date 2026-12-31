@@ -2,7 +2,6 @@
 id: q3haf9sh
 kind: article
 lang: en
-path: /en/articles/level-one/2014/07-21-vorlons-shadows-and-captain-picard
 title: Vorlons, Shadows, and Captain Picard
 published: '2014-07-21'
 column_slug: level-one

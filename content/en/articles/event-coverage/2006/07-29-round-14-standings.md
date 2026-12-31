@@ -2,7 +2,6 @@
 id: ah7cy32a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-14-standings
 title: Round 14 Standings
 published: '2006-07-29'
 column_slug: event-coverage

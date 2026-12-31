@@ -2,7 +2,6 @@
 id: wp0nv0ta
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2019/09-24-card-list
 title: 'Magic Online Treasure Chests: September 24, 2019'
 column_slug: treasure-chests
 column: Treasure Chests

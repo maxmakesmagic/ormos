@@ -2,7 +2,6 @@
 id: 24cjwxyz
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

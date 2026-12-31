@@ -2,7 +2,6 @@
 id: d4q2jva1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-13-pairings
 title: Round 13 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

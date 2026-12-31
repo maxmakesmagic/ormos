@@ -2,7 +2,6 @@
 id: w8zr42f4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-vs-mattias-jorstedt
 title: '決勝: 大礒 正嗣 vs. Mattias Jorstedt'
 published: '2003-05-11'
 column_slug: event-coverage

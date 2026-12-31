@@ -2,7 +2,6 @@
 id: rnkyw1pf
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-09-22/pauper-league
 title: Pauper League
 published: '2021-09-22'
 column_slug: null

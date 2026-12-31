@@ -2,7 +2,6 @@
 id: jwbpw8rv
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/05-27-its-here
 title: It's Here!
 published: '2015-05-27'
 column_slug: organized-play

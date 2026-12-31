@@ -2,7 +2,6 @@
 id: h05046fq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/01-17-the-evil-of-the-thriller
 title: The Evil of the Thriller
 published: '2002-01-17'
 column_slug: houseofcards

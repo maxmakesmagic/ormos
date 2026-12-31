@@ -2,7 +2,6 @@
 id: 07tkpjca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-round-9-results
 title: Round 9 Results
 published: '2004-06-27'
 column_slug: event-coverage

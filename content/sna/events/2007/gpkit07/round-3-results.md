@@ -2,7 +2,6 @@
 id: w8aqsycv
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

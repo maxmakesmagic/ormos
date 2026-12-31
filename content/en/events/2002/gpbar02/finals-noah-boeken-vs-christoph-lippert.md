@@ -2,7 +2,6 @@
 id: tvf8p2cb
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/finals-noah-boeken-vs-christoph-lippert
 title: 'Finals: Noah Boeken vs. Christoph Lippert'
 published: null
 column_slug: null

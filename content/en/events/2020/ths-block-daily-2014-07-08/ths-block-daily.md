@@ -2,7 +2,6 @@
 id: jhsdqkzh
 kind: event
 lang: en
-path: /en/events/2020/ths-block-daily-2014-07-08/ths-block-daily
 title: THS Block Daily
 published: '2014-07-08'
 column_slug: null

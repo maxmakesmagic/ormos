@@ -2,7 +2,6 @@
 id: ybg4qxe6
 kind: deck
 lang: en
-path: /en/decks/9th-28th-decklists-ybg4qxe6
 title: 9th-28th Decklists
 published: 2018-09-16
 event_code: null

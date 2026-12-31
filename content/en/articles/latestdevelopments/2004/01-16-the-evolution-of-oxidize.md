@@ -2,7 +2,6 @@
 id: rvasdtvz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/01-16-the-evolution-of-oxidize
 title: The Evolution of Oxidize
 published: '2004-01-16'
 column_slug: latestdevelopments

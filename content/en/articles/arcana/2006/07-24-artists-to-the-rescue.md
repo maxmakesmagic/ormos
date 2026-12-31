@@ -2,7 +2,6 @@
 id: 0pqjsrm6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-24-artists-to-the-rescue
 title: Artists to the Rescue
 published: '2006-07-24'
 column_slug: arcana

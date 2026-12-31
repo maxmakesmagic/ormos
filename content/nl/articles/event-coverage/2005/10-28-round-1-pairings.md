@@ -2,7 +2,6 @@
 id: hcj93m9k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-28-round-1-pairings
 title: Round 1 Pairings
 published: '2005-10-28'
 column_slug: event-coverage

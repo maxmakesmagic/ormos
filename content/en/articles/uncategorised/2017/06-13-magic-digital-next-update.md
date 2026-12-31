@@ -2,7 +2,6 @@
 id: qb1kn128
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/06-13-magic-digital-next-update
 title: Magic Digital Next Update
 published: '2017-06-13'
 column_slug: uncategorised

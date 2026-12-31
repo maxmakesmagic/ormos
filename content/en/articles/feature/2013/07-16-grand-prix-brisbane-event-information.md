@@ -2,7 +2,6 @@
 id: ddmpcxmd
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-16-grand-prix-brisbane-event-information
 title: Grand Prix Brisbane Event Information
 published: '2013-07-16'
 column_slug: feature

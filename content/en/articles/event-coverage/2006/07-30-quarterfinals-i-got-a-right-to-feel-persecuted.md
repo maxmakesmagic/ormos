@@ -2,7 +2,6 @@
 id: 4xdva6xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-quarterfinals-i-got-a-right-to-feel-persecuted
 title: 'Quarterfinals: I Got a Right to Feel Persecuted'
 published: '2006-07-30'
 column_slug: event-coverage

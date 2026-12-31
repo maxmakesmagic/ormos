@@ -2,7 +2,6 @@
 id: skwq2q59
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/final-standings
 title: Final Standings
 published: '2015-10-26'
 column_slug: null

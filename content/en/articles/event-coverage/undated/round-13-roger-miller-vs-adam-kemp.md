@@ -2,7 +2,6 @@
 id: wahcksfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-roger-miller-vs-adam-kemp
 title: 'Round 13: Roger Miller vs. Adam Kemp'
 published: null
 column_slug: event-coverage

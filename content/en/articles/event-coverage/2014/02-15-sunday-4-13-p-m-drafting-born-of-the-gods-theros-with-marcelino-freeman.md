@@ -2,7 +2,6 @@
 id: afp2w1bw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-sunday-4-13-p-m-drafting-born-of-the-gods-theros-with-marcelino-freeman
 title: Sunday, 4:13 p.m. – Drafting Born of the Gods/Theros with Marcelino Freeman
 published: '2014-02-15'
 column_slug: event-coverage

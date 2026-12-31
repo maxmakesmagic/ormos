@@ -2,7 +2,6 @@
 id: m0n0g09w
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-03-06'
 column_slug: null

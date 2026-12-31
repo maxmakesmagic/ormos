@@ -2,7 +2,6 @@
 id: 4jbznerm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-13-zen-block-constructed-daily-139577710
 title: 'ZEN Block Constructed Daily #139577710'
 published: '2010-07-13'
 column_slug: magic-online-results

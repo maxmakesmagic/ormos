@@ -2,7 +2,6 @@
 id: d79h1fk5
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-11-standings
 title: Grand Prix Prague Round 11 Standings
 published: '2013-09-01'
 column_slug: null

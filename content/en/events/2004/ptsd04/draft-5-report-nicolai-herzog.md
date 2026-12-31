@@ -2,7 +2,6 @@
 id: ppjqe0en
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-5-report-nicolai-herzog
 title: 'Draft 5 Report: Nicolai Herzog'
 published: null
 column_slug: null

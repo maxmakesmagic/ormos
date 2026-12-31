@@ -2,7 +2,6 @@
 id: mfctd5ae
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-31-classic-premier-90965910
 title: 'Classic Premier #90965910'
 published: '2010-01-31'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: dhe8xfmb
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-1-results
 title: Round 1 Results
 published: '2004-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rc50yj7j
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-1-pairings-blue
 title: Round 1 Pairings (Blue)
 published: null
 column_slug: null

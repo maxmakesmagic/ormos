@@ -2,7 +2,6 @@
 id: awzswp6p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dickmann-unleashes-twins-in-antwerp
 title: Dickmann Unleashes Twins in Antwerp!
 published: null
 column_slug: event-coverage

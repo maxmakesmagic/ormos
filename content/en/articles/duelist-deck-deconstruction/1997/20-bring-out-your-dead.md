@@ -2,7 +2,6 @@
 id: 873e0999
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1997/20-bring-out-your-dead
 title: Bring Out Your Dead
 published: '1997'
 column_slug: duelist-deck-deconstruction

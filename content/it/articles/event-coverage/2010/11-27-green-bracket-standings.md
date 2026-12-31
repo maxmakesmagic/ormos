@@ -2,7 +2,6 @@
 id: 4bcv6jvc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-green-bracket-standings
 title: Green Bracket - Standings
 published: '2010-11-27'
 column_slug: event-coverage

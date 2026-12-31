@@ -2,7 +2,6 @@
 id: 8mfvxysc
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

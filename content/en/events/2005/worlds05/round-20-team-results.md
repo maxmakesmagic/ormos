@@ -2,7 +2,6 @@
 id: faq4by59
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-20-team-results
 title: Round 20 (Team) Results
 published: null
 column_slug: null

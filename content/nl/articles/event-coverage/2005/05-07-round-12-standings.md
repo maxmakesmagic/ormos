@@ -2,7 +2,6 @@
 id: 11z6kcz8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-07-round-12-standings
 title: Round 12 Standings
 published: '2005-05-07'
 column_slug: event-coverage

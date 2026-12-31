@@ -2,7 +2,6 @@
 id: a3bke39f
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/06-15-almost-there-mono-black-control
 title: 'Almost There: Mono-Black Control'
 published: '2018-06-15'
 column_slug: how-to-build

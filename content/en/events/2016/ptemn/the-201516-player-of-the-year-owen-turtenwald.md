@@ -2,7 +2,6 @@
 id: thfvc8c4
 kind: event
 lang: en
-path: /en/events/2016/ptemn/the-201516-player-of-the-year-owen-turtenwald
 title: 'The 2015–16 Player of the Year: Owen Turtenwald'
 published: '2016-08-07'
 column_slug: null

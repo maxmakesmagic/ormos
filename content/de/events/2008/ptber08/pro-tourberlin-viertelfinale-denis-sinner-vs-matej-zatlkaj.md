@@ -2,7 +2,6 @@
 id: 3rgez8cr
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-viertelfinale-denis-sinner-vs-matej-zatlkaj
 title: Pro Tour–Berlin Viertelfinale – Denis Sinner vs. Matej Zatlkaj
 published: null
 column_slug: null

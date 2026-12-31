@@ -2,7 +2,6 @@
 id: gajtqgs4
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/02-13-kioras-followers
 title: Kiora's Followers
 published: '2014-02-13'
 column_slug: magic-story

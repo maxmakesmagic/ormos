@@ -2,7 +2,6 @@
 id: f20b79ap
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/01-23-isd-block-constructed-daily-331425812
 title: 'ISD Block Constructed Daily #331425812'
 published: '2012-01-23'
 column_slug: magic-online-results

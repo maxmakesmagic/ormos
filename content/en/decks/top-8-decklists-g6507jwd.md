@@ -2,7 +2,6 @@
 id: g6507jwd
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-g6507jwd
 title: TOP 8 DECKLISTS
 published: 2016-02-01
 event_code: null

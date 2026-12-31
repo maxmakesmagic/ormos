@@ -2,7 +2,6 @@
 id: h90beb6k
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-duel-wield-part-1
 title: Duel Wield, Part 1
 published: '2013-12-08'
 column_slug: feature

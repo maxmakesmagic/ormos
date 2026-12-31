@@ -2,7 +2,6 @@
 id: scsmn9jy
 kind: event
 lang: en
-path: /en/events/2006/champsmap06/2006-champs-two-headed-giant-limited-map
 title: '2006 Champs: Two-Headed Giant Limited Map'
 published: '2006-03-20'
 column_slug: null

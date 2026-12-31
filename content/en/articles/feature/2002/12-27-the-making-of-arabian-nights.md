@@ -2,7 +2,6 @@
 id: h0dfnba2
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-27-the-making-of-arabian-nights
 title: The Making of Arabian Nights
 published: '2002-12-27'
 column_slug: feature

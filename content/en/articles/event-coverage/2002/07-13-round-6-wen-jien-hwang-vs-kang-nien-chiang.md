@@ -2,7 +2,6 @@
 id: e2c7kr65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-6-wen-jien-hwang-vs-kang-nien-chiang
 title: 'Round 6: Wen Jien Hwang vs. Kang Nien Chiang'
 published: '2002-07-13'
 column_slug: event-coverage

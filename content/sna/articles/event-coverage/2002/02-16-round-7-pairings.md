@@ -2,7 +2,6 @@
 id: 5tdawsm3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-16-round-7-pairings
 title: Round 7 Pairings
 published: '2002-02-16'
 column_slug: event-coverage

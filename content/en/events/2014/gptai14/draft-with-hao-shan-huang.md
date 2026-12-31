@@ -2,7 +2,6 @@
 id: 4kk0j9ts
 kind: event
 lang: en
-path: /en/events/2014/gptai14/draft-with-hao-shan-huang
 title: Draft with Hao-Shan Huang
 published: '2014-07-27'
 column_slug: null

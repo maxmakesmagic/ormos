@@ -2,7 +2,6 @@
 id: 1zamj6nd
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-01-30'
 column_slug: null

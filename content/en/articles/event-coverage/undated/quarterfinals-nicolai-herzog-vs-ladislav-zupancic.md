@@ -2,7 +2,6 @@
 id: chwvnm1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-nicolai-herzog-vs-ladislav-zupancic
 title: 'Quarterfinals: Nicolai Herzog vs. Ladislav Zupancic'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gz9skrk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-7-results
 title: Round 7 Results
 published: '2006-10-07'
 column_slug: event-coverage

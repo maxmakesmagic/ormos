@@ -2,7 +2,6 @@
 id: shh4drfb
 kind: article
 lang: en
-path: /en/articles/video/2011/09-03-video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2011-09-03'
 column_slug: video

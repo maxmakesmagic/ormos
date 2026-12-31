@@ -2,7 +2,6 @@
 id: wnwrbg6q
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-2-jeff-fung-vs-pete-radonjic
 title: 'Round 2: Jeff Fung vs. Pete Radonjic'
 published: null
 column_slug: null

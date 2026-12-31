@@ -2,7 +2,6 @@
 id: djfb7q8a
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/06-29-gild-mana
 title: Gild Mana
 published: '2012-06-29'
 column_slug: theweekthatwas

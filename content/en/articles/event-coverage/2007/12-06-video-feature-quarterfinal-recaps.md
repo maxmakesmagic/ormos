@@ -2,7 +2,6 @@
 id: pst25bmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-06-video-feature-quarterfinal-recaps
 title: 'Video Feature: Quarterfinal Recaps'
 published: '2007-12-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 77v1st5s
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-9-0-sealed-decklists
 title: 9-0 Sealed Decklists
 published: '2014-06-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sdp8fjsp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-adrian-saredo-multi-color-prison-vs-dawton-possato-meddling-rebels
 title: Round 12 - Adrian Saredo (Multi-Color Prison) vs. Dawton Possato (Meddling
   Rebels)
 published: null

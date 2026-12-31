@@ -2,7 +2,6 @@
 id: yrbfkybd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-decklists-the-6-0-drafters
 title: 'Decklists: The 6-0 Drafters'
 published: '2006-10-20'
 column_slug: event-coverage

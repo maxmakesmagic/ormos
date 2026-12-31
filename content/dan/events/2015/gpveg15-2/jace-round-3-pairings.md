@@ -2,7 +2,6 @@
 id: yya74fhk
 kind: event
 lang: dan
-path: /dan/events/2015/gpveg15-2/jace-round-3-pairings
 title: JACE ROUND 3 PAIRINGS
 published: '2015-05-30'
 column_slug: null

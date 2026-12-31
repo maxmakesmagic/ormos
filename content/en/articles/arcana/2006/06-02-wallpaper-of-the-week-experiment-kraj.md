@@ -2,7 +2,6 @@
 id: 0zpgfh6e
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-02-wallpaper-of-the-week-experiment-kraj
 title: 'Wallpaper of the Week: Experiment Kraj'
 published: '2006-06-02'
 column_slug: arcana

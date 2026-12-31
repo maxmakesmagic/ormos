@@ -2,7 +2,6 @@
 id: be7wy6br
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-05-death-and-taxes-at-starcitygames-com-premier-iq
 title: Death and Taxes at StarCityGames.com Premier IQ
 published: '2015-03-05'
 column_slug: daily-deck

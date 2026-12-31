@@ -2,7 +2,6 @@
 id: arzg534e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-quarterfinals-what-a-stele
 title: 'Quarterfinals: What a Stele'
 published: '2009-06-07'
 column_slug: event-coverage

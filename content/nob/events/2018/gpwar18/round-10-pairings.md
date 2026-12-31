@@ -2,7 +2,6 @@
 id: aa73pxc8
 kind: event
 lang: nob
-path: /nob/events/2018/gpwar18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d41qqpt9
 kind: event
 lang: de
-path: /de/events/2012/gpind13/grand-prix-indianapolis-round-2-standings
 title: Grand Prix Indianapolis Round 2 Standings
 published: '2012-12-22'
 column_slug: null

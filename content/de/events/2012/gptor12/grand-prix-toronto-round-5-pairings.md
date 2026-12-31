@@ -2,7 +2,6 @@
 id: pdmfmnz9
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-5-pairings
 title: Grand Prix Toronto Round 5 Pairings
 published: '2012-12-08'
 column_slug: null

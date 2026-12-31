@@ -2,7 +2,6 @@
 id: ywkqyqkt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/03-23-from-prerelease-to-pro-tour
 title: From Prerelease to Pro Tour
 published: '2015-03-23'
 column_slug: theweekthatwas

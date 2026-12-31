@@ -2,7 +2,6 @@
 id: nhdh52fx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-9-results
 title: Grand Prix Cincinnati Coverage Round 9 Results
 published: '2014-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 81hzx9x8
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

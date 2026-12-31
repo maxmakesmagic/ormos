@@ -2,7 +2,6 @@
 id: hrsavxq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-day-two-intro
 title: Day Two Intro
 published: '2003-11-09'
 column_slug: event-coverage

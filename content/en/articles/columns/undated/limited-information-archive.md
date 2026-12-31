@@ -2,7 +2,6 @@
 id: nqmafcxd
 kind: article
 lang: en
-path: /en/articles/columns/undated/limited-information-archive
 title: Limited Information Archive
 published: null
 column_slug: columns

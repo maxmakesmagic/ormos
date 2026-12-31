@@ -2,7 +2,6 @@
 id: 0098b3tt
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-3-pairings-green-bracket
 title: Round 3 Pairings (Green Bracket)
 published: null
 column_slug: null

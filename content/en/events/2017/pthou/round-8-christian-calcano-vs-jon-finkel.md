@@ -2,7 +2,6 @@
 id: 8khh6qzz
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-8-christian-calcano-vs-jon-finkel
 title: 'Round 8: Christian Calcano vs. Jon Finkel'
 published: '2017-07-28'
 column_slug: null

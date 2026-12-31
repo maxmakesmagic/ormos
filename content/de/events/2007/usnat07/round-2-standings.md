@@ -2,7 +2,6 @@
 id: f04axdmw
 kind: event
 lang: de
-path: /de/events/2007/usnat07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

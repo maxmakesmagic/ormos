@@ -2,7 +2,6 @@
 id: k677x0b0
 kind: event
 lang: en
-path: /en/events/2008/berlin08-artists/pro-tourberlin-artists
 title: Pro Tour–Berlin Artists
 published: null
 column_slug: null

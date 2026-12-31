@@ -2,7 +2,6 @@
 id: 24vnj53c
 kind: event
 lang: en
-path: /en/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-15-results
 title: Grand Prix Phoenix 2014 Coverage Round 15 Results
 published: '2014-04-06'
 column_slug: null

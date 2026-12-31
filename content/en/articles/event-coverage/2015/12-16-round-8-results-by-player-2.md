@@ -2,7 +2,6 @@
 id: zq6vwqvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-results-by-player-2
 title: Round 8 Results By Player
 published: '2015-12-16'
 column_slug: event-coverage

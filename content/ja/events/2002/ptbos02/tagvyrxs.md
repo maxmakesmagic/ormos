@@ -2,7 +2,6 @@
 id: tagvyrxs
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/tagvyrxs
 title: 日本勢参戦チーム紹介
 published: null
 column_slug: null

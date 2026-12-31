@@ -2,7 +2,6 @@
 id: gj9bgxdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-1-kai-budde-germany
 title: 'Draft 1: Kai Budde (Germany)'
 published: '2015-09-02'
 column_slug: event-coverage

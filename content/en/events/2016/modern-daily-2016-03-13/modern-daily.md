@@ -2,7 +2,6 @@
 id: kpqcthvw
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-03-13/modern-daily
 title: Modern Daily
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8jks9s8q
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-8-standings
 title: Grand Prix Seattle Round 8 Standings
 published: '2012-03-03'
 column_slug: null

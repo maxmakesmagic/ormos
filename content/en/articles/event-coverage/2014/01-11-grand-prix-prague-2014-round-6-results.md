@@ -2,7 +2,6 @@
 id: k75gc7gv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-6-results
 title: Grand Prix Prague 2014 Round 6 Results
 published: '2014-01-11'
 column_slug: event-coverage

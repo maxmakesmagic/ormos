@@ -2,7 +2,6 @@
 id: m107qg5d
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/07-14-dix-erreurs-de-debutant
 title: Dix erreurs de débutant
 published: '2007-07-14'
 column_slug: academy

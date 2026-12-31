@@ -2,7 +2,6 @@
 id: cddfcf2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-top-8-decklists
 title: Top 8 Decklists
 published: '2010-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w3z1kmkc
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2004/03-28-2004-grand-prix-columbus-top-8-decklists
 title: 2004 Grand Prix Columbus Top 8 Decklists
 published: '2004-03-28'
 column_slug: event-coverage

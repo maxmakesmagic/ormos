@@ -2,7 +2,6 @@
 id: ttrcnmmv
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-04-21/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-04-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6p2x8bj3
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seatle-tacoma-round-12-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 12 Pairings'
 published: '2009-05-31'
 column_slug: null

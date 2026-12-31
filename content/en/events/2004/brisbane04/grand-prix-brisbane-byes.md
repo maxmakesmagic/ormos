@@ -2,7 +2,6 @@
 id: g3hj5csr
 kind: event
 lang: en
-path: /en/events/2004/brisbane04/grand-prix-brisbane-byes
 title: Grand Prix Brisbane Byes
 published: null
 column_slug: null

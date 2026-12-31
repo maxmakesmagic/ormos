@@ -2,7 +2,6 @@
 id: 5ses21dx
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-disqualifications-in-the-draft-rounds
 title: 'Worlds 2009: Disqualifications in the Draft Rounds'
 published: '2009-11-20'
 column_slug: null

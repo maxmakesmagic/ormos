@@ -2,7 +2,6 @@
 id: zs9x7z8t
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-final-standings
 title: Grand Prix-Sendai Round Final Standings
 published: '2010-06-04'
 column_slug: null

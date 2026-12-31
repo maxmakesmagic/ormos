@@ -2,7 +2,6 @@
 id: nk58zthr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/10-15-round-5-results
 title: Round 5 Results
 published: '2005-10-15'
 column_slug: event-coverage

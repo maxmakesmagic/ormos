@@ -2,7 +2,6 @@
 id: hfk51b8w
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-9-results-blue
 title: Round 9 Results (Blue)
 published: null
 column_slug: null

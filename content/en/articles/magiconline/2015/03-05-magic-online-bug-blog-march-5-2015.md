@@ -2,7 +2,6 @@
 id: ea0afanr
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-05-magic-online-bug-blog-march-5-2015
 title: Magic Online Bug Blog March 5, 2015
 published: '2015-03-05'
 column_slug: magiconline

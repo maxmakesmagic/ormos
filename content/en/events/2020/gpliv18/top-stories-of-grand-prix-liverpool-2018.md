@@ -2,7 +2,6 @@
 id: 4qkn8gvv
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/top-stories-of-grand-prix-liverpool-2018
 title: Top Stories of Grand Prix Liverpool 2018
 published: '2018-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0kkzx5gz
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-8-eugene-hwang-vs-brad-nelson
 title: 'ROUND 8: EUGENE HWANG VS. BRAD NELSON'
 published: '2014-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3srmnft1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2016/01-01-oath-of-nissa
 title: Oath of Nissa
 published: '2016-01-01'
 column_slug: theweekthatwas

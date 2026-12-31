@@ -2,7 +2,6 @@
 id: 6gzd5ptf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/06-28-angelic-resolution
 title: Angelic Resolution
 published: '2011-06-28'
 column_slug: seriousfun

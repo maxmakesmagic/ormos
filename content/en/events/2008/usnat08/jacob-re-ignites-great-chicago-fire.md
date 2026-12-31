@@ -2,7 +2,6 @@
 id: 2k94f327
 kind: event
 lang: en
-path: /en/events/2008/usnat08/jacob-re-ignites-great-chicago-fire
 title: Jacob Re-ignites Great Chicago Fire
 published: null
 column_slug: null

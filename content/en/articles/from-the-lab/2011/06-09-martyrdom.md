@@ -2,7 +2,6 @@
 id: 8ex4dvdc
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/06-09-martyrdom
 title: Martyrdom
 published: '2011-06-09'
 column_slug: from-the-lab

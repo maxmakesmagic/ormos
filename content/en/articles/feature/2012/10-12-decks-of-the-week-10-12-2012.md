@@ -2,7 +2,6 @@
 id: 7xvp2xmt
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-12-decks-of-the-week-10-12-2012
 title: 'Decks of the Week: 10/12/2012'
 published: '2012-10-12'
 column_slug: feature

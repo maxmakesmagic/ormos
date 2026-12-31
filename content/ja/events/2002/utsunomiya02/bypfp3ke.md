@@ -2,7 +2,6 @@
 id: bypfp3ke
 kind: event
 lang: ja
-path: /ja/events/2002/utsunomiya02/bypfp3ke
 title: グランプリ宇都宮
 published: null
 column_slug: null

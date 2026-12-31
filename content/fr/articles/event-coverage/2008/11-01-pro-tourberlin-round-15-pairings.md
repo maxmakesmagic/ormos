@@ -2,7 +2,6 @@
 id: 44qkn52g
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/11-01-pro-tourberlin-round-15-pairings
 title: Pro Tour–Berlin Round 15 Pairings
 published: '2008-11-01'
 column_slug: event-coverage

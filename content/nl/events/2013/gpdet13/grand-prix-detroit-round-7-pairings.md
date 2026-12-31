@@ -2,7 +2,6 @@
 id: ywj77a67
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-7-pairings
 title: Grand Prix Detroit Round 7 Pairings
 published: '2013-09-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rvdt69sp
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-4-funeral-procession
 title: 'Round 4: Funeral Procession'
 published: '2009-02-27'
 column_slug: null

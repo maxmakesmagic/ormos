@@ -2,7 +2,6 @@
 id: 09mw5w62
 kind: event
 lang: nl
-path: /nl/events/2014/gporl14/round-1-pairings-temur
 title: ROUND 1 PAIRINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

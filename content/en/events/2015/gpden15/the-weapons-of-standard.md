@@ -2,7 +2,6 @@
 id: fqaq6t20
 kind: event
 lang: en
-path: /en/events/2015/gpden15/the-weapons-of-standard
 title: THE WEAPONS OF STANDARD
 published: '2015-01-04'
 column_slug: null

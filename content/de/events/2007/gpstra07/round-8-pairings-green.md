@@ -2,7 +2,6 @@
 id: hn0xembp
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7m5f7z3g
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/02-01-tug-of-war
 title: Tug of War
 published: '2011-02-01'
 column_slug: limitedinformation

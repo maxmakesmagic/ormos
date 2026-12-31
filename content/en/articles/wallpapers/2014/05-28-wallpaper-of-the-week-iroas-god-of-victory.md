@@ -2,7 +2,6 @@
 id: pwpb7mdt
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/05-28-wallpaper-of-the-week-iroas-god-of-victory
 title: Wallpaper of the Week:Iroas, God of Victory
 published: '2014-05-28'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 7rz0yxgr
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-04-16'
 column_slug: null

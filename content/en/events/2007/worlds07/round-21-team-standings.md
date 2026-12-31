@@ -2,7 +2,6 @@
 id: emmkqybc
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-21-team-standings
 title: Round 21 Team Standings
 published: null
 column_slug: null

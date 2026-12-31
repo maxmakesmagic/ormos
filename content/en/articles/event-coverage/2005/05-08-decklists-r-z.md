@@ -2,7 +2,6 @@
 id: 4ht898ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-decklists-r-z
 title: 'Decklists: R-Z'
 published: '2005-05-08'
 column_slug: event-coverage

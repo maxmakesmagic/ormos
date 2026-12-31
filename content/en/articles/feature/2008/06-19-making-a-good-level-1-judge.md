@@ -2,7 +2,6 @@
 id: 3cnd8sm2
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-19-making-a-good-level-1-judge
 title: Making a Good Level 1 Judge
 published: '2008-06-19'
 column_slug: feature

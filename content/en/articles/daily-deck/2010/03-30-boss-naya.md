@@ -2,7 +2,6 @@
 id: ddme193h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-30-boss-naya
 title: Boss Naya
 published: '2010-03-30'
 column_slug: daily-deck

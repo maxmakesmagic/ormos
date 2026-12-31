@@ -2,7 +2,6 @@
 id: ve7fng7b
 kind: event
 lang: de
-path: /de/events/2003/natus03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

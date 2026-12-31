@@ -2,7 +2,6 @@
 id: j6kmxvjh
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-17-clan-kits
 title: Clan-Kits!
 published: '2014-09-17'
 column_slug: arcana

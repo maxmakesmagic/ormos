@@ -2,7 +2,6 @@
 id: 8awjgfzm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-09-grand-prix-richmond-coverage-round-14-results
 title: Grand Prix Richmond Coverage Round 14 Results
 published: '2014-03-09'
 column_slug: daily-deck

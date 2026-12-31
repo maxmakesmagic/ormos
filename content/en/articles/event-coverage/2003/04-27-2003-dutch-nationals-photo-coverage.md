@@ -2,7 +2,6 @@
 id: yrvwzgv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-2003-dutch-nationals-photo-coverage
 title: 2003 Dutch Nationals Photo Coverage
 published: '2003-04-27'
 column_slug: event-coverage

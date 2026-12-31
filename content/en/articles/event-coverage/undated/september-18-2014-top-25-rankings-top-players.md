@@ -2,7 +2,6 @@
 id: d4380xwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/september-18-2014-top-25-rankings-top-players
 title: SEPTEMBER 18, 2014 - TOP 25 RANKINGS - TOP PLAYERS
 published: null
 column_slug: event-coverage

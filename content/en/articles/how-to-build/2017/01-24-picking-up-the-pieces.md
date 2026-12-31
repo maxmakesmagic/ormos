@@ -2,7 +2,6 @@
 id: zj558hrt
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/01-24-picking-up-the-pieces
 title: Picking Up the Pieces
 published: '2017-01-24'
 column_slug: how-to-build

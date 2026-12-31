@@ -2,7 +2,6 @@
 id: ksvapwx3
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-1-results
 title: Grand Prix Bangkok Round 1 Results
 published: '2013-06-22'
 column_slug: null

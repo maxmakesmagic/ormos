@@ -2,7 +2,6 @@
 id: phr24ymc
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

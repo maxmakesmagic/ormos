@@ -2,7 +2,6 @@
 id: 4ax999rp
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/06-23-yoga-instruction
 title: Yoga Instruction
 published: '2011-06-23'
 column_slug: from-the-lab

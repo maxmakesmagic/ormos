@@ -2,7 +2,6 @@
 id: kbbxh81f
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-9-results
 title: Round 9 Results
 published: '2002-06-01'
 column_slug: null

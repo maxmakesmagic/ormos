@@ -2,7 +2,6 @@
 id: d4pk70z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-the-flores-file-our-most-diverse-day-one-wrap-up-yet
 title: 'The Flores File: Our Most Diverse Day One Wrap-up Yet'
 published: '2006-03-04'
 column_slug: event-coverage

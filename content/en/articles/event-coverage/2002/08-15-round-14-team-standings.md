@@ -2,7 +2,6 @@
 id: tck9jvfb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-14-team-standings
 title: Round 14 Team Standings
 published: '2002-08-15'
 column_slug: event-coverage

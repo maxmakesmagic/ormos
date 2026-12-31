@@ -2,7 +2,6 @@
 id: jfehxqtg
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-02-playtest-cards
 title: Playtest Cards
 published: '2016-12-02'
 column_slug: feature

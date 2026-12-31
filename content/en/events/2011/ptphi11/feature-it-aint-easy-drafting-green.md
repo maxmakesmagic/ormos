@@ -2,7 +2,6 @@
 id: b3a7ajm8
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-it-aint-easy-drafting-green
 title: 'Feature: It Ain''t Easy Drafting Green'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1fhghwhr
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-11-21'
 column_slug: null

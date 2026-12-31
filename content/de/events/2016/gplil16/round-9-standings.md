@@ -2,7 +2,6 @@
 id: 1zpr493p
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-08-24'
 column_slug: null

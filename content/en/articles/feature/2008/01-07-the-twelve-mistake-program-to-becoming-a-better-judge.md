@@ -2,7 +2,6 @@
 id: mdejf91k
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-07-the-twelve-mistake-program-to-becoming-a-better-judge
 title: The Twelve Mistake Program to Becoming a Better Judge
 published: '2008-01-07'
 column_slug: feature

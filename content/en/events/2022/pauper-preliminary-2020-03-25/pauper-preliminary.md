@@ -2,7 +2,6 @@
 id: yadfsj63
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2020-03-25/pauper-preliminary
 title: Pauper Preliminary
 published: '2020-03-25'
 column_slug: null

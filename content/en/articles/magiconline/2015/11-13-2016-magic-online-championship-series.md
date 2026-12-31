@@ -2,7 +2,6 @@
 id: 8r8g3se6
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-13-2016-magic-online-championship-series
 title: 2016 Magic Online Championship Series
 published: '2015-11-13'
 column_slug: magiconline

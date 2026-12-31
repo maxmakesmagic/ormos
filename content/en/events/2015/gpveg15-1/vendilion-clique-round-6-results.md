@@ -2,7 +2,6 @@
 id: b26m49er
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-6-results
 title: VENDILION CLIQUE ROUND 6 RESULTS
 published: '2015-05-31'
 column_slug: null

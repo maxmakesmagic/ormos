@@ -2,7 +2,6 @@
 id: fv9sz96j
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-14-team-standard-super-league-decklists
 title: Team Standard Super League Decklists
 published: '2018-05-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 71tbdbh5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-03-grand-prixhouston-round-1-pairings
 title: 'Grand Prix–Houston: Round 1 Pairings'
 published: '2010-04-03'
 column_slug: event-coverage

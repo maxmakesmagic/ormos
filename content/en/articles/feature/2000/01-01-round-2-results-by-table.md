@@ -2,7 +2,6 @@
 id: 5pbg05g1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-results-by-table
 title: Round 2 Results (by Table)
 published: '2000-01-01'
 column_slug: feature

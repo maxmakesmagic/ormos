@@ -2,7 +2,6 @@
 id: dav4nkcs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-1-standings
 title: Round 1 Standings
 published: '2003-01-04'
 column_slug: event-coverage

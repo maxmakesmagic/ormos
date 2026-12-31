@@ -2,7 +2,6 @@
 id: p0pqvd89
 kind: event
 lang: en
-path: /en/events/2002/gplon02/quarterfinals-pedro-velhinho-vs-jakub-slemr
 title: 'Quarterfinals: Pedro Velhinho vs Jakub Slemr'
 published: null
 column_slug: null

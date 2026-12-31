@@ -2,7 +2,6 @@
 id: dm9mezwk
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-12-2011-national-championships
 title: 2011 National Championships
 published: '2002-11-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6vpw5n2m
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

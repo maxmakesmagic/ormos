@@ -2,7 +2,6 @@
 id: rath1sf8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-07-monster-menagerie-manticores-3
 title: 'Monster Menagerie: Manticores'
 published: '2014-02-07'
 column_slug: arcana

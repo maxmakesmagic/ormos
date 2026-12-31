@@ -2,7 +2,6 @@
 id: yrz8jcdh
 kind: event
 lang: en
-path: /en/events/2011/gpden11/vidugiris-victorious-in-denver
 title: Vidugiris Victorious in Denver
 published: '2011-02-20'
 column_slug: null

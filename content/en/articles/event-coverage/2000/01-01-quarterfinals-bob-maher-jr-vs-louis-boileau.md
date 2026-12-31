@@ -2,7 +2,6 @@
 id: m6ybvmzn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-bob-maher-jr-vs-louis-boileau
 title: 'Quarterfinals: Bob Maher Jr. vs. Louis Boileau'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ke0pmt6k
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-08-05'
 column_slug: null

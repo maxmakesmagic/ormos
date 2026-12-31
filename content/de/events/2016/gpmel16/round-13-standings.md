@@ -2,7 +2,6 @@
 id: 5951t3aj
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-03-07'
 column_slug: null

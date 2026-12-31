@@ -2,7 +2,6 @@
 id: 86pp9261
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-15-semifinal-tobias-dreger-vs-martin-zimmermann
 title: Semifinal - Tobias Dreger vs. Martin Zimmermann
 published: '2011-08-15'
 column_slug: event-coverage

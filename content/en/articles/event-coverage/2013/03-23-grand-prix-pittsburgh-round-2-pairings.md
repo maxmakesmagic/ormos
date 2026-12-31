@@ -2,7 +2,6 @@
 id: 01yg52h5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-2-pairings
 title: Grand Prix Pittsburgh Round 2 Pairings
 published: '2013-03-23'
 column_slug: event-coverage

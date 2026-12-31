@@ -2,7 +2,6 @@
 id: 79hqatnd
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-19-mtg-arena-announcements-october-19-2022
 title: MTG Arena Announcements, October 19, 2022
 published: '2022-10-19'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: b6jpvsvc
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-4-results-green
 title: Grand Prix Lisbon 05 - Round 4 Results (Green)
 published: null
 column_slug: null

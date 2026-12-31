@@ -2,7 +2,6 @@
 id: zb20nmjt
 kind: event
 lang: ja
-path: /ja/events/2003/yokohama03/grand-prix-yokohama-byes
 title: グランプリ横浜バイリスト
 published: null
 column_slug: null

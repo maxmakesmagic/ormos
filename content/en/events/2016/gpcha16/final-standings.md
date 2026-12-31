@@ -2,7 +2,6 @@
 id: efqkdqyg
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-23'
 column_slug: null

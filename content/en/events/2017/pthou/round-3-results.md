@@ -2,7 +2,6 @@
 id: xdpmrek2
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-07-28'
 column_slug: null

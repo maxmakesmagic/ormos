@@ -2,7 +2,6 @@
 id: h55rkkzx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-7-standings
 title: Round 7 Standings
 published: '2005-06-11'
 column_slug: event-coverage

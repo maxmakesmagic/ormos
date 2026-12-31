@@ -2,7 +2,6 @@
 id: 367py8yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-quick-interview-archive
 title: Quick Interview Archive
 published: '2002-05-11'
 column_slug: event-coverage

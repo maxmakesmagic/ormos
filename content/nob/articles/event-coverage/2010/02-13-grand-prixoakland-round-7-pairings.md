@@ -2,7 +2,6 @@
 id: sekkta4w
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-13-grand-prixoakland-round-7-pairings
 title: 'Grand Prix–Oakland: Round 7 Pairings'
 published: '2010-02-13'
 column_slug: event-coverage

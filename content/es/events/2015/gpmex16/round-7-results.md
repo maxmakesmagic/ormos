@@ -2,7 +2,6 @@
 id: pk7t4yky
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-01-31'
 column_slug: null

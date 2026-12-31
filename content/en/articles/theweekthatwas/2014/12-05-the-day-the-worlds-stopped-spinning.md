@@ -2,7 +2,6 @@
 id: xz45s8m2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/12-05-the-day-the-worlds-stopped-spinning
 title: The Day the Worlds Stopped Spinning
 published: '2014-12-05'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: y7e2prp2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-24-round-13-standings
 title: Round 13 Standings
 published: '2004-01-24'
 column_slug: event-coverage

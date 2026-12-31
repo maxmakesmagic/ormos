@@ -2,7 +2,6 @@
 id: jpq6wk40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-pairings-by-table-5
 title: Round 4 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

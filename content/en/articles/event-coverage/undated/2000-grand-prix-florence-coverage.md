@@ -2,7 +2,6 @@
 id: 8sf3hw5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-florence-coverage
 title: 2000 Grand Prix Florence Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d4t912qn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-video-feature-innistrad-previews-with-aaron-forsythe
 title: 'Video Feature: Innistrad Previews with Aaron Forsythe'
 published: '2011-09-02'
 column_slug: event-coverage

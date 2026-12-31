@@ -2,7 +2,6 @@
 id: 0nctp1rj
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-11-standings
 title: Grand Prix Calgary Round 11 Standings
 published: '2013-07-28'
 column_slug: null

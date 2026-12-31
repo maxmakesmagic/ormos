@@ -2,7 +2,6 @@
 id: 83tsdvk8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/09-29-draft-mma-mma-mma-ptq-602222813
 title: 'Draft MMA MMA MMA PTQ #602222813'
 published: '2013-09-29'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 9yfxqypp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-09-standard-jeskai-black
 title: Standard Jeskai Black
 published: '2015-10-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 123e86m8
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-23-announcing-booster-battle-packs
 title: Announcing Booster Battle Packs
 published: '2011-06-23'
 column_slug: arcana

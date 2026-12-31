@@ -2,7 +2,6 @@
 id: ydvdt0ch
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/08-18-scheduled-downtime-on-wednesday
 title: Scheduled Downtime On Wednesday
 published: '2003-08-18'
 column_slug: magiconline

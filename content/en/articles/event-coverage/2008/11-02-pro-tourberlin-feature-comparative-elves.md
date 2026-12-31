@@ -2,7 +2,6 @@
 id: ayk44red
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-feature-comparative-elves
 title: 'Pro Tour–Berlin Feature: Comparative Elves!'
 published: '2008-11-02'
 column_slug: event-coverage

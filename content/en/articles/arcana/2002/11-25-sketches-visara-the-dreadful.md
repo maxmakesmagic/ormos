@@ -2,7 +2,6 @@
 id: 5fgcwnax
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-25-sketches-visara-the-dreadful
 title: 'Sketches: Visara the Dreadful'
 published: '2002-11-25'
 column_slug: arcana

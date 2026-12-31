@@ -2,7 +2,6 @@
 id: qgwejs4r
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-15-so-youre-saying-im-just-awful
 title: 'Pro Tour–Austin Round 15: "So … You''re Saying I''m Just Awful?"'
 published: '2009-10-17'
 column_slug: null

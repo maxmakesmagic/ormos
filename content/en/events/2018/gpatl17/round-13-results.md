@@ -2,7 +2,6 @@
 id: ffmnrfsm
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-11-12'
 column_slug: null

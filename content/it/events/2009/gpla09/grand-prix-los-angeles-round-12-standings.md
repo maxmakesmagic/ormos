@@ -2,7 +2,6 @@
 id: 5wy8sa77
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-12-standings
 title: 'Grand-Prix Los Angeles: Round 12 Standings'
 published: '2008-10-18'
 column_slug: null

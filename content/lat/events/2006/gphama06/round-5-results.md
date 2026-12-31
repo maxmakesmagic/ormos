@@ -2,7 +2,6 @@
 id: ax6y3061
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

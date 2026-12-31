@@ -2,7 +2,6 @@
 id: agdaw162
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-20-whats-a-kusite
 title: What's a Kusite?
 published: '2008-11-20'
 column_slug: arcana

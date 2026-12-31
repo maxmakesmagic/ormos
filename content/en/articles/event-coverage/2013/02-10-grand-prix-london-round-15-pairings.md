@@ -2,7 +2,6 @@
 id: vce7ayh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-10-grand-prix-london-round-15-pairings
 title: Grand Prix London Round 15 Pairings
 published: '2013-02-10'
 column_slug: event-coverage

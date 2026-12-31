@@ -2,7 +2,6 @@
 id: hrb0h3k6
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-11-standings
 title: Round 11 Standings
 published: '2010-08-01'
 column_slug: null

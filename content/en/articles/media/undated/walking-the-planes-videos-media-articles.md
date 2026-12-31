@@ -2,7 +2,6 @@
 id: x8bzw4js
 kind: article
 lang: en
-path: /en/articles/media/undated/walking-the-planes-videos-media-articles
 title: WALKING THE PLANES - VIDEOS - MEDIA - ARTICLES
 published: null
 column_slug: media

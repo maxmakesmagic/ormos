@@ -2,7 +2,6 @@
 id: xw1dykyt
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/pro-tour-nagoya-artist-seishirou-ookubo
 title: Pro Tour Nagoya Artist - Seishirou Ookubo
 published: null
 column_slug: null

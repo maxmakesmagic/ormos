@@ -2,7 +2,6 @@
 id: wpedn5hv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-turn-one-times-five
 title: 'Semifinals: Turn One, Times Five'
 published: null
 column_slug: event-coverage

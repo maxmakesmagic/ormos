@@ -2,7 +2,6 @@
 id: qtwkwga5
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-04-18'
 column_slug: null

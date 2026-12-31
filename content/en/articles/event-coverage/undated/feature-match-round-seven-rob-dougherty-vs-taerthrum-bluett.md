@@ -2,7 +2,6 @@
 id: 9m97tfcs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett
 title: Feature Match Round Seven - Rob Dougherty vs Taerthrum Bluett
 published: null
 column_slug: event-coverage

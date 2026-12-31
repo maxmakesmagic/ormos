@@ -2,7 +2,6 @@
 id: 6p4ah92c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-pairings-by-table-8
 title: Round 9 Pairings (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9p6fppsd
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-05-wallpaper-of-the-week-volcanic-dragon
 title: 'Wallpaper of the Week: Volcanic Dragon'
 published: '2011-08-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: e6vxs49x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-21-round-4-pairings
 title: Round 4 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 787yknck
 kind: event
 lang: afr
-path: /afr/events/2015/pauper-daily-2015-06-26-0/pauper-daily
 title: Pauper Daily
 published: '2015-06-26'
 column_slug: null

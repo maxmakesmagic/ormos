@@ -2,7 +2,6 @@
 id: ye4mamw9
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-13-january-through-march-fnm-promo-update
 title: January Through March FNM Promo Update
 published: '2016-12-13'
 column_slug: feature

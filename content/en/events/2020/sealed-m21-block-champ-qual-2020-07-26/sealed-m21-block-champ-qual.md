@@ -2,7 +2,6 @@
 id: h1pe6y8g
 kind: event
 lang: en
-path: /en/events/2020/sealed-m21-block-champ-qual-2020-07-26/sealed-m21-block-champ-qual
 title: Sealed M21 Block Champ Qual
 published: '2020-07-26'
 column_slug: null

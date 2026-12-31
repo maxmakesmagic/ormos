@@ -2,7 +2,6 @@
 id: 9x21jvfe
 kind: event
 lang: en
-path: /en/events/2016/gplou17/day-two-metagame-breakdown
 title: Day Two Metagame Breakdown
 published: '2017-01-08'
 column_slug: null

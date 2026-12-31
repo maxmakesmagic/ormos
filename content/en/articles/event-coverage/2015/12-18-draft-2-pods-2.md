@@ -2,7 +2,6 @@
 id: nfkrywfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-2-pods-2
 title: Draft 2 Pods
 published: '2015-12-18'
 column_slug: event-coverage

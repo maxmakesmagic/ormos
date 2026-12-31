@@ -2,7 +2,6 @@
 id: 67r1fpts
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/01-30-god-harvesting-102
 title: God Harvesting 102
 published: '2014-01-30'
 column_slug: command-tower

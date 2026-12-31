@@ -2,7 +2,6 @@
 id: w0j215xn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/08-22-skeletons-in-r-ds-closet-part-3
 title: Skeletons in R&D's Closet, Part 3
 published: '2014-08-22'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 28h1htzv
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-3-samson-wong-vs-rudy-lafaber
 title: 'Round 3: Samson Wong vs. Rudy LaFaber'
 published: null
 column_slug: null

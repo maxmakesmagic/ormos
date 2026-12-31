@@ -2,7 +2,6 @@
 id: 31hwzh7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hareruya-2016-17-team-series
 title: Hareruya | 2016-17 Team Series
 published: null
 column_slug: event-coverage

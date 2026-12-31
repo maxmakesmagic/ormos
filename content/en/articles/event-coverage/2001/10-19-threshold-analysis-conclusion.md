@@ -2,7 +2,6 @@
 id: sbnjz4yg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-19-threshold-analysis-conclusion
 title: 'Threshold Analysis: Conclusion'
 published: '2001-10-19'
 column_slug: event-coverage

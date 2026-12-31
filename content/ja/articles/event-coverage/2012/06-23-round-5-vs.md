@@ -2,7 +2,6 @@
 id: xb1f65h2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-5-vs
 title: 'Round 5: 田中 陽(東京) vs. 武藤 昌治(佐賀)'
 published: '2012-06-23'
 column_slug: event-coverage

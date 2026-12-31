@@ -2,7 +2,6 @@
 id: zcpf2fq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-third-draft-pods
 title: Third Draft Pods
 published: '2000-01-01'
 column_slug: event-coverage

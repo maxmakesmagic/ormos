@@ -2,7 +2,6 @@
 id: tt6n6ax1
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/day-2-archetype-breakdown
 title: Day 2 Archetype Breakdown
 published: '2015-08-09'
 column_slug: null

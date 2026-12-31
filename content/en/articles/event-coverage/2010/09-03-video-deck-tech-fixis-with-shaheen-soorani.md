@@ -2,7 +2,6 @@
 id: s4yg66vt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-deck-tech-fixis-with-shaheen-soorani
 title: 'Video Deck Tech: Fixis with Shaheen Soorani'
 published: '2010-09-03'
 column_slug: event-coverage

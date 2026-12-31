@@ -2,7 +2,6 @@
 id: v3p8mf91
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-8-pairings
 title: Round 8 Pairings
 published: '2008-08-23'
 column_slug: event-coverage

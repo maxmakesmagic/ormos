@@ -2,7 +2,6 @@
 id: dgn8v68h
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vdyt346c
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-26'
 column_slug: null

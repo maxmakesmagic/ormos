@@ -2,7 +2,6 @@
 id: 6r8ef774
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-22-fun-with-double-strike
 title: Fun with double strike
 published: '2003-10-22'
 column_slug: arcana

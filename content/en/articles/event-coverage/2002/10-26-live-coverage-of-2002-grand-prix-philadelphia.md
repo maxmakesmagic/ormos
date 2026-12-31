@@ -2,7 +2,6 @@
 id: d0zsswm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-live-coverage-of-2002-grand-prix-philadelphia
 title: Live Coverage of 2002 Grand Prix Philadelphia
 published: '2002-10-26'
 column_slug: event-coverage

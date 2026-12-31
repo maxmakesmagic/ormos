@@ -2,7 +2,6 @@
 id: bwd66r32
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-7-standings
 title: Round 7 Standings
 published: '2006-11-30'
 column_slug: event-coverage

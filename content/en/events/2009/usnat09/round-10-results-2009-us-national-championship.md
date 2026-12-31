@@ -2,7 +2,6 @@
 id: tffw6n0b
 kind: event
 lang: en
-path: /en/events/2009/usnat09/round-10-results-2009-us-national-championship
 title: 'Round 10 Results: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: baaf5208
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-13-rivals-of-ixalan-art-descriptions
 title: Rivals of Ixalan Art Descriptions
 published: '2018-02-13'
 column_slug: feature

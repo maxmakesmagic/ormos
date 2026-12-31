@@ -2,7 +2,6 @@
 id: 2txtqmdf
 kind: event
 lang: en
-path: /en/events/2003/gpana03/the-top-64-decks-of-gp-anaheim-2003
 title: The Top 64 Decks of GP Anaheim 2003
 published: null
 column_slug: null

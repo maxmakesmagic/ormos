@@ -2,7 +2,6 @@
 id: 7zrnx1ta
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/armee-de-munich-bourgogne-soutenue-par-armee-ruhr
 title: Armée de Munich – Bourgogne soutenue par Armée Ruhr
 published: null
 column_slug: null

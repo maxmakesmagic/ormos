@@ -2,7 +2,6 @@
 id: 36n14srn
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-15-results
 title: 'Grand Prix–Madrid: Round 15 Results'
 published: '2010-02-28'
 column_slug: null

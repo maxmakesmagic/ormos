@@ -2,7 +2,6 @@
 id: 2cxn2315
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-18-turboland
 title: Turboland
 published: '2010-06-18'
 column_slug: feature

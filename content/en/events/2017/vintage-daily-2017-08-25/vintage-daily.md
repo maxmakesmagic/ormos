@@ -2,7 +2,6 @@
 id: gnah4h3r
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-08-25/vintage-daily
 title: Vintage Daily
 published: '2017-08-25'
 column_slug: null

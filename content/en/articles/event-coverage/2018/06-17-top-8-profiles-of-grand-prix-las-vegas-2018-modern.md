@@ -2,7 +2,6 @@
 id: x0rhqb5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-17-top-8-profiles-of-grand-prix-las-vegas-2018-modern
 title: Top 8 Profiles of Grand Prix Las Vegas 2018 (Modern)
 published: '2018-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h6y5bz39
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/12-08-i-understood-that-reference
 title: I Understood that Reference
 published: '2014-12-08'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: sft2gkyj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-10-red-deck-wins-2011
 title: Red Deck Wins 2011
 published: '2011-06-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: xeq9c5mj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-13-results
 title: Round 13 Results
 published: '2006-04-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j5s4j3tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-pro-tour-gatecrash-round-10-results
 title: Pro Tour Gatecrash Round 10 Results
 published: '2013-02-16'
 column_slug: event-coverage

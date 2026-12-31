@@ -2,7 +2,6 @@
 id: kpey4knq
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/paul-paul-paul-paul-paul-paul
 title: PAUL PAUL PAUL PAUL PAUL PAUL
 published: '2015-02-06'
 column_slug: null

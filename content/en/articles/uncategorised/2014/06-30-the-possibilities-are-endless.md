@@ -2,7 +2,6 @@
 id: r9wb721z
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-30-the-possibilities-are-endless
 title: The Possibilities are Endless
 published: '2014-06-30'
 column_slug: uncategorised

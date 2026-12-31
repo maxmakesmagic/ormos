@@ -2,7 +2,6 @@
 id: b6b4ne3b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-10-scale-birds
 title: Scale Birds
 published: '2011-08-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: dz30zdw3
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/05-16-dissension-release-events
 title: Dissension Release Events
 published: '2006-05-16'
 column_slug: magiconline

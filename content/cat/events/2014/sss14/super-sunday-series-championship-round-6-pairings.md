@@ -2,7 +2,6 @@
 id: 5nwz2bcs
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-6-pairings
 title: Super Sunday Series Championship Round 6 Pairings
 published: '2014-02-08'
 column_slug: null

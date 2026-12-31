@@ -2,7 +2,6 @@
 id: awfdh5s0
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-3-blue-pairings
 title: Grand Prix Paris Round 3 Blue Pairings
 published: '2011-02-12'
 column_slug: null

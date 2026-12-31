@@ -2,7 +2,6 @@
 id: a3e6474w
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-18-collecting-dominaria-united
 title: Collecting Dominaria United
 published: '2022-08-18'
 column_slug: feature

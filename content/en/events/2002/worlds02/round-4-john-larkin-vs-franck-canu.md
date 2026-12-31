@@ -2,7 +2,6 @@
 id: 01zme9wy
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-4-john-larkin-vs-franck-canu
 title: 'Round 4: John Larkin vs. Franck Canu'
 published: null
 column_slug: null

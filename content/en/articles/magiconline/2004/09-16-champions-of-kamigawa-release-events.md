@@ -2,7 +2,6 @@
 id: zm1h8rwn
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/09-16-champions-of-kamigawa-release-events
 title: Champions of Kamigawa Release Events
 published: '2004-09-16'
 column_slug: magiconline

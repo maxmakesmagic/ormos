@@ -2,7 +2,6 @@
 id: 89hk9x0y
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/5-vs
 title: 'ラウンド 5: 石田格 vs. 中島主税'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hrv1nq8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2012-2013-rookie-of-the-year-standings
 title: 2012-2013 Rookie of the Year Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xh3a20sf
 kind: event
 lang: en
-path: /en/events/2017/ptaer/quarterfinals-stage-1-7-paulo-vitor-damo-da-rosa-mardu-vehicles-vs-jan-ksandr
 title: 'Quarterfinals Stage 1: (7) Paulo Vitor Damo da Rosa (Mardu Vehicles) vs. Jan
   Ksandr (Black-Green Delirium)'
 published: '2017-02-05'

@@ -2,7 +2,6 @@
 id: 55tpcdt9
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-25-alara-reborn
 title: Alara Reborn
 published: '2009-03-25'
 column_slug: feature

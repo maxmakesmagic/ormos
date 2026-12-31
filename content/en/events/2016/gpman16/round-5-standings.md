@@ -2,7 +2,6 @@
 id: 4wdjwdv1
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-05-28'
 column_slug: null

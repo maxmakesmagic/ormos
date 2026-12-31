@@ -2,7 +2,6 @@
 id: pmm7sp6b
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-3-results
 title: Round 3 Results
 published: '2018-12-28'
 column_slug: null

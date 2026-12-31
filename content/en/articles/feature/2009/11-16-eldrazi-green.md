@@ -2,7 +2,6 @@
 id: 479bxecb
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-16-eldrazi-green
 title: Eldrazi Green
 published: '2009-11-16'
 column_slug: feature

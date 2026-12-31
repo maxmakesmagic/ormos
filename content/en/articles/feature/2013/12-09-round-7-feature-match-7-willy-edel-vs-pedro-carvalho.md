@@ -2,7 +2,6 @@
 id: kyw0dhw4
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-7-feature-match-7-willy-edel-vs-pedro-carvalho
 title: ROUND 7 FEATURE MATCH - (7) WILLY EDEL VS. PEDRO CARVALHO
 published: '2013-12-09'
 column_slug: feature

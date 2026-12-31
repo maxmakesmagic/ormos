@@ -2,7 +2,6 @@
 id: 3ht95y04
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-18-theros-ebook-godsend-releasing-april-1-2014
 title: Theros eBook Godsend Releasing April 1, 2014
 published: '2014-03-18'
 column_slug: arcana

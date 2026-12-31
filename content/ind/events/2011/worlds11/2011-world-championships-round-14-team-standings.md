@@ -2,7 +2,6 @@
 id: bb5j44c1
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-14-team-standings
 title: 2011 World Championships Round 14 Team Standings
 published: '2011-11-19'
 column_slug: null

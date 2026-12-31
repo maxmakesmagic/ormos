@@ -2,7 +2,6 @@
 id: z4dk4nar
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

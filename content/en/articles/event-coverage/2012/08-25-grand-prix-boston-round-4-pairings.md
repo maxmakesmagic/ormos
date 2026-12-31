@@ -2,7 +2,6 @@
 id: cnfwh026
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-25-grand-prix-boston-round-4-pairings
 title: Grand Prix Boston Round 4 Pairings
 published: '2012-08-25'
 column_slug: event-coverage

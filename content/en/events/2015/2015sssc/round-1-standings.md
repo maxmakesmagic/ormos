@@ -2,7 +2,6 @@
 id: agb5rcwt
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-01-24'
 column_slug: null

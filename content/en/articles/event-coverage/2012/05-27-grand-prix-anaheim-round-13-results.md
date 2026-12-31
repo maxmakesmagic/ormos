@@ -2,7 +2,6 @@
 id: 1hac7cdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-27-grand-prix-anaheim-round-13-results
 title: Grand Prix Anaheim Round 13 Results
 published: '2012-05-27'
 column_slug: event-coverage

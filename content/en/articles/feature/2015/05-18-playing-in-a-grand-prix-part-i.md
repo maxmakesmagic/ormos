@@ -2,7 +2,6 @@
 id: 5ecbseqv
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-18-playing-in-a-grand-prix-part-i
 title: 'Playing in a Grand Prix: Part I'
 published: '2015-05-18'
 column_slug: feature

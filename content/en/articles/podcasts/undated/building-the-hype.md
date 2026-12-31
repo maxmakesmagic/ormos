@@ -2,7 +2,6 @@
 id: 4dxmakmw
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/building-the-hype
 title: Building the Hype
 published: null
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: ty4wpp5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-14-round-3-pairings
 title: Round 3 Pairings
 published: '2007-07-14'
 column_slug: event-coverage

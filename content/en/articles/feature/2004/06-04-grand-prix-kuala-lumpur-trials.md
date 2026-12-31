@@ -2,7 +2,6 @@
 id: e8c58138
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-04-grand-prix-kuala-lumpur-trials
 title: Grand Prix - Kuala Lumpur Trials
 published: '2004-06-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yqn9qz53
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-7-pairings-green-bracket
 title: Grand Prix Malmo Round 7 Pairings Green Bracket
 published: '2012-05-19'
 column_slug: null

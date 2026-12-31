@@ -2,7 +2,6 @@
 id: he5msw1k
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-10-04'
 column_slug: null

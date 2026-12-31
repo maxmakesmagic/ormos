@@ -2,7 +2,6 @@
 id: 4v9cv6vt
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-20-march-20-2009-dci-banned-restricted-list-announcement
 title: March 20, 2009 DCI Banned & Restricted List Announcement
 published: '2009-03-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4pdhe0zb
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/09-04-just-one-card
 title: Just One Card
 published: '2014-09-04'
 column_slug: command-tower

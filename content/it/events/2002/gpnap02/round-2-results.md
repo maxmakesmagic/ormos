@@ -2,7 +2,6 @@
 id: zm4gzxvt
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

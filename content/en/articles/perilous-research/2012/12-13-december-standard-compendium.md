@@ -2,7 +2,6 @@
 id: 736ytwmt
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/12-13-december-standard-compendium
 title: December Standard Compendium
 published: '2012-12-13'
 column_slug: perilous-research

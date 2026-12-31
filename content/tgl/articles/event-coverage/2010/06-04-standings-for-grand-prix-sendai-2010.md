@@ -2,7 +2,6 @@
 id: dtcmq757
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2010/06-04-standings-for-grand-prix-sendai-2010
 title: Standings for Grand Prix Sendai 2010
 published: '2010-06-04'
 column_slug: event-coverage

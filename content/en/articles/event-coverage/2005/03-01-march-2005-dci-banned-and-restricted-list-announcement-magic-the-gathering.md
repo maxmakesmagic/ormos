@@ -2,7 +2,6 @@
 id: z6y3htz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-01-march-2005-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'March 2005 DCI Banned and Restricted List Announcement -- Magic: the Gathering'
 published: '2005-03-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xzvafbbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-10-scars-of-mirrodin-game-day-dragons-lair-stockholm-sweden
 title: 'Scars of Mirrodin Game Day: Dragons Lair, Stockholm, Sweden'
 published: '2010-11-10'
 column_slug: event-coverage

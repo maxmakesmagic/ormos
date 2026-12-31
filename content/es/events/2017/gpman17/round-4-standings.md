@@ -2,7 +2,6 @@
 id: ytvfrx54
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-06-03'
 column_slug: null

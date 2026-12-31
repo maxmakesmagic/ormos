@@ -2,7 +2,6 @@
 id: qcqvc95f
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-02-05'
 column_slug: null

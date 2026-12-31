@@ -2,7 +2,6 @@
 id: 0xgga855
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-12-team-standings
 title: Round 12 Team Standings
 published: '2005-12-01'
 column_slug: event-coverage

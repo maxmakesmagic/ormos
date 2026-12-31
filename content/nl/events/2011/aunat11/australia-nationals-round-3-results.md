@@ -2,7 +2,6 @@
 id: g02bft2a
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-3-results
 title: 'Australia Nationals: Round 3 Results'
 published: '2011-07-22'
 column_slug: null

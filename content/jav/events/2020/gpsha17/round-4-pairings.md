@@ -2,7 +2,6 @@
 id: nmpdzfb1
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-11-11'
 column_slug: null

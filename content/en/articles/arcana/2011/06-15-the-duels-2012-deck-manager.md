@@ -2,7 +2,6 @@
 id: ee10pr9t
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-15-the-duels-2012-deck-manager
 title: The Duels 2012 Deck Manager
 published: '2011-06-15'
 column_slug: arcana

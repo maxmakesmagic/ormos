@@ -2,7 +2,6 @@
 id: 175z6b7g
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

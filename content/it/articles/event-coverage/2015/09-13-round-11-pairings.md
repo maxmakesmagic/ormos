@@ -2,7 +2,6 @@
 id: 1ghxcwe4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bkbhpqy9
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-03-11'
 column_slug: null

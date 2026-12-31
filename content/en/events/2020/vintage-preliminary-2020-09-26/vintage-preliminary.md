@@ -2,7 +2,6 @@
 id: d1myn22n
 kind: event
 lang: en
-path: /en/events/2020/vintage-preliminary-2020-09-26/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-09-26'
 column_slug: null

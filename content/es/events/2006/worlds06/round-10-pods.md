@@ -2,7 +2,6 @@
 id: e6h649kj
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-10-pods
 title: Round 10 Pods
 published: null
 column_slug: null

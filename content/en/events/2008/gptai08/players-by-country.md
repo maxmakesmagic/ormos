@@ -2,7 +2,6 @@
 id: vp63my9w
 kind: event
 lang: en
-path: /en/events/2008/gptai08/players-by-country
 title: Players By Country
 published: '2008-11-27'
 column_slug: null

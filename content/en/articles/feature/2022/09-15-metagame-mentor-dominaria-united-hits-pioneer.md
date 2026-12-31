@@ -2,7 +2,6 @@
 id: 6v20bpnb
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-15-metagame-mentor-dominaria-united-hits-pioneer
 title: 'Metagame Mentor: Dominaria United Hits Pioneer'
 published: '2022-09-15'
 column_slug: feature

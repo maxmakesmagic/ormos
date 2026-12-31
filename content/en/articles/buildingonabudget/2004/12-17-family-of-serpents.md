@@ -2,7 +2,6 @@
 id: de3ycf6j
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/12-17-family-of-serpents
 title: Family of Serpents
 published: '2004-12-17'
 column_slug: buildingonabudget

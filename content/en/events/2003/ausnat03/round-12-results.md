@@ -2,7 +2,6 @@
 id: yyrdbgq2
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 92y0qp1w
 kind: event
 lang: en
-path: /en/events/2021/commander-1-v-1-challenge-2018-05-13/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2018-05-13'
 column_slug: null

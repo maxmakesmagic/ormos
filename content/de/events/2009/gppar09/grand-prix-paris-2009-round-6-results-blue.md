@@ -2,7 +2,6 @@
 id: f85ywg28
 kind: event
 lang: de
-path: /de/events/2009/gppar09/grand-prix-paris-2009-round-6-results-blue
 title: 'Grand Prix Paris 2009: Round 6 Results Blue'
 published: '2009-11-07'
 column_slug: null

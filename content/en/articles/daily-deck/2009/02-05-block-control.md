@@ -2,7 +2,6 @@
 id: jw6867pn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-05-block-control
 title: Block Control
 published: '2009-02-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2rsc0v9k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-round-13-feature-match-an-american-idol
 title: 'Round 13 Feature Match: An American Idol'
 published: '2012-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xgmpvxnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-finals-jeremy-neeman-vs-luis-scott-vargas
 title: 'Finals: Jeremy Neeman vs Luis Scott-Vargas'
 published: '2010-10-10'
 column_slug: event-coverage

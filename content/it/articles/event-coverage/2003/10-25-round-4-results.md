@@ -2,7 +2,6 @@
 id: w17hccsk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-4-results
 title: Round 4 Results
 published: '2003-10-25'
 column_slug: event-coverage

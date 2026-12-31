@@ -2,7 +2,6 @@
 id: q3z9qsnr
 kind: event
 lang: en
-path: /en/events/2012/gplin12/grand-prix-lincoln-2012-day-1-blog
 title: Grand Prix Lincoln 2012 - Day 1 Blog
 published: '2012-02-18'
 column_slug: null

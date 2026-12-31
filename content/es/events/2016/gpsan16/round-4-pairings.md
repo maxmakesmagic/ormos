@@ -2,7 +2,6 @@
 id: hn5g9jz5
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-10-26'
 column_slug: null

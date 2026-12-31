@@ -2,7 +2,6 @@
 id: m38fk62p
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-ten-brian-lyons-vs-michael-musser
 title: 'Round ten: Brian Lyons vs. Michael Musser'
 published: null
 column_slug: null

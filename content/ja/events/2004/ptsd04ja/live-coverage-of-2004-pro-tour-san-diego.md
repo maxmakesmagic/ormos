@@ -2,7 +2,6 @@
 id: 4rjt97c2
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/live-coverage-of-2004-pro-tour-san-diego
 title: Live Coverage of 2004 Pro Tour San Diego
 published: null
 column_slug: null

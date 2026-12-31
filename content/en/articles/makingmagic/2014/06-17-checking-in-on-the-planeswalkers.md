@@ -2,7 +2,6 @@
 id: hgxvdxm7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-17-checking-in-on-the-planeswalkers
 title: Checking in on the Planeswalkers
 published: '2014-06-17'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 23neq1db
 kind: event
 lang: es
-path: /es/articles/event-coverage/2003/02-22-round-6-results
 title: Round 6 Results
 published: '2003-02-22'
 column_slug: event-coverage

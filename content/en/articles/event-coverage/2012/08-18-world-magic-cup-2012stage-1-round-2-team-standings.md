@@ -2,7 +2,6 @@
 id: 7nnx7nfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-world-magic-cup-2012stage-1-round-2-team-standings
 title: World Magic Cup 2012Stage 1 Round 2 Team Standings
 published: '2012-08-18'
 column_slug: event-coverage

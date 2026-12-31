@@ -2,7 +2,6 @@
 id: zvkdnv60
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-13-yifan-wei-vs-james-zhang
 title: 'ROUND 13: YIFAN WEI VS. JAMES ZHANG'
 published: '2014-08-24'
 column_slug: null

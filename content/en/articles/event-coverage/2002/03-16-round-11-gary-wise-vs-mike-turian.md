@@ -2,7 +2,6 @@
 id: e4yds8fs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-11-gary-wise-vs-mike-turian
 title: 'Round 11: Gary Wise vs. Mike Turian'
 published: '2002-03-16'
 column_slug: event-coverage

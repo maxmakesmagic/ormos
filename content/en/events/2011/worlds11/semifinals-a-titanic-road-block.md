@@ -2,7 +2,6 @@
 id: q3e491gy
 kind: event
 lang: en
-path: /en/events/2011/worlds11/semifinals-a-titanic-road-block
 title: 'Semifinals: A Titanic Road Block'
 published: '2011-11-19'
 column_slug: null

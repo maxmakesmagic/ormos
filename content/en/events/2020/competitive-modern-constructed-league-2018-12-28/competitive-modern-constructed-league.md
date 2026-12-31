@@ -2,7 +2,6 @@
 id: ejn01p67
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2018-12-28/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-12-28'
 column_slug: null

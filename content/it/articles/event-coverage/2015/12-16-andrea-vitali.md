@@ -2,7 +2,6 @@
 id: 7vzmyfev
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-andrea-vitali
 title: Andrea Vitali
 published: '2015-12-16'
 column_slug: event-coverage

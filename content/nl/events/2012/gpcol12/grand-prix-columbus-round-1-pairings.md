@@ -2,7 +2,6 @@
 id: dkpqwe3v
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-1-pairings
 title: Grand Prix Columbus Round 1 Pairings
 published: '2012-07-21'
 column_slug: null

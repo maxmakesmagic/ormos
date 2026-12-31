@@ -2,7 +2,6 @@
 id: 2ba4f0v9
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-09-09/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-09-09'
 column_slug: null

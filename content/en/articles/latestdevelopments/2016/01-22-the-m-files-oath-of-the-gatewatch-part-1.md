@@ -2,7 +2,6 @@
 id: j5tjd4aw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/01-22-the-m-files-oath-of-the-gatewatch-part-1
 title: 'The M-Files: Oath of the Gatewatch, Part 1'
 published: '2016-01-22'
 column_slug: latestdevelopments

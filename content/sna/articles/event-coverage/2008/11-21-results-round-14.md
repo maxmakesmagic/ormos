@@ -2,7 +2,6 @@
 id: v32f68ph
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-results-round-14
 title: Results Round 14
 published: '2008-11-21'
 column_slug: event-coverage

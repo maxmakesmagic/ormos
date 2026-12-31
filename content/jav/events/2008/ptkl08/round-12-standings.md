@@ -2,7 +2,6 @@
 id: 1s91gd7v
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

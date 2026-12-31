@@ -2,7 +2,6 @@
 id: wjags5a4
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-21-from-the-ground-up
 title: From the Ground Up
 published: '2011-03-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: angrf0qc
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2014/04-07-journey-into-nyx-card-image-gallery
 title: Journey Into Nyx Card Image Gallery
 published: '2014-04-07'
 column_slug: card-image-gallery

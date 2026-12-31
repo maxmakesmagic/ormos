@@ -2,7 +2,6 @@
 id: 19x5j4rf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/12-02-worldly-counsel
 title: Worldly Counsel
 published: '2005-12-02'
 column_slug: theweekthatwas

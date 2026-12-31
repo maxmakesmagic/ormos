@@ -2,7 +2,6 @@
 id: wqpmq948
 kind: event
 lang: it
-path: /it/events/2005/ptatl05/day-1-player-list-team-rosters
 title: Day 1 Player List / Team Rosters
 published: null
 column_slug: null

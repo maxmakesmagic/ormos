@@ -2,7 +2,6 @@
 id: qpww75aw
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-2-ojutai-results
 title: ROUND 2 OJUTAI RESULTS
 published: '2015-06-13'
 column_slug: null

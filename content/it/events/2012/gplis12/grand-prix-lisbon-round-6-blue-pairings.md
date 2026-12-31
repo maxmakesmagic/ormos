@@ -2,7 +2,6 @@
 id: hm79sjdt
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-6-blue-pairings
 title: Grand Prix Lisbon Round 6 Blue Pairings
 published: '2012-12-01'
 column_slug: null

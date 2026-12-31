@@ -2,7 +2,6 @@
 id: v9sa6dm7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-day-2-round-10-standings
 title: Pro Tour - Washington D.C.Day 2 Round 10 Standings
 published: '2000-01-01'
 column_slug: feature

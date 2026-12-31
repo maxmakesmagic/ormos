@@ -2,7 +2,6 @@
 id: bdqr2czr
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/11-17-who-in-the-worlds
 title: Who in the Worlds?
 published: '2006-11-17'
 column_slug: theweekthatwas

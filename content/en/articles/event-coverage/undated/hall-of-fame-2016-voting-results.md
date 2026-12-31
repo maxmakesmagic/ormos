@@ -2,7 +2,6 @@
 id: 6p73rbre
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2016-voting-results
 title: HALL OF FAME 2016 VOTING RESULTS
 published: null
 column_slug: event-coverage

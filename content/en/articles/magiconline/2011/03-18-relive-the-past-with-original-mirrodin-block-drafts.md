@@ -2,7 +2,6 @@
 id: 3kyhthtf
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/03-18-relive-the-past-with-original-mirrodin-block-drafts
 title: Relive the Past with Original Mirrodin Block Drafts!
 published: '2011-03-18'
 column_slug: magiconline

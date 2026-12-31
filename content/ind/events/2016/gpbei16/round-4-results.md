@@ -2,7 +2,6 @@
 id: h6jvww48
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-04-16'
 column_slug: null

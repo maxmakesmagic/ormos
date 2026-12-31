@@ -2,7 +2,6 @@
 id: fntbeqd5
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-06-your-favorite-cards-part-3-2
 title: Your favorite cards, Part 3
 published: '2002-12-06'
 column_slug: arcana

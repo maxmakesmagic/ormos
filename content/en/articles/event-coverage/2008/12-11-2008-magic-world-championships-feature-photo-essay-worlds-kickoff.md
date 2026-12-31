@@ -2,7 +2,6 @@
 id: 5z6s70m3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-magic-world-championships-feature-photo-essay-worlds-kickoff
 title: '2008 Magic World Championships Feature: Photo Essay - Worlds Kickoff'
 published: '2008-12-11'
 column_slug: event-coverage

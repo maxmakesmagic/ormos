@@ -2,7 +2,6 @@
 id: qqxa1c53
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-23-a-matter-of-scale
 title: A Matter of Scale
 published: '2013-07-23'
 column_slug: arcana

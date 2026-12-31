@@ -2,7 +2,6 @@
 id: 04z1kn8h
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2012-08-17'
 column_slug: null

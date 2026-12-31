@@ -2,7 +2,6 @@
 id: 4ac0xvzf
 kind: event
 lang: en
-path: /en/events/2013/gpbil13/coverage-of-grand-prix-bilbao-day-1
 title: Coverage of Grand Prix Bilbao Day 1
 published: '2013-01-19'
 column_slug: null

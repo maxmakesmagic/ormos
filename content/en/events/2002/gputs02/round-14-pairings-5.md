@@ -2,7 +2,6 @@
 id: mpb0jenv
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-14-pairings-5
 title: Round 14 Pairings
 published: null
 column_slug: null

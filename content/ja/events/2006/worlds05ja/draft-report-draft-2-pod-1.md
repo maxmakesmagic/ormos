@@ -2,7 +2,6 @@
 id: 5enfvmrj
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-draft-2-pod-1
 title: 'Draft Report: Draft 2- Pod 1 浅原 晃'
 published: null
 column_slug: null

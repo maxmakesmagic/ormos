@@ -2,7 +2,6 @@
 id: 25n76d2z
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-05-core-set-2021-product-overview
 title: Core Set 2021 Product Overview
 published: '2020-06-05'
 column_slug: feature

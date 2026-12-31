@@ -2,7 +2,6 @@
 id: je31168p
 kind: event
 lang: cym
-path: /cym/events/2008/gppar08/green-bracket-results-round-3
 title: 'Green Bracket: Results Round 3'
 published: '2008-10-18'
 column_slug: null

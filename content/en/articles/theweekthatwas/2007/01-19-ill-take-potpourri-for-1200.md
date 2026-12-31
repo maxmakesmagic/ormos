@@ -2,7 +2,6 @@
 id: 15maxycf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/01-19-ill-take-potpourri-for-1200
 title: I’ll Take Potpourri for 1200
 published: '2007-01-19'
 column_slug: theweekthatwas

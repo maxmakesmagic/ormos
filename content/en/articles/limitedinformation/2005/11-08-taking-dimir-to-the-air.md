@@ -2,7 +2,6 @@
 id: 35vf58h6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/11-08-taking-dimir-to-the-air
 title: Taking Dimir to the Air
 published: '2005-11-08'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 2rtf1md7
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-27-banned-restricted-updates-to-be-announced-feb-3-2014
 title: Banned & Restricted Updates To Be Announced Feb. 3, 2014
 published: '2014-01-27'
 column_slug: feature

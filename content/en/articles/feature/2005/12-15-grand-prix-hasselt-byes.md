@@ -2,7 +2,6 @@
 id: gfbkwdqg
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-15-grand-prix-hasselt-byes
 title: Grand Prix Hasselt Byes
 published: '2005-12-15'
 column_slug: feature

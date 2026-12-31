@@ -2,7 +2,6 @@
 id: akxp6b22
 kind: event
 lang: en
-path: /en/events/2022/sealed-grn-block-finals-2019-01-06/sealed-grn-block-finals
 title: Sealed GRN Block Finals
 published: '2019-01-06'
 column_slug: null

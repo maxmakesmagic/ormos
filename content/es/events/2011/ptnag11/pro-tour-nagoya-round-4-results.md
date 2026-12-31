@@ -2,7 +2,6 @@
 id: z7x2dbgv
 kind: event
 lang: es
-path: /es/events/2011/ptnag11/pro-tour-nagoya-round-4-results
 title: Pro Tour Nagoya Round 4 Results
 published: '2011-06-10'
 column_slug: null

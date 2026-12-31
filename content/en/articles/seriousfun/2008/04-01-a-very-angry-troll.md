@@ -2,7 +2,6 @@
 id: cc2nbbaq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/04-01-a-very-angry-troll
 title: A Very Angry Troll
 published: '2008-04-01'
 column_slug: seriousfun

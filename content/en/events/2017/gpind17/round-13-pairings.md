@@ -2,7 +2,6 @@
 id: q4sbk5aq
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-08-27'
 column_slug: null

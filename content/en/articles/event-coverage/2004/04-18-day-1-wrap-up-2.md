@@ -2,7 +2,6 @@
 id: bvs1snr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-day-1-wrap-up-2
 title: Day 1 Wrap-Up
 published: '2004-04-18'
 column_slug: event-coverage

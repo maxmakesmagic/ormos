@@ -2,7 +2,6 @@
 id: np2k3v4b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/02-10-kicking-myself
 title: Kicking Myself
 published: '2005-02-10'
 column_slug: theweekthatwas

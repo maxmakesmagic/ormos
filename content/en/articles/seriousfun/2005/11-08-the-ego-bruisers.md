@@ -2,7 +2,6 @@
 id: f26s6ac7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/11-08-the-ego-bruisers
 title: The Ego-Bruisers
 published: '2005-11-08'
 column_slug: seriousfun

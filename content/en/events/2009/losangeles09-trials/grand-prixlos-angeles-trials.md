@@ -2,7 +2,6 @@
 id: 5q34ezqn
 kind: event
 lang: en
-path: /en/events/2009/losangeles09-trials/grand-prixlos-angeles-trials
 title: Grand Prix–Los Angeles Trials
 published: null
 column_slug: null

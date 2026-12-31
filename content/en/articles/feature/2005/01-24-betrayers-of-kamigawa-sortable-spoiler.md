@@ -2,7 +2,6 @@
 id: dbcm6996
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-24-betrayers-of-kamigawa-sortable-spoiler
 title: Betrayers of Kamigawa Sortable Spoiler
 published: '2005-01-24'
 column_slug: feature

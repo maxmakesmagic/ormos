@@ -2,7 +2,6 @@
 id: 21sywaxt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-30-extended-daily-90948510
 title: 'Extended Daily #90948510'
 published: '2010-01-30'
 column_slug: magic-online-results

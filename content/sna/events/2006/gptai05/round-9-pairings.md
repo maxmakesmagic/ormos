@@ -2,7 +2,6 @@
 id: fgzf23g9
 kind: event
 lang: sna
-path: /sna/events/2006/gptai05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

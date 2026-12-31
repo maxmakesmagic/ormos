@@ -2,7 +2,6 @@
 id: gdzkqc84
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-beijing-round-7-pairings
 title: Grand Prix Beijing Round 7 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

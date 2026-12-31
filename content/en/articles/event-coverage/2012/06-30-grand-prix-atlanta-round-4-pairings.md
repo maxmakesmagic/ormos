@@ -2,7 +2,6 @@
 id: vgd08awx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-4-pairings
 title: Grand Prix Atlanta Round 4 Pairings
 published: '2012-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f2f14sq3
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2016-03-26/standard-daily
 title: Standard Daily
 published: '2016-03-26'
 column_slug: null

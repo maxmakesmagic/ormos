@@ -2,7 +2,6 @@
 id: d18mckga
 kind: event
 lang: en
-path: /en/events/2007/gpsf07/scott-vargas-repeats-in-golden-state
 title: Scott-Vargas Repeats in Golden State!
 published: null
 column_slug: null

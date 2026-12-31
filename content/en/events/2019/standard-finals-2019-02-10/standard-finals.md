@@ -2,7 +2,6 @@
 id: xqp37cms
 kind: event
 lang: en
-path: /en/events/2019/standard-finals-2019-02-10/standard-finals
 title: Standard Finals
 published: '2019-02-10'
 column_slug: null

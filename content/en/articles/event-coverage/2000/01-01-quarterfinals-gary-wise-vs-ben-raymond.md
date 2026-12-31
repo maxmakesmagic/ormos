@@ -2,7 +2,6 @@
 id: 9n6xnwke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-gary-wise-vs-ben-raymond
 title: 'Quarterfinals: Gary Wise vs. Ben Raymond'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: az8106nj
 kind: article
 lang: es
-path: /es/articles/academy/2006/10-28-construye-tu-primer-mazo
 title: Construye tu primer mazo.
 published: '2006-10-28'
 column_slug: academy

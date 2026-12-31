@@ -2,7 +2,6 @@
 id: 9c7j27gb
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-08-30'
 column_slug: null

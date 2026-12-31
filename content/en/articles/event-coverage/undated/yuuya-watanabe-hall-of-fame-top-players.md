@@ -2,7 +2,6 @@
 id: rvq6c2dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/yuuya-watanabe-hall-of-fame-top-players
 title: YUUYA WATANABE - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

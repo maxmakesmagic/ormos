@@ -2,7 +2,6 @@
 id: dmmwcpkj
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-22-dissension-product-shots
 title: Dissension Product Shots
 published: '2006-02-22'
 column_slug: arcana

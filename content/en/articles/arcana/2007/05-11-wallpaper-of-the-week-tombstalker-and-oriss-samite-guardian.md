@@ -2,7 +2,6 @@
 id: 4mwxy5jv
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-11-wallpaper-of-the-week-tombstalker-and-oriss-samite-guardian
 title: 'Wallpaper of the Week: Tombstalker and Oriss, Samite Guardian'
 published: '2007-05-11'
 column_slug: arcana

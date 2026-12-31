@@ -2,7 +2,6 @@
 id: n7rp72yq
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-11-form-of-the-general
 title: Form of the General
 published: '2009-11-11'
 column_slug: arcana

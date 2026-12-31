@@ -2,7 +2,6 @@
 id: x6f9vf71
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/02-03-the-day-the-ninjas-fell
 title: The Day the Ninjas Fell
 published: '2005-02-03'
 column_slug: houseofcards

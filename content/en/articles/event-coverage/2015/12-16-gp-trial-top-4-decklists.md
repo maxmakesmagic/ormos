@@ -2,7 +2,6 @@
 id: pm2wf855
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-gp-trial-top-4-decklists
 title: GP Trial Top 4 Decklists
 published: '2015-12-16'
 column_slug: event-coverage

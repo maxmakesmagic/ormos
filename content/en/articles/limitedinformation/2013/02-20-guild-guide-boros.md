@@ -2,7 +2,6 @@
 id: n18mhe0p
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/02-20-guild-guide-boros
 title: 'Guild Guide: Boros'
 published: '2013-02-20'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 2d6g3ty3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-3-results
 title: Round 3 Results
 published: '2008-08-23'
 column_slug: event-coverage

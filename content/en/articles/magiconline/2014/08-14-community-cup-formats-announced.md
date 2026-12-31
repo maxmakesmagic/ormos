@@ -2,7 +2,6 @@
 id: mt7bc3xv
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-14-community-cup-formats-announced
 title: Community Cup Formats Announced
 published: '2014-08-14'
 column_slug: magiconline

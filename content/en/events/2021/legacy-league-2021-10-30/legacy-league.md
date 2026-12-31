@@ -2,7 +2,6 @@
 id: 41g8sdzb
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-10-30/legacy-league
 title: Legacy League
 published: '2021-10-30'
 column_slug: null

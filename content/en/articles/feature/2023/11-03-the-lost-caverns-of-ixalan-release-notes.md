@@ -2,7 +2,6 @@
 id: r331ycth
 kind: article
 lang: en
-path: /en/articles/feature/2023/11-03-the-lost-caverns-of-ixalan-release-notes
 title: The Lost Caverns of Ixalan Release Notes
 published: '2023-11-03'
 column_slug: feature

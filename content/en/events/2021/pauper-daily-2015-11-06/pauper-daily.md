@@ -2,7 +2,6 @@
 id: fnbk43qe
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2015-11-06/pauper-daily
 title: Pauper Daily
 published: '2015-11-06'
 column_slug: null

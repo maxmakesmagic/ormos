@@ -2,7 +2,6 @@
 id: 5fqfxj36
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-05-27'
 column_slug: null

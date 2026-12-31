@@ -2,7 +2,6 @@
 id: ssb0j5p1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-erno-ekebom-vs-rickard-osterberg
 title: 'Semifinal Feature Match: Erno Ekebom vs. Rickard Osterberg'
 published: '2015-12-16'
 column_slug: event-coverage

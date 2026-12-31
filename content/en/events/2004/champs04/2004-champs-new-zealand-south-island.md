@@ -2,7 +2,6 @@
 id: 28vggh6a
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-new-zealand-south-island
 title: '2004 Champs: New Zealand, South Island'
 published: null
 column_slug: null

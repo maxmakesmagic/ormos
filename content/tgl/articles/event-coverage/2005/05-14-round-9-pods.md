@@ -2,7 +2,6 @@
 id: nw0m0fp5
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-14-round-9-pods
 title: Round 9 Pods
 published: '2005-05-14'
 column_slug: event-coverage

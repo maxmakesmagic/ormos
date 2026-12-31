@@ -2,7 +2,6 @@
 id: kxkyrwec
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2013-02-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2qyr7df1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/01-17-player-list
 title: Player List
 published: '2003-01-17'
 column_slug: event-coverage

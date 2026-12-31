@@ -2,7 +2,6 @@
 id: p88mn2ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinals-matthew-idoux-vs-jeremy-humphrey
 title: 'Semifinals: Matthew Idoux vs. Jeremy Humphrey'
 published: '2015-12-16'
 column_slug: event-coverage

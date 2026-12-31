@@ -2,7 +2,6 @@
 id: tbgfjw70
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-18-dragon-stompy
 title: Dragon Stompy
 published: '2009-03-18'
 column_slug: daily-deck

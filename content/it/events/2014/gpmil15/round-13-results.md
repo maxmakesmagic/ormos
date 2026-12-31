@@ -2,7 +2,6 @@
 id: g3n2g11k
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r45q2y8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-2003-grand-prix-atlanta-top-8-decks
 title: 2003 Grand Prix Atlanta Top 8 Decks
 published: '2003-08-31'
 column_slug: event-coverage

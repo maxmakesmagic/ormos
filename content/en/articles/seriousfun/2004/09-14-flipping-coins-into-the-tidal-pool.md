@@ -2,7 +2,6 @@
 id: 3ms1gzm3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/09-14-flipping-coins-into-the-tidal-pool
 title: Flipping Coins Into The Tidal Pool
 published: '2004-09-14'
 column_slug: seriousfun

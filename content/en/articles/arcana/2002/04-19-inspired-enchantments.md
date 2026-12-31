@@ -2,7 +2,6 @@
 id: cwz9y1et
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-19-inspired-enchantments
 title: Inspired enchantments
 published: '2002-04-19'
 column_slug: arcana

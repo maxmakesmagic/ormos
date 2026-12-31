@@ -2,7 +2,6 @@
 id: 5zycrgex
 kind: event
 lang: jav
-path: /jav/events/2006/gpbilb05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

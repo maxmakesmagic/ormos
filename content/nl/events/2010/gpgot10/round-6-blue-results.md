@@ -2,7 +2,6 @@
 id: 26qzr4fw
 kind: event
 lang: nl
-path: /nl/events/2010/gpgot10/round-6-blue-results
 title: Round 6 Blue Results
 published: '2010-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e11htpd0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-7-www-shop-fireball-com-vs-team-outland-2002
 title: 'ラウンド 7: www.shop-fireball.com vs. Team Outland 2002'
 published: '2002-09-28'
 column_slug: event-coverage

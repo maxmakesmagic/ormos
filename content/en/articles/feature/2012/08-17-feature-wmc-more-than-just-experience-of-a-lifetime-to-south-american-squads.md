@@ -2,7 +2,6 @@
 id: vd6x4734
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-17-feature-wmc-more-than-just-experience-of-a-lifetime-to-south-american-squads
 title: 'Feature: WMC More Than Just "Experience of a Lifetime" to South American Squads'
 published: '2012-08-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1r7exq12
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/video-feature-quarterfinal-recaps
 title: 'Video Feature: Quarterfinal Recaps'
 published: null
 column_slug: event-coverage

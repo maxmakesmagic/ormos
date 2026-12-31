@@ -2,7 +2,6 @@
 id: s26dcn4q
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/10-14-champing-at-the-bit
 title: Champing at the Bit
 published: '2005-10-14'
 column_slug: theweekthatwas

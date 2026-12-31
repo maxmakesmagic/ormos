@@ -2,7 +2,6 @@
 id: j0z6jmkr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/09-05-dead-can-revel-2
 title: Dead Can Revel
 published: '2012-09-05'
 column_slug: limitedinformation

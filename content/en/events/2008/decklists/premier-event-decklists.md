@@ -2,7 +2,6 @@
 id: y1f2fxd7
 kind: event
 lang: en
-path: /en/events/2008/decklists/premier-event-decklists
 title: Premier Event Decklists
 published: null
 column_slug: null

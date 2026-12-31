@@ -2,7 +2,6 @@
 id: 0r9sqf3z
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-01-29'
 column_slug: null

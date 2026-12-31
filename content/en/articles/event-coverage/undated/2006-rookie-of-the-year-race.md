@@ -2,7 +2,6 @@
 id: n2jhj3at
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-rookie-of-the-year-race
 title: 2006 Rookie of the Year Race
 published: null
 column_slug: event-coverage

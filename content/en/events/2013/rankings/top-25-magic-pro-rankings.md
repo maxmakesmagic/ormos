@@ -2,7 +2,6 @@
 id: dqd4zrx5
 kind: event
 lang: en
-path: /en/events/2013/rankings/top-25-magic-pro-rankings
 title: Top 25 Magic Pro Rankings
 published: null
 column_slug: null

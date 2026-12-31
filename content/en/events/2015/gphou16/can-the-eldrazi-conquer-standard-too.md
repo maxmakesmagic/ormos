@@ -2,7 +2,6 @@
 id: kgpn3cah
 kind: event
 lang: en
-path: /en/events/2015/gphou16/can-the-eldrazi-conquer-standard-too
 title: Can the Eldrazi Conquer Standard Too?
 published: '2016-02-27'
 column_slug: null

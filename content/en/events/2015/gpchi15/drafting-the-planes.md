@@ -2,7 +2,6 @@
 id: 8kkc87xa
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/drafting-the-planes
 title: Drafting the Planes
 published: '2015-05-30'
 column_slug: null

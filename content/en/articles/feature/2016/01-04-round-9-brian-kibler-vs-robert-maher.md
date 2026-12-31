@@ -2,7 +2,6 @@
 id: 660jhzr3
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-9-brian-kibler-vs-robert-maher
 title: 'Round 9: Brian Kibler vs. Robert Maher'
 published: '2016-01-04'
 column_slug: feature

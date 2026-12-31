@@ -2,7 +2,6 @@
 id: 6tfmyjtx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-9-blue-pairings
 title: Round 9 Blue Pairings
 published: '2010-10-23'
 column_slug: event-coverage

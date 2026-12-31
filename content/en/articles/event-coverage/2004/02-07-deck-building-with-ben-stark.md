@@ -2,7 +2,6 @@
 id: dpyty3dp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-deck-building-with-ben-stark
 title: Deck Building With Ben Stark
 published: '2004-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s5dtwncp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/12-18-city-highlights-part-2
 title: City Highlights, Part 2
 published: '2023-12-18'
 column_slug: makingmagic

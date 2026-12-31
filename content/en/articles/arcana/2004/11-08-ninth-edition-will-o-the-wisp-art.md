@@ -2,7 +2,6 @@
 id: 1m7ez6de
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-08-ninth-edition-will-o-the-wisp-art
 title: Ninth Edition Will-o'-the-Wisp Art
 published: '2004-11-08'
 column_slug: arcana

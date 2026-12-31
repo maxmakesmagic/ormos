@@ -2,7 +2,6 @@
 id: 3w7ttyc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-2012-magic-online-championship-pairings-results-and-standings
 title: 2012 Magic Online Championship - Pairings, Results, and Standings
 published: '2013-02-23'
 column_slug: event-coverage

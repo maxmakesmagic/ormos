@@ -2,7 +2,6 @@
 id: cv0zpf9f
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-5-pairings
 title: Grand Prix Milan 2011 Blue Round 5 Pairings
 published: '2011-10-08'
 column_slug: null

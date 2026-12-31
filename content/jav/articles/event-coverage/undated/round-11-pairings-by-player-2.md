@@ -2,7 +2,6 @@
 id: 9362jb4q
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-11-pairings-by-player-2
 title: Round 11 Pairings (by Player)
 published: null
 column_slug: event-coverage

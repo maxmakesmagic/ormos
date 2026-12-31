@@ -2,7 +2,6 @@
 id: 5mge49mf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-12-standings
 title: Round 12 Standings
 published: '2003-03-30'
 column_slug: event-coverage

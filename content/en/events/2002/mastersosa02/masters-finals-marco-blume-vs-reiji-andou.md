@@ -2,7 +2,6 @@
 id: eb3atdyy
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/masters-finals-marco-blume-vs-reiji-andou
 title: 'Masters Finals: Marco Blume vs. Reiji Andou'
 published: null
 column_slug: null

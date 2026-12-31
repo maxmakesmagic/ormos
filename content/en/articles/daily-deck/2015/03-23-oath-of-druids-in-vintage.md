@@ -2,7 +2,6 @@
 id: 2a9hsec1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-23-oath-of-druids-in-vintage
 title: Oath of Druids in Vintage
 published: '2015-03-23'
 column_slug: daily-deck

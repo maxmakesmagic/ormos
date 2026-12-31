@@ -2,7 +2,6 @@
 id: vz2e2c9t
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-5-results
 title: Round 5 Results
 published: '2004-02-21'
 column_slug: event-coverage

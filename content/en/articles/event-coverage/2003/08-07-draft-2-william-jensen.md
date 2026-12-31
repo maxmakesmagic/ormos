@@ -2,7 +2,6 @@
 id: 96t6n6m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-draft-2-william-jensen
 title: 'Draft 2: William Jensen'
 published: '2003-08-07'
 column_slug: event-coverage

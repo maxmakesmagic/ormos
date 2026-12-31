@@ -2,7 +2,6 @@
 id: 7mrck66p
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/team-draft-chart-semifinals-between-gardner-orsini-jones-orsini-jones-and-cohen
 title: 'Team Draft Chart: Semifinals between Gardner/Orsini Jones/Orsini Jones and
   Cohen/Steinborn/Grimmer'
 published: '2015-05-17'

@@ -2,7 +2,6 @@
 id: tm3ky28h
 kind: event
 lang: en
-path: /en/events/2016/sealed-kld-block-ptq-2016-10-17/sealed-kld-block-ptq
 title: Sealed KLD Block PTQ
 published: '2016-10-17'
 column_slug: null

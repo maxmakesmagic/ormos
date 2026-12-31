@@ -2,7 +2,6 @@
 id: sedg37pb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-finals-draft-original-slackers-vs-the-brockafellars
 title: 'Finals Draft: Original Slackers vs. The Brockafellars'
 published: '2003-09-14'
 column_slug: event-coverage

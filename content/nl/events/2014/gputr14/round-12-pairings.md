@@ -2,7 +2,6 @@
 id: vfrvw5s2
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-08-10'
 column_slug: null

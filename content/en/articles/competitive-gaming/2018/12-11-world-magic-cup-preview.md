@@ -2,7 +2,6 @@
 id: 923hmpy7
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/12-11-world-magic-cup-preview
 title: World Magic Cup Preview
 published: '2018-12-11'
 column_slug: competitive-gaming

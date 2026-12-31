@@ -2,7 +2,6 @@
 id: at34jhep
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-03-2008-national-qualifier-locations
 title: 2008 National Qualifier Locations
 published: '2008-06-03'
 column_slug: feature

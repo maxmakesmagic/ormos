@@ -2,7 +2,6 @@
 id: 6n3jhsdz
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-08-20'
 column_slug: null

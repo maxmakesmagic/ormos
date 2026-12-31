@@ -2,7 +2,6 @@
 id: 0229tj8h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists
 title: 'Pro Tour–Hollywood Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f67jr5qk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-3-feature-match-kenichi-fujita-v-isamu-fujieda
 title: 'Round 3 Feature Match: Ken''ichi Fujita v. Isamu Fujieda'
 published: '2002-10-12'
 column_slug: event-coverage

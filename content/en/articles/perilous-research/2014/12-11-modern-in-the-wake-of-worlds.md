@@ -2,7 +2,6 @@
 id: k65wpw1t
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/12-11-modern-in-the-wake-of-worlds
 title: Modern in the Wake of Worlds
 published: '2014-12-11'
 column_slug: perilous-research

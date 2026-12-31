@@ -2,7 +2,6 @@
 id: 2bwdwjh6
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-4-pairings
 title: Round 4 Pairings
 published: '2018-02-02'
 column_slug: null

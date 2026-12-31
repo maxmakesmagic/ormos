@@ -2,7 +2,6 @@
 id: 4b133y38
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/local-hero-triumphant
 title: Local Hero Triumphant!
 published: null
 column_slug: null

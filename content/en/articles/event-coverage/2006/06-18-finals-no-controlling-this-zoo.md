@@ -2,7 +2,6 @@
 id: 3ksbhrtc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-18-finals-no-controlling-this-zoo
 title: 'Finals: No Controlling this Zoo'
 published: '2006-06-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jh6gf3by
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-02-03'
 column_slug: null

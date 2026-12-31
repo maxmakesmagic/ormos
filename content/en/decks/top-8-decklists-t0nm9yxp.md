@@ -2,7 +2,6 @@
 id: t0nm9yxp
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-t0nm9yxp
 title: TOP 8 DECKLISTS
 published: 2015-12-12
 event_code: null

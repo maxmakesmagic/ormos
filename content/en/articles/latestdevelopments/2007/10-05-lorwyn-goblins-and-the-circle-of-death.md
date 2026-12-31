@@ -2,7 +2,6 @@
 id: hej27rf8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/10-05-lorwyn-goblins-and-the-circle-of-death
 title: Lorwyn Goblins and the Circle of Death
 published: '2007-10-05'
 column_slug: latestdevelopments

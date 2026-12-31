@@ -2,7 +2,6 @@
 id: 6v25ph0g
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-20-azorius-senate
 title: Azorius Senate
 published: '2012-08-20'
 column_slug: feature

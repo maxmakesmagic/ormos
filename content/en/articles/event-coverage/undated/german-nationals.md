@@ -2,7 +2,6 @@
 id: e49zahbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/german-nationals
 title: German Nationals
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d9c3k0p4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-28-obliterator-zombies
 title: Obliterator Zombies
 published: '2012-02-28'
 column_slug: daily-deck

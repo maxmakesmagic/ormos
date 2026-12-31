@@ -2,7 +2,6 @@
 id: y4w2hknv
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-5-pairings
 title: Grand Prix Moscow Round 5 Pairings
 published: '2012-09-15'
 column_slug: null

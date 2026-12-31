@@ -2,7 +2,6 @@
 id: 37zkv7wq
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e2hpyget
 kind: deck
 lang: en
-path: /en/decks/mol375604-e2hpyget
 title: Magic Online Premier Event Top 8 Decklists (mol375604)
 published: null
 event_code: null

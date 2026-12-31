@@ -2,7 +2,6 @@
 id: 799qewxr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/10-28-round-4-pairings
 title: Round 4 Pairings
 published: '2005-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8wv0kr9d
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-grand-prix-montreal-2014-round-12-standings
 title: GRAND PRIX MONTREAL 2014 ROUND 12 STANDINGS
 published: '2014-03-16'
 column_slug: feature

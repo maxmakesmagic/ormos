@@ -2,7 +2,6 @@
 id: 5qmnvf41
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-cascade-swans
 title: Cascade Swans
 published: '2009-06-01'
 column_slug: feature

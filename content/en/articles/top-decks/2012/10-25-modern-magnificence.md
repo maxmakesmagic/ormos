@@ -2,7 +2,6 @@
 id: heafj90b
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/10-25-modern-magnificence
 title: Modern Magnificence
 published: '2012-10-25'
 column_slug: top-decks

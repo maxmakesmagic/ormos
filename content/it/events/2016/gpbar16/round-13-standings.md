@@ -2,7 +2,6 @@
 id: n2cesvw5
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-04-18'
 column_slug: null

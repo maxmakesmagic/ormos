@@ -2,7 +2,6 @@
 id: 3vmgef0j
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-03-sketches-suntail-hawk
 title: 'Sketches: Suntail Hawk'
 published: '2002-09-03'
 column_slug: arcana

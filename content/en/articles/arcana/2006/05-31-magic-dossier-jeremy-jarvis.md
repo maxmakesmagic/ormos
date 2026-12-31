@@ -2,7 +2,6 @@
 id: hjzj567s
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-31-magic-dossier-jeremy-jarvis
 title: 'Magic Dossier: Jeremy Jarvis'
 published: '2006-05-31'
 column_slug: arcana

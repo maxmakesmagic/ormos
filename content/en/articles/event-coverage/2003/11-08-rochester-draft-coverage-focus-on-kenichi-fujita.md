@@ -2,7 +2,6 @@
 id: 3wdwtmdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-rochester-draft-coverage-focus-on-kenichi-fujita
 title: 'Rochester Draft Coverage: Focus on Ken''ichi Fujita'
 published: '2003-11-08'
 column_slug: event-coverage

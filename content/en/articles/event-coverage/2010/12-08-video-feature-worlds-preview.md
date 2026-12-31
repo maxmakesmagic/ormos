@@ -2,7 +2,6 @@
 id: a6yxe755
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-08-video-feature-worlds-preview
 title: 'Video Feature: Worlds Preview'
 published: '2010-12-08'
 column_slug: event-coverage

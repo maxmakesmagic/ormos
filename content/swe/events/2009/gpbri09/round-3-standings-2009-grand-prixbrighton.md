@@ -2,7 +2,6 @@
 id: x4jhgnsp
 kind: event
 lang: swe
-path: /swe/events/2009/gpbri09/round-3-standings-2009-grand-prixbrighton
 title: 'Round 3 Standings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

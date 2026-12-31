@@ -2,7 +2,6 @@
 id: 5zkvg284
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/news-players-q-a-with-wizards-policy-makers
 title: 'News: Players'' Q&A with Wizards Policy-Makers'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4kp12915
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-alex-borteh-vs-tom-van-de-logt
 title: 'Finals: Alex Borteh vs. Tom Van de Logt'
 published: '2000-01-01'
 column_slug: event-coverage

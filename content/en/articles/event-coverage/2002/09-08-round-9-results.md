@@ -2,7 +2,6 @@
 id: nnnt3m6n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-9-results
 title: Round 9 Results
 published: '2002-09-08'
 column_slug: event-coverage

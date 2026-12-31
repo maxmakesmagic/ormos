@@ -2,7 +2,6 @@
 id: mw8g8nz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-long-long-day-1
 title: The Long, Long Day 1
 published: '2000-01-01'
 column_slug: event-coverage

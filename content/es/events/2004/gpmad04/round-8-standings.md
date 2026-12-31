@@ -2,7 +2,6 @@
 id: w8nbm90f
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

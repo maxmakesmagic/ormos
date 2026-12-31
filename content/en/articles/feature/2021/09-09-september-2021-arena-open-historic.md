@@ -2,7 +2,6 @@
 id: zr5ez2w2
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-09-september-2021-arena-open-historic
 title: 'September 2021 Arena Open: Historic'
 published: '2021-09-09'
 column_slug: feature

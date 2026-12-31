@@ -2,7 +2,6 @@
 id: wq1k6djv
 kind: event
 lang: de
-path: /de/events/2015/gphou16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-02-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gsszs7rv
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-11-regular-rel-deviate-like-hell
 title: 'Regular REL: Deviate like Hell'
 published: '2010-11-11'
 column_slug: feature

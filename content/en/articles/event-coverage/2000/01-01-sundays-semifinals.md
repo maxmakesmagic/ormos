@@ -2,7 +2,6 @@
 id: x75h2t11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sundays-semifinals
 title: Sunday's Semifinals
 published: '2000-01-01'
 column_slug: event-coverage

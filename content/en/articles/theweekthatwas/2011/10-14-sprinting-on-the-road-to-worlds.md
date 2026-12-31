@@ -2,7 +2,6 @@
 id: afkkft8d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/10-14-sprinting-on-the-road-to-worlds
 title: Sprinting on the Road to Worlds
 published: '2011-10-14'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: mvevjars
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-round-5-a-decade-of-drawing-cards
 title: 'Round 5: A Decade of Drawing Cards'
 published: '2013-05-17'
 column_slug: feature

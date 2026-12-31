@@ -2,7 +2,6 @@
 id: yp0zyspn
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/top-8-players
 title: Top 8 Players
 published: '2019-04-27'
 column_slug: null

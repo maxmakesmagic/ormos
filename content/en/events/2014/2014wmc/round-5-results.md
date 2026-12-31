@@ -2,7 +2,6 @@
 id: 56wekt7r
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-12-05'
 column_slug: null

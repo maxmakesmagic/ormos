@@ -2,7 +2,6 @@
 id: ccsjnpr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-13-pairings
 title: Round 13 Pairings
 published: '2005-05-19'
 column_slug: event-coverage

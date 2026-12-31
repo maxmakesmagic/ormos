@@ -2,7 +2,6 @@
 id: npcmyedp
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/01-02-under-siege-2-the-siegening
 title: 'Under Siege 2: The Siegening'
 published: '2015-01-02'
 column_slug: top-decks

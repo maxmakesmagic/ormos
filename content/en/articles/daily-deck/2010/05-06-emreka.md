@@ -2,7 +2,6 @@
 id: bv0v48vq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-06-emreka
 title: Emreka
 published: '2010-05-06'
 column_slug: daily-deck

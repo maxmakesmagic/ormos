@@ -2,7 +2,6 @@
 id: 76vefbc3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-deck-analysis-kamiel-cornelissens-counter-rebel
 title: 'Deck Analysis: Kamiel Cornelissen''s Counter Rebel'
 published: '2000-01-01'
 column_slug: event-coverage

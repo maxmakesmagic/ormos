@@ -2,7 +2,6 @@
 id: d8p4qdra
 kind: event
 lang: en
-path: /en/events/2008/pthol08/finals-gindy-puts-name-in-lights
 title: 'Finals: Gindy Puts Name in Lights'
 published: null
 column_slug: null

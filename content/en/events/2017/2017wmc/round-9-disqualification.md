@@ -2,7 +2,6 @@
 id: dkb1hwd3
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/round-9-disqualification
 title: Round 9 Disqualification
 published: '2017-12-02'
 column_slug: null

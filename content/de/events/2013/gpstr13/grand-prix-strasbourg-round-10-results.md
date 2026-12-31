@@ -2,7 +2,6 @@
 id: 027x4t2t
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-10-results
 title: Grand Prix Strasbourg Round 10 Results
 published: '2013-04-14'
 column_slug: null

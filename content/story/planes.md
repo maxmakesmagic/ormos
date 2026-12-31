@@ -2,7 +2,6 @@
 id: e5hj2j0c
 kind: story
 lang: en
-path: /story/planes
 title: Planes
 published: null
 authors: []

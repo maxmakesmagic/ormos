@@ -2,7 +2,6 @@
 id: 40k6b1ws
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/07-13-icepick
 title: Icepick
 published: '2006-07-13'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 5a6961h4
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-19-saito-sadin-crowned-champions
 title: Saito, Sadin Crowned Champions
 published: '2007-05-19'
 column_slug: feature

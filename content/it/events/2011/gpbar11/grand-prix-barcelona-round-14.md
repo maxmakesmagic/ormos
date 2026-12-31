@@ -2,7 +2,6 @@
 id: y2tvx7r7
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-14
 title: Grand Prix Barcelona Round 14
 published: '2011-03-27'
 column_slug: null

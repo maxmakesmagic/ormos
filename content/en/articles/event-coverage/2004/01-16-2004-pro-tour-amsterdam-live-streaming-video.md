@@ -2,7 +2,6 @@
 id: aj56ebq5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-2004-pro-tour-amsterdam-live-streaming-video
 title: 2004 Pro Tour Amsterdam Live Streaming Video
 published: '2004-01-16'
 column_slug: event-coverage

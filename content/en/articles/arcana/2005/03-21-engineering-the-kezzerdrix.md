@@ -2,7 +2,6 @@
 id: 5esdn2k6
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-21-engineering-the-kezzerdrix
 title: Engineering the Kezzerdrix
 published: '2005-03-21'
 column_slug: arcana

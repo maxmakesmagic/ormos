@@ -2,7 +2,6 @@
 id: 26grcwf9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/01-25-attempting-the-absurd
 title: Attempting the Absurd
 published: '2006-01-25'
 column_slug: houseofcards

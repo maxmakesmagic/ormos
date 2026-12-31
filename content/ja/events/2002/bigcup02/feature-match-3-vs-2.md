@@ -2,7 +2,6 @@
 id: vtph0zw0
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-3-vs-2
 title: 'Feature Match ラウンド 3: 森勝洋 vs. 森田雅彦'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hwgymm0c
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/01-21-soilcraft
 title: Soilcraft
 published: '2005-01-21'
 column_slug: buildingonabudget

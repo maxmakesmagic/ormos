@@ -2,7 +2,6 @@
 id: r0h11phd
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-11-feature-match-christian-calcano-vs-makihito-mihara
 title: 'ROUND 11 FEATURE MATCH: CHRISTIAN CALCANO VS. MAKIHITO MIHARA'
 published: '2015-01-04'
 column_slug: null

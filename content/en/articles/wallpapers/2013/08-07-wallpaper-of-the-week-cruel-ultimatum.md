@@ -2,7 +2,6 @@
 id: 3h92gwbw
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/08-07-wallpaper-of-the-week-cruel-ultimatum
 title: 'Wallpaper of the Week: Cruel Ultimatum'
 published: '2013-08-07'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 1ra8wbpn
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: df75tw3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-7-standings
 title: Grand Prix Houston Round 7 Standings
 published: '2013-06-15'
 column_slug: event-coverage

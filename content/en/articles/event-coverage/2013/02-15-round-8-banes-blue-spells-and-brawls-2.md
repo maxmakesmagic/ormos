@@ -2,7 +2,6 @@
 id: y0r4mqtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-round-8-banes-blue-spells-and-brawls-2
 title: 'Round 8: Banes, Blue Spells, and Brawls'
 published: '2013-02-15'
 column_slug: event-coverage

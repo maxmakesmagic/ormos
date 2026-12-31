@@ -2,7 +2,6 @@
 id: 496y16rb
 kind: event
 lang: en
-path: /en/events/2014/ptm15/sam-stoddard
 title: SAM STODDARD
 published: '2014-08-01'
 column_slug: null

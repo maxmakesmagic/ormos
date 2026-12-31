@@ -2,7 +2,6 @@
 id: 4pz7asjq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-3-pairings-blue-bracket
 title: Round 3 Pairings (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

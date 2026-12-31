@@ -2,7 +2,6 @@
 id: gsk2s5bp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/10-03-were-the-wild-things-are
 title: Were the Wild Things Are
 published: '2011-10-03'
 column_slug: makingmagic

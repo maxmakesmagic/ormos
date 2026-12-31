@@ -2,7 +2,6 @@
 id: bmj4q63x
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-2-results-by-table
 title: Round 2 Results (by Table)
 published: null
 column_slug: event-coverage

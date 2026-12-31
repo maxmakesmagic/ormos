@@ -2,7 +2,6 @@
 id: n3m1fe9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-quarterfinals-steve-wolfman-vs-andre-mueller-2-500-the-land-of-legendary-fatties
 title: 'Quarterfinals: Steve Wolfman vs. Andre Mueller ($2,500): The Land of Legendary
   Fatties'
 published: '2005-05-08'

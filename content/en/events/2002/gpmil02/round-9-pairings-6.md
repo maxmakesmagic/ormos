@@ -2,7 +2,6 @@
 id: wgkrekb5
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-9-pairings-6
 title: Round 9 Pairings
 published: null
 column_slug: null

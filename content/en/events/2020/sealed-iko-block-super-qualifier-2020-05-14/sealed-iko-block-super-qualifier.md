@@ -2,7 +2,6 @@
 id: vegwwwbv
 kind: event
 lang: en
-path: /en/events/2020/sealed-iko-block-super-qualifier-2020-05-14/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-05-14'
 column_slug: null

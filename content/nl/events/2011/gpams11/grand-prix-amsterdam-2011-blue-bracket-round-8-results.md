@@ -2,7 +2,6 @@
 id: qjkt92z9
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-blue-bracket-round-8-results
 title: Grand Prix Amsterdam 2011 Blue Bracket Round 8 Results
 published: '2011-10-22'
 column_slug: null

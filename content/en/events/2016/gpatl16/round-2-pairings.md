@@ -2,7 +2,6 @@
 id: x3r6pfgn
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-10-08'
 column_slug: null

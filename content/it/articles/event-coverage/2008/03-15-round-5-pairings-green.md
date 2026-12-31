@@ -2,7 +2,6 @@
 id: vvnsbtmy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

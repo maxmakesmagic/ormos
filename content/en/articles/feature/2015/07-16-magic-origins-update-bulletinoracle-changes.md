@@ -2,7 +2,6 @@
 id: tr1nzna0
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-16-magic-origins-update-bulletinoracle-changes
 title: Magic Origins Update Bulletin—Oracle Changes
 published: '2015-07-16'
 column_slug: feature

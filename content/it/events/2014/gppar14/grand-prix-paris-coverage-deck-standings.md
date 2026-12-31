@@ -2,7 +2,6 @@
 id: qa0bcnvz
 kind: event
 lang: it
-path: /it/events/2014/gppar14/grand-prix-paris-coverage-deck-standings
 title: Grand Prix Paris Coverage Deck Standings
 published: '2014-02-16'
 column_slug: null

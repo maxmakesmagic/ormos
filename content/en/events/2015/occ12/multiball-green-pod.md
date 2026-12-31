@@ -2,7 +2,6 @@
 id: q47sf899
 kind: event
 lang: en
-path: /en/events/2015/occ12/multiball-green-pod
 title: Multiball Green Pod
 published: '2012-10-25'
 column_slug: null

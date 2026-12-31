@@ -2,7 +2,6 @@
 id: 26j50fms
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-23-standard-daily-78990109
 title: 'Standard Daily #78990109'
 published: '2009-12-23'
 column_slug: magic-online-results

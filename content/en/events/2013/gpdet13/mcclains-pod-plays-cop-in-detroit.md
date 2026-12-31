@@ -2,7 +2,6 @@
 id: 54qwknz9
 kind: event
 lang: en
-path: /en/events/2013/gpdet13/mcclains-pod-plays-cop-in-detroit
 title: McClain's Pod Plays Cop in Detroit
 published: '2013-09-15'
 column_slug: null

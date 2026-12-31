@@ -2,7 +2,6 @@
 id: ydcemrt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-11-pairings
 title: Pro Tour Philadelphia Round 11 Pairings
 published: '2011-09-03'
 column_slug: event-coverage

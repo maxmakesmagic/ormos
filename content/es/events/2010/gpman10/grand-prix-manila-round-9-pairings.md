@@ -2,7 +2,6 @@
 id: asqa2g5z
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-9-pairings
 title: Grand Prix-Manila Round 9 Pairings
 published: '2010-06-12'
 column_slug: null

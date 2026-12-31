@@ -2,7 +2,6 @@
 id: 2j70rpqs
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-saturday-3-15-p-m
 title: Saturday, 3:15 p.m.
 published: '2014-02-08'
 column_slug: feature

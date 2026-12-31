@@ -2,7 +2,6 @@
 id: xk93vrbw
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-4-results-green-bracket
 title: 'Grand-Prix Rotterdam: Round 4 Results (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

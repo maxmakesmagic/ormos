@@ -2,7 +2,6 @@
 id: k1e6qc4d
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-one-round-4-standings
 title: STAGE ONE ROUND 4 STANDINGS
 published: '2016-11-19'
 column_slug: null

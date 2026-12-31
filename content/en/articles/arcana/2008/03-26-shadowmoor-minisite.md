@@ -2,7 +2,6 @@
 id: jtny483r
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-26-shadowmoor-minisite
 title: Shadowmoor Minisite
 published: '2008-03-26'
 column_slug: arcana

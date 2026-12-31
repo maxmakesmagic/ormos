@@ -2,7 +2,6 @@
 id: qprtapr2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/01-13-cupid-gone-bad
 title: Cupid Gone Bad
 published: '2004-01-13'
 column_slug: seriousfun

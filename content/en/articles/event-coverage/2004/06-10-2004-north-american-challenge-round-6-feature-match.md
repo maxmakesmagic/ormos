@@ -2,7 +2,6 @@
 id: w8a7ne8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-2004-north-american-challenge-round-6-feature-match
 title: 2004 North American Challenge Round 6 Feature Match
 published: '2004-06-10'
 column_slug: event-coverage

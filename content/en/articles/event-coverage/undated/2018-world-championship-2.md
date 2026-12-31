@@ -2,7 +2,6 @@
 id: ytntny7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-world-championship-2
 title: 2018 World Championship
 published: null
 column_slug: event-coverage

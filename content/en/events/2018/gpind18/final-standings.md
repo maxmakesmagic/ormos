@@ -2,7 +2,6 @@
 id: q4knwg0z
 kind: event
 lang: en
-path: /en/events/2018/gpind18/final-standings
 title: Final Standings
 published: '2018-01-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a305yb0b
 kind: event
 lang: nob
-path: /nob/events/2008/gpvie08/round-8-pairings-blue
 title: Round 8 Pairings (Blue)
 published: null
 column_slug: null

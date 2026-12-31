@@ -2,7 +2,6 @@
 id: 4sj4b2vy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-roger-miller-vs-richard-johnston
 title: 'Finals: Roger Miller vs. Richard Johnston'
 published: '2000-01-01'
 column_slug: event-coverage

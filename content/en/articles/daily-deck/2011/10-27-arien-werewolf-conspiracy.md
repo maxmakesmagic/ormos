@@ -2,7 +2,6 @@
 id: e1gpddgp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-27-arien-werewolf-conspiracy
 title: Arien Werewolf Conspiracy
 published: '2011-10-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 9g3pnp9j
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

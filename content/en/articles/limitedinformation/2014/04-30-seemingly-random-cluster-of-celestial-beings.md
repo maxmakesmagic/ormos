@@ -2,7 +2,6 @@
 id: 26zx3jra
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/04-30-seemingly-random-cluster-of-celestial-beings
 title: Seemingly Random Cluster of Celestial Beings
 published: '2014-04-30'
 column_slug: limitedinformation

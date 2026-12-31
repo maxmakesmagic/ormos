@@ -2,7 +2,6 @@
 id: n0kfcwfr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2011-season-7
 title: Magic Online Championship Series - 2011 Season 7
 published: null
 column_slug: magic-online-results

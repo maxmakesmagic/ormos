@@ -2,7 +2,6 @@
 id: kq4nry9z
 kind: event
 lang: sna
-path: /sna/events/2006/gpbeij05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

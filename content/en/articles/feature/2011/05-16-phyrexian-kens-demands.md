@@ -2,7 +2,6 @@
 id: 841ajfbm
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-16-phyrexian-kens-demands
 title: Phyrexian Ken's Demands
 published: '2011-05-16'
 column_slug: feature

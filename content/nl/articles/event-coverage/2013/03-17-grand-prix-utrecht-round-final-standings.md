@@ -2,7 +2,6 @@
 id: kaehc3y2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-final-standings
 title: Grand Prix Utrecht Round Final Standings
 published: '2013-03-17'
 column_slug: event-coverage

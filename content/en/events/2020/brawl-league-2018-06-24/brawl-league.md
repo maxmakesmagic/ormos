@@ -2,7 +2,6 @@
 id: rft32eqa
 kind: event
 lang: en
-path: /en/events/2020/brawl-league-2018-06-24/brawl-league
 title: Brawl League
 published: '2018-06-24'
 column_slug: null

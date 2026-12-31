@@ -2,7 +2,6 @@
 id: jj5r3ycp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/03-18-tuning-in-to-the-right-frequency
 title: Tuning in to the Right Frequency
 published: '2003-03-18'
 column_slug: seriousfun

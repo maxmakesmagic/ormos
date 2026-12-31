@@ -2,7 +2,6 @@
 id: s75ez5gy
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/la-seconde-journee-a-commence
 title: La seconde journée a commencé !
 published: null
 column_slug: null

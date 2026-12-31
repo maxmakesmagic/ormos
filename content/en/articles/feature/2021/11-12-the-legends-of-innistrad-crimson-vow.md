@@ -2,7 +2,6 @@
 id: nwhe9rx0
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-12-the-legends-of-innistrad-crimson-vow
 title: 'The Legends of Innistrad: Crimson Vow'
 published: '2021-11-12'
 column_slug: feature

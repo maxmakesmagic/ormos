@@ -2,7 +2,6 @@
 id: 603gf7yt
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-8-feature-match-alphabetaunlimited-com-v-fire-beat
 title: 'Round 8 Feature Match: AlphaBetaUnlimited.com v. Fire Beat'
 published: '2015-12-30'
 column_slug: feature

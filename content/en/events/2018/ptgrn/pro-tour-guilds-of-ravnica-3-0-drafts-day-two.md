@@ -2,7 +2,6 @@
 id: 4hphzwxt
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-3-0-drafts-day-two
 title: Pro Tour Guilds of Ravnica 3-0 Drafts - Day Two
 published: '2018-11-10'
 column_slug: null

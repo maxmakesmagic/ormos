@@ -2,7 +2,6 @@
 id: artgfwxm
 kind: event
 lang: en
-path: /en/events/2006/usnat06/contest-winners-at-magic-weekend
 title: Contest Winners at Magic Weekend
 published: null
 column_slug: null

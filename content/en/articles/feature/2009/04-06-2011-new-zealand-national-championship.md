@@ -2,7 +2,6 @@
 id: smbb4834
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-06-2011-new-zealand-national-championship
 title: 2011 New Zealand National Championship
 published: '2009-04-06'
 column_slug: feature

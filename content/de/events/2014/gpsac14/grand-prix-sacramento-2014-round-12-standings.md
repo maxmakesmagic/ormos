@@ -2,7 +2,6 @@
 id: rvse1fg1
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-12-standings
 title: Grand Prix Sacramento 2014 Round 12 Standings
 published: '2014-01-18'
 column_slug: null

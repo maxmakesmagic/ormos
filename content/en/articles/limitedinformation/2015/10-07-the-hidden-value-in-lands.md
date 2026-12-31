@@ -2,7 +2,6 @@
 id: 46nvv6ah
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/10-07-the-hidden-value-in-lands
 title: The Hidden Value in Lands
 published: '2015-10-07'
 column_slug: limitedinformation

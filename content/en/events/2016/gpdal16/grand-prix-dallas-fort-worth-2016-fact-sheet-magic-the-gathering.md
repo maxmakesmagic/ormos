@@ -2,7 +2,6 @@
 id: pwv94pq2
 kind: event
 lang: en
-path: /en/events/2016/gpdal16/grand-prix-dallas-fort-worth-2016-fact-sheet-magic-the-gathering
 title: 'GRAND PRIX DALLAS FORT WORTH 2016 FACT SHEET MAGIC: THE GATHERING'
 published: null
 column_slug: null

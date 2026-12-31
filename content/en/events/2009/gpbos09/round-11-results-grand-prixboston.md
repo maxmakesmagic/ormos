@@ -2,7 +2,6 @@
 id: dvf0fp4x
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-11-results-grand-prixboston
 title: Round 11 Results - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nda1mngd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-grand-prix-trial-extended
 title: Grand Prix Trial - Extended
 published: '2008-11-12'
 column_slug: event-coverage

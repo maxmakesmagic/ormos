@@ -2,7 +2,6 @@
 id: e3mbpxze
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-10-14-5/legacy-daily
 title: Legacy Daily
 published: '2015-10-14'
 column_slug: null

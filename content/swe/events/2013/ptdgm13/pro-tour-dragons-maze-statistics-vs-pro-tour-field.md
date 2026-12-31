@@ -2,7 +2,6 @@
 id: q7399vnf
 kind: event
 lang: swe
-path: /swe/events/2013/ptdgm13/pro-tour-dragons-maze-statistics-vs-pro-tour-field
 title: 'Pro Tour Dragon''s Maze Statistics: Vs. Pro Tour Field'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 841pxhve
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-warsaw-2018-2
 title: Grand Prix Warsaw 2018
 published: null
 column_slug: event-coverage

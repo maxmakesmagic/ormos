@@ -2,7 +2,6 @@
 id: 0e0y0qdz
 kind: event
 lang: ja
-path: /ja/events/2004/nagoya05/pro-tournagoya-05-qualifiersoctober-november-2004
 title: プロツア・名古屋予選 2004 年 10 月〜11 月
 published: null
 column_slug: null

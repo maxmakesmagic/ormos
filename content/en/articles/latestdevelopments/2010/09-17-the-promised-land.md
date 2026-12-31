@@ -2,7 +2,6 @@
 id: 7cs1hcgj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/09-17-the-promised-land
 title: The Promised Land
 published: '2010-09-17'
 column_slug: latestdevelopments

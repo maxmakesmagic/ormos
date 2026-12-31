@@ -2,7 +2,6 @@
 id: ngbwpzpc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-07-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2008-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pgtr0bz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hour-of-devastation-event-information
 title: Pro Tour Hour of Devastation Event Information
 published: null
 column_slug: event-coverage

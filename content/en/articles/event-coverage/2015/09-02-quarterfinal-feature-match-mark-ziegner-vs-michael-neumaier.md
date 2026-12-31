@@ -2,7 +2,6 @@
 id: 45tn7arm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-mark-ziegner-vs-michael-neumaier
 title: 'Quarterfinal Feature Match: Mark Ziegner vs. Michael Neumaier'
 published: '2015-09-02'
 column_slug: event-coverage

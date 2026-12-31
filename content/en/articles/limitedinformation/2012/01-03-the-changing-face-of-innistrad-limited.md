@@ -2,7 +2,6 @@
 id: dtwm9agq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/01-03-the-changing-face-of-innistrad-limited
 title: The Changing Face of Innistrad Limited
 published: '2012-01-03'
 column_slug: limitedinformation

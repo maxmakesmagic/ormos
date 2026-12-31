@@ -2,7 +2,6 @@
 id: 3jwk2r2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-12-pairings
 title: Round 12 Pairings
 published: '2010-10-23'
 column_slug: event-coverage

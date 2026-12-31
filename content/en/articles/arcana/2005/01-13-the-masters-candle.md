@@ -2,7 +2,6 @@
 id: rwy36r1z
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-13-the-masters-candle
 title: The Master's Candle
 published: '2005-01-13'
 column_slug: arcana

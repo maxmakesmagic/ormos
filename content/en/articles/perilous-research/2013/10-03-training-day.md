@@ -2,7 +2,6 @@
 id: rs6pd7kc
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/10-03-training-day
 title: Training Day
 published: '2013-10-03'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: e4y1fx1h
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-5-results-by-player
 title: Round 5 Results by Player
 published: null
 column_slug: event-coverage

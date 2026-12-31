@@ -2,7 +2,6 @@
 id: v6erqy34
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/08-03-hyalopterously-yours
 title: Hyalopterously Yours
 published: '2004-08-03'
 column_slug: seriousfun

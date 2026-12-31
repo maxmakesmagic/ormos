@@ -2,7 +2,6 @@
 id: b503dzxp
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-2-standings
 title: IONA ROUND 2 STANDINGS
 published: '2015-05-30'
 column_slug: null

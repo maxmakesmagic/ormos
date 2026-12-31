@@ -2,7 +2,6 @@
 id: qyn64wmy
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-7-results
 title: Round 7 Results
 published: '2018-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8jsqw4ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-1-feature-match
 title: 'Round 1 Feature Match:'
 published: '2004-01-16'
 column_slug: event-coverage

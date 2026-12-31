@@ -2,7 +2,6 @@
 id: kzfft0h7
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-06-state-of-organized-playpt-kaladesh
 title: State of Organized Play—PT Kaladesh
 published: '2016-10-06'
 column_slug: organized-play

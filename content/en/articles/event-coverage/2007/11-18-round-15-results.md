@@ -2,7 +2,6 @@
 id: 47nm6ey2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-round-15-results
 title: Round 15 Results
 published: '2007-11-18'
 column_slug: event-coverage

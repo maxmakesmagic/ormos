@@ -2,7 +2,6 @@
 id: g9c9j12a
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-10-eugene-harvey-vs-john-pelcak
 title: 'Round 10: Eugene Harvey vs. John Pelcak'
 published: null
 column_slug: null

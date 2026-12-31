@@ -2,7 +2,6 @@
 id: bgg1027a
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6m9k4g8m
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/10-07-ravnica-roundtable
 title: Ravnica Roundtable
 published: '2005-10-07'
 column_slug: theweekthatwas

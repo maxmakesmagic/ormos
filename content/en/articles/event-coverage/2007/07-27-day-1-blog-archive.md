@@ -2,7 +2,6 @@
 id: bk5rk282
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2007-07-27'
 column_slug: event-coverage

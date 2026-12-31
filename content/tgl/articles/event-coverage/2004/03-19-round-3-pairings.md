@@ -2,7 +2,6 @@
 id: etzb5sdj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-3-pairings
 title: Round 3 Pairings
 published: '2004-03-19'
 column_slug: event-coverage

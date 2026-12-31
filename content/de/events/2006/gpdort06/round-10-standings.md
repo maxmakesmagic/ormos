@@ -2,7 +2,6 @@
 id: 5m2sm20y
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-10-standings
 title: 'Round 10: Standings'
 published: null
 column_slug: null

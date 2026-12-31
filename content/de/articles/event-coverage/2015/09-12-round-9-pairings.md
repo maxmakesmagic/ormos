@@ -2,7 +2,6 @@
 id: cr4jmfr7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-12-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

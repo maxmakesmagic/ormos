@@ -2,7 +2,6 @@
 id: d1n94dvp
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-6-snidd-fight-neil-reeves-vs-adam-chambers
 title: 'Round 6: Snidd Fight: Neil Reeves vs. Adam Chambers'
 published: null
 column_slug: null

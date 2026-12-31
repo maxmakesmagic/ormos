@@ -2,7 +2,6 @@
 id: afsh30ym
 kind: event
 lang: en
-path: /en/events/2019/vintage-challenge-2019-01-13/vintage-challenge
 title: Vintage Challenge
 published: '2019-01-13'
 column_slug: null

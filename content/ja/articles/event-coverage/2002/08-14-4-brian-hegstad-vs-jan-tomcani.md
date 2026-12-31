@@ -2,7 +2,6 @@
 id: 097y24sh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-14-4-brian-hegstad-vs-jan-tomcani
 title: 'ラウンド 4: Brian Hegstad vs Jan Tomcani'
 published: '2002-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6hm4tb4b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-13-sweepstakes
 title: Sweepstakes!
 published: '2011-07-13'
 column_slug: arcana

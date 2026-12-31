@@ -2,7 +2,6 @@
 id: f57pte7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-new-york-1999top-8-quarterfinals
 title: Pro Tour-New York 1999Top 8 - Quarterfinals
 published: null
 column_slug: event-coverage

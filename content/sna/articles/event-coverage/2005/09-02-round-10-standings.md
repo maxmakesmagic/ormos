@@ -2,7 +2,6 @@
 id: 02b68z0t
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-10-standings
 title: Round 10 Standings
 published: '2005-09-02'
 column_slug: event-coverage

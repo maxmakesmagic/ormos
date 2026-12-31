@@ -2,7 +2,6 @@
 id: 2gdt3416
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-3-pairings-by-table
 title: Round 3 Pairings by Table
 published: null
 column_slug: event-coverage

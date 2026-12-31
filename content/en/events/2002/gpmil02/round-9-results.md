@@ -2,7 +2,6 @@
 id: 1d0ewj87
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

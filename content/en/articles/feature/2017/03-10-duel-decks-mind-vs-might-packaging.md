@@ -2,7 +2,6 @@
 id: zbgd4nks
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-10-duel-decks-mind-vs-might-packaging
 title: 'Duel Decks: Mind vs. Might Packaging'
 published: '2017-03-10'
 column_slug: feature

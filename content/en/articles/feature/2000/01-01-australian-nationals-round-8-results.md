@@ -2,7 +2,6 @@
 id: z4233pat
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-8-results
 title: Australian Nationals Round 8 Results
 published: '2000-01-01'
 column_slug: feature

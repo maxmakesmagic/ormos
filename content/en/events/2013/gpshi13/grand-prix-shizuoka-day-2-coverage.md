@@ -2,7 +2,6 @@
 id: kyzc43pr
 kind: event
 lang: en
-path: /en/events/2013/gpshi13/grand-prix-shizuoka-day-2-coverage
 title: Grand Prix Shizuoka Day 2 Coverage
 published: '2013-12-22'
 column_slug: null

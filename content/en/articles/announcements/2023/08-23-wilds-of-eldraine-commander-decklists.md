@@ -2,7 +2,6 @@
 id: t3j0q0y0
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-23-wilds-of-eldraine-commander-decklists
 title: Wilds of Eldraine Commander Decklists
 published: '2023-08-23'
 column_slug: announcements

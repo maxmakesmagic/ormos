@@ -2,7 +2,6 @@
 id: grvvjyev
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/06-25-the-halftime-win-place-and-show
 title: The Halftime (Win, Place, and) Show
 published: '2010-06-25'
 column_slug: theweekthatwas

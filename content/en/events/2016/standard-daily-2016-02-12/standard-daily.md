@@ -2,7 +2,6 @@
 id: ga85ev3w
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-12/standard-daily
 title: Standard Daily
 published: '2016-02-12'
 column_slug: null

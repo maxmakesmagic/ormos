@@ -2,7 +2,6 @@
 id: 41fa0mwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-new-brunswick
 title: '2005 Champs Decklists: New Brunswick'
 published: '2005-11-05'
 column_slug: event-coverage

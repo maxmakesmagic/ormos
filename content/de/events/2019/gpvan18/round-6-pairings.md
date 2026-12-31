@@ -2,7 +2,6 @@
 id: qdkrj40h
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-12-28'
 column_slug: null

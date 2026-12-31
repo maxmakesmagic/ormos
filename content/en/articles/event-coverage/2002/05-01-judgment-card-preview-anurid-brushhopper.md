@@ -2,7 +2,6 @@
 id: x5v1d8ap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-01-judgment-card-preview-anurid-brushhopper
 title: 'Judgment Card Preview: Anurid Brushhopper'
 published: '2002-05-01'
 column_slug: event-coverage

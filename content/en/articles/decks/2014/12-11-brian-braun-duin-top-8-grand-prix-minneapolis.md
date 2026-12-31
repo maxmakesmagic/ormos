@@ -2,7 +2,6 @@
 id: d6y1cfjn
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-brian-braun-duin-top-8-grand-prix-minneapolis
 title: Brian Braun-Duin Top 8 Grand Prix Minneapolis
 published: '2014-12-11'
 column_slug: decks

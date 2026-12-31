@@ -2,7 +2,6 @@
 id: 9cpnr0gs
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/03-26-10-decks-in-10-weeks-grim-outlook
 title: '10 Decks in 10 Weeks: Grim Outlook'
 published: '2007-03-26'
 column_slug: buildingonabudget

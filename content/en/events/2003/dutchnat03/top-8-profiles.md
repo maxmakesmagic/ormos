@@ -2,7 +2,6 @@
 id: 8d2ncscy
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

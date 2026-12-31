@@ -2,7 +2,6 @@
 id: jytq9f2t
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/dragons-of-tarkir-card-set-archive-products-game-info
 title: DRAGONS OF TARKIR - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

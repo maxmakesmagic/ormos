@@ -2,7 +2,6 @@
 id: 96kd8tab
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/02-03-nagoya-nuggets
 title: Nagoya Nuggets
 published: '2005-02-03'
 column_slug: theweekthatwas

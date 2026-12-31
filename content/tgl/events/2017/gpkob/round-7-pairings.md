@@ -2,7 +2,6 @@
 id: sf76xcqy
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-05-27'
 column_slug: null

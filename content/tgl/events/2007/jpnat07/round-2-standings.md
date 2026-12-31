@@ -2,7 +2,6 @@
 id: 47vzmrdx
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

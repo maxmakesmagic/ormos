@@ -2,7 +2,6 @@
 id: tve6z02e
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-13-standings
 title: 'Grand-Prix Sydney: Round 13 Standings'
 published: '2010-10-10'
 column_slug: null

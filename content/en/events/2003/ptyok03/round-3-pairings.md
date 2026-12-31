@@ -2,7 +2,6 @@
 id: 0z1a1vpe
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

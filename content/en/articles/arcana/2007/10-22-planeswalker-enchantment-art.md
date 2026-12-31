@@ -2,7 +2,6 @@
 id: 8gevn4d7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-22-planeswalker-enchantment-art
 title: Planeswalker Enchantment Art
 published: '2007-10-22'
 column_slug: arcana

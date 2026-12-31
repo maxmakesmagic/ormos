@@ -2,7 +2,6 @@
 id: zqxw769n
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/decklists-top-25-teams
 title: 'Decklists: Top 25 Teams'
 published: null
 column_slug: null

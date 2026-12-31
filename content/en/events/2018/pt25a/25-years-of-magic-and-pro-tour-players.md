@@ -2,7 +2,6 @@
 id: v427cjdj
 kind: event
 lang: en
-path: /en/events/2018/pt25a/25-years-of-magic-and-pro-tour-players
 title: 25 Years of Magic and Pro Tour Players
 published: '2018-08-04'
 column_slug: null

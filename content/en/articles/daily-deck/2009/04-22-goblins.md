@@ -2,7 +2,6 @@
 id: z3t57seq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-22-goblins
 title: Goblins!
 published: '2009-04-22'
 column_slug: daily-deck

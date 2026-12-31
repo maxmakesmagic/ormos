@@ -2,7 +2,6 @@
 id: yvbv1c7e
 kind: event
 lang: es
-path: /es/events/2010/spnat10/final-standings
 title: Final Standings
 published: '2010-08-08'
 column_slug: null

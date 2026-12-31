@@ -2,7 +2,6 @@
 id: srt9y4f5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-round-3-cyanide-a-loving-tribute-to-poison-2
 title: 'Round 3: Cyanide (A Loving Tribute to Poison)'
 published: '2011-06-10'
 column_slug: event-coverage

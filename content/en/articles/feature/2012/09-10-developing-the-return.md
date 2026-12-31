@@ -2,7 +2,6 @@
 id: npf7bqr2
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-10-developing-the-return
 title: Developing the Return
 published: '2012-09-10'
 column_slug: feature

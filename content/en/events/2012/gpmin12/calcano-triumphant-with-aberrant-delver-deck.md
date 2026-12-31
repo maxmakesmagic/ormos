@@ -2,7 +2,6 @@
 id: 89z6531q
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/calcano-triumphant-with-aberrant-delver-deck
 title: Calcano Triumphant with Aberrant Delver Deck!
 published: '2012-05-20'
 column_slug: null

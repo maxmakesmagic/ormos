@@ -2,7 +2,6 @@
 id: 874n9dmt
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

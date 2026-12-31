@@ -2,7 +2,6 @@
 id: rscpsant
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/09-24-stories-from-the-city
 title: Stories from the City
 published: '2018-09-24'
 column_slug: makingmagic

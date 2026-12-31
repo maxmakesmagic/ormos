@@ -2,7 +2,6 @@
 id: r8bz2d41
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-27-from-the-vault-realms-info
 title: 'From the Vault: Realms Info'
 published: '2012-07-27'
 column_slug: feature

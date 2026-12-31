@@ -2,7 +2,6 @@
 id: 7vb5dgf7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-rookie-of-the-year-race-2002-2003
 title: Rookie of the Year Race 2002-2003
 published: '2003-01-17'
 column_slug: event-coverage

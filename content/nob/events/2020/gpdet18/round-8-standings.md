@@ -2,7 +2,6 @@
 id: nwky3208
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-8-standings
 title: Round 8 Standings
 published: '2018-09-07'
 column_slug: null

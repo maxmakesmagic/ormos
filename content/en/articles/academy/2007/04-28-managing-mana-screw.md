@@ -2,7 +2,6 @@
 id: ptmnpyje
 kind: article
 lang: en
-path: /en/articles/academy/2007/04-28-managing-mana-screw
 title: Managing Mana Screw
 published: '2007-04-28'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: m7103x9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-03-china-national-championship-final-standings
 title: China National Championship Final Standings
 published: '2011-07-03'
 column_slug: event-coverage

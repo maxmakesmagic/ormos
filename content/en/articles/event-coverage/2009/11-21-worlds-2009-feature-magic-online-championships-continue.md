@@ -2,7 +2,6 @@
 id: 1khfcxdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-worlds-2009-feature-magic-online-championships-continue
 title: 'Worlds 2009 Feature: Magic Online Championships Continue'
 published: '2009-11-21'
 column_slug: event-coverage

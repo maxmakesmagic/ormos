@@ -2,7 +2,6 @@
 id: 7s24jp0m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-04-green-white-aggro
 title: Green-White Aggro
 published: '2010-03-04'
 column_slug: daily-deck

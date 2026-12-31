@@ -2,7 +2,6 @@
 id: qf23aqws
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-10-19'
 column_slug: null

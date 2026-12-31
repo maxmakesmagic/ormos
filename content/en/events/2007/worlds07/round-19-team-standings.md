@@ -2,7 +2,6 @@
 id: q3prm760
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-19-team-standings
 title: Round 19 Team Standings
 published: null
 column_slug: null

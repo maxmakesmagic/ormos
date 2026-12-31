@@ -2,7 +2,6 @@
 id: rn72sh9f
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-14-results
 title: Round 14 Results
 published: '2018-12-06'
 column_slug: null

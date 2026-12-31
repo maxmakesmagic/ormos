@@ -2,7 +2,6 @@
 id: dk3z9355
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/07-12-selecting-tenth-edition-week-5
 title: Selecting Tenth Edition Week 5
 published: '2006-07-12'
 column_slug: selecting10e

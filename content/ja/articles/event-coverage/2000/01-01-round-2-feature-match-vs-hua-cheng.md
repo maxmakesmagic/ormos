@@ -2,7 +2,6 @@
 id: q80gcymj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-2-feature-match-vs-hua-cheng
 title: 'Round 2 Feature Match: 安藤玲二 vs. Hua,Cheng'
 published: '2000-01-01'
 column_slug: event-coverage

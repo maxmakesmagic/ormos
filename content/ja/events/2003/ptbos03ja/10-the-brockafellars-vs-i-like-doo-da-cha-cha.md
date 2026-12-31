@@ -2,7 +2,6 @@
 id: 92hkrzh4
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/10-the-brockafellars-vs-i-like-doo-da-cha-cha
 title: 'ラウンド 10: The Brockafellars vs. I Like Doo Da Cha Cha'
 published: null
 column_slug: null

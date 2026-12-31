@@ -2,7 +2,6 @@
 id: 3z6cebkg
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-3-playerlist
 title: Round 3 Playerlist
 published: null
 column_slug: null

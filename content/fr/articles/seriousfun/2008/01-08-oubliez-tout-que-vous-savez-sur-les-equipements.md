@@ -2,7 +2,6 @@
 id: a8yvrvjg
 kind: article
 lang: fr
-path: /fr/articles/seriousfun/2008/01-08-oubliez-tout-que-vous-savez-sur-les-equipements
 title: Oubliez tout que vous savez sur les équipements
 published: '2008-01-08'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: v10xnxjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-participants
 title: Gateway Participants
 published: null
 column_slug: event-coverage

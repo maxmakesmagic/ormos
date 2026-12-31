@@ -2,7 +2,6 @@
 id: yt93ah5z
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/05-28-pro-tour-dominaria-preview
 title: Pro Tour Dominaria Preview
 published: '2018-05-28'
 column_slug: organized-play

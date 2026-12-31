@@ -2,7 +2,6 @@
 id: mvj7tmbt
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/finals-the-best-match-ive-ever-seen
 title: 'Finals: "The Best Match I''ve Ever Seen"'
 published: null
 column_slug: null

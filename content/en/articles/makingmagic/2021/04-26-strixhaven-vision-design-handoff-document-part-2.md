@@ -2,7 +2,6 @@
 id: va6zy1qp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/04-26-strixhaven-vision-design-handoff-document-part-2
 title: Strixhaven Vision Design Handoff Document, Part 2
 published: '2021-04-26'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: bn059m4m
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/semifinals-gadiel-szleifer-vs-steve-wolfman-5-000-looking-for-the-lockdown
 title: 'Semifinals: Gadiel Szleifer vs. Steve Wolfman ($5,000): Looking for the Lockdown'
 published: null
 column_slug: null

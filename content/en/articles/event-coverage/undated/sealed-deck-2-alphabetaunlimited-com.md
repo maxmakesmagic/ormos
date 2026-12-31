@@ -2,7 +2,6 @@
 id: tpxazjym
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sealed-deck-2-alphabetaunlimited-com
 title: 'Sealed Deck #2: AlphaBetaUnlimited.com'
 published: null
 column_slug: event-coverage

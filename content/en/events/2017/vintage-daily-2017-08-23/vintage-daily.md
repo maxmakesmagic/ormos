@@ -2,7 +2,6 @@
 id: f9x32jka
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-08-23/vintage-daily
 title: Vintage Daily
 published: '2017-08-23'
 column_slug: null

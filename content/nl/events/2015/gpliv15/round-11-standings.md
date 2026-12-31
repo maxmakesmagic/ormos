@@ -2,7 +2,6 @@
 id: vthtem76
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-03-08'
 column_slug: null

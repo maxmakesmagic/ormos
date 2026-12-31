@@ -2,7 +2,6 @@
 id: 5xtgztmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australian-national-championships-trial-winners
 title: Australian National Championships Trial Winners
 published: '2011-07-22'
 column_slug: event-coverage

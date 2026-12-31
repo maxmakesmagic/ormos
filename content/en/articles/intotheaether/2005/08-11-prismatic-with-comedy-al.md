@@ -2,7 +2,6 @@
 id: cwmg774a
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/08-11-prismatic-with-comedy-al
 title: Prismatic with Comedy Al
 published: '2005-08-11'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: ddxm9q1v
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-07-january-7-11-2002-nightmare-week
 title: 'January 7-11, 2002: Nightmare Week'
 published: '2002-01-07'
 column_slug: feature

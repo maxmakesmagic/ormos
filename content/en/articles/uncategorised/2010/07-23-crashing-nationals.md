@@ -2,7 +2,6 @@
 id: jq9k50p2
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/07-23-crashing-nationals
 title: Crashing Nationals
 published: '2010-07-23'
 column_slug: uncategorised

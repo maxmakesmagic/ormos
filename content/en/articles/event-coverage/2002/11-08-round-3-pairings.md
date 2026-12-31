@@ -2,7 +2,6 @@
 id: ffh80cy4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-3-pairings
 title: Round 3 Pairings
 published: '2002-11-08'
 column_slug: event-coverage

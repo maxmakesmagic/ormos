@@ -2,7 +2,6 @@
 id: v9bx7rxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-team-results-round-2
 title: Team Results Round 2
 published: '2011-11-17'
 column_slug: event-coverage

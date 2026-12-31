@@ -2,7 +2,6 @@
 id: haz6j923
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-10-26'
 column_slug: null

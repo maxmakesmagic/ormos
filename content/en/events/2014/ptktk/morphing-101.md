@@ -2,7 +2,6 @@
 id: fxhb8v2k
 kind: event
 lang: en
-path: /en/events/2014/ptktk/morphing-101
 title: MORPHING 101
 published: '2014-10-10'
 column_slug: null

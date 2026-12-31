@@ -2,7 +2,6 @@
 id: n4kewkze
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-player-list
 title: Player List
 published: '2003-06-20'
 column_slug: event-coverage

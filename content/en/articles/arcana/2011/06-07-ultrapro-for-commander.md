@@ -2,7 +2,6 @@
 id: 0yrkek1q
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-07-ultrapro-for-commander
 title: UltraPro for Commander
 published: '2011-06-07'
 column_slug: arcana

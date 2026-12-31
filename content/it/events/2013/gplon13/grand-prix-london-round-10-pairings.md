@@ -2,7 +2,6 @@
 id: b781h6p2
 kind: event
 lang: it
-path: /it/events/2013/gplon13/grand-prix-london-round-10-pairings
 title: Grand Prix London Round 10 Pairings
 published: '2013-02-09'
 column_slug: null

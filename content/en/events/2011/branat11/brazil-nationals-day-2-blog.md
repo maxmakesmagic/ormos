@@ -2,7 +2,6 @@
 id: dasv556s
 kind: event
 lang: en
-path: /en/events/2011/branat11/brazil-nationals-day-2-blog
 title: Brazil Nationals Day 2 Blog
 published: '2011-09-18'
 column_slug: null

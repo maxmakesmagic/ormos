@@ -2,7 +2,6 @@
 id: nkh9abfk
 kind: event
 lang: de
-path: /de/events/2015/ptori/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2015-08-01'
 column_slug: null

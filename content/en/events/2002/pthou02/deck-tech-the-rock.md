@@ -2,7 +2,6 @@
 id: tqws2n01
 kind: event
 lang: en
-path: /en/events/2002/pthou02/deck-tech-the-rock
 title: 'Deck Tech: The Rock'
 published: null
 column_slug: null

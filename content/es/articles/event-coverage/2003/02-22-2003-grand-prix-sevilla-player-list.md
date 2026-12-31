@@ -2,7 +2,6 @@
 id: thh9nfe3
 kind: event
 lang: es
-path: /es/articles/event-coverage/2003/02-22-2003-grand-prix-sevilla-player-list
 title: 2003 Grand Prix Sevilla Player List
 published: '2003-02-22'
 column_slug: event-coverage

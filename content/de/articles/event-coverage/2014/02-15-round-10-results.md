@@ -2,7 +2,6 @@
 id: 29rfkzmw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-10-results
 title: Round 10 Results
 published: '2014-02-15'
 column_slug: event-coverage

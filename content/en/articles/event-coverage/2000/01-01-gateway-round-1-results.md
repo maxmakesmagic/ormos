@@ -2,7 +2,6 @@
 id: rya4hv3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-1-results
 title: Gateway Round 1 Results
 published: '2000-01-01'
 column_slug: event-coverage

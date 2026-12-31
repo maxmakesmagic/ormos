@@ -2,7 +2,6 @@
 id: 70785gcr
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-29-ask-wizards
 title: Ask Wizards
 published: '2013-10-29'
 column_slug: feature

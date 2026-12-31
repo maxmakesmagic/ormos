@@ -2,7 +2,6 @@
 id: x506btza
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/drafting-blue-red-and-silver-with-eliott-boussaud
 title: Drafting Blue-Red (and Silver) with Eliott Boussaud
 published: '2016-07-31'
 column_slug: null

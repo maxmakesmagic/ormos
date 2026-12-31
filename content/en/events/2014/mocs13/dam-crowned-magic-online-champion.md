@@ -2,7 +2,6 @@
 id: z95dpdnr
 kind: event
 lang: en
-path: /en/events/2014/mocs13/dam-crowned-magic-online-champion
 title: Dam Crowned Magic Online Champion
 published: '2014-03-30'
 column_slug: null

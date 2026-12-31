@@ -2,7 +2,6 @@
 id: 050es5g1
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

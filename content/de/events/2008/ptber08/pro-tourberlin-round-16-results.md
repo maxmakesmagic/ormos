@@ -2,7 +2,6 @@
 id: f225ctcw
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-16-results
 title: Pro Tour–Berlin Round 16 Results
 published: null
 column_slug: null

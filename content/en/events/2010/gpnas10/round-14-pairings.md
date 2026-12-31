@@ -2,7 +2,6 @@
 id: tzz7wa3d
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-11-22'
 column_slug: null

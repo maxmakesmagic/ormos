@@ -2,7 +2,6 @@
 id: 7ke58aav
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-1-standings-green-bracket
 title: Round 1 Standings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

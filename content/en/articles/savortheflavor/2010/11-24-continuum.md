@@ -2,7 +2,6 @@
 id: bwwf4qx7
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/11-24-continuum
 title: Continuum
 published: '2010-11-24'
 column_slug: savortheflavor

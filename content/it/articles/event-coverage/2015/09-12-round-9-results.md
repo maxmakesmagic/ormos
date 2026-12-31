@@ -2,7 +2,6 @@
 id: t0pxxh0e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-9-results
 title: ROUND 9 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

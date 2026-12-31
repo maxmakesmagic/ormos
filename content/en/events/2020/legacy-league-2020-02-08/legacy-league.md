@@ -2,7 +2,6 @@
 id: jsmsb7e6
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-02-08/legacy-league
 title: Legacy League
 published: '2020-02-08'
 column_slug: null

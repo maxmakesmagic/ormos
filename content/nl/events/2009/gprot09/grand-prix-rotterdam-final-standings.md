@@ -2,7 +2,6 @@
 id: pk1nkxm8
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-final-standings
 title: 'Grand-Prix Rotterdam: Final Standings'
 published: '2009-02-21'
 column_slug: null

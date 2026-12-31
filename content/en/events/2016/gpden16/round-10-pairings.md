@@ -2,7 +2,6 @@
 id: qxrvn4ge
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ja070pnf
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/quarterfinals-dirk-baberowski-vs-fredrik-boberg
 title: 'Quarterfinals: Dirk Baberowski vs. Fredrik Boberg'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xctqz5bv
 kind: article
 lang: en
-path: /en/articles/level-one/2014/12-22-tempo
 title: Tempo
 published: '2014-12-22'
 column_slug: level-one

@@ -2,7 +2,6 @@
 id: zmra1q2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/undefeated-legacy-decks
 title: Undefeated Legacy Decks
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fex3gsyq
 kind: article
 lang: en
-path: /en/articles/arcana/undated/the-children-are-our-future
 title: The Children Are Our Future
 published: null
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cpdc7fys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-video-deck-tech-mono-white-quest-with-frank-karsten
 title: 'Video Deck Tech: Mono-white Quest with Frank Karsten'
 published: '2011-02-11'
 column_slug: event-coverage

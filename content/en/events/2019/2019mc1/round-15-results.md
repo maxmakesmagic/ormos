@@ -2,7 +2,6 @@
 id: 1wqpbf7j
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-15-results
 title: Round 15 Results
 published: '2019-02-19'
 column_slug: null

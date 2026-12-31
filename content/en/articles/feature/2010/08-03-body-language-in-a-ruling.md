@@ -2,7 +2,6 @@
 id: j5eahqwe
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-03-body-language-in-a-ruling
 title: Body Language in a Ruling
 published: '2010-08-03'
 column_slug: feature

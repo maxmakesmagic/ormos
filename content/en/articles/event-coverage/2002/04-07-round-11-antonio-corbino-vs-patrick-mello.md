@@ -2,7 +2,6 @@
 id: f09gx3xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-11-antonio-corbino-vs-patrick-mello
 title: 'Round 11: Antonio Corbino vs. Patrick Mello'
 published: '2002-04-07'
 column_slug: event-coverage

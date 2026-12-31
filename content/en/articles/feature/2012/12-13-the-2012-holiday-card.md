@@ -2,7 +2,6 @@
 id: 6r921zr1
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-13-the-2012-holiday-card
 title: The 2012 Holiday Card
 published: '2012-12-13'
 column_slug: feature

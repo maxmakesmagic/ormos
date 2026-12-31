@@ -2,7 +2,6 @@
 id: 92psps6w
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-28-the-name-of-the-beast
 title: The Name of the Beast
 published: '2003-01-28'
 column_slug: feature

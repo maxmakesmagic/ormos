@@ -2,7 +2,6 @@
 id: 38wc5wyn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-22-white-blue-urzatron
 title: White-Blue Urzatron
 published: '2012-02-22'
 column_slug: daily-deck

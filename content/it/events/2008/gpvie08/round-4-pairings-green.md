@@ -2,7 +2,6 @@
 id: q14yfdem
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-4-pairings-green
 title: Round 4 Pairings (Green)
 published: null
 column_slug: null

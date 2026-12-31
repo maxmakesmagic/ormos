@@ -2,7 +2,6 @@
 id: ey11rybv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-1-standings
 title: Grand Prix Shanghai 2011 - Round 1 Standings
 published: '2011-08-20'
 column_slug: event-coverage

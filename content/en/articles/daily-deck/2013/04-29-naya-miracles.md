@@ -2,7 +2,6 @@
 id: ahwrqz95
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-29-naya-miracles
 title: Naya Miracles
 published: '2013-04-29'
 column_slug: daily-deck

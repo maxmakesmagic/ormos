@@ -2,7 +2,6 @@
 id: r83f15g4
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

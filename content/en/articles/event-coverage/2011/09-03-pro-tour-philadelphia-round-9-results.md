@@ -2,7 +2,6 @@
 id: sjf25re8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-9-results
 title: Pro Tour Philadelphia Round 9 Results
 published: '2011-09-03'
 column_slug: event-coverage

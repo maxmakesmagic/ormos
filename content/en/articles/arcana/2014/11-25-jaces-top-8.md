@@ -2,7 +2,6 @@
 id: csyc63j3
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-25-jaces-top-8
 title: Jace's Top 8
 published: '2014-11-25'
 column_slug: arcana

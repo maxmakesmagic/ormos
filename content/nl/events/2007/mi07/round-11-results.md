@@ -2,7 +2,6 @@
 id: 89fk036f
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

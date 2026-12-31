@@ -2,7 +2,6 @@
 id: a7jg6rsx
 kind: event
 lang: en
-path: /en/events/2005/london05/pro-tour-london-artist-chippy
 title: Pro Tour London Artist - Chippy
 published: null
 column_slug: null

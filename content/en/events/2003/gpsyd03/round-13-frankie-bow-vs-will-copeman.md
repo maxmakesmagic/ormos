@@ -2,7 +2,6 @@
 id: h3v8n9xt
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-13-frankie-bow-vs-will-copeman
 title: 'Round 13: Frankie Bow vs Will Copeman'
 published: null
 column_slug: null

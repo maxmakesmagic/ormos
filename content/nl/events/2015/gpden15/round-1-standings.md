@@ -2,7 +2,6 @@
 id: mr7pvjqe
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rp32pe2z
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-5-standings-4
 title: Round 5 Standings
 published: null
 column_slug: null

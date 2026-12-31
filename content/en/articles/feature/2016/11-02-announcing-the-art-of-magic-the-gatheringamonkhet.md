@@ -2,7 +2,6 @@
 id: f1q91pgd
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-02-announcing-the-art-of-magic-the-gatheringamonkhet
 title: 'Announcing The Art of Magic: The Gathering—Amonkhet'
 published: '2016-11-02'
 column_slug: feature

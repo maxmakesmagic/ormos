@@ -2,7 +2,6 @@
 id: vq9dk20n
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-15-pairings
 title: Round 15 Pairings
 published: '2019-04-24'
 column_slug: null

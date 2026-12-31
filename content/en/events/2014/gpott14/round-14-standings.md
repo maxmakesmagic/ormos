@@ -2,7 +2,6 @@
 id: twwvggce
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-11-24'
 column_slug: null

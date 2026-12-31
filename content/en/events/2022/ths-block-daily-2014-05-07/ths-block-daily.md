@@ -2,7 +2,6 @@
 id: b7151sfb
 kind: event
 lang: en
-path: /en/events/2022/ths-block-daily-2014-05-07/ths-block-daily
 title: THS Block Daily
 published: '2014-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rnxvvx5j
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-14-grand-prix-detroit-round-1-standings
 title: Grand Prix Detroit Round 1 Standings
 published: '2013-09-14'
 column_slug: event-coverage

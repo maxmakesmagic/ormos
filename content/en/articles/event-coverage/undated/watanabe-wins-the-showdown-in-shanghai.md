@@ -2,7 +2,6 @@
 id: xefmrktx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/watanabe-wins-the-showdown-in-shanghai
 title: Watanabe Wins the Showdown in Shanghai
 published: null
 column_slug: event-coverage

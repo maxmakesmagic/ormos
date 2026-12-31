@@ -2,7 +2,6 @@
 id: j60jwhdm
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/13-gary-wise-vs-florent-lefranc
 title: 'ラウンド 13: Gary Wise vs. Florent Lefranc'
 published: null
 column_slug: null

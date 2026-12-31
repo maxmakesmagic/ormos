@@ -2,7 +2,6 @@
 id: a1myt4vx
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-22-tempo
 title: Tempo
 published: '2014-09-22'
 column_slug: feature

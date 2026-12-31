@@ -2,7 +2,6 @@
 id: yqr54b9k
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-results-by-team
 title: Round 8 Results (by Team)
 published: '2000-01-01'
 column_slug: feature

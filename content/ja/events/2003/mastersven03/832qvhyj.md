@@ -2,7 +2,6 @@
 id: 832qvhyj
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/832qvhyj
 title: インタビュー：黒田正城
 published: null
 column_slug: null

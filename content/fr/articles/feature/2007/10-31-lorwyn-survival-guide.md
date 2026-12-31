@@ -2,7 +2,6 @@
 id: t0y57rat
 kind: article
 lang: fr
-path: /fr/articles/feature/2007/10-31-lorwyn-survival-guide
 title: Guide de survie dans Lorwyn
 published: '2007-10-31'
 column_slug: feature

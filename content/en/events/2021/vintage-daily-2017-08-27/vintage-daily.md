@@ -2,7 +2,6 @@
 id: j4zejmps
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2017-08-27/vintage-daily
 title: Vintage Daily
 published: '2017-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5qed3gbn
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/top-5-moments-of-grand-prix-mexico-city
 title: Top 5 Moments of Grand Prix Mexico City
 published: '2017-04-09'
 column_slug: null

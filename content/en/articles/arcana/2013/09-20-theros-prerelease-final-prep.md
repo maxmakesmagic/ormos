@@ -2,7 +2,6 @@
 id: g9t75md4
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-20-theros-prerelease-final-prep
 title: Theros Prerelease Final Prep
 published: '2013-09-20'
 column_slug: arcana

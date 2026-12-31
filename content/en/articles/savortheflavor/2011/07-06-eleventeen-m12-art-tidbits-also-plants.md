@@ -2,7 +2,6 @@
 id: gm4cd4t3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/07-06-eleventeen-m12-art-tidbits-also-plants
 title: Eleventeen M12 Art Tidbits. Also, Plants!
 published: '2011-07-06'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 77414vzv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-1-pairings
 title: Grand Prix GhentBlue Bracket Round 1 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

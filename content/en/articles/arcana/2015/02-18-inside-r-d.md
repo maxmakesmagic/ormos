@@ -2,7 +2,6 @@
 id: 84p9tewn
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-18-inside-r-d
 title: Inside R&D
 published: '2015-02-18'
 column_slug: arcana

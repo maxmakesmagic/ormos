@@ -2,7 +2,6 @@
 id: xzykejkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-15-results
 title: Grand Prix Houston Round 15 Results
 published: '2013-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gytx80w2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/03-30-other-peoples-shoes
 title: Other People's Shoes
 published: '2009-03-30'
 column_slug: makingmagic

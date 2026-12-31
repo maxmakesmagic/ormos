@@ -2,7 +2,6 @@
 id: 6jc8f7t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-world-magic-cup-event-information
 title: 2018 World Magic Cup Event Information
 published: null
 column_slug: event-coverage

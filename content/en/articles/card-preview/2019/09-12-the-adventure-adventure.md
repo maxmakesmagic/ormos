@@ -2,7 +2,6 @@
 id: m821ywem
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-12-the-adventure-adventure
 title: The Adventure Adventure
 published: '2019-09-12'
 column_slug: card-preview

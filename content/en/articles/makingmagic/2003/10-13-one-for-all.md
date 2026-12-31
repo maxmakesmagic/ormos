@@ -2,7 +2,6 @@
 id: a8q84pkn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/10-13-one-for-all
 title: One for All
 published: '2003-10-13'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: b1bkvy1e
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-02-09/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-02-09'
 column_slug: null

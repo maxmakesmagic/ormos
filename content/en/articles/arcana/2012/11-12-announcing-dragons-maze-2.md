@@ -2,7 +2,6 @@
 id: pjgkfbdj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-12-announcing-dragons-maze-2
 title: Announcing Dragon's Maze
 published: '2012-11-12'
 column_slug: arcana

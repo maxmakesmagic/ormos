@@ -2,7 +2,6 @@
 id: c7hfebn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-quarterfinals-benjamin-caumes-vs-hans-joachim-hoh
 title: 'Quarterfinals: Benjamin Caumes vs. Hans Joachim Höh'
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t6tan2g7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-27-the-trouble-with-red
 title: The Trouble with Red
 published: '2013-11-27'
 column_slug: daily-deck

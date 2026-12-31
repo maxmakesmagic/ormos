@@ -2,7 +2,6 @@
 id: he1rb42e
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qhwxpswz
 kind: event
 lang: dan
-path: /dan/events/2021/standard-daily-2014-08-05/standard-daily
 title: Standard Daily
 published: '2014-08-05'
 column_slug: null

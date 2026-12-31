@@ -2,7 +2,6 @@
 id: ssmbmvha
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-15-a-special-tenth-edition-announcement
 title: A Special Tenth Edition Announcement
 published: '2007-02-15'
 column_slug: arcana

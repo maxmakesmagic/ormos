@@ -2,7 +2,6 @@
 id: b2vfg2km
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-8-standings
 title: Round 8 Standings
 published: '2004-02-07'
 column_slug: event-coverage

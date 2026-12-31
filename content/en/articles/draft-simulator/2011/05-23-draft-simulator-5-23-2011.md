@@ -2,7 +2,6 @@
 id: vg631rs7
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2011/05-23-draft-simulator-5-23-2011
 title: 'Draft Simulator: 5/23/2011'
 published: '2011-05-23'
 column_slug: draft-simulator

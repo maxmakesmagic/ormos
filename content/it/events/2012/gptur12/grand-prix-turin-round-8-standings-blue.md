@@ -2,7 +2,6 @@
 id: 3yxb5a7t
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-8-standings-blue
 title: Grand Prix Turin Round 8 Standings (Blue)
 published: '2012-03-31'
 column_slug: null

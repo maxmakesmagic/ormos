@@ -2,7 +2,6 @@
 id: mk469s7y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-27-magic-the-puzzling-common-ground
 title: 'Magic: The Puzzling: Common Ground'
 published: '2010-01-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ns6espw4
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-1-pairings
 title: Round 1 Pairings
 published: '2007-10-27'
 column_slug: event-coverage

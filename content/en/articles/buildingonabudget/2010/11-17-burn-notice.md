@@ -2,7 +2,6 @@
 id: epxd7ygb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/11-17-burn-notice
 title: Burn Notice
 published: '2010-11-17'
 column_slug: buildingonabudget

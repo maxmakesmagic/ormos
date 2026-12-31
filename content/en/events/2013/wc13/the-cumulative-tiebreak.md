@@ -2,7 +2,6 @@
 id: mxdggzyx
 kind: event
 lang: en
-path: /en/events/2013/wc13/the-cumulative-tiebreak
 title: The Cumulative Tiebreak
 published: '2013-08-01'
 column_slug: null

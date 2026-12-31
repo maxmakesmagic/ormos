@@ -2,7 +2,6 @@
 id: 1q0syyvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-13-introducing-magic-colony
 title: Introducing Magic Colony
 published: '2002-02-13'
 column_slug: event-coverage

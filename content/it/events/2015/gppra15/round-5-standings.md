@@ -2,7 +2,6 @@
 id: 7sxffch4
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-08-29'
 column_slug: null

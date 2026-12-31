@@ -2,7 +2,6 @@
 id: venn9xr5
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-06-01'
 column_slug: feature

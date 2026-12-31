@@ -2,7 +2,6 @@
 id: j3partc7
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/spotlight-on-team-magic-the-amateuring
 title: 'Spotlight on Team Magic: The Amateuring'
 published: '2016-03-12'
 column_slug: null

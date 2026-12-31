@@ -2,7 +2,6 @@
 id: bh91ka84
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-17-pot-o-gold-on-magic-online
 title: Pot o' Gold on Magic Online
 published: '2014-03-17'
 column_slug: arcana

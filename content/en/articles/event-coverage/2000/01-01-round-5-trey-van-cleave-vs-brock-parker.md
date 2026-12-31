@@ -2,7 +2,6 @@
 id: cjvgds1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-trey-van-cleave-vs-brock-parker
 title: 'Round 5: Trey Van Cleave vs. Brock Parker'
 published: '2000-01-01'
 column_slug: event-coverage

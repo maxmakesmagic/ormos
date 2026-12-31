@@ -2,7 +2,6 @@
 id: 64a5sjrm
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-feature-elfen-auer-rand-und-band
 title: 'Pro Tour–Berlin Feature: Elfen außer Rand und Band'
 published: null
 column_slug: null

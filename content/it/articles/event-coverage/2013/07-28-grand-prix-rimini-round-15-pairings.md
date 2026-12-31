@@ -2,7 +2,6 @@
 id: x3swxmxs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-15-pairings
 title: Grand Prix Rimini Round 15 Pairings
 published: '2013-07-28'
 column_slug: event-coverage

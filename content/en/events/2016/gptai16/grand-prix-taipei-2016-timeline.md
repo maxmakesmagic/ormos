@@ -2,7 +2,6 @@
 id: dbx005h6
 kind: event
 lang: en
-path: /en/events/2016/gptai16/grand-prix-taipei-2016-timeline
 title: Grand Prix Taipei 2016 Timeline
 published: '2016-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y01b6p16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-news-leveling-up-judge-style
 title: 'News: Leveling Up, Judge Style'
 published: '2007-07-29'
 column_slug: event-coverage

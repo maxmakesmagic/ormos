@@ -2,7 +2,6 @@
 id: tw0peeph
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-tom-martell
 title: 'Player Profile: Tom Martell'
 published: null
 column_slug: null

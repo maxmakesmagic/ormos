@@ -2,7 +2,6 @@
 id: fqznm8wh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/06-22-announcing-mtg-arena-for-macos
 title: Announcing MTG Arena for macOS
 published: '2020-06-22'
 column_slug: mtg-arena

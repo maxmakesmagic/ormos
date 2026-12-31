@@ -2,7 +2,6 @@
 id: 3m7vykec
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/11-06-second-second-sunrise
 title: Second Second Sunrise
 published: '2008-11-06'
 column_slug: buildingonabudget

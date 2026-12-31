@@ -2,7 +2,6 @@
 id: 5hnxv875
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-draft-1-pod-1-analysis
 title: 'Feature: Draft 1, Pod 1 Analysis'
 published: '2010-12-10'
 column_slug: null

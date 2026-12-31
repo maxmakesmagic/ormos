@@ -2,7 +2,6 @@
 id: c5vdy8kr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-19-round-11-pairings
 title: Round 11 Pairings
 published: '2006-08-19'
 column_slug: event-coverage

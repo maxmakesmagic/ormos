@@ -2,7 +2,6 @@
 id: fynz87vj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-draft-1-coverage-joe-crosby-and-mike-turian
 title: 'Draft #1 Coverage- Joe Crosby and Mike Turian'
 published: '2003-02-23'
 column_slug: event-coverage

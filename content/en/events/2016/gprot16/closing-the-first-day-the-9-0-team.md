@@ -2,7 +2,6 @@
 id: nfrfz64n
 kind: event
 lang: en
-path: /en/events/2016/gprot16/closing-the-first-day-the-9-0-team
 title: 'Closing the First Day: The 9-0 Team'
 published: '2016-11-12'
 column_slug: null

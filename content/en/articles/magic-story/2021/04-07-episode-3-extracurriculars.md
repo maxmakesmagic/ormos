@@ -2,7 +2,6 @@
 id: ky5gczjb
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-07-episode-3-extracurriculars
 title: 'Episode 3: Extracurriculars'
 published: '2021-04-07'
 column_slug: magic-story

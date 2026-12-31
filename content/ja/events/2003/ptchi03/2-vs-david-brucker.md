@@ -2,7 +2,6 @@
 id: j8hajdhd
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/2-vs-david-brucker
 title: 'ラウンド 2 : 石田格 vs. David Brucker'
 published: null
 column_slug: null

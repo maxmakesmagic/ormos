@@ -2,7 +2,6 @@
 id: f8e0eemd
 kind: event
 lang: en
-path: /en/events/2009/worlds09/2009-world-championships-team-3-results
 title: '2009 World Championships: Team 3 Results'
 published: '2009-11-21'
 column_slug: null

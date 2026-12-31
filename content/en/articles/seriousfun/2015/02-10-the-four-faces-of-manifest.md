@@ -2,7 +2,6 @@
 id: 6sjs0h9b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/02-10-the-four-faces-of-manifest
 title: The Four Faces of Manifest
 published: '2015-02-10'
 column_slug: seriousfun

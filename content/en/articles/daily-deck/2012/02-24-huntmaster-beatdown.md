@@ -2,7 +2,6 @@
 id: gs7awtgb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-24-huntmaster-beatdown
 title: Huntmaster Beatdown
 published: '2012-02-24'
 column_slug: daily-deck

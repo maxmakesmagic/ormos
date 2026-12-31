@@ -2,7 +2,6 @@
 id: 6eetf0ap
 kind: event
 lang: nob
-path: /nob/events/2005/gpseat05/live-coverage-of-2005-grand-prix-seattle-22
 title: Live Coverage of 2005 Grand Prix Seattle
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0bm7mpj5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-10-standings
 title: Grand Prix Philadelphia Round 10 Standings
 published: '2012-10-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y2eaydmp
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y6r1530e
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-23-onslaught-environment-wirewood-forest
 title: 'Onslaught Environment: Wirewood Forest'
 published: '2007-08-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: z2anw6mz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-sunday-9-00-a-m-drafting-with-liu-yuchen
 title: Sunday, 9:00 a.m. – Drafting With Liu Yuchen
 published: '2014-12-04'
 column_slug: event-coverage

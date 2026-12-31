@@ -2,7 +2,6 @@
 id: t3nga36t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-players
 title: Top 8 Players
 published: '2000-01-01'
 column_slug: event-coverage

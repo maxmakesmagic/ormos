@@ -2,7 +2,6 @@
 id: jejby7v8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-15-grand-prix-houston-round-9-pairings
 title: Grand Prix Houston Round 9 Pairings
 published: '2013-06-15'
 column_slug: event-coverage

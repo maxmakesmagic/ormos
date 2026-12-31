@@ -2,7 +2,6 @@
 id: enrnvw7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-world-championship
 title: 2017 WORLD CHAMPIONSHIP
 published: null
 column_slug: event-coverage

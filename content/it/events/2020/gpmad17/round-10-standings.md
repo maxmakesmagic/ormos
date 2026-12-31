@@ -2,7 +2,6 @@
 id: jg2adb6t
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-12-10'
 column_slug: null

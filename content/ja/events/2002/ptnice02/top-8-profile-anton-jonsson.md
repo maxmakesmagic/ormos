@@ -2,7 +2,6 @@
 id: n27w4txe
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-profile-anton-jonsson
 title: Top 8:Anton Jonsson
 published: null
 column_slug: null

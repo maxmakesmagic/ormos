@@ -2,7 +2,6 @@
 id: gvkq4z0n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/02-03-a-planes-walk-through-the-multiverse
 title: A (Planes?)Walk Through the Multiverse
 published: '2012-02-03'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: m147jmfe
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/04-22-round-1-fight
 title: Round 1, Fight!
 published: '2015-04-22'
 column_slug: organized-play

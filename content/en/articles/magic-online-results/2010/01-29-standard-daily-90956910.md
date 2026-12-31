@@ -2,7 +2,6 @@
 id: dfsba4r7
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-29-standard-daily-90956910
 title: 'Standard Daily #90956910'
 published: '2010-01-29'
 column_slug: magic-online-results

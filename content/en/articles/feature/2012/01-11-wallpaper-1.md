@@ -2,7 +2,6 @@
 id: zpq5dea9
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-11-wallpaper-1
 title: Wallpaper 1
 published: '2012-01-11'
 column_slug: feature

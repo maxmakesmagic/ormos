@@ -2,7 +2,6 @@
 id: myfc9vn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-roger-miller-vs-richard-johnston
 title: 'Finals: Roger Miller vs. Richard Johnston'
 published: null
 column_slug: event-coverage

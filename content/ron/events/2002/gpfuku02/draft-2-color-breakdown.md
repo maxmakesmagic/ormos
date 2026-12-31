@@ -2,7 +2,6 @@
 id: y856ky9w
 kind: event
 lang: ron
-path: /ron/events/2002/gpfuku02/draft-2-color-breakdown
 title: Draft 2 Color Breakdown
 published: null
 column_slug: null

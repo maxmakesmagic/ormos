@@ -2,7 +2,6 @@
 id: erh5sebe
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile
 title: Top 8 Profile：田中久也
 published: null
 column_slug: null

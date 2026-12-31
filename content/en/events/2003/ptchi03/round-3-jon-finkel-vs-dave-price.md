@@ -2,7 +2,6 @@
 id: 1rxv4t03
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-3-jon-finkel-vs-dave-price
 title: 'Round 3: Jon Finkel vs. Dave Price'
 published: null
 column_slug: null

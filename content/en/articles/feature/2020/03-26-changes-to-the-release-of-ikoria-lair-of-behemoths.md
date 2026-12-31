@@ -2,7 +2,6 @@
 id: 6j4mx2nd
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-26-changes-to-the-release-of-ikoria-lair-of-behemoths
 title: 'Changes to the Release of Ikoria: Lair of Behemoths'
 published: '2020-03-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q5rs5vnj
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-10-feature-match-nai-betti
 title: 'Round 10: Feature Match Nai - Betti'
 published: null
 column_slug: null

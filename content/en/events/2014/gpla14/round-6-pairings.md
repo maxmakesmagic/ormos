@@ -2,7 +2,6 @@
 id: es4f1q6r
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-10-19'
 column_slug: null

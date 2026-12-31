@@ -2,7 +2,6 @@
 id: 9bafwve3
 kind: event
 lang: en
-path: /en/events/2014/sss14/day-2-coverage-of-super-sunday-series-championship
 title: Day 2 Coverage of Super Sunday Series Championship
 published: '2014-02-09'
 column_slug: null

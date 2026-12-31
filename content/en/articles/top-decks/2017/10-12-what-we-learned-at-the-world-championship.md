@@ -2,7 +2,6 @@
 id: 0gjntkje
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/10-12-what-we-learned-at-the-world-championship
 title: What We Learned at the World Championship
 published: '2017-10-12'
 column_slug: top-decks

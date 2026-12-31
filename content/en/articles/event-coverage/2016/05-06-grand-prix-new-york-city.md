@@ -2,7 +2,6 @@
 id: vq597kw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/05-06-grand-prix-new-york-city
 title: Grand Prix New York City
 published: '2016-05-06'
 column_slug: event-coverage

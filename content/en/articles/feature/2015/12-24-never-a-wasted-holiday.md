@@ -2,7 +2,6 @@
 id: jjc4t9xr
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-24-never-a-wasted-holiday
 title: Never a Wasted Holiday
 published: '2015-12-24'
 column_slug: feature

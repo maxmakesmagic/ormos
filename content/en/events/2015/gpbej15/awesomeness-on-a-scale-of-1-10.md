@@ -2,7 +2,6 @@
 id: jx4j2zwb
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/awesomeness-on-a-scale-of-1-10
 title: Awesomeness, On A Scale of 1 - 10
 published: '2015-10-24'
 column_slug: null

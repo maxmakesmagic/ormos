@@ -2,7 +2,6 @@
 id: 5vqgnh9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-finals-arndt-meier-vs-simon-hockwin
 title: 'Finals: Arndt Meier vs Simon Hockwin'
 published: '2002-09-29'
 column_slug: event-coverage

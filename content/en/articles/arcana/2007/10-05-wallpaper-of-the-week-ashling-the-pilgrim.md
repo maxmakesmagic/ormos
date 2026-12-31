@@ -2,7 +2,6 @@
 id: 4qk471p7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-05-wallpaper-of-the-week-ashling-the-pilgrim
 title: 'Wallpaper of the Week: Ashling the Pilgrim'
 published: '2007-10-05'
 column_slug: arcana

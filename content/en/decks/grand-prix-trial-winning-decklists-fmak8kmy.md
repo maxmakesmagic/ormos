@@ -2,7 +2,6 @@
 id: fmak8kmy
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-fmak8kmy
 title: GRAND PRIX TRIAL WINNING DECKLISTS
 published: 2014-12-13
 event_code: null

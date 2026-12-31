@@ -2,7 +2,6 @@
 id: gj79a3kc
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-12-standings
 title: 'Grand-Prix Kobe: Round 12 Standings'
 published: null
 column_slug: null

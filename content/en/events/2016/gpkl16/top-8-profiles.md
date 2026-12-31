@@ -2,7 +2,6 @@
 id: sdywpw6n
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/top-8-profiles
 title: Top 8 Profiles
 published: '2016-10-23'
 column_slug: null

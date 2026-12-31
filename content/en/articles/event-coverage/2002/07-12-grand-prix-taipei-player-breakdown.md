@@ -2,7 +2,6 @@
 id: h4gr6mmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-12-grand-prix-taipei-player-breakdown
 title: Grand Prix Taipei Player Breakdown
 published: '2002-07-12'
 column_slug: event-coverage

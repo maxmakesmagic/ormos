@@ -2,7 +2,6 @@
 id: pm8286vt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/03-27-playing-by-their-own-rules
 title: Playing By Their Own Rules
 published: '2006-03-27'
 column_slug: makingmagic

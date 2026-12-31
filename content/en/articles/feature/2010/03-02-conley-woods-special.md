@@ -2,7 +2,6 @@
 id: n70tevgk
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-02-conley-woods-special
 title: Conley Woods Special
 published: '2010-03-02'
 column_slug: feature

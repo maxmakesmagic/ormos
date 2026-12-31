@@ -2,7 +2,6 @@
 id: rav0kdh8
 kind: event
 lang: de
-path: /de/events/2002/gpham02/feature-match-runde-14-janosch-kuehn-gegen-dennis-schmitz
 title: 'Feature Match Runde 14: Janosch Kuehn gegen Dennis Schmitz'
 published: null
 column_slug: null

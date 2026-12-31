@@ -2,7 +2,6 @@
 id: hn5f847r
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2003/03-21-the-top-50-card-drawing-cards
 title: The Top 50 Card Drawing Cards
 published: '2003-03-21'
 column_slug: uncommonknowledge

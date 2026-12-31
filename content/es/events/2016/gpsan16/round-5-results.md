@@ -2,7 +2,6 @@
 id: m4c0f5da
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-10-26'
 column_slug: null

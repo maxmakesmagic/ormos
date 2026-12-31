@@ -2,7 +2,6 @@
 id: 7rjjk6q8
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-9-zev-gurwitz-vs-michael-pustilnik
 title: 'Round 9: Zev Gurwitz vs. Michael Pustilnik'
 published: null
 column_slug: null

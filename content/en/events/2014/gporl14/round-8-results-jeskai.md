@@ -2,7 +2,6 @@
 id: c8hpyhvx
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-8-results-jeskai
 title: ROUND 8 RESULTS - JESKAI
 published: '2014-10-05'
 column_slug: null

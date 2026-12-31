@@ -2,7 +2,6 @@
 id: caqvgyzn
 kind: article
 lang: en
-path: /en/articles/play-design/2019/06-14-play-design-q-a
 title: Play Design Q&A
 published: '2019-06-14'
 column_slug: play-design

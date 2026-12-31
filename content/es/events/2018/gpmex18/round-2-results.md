@@ -2,7 +2,6 @@
 id: 60dkt0s9
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-2-results
 title: Round 2 Results
 published: '2018-10-04'
 column_slug: null

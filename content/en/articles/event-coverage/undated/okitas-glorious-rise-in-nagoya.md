@@ -2,7 +2,6 @@
 id: k92jv2fb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/okitas-glorious-rise-in-nagoya
 title: Okita's Glorious Rise in Nagoya
 published: null
 column_slug: event-coverage

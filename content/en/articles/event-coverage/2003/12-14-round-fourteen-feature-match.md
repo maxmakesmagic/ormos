@@ -2,7 +2,6 @@
 id: hm6n2be7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-fourteen-feature-match
 title: 'Round Fourteen Feature Match:'
 published: '2003-12-14'
 column_slug: event-coverage

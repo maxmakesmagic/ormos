@@ -2,7 +2,6 @@
 id: a2dmyhdp
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-grand-prix-cincinnati-2014-round-13-results
 title: GRAND PRIX CINCINNATI 2014 ROUND 13 RESULTS
 published: '2014-03-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qszd762q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-result-24
 title: Finals Result
 published: null
 column_slug: event-coverage

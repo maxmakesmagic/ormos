@@ -2,7 +2,6 @@
 id: 5vgrwzet
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/04-23-rise-and-rise-again
 title: Rise and Rise Again
 published: '2010-04-23'
 column_slug: theweekthatwas

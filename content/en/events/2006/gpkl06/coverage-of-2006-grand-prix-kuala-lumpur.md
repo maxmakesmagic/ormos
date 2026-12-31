@@ -2,7 +2,6 @@
 id: a1hgpn0t
 kind: event
 lang: en
-path: /en/events/2006/gpkl06/coverage-of-2006-grand-prix-kuala-lumpur
 title: Coverage of 2006 Grand Prix-Kuala Lumpur
 published: null
 column_slug: null

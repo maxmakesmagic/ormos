@@ -2,7 +2,6 @@
 id: dzkzday4
 kind: event
 lang: en
-path: /en/events/2017/pauper-daily-2015-06-29-0/pauper-daily
 title: Pauper Daily
 published: '2015-06-29'
 column_slug: null

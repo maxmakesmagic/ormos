@@ -2,7 +2,6 @@
 id: tgh0pj5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-deck-tech-faeries-with-jonathan-randle
 title: 'Video Deck Tech: Faeries with Jonathan Randle'
 published: '2010-12-10'
 column_slug: event-coverage

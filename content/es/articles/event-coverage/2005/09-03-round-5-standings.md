@@ -2,7 +2,6 @@
 id: z31kmw2x
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-5-standings
 title: Round 5 Standings
 published: '2005-09-03'
 column_slug: event-coverage

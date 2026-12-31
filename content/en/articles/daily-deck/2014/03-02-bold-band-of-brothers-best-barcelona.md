@@ -2,7 +2,6 @@
 id: 6w4f9f88
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-bold-band-of-brothers-best-barcelona
 title: Bold, Band of Brothers Best Barcelona
 published: '2014-03-02'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gdwtj7vz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-9-vs-ryan-fuller
 title: 'ラウンド 9: 檜垣貴生 vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

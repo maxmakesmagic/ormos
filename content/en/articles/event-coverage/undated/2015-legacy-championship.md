@@ -2,7 +2,6 @@
 id: 1knkbzxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-legacy-championship
 title: 2015 LEGACY CHAMPIONSHIP
 published: null
 column_slug: event-coverage

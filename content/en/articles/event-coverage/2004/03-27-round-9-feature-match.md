@@ -2,7 +2,6 @@
 id: rae2h0sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: '2004-03-27'
 column_slug: event-coverage

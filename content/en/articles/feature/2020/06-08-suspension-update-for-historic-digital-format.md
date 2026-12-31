@@ -2,7 +2,6 @@
 id: yn1z8gk7
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-08-suspension-update-for-historic-digital-format
 title: Suspension Update for Historic Digital Format
 published: '2020-06-08'
 column_slug: feature

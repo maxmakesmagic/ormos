@@ -2,7 +2,6 @@
 id: ddtet101
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-fashionable-champion
 title: Fashionable Champion
 published: '2002-05-05'
 column_slug: event-coverage

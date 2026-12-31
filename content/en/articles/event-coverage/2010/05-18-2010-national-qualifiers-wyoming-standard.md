@@ -2,7 +2,6 @@
 id: nm73795b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-wyoming-standard
 title: '2010 National Qualifiers: Wyoming, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

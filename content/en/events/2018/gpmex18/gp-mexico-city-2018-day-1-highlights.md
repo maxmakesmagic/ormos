@@ -2,7 +2,6 @@
 id: 546r2wqe
 kind: event
 lang: en
-path: /en/events/2018/gpmex18/gp-mexico-city-2018-day-1-highlights
 title: GP Mexico City 2018 Day 1 Highlights
 published: '2018-10-07'
 column_slug: null

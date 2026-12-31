@@ -2,7 +2,6 @@
 id: 4jwqvgzc
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-of-grand-prix-memphis-2018-4jwqvgzc
 title: 9th - 32nd Decklists of Grand Prix Memphis 2018
 published: 2018-02-26
 event_code: null

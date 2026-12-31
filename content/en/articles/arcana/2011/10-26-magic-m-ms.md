@@ -2,7 +2,6 @@
 id: 2gteeqd7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-26-magic-m-ms
 title: Magic M&Ms
 published: '2011-10-26'
 column_slug: arcana

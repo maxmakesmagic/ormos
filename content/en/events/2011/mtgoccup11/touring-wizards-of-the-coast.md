@@ -2,7 +2,6 @@
 id: emcva6aq
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/touring-wizards-of-the-coast
 title: Touring Wizards of the Coast
 published: '2011-06-16'
 column_slug: null

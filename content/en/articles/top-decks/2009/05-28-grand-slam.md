@@ -2,7 +2,6 @@
 id: edcrqqjd
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/05-28-grand-slam
 title: Grand Slam
 published: '2009-05-28'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 9kwxdeab
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-16-dark-ascension
 title: Dark Ascension
 published: '2011-12-16'
 column_slug: feature

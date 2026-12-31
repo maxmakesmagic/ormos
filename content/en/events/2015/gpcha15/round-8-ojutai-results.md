@@ -2,7 +2,6 @@
 id: yp86yeah
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-8-ojutai-results
 title: ROUND 8 OJUTAI RESULTS
 published: '2015-06-13'
 column_slug: null

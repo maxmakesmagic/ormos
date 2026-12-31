@@ -2,7 +2,6 @@
 id: 47nygj15
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/05-20-questions-and
 title: Questions And...
 published: '2008-05-20'
 column_slug: limitedinformation

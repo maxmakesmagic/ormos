@@ -2,7 +2,6 @@
 id: p9megc0x
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/01-29-wait-for-it
 title: Wait For It...
 published: '2003-01-29'
 column_slug: learningcurve

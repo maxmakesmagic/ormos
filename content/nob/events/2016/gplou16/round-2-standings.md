@@ -2,7 +2,6 @@
 id: 6ankta90
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tbjbde4d
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-03-11'
 column_slug: null

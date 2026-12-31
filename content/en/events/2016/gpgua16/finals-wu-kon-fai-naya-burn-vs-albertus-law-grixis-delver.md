@@ -2,7 +2,6 @@
 id: eqqkse1s
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/finals-wu-kon-fai-naya-burn-vs-albertus-law-grixis-delver
 title: 'Finals: Wu Kon Fai (Naya Burn) vs. Albertus Law (Grixis Delver)'
 published: '2016-08-28'
 column_slug: null

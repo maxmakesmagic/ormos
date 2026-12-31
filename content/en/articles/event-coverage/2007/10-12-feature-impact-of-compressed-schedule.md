@@ -2,7 +2,6 @@
 id: 4ykcq4f3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-feature-impact-of-compressed-schedule
 title: 'Feature: Impact of Compressed Schedule'
 published: '2007-10-12'
 column_slug: event-coverage

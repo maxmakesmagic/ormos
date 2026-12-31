@@ -2,7 +2,6 @@
 id: tx16r0f9
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

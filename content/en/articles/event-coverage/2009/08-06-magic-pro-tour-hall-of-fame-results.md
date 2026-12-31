@@ -2,7 +2,6 @@
 id: na029acr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-06-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2009-08-06'
 column_slug: event-coverage

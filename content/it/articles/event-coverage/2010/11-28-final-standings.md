@@ -2,7 +2,6 @@
 id: szh89k35
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-28-final-standings
 title: Final Standings
 published: '2010-11-28'
 column_slug: event-coverage

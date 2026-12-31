@@ -2,7 +2,6 @@
 id: pfbbk7ym
 kind: event
 lang: en
-path: /en/events/2018/pt25a/legacy-metagame-breakdown
 title: Legacy Metagame Breakdown
 published: '2018-08-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47m32jp9
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

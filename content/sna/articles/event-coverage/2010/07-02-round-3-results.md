@@ -2,7 +2,6 @@
 id: h1je9y9z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-3-results
 title: Round 3 Results
 published: '2010-07-02'
 column_slug: event-coverage

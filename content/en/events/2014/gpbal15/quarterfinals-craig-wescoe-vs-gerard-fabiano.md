@@ -2,7 +2,6 @@
 id: swrpq0xm
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/quarterfinals-craig-wescoe-vs-gerard-fabiano
 title: 'QUARTERFINALS: CRAIG WESCOE VS. GERARD FABIANO'
 published: '2014-12-15'
 column_slug: null

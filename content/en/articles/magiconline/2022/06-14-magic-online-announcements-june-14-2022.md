@@ -2,7 +2,6 @@
 id: 1xb5729q
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/06-14-magic-online-announcements-june-14-2022
 title: Magic Online Announcements, June 14, 2022
 published: '2022-06-14'
 column_slug: magiconline

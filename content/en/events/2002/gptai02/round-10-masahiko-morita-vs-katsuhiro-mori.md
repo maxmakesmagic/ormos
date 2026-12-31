@@ -2,7 +2,6 @@
 id: h69pq0pt
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-10-masahiko-morita-vs-katsuhiro-mori
 title: 'Round 10: Masahiko Morita vs. Katsuhiro Mori'
 published: null
 column_slug: null

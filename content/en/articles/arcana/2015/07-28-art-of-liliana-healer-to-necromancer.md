@@ -2,7 +2,6 @@
 id: dfkdy5ye
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-28-art-of-liliana-healer-to-necromancer
 title: 'Art of Liliana: Healer to Necromancer'
 published: '2015-07-28'
 column_slug: arcana

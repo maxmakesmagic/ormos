@@ -2,7 +2,6 @@
 id: rv3qc6s4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/11-19-grabbing-beasts-by-horns
 title: Grabbing Beasts by Horns
 published: '2002-11-19'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 1qxa046e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-14-results
 title: Round 14 Results
 published: '2018-06-14'
 column_slug: event-coverage

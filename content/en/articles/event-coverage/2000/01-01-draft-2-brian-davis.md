@@ -2,7 +2,6 @@
 id: zrdmdh80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-brian-davis
 title: 'Draft 2: Brian Davis'
 published: '2000-01-01'
 column_slug: event-coverage

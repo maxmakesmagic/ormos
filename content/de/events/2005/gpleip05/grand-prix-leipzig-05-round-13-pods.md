@@ -2,7 +2,6 @@
 id: a2jaypkt
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-13-pods
 title: Grand Prix Leipzig 05 - Round 13 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pkn7mqjz
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-19-yuuya-watanabes-origin-story
 title: Yuuya Watanabe's Origin Story
 published: '2015-08-19'
 column_slug: feature

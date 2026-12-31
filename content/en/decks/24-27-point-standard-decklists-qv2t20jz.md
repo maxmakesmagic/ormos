@@ -2,7 +2,6 @@
 id: qv2t20jz
 kind: deck
 lang: en
-path: /en/decks/24-27-point-standard-decklists-qv2t20jz
 title: 24-27 Point Standard Decklists
 published: 2017-05-14
 event_code: null

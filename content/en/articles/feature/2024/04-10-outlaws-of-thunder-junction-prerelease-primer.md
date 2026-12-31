@@ -2,7 +2,6 @@
 id: y98s2xgv
 kind: article
 lang: en
-path: /en/articles/feature/2024/04-10-outlaws-of-thunder-junction-prerelease-primer
 title: Outlaws of Thunder Junction Prerelease Primer
 published: '2024-04-10'
 column_slug: feature

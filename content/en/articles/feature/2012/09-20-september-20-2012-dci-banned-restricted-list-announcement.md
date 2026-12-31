@@ -2,7 +2,6 @@
 id: ghst0th1
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-20-september-20-2012-dci-banned-restricted-list-announcement
 title: September 20, 2012, DCI Banned & Restricted List Announcement
 published: '2012-09-20'
 column_slug: feature

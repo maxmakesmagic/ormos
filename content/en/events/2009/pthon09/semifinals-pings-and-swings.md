@@ -2,7 +2,6 @@
 id: aw73fx81
 kind: event
 lang: en
-path: /en/events/2009/pthon09/semifinals-pings-and-swings
 title: 'Semifinals: Pings and Swings'
 published: '2009-06-07'
 column_slug: null

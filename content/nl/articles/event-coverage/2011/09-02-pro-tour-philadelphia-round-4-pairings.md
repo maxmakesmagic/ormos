@@ -2,7 +2,6 @@
 id: 6ntabak4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-4-pairings
 title: Pro Tour Philadelphia Round 4 Pairings
 published: '2011-09-02'
 column_slug: event-coverage

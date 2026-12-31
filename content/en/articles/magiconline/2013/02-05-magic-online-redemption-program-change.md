@@ -2,7 +2,6 @@
 id: fr1afxt7
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/02-05-magic-online-redemption-program-change
 title: Magic Online Redemption Program Change
 published: '2013-02-05'
 column_slug: magiconline

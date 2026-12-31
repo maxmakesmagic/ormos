@@ -2,7 +2,6 @@
 id: gxt72r2m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-standings-by-score-3
 title: Round 3 Standings (by Score)
 published: null
 column_slug: event-coverage

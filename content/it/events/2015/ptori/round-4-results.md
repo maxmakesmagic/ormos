@@ -2,7 +2,6 @@
 id: 7ys3xeva
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-07-31'
 column_slug: null

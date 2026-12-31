@@ -2,7 +2,6 @@
 id: qg9dad46
 kind: article
 lang: en
-path: /en/articles/play-design/2018/03-30-5-0-modern-deck-techs
 title: 5-0 Modern Deck Techs
 published: '2018-03-30'
 column_slug: play-design

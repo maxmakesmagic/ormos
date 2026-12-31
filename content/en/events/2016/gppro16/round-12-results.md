@@ -2,7 +2,6 @@
 id: wsee5xvz
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-10-23'
 column_slug: null

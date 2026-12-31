@@ -2,7 +2,6 @@
 id: 1ayg64hn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-20-gerrards-quest-art-quiz
 title: Gerrard’s Quest Art Quiz
 published: '2007-09-20'
 column_slug: arcana

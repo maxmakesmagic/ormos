@@ -2,7 +2,6 @@
 id: szgaytt6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-8-pods
 title: Round 8 Pods
 published: '2005-09-02'
 column_slug: event-coverage

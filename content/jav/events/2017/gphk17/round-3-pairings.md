@@ -2,7 +2,6 @@
 id: cdf21kx7
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: drgpx12a
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-17-fourth-edition-faq-and-general-rulings-summary
 title: Fourth Edition FAQ and General Rulings Summary
 published: '2009-08-17'
 column_slug: feature

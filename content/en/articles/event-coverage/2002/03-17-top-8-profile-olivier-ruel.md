@@ -2,7 +2,6 @@
 id: 1bfgxgck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-top-8-profile-olivier-ruel
 title: 'Top 8 Profile: Olivier Ruel'
 published: '2002-03-17'
 column_slug: event-coverage

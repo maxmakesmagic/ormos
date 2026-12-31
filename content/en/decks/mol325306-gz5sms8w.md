@@ -2,7 +2,6 @@
 id: gz5sms8w
 kind: deck
 lang: en
-path: /en/decks/mol325306-gz5sms8w
 title: Magic Online Premier Event Top 8 Decklists (mol325306)
 published: null
 event_code: null

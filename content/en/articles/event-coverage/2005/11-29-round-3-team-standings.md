@@ -2,7 +2,6 @@
 id: wf0d0nv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-round-3-team-standings
 title: Round 3 Team Standings
 published: '2005-11-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e1ft3yv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/budde-and-finkel-on-the-format
 title: Budde and Finkel on the Format
 published: null
 column_slug: event-coverage

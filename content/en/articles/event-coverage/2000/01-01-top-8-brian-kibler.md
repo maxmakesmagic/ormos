@@ -2,7 +2,6 @@
 id: 2j6hjspw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-brian-kibler
 title: 'Top 8: Brian Kibler'
 published: '2000-01-01'
 column_slug: event-coverage

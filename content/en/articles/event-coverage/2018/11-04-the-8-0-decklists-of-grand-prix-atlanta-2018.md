@@ -2,7 +2,6 @@
 id: 37bp16fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/11-04-the-8-0-decklists-of-grand-prix-atlanta-2018
 title: The 8-0 Decklists of Grand Prix Atlanta 2018
 published: '2018-11-04'
 column_slug: event-coverage

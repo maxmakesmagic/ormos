@@ -2,7 +2,6 @@
 id: nb07f5g0
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-20-unfinity-mechanics
 title: Unfinity Mechanics
 published: '2022-09-20'
 column_slug: feature

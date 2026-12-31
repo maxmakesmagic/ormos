@@ -2,7 +2,6 @@
 id: 652t92c7
 kind: article
 lang: en
-path: /en/articles/feature/1999/12-17-running-an-8-player-zone-draft
 title: Running an 8-Player Zone Draft
 published: '1999-12-17'
 column_slug: feature

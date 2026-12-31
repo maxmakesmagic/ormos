@@ -2,7 +2,6 @@
 id: 4s1edbj2
 kind: event
 lang: de
-path: /de/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-12-standings
 title: Grand Prix Washington D.C. 2013 Round 12 Standings
 published: '2013-11-17'
 column_slug: null

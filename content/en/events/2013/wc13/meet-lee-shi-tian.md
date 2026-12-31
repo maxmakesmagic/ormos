@@ -2,7 +2,6 @@
 id: 2m7apn3a
 kind: event
 lang: en
-path: /en/events/2013/wc13/meet-lee-shi-tian
 title: Meet Lee Shi Tian
 published: '2013-08-01'
 column_slug: null

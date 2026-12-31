@@ -2,7 +2,6 @@
 id: a36vm1a7
 kind: article
 lang: de
-path: /de/articles/feature/2002/09-18-onslaught-character-information
 title: Informationen über die Charaktere
 published: '2002-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xchr981d
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2019-03-04/legacy-challenge
 title: Legacy Challenge
 published: '2019-03-04'
 column_slug: null

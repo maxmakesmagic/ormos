@@ -2,7 +2,6 @@
 id: 3jvaxbgg
 kind: event
 lang: tgl
-path: /tgl/events/2003/jpfin02/final-standings-standings
 title: Final Standings Standings
 published: null
 column_slug: null

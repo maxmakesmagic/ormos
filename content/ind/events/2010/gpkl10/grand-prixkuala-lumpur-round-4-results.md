@@ -2,7 +2,6 @@
 id: pg84hna3
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-4-results
 title: 'Grand Prix–Kuala Lumpur: Round 4 Results'
 published: '2010-03-13'
 column_slug: null

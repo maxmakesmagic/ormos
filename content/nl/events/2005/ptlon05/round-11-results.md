@@ -2,7 +2,6 @@
 id: 08gwb6v6
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

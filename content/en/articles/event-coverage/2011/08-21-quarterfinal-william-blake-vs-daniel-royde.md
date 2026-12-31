@@ -2,7 +2,6 @@
 id: txnrdjsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-quarterfinal-william-blake-vs-daniel-royde
 title: Quarterfinal – William Blake vs. Daniel Royde
 published: '2011-08-21'
 column_slug: event-coverage

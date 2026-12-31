@@ -2,7 +2,6 @@
 id: nwyh50y1
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-99
 title: 'Drive to Work: Episode 99'
 published: null
 column_slug: podcasts

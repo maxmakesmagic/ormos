@@ -2,7 +2,6 @@
 id: hmn8dpwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-by-table-8
 title: Round 6 Results (by Table)
 published: null
 column_slug: event-coverage

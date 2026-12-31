@@ -2,7 +2,6 @@
 id: tfhm52mf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/09-24-a-celebration-of-magic-in-pictures
 title: A Celebration of Magic in Pictures
 published: '2013-09-24'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 4dat286s
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-26-round-8-sherwin-pu-vs-tony-tsai
 title: 'Round 8: Sherwin Pu vs. Tony Tsai'
 published: '2014-07-26'
 column_slug: uncategorised

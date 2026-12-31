@@ -2,7 +2,6 @@
 id: 608endbd
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-13-standings
 title: Round 13 Standings
 published: '2018-02-14'
 column_slug: null

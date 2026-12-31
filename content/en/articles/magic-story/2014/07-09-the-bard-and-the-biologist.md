@@ -2,7 +2,6 @@
 id: vk355b80
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/07-09-the-bard-and-the-biologist
 title: The Bard and the Biologist
 published: '2014-07-09'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: j9m8c5t9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-09-2002-grand-prix-copenhagen-photo-coverage
 title: 2002 Grand Prix Copenhagen Photo Coverage
 published: '2002-10-09'
 column_slug: event-coverage

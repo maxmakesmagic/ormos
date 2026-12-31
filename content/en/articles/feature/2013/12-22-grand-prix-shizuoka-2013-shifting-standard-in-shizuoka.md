@@ -2,7 +2,6 @@
 id: wafr0pj1
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-shifting-standard-in-shizuoka
 title: GRAND PRIX SHIZUOKA 2013 - SHIFTING STANDARD IN SHIZUOKA
 published: '2013-12-22'
 column_slug: feature

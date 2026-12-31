@@ -2,7 +2,6 @@
 id: wn76cs5g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-5-results
 title: Round 5 Results
 published: '2006-05-05'
 column_slug: event-coverage

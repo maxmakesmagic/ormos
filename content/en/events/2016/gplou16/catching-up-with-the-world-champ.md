@@ -2,7 +2,6 @@
 id: ja7szede
 kind: event
 lang: en
-path: /en/events/2016/gplou16/catching-up-with-the-world-champ
 title: Catching up with the World Champ
 published: '2016-09-10'
 column_slug: null

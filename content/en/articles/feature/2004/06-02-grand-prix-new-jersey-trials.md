@@ -2,7 +2,6 @@
 id: hk42wc4v
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-02-grand-prix-new-jersey-trials
 title: Grand Prix - New Jersey Trials
 published: '2004-06-02'
 column_slug: feature

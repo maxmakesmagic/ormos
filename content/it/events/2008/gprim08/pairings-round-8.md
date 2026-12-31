@@ -2,7 +2,6 @@
 id: k9q3heht
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-8
 title: Pairings Round 8
 published: '2008-09-13'
 column_slug: null

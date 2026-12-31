@@ -2,7 +2,6 @@
 id: vmhn0pgp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/09-18-this-land-is-your-land
 title: This Land Is Your Land
 published: '2009-09-18'
 column_slug: latestdevelopments

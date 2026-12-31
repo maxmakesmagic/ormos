@@ -2,7 +2,6 @@
 id: h9sfq1j8
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-6-results-blue-bracket
 title: Round 6 Results (Blue Bracket)
 published: null
 column_slug: null

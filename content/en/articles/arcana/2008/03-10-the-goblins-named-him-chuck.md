@@ -2,7 +2,6 @@
 id: xmv27np1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-10-the-goblins-named-him-chuck
 title: The Goblins Named Him Chuck
 published: '2008-03-10'
 column_slug: arcana

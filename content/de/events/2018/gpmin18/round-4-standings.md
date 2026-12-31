@@ -2,7 +2,6 @@
 id: 901t0z0j
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-4-standings
 title: Round 4 Standings
 published: '2018-07-26'
 column_slug: null

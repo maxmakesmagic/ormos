@@ -2,7 +2,6 @@
 id: 209qkyrq
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-09-19'
 column_slug: null

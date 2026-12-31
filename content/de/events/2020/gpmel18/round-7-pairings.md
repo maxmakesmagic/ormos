@@ -2,7 +2,6 @@
 id: fyf95qhc
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-11-15'
 column_slug: null

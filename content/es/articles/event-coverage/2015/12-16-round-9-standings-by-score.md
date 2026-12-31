@@ -2,7 +2,6 @@
 id: v2dx1rpw
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-9-standings-by-score
 title: Round 9 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

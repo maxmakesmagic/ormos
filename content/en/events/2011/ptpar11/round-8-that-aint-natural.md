@@ -2,7 +2,6 @@
 id: jd3yf13k
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-8-that-aint-natural
 title: 'Round 8: That Ain''t Natural'
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7vnerw69
 kind: event
 lang: en
-path: /en/events/2018/ptdom/3-0-drafting-at-pro-tour-dominaria
 title: 3-0 Drafting at Pro Tour Dominaria
 published: '2018-06-01'
 column_slug: null

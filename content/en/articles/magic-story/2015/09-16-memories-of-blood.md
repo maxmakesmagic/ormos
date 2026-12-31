@@ -2,7 +2,6 @@
 id: b0ana159
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/09-16-memories-of-blood
 title: Memories of Blood
 published: '2015-09-16'
 column_slug: magic-story

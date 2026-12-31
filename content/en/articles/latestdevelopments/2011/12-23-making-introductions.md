@@ -2,7 +2,6 @@
 id: darehh7j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/12-23-making-introductions
 title: Making Introductions
 published: '2011-12-23'
 column_slug: latestdevelopments

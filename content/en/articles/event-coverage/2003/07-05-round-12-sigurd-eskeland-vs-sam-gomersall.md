@@ -2,7 +2,6 @@
 id: vakzkmn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-12-sigurd-eskeland-vs-sam-gomersall
 title: 'Round 12: Sigurd Eskeland vs. Sam Gomersall'
 published: '2003-07-05'
 column_slug: event-coverage

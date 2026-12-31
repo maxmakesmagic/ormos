@@ -2,7 +2,6 @@
 id: a8nh6mq6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/10-09-i-walk-the-line
 title: I Walk the Line
 published: '2012-10-09'
 column_slug: seriousfun

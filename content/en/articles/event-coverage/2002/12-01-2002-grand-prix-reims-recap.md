@@ -2,7 +2,6 @@
 id: pfrxyp1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-2002-grand-prix-reims-recap
 title: 2002 Grand Prix Reims Recap
 published: '2002-12-01'
 column_slug: event-coverage

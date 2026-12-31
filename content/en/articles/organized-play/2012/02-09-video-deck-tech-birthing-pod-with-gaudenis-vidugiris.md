@@ -2,7 +2,6 @@
 id: svgy1jms
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-09-video-deck-tech-birthing-pod-with-gaudenis-vidugiris
 title: 'Video Deck Tech: Birthing Pod with Gaudenis Vidugiris'
 published: '2012-02-09'
 column_slug: organized-play

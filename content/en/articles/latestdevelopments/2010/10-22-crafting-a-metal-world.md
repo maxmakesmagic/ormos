@@ -2,7 +2,6 @@
 id: gtb804fm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/10-22-crafting-a-metal-world
 title: Crafting a Metal World
 published: '2010-10-22'
 column_slug: latestdevelopments

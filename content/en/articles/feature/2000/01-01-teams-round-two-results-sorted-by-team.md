@@ -2,7 +2,6 @@
 id: 77vd4wxr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-two-results-sorted-by-team
 title: 'Teams: Round Two Results Sorted By Team'
 published: '2000-01-01'
 column_slug: feature

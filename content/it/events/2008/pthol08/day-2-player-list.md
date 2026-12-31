@@ -2,7 +2,6 @@
 id: n38sx2k4
 kind: event
 lang: it
-path: /it/events/2008/pthol08/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bc700ev6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-5-standings-by-score
 title: Round 5 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

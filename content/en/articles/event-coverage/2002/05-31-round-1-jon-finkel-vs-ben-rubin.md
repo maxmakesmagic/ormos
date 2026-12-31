@@ -2,7 +2,6 @@
 id: py7zp4wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-1-jon-finkel-vs-ben-rubin
 title: 'Round 1: Jon Finkel vs. Ben Rubin'
 published: '2002-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 78pvwb9m
 kind: event
 lang: dan
-path: /dan/events/2020/gppra18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-08-24'
 column_slug: null

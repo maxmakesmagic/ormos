@@ -2,7 +2,6 @@
 id: 4w5pq87p
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-3-standings
 title: Championship Round 3 Standings
 published: '2014-02-08'
 column_slug: feature

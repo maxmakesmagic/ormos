@@ -2,7 +2,6 @@
 id: y94w1s93
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-02-21'
 column_slug: null

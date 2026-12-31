@@ -2,7 +2,6 @@
 id: d1gmtnx3
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-06-25'
 column_slug: null

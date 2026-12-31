@@ -2,7 +2,6 @@
 id: q1rw3tev
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-01-style-guide-phage
 title: 'Style Guide: Phage'
 published: '2003-07-01'
 column_slug: arcana

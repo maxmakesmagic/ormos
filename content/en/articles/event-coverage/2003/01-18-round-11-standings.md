@@ -2,7 +2,6 @@
 id: m25bhwna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-11-standings
 title: Round 11 Standings
 published: '2003-01-18'
 column_slug: event-coverage

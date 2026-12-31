@@ -2,7 +2,6 @@
 id: jtphfp4x
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2018-12-03/pauper-challenge
 title: Pauper Challenge
 published: '2018-12-03'
 column_slug: null

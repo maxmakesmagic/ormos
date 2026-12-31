@@ -2,7 +2,6 @@
 id: 089msemf
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-13-round-4-standings
 title: Round 4 Standings
 published: '2002-07-13'
 column_slug: event-coverage

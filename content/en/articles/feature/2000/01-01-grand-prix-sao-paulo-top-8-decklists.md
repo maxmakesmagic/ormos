@@ -2,7 +2,6 @@
 id: 3jrh80b4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-sao-paulo-top-8-decklists
 title: Grand Prix-São Paulo Top 8 Decklists
 published: '2000-01-01'
 column_slug: feature

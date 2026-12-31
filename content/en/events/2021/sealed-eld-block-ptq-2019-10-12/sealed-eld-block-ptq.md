@@ -2,7 +2,6 @@
 id: 01s8ehs6
 kind: event
 lang: en
-path: /en/events/2021/sealed-eld-block-ptq-2019-10-12/sealed-eld-block-ptq
 title: Sealed ELD Block PTQ
 published: '2019-10-12'
 column_slug: null

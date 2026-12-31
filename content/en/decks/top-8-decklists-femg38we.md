@@ -2,7 +2,6 @@
 id: femg38we
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-femg38we
 title: Top 8 Decklists
 published: 2015-05-11
 event_code: null

@@ -2,7 +2,6 @@
 id: 0h3fv9v0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-frog-eaters-vs-the-ancient-kavus
 title: 'Round 8: Frog Eaters vs. The Ancient Kavus'
 published: '2000-01-01'
 column_slug: feature

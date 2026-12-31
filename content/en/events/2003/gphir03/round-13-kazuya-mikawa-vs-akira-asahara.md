@@ -2,7 +2,6 @@
 id: hxmt9dkm
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-13-kazuya-mikawa-vs-akira-asahara
 title: 'Round 13: Kazuya Mikawa vs. Akira Asahara'
 published: null
 column_slug: null

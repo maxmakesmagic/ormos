@@ -2,7 +2,6 @@
 id: 91m61b2w
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-16-results
 title: ROUND 16 RESULTS
 published: '2015-08-01'
 column_slug: null

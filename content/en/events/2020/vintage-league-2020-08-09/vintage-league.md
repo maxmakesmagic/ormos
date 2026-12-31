@@ -2,7 +2,6 @@
 id: tmccke9w
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-08-09/vintage-league
 title: Vintage League
 published: '2020-08-09'
 column_slug: null

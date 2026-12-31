@@ -2,7 +2,6 @@
 id: cphcxqm1
 kind: event
 lang: en
-path: /en/events/2013/gppor13/its-pardee-time
 title: It's Pardee Time!
 published: '2013-05-12'
 column_slug: null

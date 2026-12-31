@@ -2,7 +2,6 @@
 id: 74awmpq1
 kind: article
 lang: en
-path: /en/articles/top-25/2014/10-23-top-25-rankings-october-23-2014
 title: 'Top 25 Rankings: October 23, 2014'
 published: '2014-10-23'
 column_slug: top-25

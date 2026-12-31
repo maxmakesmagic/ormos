@@ -2,7 +2,6 @@
 id: ad1s79c7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-15-day-1-coverage-of-grand-prix-montreal-2014
 title: Day 1 Coverage of Grand Prix Montreal 2014
 published: '2014-03-15'
 column_slug: daily-deck

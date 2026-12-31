@@ -2,7 +2,6 @@
 id: x4kk4ac7
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-13-pairings
 title: Grand Prix Boston Round 13 Pairings
 published: '2012-08-26'
 column_slug: null

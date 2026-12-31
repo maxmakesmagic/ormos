@@ -2,7 +2,6 @@
 id: 5jrgbfa8
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-03-26'
 column_slug: null

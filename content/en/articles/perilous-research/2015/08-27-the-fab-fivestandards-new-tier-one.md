@@ -2,7 +2,6 @@
 id: jwnhs5x4
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/08-27-the-fab-fivestandards-new-tier-one
 title: The Fab Five—Standard's New Tier One
 published: '2015-08-27'
 column_slug: perilous-research

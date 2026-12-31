@@ -2,7 +2,6 @@
 id: ng47smbp
 kind: event
 lang: en
-path: /en/events/2015/2010wc/team-finals-match-extended-up-in-smoke
 title: 'Team Finals Match (Extended): Up in Smoke'
 published: '2010-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7vm6c91j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-12-seminfinals-william-jensen-azorius-control-vs-carlos-becerra-reyes-monored-domri
 title: 'Seminfinals: William Jensen (Azorius Control) vs. Carlos Becerra Reyes (Monored
   Domri Devotion)'
 published: '2013-12-12'

@@ -2,7 +2,6 @@
 id: 284dsv2d
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-13-doran-doran
 title: Doran Doran
 published: '2009-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q9nr6hwb
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-2/chandra-round-9-results
 title: CHANDRA ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

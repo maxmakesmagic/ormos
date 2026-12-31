@@ -2,7 +2,6 @@
 id: 2972t0mp
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-13-midnight-in-the-garden-of-good-and-evil
 title: 'Round 13: Midnight in the Garden of Good and Evil'
 published: null
 column_slug: null

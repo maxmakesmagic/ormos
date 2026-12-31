@@ -2,7 +2,6 @@
 id: 6gbhkwj9
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-2
 title: 'アマチュア選手権準決勝: 坂本雅明 vs. 国吉真木朗'
 published: null
 column_slug: null

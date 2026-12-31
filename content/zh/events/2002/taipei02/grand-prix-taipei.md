@@ -2,7 +2,6 @@
 id: vkkqvam0
 kind: event
 lang: zh
-path: /zh/events/2002/taipei02/grand-prix-taipei
 title: 台北大獎賽
 published: null
 column_slug: null

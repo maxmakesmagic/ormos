@@ -13,13 +13,13 @@ def test_build_preserves_deck_sections_and_serves_the_sample_hand_asset(
     content = source / "content"
     data = tmp_path / "data"
     output = tmp_path / "site"
-    content.mkdir(parents=True)
+    (content / "en/decks").mkdir(parents=True)
+    (content / "en/articles").mkdir()
     data.mkdir()
-    (content / "test.md").write_text(
+    (content / "en/decks/test-deck.md").write_text(
         """---
 id: test-deck
 kind: deck
-path: /en/decks/test-deck
 title: Test Deck
 ---
 <section class="archive-deck" data-deck>
@@ -37,8 +37,8 @@ title: Test Deck
 """,
         encoding="utf-8",
     )
-    (content / "article.md").write_text(
-        "---\nid: story\nkind: article\npath: /en/articles/story\n---\nA story.\n",
+    (content / "en/articles/story.md").write_text(
+        "---\nid: story\nkind: article\n---\nA story.\n",
         encoding="utf-8",
     )
 

@@ -2,7 +2,6 @@
 id: 9shzd18z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-20-pro-toursan-diego-top-standard-decks
 title: Pro Tour–San Diego Top Standard Decks
 published: '2010-02-20'
 column_slug: event-coverage

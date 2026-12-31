@@ -2,7 +2,6 @@
 id: 7ch61pzy
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/gateway-finals-ben-rubin-vs-allan-shuldiner
 title: 'Gateway Finals: Ben Rubin vs. Allan Shuldiner'
 published: null
 column_slug: null

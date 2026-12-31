@@ -2,7 +2,6 @@
 id: rcsh2g95
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

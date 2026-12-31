@@ -2,7 +2,6 @@
 id: jsnz4gz1
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-2-gabriel-nassif-vs-fabien-demazeau
 title: 'Round 2: Gabriel Nassif vs. Fabien Demazeau'
 published: null
 column_slug: null

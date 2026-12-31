@@ -2,7 +2,6 @@
 id: 6qzgqkre
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/07-31-state-of-design-2023
 title: State of Design 2023
 published: '2023-07-31'
 column_slug: makingmagic

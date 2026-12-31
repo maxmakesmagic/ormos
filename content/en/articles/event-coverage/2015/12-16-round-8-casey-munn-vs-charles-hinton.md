@@ -2,7 +2,6 @@
 id: xywrh47s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-casey-munn-vs-charles-hinton
 title: 'Round 8: Casey Munn vs. Charles Hinton'
 published: '2015-12-16'
 column_slug: event-coverage

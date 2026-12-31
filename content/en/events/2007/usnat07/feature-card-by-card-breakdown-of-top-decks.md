@@ -2,7 +2,6 @@
 id: dezr4vp4
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-card-by-card-breakdown-of-top-decks
 title: 'Feature: Card-by-Card Breakdown of Top Decks'
 published: null
 column_slug: null

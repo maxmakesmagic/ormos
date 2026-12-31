@@ -2,7 +2,6 @@
 id: fr00gxrv
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/05-17-2018-worlds-details-plus-june-coverage
 title: 2018 Worlds Details, Plus June Coverage
 published: '2018-05-17'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: r6zjveb2
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-03-21'
 column_slug: null

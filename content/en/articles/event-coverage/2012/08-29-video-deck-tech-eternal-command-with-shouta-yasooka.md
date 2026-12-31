@@ -2,7 +2,6 @@
 id: eq5jsbkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-eternal-command-with-shouta-yasooka
 title: 'Video Deck Tech: Eternal Command with Shouta Yasooka'
 published: '2012-08-29'
 column_slug: event-coverage

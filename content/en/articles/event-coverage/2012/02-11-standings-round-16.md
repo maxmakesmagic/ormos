@@ -2,7 +2,6 @@
 id: kff0rtpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-standings-round-16
 title: Standings Round 16
 published: '2012-02-11'
 column_slug: event-coverage

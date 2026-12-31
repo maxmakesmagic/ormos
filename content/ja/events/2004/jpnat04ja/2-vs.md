@@ -2,7 +2,6 @@
 id: dv65ks3v
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/2-vs
 title: 'ラウンド 2: 志村 一郎 vs. 中島 主税'
 published: null
 column_slug: null

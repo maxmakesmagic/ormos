@@ -2,7 +2,6 @@
 id: dmg0zf0x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-13-comic-book
 title: Comic Book!
 published: '2011-10-13'
 column_slug: arcana

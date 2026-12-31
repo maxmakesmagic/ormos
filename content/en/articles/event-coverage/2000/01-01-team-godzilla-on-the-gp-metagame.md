@@ -2,7 +2,6 @@
 id: 8wearjjv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-godzilla-on-the-gp-metagame
 title: Team Godzilla on the GP Metagame
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pxjzb072
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/10-21-fblthp-harbinger-of-destruction
 title: Fblthp, Harbinger of Destruction
 published: '2014-10-21'
 column_slug: seriousfun

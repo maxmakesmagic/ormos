@@ -2,7 +2,6 @@
 id: m65q3c74
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-14-standings
 title: Round 14 Standings
 published: '2003-08-08'
 column_slug: event-coverage

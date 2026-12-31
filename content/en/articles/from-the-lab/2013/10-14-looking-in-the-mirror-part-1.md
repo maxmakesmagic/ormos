@@ -2,7 +2,6 @@
 id: by0k4360
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/10-14-looking-in-the-mirror-part-1
 title: Looking in the Mirror, Part 1
 published: '2013-10-14'
 column_slug: from-the-lab

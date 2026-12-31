@@ -2,7 +2,6 @@
 id: e3b09tha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-14-grand-prix-san-jose-round-15-pairings
 title: Grand Prix San Jose Round 15 Pairings
 published: '2012-10-14'
 column_slug: event-coverage

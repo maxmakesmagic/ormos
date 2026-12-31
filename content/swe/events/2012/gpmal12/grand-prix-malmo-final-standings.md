@@ -2,7 +2,6 @@
 id: 472r07ek
 kind: event
 lang: swe
-path: /swe/events/2012/gpmal12/grand-prix-malmo-final-standings
 title: Grand Prix Malmo Final Standings
 published: '2012-05-20'
 column_slug: null

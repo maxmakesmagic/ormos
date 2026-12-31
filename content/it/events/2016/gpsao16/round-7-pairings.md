@@ -2,7 +2,6 @@
 id: v60w68da
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-07-02'
 column_slug: null

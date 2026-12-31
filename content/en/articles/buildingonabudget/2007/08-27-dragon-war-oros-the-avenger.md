@@ -2,7 +2,6 @@
 id: csz9bcpd
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/08-27-dragon-war-oros-the-avenger
 title: 'Dragon War: Oros, the Avenger!'
 published: '2007-08-27'
 column_slug: buildingonabudget

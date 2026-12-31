@@ -2,7 +2,6 @@
 id: 10svv6st
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/01-13-the-class-of-columbus
 title: The Class of Columbus
 published: '2005-01-13'
 column_slug: theweekthatwas

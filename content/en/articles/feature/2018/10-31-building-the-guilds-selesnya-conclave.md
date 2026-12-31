@@ -2,7 +2,6 @@
 id: zfrgxny5
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-31-building-the-guilds-selesnya-conclave
 title: Building the Guilds – Selesnya Conclave
 published: '2018-10-31'
 column_slug: feature

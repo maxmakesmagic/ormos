@@ -2,7 +2,6 @@
 id: fbyamdhr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-16-grand-prix-orlando-winning-decklist
 title: Grand Prix Orlando Winning Decklist
 published: '2012-01-16'
 column_slug: daily-deck

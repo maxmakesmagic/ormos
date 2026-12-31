@@ -2,7 +2,6 @@
 id: btpzzy3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2014-05-11'
 column_slug: event-coverage

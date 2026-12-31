@@ -2,7 +2,6 @@
 id: 6ga56wjd
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-14-standings
 title: Round 14 Standings
 published: '2018-08-02'
 column_slug: null

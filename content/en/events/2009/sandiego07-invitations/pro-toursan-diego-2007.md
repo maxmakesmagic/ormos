@@ -2,7 +2,6 @@
 id: xksces78
 kind: event
 lang: en
-path: /en/events/2009/sandiego07-invitations/pro-toursan-diego-2007
 title: Pro Tour–San Diego 2007
 published: null
 column_slug: null

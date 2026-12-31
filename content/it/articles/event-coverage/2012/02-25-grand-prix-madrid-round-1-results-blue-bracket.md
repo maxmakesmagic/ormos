@@ -2,7 +2,6 @@
 id: m1mfdczz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/02-25-grand-prix-madrid-round-1-results-blue-bracket
 title: Grand Prix Madrid Round 1 Results Blue Bracket
 published: '2012-02-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 30k0rgwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-15-pairings
 title: Grand Prix Kansas City Round 15 Pairings
 published: '2011-06-19'
 column_slug: event-coverage

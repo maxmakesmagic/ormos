@@ -2,7 +2,6 @@
 id: 3dct1s4k
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-19-the-arena-decathlon-kicks-off-the-new-year-with-ten-events-finals-and-prizes
 title: The Arena Decathlon Kicks Off the New Year with Ten Events, Finals, and Prizes
 published: '2022-12-19'
 column_slug: mtg-arena

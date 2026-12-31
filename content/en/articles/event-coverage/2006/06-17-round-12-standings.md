@@ -2,7 +2,6 @@
 id: rhp7x2vd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-12-standings
 title: Round 12 Standings
 published: '2006-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2fymyg04
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/12-14-the-elegant-mana-base
 title: The Elegant Mana Base
 published: '2006-12-14'
 column_slug: swimmingwithsharks

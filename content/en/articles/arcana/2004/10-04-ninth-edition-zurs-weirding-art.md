@@ -2,7 +2,6 @@
 id: a18a2cwk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-04-ninth-edition-zurs-weirding-art
 title: Ninth Edition Zur's Weirding Art
 published: '2004-10-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: psyt5xem
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-13-lee-shi-tians-origin-story
 title: Lee Shi Tian's Origin Story
 published: '2015-08-13'
 column_slug: feature

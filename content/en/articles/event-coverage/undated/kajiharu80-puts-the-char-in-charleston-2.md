@@ -2,7 +2,6 @@
 id: v6jz0psj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kajiharu80-puts-the-char-in-charleston-2
 title: Kajiharu80 puts the Char in Charleston!
 published: null
 column_slug: event-coverage

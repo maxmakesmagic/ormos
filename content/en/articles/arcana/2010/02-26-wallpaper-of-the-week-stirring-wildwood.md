@@ -2,7 +2,6 @@
 id: 3n8qgc6j
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-26-wallpaper-of-the-week-stirring-wildwood
 title: 'Wallpaper of the Week: Stirring Wildwood'
 published: '2010-02-26'
 column_slug: arcana

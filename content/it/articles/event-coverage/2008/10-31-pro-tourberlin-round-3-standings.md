@@ -2,7 +2,6 @@
 id: dpq8r807
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-3-standings
 title: Pro Tour–Berlin Round 3 Standings
 published: '2008-10-31'
 column_slug: event-coverage

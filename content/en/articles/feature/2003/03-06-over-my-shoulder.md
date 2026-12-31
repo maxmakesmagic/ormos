@@ -2,7 +2,6 @@
 id: sc5w72ed
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-06-over-my-shoulder
 title: Over My Shoulder
 published: '2003-03-06'
 column_slug: feature

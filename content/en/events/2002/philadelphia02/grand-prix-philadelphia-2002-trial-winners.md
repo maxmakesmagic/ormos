@@ -2,7 +2,6 @@
 id: vm08pbwe
 kind: event
 lang: en
-path: /en/events/2002/philadelphia02/grand-prix-philadelphia-2002-trial-winners
 title: Grand Prix - Philadelphia 2002 Trial Winners
 published: '2002-10-23'
 column_slug: null

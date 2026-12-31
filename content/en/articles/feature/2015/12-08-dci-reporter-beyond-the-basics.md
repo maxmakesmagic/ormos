@@ -2,7 +2,6 @@
 id: g2tnxnyp
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-dci-reporter-beyond-the-basics
 title: 'DCI Reporter: Beyond the Basics'
 published: '2015-12-08'
 column_slug: feature

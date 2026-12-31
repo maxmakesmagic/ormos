@@ -2,7 +2,6 @@
 id: hcyqv58e
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-30-modern-horizons-tokens-and-art-series
 title: Modern Horizons Tokens and Art Series
 published: '2019-05-30'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 312ng5sz
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-1-eugene-harvey
 title: 'Draft 1: Eugene Harvey'
 published: null
 column_slug: null

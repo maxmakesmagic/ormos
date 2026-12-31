@@ -2,7 +2,6 @@
 id: b4nztr7d
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-12-addressing-the-comments-heard-during-grand-prix-omaha-video-coverage
 title: Addressing the Comments Heard During Grand Prix Omaha Video Coverage
 published: '2015-01-12'
 column_slug: feature

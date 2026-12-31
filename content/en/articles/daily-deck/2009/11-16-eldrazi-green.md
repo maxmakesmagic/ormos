@@ -2,7 +2,6 @@
 id: 3zpw8964
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-16-eldrazi-green
 title: Eldrazi Green
 published: '2009-11-16'
 column_slug: daily-deck

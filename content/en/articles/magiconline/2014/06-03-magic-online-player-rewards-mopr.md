@@ -2,7 +2,6 @@
 id: meg4cfmf
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-03-magic-online-player-rewards-mopr
 title: Magic Online Player Rewards (MOPR)
 published: '2014-06-03'
 column_slug: magiconline

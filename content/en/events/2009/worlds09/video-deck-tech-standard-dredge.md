@@ -2,7 +2,6 @@
 id: y7f4trhw
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-standard-dredge
 title: 'Video Deck Tech: Standard Dredge'
 published: '2009-11-19'
 column_slug: null

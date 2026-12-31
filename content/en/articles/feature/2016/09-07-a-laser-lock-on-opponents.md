@@ -2,7 +2,6 @@
 id: ae1jh8b6
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-07-a-laser-lock-on-opponents
 title: A Laser Lock on Opponents
 published: '2016-09-07'
 column_slug: feature

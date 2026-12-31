@@ -2,7 +2,6 @@
 id: qdyzwac7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-06-16'
 column_slug: event-coverage

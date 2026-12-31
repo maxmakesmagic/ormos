@@ -2,7 +2,6 @@
 id: 18rkmz5h
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/ze-french-touch-ter
 title: Ze french touch (ter)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k92c6x2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-teams-and-members
 title: Teams and Members
 published: '2000-01-01'
 column_slug: event-coverage

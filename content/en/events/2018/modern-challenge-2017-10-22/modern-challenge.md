@@ -2,7 +2,6 @@
 id: fgnf4ccp
 kind: event
 lang: en
-path: /en/events/2018/modern-challenge-2017-10-22/modern-challenge
 title: Modern Challenge
 published: '2017-10-22'
 column_slug: null

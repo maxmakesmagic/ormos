@@ -2,7 +2,6 @@
 id: dg1423bj
 kind: event
 lang: dan
-path: /dan/events/2021/standard-ptq-2018-02-18/standard-ptq
 title: Standard PTQ
 published: '2018-02-18'
 column_slug: null

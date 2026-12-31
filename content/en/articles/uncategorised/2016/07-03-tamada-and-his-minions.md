@@ -2,7 +2,6 @@
 id: a04k2nk9
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/07-03-tamada-and-his-minions
 title: Tamada and His Minions
 published: '2016-07-03'
 column_slug: uncategorised

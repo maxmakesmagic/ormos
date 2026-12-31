@@ -2,7 +2,6 @@
 id: kb8cqn37
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-18-top-8-profile-mark-ziegner
 title: 'Top 8 Profile: Mark Ziegner'
 published: '2002-08-18'
 column_slug: event-coverage

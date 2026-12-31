@@ -2,7 +2,6 @@
 id: 3e90cf3v
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/08-13-magic-online-announcements-august-13-2019
 title: Magic Online Announcements, August 13, 2019
 published: '2019-08-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: r9375qqt
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-11-07/standard-challenge
 title: Standard Challenge
 published: '2021-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hb652spx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/07-11-chain-of-commander-masters
 title: Chain of Commander Masters
 published: '2023-07-11'
 column_slug: makingmagic

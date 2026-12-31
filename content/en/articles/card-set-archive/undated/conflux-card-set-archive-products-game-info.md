@@ -2,7 +2,6 @@
 id: jns1h061
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/conflux-card-set-archive-products-game-info
 title: CONFLUX - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

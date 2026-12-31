@@ -2,7 +2,6 @@
 id: rdqtae0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-27-round-12-pairings
 title: Round 12 Pairings
 published: '2008-07-27'
 column_slug: event-coverage

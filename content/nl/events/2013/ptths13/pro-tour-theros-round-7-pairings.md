@@ -2,7 +2,6 @@
 id: 8x21asy1
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-7-pairings
 title: Pro Tour Theros Round 7 Pairings
 published: '2013-10-11'
 column_slug: null

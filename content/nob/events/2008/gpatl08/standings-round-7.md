@@ -2,7 +2,6 @@
 id: ag0vvc1n
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-7
 title: Standings Round 7
 published: '2008-10-18'
 column_slug: null

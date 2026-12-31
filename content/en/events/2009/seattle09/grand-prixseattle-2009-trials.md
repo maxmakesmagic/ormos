@@ -2,7 +2,6 @@
 id: 9ktd7dzw
 kind: event
 lang: en
-path: /en/events/2009/seattle09/grand-prixseattle-2009-trials
 title: Grand Prix–Seattle 2009 Trials
 published: null
 column_slug: null

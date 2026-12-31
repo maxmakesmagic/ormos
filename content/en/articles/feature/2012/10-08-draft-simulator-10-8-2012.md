@@ -2,7 +2,6 @@
 id: napkz86z
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-08-draft-simulator-10-8-2012
 title: 'Draft Simulator: 10/8/2012'
 published: '2012-10-08'
 column_slug: feature

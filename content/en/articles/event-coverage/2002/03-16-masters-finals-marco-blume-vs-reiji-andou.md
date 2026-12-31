@@ -2,7 +2,6 @@
 id: rejxbx5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-masters-finals-marco-blume-vs-reiji-andou
 title: 'Masters Finals: Marco Blume vs. Reiji Andou'
 published: '2002-03-16'
 column_slug: event-coverage

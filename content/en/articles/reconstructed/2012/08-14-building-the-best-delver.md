@@ -2,7 +2,6 @@
 id: edftg4ny
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/08-14-building-the-best-delver
 title: Building the Best Delver
 published: '2012-08-14'
 column_slug: reconstructed

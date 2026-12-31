@@ -2,7 +2,6 @@
 id: f9zkvknw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-05-jeskai-combo-at-starcitygames-open
 title: Jeskai Combo at StarCityGames Open
 published: '2014-12-05'
 column_slug: daily-deck

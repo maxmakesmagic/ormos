@@ -2,7 +2,6 @@
 id: x90s6kc5
 kind: event
 lang: en
-path: /en/events/2012/gplis12/grand-prix-lisbon-round-13-results
 title: Grand Prix Lisbon Round 13 Results
 published: '2012-12-02'
 column_slug: null

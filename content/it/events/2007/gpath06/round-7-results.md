@@ -2,7 +2,6 @@
 id: rea41vkt
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

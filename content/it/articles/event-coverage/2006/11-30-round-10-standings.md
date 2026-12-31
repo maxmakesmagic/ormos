@@ -2,7 +2,6 @@
 id: 177kqxyx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-10-standings
 title: Round 10 Standings
 published: '2006-11-30'
 column_slug: event-coverage

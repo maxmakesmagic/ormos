@@ -2,7 +2,6 @@
 id: cwp0xatd
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-2-threes-company
 title: 'Round 2: Three''s Company'
 published: '2010-12-09'
 column_slug: null

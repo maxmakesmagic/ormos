@@ -2,7 +2,6 @@
 id: 8jw4sx5g
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-7-feature-match-mons-johnson-vs-gerardo-estrada-godinez
 title: Round 7 Feature Match - Mons Johnson vs Gerardo Estrada Godinez
 published: null
 column_slug: null

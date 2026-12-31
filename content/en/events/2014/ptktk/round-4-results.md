@@ -2,7 +2,6 @@
 id: wardy052
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-10-11'
 column_slug: null

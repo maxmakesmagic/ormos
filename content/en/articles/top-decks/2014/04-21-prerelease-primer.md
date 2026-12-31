@@ -2,7 +2,6 @@
 id: fbzbkzbj
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-21-prerelease-primer
 title: Prerelease Primer
 published: '2014-04-21'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: zxgcc1jf
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/hunting-platinum-and-worlds
 title: Hunting Platinum and Worlds
 published: '2015-05-09'
 column_slug: null

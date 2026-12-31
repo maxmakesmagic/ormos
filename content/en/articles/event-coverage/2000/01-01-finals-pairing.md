@@ -2,7 +2,6 @@
 id: t507cjjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-pairing
 title: Finals Pairing
 published: '2000-01-01'
 column_slug: event-coverage

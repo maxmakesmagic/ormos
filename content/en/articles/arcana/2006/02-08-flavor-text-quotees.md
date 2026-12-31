@@ -2,7 +2,6 @@
 id: dgydh8dq
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-08-flavor-text-quotees
 title: Flavor text Quotees
 published: '2006-02-08'
 column_slug: arcana

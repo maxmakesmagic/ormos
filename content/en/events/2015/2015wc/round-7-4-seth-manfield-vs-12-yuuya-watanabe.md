@@ -2,7 +2,6 @@
 id: jcg4ken5
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-7-4-seth-manfield-vs-12-yuuya-watanabe
 title: 'Round 7: (4) Seth Manfield vs. (12) Yuuya Watanabe'
 published: '2015-08-27'
 column_slug: null

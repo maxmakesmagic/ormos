@@ -2,7 +2,6 @@
 id: qfxjthf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-final-standings
 title: Final Standings
 published: '2005-07-17'
 column_slug: event-coverage

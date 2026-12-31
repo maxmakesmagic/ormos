@@ -2,7 +2,6 @@
 id: 70cfgrzy
 kind: event
 lang: it
-path: /it/events/2014/ptm15/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gybepwq3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-6-pairings
 title: Round 6 Pairings
 published: '2007-10-27'
 column_slug: event-coverage

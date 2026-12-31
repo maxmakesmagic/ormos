@@ -2,7 +2,6 @@
 id: r0nsawtz
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-14-pairings-4
 title: Round 14 Pairings
 published: null
 column_slug: null

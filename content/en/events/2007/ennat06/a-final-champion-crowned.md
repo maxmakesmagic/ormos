@@ -2,7 +2,6 @@
 id: ascmvj7g
 kind: event
 lang: en
-path: /en/events/2007/ennat06/a-final-champion-crowned
 title: A Final Champion Crowned
 published: null
 column_slug: null

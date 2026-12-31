@@ -2,7 +2,6 @@
 id: yfyxf6hb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-30-restoring-the-balance
 title: Restoring the Balance
 published: '2013-07-30'
 column_slug: daily-deck

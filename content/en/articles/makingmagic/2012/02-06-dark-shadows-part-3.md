@@ -2,7 +2,6 @@
 id: frc1x6j3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/02-06-dark-shadows-part-3
 title: Dark Shadows, Part 3
 published: '2012-02-06'
 column_slug: makingmagic

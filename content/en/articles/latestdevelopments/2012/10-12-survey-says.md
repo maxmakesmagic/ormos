@@ -2,7 +2,6 @@
 id: fzqt0cha
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/10-12-survey-says
 title: Survey Says
 published: '2012-10-12'
 column_slug: latestdevelopments

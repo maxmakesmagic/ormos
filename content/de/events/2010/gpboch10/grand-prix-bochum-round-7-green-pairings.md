@@ -2,7 +2,6 @@
 id: y1r511v4
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-7-green-pairings
 title: 'Grand-Prix Bochum: Round 7 Green Pairings'
 published: '2010-10-30'
 column_slug: null

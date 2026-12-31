@@ -2,7 +2,6 @@
 id: p132w8g6
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-26-white-blue-control
 title: White-Blue Control
 published: '2010-02-26'
 column_slug: feature

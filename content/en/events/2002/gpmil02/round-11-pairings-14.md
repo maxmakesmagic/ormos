@@ -2,7 +2,6 @@
 id: t2t3a1x8
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-pairings-14
 title: Round 11 Pairings
 published: null
 column_slug: null

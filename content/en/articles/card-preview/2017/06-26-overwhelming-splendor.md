@@ -2,7 +2,6 @@
 id: dqv9eave
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/06-26-overwhelming-splendor
 title: Overwhelming Splendor
 published: '2017-06-26'
 column_slug: card-preview

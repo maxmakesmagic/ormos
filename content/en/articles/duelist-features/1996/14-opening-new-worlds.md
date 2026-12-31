@@ -2,7 +2,6 @@
 id: 3677baba
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/14-opening-new-worlds
 title: Opening New Worlds
 published: '1996'
 column_slug: duelist-features

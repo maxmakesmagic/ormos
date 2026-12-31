@@ -2,7 +2,6 @@
 id: ye758prv
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-5-tribal-turns-terrifying
 title: 'Pro Tour–Berlin Round 5: Tribal Turns Terrifying'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3gews30r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-dublin-2016
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Dublin 2016
 published: null
 column_slug: event-coverage

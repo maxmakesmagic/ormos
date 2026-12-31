@@ -2,7 +2,6 @@
 id: qd09ks7n
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-18-shadows-over-innistrad-artweek-1
 title: Shadows over Innistrad Art—Week 1
 published: '2016-03-18'
 column_slug: feature

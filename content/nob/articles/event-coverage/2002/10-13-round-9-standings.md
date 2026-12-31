@@ -2,7 +2,6 @@
 id: v2shmmhd
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-9-standings
 title: Round 9 Standings
 published: '2002-10-13'
 column_slug: event-coverage

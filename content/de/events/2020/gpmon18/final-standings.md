@@ -2,7 +2,6 @@
 id: 7sg8sqa1
 kind: event
 lang: de
-path: /de/events/2020/gpmon18/final-standings
 title: Final Standings
 published: '2018-10-08'
 column_slug: null

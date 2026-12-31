@@ -2,7 +2,6 @@
 id: ngbrwp8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-23
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

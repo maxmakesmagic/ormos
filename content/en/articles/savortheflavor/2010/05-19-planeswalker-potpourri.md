@@ -2,7 +2,6 @@
 id: 4ch8p5yq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/05-19-planeswalker-potpourri
 title: Planeswalker Potpourri
 published: '2010-05-19'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: xc8gv973
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-02-from-the-directors-chair-2012
 title: 'From the Director''s Chair: 2012'
 published: '2013-01-02'
 column_slug: feature

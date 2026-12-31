@@ -2,7 +2,6 @@
 id: z55x04cj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/08-04-mtg-arena-state-of-the-game-august-2020
 title: 'MTG Arena: State of the Game – August 2020'
 published: '2020-08-04'
 column_slug: mtg-arena

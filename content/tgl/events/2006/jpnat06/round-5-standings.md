@@ -2,7 +2,6 @@
 id: srds6htt
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

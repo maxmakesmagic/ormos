@@ -2,7 +2,6 @@
 id: ha9919zs
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/09-16-the-flyin-lion-tries-commander
 title: The Flyin' Lion Tries Commander
 published: '2014-09-16'
 column_slug: seriousfun

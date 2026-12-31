@@ -2,7 +2,6 @@
 id: ny2pcvpa
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-03-turbo-fog
 title: Turbo Fog
 published: '2009-12-03'
 column_slug: feature

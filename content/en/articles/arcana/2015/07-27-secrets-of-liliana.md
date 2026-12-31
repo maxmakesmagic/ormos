@@ -2,7 +2,6 @@
 id: wagt936h
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-27-secrets-of-liliana
 title: Secrets of Liliana
 published: '2015-07-27'
 column_slug: arcana

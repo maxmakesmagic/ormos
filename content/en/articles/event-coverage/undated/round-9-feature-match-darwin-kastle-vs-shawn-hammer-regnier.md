@@ -2,7 +2,6 @@
 id: 422b9pfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-darwin-kastle-vs-shawn-hammer-regnier
 title: 'Round 9 Feature Match: Darwin Kastle vs. Shawn "Hammer" Regnier'
 published: null
 column_slug: event-coverage

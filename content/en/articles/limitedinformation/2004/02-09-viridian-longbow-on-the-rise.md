@@ -2,7 +2,6 @@
 id: 11ah9sme
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/02-09-viridian-longbow-on-the-rise
 title: Viridian Longbow on the Rise
 published: '2004-02-09'
 column_slug: limitedinformation

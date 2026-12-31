@@ -2,7 +2,6 @@
 id: gtj9pyts
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-11-standings
 title: Round 11 Standings
 published: '2008-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6n51xpv2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-7-results
 title: Round 7 Results
 published: '2005-09-10'
 column_slug: event-coverage

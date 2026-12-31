@@ -2,7 +2,6 @@
 id: 025egh85
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/9-vs
 title: 'ラウンド 9: 中村 聡 vs. 信下 淳'
 published: null
 column_slug: null

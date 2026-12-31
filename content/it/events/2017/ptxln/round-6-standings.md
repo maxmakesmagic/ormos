@@ -2,7 +2,6 @@
 id: bp3z99nh
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-11-03'
 column_slug: null

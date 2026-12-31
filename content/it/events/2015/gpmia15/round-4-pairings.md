@@ -2,7 +2,6 @@
 id: h4k2p7d9
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-03-07'
 column_slug: null

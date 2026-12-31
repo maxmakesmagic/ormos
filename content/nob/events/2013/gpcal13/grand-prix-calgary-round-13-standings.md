@@ -2,7 +2,6 @@
 id: ewca5aav
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-13-standings
 title: Grand Prix Calgary Round 13 Standings
 published: '2013-07-28'
 column_slug: null

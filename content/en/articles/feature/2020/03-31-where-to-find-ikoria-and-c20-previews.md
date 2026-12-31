@@ -2,7 +2,6 @@
 id: wakdkksn
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-31-where-to-find-ikoria-and-c20-previews
 title: Where to Find Ikoria and C20 Previews
 published: '2020-03-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zxkzmzng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-deck-lists-pro-tour-qualifier-top-8-extended
 title: 'Deck Lists: Pro Tour Qualifier Top 8, Extended'
 published: '2011-02-13'
 column_slug: event-coverage

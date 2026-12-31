@@ -2,7 +2,6 @@
 id: 092wceye
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-round-4-standings
 title: Round 4 Standings
 published: '2004-01-16'
 column_slug: event-coverage

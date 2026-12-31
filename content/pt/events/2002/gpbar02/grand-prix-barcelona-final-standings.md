@@ -2,7 +2,6 @@
 id: j1g9dk0b
 kind: event
 lang: pt
-path: /pt/events/2002/gpbar02/grand-prix-barcelona-final-standings
 title: Grand Prix Barcelona Final Standings
 published: null
 column_slug: null

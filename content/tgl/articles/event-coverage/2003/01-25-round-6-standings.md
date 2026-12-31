@@ -2,7 +2,6 @@
 id: nsv97wrb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-6-standings
 title: Round 6 Standings
 published: '2003-01-25'
 column_slug: event-coverage

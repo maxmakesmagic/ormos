@@ -2,7 +2,6 @@
 id: 7gf7g7rd
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-11-moons-of-mirrodin
 title: Moons of Mirrodin
 published: '2003-09-11'
 column_slug: arcana

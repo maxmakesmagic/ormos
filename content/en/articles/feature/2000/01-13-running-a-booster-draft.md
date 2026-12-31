@@ -2,7 +2,6 @@
 id: h4j1gszf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-13-running-a-booster-draft
 title: Running a Booster Draft
 published: '2000-01-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 37cymjxm
 kind: event
 lang: en
-path: /en/events/2008/auckland08/grand-prixauckland
 title: Grand Prix–Auckland
 published: null
 column_slug: null

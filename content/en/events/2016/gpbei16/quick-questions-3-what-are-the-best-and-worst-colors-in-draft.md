@@ -2,7 +2,6 @@
 id: dsdjem4w
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/quick-questions-3-what-are-the-best-and-worst-colors-in-draft
 title: 'Quick Questions #3: What are the best and worst colors in draft?'
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5k1resf1
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-challenge-2020-04-17/sealed-thb-block-challenge
 title: Sealed THB Block Challenge
 published: '2020-04-17'
 column_slug: null

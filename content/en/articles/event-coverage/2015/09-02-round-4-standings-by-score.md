@@ -2,7 +2,6 @@
 id: 3s06eh05
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-standings-by-score
 title: Round 4 Standings (By Score)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1jne46f5
 kind: event
 lang: en
-path: /en/events/2007/kualalumpur08-northamerica/pro-tour-kuala-lumpur-qualifier-season
 title: Pro Tour Kuala Lumpur Qualifier Season
 published: null
 column_slug: null

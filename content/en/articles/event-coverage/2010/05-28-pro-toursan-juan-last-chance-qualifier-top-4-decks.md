@@ -2,7 +2,6 @@
 id: n10ndw2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-pro-toursan-juan-last-chance-qualifier-top-4-decks
 title: Pro Tour–San Juan Last Chance Qualifier Top 4 Decks
 published: '2010-05-28'
 column_slug: event-coverage

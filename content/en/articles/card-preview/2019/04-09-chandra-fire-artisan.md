@@ -2,7 +2,6 @@
 id: yacwzx13
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-09-chandra-fire-artisan
 title: Chandra, Fire Artisan
 published: '2019-04-09'
 column_slug: card-preview

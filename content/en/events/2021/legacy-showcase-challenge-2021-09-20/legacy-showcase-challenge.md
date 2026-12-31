@@ -2,7 +2,6 @@
 id: waw3p01g
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2021-09-20/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2021-09-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1b6jx9fj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-26-dreams-of-rath
 title: Dreams of Rath
 published: '2005-05-26'
 column_slug: arcana

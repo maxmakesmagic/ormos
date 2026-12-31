@@ -2,7 +2,6 @@
 id: d0872jp0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-decklists-pt-los-angeles-2005-decklists
 title: 'Decklists: PT Los Angeles 2005 Decklists'
 published: '2005-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gy4nhqqq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-12-grand-prix-omaha-winning-decklist
 title: Grand Prix Omaha Winning Decklist
 published: '2015-01-12'
 column_slug: daily-deck

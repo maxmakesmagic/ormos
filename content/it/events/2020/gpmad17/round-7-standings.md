@@ -2,7 +2,6 @@
 id: jsz13zkc
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-12-09'
 column_slug: null

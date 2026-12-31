@@ -2,7 +2,6 @@
 id: ss56gw8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-round-9-bubble-match-round-up
 title: Round 9 Bubble-Match Round-Up
 published: '2014-01-20'
 column_slug: event-coverage

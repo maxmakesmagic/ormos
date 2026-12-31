@@ -2,7 +2,6 @@
 id: 02vnsc3q
 kind: event
 lang: pt
-path: /pt/events/2008/hollywood08-europe/pro-tour-hollywood-08-qualifiers
 title: Pro Tour Hollywood '08 - Qualifiers
 published: null
 column_slug: null

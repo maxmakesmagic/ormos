@@ -2,7 +2,6 @@
 id: 49jyy8w7
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r7m5afw7
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-trading-card-game-slider-2
 title: Trading Card Game Slider
 published: '2008-08-07'
 column_slug: feature

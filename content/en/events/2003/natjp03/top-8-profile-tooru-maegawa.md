@@ -2,7 +2,6 @@
 id: 25etqcbg
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-tooru-maegawa
 title: 'Top 8 Profile: Tooru Maegawa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: evhrhwwn
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-22-an-abridged-history-of-magic-by-mark-rosewater-2
 title: An Abridged History of Magic by Mark Rosewater
 published: '2013-08-22'
 column_slug: arcana

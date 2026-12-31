@@ -2,7 +2,6 @@
 id: 1qy6q2nm
 kind: event
 lang: en
-path: /en/events/2017/pthou/quarterfinals-7-paulo-vitor-damo-da-rosa-vs-9-seth-manfield
 title: 'Quarterfinals: (7) Paulo Vitor Damo da Rosa vs. (9) Seth Manfield'
 published: '2017-07-30'
 column_slug: null

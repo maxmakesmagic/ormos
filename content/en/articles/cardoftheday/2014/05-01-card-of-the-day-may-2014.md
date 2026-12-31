@@ -2,7 +2,6 @@
 id: xw0hvde8
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2014/05-01-card-of-the-day-may-2014
 title: Card of the Day - May, 2014
 published: '2014-05-01'
 column_slug: cardoftheday

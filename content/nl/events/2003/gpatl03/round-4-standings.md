@@ -2,7 +2,6 @@
 id: 3g6y5dpv
 kind: event
 lang: nl
-path: /nl/events/2003/gpatl03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

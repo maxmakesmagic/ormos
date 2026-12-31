@@ -2,7 +2,6 @@
 id: y3mwe3j0
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-solar-flare-with-ali-aintrazi
 title: 'Video Deck Tech: Solar Flare with Ali Aintrazi'
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1b3sd9z6
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-2-results
 title: Grand Prix Bangkok Round 2 Results
 published: '2013-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hf0jy53n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/02-11-using-real-world-data
 title: Using Real-World Data
 published: '2016-02-11'
 column_slug: latestdevelopments

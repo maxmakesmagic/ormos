@@ -2,7 +2,6 @@
 id: bdmdq5s2
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-11-gp-milan-to-move-forward-as-scheduled
 title: GP Milan to Move Forward as Scheduled
 published: '2014-12-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ry56swb8
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-04-bant-control
 title: Bant Control
 published: '2009-11-04'
 column_slug: feature

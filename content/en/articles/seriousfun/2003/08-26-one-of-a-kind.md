@@ -2,7 +2,6 @@
 id: 823rvctt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/08-26-one-of-a-kind
 title: One of a Kind
 published: '2003-08-26'
 column_slug: seriousfun

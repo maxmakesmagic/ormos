@@ -2,7 +2,6 @@
 id: 0763f92z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-justin-polin-vs-robert-thompson
 title: 'Quarterfinals: Justin Polin vs. Robert Thompson'
 published: '2000-01-01'
 column_slug: event-coverage

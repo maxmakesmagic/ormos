@@ -2,7 +2,6 @@
 id: b3pxpthd
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-16'
 column_slug: event-coverage

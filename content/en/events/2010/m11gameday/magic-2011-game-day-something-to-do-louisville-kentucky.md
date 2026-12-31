@@ -2,7 +2,6 @@
 id: c7awkp2p
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-something-to-do-louisville-kentucky
 title: 'Magic 2011 Game Day: Something To Do, Louisville, Kentucky'
 published: null
 column_slug: null

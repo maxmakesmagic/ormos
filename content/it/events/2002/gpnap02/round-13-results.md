@@ -2,7 +2,6 @@
 id: m2d6j9d8
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

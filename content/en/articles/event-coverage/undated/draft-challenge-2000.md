@@ -2,7 +2,6 @@
 id: 62cvh8ks
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-challenge-2000
 title: Draft Challenge 2000
 published: null
 column_slug: event-coverage

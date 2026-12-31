@@ -2,7 +2,6 @@
 id: wx0xdppp
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-13-not-so-good-at-getting-rid-of-them
 title: 'Round 13: Not So Good At Getting Rid of Them'
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zayqfxee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-12-2010-magic-online-world-championships-deck-lists
 title: 2010 Magic Online World Championships Deck Lists
 published: '2010-12-12'
 column_slug: event-coverage

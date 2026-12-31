@@ -2,7 +2,6 @@
 id: 92y363ka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-john-ormerod-vs-ryan-fuller
 title: 'Round 6 Feature Match: John Ormerod vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

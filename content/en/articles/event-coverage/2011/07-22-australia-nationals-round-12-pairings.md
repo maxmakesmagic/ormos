@@ -2,7 +2,6 @@
 id: fpsahe1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-12-pairings
 title: 'Australia Nationals: Round 12 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

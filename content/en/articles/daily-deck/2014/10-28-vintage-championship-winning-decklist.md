@@ -2,7 +2,6 @@
 id: bn3593hh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-28-vintage-championship-winning-decklist
 title: Vintage Championship Winning Decklist
 published: '2014-10-28'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 24qhzsv0
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-saturday-12-00-p-m-legacy-championships-at-a-glance
 title: Saturday, 12:00 p.m. – Legacy Championships at a Glance
 published: '2013-11-02'
 column_slug: feature

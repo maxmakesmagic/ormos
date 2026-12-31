@@ -2,7 +2,6 @@
 id: s0qk3dvf
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-15-feature-match-masashi-oiso-vs-nicolai-herzog
 title: 'Round 15 Feature Match: Masashi Oiso vs. Nicolai Herzog'
 published: null
 column_slug: null

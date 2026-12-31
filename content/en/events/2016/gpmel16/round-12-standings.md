@@ -2,7 +2,6 @@
 id: 1rcz9vgw
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-03-06'
 column_slug: null

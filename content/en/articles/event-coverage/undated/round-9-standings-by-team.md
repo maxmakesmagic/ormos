@@ -2,7 +2,6 @@
 id: p97p2akw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-standings-by-team
 title: Round 9 Standings (by Team)
 published: null
 column_slug: event-coverage

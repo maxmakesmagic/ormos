@@ -2,7 +2,6 @@
 id: 3mxy0fgq
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-24-dissension-sortable-spoiler
 title: Dissension Sortable Spoiler
 published: '2006-04-24'
 column_slug: feature

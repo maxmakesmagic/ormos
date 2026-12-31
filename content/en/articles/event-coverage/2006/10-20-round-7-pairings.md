@@ -2,7 +2,6 @@
 id: 7kjhwnqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-7-pairings
 title: Round 7 Pairings
 published: '2006-10-20'
 column_slug: event-coverage

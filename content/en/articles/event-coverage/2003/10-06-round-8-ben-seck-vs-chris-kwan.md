@@ -2,7 +2,6 @@
 id: m30q4wzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-06-round-8-ben-seck-vs-chris-kwan
 title: 'Round 8: Ben Seck vs. Chris Kwan'
 published: '2003-10-06'
 column_slug: event-coverage

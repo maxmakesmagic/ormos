@@ -2,7 +2,6 @@
 id: d3bdhqee
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/semifinal-nicholas-merrien-vs-immanuel-gerschenson
 title: 'Semifinal: Nicholas Merrien vs. Immanuel Gerschenson'
 published: '2015-02-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q9y5tb3j
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-torment
 title: 'Wise Words: Torment'
 published: null
 column_slug: event-coverage

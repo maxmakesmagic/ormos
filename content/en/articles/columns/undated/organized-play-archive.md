@@ -2,7 +2,6 @@
 id: vqqpea7a
 kind: article
 lang: en
-path: /en/articles/columns/undated/organized-play-archive
 title: Organized Play Archive
 published: null
 column_slug: columns

@@ -2,7 +2,6 @@
 id: y7hkhb1k
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-saturday-legacy-constructed
 title: 'Public Events: Saturday Legacy Constructed'
 published: '2010-12-12'
 column_slug: null

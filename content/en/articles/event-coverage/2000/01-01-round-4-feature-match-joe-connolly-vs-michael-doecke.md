@@ -2,7 +2,6 @@
 id: cg0hbf3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-joe-connolly-vs-michael-doecke
 title: 'Round 4 Feature Match: Joe Connolly vs. Michael Doecke'
 published: '2000-01-01'
 column_slug: event-coverage

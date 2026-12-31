@@ -2,7 +2,6 @@
 id: 8z9ja1cs
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/10-06-the-uyo-challenge
 title: The Uyo Challenge
 published: '2004-10-06'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: 18pzx94w
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/03-15-thank-you-sudden-shock-the-second-to-last-page
 title: 'Thank You, Sudden Shock: The Second-to-Last Page'
 published: '2007-03-15'
 column_slug: swimmingwithsharks

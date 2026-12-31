@@ -2,7 +2,6 @@
 id: 0mdenwtg
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-04-01'
 column_slug: null

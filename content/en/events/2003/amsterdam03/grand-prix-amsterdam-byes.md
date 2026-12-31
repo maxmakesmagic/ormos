@@ -2,7 +2,6 @@
 id: 03gshxht
 kind: event
 lang: en
-path: /en/events/2003/amsterdam03/grand-prix-amsterdam-byes
 title: Grand Prix Amsterdam Byes
 published: null
 column_slug: null

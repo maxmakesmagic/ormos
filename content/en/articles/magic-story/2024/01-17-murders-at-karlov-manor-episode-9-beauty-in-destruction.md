@@ -2,7 +2,6 @@
 id: f10j19cp
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-17-murders-at-karlov-manor-episode-9-beauty-in-destruction
 title: 'Murders at Karlov Manor | Episode 9: Beauty in Destruction'
 published: '2024-01-17'
 column_slug: magic-story

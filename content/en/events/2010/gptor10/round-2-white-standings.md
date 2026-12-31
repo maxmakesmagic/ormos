@@ -2,7 +2,6 @@
 id: 5k6b7p9v
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-2-white-standings
 title: Round 2 White Standings
 published: '2010-10-23'
 column_slug: null

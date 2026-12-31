@@ -2,7 +2,6 @@
 id: cyqmve6x
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-brennan-decandio-white-blue-god-pharaohs-gift
 title: 'Deck Tech with Brennan DeCandio: White-Blue God-Pharaoh''s Gift'
 published: '2017-07-28'
 column_slug: null

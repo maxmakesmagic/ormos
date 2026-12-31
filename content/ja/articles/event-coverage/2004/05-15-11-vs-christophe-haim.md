@@ -2,7 +2,6 @@
 id: 3gyyz444
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-11-vs-christophe-haim
 title: ラウンド 11：平林 和哉 vs. Christophe Haim
 published: '2004-05-15'
 column_slug: event-coverage

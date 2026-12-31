@@ -2,7 +2,6 @@
 id: hrybjq3b
 kind: event
 lang: it
-path: /it/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-2-pairings
 title: Pro Tour Return to Ravnica Round 2 Pairings
 published: '2012-10-19'
 column_slug: null

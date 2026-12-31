@@ -2,7 +2,6 @@
 id: shb214a2
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-1-standings
 title: Grand Prix Oklahoma City 2013 Round 1 Standings
 published: '2013-10-05'
 column_slug: null

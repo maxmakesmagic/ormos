@@ -2,7 +2,6 @@
 id: 2faaps67
 kind: event
 lang: de
-path: /de/events/2013/gpden13/grand-prix-denver-round-13-results
 title: Grand Prix Denver Round 13 Results
 published: '2013-01-06'
 column_slug: null

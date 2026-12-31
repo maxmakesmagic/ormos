@@ -2,7 +2,6 @@
 id: e6ttk5xg
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-18-recapping-the-standard-mocsbattle-of-the-simons
 title: Recapping the Standard MOCS—Battle of the Simons!
 published: '2016-02-18'
 column_slug: magiconline

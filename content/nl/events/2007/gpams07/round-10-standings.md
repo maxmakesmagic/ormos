@@ -2,7 +2,6 @@
 id: d6gj09qw
 kind: event
 lang: nl
-path: /nl/events/2007/gpams07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

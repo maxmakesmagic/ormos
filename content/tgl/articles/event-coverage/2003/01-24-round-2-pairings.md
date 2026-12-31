@@ -2,7 +2,6 @@
 id: z15yh6vm
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-24-round-2-pairings
 title: Round 2 Pairings
 published: '2003-01-24'
 column_slug: event-coverage

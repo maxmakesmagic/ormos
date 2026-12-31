@@ -2,7 +2,6 @@
 id: n84affdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-17-standard-master-standings
 title: 2016-17 Standard Master Standings
 published: null
 column_slug: event-coverage

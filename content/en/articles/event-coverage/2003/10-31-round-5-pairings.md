@@ -2,7 +2,6 @@
 id: 9nnxc5xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-5-pairings
 title: Round 5 Pairings
 published: '2003-10-31'
 column_slug: event-coverage

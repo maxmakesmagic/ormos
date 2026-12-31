@@ -2,7 +2,6 @@
 id: vc5zjsxm
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/03-16-live-coverage-of-2007-grand-prixkyoto
 title: Live Coverage of 2007 Grand Prix–Kyoto!
 published: '2007-03-16'
 column_slug: event-coverage

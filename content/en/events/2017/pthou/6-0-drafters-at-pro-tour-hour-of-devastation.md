@@ -2,7 +2,6 @@
 id: pzxjs85y
 kind: event
 lang: en
-path: /en/events/2017/pthou/6-0-drafters-at-pro-tour-hour-of-devastation
 title: 6-0 Drafters at Pro Tour Hour of Devastation
 published: '2017-07-29'
 column_slug: null

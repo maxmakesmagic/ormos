@@ -2,7 +2,6 @@
 id: 28390htj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/04-18-bound-by-haste
 title: Bound by Haste
 published: '2012-04-18'
 column_slug: buildingonabudget

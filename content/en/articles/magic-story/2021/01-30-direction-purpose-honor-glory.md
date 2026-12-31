@@ -2,7 +2,6 @@
 id: v35acap3
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-30-direction-purpose-honor-glory
 title: Direction. Purpose. Honor. Glory.
 published: '2021-01-30'
 column_slug: magic-story

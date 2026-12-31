@@ -2,7 +2,6 @@
 id: aj1f25hm
 kind: event
 lang: it
-path: /it/events/2002/gpphi02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

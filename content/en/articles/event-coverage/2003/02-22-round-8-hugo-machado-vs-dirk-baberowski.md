@@ -2,7 +2,6 @@
 id: h3jzs6kg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-8-hugo-machado-vs-dirk-baberowski
 title: 'Round 8: Hugo Machado vs. Dirk Baberowski'
 published: '2003-02-22'
 column_slug: event-coverage

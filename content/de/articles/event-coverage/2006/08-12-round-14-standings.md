@@ -2,7 +2,6 @@
 id: 51qxtezb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-14-standings
 title: Round 14 Standings
 published: '2006-08-12'
 column_slug: event-coverage

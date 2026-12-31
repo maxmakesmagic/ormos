@@ -2,7 +2,6 @@
 id: ddt5hnhc
 kind: event
 lang: lat
-path: /lat/events/2002/champs2002decks/2002-champs-decklists-3
 title: 2002 Champs Decklists
 published: null
 column_slug: null

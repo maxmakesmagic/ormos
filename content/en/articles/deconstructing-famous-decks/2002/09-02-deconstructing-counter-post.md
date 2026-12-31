@@ -2,7 +2,6 @@
 id: sw3vn6hv
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/09-02-deconstructing-counter-post
 title: Deconstructing Counter-Post
 published: '2002-09-02'
 column_slug: deconstructing-famous-decks

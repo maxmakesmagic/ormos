@@ -2,7 +2,6 @@
 id: d1s1p2x2
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

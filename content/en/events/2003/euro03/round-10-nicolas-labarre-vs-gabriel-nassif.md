@@ -2,7 +2,6 @@
 id: xk9jxhte
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-10-nicolas-labarre-vs-gabriel-nassif
 title: 'Round 10: Nicolas Labarre vs. Gabriel Nassif'
 published: null
 column_slug: null

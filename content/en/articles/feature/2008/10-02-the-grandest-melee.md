@@ -2,7 +2,6 @@
 id: dt0vtwwq
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-02-the-grandest-melee
 title: The Grandest Melee
 published: '2008-10-02'
 column_slug: feature

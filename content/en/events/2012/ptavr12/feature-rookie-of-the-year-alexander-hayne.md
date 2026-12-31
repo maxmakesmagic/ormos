@@ -2,7 +2,6 @@
 id: 31p4f870
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-rookie-of-the-year-alexander-hayne
 title: 'Feature: Rookie of the Year - Alexander Hayne'
 published: '2012-05-13'
 column_slug: null

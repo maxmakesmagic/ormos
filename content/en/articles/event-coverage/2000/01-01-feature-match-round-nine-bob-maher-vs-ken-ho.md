@@ -2,7 +2,6 @@
 id: 05v361w6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-nine-bob-maher-vs-ken-ho
 title: Feature Match Round Nine - Bob Maher vs. Ken Ho
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cxkfre53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-13-amiel-tenenbaum-vs-victor-van-den-broek
 title: 'Round 13: Amiel Tenenbaum vs. Victor van den Broek'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7dcfjpvd
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/06-25-instants-at-the-right-time
 title: Instants at the Right Time
 published: '2003-06-25'
 column_slug: learningcurve

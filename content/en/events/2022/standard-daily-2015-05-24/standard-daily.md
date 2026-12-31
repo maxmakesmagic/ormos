@@ -2,7 +2,6 @@
 id: 7h33m218
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-05-24/standard-daily
 title: Standard Daily
 published: '2015-05-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8x9n8tjr
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-18-20-years-from-now
 title: 20 Years from Now
 published: '1999-06-18'
 column_slug: feature

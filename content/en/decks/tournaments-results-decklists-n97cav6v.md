@@ -2,7 +2,6 @@
 id: n97cav6v
 kind: deck
 lang: en
-path: /en/decks/tournaments-results-decklists-n97cav6v
 title: Tournaments Results & Decklists
 published: null
 event_code: null

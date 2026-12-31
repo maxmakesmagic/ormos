@@ -2,7 +2,6 @@
 id: e92d8cw8
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/09-22-you-make-the-card-3-step-8-flavor-text-submission
 title: You Make the Card 3 Step 8 - Flavor Text Submission
 published: '2005-09-22'
 column_slug: youmakethecard3

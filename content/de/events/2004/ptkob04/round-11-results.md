@@ -2,7 +2,6 @@
 id: tdh160ke
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

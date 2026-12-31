@@ -2,7 +2,6 @@
 id: sjecqj5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-11-pairings
 title: Grand Prix Providence Round 11 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

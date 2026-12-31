@@ -2,7 +2,6 @@
 id: jy0wk67b
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-15-the-design-test
 title: The Design Test
 published: '2010-10-15'
 column_slug: greatdesignersearch2

@@ -2,7 +2,6 @@
 id: j2h5j077
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-premier-2022-10-02/pioneer-premier
 title: Pioneer Premier
 published: '2022-10-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pvsqrana
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-05-the-kitchen-sink
 title: The Kitchen Sink
 published: '2012-09-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gcm4st4v
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-14-round-11-results
 title: Round 11 Results
 published: '2002-07-14'
 column_slug: event-coverage

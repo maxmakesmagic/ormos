@@ -2,7 +2,6 @@
 id: tsfge482
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/day-one-recap
 title: Day One Recap
 published: null
 column_slug: null

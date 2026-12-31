@@ -2,7 +2,6 @@
 id: 0swr0yjt
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-05-02'
 column_slug: null

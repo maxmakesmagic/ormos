@@ -2,7 +2,6 @@
 id: 4m95kvgk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/07-03-developing-an-answer
 title: Developing an Answer
 published: '2009-07-03'
 column_slug: latestdevelopments

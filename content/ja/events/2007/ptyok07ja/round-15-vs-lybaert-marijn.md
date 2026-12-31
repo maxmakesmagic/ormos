@@ -2,7 +2,6 @@
 id: pefmqf5x
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-15-vs-lybaert-marijn
 title: 'Round 15 : 大礒 正嗣（広島） vs. Lybaert Marijn（ベルギー）'
 published: null
 column_slug: null

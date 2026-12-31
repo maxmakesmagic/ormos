@@ -2,7 +2,6 @@
 id: c8nf16tq
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-public-events-japan-vintage
 title: '2010 Magic: The Gathering World Championships Public Events: Japan Vintage
   Championship'
 published: '2010-12-12'

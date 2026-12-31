@@ -2,7 +2,6 @@
 id: 1xpx9nnq
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-18-wallpapers-of-the-week-goblin-bushwhacker-and-jace-the-mind-sculptor
 title: 'Wallpapers of the Week: Goblin Bushwhacker and Jace, the Mind Sculptor'
 published: '2009-12-18'
 column_slug: arcana

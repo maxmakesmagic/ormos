@@ -2,7 +2,6 @@
 id: k28dxswp
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-18-pairings
 title: Round 18 Pairings
 published: '2010-12-11'
 column_slug: null

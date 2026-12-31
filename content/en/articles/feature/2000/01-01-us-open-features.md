@@ -2,7 +2,6 @@
 id: 2tsgajhb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-features
 title: US Open Features
 published: '2000-01-01'
 column_slug: feature

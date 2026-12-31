@@ -2,7 +2,6 @@
 id: czjgzz7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jamie-was-right-about-everything-part-2
 title: 'Jamie Was Right About Everything: Part 2'
 published: null
 column_slug: event-coverage

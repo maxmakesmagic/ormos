@@ -2,7 +2,6 @@
 id: y0kpvk90
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/gerard-fabiano-wins-grand-prixphiladelphia
 title: Gerard Fabiano Wins Grand Prix–Philadelphia
 published: null
 column_slug: null

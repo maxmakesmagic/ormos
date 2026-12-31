@@ -2,7 +2,6 @@
 id: ttrpyac5
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2020-04-22/modern-premier
 title: Modern Premier
 published: '2020-04-22'
 column_slug: null

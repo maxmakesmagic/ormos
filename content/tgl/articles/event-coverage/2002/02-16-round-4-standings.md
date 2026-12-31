@@ -2,7 +2,6 @@
 id: 0z5n8sa7
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-4-standings
 title: Round 4 Standings
 published: '2002-02-16'
 column_slug: event-coverage

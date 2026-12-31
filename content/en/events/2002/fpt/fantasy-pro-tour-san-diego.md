@@ -2,7 +2,6 @@
 id: 7gctqg4j
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-san-diego
 title: Fantasy Pro Tour - San Diego
 published: '2002-01-09'
 column_slug: null

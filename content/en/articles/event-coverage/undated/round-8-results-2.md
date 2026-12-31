@@ -2,7 +2,6 @@
 id: 79wsmf2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-results-2
 title: Round 8 Results
 published: null
 column_slug: event-coverage

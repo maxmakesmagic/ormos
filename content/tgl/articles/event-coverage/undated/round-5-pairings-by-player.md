@@ -2,7 +2,6 @@
 id: ye8ac80k
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-5-pairings-by-player
 title: Round 5 Pairings (by Player)
 published: null
 column_slug: event-coverage

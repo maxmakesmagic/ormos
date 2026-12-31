@@ -2,7 +2,6 @@
 id: 5zk3abb3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-tcg-products-slider
 title: TCG Products Slider
 published: '2008-08-12'
 column_slug: feature

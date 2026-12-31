@@ -2,7 +2,6 @@
 id: xf23wwdr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-8-standings
 title: Grand Prix Warsaw Round 8 Standings
 published: '2013-08-10'
 column_slug: event-coverage

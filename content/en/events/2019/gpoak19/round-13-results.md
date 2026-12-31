@@ -2,7 +2,6 @@
 id: 2367pe5q
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-13-results
 title: Round 13 Results
 published: '2019-01-03'
 column_slug: null

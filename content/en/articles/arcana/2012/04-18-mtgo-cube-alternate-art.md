@@ -2,7 +2,6 @@
 id: 4wz74gap
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-18-mtgo-cube-alternate-art
 title: MTGO Cube Alternate Art
 published: '2012-04-18'
 column_slug: arcana

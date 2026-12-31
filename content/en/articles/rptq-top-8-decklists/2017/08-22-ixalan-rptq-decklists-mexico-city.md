@@ -2,7 +2,6 @@
 id: k3f3f0ky
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-mexico-city
 title: Ixalan RPTQ Decklists Mexico City
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

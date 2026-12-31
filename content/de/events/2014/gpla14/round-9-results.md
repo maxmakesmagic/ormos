@@ -2,7 +2,6 @@
 id: 2ync8gxx
 kind: event
 lang: de
-path: /de/events/2014/gpla14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-10-18'
 column_slug: null

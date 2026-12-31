@@ -2,7 +2,6 @@
 id: f560ahq2
 kind: article
 lang: en
-path: /en/articles/decks/2014/11-16-kevin-grove-grand-prix-madrid-2014-top-8
 title: KEVIN GROVE - GRAND PRIX MADRID 2014 TOP 8
 published: '2014-11-16'
 column_slug: decks

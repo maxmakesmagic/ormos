@@ -2,7 +2,6 @@
 id: grerz81x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/10-21-first-impressions
 title: First Impressions
 published: '2014-10-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: yxpgbp55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-14-results
 title: Round 14 Results
 published: '2003-05-10'
 column_slug: event-coverage

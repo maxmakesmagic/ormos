@@ -2,7 +2,6 @@
 id: 0ntgxx0y
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5r3zpmj7
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-18-jumpstart-release-delays
 title: Jumpstart Release Delays
 published: '2020-06-18'
 column_slug: feature

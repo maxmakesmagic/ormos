@@ -2,7 +2,6 @@
 id: vcq0ezcw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-kai-budde-vs-joost-vollebregt
 title: 'Semifinals: Kai Budde vs. Joost Vollebregt'
 published: '2015-12-18'
 column_slug: event-coverage

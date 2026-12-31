@@ -2,7 +2,6 @@
 id: yhpa1rz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-9-team-standings
 title: Round 9 Team Standings
 published: '2005-11-30'
 column_slug: event-coverage

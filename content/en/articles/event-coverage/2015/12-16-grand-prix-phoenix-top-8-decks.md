@@ -2,7 +2,6 @@
 id: k719a586
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-phoenix-top-8-decks
 title: Grand Prix Phoenix Top 8 Decks
 published: '2015-12-16'
 column_slug: event-coverage

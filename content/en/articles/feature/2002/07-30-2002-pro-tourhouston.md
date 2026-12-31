@@ -2,7 +2,6 @@
 id: w0pv570k
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-30-2002-pro-tourhouston
 title: 2002 Pro Tour–Houston
 published: '2002-07-30'
 column_slug: feature

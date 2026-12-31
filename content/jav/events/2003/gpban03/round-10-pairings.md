@@ -2,7 +2,6 @@
 id: j1vtdxjh
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

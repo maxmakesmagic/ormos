@@ -2,7 +2,6 @@
 id: gcsxed73
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-28-standard-naya-devotion
 title: Standard Naya Devotion
 published: '2015-05-28'
 column_slug: daily-deck

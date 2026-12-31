@@ -2,7 +2,6 @@
 id: 7mker4he
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-21-standard-challenge-559326613
 title: 'Standard Challenge #559326613'
 published: '2013-06-21'
 column_slug: magic-online-results

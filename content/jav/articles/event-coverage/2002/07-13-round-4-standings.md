@@ -2,7 +2,6 @@
 id: w27mvwpt
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-4-standings
 title: Round 4 Standings
 published: '2002-07-13'
 column_slug: event-coverage

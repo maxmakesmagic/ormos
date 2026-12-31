@@ -2,7 +2,6 @@
 id: g9rjnyzd
 kind: deck
 lang: en
-path: /en/decks/mol154400-g9rjnyzd
 title: Magic Online Premier Event Top 8 Decklists (mol154400)
 published: null
 event_code: null

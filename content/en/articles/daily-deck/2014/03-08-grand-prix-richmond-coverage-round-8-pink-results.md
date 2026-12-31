@@ -2,7 +2,6 @@
 id: 7nhdm8jp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-8-pink-results
 title: Grand Prix Richmond Coverage Round 8 Pink Results
 published: '2014-03-08'
 column_slug: daily-deck

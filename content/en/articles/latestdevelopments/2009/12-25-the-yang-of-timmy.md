@@ -2,7 +2,6 @@
 id: 6yk6w879
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/12-25-the-yang-of-timmy
 title: The Yang of Timmy
 published: '2009-12-25'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: xyy9rrrc
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/undefeated-draft-decklists-draft-2
 title: Undefeated Draft Decklists Draft 2
 published: null
 column_slug: null

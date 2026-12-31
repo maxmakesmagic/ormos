@@ -2,7 +2,6 @@
 id: txxzc1an
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/quick-interview-archive
 title: Quick Interview Archive
 published: null
 column_slug: event-coverage

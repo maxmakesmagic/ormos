@@ -2,7 +2,6 @@
 id: 46ws2m0j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-25-alli-medwins-second-chance
 title: Alli Medwin's Second Chance
 published: '2015-06-25'
 column_slug: daily-deck

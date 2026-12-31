@@ -2,7 +2,6 @@
 id: fes64229
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-world-championships-team-results-round-2-results
 title: World Championships Team Results Round 2 Results
 published: '2011-11-17'
 column_slug: event-coverage

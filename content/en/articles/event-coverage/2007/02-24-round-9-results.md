@@ -2,7 +2,6 @@
 id: 6d8rpz9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-9-results
 title: Round 9 Results
 published: '2007-02-24'
 column_slug: event-coverage

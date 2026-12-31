@@ -2,7 +2,6 @@
 id: pcy0y5t0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-round-1-getting-a-grip
 title: 'Round 1: Getting a Grip'
 published: '2014-02-21'
 column_slug: daily-deck

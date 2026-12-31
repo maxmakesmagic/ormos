@@ -2,7 +2,6 @@
 id: xpnzfb7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-pro-tour-amsterdam-public-events-saturday-legacy-top-8
 title: 'Pro Tour-Amsterdam Public Events: Saturday Legacy Top 8'
 published: '2010-09-04'
 column_slug: event-coverage

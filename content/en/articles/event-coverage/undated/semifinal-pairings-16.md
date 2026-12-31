@@ -2,7 +2,6 @@
 id: fgk4ct4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-16
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ft5rryp
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/06-28-im-mr-100-below
 title: I’m Mr. 100 Below
 published: '2006-06-28'
 column_slug: savortheflavor

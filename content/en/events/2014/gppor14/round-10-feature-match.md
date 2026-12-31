@@ -2,7 +2,6 @@
 id: 83c7v0sh
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-10-feature-match
 title: ROUND 10 FEATURE MATCH
 published: '2014-08-10'
 column_slug: null

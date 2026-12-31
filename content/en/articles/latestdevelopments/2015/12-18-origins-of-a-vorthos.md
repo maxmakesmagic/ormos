@@ -2,7 +2,6 @@
 id: de44skb6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/12-18-origins-of-a-vorthos
 title: Origins of a Vorthos
 published: '2015-12-18'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 92bvb2f7
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/archetype-breakdown-for-pro-tour-gatecrash
 title: Archetype Breakdown for Pro Tour Gatecrash
 published: '2013-02-17'
 column_slug: null

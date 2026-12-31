@@ -2,7 +2,6 @@
 id: frbhw90s
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-05-29'
 column_slug: null

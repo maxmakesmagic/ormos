@@ -2,7 +2,6 @@
 id: 6hykj65q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-the-brockafellars-parker-vs-original-slackers-crnobori
 title: '決勝: The Brockafellars (Parker) vs. Original Slackers (Crnobori)'
 published: '2003-09-14'
 column_slug: event-coverage

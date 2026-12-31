@@ -2,7 +2,6 @@
 id: jpr6pbyd
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-10-2008-grand-prixdenver-round-10-standings
 title: 2008 Grand Prix–Denver Round 10 Standings
 published: '2008-08-10'
 column_slug: event-coverage

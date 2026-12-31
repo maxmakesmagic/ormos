@@ -2,7 +2,6 @@
 id: p7sp5drm
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

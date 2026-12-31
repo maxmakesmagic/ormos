@@ -2,7 +2,6 @@
 id: egcb90a7
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-03-18/pauper-challenge
 title: Pauper Challenge
 published: '2019-03-18'
 column_slug: null

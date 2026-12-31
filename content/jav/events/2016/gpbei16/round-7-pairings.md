@@ -2,7 +2,6 @@
 id: rxm34eh5
 kind: event
 lang: jav
-path: /jav/events/2016/gpbei16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-04-16'
 column_slug: null

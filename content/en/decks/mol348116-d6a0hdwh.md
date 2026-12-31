@@ -2,7 +2,6 @@
 id: d6a0hdwh
 kind: deck
 lang: en
-path: /en/decks/mol348116-d6a0hdwh
 title: Magic Online Premier Event Top 8 Decklists (mol348116)
 published: null
 event_code: null

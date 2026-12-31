@@ -2,7 +2,6 @@
 id: 502ppbtj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/09-14-splinterfright
 title: Splinterfright
 published: '2011-09-14'
 column_slug: buildingonabudget

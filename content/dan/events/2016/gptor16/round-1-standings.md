@@ -2,7 +2,6 @@
 id: frvjd7nd
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-04-30'
 column_slug: null

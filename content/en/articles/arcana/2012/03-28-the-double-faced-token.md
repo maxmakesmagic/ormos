@@ -2,7 +2,6 @@
 id: j6erzv3t
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-28-the-double-faced-token
 title: The Double-Faced Token
 published: '2012-03-28'
 column_slug: arcana

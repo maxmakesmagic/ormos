@@ -2,7 +2,6 @@
 id: pz9gkpbv
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-round-1-results
 title: Round 1 Results
 published: '2016-01-05'
 column_slug: feature

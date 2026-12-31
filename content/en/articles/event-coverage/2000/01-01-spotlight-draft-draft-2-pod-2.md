@@ -2,7 +2,6 @@
 id: pc04ee0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-spotlight-draft-draft-2-pod-2
 title: 'Spotlight Draft: Draft 2, Pod 2'
 published: '2000-01-01'
 column_slug: event-coverage

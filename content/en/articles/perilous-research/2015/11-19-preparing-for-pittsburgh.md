@@ -2,7 +2,6 @@
 id: jxp9mx79
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/11-19-preparing-for-pittsburgh
 title: Preparing for Pittsburgh
 published: '2015-11-19'
 column_slug: perilous-research

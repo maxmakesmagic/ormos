@@ -2,7 +2,6 @@
 id: 3wm7gj4c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/04-11-the-vapor-ops-test
 title: The Vapor Ops Test
 published: '2003-04-11'
 column_slug: latestdevelopments

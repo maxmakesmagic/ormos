@@ -2,7 +2,6 @@
 id: vtdv3t48
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-team-challenge-2000-finals-pictures
 title: 'Magic: The Gathering Team Challenge 2000 Finals Pictures'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fhp07wg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-peter-szigeti-vs-louis-boileau
 title: Quarterfinals - Peter Szigeti vs. Louis Boileau
 published: '2000-01-01'
 column_slug: event-coverage

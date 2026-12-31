@@ -2,7 +2,6 @@
 id: t0fw5asn
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/05-08-paris-atlantic-city-and-more
 title: Paris, Atlantic City, and More
 published: '2015-05-08'
 column_slug: viewing-guide

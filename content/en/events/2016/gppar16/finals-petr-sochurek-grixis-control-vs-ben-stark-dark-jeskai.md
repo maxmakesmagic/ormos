@@ -2,7 +2,6 @@
 id: 0m9zv0rg
 kind: event
 lang: en
-path: /en/events/2016/gppar16/finals-petr-sochurek-grixis-control-vs-ben-stark-dark-jeskai
 title: 'Finals: Petr Sochůrek (Grixis Control) vs. Ben Stark (Dark Jeskai)'
 published: '2016-03-20'
 column_slug: null

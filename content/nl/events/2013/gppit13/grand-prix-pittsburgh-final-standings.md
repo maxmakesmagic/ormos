@@ -2,7 +2,6 @@
 id: 7sh2t3k5
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-final-standings
 title: Grand Prix Pittsburgh Final Standings
 published: '2013-03-24'
 column_slug: null

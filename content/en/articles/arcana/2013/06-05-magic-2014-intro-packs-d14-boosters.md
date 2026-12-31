@@ -2,7 +2,6 @@
 id: s11yw9ws
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-05-magic-2014-intro-packs-d14-boosters
 title: Magic 2014 Intro Packs & D14 Boosters
 published: '2013-06-05'
 column_slug: arcana

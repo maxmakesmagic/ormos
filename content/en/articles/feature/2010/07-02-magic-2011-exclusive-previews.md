@@ -2,7 +2,6 @@
 id: r895hsbj
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-02-magic-2011-exclusive-previews
 title: Magic 2011 Exclusive Previews
 published: '2010-07-02'
 column_slug: feature

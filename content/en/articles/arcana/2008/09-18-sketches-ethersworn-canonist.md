@@ -2,7 +2,6 @@
 id: 5cf12xe0
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-18-sketches-ethersworn-canonist
 title: 'Sketches: Ethersworn Canonist'
 published: '2008-09-18'
 column_slug: arcana

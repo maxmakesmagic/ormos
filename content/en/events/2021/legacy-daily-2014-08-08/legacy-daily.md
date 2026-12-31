@@ -2,7 +2,6 @@
 id: khnfscgv
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2014-08-08/legacy-daily
 title: Legacy Daily
 published: '2014-08-08'
 column_slug: null

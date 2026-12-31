@@ -2,7 +2,6 @@
 id: mdv99ty3
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-01-07'
 column_slug: null

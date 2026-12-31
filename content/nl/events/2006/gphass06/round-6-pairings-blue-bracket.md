@@ -2,7 +2,6 @@
 id: deky6dd4
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-6-pairings-blue-bracket
 title: 'Round 6: Pairings (Blue Bracket)'
 published: null
 column_slug: null

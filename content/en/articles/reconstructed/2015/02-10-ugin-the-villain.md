@@ -2,7 +2,6 @@
 id: g823jqrh
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/02-10-ugin-the-villain
 title: Ugin the Villain
 published: '2015-02-10'
 column_slug: reconstructed

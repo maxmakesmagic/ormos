@@ -2,7 +2,6 @@
 id: vs61ajnv
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-10-round-10-pairings
 title: Round 10 Pairings
 published: '2006-09-10'
 column_slug: event-coverage

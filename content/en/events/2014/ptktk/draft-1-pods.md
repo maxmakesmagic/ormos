@@ -2,7 +2,6 @@
 id: 8p0jm3z9
 kind: event
 lang: en
-path: /en/events/2014/ptktk/draft-1-pods
 title: DRAFT 1 PODS
 published: '2014-10-10'
 column_slug: null

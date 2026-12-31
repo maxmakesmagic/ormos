@@ -2,7 +2,6 @@
 id: pwb9ps4s
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-17-wallpaper-of-the-week-soul-burn
 title: 'Wallpaper of the Week: Soul Burn'
 published: '2003-10-17'
 column_slug: arcana

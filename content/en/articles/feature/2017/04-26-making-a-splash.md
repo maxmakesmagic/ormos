@@ -2,7 +2,6 @@
 id: tam6m37r
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-26-making-a-splash
 title: Making a Splash
 published: '2017-04-26'
 column_slug: feature

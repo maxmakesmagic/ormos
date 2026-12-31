@@ -2,7 +2,6 @@
 id: 97dfeatq
 kind: event
 lang: en
-path: /en/events/2019/modern-event-2019-03-29/modern-event
 title: Modern Event
 published: '2019-03-29'
 column_slug: null

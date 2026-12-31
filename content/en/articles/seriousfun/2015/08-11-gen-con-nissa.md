@@ -2,7 +2,6 @@
 id: 6xk5ycvw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/08-11-gen-con-nissa
 title: Gen Con Nissa
 published: '2015-08-11'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 7hw8ppwz
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-11-12'
 column_slug: null

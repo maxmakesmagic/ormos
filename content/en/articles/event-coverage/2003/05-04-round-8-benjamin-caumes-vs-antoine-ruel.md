@@ -2,7 +2,6 @@
 id: 4j95rnaa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-8-benjamin-caumes-vs-antoine-ruel
 title: 'Round 8: Benjamin Caumes vs. Antoine Ruel'
 published: '2003-05-04'
 column_slug: event-coverage

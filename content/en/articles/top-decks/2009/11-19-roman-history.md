@@ -2,7 +2,6 @@
 id: 0sfj0038
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/11-19-roman-history
 title: Roman History
 published: '2009-11-19'
 column_slug: top-decks

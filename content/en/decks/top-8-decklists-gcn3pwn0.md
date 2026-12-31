@@ -2,7 +2,6 @@
 id: gcn3pwn0
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-gcn3pwn0
 title: Top 8 Decklists
 published: 2015-02-15
 event_code: null

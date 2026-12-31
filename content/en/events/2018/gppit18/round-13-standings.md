@@ -2,7 +2,6 @@
 id: rqq4rzqy
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-13-standings
 title: Round 13 Standings
 published: '2018-06-21'
 column_slug: null

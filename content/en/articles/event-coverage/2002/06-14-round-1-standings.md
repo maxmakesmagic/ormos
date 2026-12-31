@@ -2,7 +2,6 @@
 id: xvywewng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-1-standings
 title: Round 1 Standings
 published: '2002-06-14'
 column_slug: event-coverage

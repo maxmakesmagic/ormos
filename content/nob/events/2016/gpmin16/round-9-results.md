@@ -2,7 +2,6 @@
 id: g6pp3nzk
 kind: event
 lang: nob
-path: /nob/events/2016/gpmin16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-05-29'
 column_slug: null

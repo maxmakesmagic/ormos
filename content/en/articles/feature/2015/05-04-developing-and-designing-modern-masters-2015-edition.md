@@ -2,7 +2,6 @@
 id: nfy33mtp
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-04-developing-and-designing-modern-masters-2015-edition
 title: Developing and Designing Modern Masters 2015 Edition
 published: '2015-05-04'
 column_slug: feature

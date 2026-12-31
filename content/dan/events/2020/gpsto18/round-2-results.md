@@ -2,7 +2,6 @@
 id: 7rwgaraa
 kind: event
 lang: dan
-path: /dan/events/2020/gpsto18/round-2-results
 title: Round 2 Results
 published: '2018-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 82d0qtgm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-round-5-when-lands-attack
 title: 'Pro Tour–San Diego Round 5: When Lands Attack'
 published: '2010-02-19'
 column_slug: event-coverage

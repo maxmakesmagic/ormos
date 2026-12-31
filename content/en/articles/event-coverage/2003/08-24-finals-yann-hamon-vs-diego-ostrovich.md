@@ -2,7 +2,6 @@
 id: zbjpr2yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-finals-yann-hamon-vs-diego-ostrovich
 title: 'Finals: Yann Hamon vs. Diego Ostrovich'
 published: '2003-08-24'
 column_slug: event-coverage

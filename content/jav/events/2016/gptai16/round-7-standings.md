@@ -2,7 +2,6 @@
 id: jt584dkv
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-06-25'
 column_slug: null

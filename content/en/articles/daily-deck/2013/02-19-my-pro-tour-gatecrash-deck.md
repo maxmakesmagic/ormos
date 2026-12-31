@@ -2,7 +2,6 @@
 id: pvtjnn0p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-19-my-pro-tour-gatecrash-deck
 title: My Pro Tour Gatecrash Deck
 published: '2013-02-19'
 column_slug: daily-deck

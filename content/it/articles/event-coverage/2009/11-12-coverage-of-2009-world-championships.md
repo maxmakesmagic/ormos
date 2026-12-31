@@ -2,7 +2,6 @@
 id: qez9xehx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-12-coverage-of-2009-world-championships
 title: Coverage of 2009 World Championships
 published: '2009-11-12'
 column_slug: event-coverage

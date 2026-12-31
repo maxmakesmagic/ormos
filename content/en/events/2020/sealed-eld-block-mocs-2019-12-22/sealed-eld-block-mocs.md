@@ -2,7 +2,6 @@
 id: 70jz36s6
 kind: event
 lang: en
-path: /en/events/2020/sealed-eld-block-mocs-2019-12-22/sealed-eld-block-mocs
 title: Sealed ELD Block MOCS
 published: '2019-12-22'
 column_slug: null

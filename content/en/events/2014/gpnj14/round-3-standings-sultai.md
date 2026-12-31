@@ -2,7 +2,6 @@
 id: 5b5mc2ab
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-3-standings-sultai
 title: ROUND 3 STANDINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

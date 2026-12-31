@@ -2,7 +2,6 @@
 id: 2grvq4qk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/04-27-getting-big
 title: Getting Big
 published: '2010-04-27'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: xbyqdqzz
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-2-pairings
 title: Round 2 Pairings
 published: '2011-07-22'
 column_slug: null

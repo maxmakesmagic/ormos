@@ -2,7 +2,6 @@
 id: nt8ckzyp
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-13-pairings-5
 title: Round 13 Pairings
 published: null
 column_slug: null

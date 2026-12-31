@@ -2,7 +2,6 @@
 id: bvw9rty5
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2015-07-30/legacy-daily
 title: Legacy Daily
 published: '2015-07-30'
 column_slug: null

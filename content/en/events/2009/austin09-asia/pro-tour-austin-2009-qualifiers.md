@@ -2,7 +2,6 @@
 id: fq5w99a6
 kind: event
 lang: en
-path: /en/events/2009/austin09-asia/pro-tour-austin-2009-qualifiers
 title: Pro Tour Austin 2009 - Qualifiers
 published: null
 column_slug: null

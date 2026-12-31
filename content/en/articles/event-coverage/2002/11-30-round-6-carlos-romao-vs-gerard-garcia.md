@@ -2,7 +2,6 @@
 id: 8gcaa1yy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-6-carlos-romao-vs-gerard-garcia
 title: 'Round 6: Carlos Romão vs. Gérard Garcia'
 published: '2002-11-30'
 column_slug: event-coverage

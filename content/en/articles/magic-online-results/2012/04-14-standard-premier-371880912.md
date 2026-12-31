@@ -2,7 +2,6 @@
 id: m2nyqnem
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/04-14-standard-premier-371880912
 title: 'Standard Premier #371880912'
 published: '2012-04-14'
 column_slug: magic-online-results

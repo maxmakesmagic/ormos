@@ -2,7 +2,6 @@
 id: tzh3ybf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-quarterfinals-2
 title: Quarterfinals
 published: '2004-06-27'
 column_slug: event-coverage

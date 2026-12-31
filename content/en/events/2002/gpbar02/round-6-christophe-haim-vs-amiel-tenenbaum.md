@@ -2,7 +2,6 @@
 id: fs8adk0j
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-6-christophe-haim-vs-amiel-tenenbaum
 title: 'Round 6: Christophe Haim vs. Amiel Tenenbaum'
 published: null
 column_slug: null

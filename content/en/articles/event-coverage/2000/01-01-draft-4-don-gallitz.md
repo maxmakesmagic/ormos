@@ -2,7 +2,6 @@
 id: rsr1rj8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-don-gallitz
 title: 'Draft 4: Don Gallitz'
 published: '2000-01-01'
 column_slug: event-coverage

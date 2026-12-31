@@ -2,7 +2,6 @@
 id: f8amj1dt
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-day-1-standard-deck-breakdown
 title: 'Feature: Day 1 Standard Deck Breakdown'
 published: null
 column_slug: null

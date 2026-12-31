@@ -2,7 +2,6 @@
 id: 2exwh8b3
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-6-two-masters-going-at-it
 title: 'Round 6: ''Two Masters Going At It'''
 published: null
 column_slug: null

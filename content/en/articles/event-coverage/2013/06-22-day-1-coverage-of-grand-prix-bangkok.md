@@ -2,7 +2,6 @@
 id: 284cxset
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-22-day-1-coverage-of-grand-prix-bangkok
 title: Day 1 Coverage of Grand Prix Bangkok
 published: '2013-06-22'
 column_slug: event-coverage

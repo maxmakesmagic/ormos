@@ -2,7 +2,6 @@
 id: x9h2e8jj
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-01-2007-champs-promo-cards-2hg-limited-champs-2
 title: '2007 Champs Promo Cards: 2HG Limited Champs'
 published: '2007-03-01'
 column_slug: arcana

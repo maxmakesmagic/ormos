@@ -2,7 +2,6 @@
 id: bsw6ywhj
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-16-dancing-in-the-dark-ascension-part-2
 title: Dancing in the Dark Ascension, Part 2
 published: '2012-01-16'
 column_slug: feature

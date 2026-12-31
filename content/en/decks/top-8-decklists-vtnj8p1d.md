@@ -2,7 +2,6 @@
 id: vtnj8p1d
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-vtnj8p1d
 title: TOP 8 DECKLISTS
 published: 2016-08-01
 event_code: null

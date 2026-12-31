@@ -2,7 +2,6 @@
 id: jmjmckk2
 kind: event
 lang: ja
-path: /ja/events/2007/kyoto07/grand-prixkyoto
 title: グランプリ京都
 published: null
 column_slug: null

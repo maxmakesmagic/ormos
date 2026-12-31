@@ -2,7 +2,6 @@
 id: rejydf02
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-16-heros-path-faq-2
 title: Hero's Path FAQ
 published: '2013-09-16'
 column_slug: feature

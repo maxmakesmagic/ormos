@@ -2,7 +2,6 @@
 id: 92s1ew94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-10-gab-tsang-vs-matt-vienneau
 title: 'Round 10: Gab Tsang vs. Matt Vienneau'
 published: '2002-06-15'
 column_slug: event-coverage

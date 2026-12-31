@@ -2,7 +2,6 @@
 id: vengh52g
 kind: event
 lang: en
-path: /en/events/2006/worlds06/deck-tech-dirty-kitty
 title: 'Deck Tech: "Dirty Kitty"'
 published: null
 column_slug: null

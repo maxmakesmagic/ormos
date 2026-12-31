@@ -2,7 +2,6 @@
 id: 65qrah6r
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/10-23-i-am-ironman
 title: I . . . AM . . . IRONMAN!
 published: '2003-10-23'
 column_slug: houseofcards

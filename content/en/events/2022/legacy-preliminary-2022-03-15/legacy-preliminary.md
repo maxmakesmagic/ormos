@@ -2,7 +2,6 @@
 id: v03pp46k
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-03-15/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-03-15'
 column_slug: null

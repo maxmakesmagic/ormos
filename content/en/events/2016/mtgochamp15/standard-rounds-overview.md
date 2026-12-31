@@ -2,7 +2,6 @@
 id: hmszk0xw
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/standard-rounds-overview
 title: Standard Rounds Overview
 published: '2016-05-14'
 column_slug: null

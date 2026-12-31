@@ -2,7 +2,6 @@
 id: cg570yct
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tc9jhnmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2011-voting-results
 title: HALL OF FAME 2011 VOTING RESULTS
 published: null
 column_slug: event-coverage

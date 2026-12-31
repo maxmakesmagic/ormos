@@ -2,7 +2,6 @@
 id: rhrkh2k0
 kind: event
 lang: swe
-path: /swe/events/2012/gpsj12/grand-prix-san-jose-round-2-pairings
 title: Grand Prix San Jose Round 2 Pairings
 published: '2012-10-13'
 column_slug: null

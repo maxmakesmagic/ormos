@@ -2,7 +2,6 @@
 id: kbcq8q78
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-4-results
 title: 'Grand Prix–Houston: Round 4 Results'
 published: '2010-04-03'
 column_slug: null

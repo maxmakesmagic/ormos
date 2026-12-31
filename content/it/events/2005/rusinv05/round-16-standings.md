@@ -2,7 +2,6 @@
 id: fydcrrdm
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4wsz9tzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-top-5-cards
 title: Top 5 Cards
 published: '2014-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bvbkyzme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-final-standings
 title: Final Standings
 published: '2005-10-16'
 column_slug: event-coverage

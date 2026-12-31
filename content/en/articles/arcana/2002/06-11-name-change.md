@@ -2,7 +2,6 @@
 id: hnd2dm2q
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-11-name-change
 title: Name/Change
 published: '2002-06-11'
 column_slug: arcana

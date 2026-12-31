@@ -2,7 +2,6 @@
 id: p9j41mjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-19-draft-one-reports-from-the-floor
 title: 'Draft One: Reports From the Floor'
 published: '2006-10-19'
 column_slug: event-coverage

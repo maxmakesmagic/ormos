@@ -2,7 +2,6 @@
 id: s84389qw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-top-32-draft-mike-turian-and-craig-krempals
 title: 'Top 32 Draft: Mike Turian and Craig Krempals'
 published: '2002-11-08'
 column_slug: event-coverage

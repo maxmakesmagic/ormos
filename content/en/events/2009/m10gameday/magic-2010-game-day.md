@@ -2,7 +2,6 @@
 id: xgxefxyq
 kind: event
 lang: en
-path: /en/events/2009/m10gameday/magic-2010-game-day
 title: Magic 2010 Game Day
 published: null
 column_slug: null

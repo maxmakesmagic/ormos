@@ -2,7 +2,6 @@
 id: s23a1ff5
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-02-06'
 column_slug: null

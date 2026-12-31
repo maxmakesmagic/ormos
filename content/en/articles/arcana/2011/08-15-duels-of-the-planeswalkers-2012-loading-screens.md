@@ -2,7 +2,6 @@
 id: 8se36y1s
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-15-duels-of-the-planeswalkers-2012-loading-screens
 title: Duels of the Planeswalkers 2012 Loading Screens
 published: '2011-08-15'
 column_slug: arcana

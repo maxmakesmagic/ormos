@@ -2,7 +2,6 @@
 id: 9w4kkzv3
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-8-magnus-lantto-esper-planeswalkers-vs-ryoichi-tamada-jeskai
 title: 'Round 8: Magnus Lantto (Esper Planeswalkers) vs. Ryoichi Tamada (Jeskai)'
 published: '2015-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6tne03bk
 kind: event
 lang: dan
-path: /dan/events/2004/gpboc04/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

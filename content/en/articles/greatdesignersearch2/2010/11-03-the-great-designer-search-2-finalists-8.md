@@ -2,7 +2,6 @@
 id: mt9p99tw
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-finalists-8
 title: The Great Designer Search 2 Finalists
 published: '2010-11-03'
 column_slug: greatdesignersearch2

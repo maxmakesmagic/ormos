@@ -2,7 +2,6 @@
 id: vbe1k5s2
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

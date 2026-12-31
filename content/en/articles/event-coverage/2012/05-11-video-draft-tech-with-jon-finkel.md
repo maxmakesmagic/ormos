@@ -2,7 +2,6 @@
 id: vweyb72j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-draft-tech-with-jon-finkel
 title: Video Draft Tech with Jon Finkel
 published: '2012-05-11'
 column_slug: event-coverage

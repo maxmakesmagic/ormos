@@ -2,7 +2,6 @@
 id: yn4nzc9n
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-14-enemy-mine
 title: 'Round 14: Enemy Mine'
 published: null
 column_slug: null

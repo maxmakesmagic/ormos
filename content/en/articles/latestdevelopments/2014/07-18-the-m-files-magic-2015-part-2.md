@@ -2,7 +2,6 @@
 id: bg43gyek
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/07-18-the-m-files-magic-2015-part-2
 title: 'The M Files: Magic 2015, Part 2'
 published: '2014-07-18'
 column_slug: latestdevelopments

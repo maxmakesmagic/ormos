@@ -2,7 +2,6 @@
 id: z9jz1580
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/11-17-preserving-the-coolness-of-legends
 title: Preserving the Coolness of Legends
 published: '2006-11-17'
 column_slug: latestdevelopments

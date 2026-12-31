@@ -2,7 +2,6 @@
 id: nwacc3bt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-9-phoenix-foundation-vs-www-mtgplanet-com
 title: 'Round 9: Phoenix Foundation vs. www.mtgplanet.com'
 published: '2002-09-28'
 column_slug: event-coverage

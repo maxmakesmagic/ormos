@@ -2,7 +2,6 @@
 id: syd9cjwz
 kind: event
 lang: en
-path: /en/events/2015/gphk15/sights-and-sounds
 title: Sights and Sounds
 published: '2015-08-08'
 column_slug: null

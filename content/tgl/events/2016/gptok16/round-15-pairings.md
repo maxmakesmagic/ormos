@@ -2,7 +2,6 @@
 id: 70speqyt
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-05-08'
 column_slug: null

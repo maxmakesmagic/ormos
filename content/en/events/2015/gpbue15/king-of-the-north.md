@@ -2,7 +2,6 @@
 id: vdp2mchk
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/king-of-the-north
 title: King of the North
 published: '2015-06-27'
 column_slug: null

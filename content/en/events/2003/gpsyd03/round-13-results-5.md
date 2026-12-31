@@ -2,7 +2,6 @@
 id: w6paxse8
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-13-results-5
 title: Round 13 Results
 published: null
 column_slug: null

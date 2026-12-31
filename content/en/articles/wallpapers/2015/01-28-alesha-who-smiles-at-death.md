@@ -2,7 +2,6 @@
 id: v5dh0rxb
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/01-28-alesha-who-smiles-at-death
 title: Alesha, Who Smiles at Death
 published: '2015-01-28'
 column_slug: wallpapers

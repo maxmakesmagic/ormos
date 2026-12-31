@@ -2,7 +2,6 @@
 id: kexxr3p8
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-11-pairings
 title: Round 11 Pairings
 published: '2019-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xvacgbpv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/carlos-romao-1
 title: インタビュー：Carlos Romao ～ パート１
 published: null
 column_slug: event-coverage

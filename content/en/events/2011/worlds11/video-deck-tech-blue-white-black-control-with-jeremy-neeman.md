@@ -2,7 +2,6 @@
 id: z95hp226
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-blue-white-black-control-with-jeremy-neeman
 title: 'Video Deck Tech: Blue-white-black Control with Jeremy Neeman'
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 22j5824j
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-11-object-of-affection-vs-cleemans-fan-club
 title: 'Round 11: Object of Affection vs. Cleeman’s Fan Club'
 published: null
 column_slug: null

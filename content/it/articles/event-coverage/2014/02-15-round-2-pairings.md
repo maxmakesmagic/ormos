@@ -2,7 +2,6 @@
 id: fncsmr57
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-2-pairings
 title: Round 2 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

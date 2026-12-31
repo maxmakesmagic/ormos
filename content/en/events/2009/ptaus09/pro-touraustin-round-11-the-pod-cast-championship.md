@@ -2,7 +2,6 @@
 id: 684g41hx
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-11-the-pod-cast-championship
 title: 'Pro Tour–Austin Round 11: The Pod-cast Championship'
 published: '2009-10-17'
 column_slug: null

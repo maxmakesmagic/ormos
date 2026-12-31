@@ -2,7 +2,6 @@
 id: 22yrr99q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-19-2010-national-qualifiers-massachusetts-standard
 title: '2010 National Qualifiers: Massachusetts, Standard'
 published: '2010-05-19'
 column_slug: event-coverage

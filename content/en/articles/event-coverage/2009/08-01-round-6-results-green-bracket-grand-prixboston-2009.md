@@ -2,7 +2,6 @@
 id: acqh2tap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-01-round-6-results-green-bracket-grand-prixboston-2009
 title: Round 6 Results - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: event-coverage

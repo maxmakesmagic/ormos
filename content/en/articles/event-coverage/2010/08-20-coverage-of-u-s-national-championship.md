@@ -2,7 +2,6 @@
 id: hcxjrvtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-coverage-of-u-s-national-championship
 title: Coverage of U.S. National Championship
 published: '2010-08-20'
 column_slug: event-coverage

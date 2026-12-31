@@ -2,7 +2,6 @@
 id: nc4z2x0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-pairings-by-player-3
 title: Round 9 Pairings by Player
 published: '2015-12-16'
 column_slug: event-coverage

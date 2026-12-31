@@ -2,7 +2,6 @@
 id: txnfqaqn
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-1ere-ronde
 title: 1ere Ronde
 published: '2000-01-01'
 column_slug: event-coverage

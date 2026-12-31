@@ -2,7 +2,6 @@
 id: 5750n6hy
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-13-sphere-of-what
 title: 'Round 13: Sphere of What?'
 published: null
 column_slug: null

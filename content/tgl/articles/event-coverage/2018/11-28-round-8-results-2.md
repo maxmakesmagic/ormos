@@ -2,7 +2,6 @@
 id: yam29r1m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-8-results-2
 title: Round 8 Results
 published: '2018-11-28'
 column_slug: event-coverage

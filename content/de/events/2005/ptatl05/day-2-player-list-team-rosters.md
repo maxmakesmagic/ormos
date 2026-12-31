@@ -2,7 +2,6 @@
 id: djbejre0
 kind: event
 lang: de
-path: /de/events/2005/ptatl05/day-2-player-list-team-rosters
 title: Day 2 Player List / Team Rosters
 published: null
 column_slug: null

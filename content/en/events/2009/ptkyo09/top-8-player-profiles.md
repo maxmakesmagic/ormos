@@ -2,7 +2,6 @@
 id: bc8zx2f2
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2015-02-25'
 column_slug: null

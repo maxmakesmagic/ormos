@@ -2,7 +2,6 @@
 id: h80b2m1r
 kind: event
 lang: en
-path: /en/events/2013/theros13-invitations/pro-tour-theros-2013-invitations
 title: Pro Tour Theros 2013 Invitations
 published: null
 column_slug: null

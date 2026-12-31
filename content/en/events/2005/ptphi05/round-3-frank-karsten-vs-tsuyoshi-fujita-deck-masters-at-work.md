@@ -2,7 +2,6 @@
 id: 25qhg538
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-3-frank-karsten-vs-tsuyoshi-fujita-deck-masters-at-work
 title: 'Round 3: Frank Karsten vs. Tsuyoshi Fujita: Deck Masters at Work'
 published: null
 column_slug: null

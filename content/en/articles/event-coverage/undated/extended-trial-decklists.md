@@ -2,7 +2,6 @@
 id: j6k6ptjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/extended-trial-decklists
 title: Extended Trial Decklists
 published: null
 column_slug: event-coverage

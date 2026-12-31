@@ -2,7 +2,6 @@
 id: w5gjyeeh
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n91mfg02
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-11-alex-shvartsman-vs-hanshen-tham
 title: 'Round 11: Alex Shvartsman vs. Hanshen Tham'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3wjdf6vx
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-22-oracle-changes
 title: Oracle Changes
 published: '2020-09-22'
 column_slug: feature

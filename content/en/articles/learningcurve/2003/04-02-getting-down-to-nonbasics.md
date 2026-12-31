@@ -2,7 +2,6 @@
 id: 5rnxxby9
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/04-02-getting-down-to-nonbasics
 title: Getting Down To Nonbasics
 published: '2003-04-02'
 column_slug: learningcurve

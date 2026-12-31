@@ -2,7 +2,6 @@
 id: hprrzxxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-2-mirran-pairings
 title: Grand Prix Denver Round 2 Mirran Pairings
 published: '2011-02-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ta48qh4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-round-2-feature-match-guimaraes-weiss-fraga-vs-pozzo-luna-de-nicola
 title: Round 2 Feature Match – Guimaraes/Weiss/Fraga vs. Pozzo/Luna/de Nicola
 published: '2014-05-31'
 column_slug: event-coverage

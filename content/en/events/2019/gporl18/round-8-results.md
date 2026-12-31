@@ -2,7 +2,6 @@
 id: rdqt8rse
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-8-results
 title: Round 8 Results
 published: '2018-08-10'
 column_slug: null

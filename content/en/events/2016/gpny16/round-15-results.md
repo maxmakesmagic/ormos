@@ -2,7 +2,6 @@
 id: qd437xkm
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-05-08'
 column_slug: null

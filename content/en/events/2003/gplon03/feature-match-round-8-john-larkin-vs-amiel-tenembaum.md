@@ -2,7 +2,6 @@
 id: ysv61kef
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-8-john-larkin-vs-amiel-tenembaum
 title: 'Feature Match Round 8: John Larkin vs. Amiel Tenembaum'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fqw6drj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-pro-touraustin-round-11-the-pod-cast-championship
 title: 'Pro Tour–Austin Round 11: The Pod-cast Championship'
 published: '2009-10-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: begzhs3s
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-01-03'
 column_slug: null

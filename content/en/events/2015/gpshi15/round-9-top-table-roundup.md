@@ -2,7 +2,6 @@
 id: f70bpk27
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-9-top-table-roundup
 title: ROUND 9 TOP TABLE ROUNDUP
 published: '2015-01-10'
 column_slug: null

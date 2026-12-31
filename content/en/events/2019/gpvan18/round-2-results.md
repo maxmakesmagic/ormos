@@ -2,7 +2,6 @@
 id: bnsbzgwa
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-2-results
 title: Round 2 Results
 published: '2018-12-28'
 column_slug: null

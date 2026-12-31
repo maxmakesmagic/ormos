@@ -2,7 +2,6 @@
 id: jk6qwqjx
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-4-standings-green-bracket
 title: Round 4 Standings (Green Bracket)
 published: null
 column_slug: null

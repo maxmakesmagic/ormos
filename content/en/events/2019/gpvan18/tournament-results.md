@@ -2,7 +2,6 @@
 id: wgwv0xa5
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

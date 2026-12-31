@@ -2,7 +2,6 @@
 id: gm4q6dv8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/08-02-quenching-your-bloodthirst
 title: Quenching Your Bloodthirst
 published: '2011-08-02'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: thtvcmhn
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-10-19'
 column_slug: null

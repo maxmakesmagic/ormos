@@ -2,7 +2,6 @@
 id: 7fjvahc1
 kind: event
 lang: en
-path: /en/events/2012/gpmal12/grand-prix-malmo-day-2-coverage
 title: Grand Prix Malmo Day 2 Coverage
 published: '2012-05-20'
 column_slug: null

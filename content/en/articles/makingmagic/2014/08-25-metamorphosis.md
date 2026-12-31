@@ -2,7 +2,6 @@
 id: 3xc1r4c1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/08-25-metamorphosis
 title: Metamorphosis
 published: '2014-08-25'
 column_slug: makingmagic

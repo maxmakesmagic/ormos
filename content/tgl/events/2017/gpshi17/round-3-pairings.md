@@ -2,7 +2,6 @@
 id: d78kewrp
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-03-18'
 column_slug: null

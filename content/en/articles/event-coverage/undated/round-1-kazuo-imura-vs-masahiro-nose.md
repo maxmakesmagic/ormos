@@ -2,7 +2,6 @@
 id: z9dy7j00
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-kazuo-imura-vs-masahiro-nose
 title: 'Round 1: Kazuo Imura vs. Masahiro Nose'
 published: null
 column_slug: event-coverage

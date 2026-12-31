@@ -2,7 +2,6 @@
 id: sx405h3b
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-09-24/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-09-24'
 column_slug: null

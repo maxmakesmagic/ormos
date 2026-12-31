@@ -2,7 +2,6 @@
 id: kj0za6j4
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-07-grand-prix-madrid-event-information
 title: Grand Prix Madrid Event Information
 published: '2011-12-07'
 column_slug: feature

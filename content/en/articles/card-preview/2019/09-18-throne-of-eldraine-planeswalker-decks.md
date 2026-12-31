@@ -2,7 +2,6 @@
 id: 24d93tqm
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-18-throne-of-eldraine-planeswalker-decks
 title: Throne of Eldraine Planeswalker Decks
 published: '2019-09-18'
 column_slug: card-preview

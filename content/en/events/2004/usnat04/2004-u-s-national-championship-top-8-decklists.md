@@ -2,7 +2,6 @@
 id: vte9wv0a
 kind: event
 lang: en
-path: /en/events/2004/usnat04/2004-u-s-national-championship-top-8-decklists
 title: 2004 U.S. National Championship Top 8 Decklists
 published: null
 column_slug: null

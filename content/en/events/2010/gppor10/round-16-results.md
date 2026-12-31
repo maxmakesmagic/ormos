@@ -2,7 +2,6 @@
 id: nx07cddb
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-16-results
 title: Round 16 Results
 published: '2010-09-12'
 column_slug: null

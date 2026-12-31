@@ -2,7 +2,6 @@
 id: ajacp087
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-29-ths-block-constructed-daily-616290213
 title: 'THS Block Constructed Daily #616290213'
 published: '2013-10-29'
 column_slug: magic-online-results

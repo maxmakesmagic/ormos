@@ -2,7 +2,6 @@
 id: 69xax1wd
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-1-results
 title: Grand Prix Detroit 05 - Round 1 Results
 published: null
 column_slug: null

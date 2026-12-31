@@ -2,7 +2,6 @@
 id: 9ye53a40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-brian-davis-vs-chris-benafel
 title: 'Round 6 Feature Match: Brian Davis vs. Chris Benafel'
 published: '2015-12-16'
 column_slug: event-coverage

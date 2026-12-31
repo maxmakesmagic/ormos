@@ -2,7 +2,6 @@
 id: tkjjvj43
 kind: event
 lang: en
-path: /en/events/2014/gptai14/king-of-the-hill-comin-through
 title: King of the Hill Comin’ Through!
 published: '2014-07-27'
 column_slug: null

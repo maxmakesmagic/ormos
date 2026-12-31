@@ -2,7 +2,6 @@
 id: vs10yzks
 kind: event
 lang: en
-path: /en/events/2016/gprim16/semifinals-petr-sochurek-vs-simon-enckels
 title: 'Semifinals: Petr Sochůrek vs. Simon Enckels'
 published: '2016-08-14'
 column_slug: null

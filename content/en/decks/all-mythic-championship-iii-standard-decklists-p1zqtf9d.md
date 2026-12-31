@@ -2,7 +2,6 @@
 id: p1zqtf9d
 kind: deck
 lang: en
-path: /en/decks/all-mythic-championship-iii-standard-decklists-p1zqtf9d
 title: All Mythic Championship III Standard Decklists
 published: 2019-06-19
 event_code: null

@@ -2,7 +2,6 @@
 id: fyk1mryf
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-20-scarred-part-iii-3
 title: Scarred, Part III
 published: '2011-01-20'
 column_slug: feature

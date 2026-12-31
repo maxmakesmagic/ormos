@@ -2,7 +2,6 @@
 id: 4mvz4a82
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-1-standings
 title: Round 1 Standings
 published: '2002-05-31'
 column_slug: null

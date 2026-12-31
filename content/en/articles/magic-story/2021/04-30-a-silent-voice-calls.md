@@ -2,7 +2,6 @@
 id: nydrc4nn
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-30-a-silent-voice-calls
 title: A Silent Voice Calls
 published: '2021-04-30'
 column_slug: magic-story

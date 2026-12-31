@@ -2,7 +2,6 @@
 id: fag2a32d
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-15-draft-simulator-4-15-2013
 title: 'Draft Simulator: 4/15/2013'
 published: '2013-04-15'
 column_slug: feature

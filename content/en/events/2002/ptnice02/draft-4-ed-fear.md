@@ -2,7 +2,6 @@
 id: dzfts6tg
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-4-ed-fear
 title: 'Draft 4: Ed Fear'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xhtatvey
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-17-decks-of-the-week-02-17-2012
 title: 'Decks of the Week: 02/17/2012'
 published: '2012-02-17'
 column_slug: feature

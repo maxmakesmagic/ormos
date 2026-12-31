@@ -2,7 +2,6 @@
 id: 5q3vkwvs
 kind: event
 lang: en
-path: /en/events/2003/shizuoka03/grand-prix-shizuoka
 title: Grand Prix - Shizuoka
 published: null
 column_slug: null

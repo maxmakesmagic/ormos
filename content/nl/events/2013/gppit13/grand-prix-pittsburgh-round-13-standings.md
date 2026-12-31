@@ -2,7 +2,6 @@
 id: fkg3635k
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-13-standings
 title: Grand Prix Pittsburgh Round 13 Standings
 published: '2013-03-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jvy7gta7
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-18-revised-reprint-policy
 title: Revised Reprint Policy
 published: '2010-03-18'
 column_slug: feature

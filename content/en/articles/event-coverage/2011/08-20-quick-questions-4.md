@@ -2,7 +2,6 @@
 id: tvdnbyx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-quick-questions-4
 title: Quick Questions
 published: '2011-08-20'
 column_slug: event-coverage

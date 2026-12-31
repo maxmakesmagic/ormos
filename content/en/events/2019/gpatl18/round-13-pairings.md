@@ -2,7 +2,6 @@
 id: 1kqwwgeq
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-10-31'
 column_slug: null

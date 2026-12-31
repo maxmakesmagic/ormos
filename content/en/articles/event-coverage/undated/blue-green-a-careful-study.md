@@ -2,7 +2,6 @@
 id: z7ehsr1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/blue-green-a-careful-study
 title: Blue-Green - A Careful Study
 published: null
 column_slug: event-coverage

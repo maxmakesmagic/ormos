@@ -2,7 +2,6 @@
 id: emg74wqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-draft-report-3
 title: 'Draft Report:'
 published: '2004-01-17'
 column_slug: event-coverage

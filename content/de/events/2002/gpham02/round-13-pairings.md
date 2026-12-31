@@ -2,7 +2,6 @@
 id: 5pc1m06k
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

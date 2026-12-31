@@ -2,7 +2,6 @@
 id: 0wnfw18p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-10-worldwake-game-day-play-the-game-read-the-story-syracuse-new-york
 title: 'Worldwake Game Day: Play the Game Read the Story, Syracuse, New York'
 published: '2010-03-10'
 column_slug: event-coverage

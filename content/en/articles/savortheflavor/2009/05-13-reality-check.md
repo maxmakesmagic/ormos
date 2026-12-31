@@ -2,7 +2,6 @@
 id: 4x1p8ktc
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/05-13-reality-check
 title: Reality Check
 published: '2009-05-13'
 column_slug: savortheflavor

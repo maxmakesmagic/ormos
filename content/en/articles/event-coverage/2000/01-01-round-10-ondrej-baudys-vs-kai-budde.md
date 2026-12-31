@@ -2,7 +2,6 @@
 id: 80ey9ss6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-ondrej-baudys-vs-kai-budde
 title: 'Round 10: Ondrej Baudys vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

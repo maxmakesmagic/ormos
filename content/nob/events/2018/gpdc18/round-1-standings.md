@@ -2,7 +2,6 @@
 id: n9j28thy
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-1-standings
 title: Round 1 Standings
 published: '2018-05-24'
 column_slug: null

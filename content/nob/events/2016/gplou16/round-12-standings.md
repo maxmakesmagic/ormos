@@ -2,7 +2,6 @@
 id: pwx3epwe
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-09-11'
 column_slug: null

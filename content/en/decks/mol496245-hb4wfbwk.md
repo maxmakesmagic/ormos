@@ -2,7 +2,6 @@
 id: hb4wfbwk
 kind: deck
 lang: en
-path: /en/decks/mol496245-hb4wfbwk
 title: Magic Online Premier Event Top 8 Decklists (mol496245)
 published: null
 event_code: null

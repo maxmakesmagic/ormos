@@ -2,7 +2,6 @@
 id: 9kq33nht
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-mtg-multiverse-planes-main
 title: mtg_multiverse_planes_main
 published: '2008-07-25'
 column_slug: feature

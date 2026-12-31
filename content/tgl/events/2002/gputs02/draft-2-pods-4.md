@@ -2,7 +2,6 @@
 id: 5g6s70tp
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/draft-2-pods-4
 title: Draft 2 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ggw8y1pc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-two-week-tech
 title: 'Two-Week Tech:'
 published: '2003-12-13'
 column_slug: event-coverage

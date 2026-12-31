@@ -2,7 +2,6 @@
 id: npghnfza
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/day-1-top-100-deck-archetype-breakdown
 title: Day 1 Top 100 Deck Archetype Breakdown
 published: '2016-03-06'
 column_slug: null

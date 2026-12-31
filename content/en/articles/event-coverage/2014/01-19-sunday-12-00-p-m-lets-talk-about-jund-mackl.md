@@ -2,7 +2,6 @@
 id: x282pmcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-sunday-12-00-p-m-lets-talk-about-jund-mackl
 title: Sunday, 12:00 p.m. – Let's talk about Jund, Mackl
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f8cq30yn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-3-phoenix-foundation-vs-www-mtgplanet-com
 title: 'Draft 3: Phoenix Foundation vs. www.mtgplanet.com'
 published: '2002-09-28'
 column_slug: event-coverage

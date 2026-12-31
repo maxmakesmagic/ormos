@@ -2,7 +2,6 @@
 id: kfh2avd6
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-21-announcing-core-set-2020-and-commander-2019-edition
 title: Announcing Core Set 2020 and Commander (2019 Edition)
 published: '2019-02-21'
 column_slug: feature

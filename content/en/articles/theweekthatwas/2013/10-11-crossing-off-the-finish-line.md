@@ -2,7 +2,6 @@
 id: ry4b92qb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/10-11-crossing-off-the-finish-line
 title: Crossing (Off) the Finish Line
 published: '2013-10-11'
 column_slug: theweekthatwas

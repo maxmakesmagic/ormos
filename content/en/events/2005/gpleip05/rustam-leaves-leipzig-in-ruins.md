@@ -2,7 +2,6 @@
 id: dsz2kf0h
 kind: event
 lang: en
-path: /en/events/2005/gpleip05/rustam-leaves-leipzig-in-ruins
 title: Rustam Leaves Leipzig in Ruins!
 published: null
 column_slug: null

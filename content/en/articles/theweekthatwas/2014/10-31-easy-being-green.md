@@ -2,7 +2,6 @@
 id: e8pw6y2c
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/10-31-easy-being-green
 title: Easy Being Green
 published: '2014-10-31'
 column_slug: theweekthatwas

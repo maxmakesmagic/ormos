@@ -2,7 +2,6 @@
 id: bteyh0a9
 kind: event
 lang: en
-path: /en/events/2020/gpsin/top-stories-of-grand-prix-singapore
 title: Top Stories of Grand Prix Singapore
 published: '2017-12-17'
 column_slug: null

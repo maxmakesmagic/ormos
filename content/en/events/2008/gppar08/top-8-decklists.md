@@ -2,7 +2,6 @@
 id: fpy81qjv
 kind: event
 lang: en
-path: /en/events/2008/gppar08/top-8-decklists
 title: Top 8 Decklists
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qm5szpmv
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-world-magic-cup-2012-stage-2-pools
 title: World Magic Cup 2012 Stage 2 Pools
 published: '2012-08-18'
 column_slug: organized-play

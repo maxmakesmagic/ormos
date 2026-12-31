@@ -2,7 +2,6 @@
 id: aew0gs9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-feature-match-round-12-brian-kibler-vs-dan-bridy
 title: Feature Match Round 12 - Brian Kibler vs. Dan Bridy
 published: '2002-05-12'
 column_slug: event-coverage

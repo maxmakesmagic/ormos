@@ -2,7 +2,6 @@
 id: mh8j4vkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-day-2-player-list
 title: Day 2 Player List
 published: '2004-07-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4rp4srqe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/10-18-elegance-17
 title: Elegance
 published: '2004-10-18'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: neee9n1q
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-21-mtg-promo-herospath-hoh
 title: mtg_promo_herospath_hoh
 published: '2013-08-21'
 column_slug: feature

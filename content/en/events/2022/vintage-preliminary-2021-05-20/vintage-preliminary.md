@@ -2,7 +2,6 @@
 id: z2085mgp
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-05-20/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-05-20'
 column_slug: null

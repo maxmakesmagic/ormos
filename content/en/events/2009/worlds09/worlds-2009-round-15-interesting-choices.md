@@ -2,7 +2,6 @@
 id: c67vz72s
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-15-interesting-choices
 title: 'Worlds 2009 Round 15: Interesting Choices'
 published: '2009-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5svjzgk2
 kind: event
 lang: en
-path: /en/events/2009/honolulu09-challenge/pro-tourhonolulu-champions-challenge
 title: Pro Tour–Honolulu Champions Challenge
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m00381be
 kind: event
 lang: en
-path: /en/events/2007/worlds07/sam-black-crosses-the-finish-line
 title: Sam Black Crosses the Finish Line
 published: null
 column_slug: null

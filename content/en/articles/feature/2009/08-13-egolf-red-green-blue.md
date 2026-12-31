@@ -2,7 +2,6 @@
 id: eg29dgbm
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-13-egolf-red-green-blue
 title: Egolf Red-Green-Blue
 published: '2009-08-13'
 column_slug: feature

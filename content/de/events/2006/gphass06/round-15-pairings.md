@@ -2,7 +2,6 @@
 id: fpk932px
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-15-pairings
 title: 'Round 15: Pairings'
 published: null
 column_slug: null

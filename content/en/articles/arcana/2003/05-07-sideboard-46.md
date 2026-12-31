@@ -2,7 +2,6 @@
 id: 1fnb54eb
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-07-sideboard-46
 title: 'Sideboard #46'
 published: '2003-05-07'
 column_slug: arcana

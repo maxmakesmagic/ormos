@@ -2,7 +2,6 @@
 id: nd0bd8bs
 kind: event
 lang: de
-path: /de/events/2013/gpabq13/grand-prix-albuquerque-2013-round-2-results
 title: Grand Prix Albuquerque 2013 Round 2 Results
 published: '2013-11-23'
 column_slug: null

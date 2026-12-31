@@ -2,7 +2,6 @@
 id: rcyfnf8y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-10-the-finals-2002
 title: The Finals 2002
 published: '2003-01-10'
 column_slug: event-coverage

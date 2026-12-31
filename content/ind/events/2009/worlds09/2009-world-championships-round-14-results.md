@@ -2,7 +2,6 @@
 id: dr49nmwx
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-14-results
 title: '2009 World Championships: Round 14 Results'
 published: '2009-11-21'
 column_slug: null

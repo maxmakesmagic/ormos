@@ -2,7 +2,6 @@
 id: 504nbmt8
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-07-31'
 column_slug: null

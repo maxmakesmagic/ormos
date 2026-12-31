@@ -2,7 +2,6 @@
 id: ed4wsm9v
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/results-round-7
 title: Results Round 7
 published: '2008-10-18'
 column_slug: null

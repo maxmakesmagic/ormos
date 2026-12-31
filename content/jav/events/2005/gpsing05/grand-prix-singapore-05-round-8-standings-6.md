@@ -2,7 +2,6 @@
 id: snqt0z5v
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-8-standings-6
 title: Grand Prix Singapore 05 - Round 8 Standings
 published: null
 column_slug: null

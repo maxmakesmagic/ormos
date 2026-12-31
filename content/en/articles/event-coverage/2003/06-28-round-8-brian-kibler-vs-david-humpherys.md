@@ -2,7 +2,6 @@
 id: hgtc8zc3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-8-brian-kibler-vs-david-humpherys
 title: 'Round 8: Brian Kibler vs. David Humpherys'
 published: '2003-06-28'
 column_slug: event-coverage

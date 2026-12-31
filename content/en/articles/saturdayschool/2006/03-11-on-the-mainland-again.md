@@ -2,7 +2,6 @@
 id: cnhxtm5w
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/03-11-on-the-mainland-again
 title: On the Mainland Again
 published: '2006-03-11'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: dsg8j4bz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/08-26-modern-warfare
 title: Modern Warfare
 published: '2011-08-26'
 column_slug: theweekthatwas

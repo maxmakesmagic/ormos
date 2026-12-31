@@ -2,7 +2,6 @@
 id: 6jq4bmgg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/07-11-eldritch-perfect-part-1
 title: Eldritch Perfect, Part 1
 published: '2016-07-11'
 column_slug: makingmagic

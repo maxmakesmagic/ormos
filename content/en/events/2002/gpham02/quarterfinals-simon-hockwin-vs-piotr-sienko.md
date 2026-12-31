@@ -2,7 +2,6 @@
 id: e3xv8nhc
 kind: event
 lang: en
-path: /en/events/2002/gpham02/quarterfinals-simon-hockwin-vs-piotr-sienko
 title: 'Quarterfinals: Simon Hockwin vs Piotr Sienko'
 published: null
 column_slug: null

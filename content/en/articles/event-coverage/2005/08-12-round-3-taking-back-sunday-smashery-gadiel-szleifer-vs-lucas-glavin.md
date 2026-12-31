@@ -2,7 +2,6 @@
 id: vrzr5fsm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-3-taking-back-sunday-smashery-gadiel-szleifer-vs-lucas-glavin
 title: 'Round 3: Taking Back Sunday Smashery: Gadiel Szleifer vs. Lucas Glavin'
 published: '2005-08-12'
 column_slug: event-coverage

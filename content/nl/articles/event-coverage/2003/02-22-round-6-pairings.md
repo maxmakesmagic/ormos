@@ -2,7 +2,6 @@
 id: t2qw3nsg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/02-22-round-6-pairings
 title: Round 6 Pairings
 published: '2003-02-22'
 column_slug: event-coverage

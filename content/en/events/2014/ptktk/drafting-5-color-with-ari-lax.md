@@ -2,7 +2,6 @@
 id: vmjh8hy4
 kind: event
 lang: en
-path: /en/events/2014/ptktk/drafting-5-color-with-ari-lax
 title: DRAFTING 5-COLOR WITH ARI LAX
 published: '2014-10-11'
 column_slug: null

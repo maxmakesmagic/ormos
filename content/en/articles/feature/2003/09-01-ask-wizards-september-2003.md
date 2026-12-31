@@ -2,7 +2,6 @@
 id: epg6spgz
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-01-ask-wizards-september-2003
 title: Ask Wizards - September, 2003
 published: '2003-09-01'
 column_slug: feature

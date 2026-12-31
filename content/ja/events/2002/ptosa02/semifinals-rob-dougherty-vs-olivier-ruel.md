@@ -2,7 +2,6 @@
 id: 7qeyprbb
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/semifinals-rob-dougherty-vs-olivier-ruel
 title: '準決勝: Olivier Ruel vs. Robert Dougherty'
 published: null
 column_slug: null

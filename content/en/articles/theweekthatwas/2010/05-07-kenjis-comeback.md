@@ -2,7 +2,6 @@
 id: 8d7gkeap
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/05-07-kenjis-comeback
 title: Kenji's Comeback
 published: '2010-05-07'
 column_slug: theweekthatwas

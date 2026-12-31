@@ -2,7 +2,6 @@
 id: pg16ct44
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-03-grand-prix-bochum-2012-trials
 title: Grand Prix Bochum 2012 Trials
 published: '2012-10-03'
 column_slug: feature

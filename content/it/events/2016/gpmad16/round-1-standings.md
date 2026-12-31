@@ -2,7 +2,6 @@
 id: 28mtmjzr
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-12-03'
 column_slug: null

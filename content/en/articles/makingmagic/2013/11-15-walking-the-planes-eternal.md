@@ -2,7 +2,6 @@
 id: mqsdqqkp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-15-walking-the-planes-eternal
 title: 'Walking the Planes: Eternal'
 published: '2013-11-15'
 column_slug: makingmagic

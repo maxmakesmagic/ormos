@@ -2,7 +2,6 @@
 id: s26870kr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/05-10-advanced-concepts
 title: Advanced Concepts
 published: '2005-05-10'
 column_slug: limitedinformation

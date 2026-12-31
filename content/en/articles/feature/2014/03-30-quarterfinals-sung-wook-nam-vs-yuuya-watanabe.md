@@ -2,7 +2,6 @@
 id: bepekrp4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-quarterfinals-sung-wook-nam-vs-yuuya-watanabe
 title: 'QUARTERFINALS: SUNG-WOOK NAM VS. YUUYA WATANABE'
 published: '2014-03-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9kxs1ycx
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-16-youre-fired
 title: 'Round 16: You''re Fired!'
 published: '2011-11-18'
 column_slug: null

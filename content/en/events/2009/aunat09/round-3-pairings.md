@@ -2,7 +2,6 @@
 id: 5t430prj
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-3-pairings
 title: Round 3 Pairings
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6xm4dbba
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2014-05-10'
 column_slug: feature

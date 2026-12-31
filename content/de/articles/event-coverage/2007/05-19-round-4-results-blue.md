@@ -2,7 +2,6 @@
 id: 1ycf73y7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-4-results-blue
 title: Round 4 Results (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

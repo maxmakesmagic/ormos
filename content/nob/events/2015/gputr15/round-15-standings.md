@@ -2,7 +2,6 @@
 id: vswhw18t
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dktnxf1k
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/grand-prix-taipei-player-breakdown
 title: Grand Prix Taipei Player Breakdown
 published: null
 column_slug: null

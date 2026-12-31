@@ -2,7 +2,6 @@
 id: 38wv7cgg
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2015/12-16-round-1-results-by-player
 title: Round 1 Results By Player
 published: '2015-12-16'
 column_slug: event-coverage

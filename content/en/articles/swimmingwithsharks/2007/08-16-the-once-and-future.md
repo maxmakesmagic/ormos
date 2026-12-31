@@ -2,7 +2,6 @@
 id: 2qzwmq1t
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/08-16-the-once-and-future
 title: The Once and Future
 published: '2007-08-16'
 column_slug: swimmingwithsharks

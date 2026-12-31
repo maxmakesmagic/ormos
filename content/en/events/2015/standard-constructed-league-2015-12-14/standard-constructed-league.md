@@ -2,7 +2,6 @@
 id: 3q0v0dcg
 kind: event
 lang: en
-path: /en/events/2015/standard-constructed-league-2015-12-14/standard-constructed-league
 title: Standard Constructed League
 published: '2015-12-14'
 column_slug: null

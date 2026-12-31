@@ -2,7 +2,6 @@
 id: gzqxjrj4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-quarterfinal-vs-olivier-ruel-2
 title: 'Quarterfinal: 堂山 剛志 vs Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

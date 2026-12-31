@@ -2,7 +2,6 @@
 id: xpqgg8q7
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-1-blue-results
 title: Grand Prix-Florence Round 1 Blue Results
 published: '2010-11-27'
 column_slug: null

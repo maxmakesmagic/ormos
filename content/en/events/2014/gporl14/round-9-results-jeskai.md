@@ -2,7 +2,6 @@
 id: nzxzzp77
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-9-results-jeskai
 title: ROUND 9 RESULTS - JESKAI
 published: '2014-10-05'
 column_slug: null

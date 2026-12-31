@@ -2,7 +2,6 @@
 id: qtw8d8t3
 kind: event
 lang: de
-path: /de/events/2002/gpham02/viertelfinale-nico-wendt-1-der-vorrunden-mit-blau-gruen-fate-gegen-patrick
 title: 'Viertelfinale: Nico Wendt (1. der Vorrunden mit Blau-Gruen-Fate) gegen Patrick
   Ploesser (8. der Vorrunden mit Weiss-Gruen)'
 published: null

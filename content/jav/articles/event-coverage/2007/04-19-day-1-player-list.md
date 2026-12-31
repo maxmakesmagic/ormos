@@ -2,7 +2,6 @@
 id: r3y6zrj7
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/04-19-day-1-player-list
 title: Day 1 Player List
 published: '2007-04-19'
 column_slug: event-coverage

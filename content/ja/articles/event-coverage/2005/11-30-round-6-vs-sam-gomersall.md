@@ -2,7 +2,6 @@
 id: kgvsn1j1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-6-vs-sam-gomersall
 title: 'Round 6: 黒田 正城（大阪）vs. Sam Gomersall（イングランド）'
 published: '2005-11-30'
 column_slug: event-coverage

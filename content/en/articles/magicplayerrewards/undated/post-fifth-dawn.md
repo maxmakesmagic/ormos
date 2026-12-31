@@ -2,7 +2,6 @@
 id: hmxr9atx
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/undated/post-fifth-dawn
 title: Post Fifth Dawn
 published: null
 column_slug: magicplayerrewards

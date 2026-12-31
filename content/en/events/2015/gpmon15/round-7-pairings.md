@@ -2,7 +2,6 @@
 id: vqb4exf1
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-07-04'
 column_slug: null

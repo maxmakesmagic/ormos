@@ -2,7 +2,6 @@
 id: 4dacj6fn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-the-professors-field-journal
 title: The Professor's Field Journal
 published: '2007-05-20'
 column_slug: event-coverage

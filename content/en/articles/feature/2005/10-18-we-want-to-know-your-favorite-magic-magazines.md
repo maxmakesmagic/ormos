@@ -2,7 +2,6 @@
 id: 4rbkd36h
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-18-we-want-to-know-your-favorite-magic-magazines
 title: We Want to Know! Your Favorite Magic Magazines
 published: '2005-10-18'
 column_slug: feature

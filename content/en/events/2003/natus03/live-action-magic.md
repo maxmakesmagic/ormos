@@ -2,7 +2,6 @@
 id: 9hgzc8r8
 kind: event
 lang: en
-path: /en/events/2003/natus03/live-action-magic
 title: Live-Action Magic
 published: null
 column_slug: null

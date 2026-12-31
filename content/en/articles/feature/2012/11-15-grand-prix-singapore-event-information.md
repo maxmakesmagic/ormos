@@ -2,7 +2,6 @@
 id: akchhxnh
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-15-grand-prix-singapore-event-information
 title: Grand Prix Singapore Event Information
 published: '2012-11-15'
 column_slug: feature

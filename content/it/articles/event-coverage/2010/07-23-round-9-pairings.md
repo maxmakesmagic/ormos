@@ -2,7 +2,6 @@
 id: 5wj5wzg1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/07-23-round-9-pairings
 title: Round 9 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

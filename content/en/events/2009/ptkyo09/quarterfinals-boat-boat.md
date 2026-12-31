@@ -2,7 +2,6 @@
 id: f1d1s9p4
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/quarterfinals-boat-boat
 title: 'Quarterfinals: Boat Boat'
 published: '2009-02-28'
 column_slug: null

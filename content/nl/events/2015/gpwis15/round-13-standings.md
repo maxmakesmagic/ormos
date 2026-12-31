@@ -2,7 +2,6 @@
 id: 6sc55g0a
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mtyxakyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-pairings-by-team
 title: Round 11 Pairings (by Team)
 published: null
 column_slug: event-coverage

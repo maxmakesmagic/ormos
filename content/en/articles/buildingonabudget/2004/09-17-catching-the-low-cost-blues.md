@@ -2,7 +2,6 @@
 id: 049bh377
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/09-17-catching-the-low-cost-blues
 title: Catching the Low-cost Blues
 published: '2004-09-17'
 column_slug: buildingonabudget

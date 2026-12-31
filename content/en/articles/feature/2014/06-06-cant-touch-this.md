@@ -2,7 +2,6 @@
 id: a4c5zx7g
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-06-cant-touch-this
 title: Can't Touch This
 published: '2014-06-06'
 column_slug: feature

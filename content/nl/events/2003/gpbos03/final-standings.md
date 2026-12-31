@@ -2,7 +2,6 @@
 id: cg9s4tc8
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/final-standings
 title: Final Standings
 published: null
 column_slug: null

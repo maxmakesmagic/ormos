@@ -2,7 +2,6 @@
 id: nz14wb9e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-16-results
 title: Pro Tour–Berlin Round 16 Results
 published: '2008-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9bvcjp6a
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-13-chinese-zombies
 title: Chinese zombies
 published: '2002-05-13'
 column_slug: arcana

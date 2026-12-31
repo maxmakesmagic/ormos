@@ -2,7 +2,6 @@
 id: 561xefz3
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-07-mtgcom-protour-kyoto09-artists
 title: mtgcom_protour_kyoto09-artists
 published: '2009-01-07'
 column_slug: feature

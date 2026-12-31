@@ -2,7 +2,6 @@
 id: b32awbmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/cardmarket-2017-18-team-series
 title: Cardmarket | 2017-18 Team Series
 published: null
 column_slug: event-coverage

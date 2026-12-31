@@ -2,7 +2,6 @@
 id: gnpmmt64
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-08-grand-prixgothenburg-2010-kenny-obergmagic-2011-draft
 title: Grand Prix–Gothenburg 2010, Kenny Oberg—Magic 2011 Draft
 published: '2010-09-08'
 column_slug: feature

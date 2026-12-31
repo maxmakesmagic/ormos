@@ -2,7 +2,6 @@
 id: x23v57ck
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-standings-by-team
 title: Round 10 Standings (by Team)
 published: null
 column_slug: event-coverage

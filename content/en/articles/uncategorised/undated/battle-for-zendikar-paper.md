@@ -2,7 +2,6 @@
 id: 67xh62y5
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/battle-for-zendikar-paper
 title: Battle For Zendikar Paper
 published: null
 column_slug: uncategorised

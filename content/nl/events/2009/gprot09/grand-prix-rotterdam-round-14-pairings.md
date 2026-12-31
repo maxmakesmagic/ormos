@@ -2,7 +2,6 @@
 id: 728y758q
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-14-pairings
 title: 'Grand-Prix Rotterdam: Round 14 Pairings'
 published: '2009-02-21'
 column_slug: null

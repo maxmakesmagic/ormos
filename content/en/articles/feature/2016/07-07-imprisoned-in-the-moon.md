@@ -2,7 +2,6 @@
 id: 8kqs5efa
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-07-imprisoned-in-the-moon
 title: Imprisoned in the Moon
 published: '2016-07-07'
 column_slug: feature

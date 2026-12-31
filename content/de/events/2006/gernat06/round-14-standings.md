@@ -2,7 +2,6 @@
 id: db9z671y
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

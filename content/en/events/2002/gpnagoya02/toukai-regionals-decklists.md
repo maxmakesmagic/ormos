@@ -2,7 +2,6 @@
 id: s7bvh1v3
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/toukai-regionals-decklists
 title: Toukai Regionals Decklists
 published: null
 column_slug: null

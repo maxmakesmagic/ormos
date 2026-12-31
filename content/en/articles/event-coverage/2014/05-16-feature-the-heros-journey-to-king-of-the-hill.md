@@ -2,7 +2,6 @@
 id: k37v5fdn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-the-heros-journey-to-king-of-the-hill
 title: 'Feature: The Hero''s Journey to King of the Hill'
 published: '2014-05-16'
 column_slug: event-coverage

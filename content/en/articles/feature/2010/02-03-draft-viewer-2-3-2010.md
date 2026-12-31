@@ -2,7 +2,6 @@
 id: 6vhpsfx2
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-03-draft-viewer-2-3-2010
 title: 'Draft Viewer: 2/3/2010'
 published: '2010-02-03'
 column_slug: feature

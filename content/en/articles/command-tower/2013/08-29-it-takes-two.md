@@ -2,7 +2,6 @@
 id: db42q1k9
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/08-29-it-takes-two
 title: It Takes Two
 published: '2013-08-29'
 column_slug: command-tower

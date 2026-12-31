@@ -2,7 +2,6 @@
 id: wkpmz43v
 kind: event
 lang: it
-path: /it/events/2004/frnat04/live-coverage-of-2004-france-nationals-27
 title: Live Coverage of 2004 France Nationals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m2vh8j1r
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-07-avatar-of-whoa-2
 title: Avatar of Whoa!
 published: '2009-12-07'
 column_slug: arcana

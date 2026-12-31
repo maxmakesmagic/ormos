@@ -2,7 +2,6 @@
 id: nhyynrqp
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

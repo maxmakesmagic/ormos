@@ -2,7 +2,6 @@
 id: bfk4qad2
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-christine-sprankle-knight-errant
 title: 'Feature: Christine Sprankle, Knight-Errant'
 published: '2011-11-19'
 column_slug: null

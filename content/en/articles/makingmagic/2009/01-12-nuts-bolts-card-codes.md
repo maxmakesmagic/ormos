@@ -2,7 +2,6 @@
 id: xek6a5gq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes
 title: 'Nuts & Bolts: Card Codes'
 published: '2009-01-12'
 column_slug: makingmagic

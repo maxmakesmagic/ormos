@@ -2,7 +2,6 @@
 id: qw88f3ha
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-7-results
 title: Round 7 Results
 published: '2018-02-14'
 column_slug: null

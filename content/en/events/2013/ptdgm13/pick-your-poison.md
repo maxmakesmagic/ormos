@@ -2,7 +2,6 @@
 id: vedm1n9z
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/pick-your-poison
 title: Pick Your Poison
 published: '2013-05-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 58fjqm6s
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/12-27-content-character-and-kibler
 title: Content, Character, and Kibler
 published: '2012-12-27'
 column_slug: top-decks

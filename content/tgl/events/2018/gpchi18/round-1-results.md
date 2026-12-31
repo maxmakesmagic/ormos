@@ -2,7 +2,6 @@
 id: n7bqdmn7
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-1-results
 title: Round 1 Results
 published: '2018-07-18'
 column_slug: null

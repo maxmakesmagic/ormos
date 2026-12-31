@@ -2,7 +2,6 @@
 id: 4d5tzt3d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-01-modern-deaths-shadow
 title: Modern Death's Shadow
 published: '2015-12-01'
 column_slug: daily-deck

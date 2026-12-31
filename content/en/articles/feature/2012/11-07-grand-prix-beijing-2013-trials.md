@@ -2,7 +2,6 @@
 id: fnheczrn
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-07-grand-prix-beijing-2013-trials
 title: Grand Prix Beijing 2013 Trials
 published: '2012-11-07'
 column_slug: feature

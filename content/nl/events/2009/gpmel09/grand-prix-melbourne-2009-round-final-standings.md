@@ -2,7 +2,6 @@
 id: c294tg82
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-final-standings
 title: 'Grand Prix Melbourne 2009: Round Final Standings'
 published: '2009-10-11'
 column_slug: null

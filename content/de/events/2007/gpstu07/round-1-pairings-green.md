@@ -2,7 +2,6 @@
 id: 95y3yan8
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: null
 column_slug: null

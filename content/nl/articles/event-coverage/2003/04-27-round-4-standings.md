@@ -2,7 +2,6 @@
 id: fsqm9gbs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-4-standings
 title: Round 4 Standings
 published: '2003-04-27'
 column_slug: event-coverage

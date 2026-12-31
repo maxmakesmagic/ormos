@@ -2,7 +2,6 @@
 id: 914jheg8
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/09-01-ask-wizards-september-2006
 title: Ask Wizards - September, 2006
 published: '2006-09-01'
 column_slug: askwizards

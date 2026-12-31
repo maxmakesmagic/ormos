@@ -2,7 +2,6 @@
 id: pe0jcf7q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-video-feature-magic-online-day-3
 title: 'Video Feature: Magic Online Day 3'
 published: '2010-12-11'
 column_slug: event-coverage

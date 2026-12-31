@@ -2,7 +2,6 @@
 id: z53wdz35
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-7-results-by-player-2
 title: Round 7 Results by Player
 published: null
 column_slug: event-coverage

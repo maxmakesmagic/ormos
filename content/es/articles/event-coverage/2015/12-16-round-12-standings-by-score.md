@@ -2,7 +2,6 @@
 id: dpb752hd
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-12-standings-by-score
 title: Round 12 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

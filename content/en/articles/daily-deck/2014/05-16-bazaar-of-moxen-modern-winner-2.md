@@ -2,7 +2,6 @@
 id: 9z20z9jd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-16-bazaar-of-moxen-modern-winner-2
 title: Bazaar of Moxen Modern Winner
 published: '2014-05-16'
 column_slug: daily-deck

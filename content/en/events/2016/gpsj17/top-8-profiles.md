@@ -2,7 +2,6 @@
 id: 12ch9f4h
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-01-29'
 column_slug: null

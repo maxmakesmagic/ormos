@@ -2,7 +2,6 @@
 id: yvz0k66w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/10-11-goblins-with-guns
 title: Goblins with Guns
 published: '2002-10-11'
 column_slug: latestdevelopments

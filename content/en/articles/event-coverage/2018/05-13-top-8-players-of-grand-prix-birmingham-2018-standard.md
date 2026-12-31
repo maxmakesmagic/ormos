@@ -2,7 +2,6 @@
 id: dpy1kw7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-13-top-8-players-of-grand-prix-birmingham-2018-standard
 title: Top 8 Players of Grand Prix Birmingham 2018 (Standard)
 published: '2018-05-13'
 column_slug: event-coverage

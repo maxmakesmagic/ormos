@@ -2,7 +2,6 @@
 id: g39e59jp
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-7-pairings-blue-bracket
 title: 'Round 7: Pairings (Blue Bracket)'
 published: null
 column_slug: null

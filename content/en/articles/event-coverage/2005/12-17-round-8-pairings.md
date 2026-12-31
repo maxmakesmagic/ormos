@@ -2,7 +2,6 @@
 id: v5kh13xp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-8-pairings
 title: Round 8 Pairings
 published: '2005-12-17'
 column_slug: event-coverage

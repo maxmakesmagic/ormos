@@ -2,7 +2,6 @@
 id: cze2f4p3
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/semifinal-draft-shenanigans-vs-ymg-illuminati
 title: 'Semifinal Draft: Shenanigans vs. YMG/Illuminati'
 published: null
 column_slug: null

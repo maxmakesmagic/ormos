@@ -2,7 +2,6 @@
 id: q06t02h4
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-01-card-styles-card-sleeves
 title: Card Styles & Card Sleeves
 published: '2019-01-01'
 column_slug: feature

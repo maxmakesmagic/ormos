@@ -2,7 +2,6 @@
 id: 486x7hv5
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-1-results-green-bracket
 title: Round 1 Results (Green Bracket)
 published: null
 column_slug: null

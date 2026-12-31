@@ -2,7 +2,6 @@
 id: 18rtse3d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-11-equipster
 title: Equipster
 published: '2011-07-11'
 column_slug: daily-deck

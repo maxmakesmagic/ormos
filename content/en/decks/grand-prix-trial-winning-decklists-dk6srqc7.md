@@ -2,7 +2,6 @@
 id: dk6srqc7
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-dk6srqc7
 title: Grand Prix Trial Winning Decklists
 published: 2016-04-16
 event_code: null

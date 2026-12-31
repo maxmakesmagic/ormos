@@ -2,7 +2,6 @@
 id: qyzkkx7s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/03-15-is-there-a-draft-in-here
 title: Is There a Draft in Here?
 published: '2005-03-15'
 column_slug: seriousfun

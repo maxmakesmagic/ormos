@@ -2,7 +2,6 @@
 id: zg4t2vst
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/11-15-take-our-cosmic-larva-quiz
 title: Take Our Cosmic Larva Quiz!
 published: '2005-11-15'
 column_slug: seriousfun

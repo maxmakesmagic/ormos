@@ -2,7 +2,6 @@
 id: e62xny5v
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/quarterfinals-sam-lau-vs-gary-talim
 title: 'Quarterfinals: Sam Lau vs. Gary Talim'
 published: null
 column_slug: null

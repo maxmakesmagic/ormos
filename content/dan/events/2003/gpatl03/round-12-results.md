@@ -2,7 +2,6 @@
 id: 1p64m4mn
 kind: event
 lang: dan
-path: /dan/events/2003/gpatl03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mfqn3t38
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fn4ga1te
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/01-26-dorsal-fins-in-the-periscope
 title: Dorsal Fins in the Periscope
 published: '2005-01-26'
 column_slug: swimmingwithsharks

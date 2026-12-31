@@ -2,7 +2,6 @@
 id: ts32k0d0
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2017-10-02/legacy-challenge
 title: Legacy Challenge
 published: '2017-10-02'
 column_slug: null

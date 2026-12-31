@@ -2,7 +2,6 @@
 id: ezc6avkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-matt-linde-vs-shawn-keller
 title: 'Round 11 Feature Match: Matt Linde vs. Shawn Keller'
 published: '2015-12-16'
 column_slug: event-coverage

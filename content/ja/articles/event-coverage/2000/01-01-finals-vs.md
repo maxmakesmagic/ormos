@@ -2,7 +2,6 @@
 id: e6e8q9fk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-finals-vs
 title: 'Finals: 決勝 森田雅彦 vs. 山田屋耕平'
 published: '2000-01-01'
 column_slug: event-coverage

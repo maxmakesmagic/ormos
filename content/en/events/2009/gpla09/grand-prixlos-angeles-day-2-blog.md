@@ -2,7 +2,6 @@
 id: zj0d4vqs
 kind: event
 lang: en
-path: /en/events/2009/gpla09/grand-prixlos-angeles-day-2-blog
 title: 'Grand Prix–Los Angeles: Day 2 Blog'
 published: '2009-01-18'
 column_slug: null

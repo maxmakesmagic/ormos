@@ -2,7 +2,6 @@
 id: a7gvw4hd
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

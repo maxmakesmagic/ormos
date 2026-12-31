@@ -2,7 +2,6 @@
 id: zda2twsf
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-09-19/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-09-19'
 column_slug: null

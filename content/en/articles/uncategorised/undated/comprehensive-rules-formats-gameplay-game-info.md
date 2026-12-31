@@ -2,7 +2,6 @@
 id: 4wxg7aqm
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/comprehensive-rules-formats-gameplay-game-info
 title: COMPREHENSIVE RULES - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

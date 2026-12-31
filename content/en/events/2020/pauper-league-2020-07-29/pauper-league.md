@@ -2,7 +2,6 @@
 id: 6f9b7kr1
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2020-07-29/pauper-league
 title: Pauper League
 published: '2020-07-29'
 column_slug: null

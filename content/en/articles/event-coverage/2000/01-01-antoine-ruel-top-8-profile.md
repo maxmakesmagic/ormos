@@ -2,7 +2,6 @@
 id: bhv99tmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-antoine-ruel-top-8-profile
 title: Antoine Ruel Top 8 Profile
 published: '2000-01-01'
 column_slug: event-coverage

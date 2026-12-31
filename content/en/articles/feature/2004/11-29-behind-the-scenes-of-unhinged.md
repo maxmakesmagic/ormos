@@ -2,7 +2,6 @@
 id: etrxj19r
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-29-behind-the-scenes-of-unhinged
 title: Behind the Scenes of Unhinged
 published: '2004-11-29'
 column_slug: feature

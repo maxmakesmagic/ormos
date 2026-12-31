@@ -2,7 +2,6 @@
 id: kstkwqms
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-deck-tech-dark-depths-with-luis-scott-vargas
 title: 'Video Deck Tech: Dark Depths with Luis Scott-Vargas'
 published: '2009-10-16'
 column_slug: null

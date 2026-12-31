@@ -2,7 +2,6 @@
 id: qmn0g9w5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-results-by-player-10
 title: Round 10 Results (by Player)
 published: null
 column_slug: event-coverage

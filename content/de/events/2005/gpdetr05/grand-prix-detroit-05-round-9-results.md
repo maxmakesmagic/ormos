@@ -2,7 +2,6 @@
 id: m8xsk7ra
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-9-results
 title: Grand Prix Detroit 05 - Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: krxva0ar
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-09-january-9-2017-banned-and-restricted-announcement
 title: January 9, 2017 Banned and Restricted Announcement
 published: '2017-01-09'
 column_slug: feature

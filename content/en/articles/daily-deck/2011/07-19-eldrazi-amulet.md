@@ -2,7 +2,6 @@
 id: vzk6jez7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-19-eldrazi-amulet
 title: Eldrazi Amulet
 published: '2011-07-19'
 column_slug: daily-deck

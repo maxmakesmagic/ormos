@@ -2,7 +2,6 @@
 id: amqfnp75
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/08-01-card-of-the-day-august-2002
 title: Card of the Day - August, 2002
 published: '2002-08-01'
 column_slug: cardoftheday

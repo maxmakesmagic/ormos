@@ -2,7 +2,6 @@
 id: 4cnb1nxd
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-6-standings
 title: Grand Prix Indianapolis Round 6 Standings
 published: '2012-03-10'
 column_slug: null

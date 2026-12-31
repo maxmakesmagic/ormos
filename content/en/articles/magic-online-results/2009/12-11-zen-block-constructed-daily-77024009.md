@@ -2,7 +2,6 @@
 id: pwef1nwn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-11-zen-block-constructed-daily-77024009
 title: 'ZEN Block Constructed Daily #77024009'
 published: '2009-12-11'
 column_slug: magic-online-results

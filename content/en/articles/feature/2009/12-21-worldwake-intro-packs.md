@@ -2,7 +2,6 @@
 id: kfe5vk2t
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-worldwake-intro-packs
 title: Worldwake Intro Packs
 published: '2009-12-21'
 column_slug: feature

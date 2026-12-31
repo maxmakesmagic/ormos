@@ -2,7 +2,6 @@
 id: 2zxyn5sn
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-round-4-feature-match-josh-netto-vs-reid-duke
 title: ROUND 4 FEATURE MATCH - JOSH NETTO VS. REID DUKE
 published: '2014-03-08'
 column_slug: feature

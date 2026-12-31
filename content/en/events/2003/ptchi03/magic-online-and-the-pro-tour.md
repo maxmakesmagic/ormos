@@ -2,7 +2,6 @@
 id: ntcrjdhp
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/magic-online-and-the-pro-tour
 title: Magic Online and the Pro Tour
 published: null
 column_slug: null

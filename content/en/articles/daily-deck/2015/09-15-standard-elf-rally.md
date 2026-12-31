@@ -2,7 +2,6 @@
 id: b3hwsye4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-15-standard-elf-rally
 title: Standard Elf Rally
 published: '2015-09-15'
 column_slug: daily-deck

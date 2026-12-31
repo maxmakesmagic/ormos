@@ -2,7 +2,6 @@
 id: e1m6pgyy
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-13-results
 title: Round 13 Results
 published: '2019-02-19'
 column_slug: null

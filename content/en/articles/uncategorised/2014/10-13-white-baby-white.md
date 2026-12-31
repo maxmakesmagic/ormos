@@ -2,7 +2,6 @@
 id: x06cmysd
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-13-white-baby-white
 title: White, Baby, White!
 published: '2014-10-13'
 column_slug: uncategorised

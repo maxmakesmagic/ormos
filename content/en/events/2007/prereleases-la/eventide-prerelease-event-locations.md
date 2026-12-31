@@ -2,7 +2,6 @@
 id: 1kg7ptcb
 kind: event
 lang: en
-path: /en/events/2007/prereleases-la/eventide-prerelease-event-locations
 title: Eventide Prerelease Event Locations
 published: null
 column_slug: null

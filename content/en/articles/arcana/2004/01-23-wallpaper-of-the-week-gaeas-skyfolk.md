@@ -2,7 +2,6 @@
 id: 5qappweh
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-23-wallpaper-of-the-week-gaeas-skyfolk
 title: 'Wallpaper of the Week: Gaea''s Skyfolk'
 published: '2004-01-23'
 column_slug: arcana

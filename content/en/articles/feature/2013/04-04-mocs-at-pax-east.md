@@ -2,7 +2,6 @@
 id: 8cg6pqyg
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-04-mocs-at-pax-east
 title: MOCS At PAX East
 published: '2013-04-04'
 column_slug: feature

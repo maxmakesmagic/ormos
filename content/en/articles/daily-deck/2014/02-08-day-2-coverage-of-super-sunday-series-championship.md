@@ -2,7 +2,6 @@
 id: kmp6ec63
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-day-2-coverage-of-super-sunday-series-championship
 title: Day 2 Coverage of Super Sunday Series Championship
 published: '2014-02-08'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8zwpmazv
 kind: event
 lang: en
-path: /en/events/2004/gpkl04/decklists-undefeated-day-one-decks
 title: 'Decklists: Undefeated Day One Decks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6x4bwa0d
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-10-states-and-champs-information-update
 title: States and Champs Information Update
 published: '2008-10-10'
 column_slug: feature

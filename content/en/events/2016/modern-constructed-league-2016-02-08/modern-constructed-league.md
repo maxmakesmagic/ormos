@@ -2,7 +2,6 @@
 id: gw0t5119
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-02-08/modern-constructed-league
 title: Modern Constructed League
 published: '2016-02-08'
 column_slug: null

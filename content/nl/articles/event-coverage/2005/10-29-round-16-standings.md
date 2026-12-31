@@ -2,7 +2,6 @@
 id: fgytbjap
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-29-round-16-standings
 title: Round 16 Standings
 published: '2005-10-29'
 column_slug: event-coverage

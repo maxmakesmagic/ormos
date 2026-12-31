@@ -2,7 +2,6 @@
 id: jb2smdrv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-12-kyle-rose-vs-mike-long-b-r-vs-u-w
 title: 'Round 12: Kyle Rose vs. Mike Long B/R vs. U/W'
 published: '2000-01-01'
 column_slug: feature

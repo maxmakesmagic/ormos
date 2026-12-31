@@ -2,7 +2,6 @@
 id: 9c532t54
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-9c532t54
 title: Grand Prix Trial Winning Decklists
 published: 2017-06-03
 event_code: null

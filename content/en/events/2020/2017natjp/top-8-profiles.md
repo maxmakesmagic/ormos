@@ -2,7 +2,6 @@
 id: aeyjcpep
 kind: event
 lang: en
-path: /en/events/2020/2017natjp/top-8-profiles
 title: Top 8 Profiles
 published: '2017-09-10'
 column_slug: null

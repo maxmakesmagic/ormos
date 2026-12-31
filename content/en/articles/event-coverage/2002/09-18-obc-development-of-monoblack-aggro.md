@@ -2,7 +2,6 @@
 id: ra7f5q67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-18-obc-development-of-monoblack-aggro
 title: 'OBC: Development of Monoblack Aggro'
 published: '2002-09-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bwazyz0w
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-4-team-standings
 title: Round 4 Team Standings
 published: null
 column_slug: null

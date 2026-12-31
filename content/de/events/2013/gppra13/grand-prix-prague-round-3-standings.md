@@ -2,7 +2,6 @@
 id: s6jkvr9w
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-3-standings
 title: Grand Prix Prague Round 3 Standings
 published: '2013-08-31'
 column_slug: null

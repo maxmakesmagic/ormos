@@ -2,7 +2,6 @@
 id: 1brnes6n
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-02-tournament-recap-videos
 title: Tournament Recap Videos
 published: '2012-08-02'
 column_slug: arcana

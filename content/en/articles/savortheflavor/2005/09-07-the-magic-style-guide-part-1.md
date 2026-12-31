@@ -2,7 +2,6 @@
 id: 9thfderq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/09-07-the-magic-style-guide-part-1
 title: The Magic Style Guide (Part 1)
 published: '2005-09-07'
 column_slug: savortheflavor

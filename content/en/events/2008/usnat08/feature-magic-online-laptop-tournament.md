@@ -2,7 +2,6 @@
 id: dwzsa3my
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-magic-online-laptop-tournament
 title: 'Feature: Magic Online Laptop Tournament'
 published: null
 column_slug: null

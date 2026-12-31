@@ -2,7 +2,6 @@
 id: a13gjs7k
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

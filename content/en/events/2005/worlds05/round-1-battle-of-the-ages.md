@@ -2,7 +2,6 @@
 id: hch034ws
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-1-battle-of-the-ages
 title: 'Round 1: Battle of the Ages'
 published: null
 column_slug: null

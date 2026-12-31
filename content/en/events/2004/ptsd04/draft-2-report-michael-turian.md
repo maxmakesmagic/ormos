@@ -2,7 +2,6 @@
 id: c4etwa8n
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-2-report-michael-turian
 title: 'Draft 2 Report: Michael Turian'
 published: null
 column_slug: null

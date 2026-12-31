@@ -2,7 +2,6 @@
 id: pqx528sg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/01-21-more-to-the-death
 title: More to the Death
 published: '2020-01-21'
 column_slug: makingmagic

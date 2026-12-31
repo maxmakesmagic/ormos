@@ -2,7 +2,6 @@
 id: 2jn1e6pk
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/08-17-coverage-through-september
 title: Coverage Through September
 published: '2017-08-17'
 column_slug: organized-play

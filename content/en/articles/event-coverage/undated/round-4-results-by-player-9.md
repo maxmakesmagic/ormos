@@ -2,7 +2,6 @@
 id: wchmqzx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-by-player-9
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

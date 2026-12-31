@@ -2,7 +2,6 @@
 id: 89cbjq7r
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-23-grand-prix-mexico-city-event-information
 title: Grand Prix Mexico City Event Information
 published: '2011-12-23'
 column_slug: feature

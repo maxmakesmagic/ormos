@@ -2,7 +2,6 @@
 id: x6tkd3fb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/godos-gifts-keeps-on-giving
 title: Godo's Gifts Keeps on Giving!
 published: null
 column_slug: event-coverage

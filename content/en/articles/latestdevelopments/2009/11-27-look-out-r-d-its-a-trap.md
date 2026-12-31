@@ -2,7 +2,6 @@
 id: hby9h5as
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/11-27-look-out-r-d-its-a-trap
 title: Look Out, R&D! It's a Trap!
 published: '2009-11-27'
 column_slug: latestdevelopments

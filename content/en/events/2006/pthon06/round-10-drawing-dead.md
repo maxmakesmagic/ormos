@@ -2,7 +2,6 @@
 id: 1jbcpahh
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-10-drawing-dead
 title: 'Round 10: Drawing Dead'
 published: null
 column_slug: null

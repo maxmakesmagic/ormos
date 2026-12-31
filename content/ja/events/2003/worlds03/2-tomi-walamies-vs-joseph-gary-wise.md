@@ -2,7 +2,6 @@
 id: 9thk60qj
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/2-tomi-walamies-vs-joseph-gary-wise
 title: 'ラウンド 2: Tomi Walamies vs. Joseph Gary Wise'
 published: null
 column_slug: null

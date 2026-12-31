@@ -2,7 +2,6 @@
 id: 45g3schy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-a-look-around
 title: A Look Around
 published: '2003-01-04'
 column_slug: event-coverage

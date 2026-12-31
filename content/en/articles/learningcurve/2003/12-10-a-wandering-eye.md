@@ -2,7 +2,6 @@
 id: 870w9qmv
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/12-10-a-wandering-eye
 title: A Wandering Eye
 published: '2003-12-10'
 column_slug: learningcurve

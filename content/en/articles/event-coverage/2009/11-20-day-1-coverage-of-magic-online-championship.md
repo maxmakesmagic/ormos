@@ -2,7 +2,6 @@
 id: gdf1gje8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-day-1-coverage-of-magic-online-championship
 title: Day 1 Coverage of Magic Online Championship
 published: '2009-11-20'
 column_slug: event-coverage

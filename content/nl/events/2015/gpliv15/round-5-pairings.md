@@ -2,7 +2,6 @@
 id: qtm4z2hh
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-03-07'
 column_slug: null

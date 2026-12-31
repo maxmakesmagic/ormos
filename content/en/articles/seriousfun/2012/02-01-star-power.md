@@ -2,7 +2,6 @@
 id: vjn5n2dt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-01-star-power
 title: Star Power
 published: '2012-02-01'
 column_slug: seriousfun

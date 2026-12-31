@@ -2,7 +2,6 @@
 id: rswf4tsg
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-10-pairings
 title: Grand Prix Pittsburgh 2011 - Round 10 Pairings
 published: '2011-08-28'
 column_slug: null

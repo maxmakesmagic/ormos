@@ -2,7 +2,6 @@
 id: cj9mbc4a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-11-boros
 title: Boros
 published: '2011-01-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: zrjznpct
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-15-gpmanila-champ
 title: GP–Manila Champ
 published: '2010-06-15'
 column_slug: daily-deck

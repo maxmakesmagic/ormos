@@ -2,7 +2,6 @@
 id: j91pasdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-13-results
 title: Round 13 Results
 published: '2002-08-15'
 column_slug: event-coverage

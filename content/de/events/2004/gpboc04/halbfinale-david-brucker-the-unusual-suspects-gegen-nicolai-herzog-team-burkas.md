@@ -2,7 +2,6 @@
 id: dpwr4hd5
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/halbfinale-david-brucker-the-unusual-suspects-gegen-nicolai-herzog-team-burkas
 title: 'Halbfinale: David Brucker (The Unusual Suspects) gegen Nicolai Herzog (Team
   Burkas)'
 published: null

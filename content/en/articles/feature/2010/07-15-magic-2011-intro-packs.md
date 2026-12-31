@@ -2,7 +2,6 @@
 id: 6xv4dcam
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-15-magic-2011-intro-packs
 title: Magic 2011 Intro Packs
 published: '2010-07-15'
 column_slug: feature

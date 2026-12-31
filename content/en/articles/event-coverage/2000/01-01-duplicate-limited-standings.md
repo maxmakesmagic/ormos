@@ -2,7 +2,6 @@
 id: v7s9wkjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-duplicate-limited-standings
 title: Duplicate Limited Standings
 published: '2000-01-01'
 column_slug: event-coverage

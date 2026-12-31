@@ -2,7 +2,6 @@
 id: q38jf8xb
 kind: event
 lang: en
-path: /en/events/2002/gpant02/draft-2-kai-budde
 title: 'Draft 2: Kai Budde'
 published: null
 column_slug: null

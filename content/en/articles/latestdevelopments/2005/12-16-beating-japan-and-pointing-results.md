@@ -2,7 +2,6 @@
 id: n6qcbnv4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/12-16-beating-japan-and-pointing-results
 title: Beating Japan and Pointing Results
 published: '2005-12-16'
 column_slug: latestdevelopments

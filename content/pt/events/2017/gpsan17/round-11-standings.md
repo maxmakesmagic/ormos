@@ -2,7 +2,6 @@
 id: 6qrj1bsa
 kind: event
 lang: pt
-path: /pt/events/2017/gpsan17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-05-21'
 column_slug: null

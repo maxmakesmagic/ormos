@@ -2,7 +2,6 @@
 id: t7ezmbvv
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j3rv0ydh
 kind: event
 lang: en
-path: /en/events/2021/sealed-bfz-block-champ-qual-2015-11-04-6/sealed-bfz-block-champ-qual
 title: Sealed BFZ Block Champ Qual
 published: '2015-11-04'
 column_slug: null

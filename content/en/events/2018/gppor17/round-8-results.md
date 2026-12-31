@@ -2,7 +2,6 @@
 id: st0pdrx8
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-11-18'
 column_slug: null

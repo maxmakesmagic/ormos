@@ -2,7 +2,6 @@
 id: 9159yktw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/prerelease-events-types-events
 title: PRERELEASE - EVENTS TYPES - EVENTS
 published: null
 column_slug: event-coverage

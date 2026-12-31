@@ -2,7 +2,6 @@
 id: tm5hv99h
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-11-standings-by-score-4
 title: Round 11 Standings (by Score)
 published: null
 column_slug: event-coverage

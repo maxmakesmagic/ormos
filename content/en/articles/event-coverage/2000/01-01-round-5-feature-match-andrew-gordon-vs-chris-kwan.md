@@ -2,7 +2,6 @@
 id: fg0y016q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-andrew-gordon-vs-chris-kwan
 title: 'Round 5 Feature Match: Andrew Gordon vs. Chris Kwan'
 published: '2000-01-01'
 column_slug: event-coverage

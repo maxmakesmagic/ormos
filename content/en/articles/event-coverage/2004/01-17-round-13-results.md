@@ -2,7 +2,6 @@
 id: 9g37qdhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-13-results
 title: Round 13 Results
 published: '2004-01-17'
 column_slug: event-coverage

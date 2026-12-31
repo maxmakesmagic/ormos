@@ -2,7 +2,6 @@
 id: yx6jsjj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-semifinal-2-christain-di-silvestro-vs-luis-navas
 title: SEMIFINAL 2 - CHRISTAIN DI SILVESTRO VS. LUIS NAVAS
 published: '2013-11-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cf1jry43
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-5-results-3
 title: Round 5 Results
 published: null
 column_slug: null

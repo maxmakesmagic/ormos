@@ -2,7 +2,6 @@
 id: 92mj39jb
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-03-03'
 column_slug: null

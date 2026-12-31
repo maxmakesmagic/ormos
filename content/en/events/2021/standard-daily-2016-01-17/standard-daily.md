@@ -2,7 +2,6 @@
 id: 4wty31w5
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2016-01-17/standard-daily
 title: Standard Daily
 published: '2016-01-17'
 column_slug: null

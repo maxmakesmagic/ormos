@@ -2,7 +2,6 @@
 id: 8rm779br
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-it-aint-easy-drafting-green
 title: 'Feature: It Ain''t Easy Drafting Green'
 published: '2011-09-03'
 column_slug: feature

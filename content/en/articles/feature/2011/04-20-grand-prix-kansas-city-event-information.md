@@ -2,7 +2,6 @@
 id: c8ncxqez
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-20-grand-prix-kansas-city-event-information
 title: Grand Prix Kansas City Event Information
 published: '2011-04-20'
 column_slug: feature

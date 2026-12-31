@@ -2,7 +2,6 @@
 id: menjc6gv
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/02-05-the-doom-of-the-golden-fang
 title: The Doom of the Golden Fang
 published: '2015-02-05'
 column_slug: magic-story

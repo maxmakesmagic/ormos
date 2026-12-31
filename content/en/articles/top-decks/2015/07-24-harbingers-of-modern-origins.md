@@ -2,7 +2,6 @@
 id: dagfje01
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/07-24-harbingers-of-modern-origins
 title: Harbingers of Modern Origins
 published: '2015-07-24'
 column_slug: top-decks

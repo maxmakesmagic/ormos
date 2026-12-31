@@ -2,7 +2,6 @@
 id: cvszrk73
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-13-standard-daily-84777110
 title: 'Standard Daily #84777110'
 published: '2010-01-13'
 column_slug: magic-online-results

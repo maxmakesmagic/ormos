@@ -2,7 +2,6 @@
 id: 1p50p30w
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/11-26-card-of-the-day-week-of-november-26-2007
 title: Card of the Day - Week of November 26, 2007
 published: '2007-11-26'
 column_slug: cardoftheday

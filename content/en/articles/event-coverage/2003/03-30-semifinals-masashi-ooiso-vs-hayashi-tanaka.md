@@ -2,7 +2,6 @@
 id: j1v3gjrz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-semifinals-masashi-ooiso-vs-hayashi-tanaka
 title: 'Semifinals: Masashi Ooiso vs. Hayashi Tanaka'
 published: '2003-03-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5tq8cz1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-worlds-2009-team-round-4-creatures-of-the-sea
 title: 'Worlds 2009 Team Round 4: Creatures of the Sea'
 published: '2009-11-21'
 column_slug: event-coverage

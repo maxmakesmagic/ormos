@@ -2,7 +2,6 @@
 id: v63jt5zm
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-1-standings-green
 title: Grand Prix Lisbon 05 - Round 1 Standings (Green)
 published: null
 column_slug: null

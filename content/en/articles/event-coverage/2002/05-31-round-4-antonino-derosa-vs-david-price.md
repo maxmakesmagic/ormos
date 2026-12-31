@@ -2,7 +2,6 @@
 id: enr7zn35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-4-antonino-derosa-vs-david-price
 title: 'Round 4: Antonino DeRosa vs. David Price'
 published: '2002-05-31'
 column_slug: event-coverage

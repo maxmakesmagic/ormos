@@ -2,7 +2,6 @@
 id: pdarfkh3
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-03-01/vintage-challenge
 title: Vintage Challenge
 published: '2021-03-01'
 column_slug: null

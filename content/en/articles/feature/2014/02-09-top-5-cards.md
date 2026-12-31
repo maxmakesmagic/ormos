@@ -2,7 +2,6 @@
 id: b0kkbd69
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-top-5-cards
 title: Top 5 Cards
 published: '2014-02-09'
 column_slug: feature

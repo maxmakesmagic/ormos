@@ -2,7 +2,6 @@
 id: b27q42xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-round-14-results
 title: Round 14 Results
 published: '2002-10-20'
 column_slug: event-coverage

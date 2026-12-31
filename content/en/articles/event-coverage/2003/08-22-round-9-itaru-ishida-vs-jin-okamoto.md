@@ -2,7 +2,6 @@
 id: 8daa010m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-9-itaru-ishida-vs-jin-okamoto
 title: 'Round 9: Itaru Ishida vs. Jin Okamoto'
 published: '2003-08-22'
 column_slug: event-coverage

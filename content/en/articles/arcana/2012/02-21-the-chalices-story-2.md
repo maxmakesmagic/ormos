@@ -2,7 +2,6 @@
 id: xs0bjs3y
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-21-the-chalices-story-2
 title: The Chalice’s Story
 published: '2012-02-21'
 column_slug: arcana

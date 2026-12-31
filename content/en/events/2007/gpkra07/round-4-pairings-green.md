@@ -2,7 +2,6 @@
 id: 7jredgm9
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-4-pairings-green
 title: Round 4 Pairings (Green)
 published: null
 column_slug: null

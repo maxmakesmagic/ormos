@@ -2,7 +2,6 @@
 id: nxmbgyqb
 kind: event
 lang: de
-path: /de/events/2014/gpbal15/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-12-13'
 column_slug: null

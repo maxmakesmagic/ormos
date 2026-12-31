@@ -2,7 +2,6 @@
 id: k4gvm9cz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nationals
 title: NATIONALS
 published: null
 column_slug: event-coverage

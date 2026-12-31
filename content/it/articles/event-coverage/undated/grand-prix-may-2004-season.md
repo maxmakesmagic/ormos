@@ -2,7 +2,6 @@
 id: 1kjmqpk7
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-may-2004-season
 title: Grand Prix May 2004 Season
 published: null
 column_slug: event-coverage

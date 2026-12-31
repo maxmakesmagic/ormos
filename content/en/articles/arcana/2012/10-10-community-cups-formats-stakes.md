@@ -2,7 +2,6 @@
 id: cpf66tjk
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-10-community-cups-formats-stakes
 title: Community Cup’s Formats & Stakes
 published: '2012-10-10'
 column_slug: arcana

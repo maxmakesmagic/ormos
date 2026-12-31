@@ -2,7 +2,6 @@
 id: mj77hvf9
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-7-prophet-margins
 title: 'Pro Tour–Honolulu Round 7: Prophet Margins'
 published: '2009-06-05'
 column_slug: null

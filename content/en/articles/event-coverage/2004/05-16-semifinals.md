@@ -2,7 +2,6 @@
 id: 7wpayc5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-semifinals
 title: 'Semifinals:'
 published: '2004-05-16'
 column_slug: event-coverage

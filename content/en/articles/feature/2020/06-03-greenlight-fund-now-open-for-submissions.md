@@ -2,7 +2,6 @@
 id: 6a5qz0nb
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-03-greenlight-fund-now-open-for-submissions
 title: Greenlight Fund Now Open for Submissions
 published: '2020-06-03'
 column_slug: feature

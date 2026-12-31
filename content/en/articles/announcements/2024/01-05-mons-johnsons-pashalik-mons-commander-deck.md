@@ -2,7 +2,6 @@
 id: 1my3c2hh
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-05-mons-johnsons-pashalik-mons-commander-deck
 title: Mons Johnson's Pashalik Mons Commander Deck
 published: '2024-01-05'
 column_slug: announcements

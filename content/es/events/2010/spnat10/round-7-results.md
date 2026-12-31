@@ -2,7 +2,6 @@
 id: 394xg3tq
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-7-results
 title: Round 7 Results
 published: '2010-08-07'
 column_slug: null

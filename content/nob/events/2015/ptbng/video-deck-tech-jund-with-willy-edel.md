@@ -2,7 +2,6 @@
 id: nhb0ab6b
 kind: event
 lang: nob
-path: /nob/events/2015/ptbng/video-deck-tech-jund-with-willy-edel
 title: 'Video Deck Tech: Jund with Willy Edel'
 published: '2014-02-21'
 column_slug: null

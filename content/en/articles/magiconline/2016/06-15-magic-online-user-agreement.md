@@ -2,7 +2,6 @@
 id: 6qcey66w
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-15-magic-online-user-agreement
 title: Magic Online User Agreement
 published: '2016-06-15'
 column_slug: magiconline

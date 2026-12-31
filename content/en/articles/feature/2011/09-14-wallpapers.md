@@ -2,7 +2,6 @@
 id: 3ye0yt9p
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-14-wallpapers
 title: Wallpapers
 published: '2011-09-14'
 column_slug: feature

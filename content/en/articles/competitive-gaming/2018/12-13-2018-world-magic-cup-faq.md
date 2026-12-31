@@ -2,7 +2,6 @@
 id: 7dk28q65
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/12-13-2018-world-magic-cup-faq
 title: 2018 World Magic Cup FAQ
 published: '2018-12-13'
 column_slug: competitive-gaming

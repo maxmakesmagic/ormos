@@ -2,7 +2,6 @@
 id: 4yfr3ekj
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/modern-deck-lists-a-e
 title: Modern Deck Lists, A-E
 published: '2011-09-04'
 column_slug: null

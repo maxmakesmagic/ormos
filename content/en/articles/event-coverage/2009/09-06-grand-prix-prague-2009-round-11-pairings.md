@@ -2,7 +2,6 @@
 id: 9p2yq4sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-06-grand-prix-prague-2009-round-11-pairings
 title: 'Grand Prix Prague 2009: Round 11 Pairings'
 published: '2009-09-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1vfy0zgx
 kind: event
 lang: nl
-path: /nl/events/2003/gpsyd03/player-list
 title: Player List
 published: null
 column_slug: null

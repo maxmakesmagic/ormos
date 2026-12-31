@@ -2,7 +2,6 @@
 id: 0v952vdn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/braun-duin-is-leader-of-the-pack-in-louisville
 title: Braun-Duin is Leader of the Pack in Louisville
 published: null
 column_slug: event-coverage

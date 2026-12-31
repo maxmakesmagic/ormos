@@ -2,7 +2,6 @@
 id: c2qmmvcn
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-05-oops-i-did-it-again
 title: Oops, I Did It Again
 published: '2003-02-05'
 column_slug: magiconline

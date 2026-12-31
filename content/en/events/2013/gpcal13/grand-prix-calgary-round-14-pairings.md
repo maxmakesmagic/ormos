@@ -2,7 +2,6 @@
 id: c1f67px9
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-14-pairings
 title: Grand Prix Calgary Round 14 Pairings
 published: '2013-07-28'
 column_slug: null

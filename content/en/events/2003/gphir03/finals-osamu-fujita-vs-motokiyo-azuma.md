@@ -2,7 +2,6 @@
 id: xfpkpyer
 kind: event
 lang: en
-path: /en/events/2003/gphir03/finals-osamu-fujita-vs-motokiyo-azuma
 title: 'Finals: Osamu Fujita vs. Motokiyo Azuma'
 published: null
 column_slug: null

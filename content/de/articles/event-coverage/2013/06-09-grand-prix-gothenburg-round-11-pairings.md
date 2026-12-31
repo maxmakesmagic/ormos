@@ -2,7 +2,6 @@
 id: kn4j2f9k
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-11-pairings
 title: Grand Prix Gothenburg Round 11 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

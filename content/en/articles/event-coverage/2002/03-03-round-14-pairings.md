@@ -2,7 +2,6 @@
 id: f89vq80e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-14-pairings
 title: Round 14 Pairings
 published: '2002-03-03'
 column_slug: event-coverage

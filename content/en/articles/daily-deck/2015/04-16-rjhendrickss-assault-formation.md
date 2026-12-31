@@ -2,7 +2,6 @@
 id: ytm70pt2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-16-rjhendrickss-assault-formation
 title: RJHendricks's Assault Formation
 published: '2015-04-16'
 column_slug: daily-deck

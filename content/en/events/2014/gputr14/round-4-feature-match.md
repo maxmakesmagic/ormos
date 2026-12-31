@@ -2,7 +2,6 @@
 id: mb6bvzw8
 kind: event
 lang: en
-path: /en/events/2014/gputr14/round-4-feature-match
 title: ROUND 4 FEATURE MATCH
 published: '2014-08-09'
 column_slug: null

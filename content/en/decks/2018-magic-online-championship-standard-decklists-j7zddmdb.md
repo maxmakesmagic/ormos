@@ -2,7 +2,6 @@
 id: j7zddmdb
 kind: deck
 lang: en
-path: /en/decks/2018-magic-online-championship-standard-decklists-j7zddmdb
 title: 2018 Magic Online Championship Standard Decklists
 published: 2019-05-17
 event_code: null

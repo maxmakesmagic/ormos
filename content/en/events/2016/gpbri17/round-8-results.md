@@ -2,7 +2,6 @@
 id: vwg1nf57
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p3fqc57k
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-15-round-1-white-pairings
 title: ROUND 1 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: event-coverage

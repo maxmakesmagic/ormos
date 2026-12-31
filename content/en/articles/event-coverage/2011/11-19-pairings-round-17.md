@@ -2,7 +2,6 @@
 id: x0cdyg3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-pairings-round-17
 title: Pairings Round 17
 published: '2011-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3xv8bjdr
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/block-constructed-deck-lists-of-top-8-competitors
 title: Block Constructed Deck Lists of Top 8 Competitors
 published: '2010-05-29'
 column_slug: null

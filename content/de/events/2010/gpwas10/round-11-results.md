@@ -2,7 +2,6 @@
 id: gdpes0hj
 kind: event
 lang: de
-path: /de/events/2010/gpwas10/round-11-results
 title: Round 11 Results
 published: '2010-05-22'
 column_slug: null

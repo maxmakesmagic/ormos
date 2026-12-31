@@ -2,7 +2,6 @@
 id: 3s0k80r3
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-5-yuuki-ichikawa-four-color-emerge-vs-5-luis-scott-vargas-bant-company
 title: 'Round 5: Yuuki Ichikawa (Four-Color Emerge) vs. (5) Luis Scott-Vargas (Bant
   Company)'
 published: '2016-08-05'

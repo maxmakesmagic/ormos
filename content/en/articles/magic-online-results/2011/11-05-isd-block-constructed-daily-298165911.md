@@ -2,7 +2,6 @@
 id: rewvnmtf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-05-isd-block-constructed-daily-298165911
 title: 'ISD Block Constructed Daily #298165911'
 published: '2011-11-05'
 column_slug: magic-online-results

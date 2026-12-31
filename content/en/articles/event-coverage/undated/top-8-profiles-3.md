@@ -2,7 +2,6 @@
 id: gcvyn1aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-profiles-3
 title: Top 8 Profiles
 published: null
 column_slug: event-coverage

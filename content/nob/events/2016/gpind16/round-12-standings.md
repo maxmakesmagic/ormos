@@ -2,7 +2,6 @@
 id: g7y3606j
 kind: event
 lang: nob
-path: /nob/events/2016/gpind16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-08-28'
 column_slug: null

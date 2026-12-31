@@ -2,7 +2,6 @@
 id: ghb0t6w6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/european-championship-deck-analysis-time-of-beatdown
 title: European Championship Deck Analysis - Time of Beatdown
 published: null
 column_slug: event-coverage

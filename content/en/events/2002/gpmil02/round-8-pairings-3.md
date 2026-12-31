@@ -2,7 +2,6 @@
 id: w72f2f8w
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-8-pairings-3
 title: Round 8 Pairings
 published: null
 column_slug: null

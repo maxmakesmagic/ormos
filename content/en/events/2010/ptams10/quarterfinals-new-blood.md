@@ -2,7 +2,6 @@
 id: c60ar6an
 kind: event
 lang: en
-path: /en/events/2010/ptams10/quarterfinals-new-blood
 title: 'Quarterfinals: New Blood'
 published: '2010-09-05'
 column_slug: null

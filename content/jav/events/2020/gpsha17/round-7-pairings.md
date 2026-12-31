@@ -2,7 +2,6 @@
 id: g8p5e36r
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-11-11'
 column_slug: null

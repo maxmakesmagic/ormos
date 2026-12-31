@@ -2,7 +2,6 @@
 id: kvdg8yjj
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-20-september-20-2010-dci-banned-restricted-list-announcement
 title: September 20 2010 DCI Banned & Restricted List Announcement
 published: '2010-09-20'
 column_slug: feature

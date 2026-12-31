@@ -2,7 +2,6 @@
 id: w5ewcgzb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/09-22-bonus-play-in-championship-showcase-event
 title: 'Bonus Play-In: Championship Showcase Event'
 published: '2022-09-22'
 column_slug: mtg-arena

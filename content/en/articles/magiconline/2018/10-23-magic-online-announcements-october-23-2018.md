@@ -2,7 +2,6 @@
 id: 0gtkqyza
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/10-23-magic-online-announcements-october-23-2018
 title: Magic Online Announcements, October 23, 2018
 published: '2018-10-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: k5ayxdqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-25-awakenings
 title: Awakenings
 published: '2010-03-25'
 column_slug: event-coverage

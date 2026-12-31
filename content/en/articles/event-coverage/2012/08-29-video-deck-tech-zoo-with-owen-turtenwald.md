@@ -2,7 +2,6 @@
 id: pej595q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-zoo-with-owen-turtenwald
 title: 'Video Deck Tech: Zoo with Owen Turtenwald'
 published: '2012-08-29'
 column_slug: event-coverage

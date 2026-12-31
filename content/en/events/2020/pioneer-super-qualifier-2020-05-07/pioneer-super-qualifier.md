@@ -2,7 +2,6 @@
 id: 9t9rtwka
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-05-07/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-05-07'
 column_slug: null

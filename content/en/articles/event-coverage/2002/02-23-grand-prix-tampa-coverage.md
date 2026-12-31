@@ -2,7 +2,6 @@
 id: 9nhtntf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-grand-prix-tampa-coverage
 title: Grand Prix Tampa Coverage
 published: '2002-02-23'
 column_slug: event-coverage

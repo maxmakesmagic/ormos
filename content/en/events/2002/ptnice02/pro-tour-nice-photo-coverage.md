@@ -2,7 +2,6 @@
 id: 36jdtarw
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/pro-tour-nice-photo-coverage
 title: Pro Tour Nice Photo Coverage
 published: null
 column_slug: null

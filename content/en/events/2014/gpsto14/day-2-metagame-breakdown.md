@@ -2,7 +2,6 @@
 id: xzh5a994
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-10-26'
 column_slug: null

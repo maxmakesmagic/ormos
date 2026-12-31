@@ -2,7 +2,6 @@
 id: 0e40ff7f
 kind: event
 lang: en
-path: /en/events/2006/gphass06/day-1-country-breakdown-blue-bracket
 title: Day 1 Country Breakdown (Blue Bracket)
 published: null
 column_slug: null

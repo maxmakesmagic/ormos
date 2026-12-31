@@ -2,7 +2,6 @@
 id: q6pcfbka
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/14-kai-budde-vs-jens-thoren
 title: 'ラウンド14: Kai Budde vs. Jens Thoren'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w99skxkc
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-18-announcing-scars-of-mirrodin-2
 title: Announcing Scars of Mirrodin
 published: '2010-03-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: j1bw182e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-30-walking-the-planes-tilt
 title: 'Walking the Planes: Tilt'
 published: '2014-05-30'
 column_slug: makingmagic

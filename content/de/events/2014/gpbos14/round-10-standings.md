@@ -2,7 +2,6 @@
 id: vn8kbn8m
 kind: event
 lang: de
-path: /de/events/2014/gpbos14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-07-27'
 column_slug: null

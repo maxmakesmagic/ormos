@@ -2,7 +2,6 @@
 id: gbm5nh70
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-1-blue-results
 title: ROUND 1 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

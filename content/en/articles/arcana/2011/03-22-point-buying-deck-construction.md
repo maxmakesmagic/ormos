@@ -2,7 +2,6 @@
 id: pw4qjyt4
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-22-point-buying-deck-construction
 title: Point-Buying Deck Construction
 published: '2011-03-22'
 column_slug: arcana

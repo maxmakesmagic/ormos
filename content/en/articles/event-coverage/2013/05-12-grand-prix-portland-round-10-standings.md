@@ -2,7 +2,6 @@
 id: n97rv6yf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-10-standings
 title: Grand Prix Portland Round 10 Standings
 published: '2013-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kkkjwskd
 kind: event
 lang: en
-path: /en/events/2017/gpkyo17/grand-prix-kyoto-2017-day-1-highlights
 title: Grand Prix Kyoto 2017 Day 1 Highlights
 published: '2017-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5qhasnv7
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/fact-sheet-grand-prix-liverpool
 title: FACT SHEET GRAND PRIX LIVERPOOL
 published: null
 column_slug: null

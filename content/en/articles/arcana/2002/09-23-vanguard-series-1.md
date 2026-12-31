@@ -2,7 +2,6 @@
 id: 3j8wcs8y
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-23-vanguard-series-1
 title: Vanguard Series 1
 published: '2002-09-23'
 column_slug: arcana

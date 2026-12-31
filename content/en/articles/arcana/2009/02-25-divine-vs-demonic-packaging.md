@@ -2,7 +2,6 @@
 id: asahjg59
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-25-divine-vs-demonic-packaging
 title: Divine vs. Demonic Packaging
 published: '2009-02-25'
 column_slug: arcana

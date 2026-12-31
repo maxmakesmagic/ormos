@@ -2,7 +2,6 @@
 id: a052cc3e
 kind: story
 lang: en
-path: /story/planeswalkers/dakkon-blackblade
 title: Dakkon Blackblade
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: rpqcxvc2
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-14-grand-prix-mexico-city-2014-trials
 title: Grand Prix Mexico City 2014 Trials
 published: '2013-09-14'
 column_slug: feature

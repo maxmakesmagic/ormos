@@ -2,7 +2,6 @@
 id: w3rmpt4z
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-21-here-there-be-green-dragons
 title: Here There Be (Green) Dragons
 published: '2015-01-21'
 column_slug: arcana

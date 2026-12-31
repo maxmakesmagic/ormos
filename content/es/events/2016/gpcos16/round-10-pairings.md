@@ -2,7 +2,6 @@
 id: k6g0xm1d
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-06-06'
 column_slug: null

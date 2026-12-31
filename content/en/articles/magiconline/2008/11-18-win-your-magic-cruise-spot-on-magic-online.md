@@ -2,7 +2,6 @@
 id: 4dd80606
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/11-18-win-your-magic-cruise-spot-on-magic-online
 title: Win Your Magic Cruise Spot on Magic Online!
 published: '2008-11-18'
 column_slug: magiconline

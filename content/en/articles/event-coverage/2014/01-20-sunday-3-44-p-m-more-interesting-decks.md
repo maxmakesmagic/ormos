@@ -2,7 +2,6 @@
 id: 0kwpk8c7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-sunday-3-44-p-m-more-interesting-decks
 title: Sunday, 3:44 p.m – More Interesting Decks
 published: '2014-01-20'
 column_slug: event-coverage

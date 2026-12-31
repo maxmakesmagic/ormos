@@ -2,7 +2,6 @@
 id: x7zmkb9x
 kind: event
 lang: en
-path: /en/events/2004/ennat04/x7zmkb9x
 title: Untitled document
 published: null
 column_slug: null

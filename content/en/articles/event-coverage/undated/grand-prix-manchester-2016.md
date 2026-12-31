@@ -2,7 +2,6 @@
 id: rkwddehg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-manchester-2016
 title: GRAND PRIX MANCHESTER 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bw6pja3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-semifinals-francesco-giorgio-vs-michael-bonde
 title: 'Semifinals: Francesco Giorgio vs. Michael Bonde'
 published: '2015-09-13'
 column_slug: event-coverage

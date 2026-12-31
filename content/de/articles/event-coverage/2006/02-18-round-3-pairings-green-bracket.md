@@ -2,7 +2,6 @@
 id: 7a0qa0a2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-3-pairings-green-bracket
 title: 'Round 3: Pairings (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

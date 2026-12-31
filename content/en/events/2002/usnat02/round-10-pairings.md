@@ -2,7 +2,6 @@
 id: pe3k5238
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

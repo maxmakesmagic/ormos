@@ -2,7 +2,6 @@
 id: s6vxbx52
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-05-27'
 column_slug: null

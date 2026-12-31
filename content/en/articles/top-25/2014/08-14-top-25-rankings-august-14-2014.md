@@ -2,7 +2,6 @@
 id: zasjdxsj
 kind: article
 lang: en
-path: /en/articles/top-25/2014/08-14-top-25-rankings-august-14-2014
 title: Top 25 Rankings, August 14, 2014
 published: '2014-08-14'
 column_slug: top-25

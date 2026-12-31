@@ -2,7 +2,6 @@
 id: rx6m3yxr
 kind: event
 lang: en
-path: /en/events/2003/gpno03/off-the-beaten-path
 title: Off the Beaten Path
 published: null
 column_slug: null

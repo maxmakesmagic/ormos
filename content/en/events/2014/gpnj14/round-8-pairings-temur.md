@@ -2,7 +2,6 @@
 id: kbemhfcj
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-8-pairings-temur
 title: ROUND 8 PAIRINGS - TEMUR
 published: '2014-11-16'
 column_slug: null

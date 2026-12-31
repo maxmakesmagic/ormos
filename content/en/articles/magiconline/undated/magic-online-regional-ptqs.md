@@ -2,7 +2,6 @@
 id: j1xa9qg8
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-regional-ptqs
 title: Magic Online Regional PTQS
 published: null
 column_slug: magiconline

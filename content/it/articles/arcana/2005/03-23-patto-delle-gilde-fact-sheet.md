@@ -2,7 +2,6 @@
 id: wn1q8n9h
 kind: article
 lang: it
-path: /it/articles/arcana/2005/03-23-patto-delle-gilde-fact-sheet
 title: Patto delle Gilde Fact Sheet
 published: '2005-03-23'
 column_slug: arcana

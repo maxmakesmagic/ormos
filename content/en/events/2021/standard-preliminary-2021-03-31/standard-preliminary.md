@@ -2,7 +2,6 @@
 id: q6smfxc6
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-03-31/standard-preliminary
 title: Standard Preliminary
 published: '2021-03-31'
 column_slug: null

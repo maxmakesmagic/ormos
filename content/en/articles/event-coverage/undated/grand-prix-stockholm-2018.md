@@ -2,7 +2,6 @@
 id: 3a0ch94f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-stockholm-2018
 title: Grand Prix Stockholm 2018
 published: null
 column_slug: event-coverage

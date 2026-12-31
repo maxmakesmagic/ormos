@@ -2,7 +2,6 @@
 id: yqza37mc
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-15-round-7-green-results
 title: ROUND 7 GREEN RESULTS
 published: '2015-08-15'
 column_slug: event-coverage

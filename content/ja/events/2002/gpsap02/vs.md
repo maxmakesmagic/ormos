@@ -2,7 +2,6 @@
 id: 9v7z74jb
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/vs
 title: '決勝戦: 森田雅彦 vs 熊谷真一'
 published: null
 column_slug: null

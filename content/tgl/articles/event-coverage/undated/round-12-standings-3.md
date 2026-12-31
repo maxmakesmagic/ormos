@@ -2,7 +2,6 @@
 id: t34ra4wj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-12-standings-3
 title: Round 12 Standings
 published: null
 column_slug: event-coverage

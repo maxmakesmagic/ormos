@@ -2,7 +2,6 @@
 id: vv9890n3
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-18-sligh
 title: Sligh
 published: '2011-04-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 03481hms
 kind: event
 lang: en
-path: /en/events/2006/charleston06/pro-tourcharleston-06-qualifiers
 title: Pro Tour–Charleston 06 Qualifiers
 published: null
 column_slug: null

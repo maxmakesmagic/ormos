@@ -2,7 +2,6 @@
 id: 0602cj01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-14-jeroen-remie-vs-zev-gurwitz
 title: 'Round 14: Jeroen Remie vs. Zev Gurwitz'
 published: '2002-05-04'
 column_slug: event-coverage

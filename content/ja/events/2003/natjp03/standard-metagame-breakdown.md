@@ -2,7 +2,6 @@
 id: qmdz1dds
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: null
 column_slug: null

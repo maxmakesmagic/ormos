@@ -2,7 +2,6 @@
 id: 0ahr5zvk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-30-round-14-standings
 title: Round 14 Standings
 published: '2004-05-30'
 column_slug: event-coverage

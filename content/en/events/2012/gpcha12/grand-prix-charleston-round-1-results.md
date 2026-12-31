@@ -2,7 +2,6 @@
 id: cjx1t0c1
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-1-results
 title: Grand Prix Charleston Round 1 Results
 published: '2012-11-17'
 column_slug: null

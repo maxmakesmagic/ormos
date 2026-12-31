@@ -2,7 +2,6 @@
 id: 4zph2835
 kind: event
 lang: ja
-path: /ja/events/2007/prereleases-ja/eventide-prerelease-event-locations
 title: モーニングタイド プレリリーストーナメント案内
 published: null
 column_slug: null

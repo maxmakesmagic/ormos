@@ -2,7 +2,6 @@
 id: 0nzvztvg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-17-tempest-playtest-cards
 title: Tempest playtest cards
 published: '2002-12-17'
 column_slug: arcana

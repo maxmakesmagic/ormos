@@ -2,7 +2,6 @@
 id: zvfpcvk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-day-1-metagame-breakdown
 title: Day 1 – Metagame Breakdown
 published: '2011-07-16'
 column_slug: event-coverage

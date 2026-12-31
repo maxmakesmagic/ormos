@@ -2,7 +2,6 @@
 id: k7rj0cj8
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-13-chinese-skeletons
 title: Chinese Skeletons
 published: '2002-03-13'
 column_slug: arcana

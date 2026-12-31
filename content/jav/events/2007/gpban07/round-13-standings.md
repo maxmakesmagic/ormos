@@ -2,7 +2,6 @@
 id: ezgpwf03
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

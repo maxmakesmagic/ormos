@@ -2,7 +2,6 @@
 id: 86256wf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-8-results-2
 title: Round 8 Results
 published: '2002-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ww0h5frs
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h787b2gq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-23-grand-prix-cincinnati-coverage-round-11-pairings
 title: Grand Prix Cincinnati Coverage Round 11 Pairings
 published: '2014-03-23'
 column_slug: event-coverage

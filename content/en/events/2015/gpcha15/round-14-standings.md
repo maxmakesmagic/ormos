@@ -2,7 +2,6 @@
 id: 5a1548gt
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-06-15'
 column_slug: null

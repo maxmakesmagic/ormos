@@ -2,7 +2,6 @@
 id: pgp1tz1j
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-2-bitter-justice
 title: '2008 Worlds Round 2: Bitter Justice'
 published: null
 column_slug: null

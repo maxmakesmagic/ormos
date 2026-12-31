@@ -2,7 +2,6 @@
 id: e4hvg3jt
 kind: event
 lang: en
-path: /en/events/2009/worlds09/quarterfinals-going-round-the-long-way
 title: 'Quarterfinals: Going ‘Round the Long Way'
 published: '2009-11-22'
 column_slug: null

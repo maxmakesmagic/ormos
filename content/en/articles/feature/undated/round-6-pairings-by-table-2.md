@@ -2,7 +2,6 @@
 id: ty6njp18
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-6-pairings-by-table-2
 title: Round 6 Pairings (by Table)
 published: null
 column_slug: feature

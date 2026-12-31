@@ -2,7 +2,6 @@
 id: 58aq5dbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-sol-malka-vs-steve-omahoney-schwartz
 title: 'Round 13 Feature Match: Sol Malka vs. Steve O''Mahoney Schwartz'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ptp0hwdr
 kind: event
 lang: en
-path: /en/events/2003/sevilla03/grand-prix-sevilla
 title: Grand Prix - Sevilla
 published: '2003-01-13'
 column_slug: null

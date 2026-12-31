@@ -2,7 +2,6 @@
 id: g04d1fw0
 kind: event
 lang: de
-path: /de/events/2007/ptsdg07/pro-tour-san-diego-2007-pairings
 title: PRO TOUR SAN DIEGO 2007 PAIRINGS
 published: '2007-07-01'
 column_slug: null

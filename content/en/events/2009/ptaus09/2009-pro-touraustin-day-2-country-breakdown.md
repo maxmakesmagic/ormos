@@ -2,7 +2,6 @@
 id: 98yyaw1q
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/2009-pro-touraustin-day-2-country-breakdown
 title: 2009 Pro Tour–Austin Day 2 Country Breakdown
 published: '2009-10-16'
 column_slug: null

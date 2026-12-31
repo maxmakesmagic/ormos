@@ -2,7 +2,6 @@
 id: kmdq4eey
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-final-draft-pack-list
 title: 'Pro Tour Atlanta: Final Draft Pack List'
 published: null
 column_slug: null

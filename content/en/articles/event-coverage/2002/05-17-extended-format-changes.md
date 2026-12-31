@@ -2,7 +2,6 @@
 id: 1a4hj7tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-17-extended-format-changes
 title: Extended Format Changes
 published: '2002-05-17'
 column_slug: event-coverage

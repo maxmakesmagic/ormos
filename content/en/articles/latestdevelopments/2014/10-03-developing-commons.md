@@ -2,7 +2,6 @@
 id: qnstedk3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/10-03-developing-commons
 title: Developing Commons
 published: '2014-10-03'
 column_slug: latestdevelopments

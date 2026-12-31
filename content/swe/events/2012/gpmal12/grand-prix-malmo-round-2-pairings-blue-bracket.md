@@ -2,7 +2,6 @@
 id: 507kemr5
 kind: event
 lang: swe
-path: /swe/events/2012/gpmal12/grand-prix-malmo-round-2-pairings-blue-bracket
 title: Grand Prix Malmo Round 2 Pairings Blue Bracket
 published: '2012-05-19'
 column_slug: null

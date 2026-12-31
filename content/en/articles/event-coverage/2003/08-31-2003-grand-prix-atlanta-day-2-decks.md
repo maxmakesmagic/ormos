@@ -2,7 +2,6 @@
 id: 89w4vr83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-2003-grand-prix-atlanta-day-2-decks
 title: 2003 Grand Prix Atlanta Day 2 Decks
 published: '2003-08-31'
 column_slug: event-coverage

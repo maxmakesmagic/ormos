@@ -2,7 +2,6 @@
 id: wmt4x5va
 kind: event
 lang: en
-path: /en/events/2009/worlds09/photo-blog-roman-holiday
 title: 'Photo Blog: Roman Holiday'
 published: '2009-11-21'
 column_slug: null

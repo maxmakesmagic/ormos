@@ -2,7 +2,6 @@
 id: bx9der85
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-country-breakdown-2
 title: Country Breakdown
 published: '2000-01-01'
 column_slug: feature

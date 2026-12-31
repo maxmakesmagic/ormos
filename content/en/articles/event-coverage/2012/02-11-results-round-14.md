@@ -2,7 +2,6 @@
 id: 1819hxj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-results-round-14
 title: Results Round 14
 published: '2012-02-11'
 column_slug: event-coverage

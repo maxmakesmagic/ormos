@@ -2,7 +2,6 @@
 id: k2bw9z6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-rares-rares-rares
 title: 'Round 9: “Rares, Rares, Rares"'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: efb1f9sp
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-16-smart-and-a-little-crazy
 title: Smart and a little crazy
 published: '2006-01-16'
 column_slug: arcana

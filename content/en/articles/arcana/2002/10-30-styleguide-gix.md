@@ -2,7 +2,6 @@
 id: 8f70cpj0
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-30-styleguide-gix
 title: 'Styleguide: Gix'
 published: '2002-10-30'
 column_slug: arcana

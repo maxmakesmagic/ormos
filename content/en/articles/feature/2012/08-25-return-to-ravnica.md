@@ -2,7 +2,6 @@
 id: knzp7q3x
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-25-return-to-ravnica
 title: Return to Ravnica
 published: '2012-08-25'
 column_slug: feature

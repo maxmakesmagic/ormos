@@ -2,7 +2,6 @@
 id: na51f33e
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-5-standings
 title: Round 5 Standings
 published: '2018-06-29'
 column_slug: null

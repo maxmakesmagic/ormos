@@ -2,7 +2,6 @@
 id: jswc55hg
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2020-08-12-0/pauper-challenge
 title: Pauper Challenge
 published: '2020-08-12'
 column_slug: null

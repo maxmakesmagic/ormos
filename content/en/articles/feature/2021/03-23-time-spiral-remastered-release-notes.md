@@ -2,7 +2,6 @@
 id: 0t8qc0qw
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-23-time-spiral-remastered-release-notes
 title: Time Spiral Remastered Release Notes
 published: '2021-03-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: adf34tdj
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-21-sketches-guiltfeeder
 title: 'Sketches: Guiltfeeder'
 published: '2002-05-21'
 column_slug: arcana

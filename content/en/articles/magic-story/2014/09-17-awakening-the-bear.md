@@ -2,7 +2,6 @@
 id: k8jegjnp
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/09-17-awakening-the-bear
 title: Awakening the Bear
 published: '2014-09-17'
 column_slug: magic-story

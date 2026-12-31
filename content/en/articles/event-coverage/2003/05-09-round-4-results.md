@@ -2,7 +2,6 @@
 id: 25kj2f5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-4-results
 title: Round 4 Results
 published: '2003-05-09'
 column_slug: event-coverage

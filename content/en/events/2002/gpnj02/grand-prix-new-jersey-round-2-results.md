@@ -2,7 +2,6 @@
 id: ysbaph6n
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-2-results
 title: Grand Prix New Jersey Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vfa3w0aa
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2014-09-08/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-09-08'
 column_slug: null

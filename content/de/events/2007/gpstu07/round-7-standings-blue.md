@@ -2,7 +2,6 @@
 id: 3j61jw2j
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-7-standings-blue
 title: Round 7 Standings (Blue)
 published: null
 column_slug: null

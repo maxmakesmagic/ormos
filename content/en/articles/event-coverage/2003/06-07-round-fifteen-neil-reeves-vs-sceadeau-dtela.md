@@ -2,7 +2,6 @@
 id: 3dsdgh1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-fifteen-neil-reeves-vs-sceadeau-dtela
 title: 'Round fifteen: Neil Reeves vs. Sceadeau D’Tela'
 published: '2003-06-07'
 column_slug: event-coverage

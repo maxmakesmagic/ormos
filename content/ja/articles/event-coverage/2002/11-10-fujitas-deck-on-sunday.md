@@ -2,7 +2,6 @@
 id: cy71vsqc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-10-fujitas-deck-on-sunday
 title: Fujita's Deck on Sunday
 published: '2002-11-10'
 column_slug: event-coverage

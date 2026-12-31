@@ -2,7 +2,6 @@
 id: e4tt4s1y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-deck-tech-jacerator
 title: 'Video Deck Tech: Jacerator'
 published: '2009-11-19'
 column_slug: event-coverage

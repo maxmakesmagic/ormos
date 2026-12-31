@@ -2,7 +2,6 @@
 id: fa0htvjp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-10-round-12-standings
 title: Round 12 Standings
 published: '2007-02-10'
 column_slug: event-coverage

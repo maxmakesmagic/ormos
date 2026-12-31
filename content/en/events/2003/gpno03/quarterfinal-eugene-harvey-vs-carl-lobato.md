@@ -2,7 +2,6 @@
 id: s91sxthy
 kind: event
 lang: en
-path: /en/events/2003/gpno03/quarterfinal-eugene-harvey-vs-carl-lobato
 title: 'Quarterfinal: Eugene Harvey vs. Carl Lobato'
 published: null
 column_slug: null

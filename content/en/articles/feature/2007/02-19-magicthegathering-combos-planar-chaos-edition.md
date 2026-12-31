@@ -2,7 +2,6 @@
 id: 0mmfa0gt
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-19-magicthegathering-combos-planar-chaos-edition
 title: 'Magicthegathering.Combos: Planar Chaos Edition'
 published: '2007-02-19'
 column_slug: feature

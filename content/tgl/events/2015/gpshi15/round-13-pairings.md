@@ -2,7 +2,6 @@
 id: cqn9jxbd
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-01-11'
 column_slug: null

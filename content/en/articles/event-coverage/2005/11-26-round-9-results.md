@@ -2,7 +2,6 @@
 id: 6rja3pfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-26-round-9-results
 title: Round 9 Results
 published: '2005-11-26'
 column_slug: event-coverage

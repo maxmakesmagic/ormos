@@ -2,7 +2,6 @@
 id: whkdpexy
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/11-09-rules-are-also-made-to-be-followed
 title: Rules Are Also Made To Be Followed
 published: '2005-11-09'
 column_slug: theplaysthething

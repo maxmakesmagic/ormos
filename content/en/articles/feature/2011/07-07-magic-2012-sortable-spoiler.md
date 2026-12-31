@@ -2,7 +2,6 @@
 id: 7gkegrw9
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-07-magic-2012-sortable-spoiler
 title: Magic 2012 Sortable Spoiler
 published: '2011-07-07'
 column_slug: feature

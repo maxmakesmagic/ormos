@@ -2,7 +2,6 @@
 id: vzmfsv7s
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-24-mtg-arena-announcements-april-24-2023
 title: MTG Arena Announcements – April 24, 2023
 published: '2023-04-24'
 column_slug: mtg-arena

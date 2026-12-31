@@ -2,7 +2,6 @@
 id: etpsqtb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-standings-5
 title: Round 12 Standings
 published: null
 column_slug: event-coverage

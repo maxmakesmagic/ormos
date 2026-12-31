@@ -2,7 +2,6 @@
 id: akmnkfzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-9-feature-match-eric-taylor-vs-chris-benafel
 title: Round 9 Feature Match - Eric Taylor vs. Chris Benafel
 published: '2002-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e91ycgqx
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-27-original-intent
 title: Original Intent
 published: '2015-07-27'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: w70cqqh9
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-12-pairings
 title: 'Grand-Prix Kobe: Round 12 Pairings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6dt0nk3f
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-24-grand-prix-hasselt
 title: Grand Prix - Hasselt
 published: '2005-11-24'
 column_slug: feature

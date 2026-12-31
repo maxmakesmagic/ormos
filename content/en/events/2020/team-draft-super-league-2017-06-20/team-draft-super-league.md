@@ -2,7 +2,6 @@
 id: hj5s3ejs
 kind: event
 lang: en
-path: /en/events/2020/team-draft-super-league-2017-06-20/team-draft-super-league
 title: Team Draft Super League
 published: '2017-06-20'
 column_slug: null

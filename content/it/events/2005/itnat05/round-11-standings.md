@@ -2,7 +2,6 @@
 id: 9csfwtp4
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

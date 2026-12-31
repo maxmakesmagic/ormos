@@ -2,7 +2,6 @@
 id: mhjfvcd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-two-feature-match-tim-aten-vs-gabe-milos
 title: 'Round Two Feature Match: Tim Aten vs. Gabe Milos'
 published: '2003-10-18'
 column_slug: event-coverage

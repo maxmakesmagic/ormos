@@ -2,7 +2,6 @@
 id: 001h7rh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-joe-connolly-vs-justin-west
 title: 'Round 4: Joe Connolly vs. Justin West'
 published: '2000-01-01'
 column_slug: event-coverage

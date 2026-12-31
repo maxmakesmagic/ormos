@@ -2,7 +2,6 @@
 id: j260c0zv
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/08-02-almost-got-em
 title: Almost Got 'Em
 published: '2012-08-02'
 column_slug: top-decks

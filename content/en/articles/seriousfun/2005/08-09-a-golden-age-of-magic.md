@@ -2,7 +2,6 @@
 id: 0xc2hrj9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/08-09-a-golden-age-of-magic
 title: A Golden Age Of Magic
 published: '2005-08-09'
 column_slug: seriousfun

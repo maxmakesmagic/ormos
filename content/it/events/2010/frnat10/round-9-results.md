@@ -2,7 +2,6 @@
 id: xcvdr677
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-9-results
 title: Round 9 Results
 published: '2010-07-23'
 column_slug: null

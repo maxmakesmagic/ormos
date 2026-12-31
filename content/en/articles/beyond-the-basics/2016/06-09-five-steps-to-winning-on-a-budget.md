@@ -2,7 +2,6 @@
 id: vpf9778d
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2016/06-09-five-steps-to-winning-on-a-budget
 title: Five Steps to Winning on a Budget
 published: '2016-06-09'
 column_slug: beyond-the-basics

@@ -2,7 +2,6 @@
 id: c6r3cgbx
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-03-10/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-03-10'
 column_slug: null

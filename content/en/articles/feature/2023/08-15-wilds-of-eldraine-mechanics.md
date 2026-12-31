@@ -2,7 +2,6 @@
 id: 4kxqxse2
 kind: article
 lang: en
-path: /en/articles/feature/2023/08-15-wilds-of-eldraine-mechanics
 title: Wilds of Eldraine Mechanics
 published: '2023-08-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hbfv7wwc
 kind: event
 lang: en
-path: /en/events/2017/team-draft-super-league-2017-08-08/team-draft-super-league
 title: Team Draft Super League
 published: '2017-08-08'
 column_slug: null

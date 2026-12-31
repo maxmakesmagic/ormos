@@ -2,7 +2,6 @@
 id: mv6bf9mq
 kind: event
 lang: en
-path: /en/events/2018/gppor17/gp-portland-day-1-highlights
 title: GP Portland Day 1 Highlights
 published: '2017-11-19'
 column_slug: null

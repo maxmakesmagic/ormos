@@ -2,7 +2,6 @@
 id: 4rxxr271
 kind: event
 lang: en
-path: /en/events/2003/kyoto03/grand-prix-kyoto-byes
 title: Grand Prix Kyoto Byes
 published: null
 column_slug: null

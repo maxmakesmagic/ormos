@@ -2,7 +2,6 @@
 id: p6d8q7ed
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-10-pairings-9
 title: Round 10 Pairings
 published: null
 column_slug: null

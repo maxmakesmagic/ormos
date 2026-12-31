@@ -2,7 +2,6 @@
 id: bzxysyvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/almost-finnished-2016-17-team-series
 title: Almost Finnished | 2016-17 Team Series
 published: null
 column_slug: event-coverage

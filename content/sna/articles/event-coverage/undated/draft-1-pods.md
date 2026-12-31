@@ -2,7 +2,6 @@
 id: c792tggk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: event-coverage

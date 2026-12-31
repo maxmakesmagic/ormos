@@ -2,7 +2,6 @@
 id: m3g80mmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-round-13
 title: Results Round 13
 published: '2011-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wj4k9z0s
 kind: event
 lang: it
-path: /it/events/2009/itnat09/round-3-pairings-2009-italy-national-championship
 title: Round 3 Pairings 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: null

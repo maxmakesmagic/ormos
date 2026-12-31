@@ -2,7 +2,6 @@
 id: 1smedcfv
 kind: event
 lang: jav
-path: /jav/events/2009/gpban09/round-11-pairings-grand-prix-bangkok-2009
 title: 'Round 11 Pairings: Grand Prix Bangkok 2009'
 published: '2009-07-17'
 column_slug: null

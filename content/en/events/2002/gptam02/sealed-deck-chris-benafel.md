@@ -2,7 +2,6 @@
 id: 7hr7jcj3
 kind: event
 lang: en
-path: /en/events/2002/gptam02/sealed-deck-chris-benafel
 title: 'Sealed Deck: Chris Benafel'
 published: null
 column_slug: null

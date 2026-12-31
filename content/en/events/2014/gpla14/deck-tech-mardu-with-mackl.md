@@ -2,7 +2,6 @@
 id: swrkwab0
 kind: event
 lang: en
-path: /en/events/2014/gpla14/deck-tech-mardu-with-mackl
 title: 'DECK TECH: MARDU WITH MACKL'
 published: '2014-10-19'
 column_slug: null

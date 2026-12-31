@@ -2,7 +2,6 @@
 id: np8nz4qb
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8pf702hp
 kind: article
 lang: en
-path: /en/articles/decks/2015/11-15-aryeh-witnitzers-blue-black-devoid
 title: Aryeh Witnitzer's Blue-Black Devoid
 published: '2015-11-15'
 column_slug: decks

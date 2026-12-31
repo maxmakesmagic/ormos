@@ -2,7 +2,6 @@
 id: tsk7naa1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-10-results
 title: Round 10 Results
 published: '2002-09-01'
 column_slug: event-coverage

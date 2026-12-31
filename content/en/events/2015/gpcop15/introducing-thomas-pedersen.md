@@ -2,7 +2,6 @@
 id: y2a0vex9
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/introducing-thomas-pedersen
 title: Introducing Thomas Pedersen
 published: '2015-06-21'
 column_slug: null

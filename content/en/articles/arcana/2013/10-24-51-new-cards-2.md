@@ -2,7 +2,6 @@
 id: 20rt9951
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-24-51-new-cards-2
 title: 51 New Cards
 published: '2013-10-24'
 column_slug: arcana

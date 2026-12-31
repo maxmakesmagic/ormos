@@ -2,7 +2,6 @@
 id: jc43waj9
 kind: event
 lang: dan
-path: /dan/events/2021/pioneer-challenge-2021-11-28/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-11-28'
 column_slug: null

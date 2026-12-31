@@ -2,7 +2,6 @@
 id: jk4tt2e9
 kind: event
 lang: it
-path: /it/events/2007/worlds07/national-teams
 title: National Teams
 published: null
 column_slug: null

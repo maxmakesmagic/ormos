@@ -2,7 +2,6 @@
 id: kf8w3040
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-02-28/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ph7vc18
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-13-tell-me-when-its-locked-up-will-you
 title: 'Round 13: "Tell Me When It''s Locked Up, Will You?"'
 published: '2007-04-21'
 column_slug: event-coverage

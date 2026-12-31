@@ -2,7 +2,6 @@
 id: r7bc8gvf
 kind: deck
 lang: en
-path: /en/decks/mol206183-r7bc8gvf
 title: Magic Online Premier Event Top 8 Decklists (mol206183)
 published: null
 event_code: null

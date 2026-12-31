@@ -2,7 +2,6 @@
 id: bm56sgx0
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-04-09'
 column_slug: null

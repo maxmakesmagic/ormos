@@ -2,7 +2,6 @@
 id: 089vqmaw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-12-blake-quelle-vs-jerry-ellenburg
 title: 'Round 12: Blake Quelle vs. Jerry Ellenburg'
 published: '2002-06-01'
 column_slug: event-coverage

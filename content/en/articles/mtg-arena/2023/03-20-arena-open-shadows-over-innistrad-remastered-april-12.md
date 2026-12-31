@@ -2,7 +2,6 @@
 id: sapn466m
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-20-arena-open-shadows-over-innistrad-remastered-april-12
 title: 'Arena Open: Shadows over Innistrad Remastered April 1–2'
 published: '2023-03-20'
 column_slug: mtg-arena

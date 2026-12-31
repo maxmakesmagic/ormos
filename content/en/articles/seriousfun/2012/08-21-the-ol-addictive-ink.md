@@ -2,7 +2,6 @@
 id: j15yn1za
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/08-21-the-ol-addictive-ink
 title: The Ol' Addictive Ink
 published: '2012-08-21'
 column_slug: seriousfun

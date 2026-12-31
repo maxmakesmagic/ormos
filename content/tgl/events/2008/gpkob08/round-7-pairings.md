@@ -2,7 +2,6 @@
 id: f322r9rm
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

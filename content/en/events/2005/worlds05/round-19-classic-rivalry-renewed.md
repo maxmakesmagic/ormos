@@ -2,7 +2,6 @@
 id: jd4yd11b
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-19-classic-rivalry-renewed
 title: 'Round 19: Classic Rivalry Renewed'
 published: null
 column_slug: null

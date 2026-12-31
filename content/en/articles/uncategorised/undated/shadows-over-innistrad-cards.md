@@ -2,7 +2,6 @@
 id: gssvgykp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/shadows-over-innistrad-cards
 title: Shadows over Innistrad Cards
 published: null
 column_slug: uncategorised

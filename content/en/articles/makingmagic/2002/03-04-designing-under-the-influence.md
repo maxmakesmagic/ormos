@@ -2,7 +2,6 @@
 id: vvjremdy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/03-04-designing-under-the-influence
 title: Designing Under the Influence
 published: '2002-03-04'
 column_slug: makingmagic

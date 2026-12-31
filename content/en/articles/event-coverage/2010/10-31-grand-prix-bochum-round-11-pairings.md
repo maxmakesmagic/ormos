@@ -2,7 +2,6 @@
 id: rmxqr5nn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-31-grand-prix-bochum-round-11-pairings
 title: 'Grand-Prix Bochum: Round 11 Pairings'
 published: '2010-10-31'
 column_slug: event-coverage

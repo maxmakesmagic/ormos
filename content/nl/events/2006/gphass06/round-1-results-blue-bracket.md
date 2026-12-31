@@ -2,7 +2,6 @@
 id: gwxyjtq7
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-1-results-blue-bracket
 title: 'Round 1: Results (Blue Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sa6ye8hm
 kind: event
 lang: en
-path: /en/events/2013/gpsnt13/chilean-navas-shows-off-madcap-skills
 title: Chilean Navas shows off (Madcap) Skills
 published: '2013-11-03'
 column_slug: null

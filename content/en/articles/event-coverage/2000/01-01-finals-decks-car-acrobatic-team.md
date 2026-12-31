@@ -2,7 +2,6 @@
 id: ff8dbk0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-decks-car-acrobatic-team
 title: 'Finals decks: Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

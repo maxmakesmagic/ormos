@@ -2,7 +2,6 @@
 id: w2et6p56
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-final-standings
 title: Grand Prix Lincoln 2012 - Final Standings
 published: '2012-02-19'
 column_slug: null

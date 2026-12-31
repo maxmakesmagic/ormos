@@ -2,7 +2,6 @@
 id: yggddb00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-14-results-2
 title: Round 14 Results
 published: '2007-07-28'
 column_slug: event-coverage

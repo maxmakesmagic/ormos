@@ -2,7 +2,6 @@
 id: b5t6hq9e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/12-22-just-a-game
 title: Just a Game?
 published: '2015-12-22'
 column_slug: seriousfun

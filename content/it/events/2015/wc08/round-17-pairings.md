@@ -2,7 +2,6 @@
 id: 2n4ccezv
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-17-pairings
 title: ROUND 17 PAIRINGS
 published: '2008-12-13'
 column_slug: null

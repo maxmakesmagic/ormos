@@ -2,7 +2,6 @@
 id: zm27jzgp
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

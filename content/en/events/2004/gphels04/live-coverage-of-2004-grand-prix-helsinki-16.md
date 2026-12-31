@@ -2,7 +2,6 @@
 id: bwhp3q72
 kind: event
 lang: en
-path: /en/events/2004/gphels04/live-coverage-of-2004-grand-prix-helsinki-16
 title: Live Coverage of 2004 Grand Prix Helsinki
 published: null
 column_slug: null

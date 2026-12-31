@@ -2,7 +2,6 @@
 id: 87pyz74y
 kind: event
 lang: dan
-path: /dan/events/2009/gpbos09/round-1-pairings-blue-bracket-grand-prixboston
 title: Round 1 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

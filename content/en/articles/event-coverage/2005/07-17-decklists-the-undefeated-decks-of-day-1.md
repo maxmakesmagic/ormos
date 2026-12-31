@@ -2,7 +2,6 @@
 id: ndb9j999
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-decklists-the-undefeated-decks-of-day-1
 title: 'Decklists: The Undefeated Decks of Day 1'
 published: '2005-07-17'
 column_slug: event-coverage

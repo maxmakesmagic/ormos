@@ -2,7 +2,6 @@
 id: jt5yjnr2
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-23'
 column_slug: null

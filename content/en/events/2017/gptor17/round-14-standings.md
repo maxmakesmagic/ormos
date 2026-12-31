@@ -2,7 +2,6 @@
 id: d9wvtbx6
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-07-23'
 column_slug: null

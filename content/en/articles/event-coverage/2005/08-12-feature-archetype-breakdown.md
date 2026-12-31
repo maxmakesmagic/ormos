@@ -2,7 +2,6 @@
 id: pemdrwmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-feature-archetype-breakdown
 title: 'Feature: Archetype Breakdown'
 published: '2005-08-12'
 column_slug: event-coverage

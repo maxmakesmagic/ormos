@@ -2,7 +2,6 @@
 id: kxdyc1wq
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-06-08/vintage-daily
 title: Vintage Daily
 published: '2015-06-08'
 column_slug: null

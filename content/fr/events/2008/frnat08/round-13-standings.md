@@ -2,7 +2,6 @@
 id: 3mh2g2xs
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

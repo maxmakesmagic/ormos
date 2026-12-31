@@ -2,7 +2,6 @@
 id: 97f7p52h
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-13-eighth-edition-rollout-prophecy
 title: Eighth Edition Rollout - Prophecy
 published: '2003-06-13'
 column_slug: eighthedition

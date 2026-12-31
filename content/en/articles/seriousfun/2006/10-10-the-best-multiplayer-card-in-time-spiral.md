@@ -2,7 +2,6 @@
 id: 63r42kac
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/10-10-the-best-multiplayer-card-in-time-spiral
 title: The Best Multiplayer Card in Time Spiral
 published: '2006-10-10'
 column_slug: seriousfun

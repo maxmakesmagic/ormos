@@ -2,7 +2,6 @@
 id: 17amarhb
 kind: event
 lang: en
-path: /en/events/2015/gphk15/building-a-sealed-deck-with-huang-hao-shan
 title: Building a Sealed Deck with Huang Hao Shan
 published: '2015-08-08'
 column_slug: null

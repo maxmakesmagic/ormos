@@ -2,7 +2,6 @@
 id: ed4fv65w
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-21-modern-horizons-2-product-overview
 title: Modern Horizons 2 Product Overview
 published: '2021-05-21'
 column_slug: feature

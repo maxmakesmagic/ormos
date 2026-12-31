@@ -2,7 +2,6 @@
 id: t19tx2j2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-standings-by-player
 title: Round 11 Standings (by Player)
 published: null
 column_slug: event-coverage

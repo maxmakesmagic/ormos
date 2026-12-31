@@ -2,7 +2,6 @@
 id: kg3dmpcx
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-03-worlds-playmats
 title: Worlds Playmats
 published: '2010-02-03'
 column_slug: arcana

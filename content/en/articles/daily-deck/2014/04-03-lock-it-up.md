@@ -2,7 +2,6 @@
 id: cef8sy75
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-03-lock-it-up
 title: Lock It Up
 published: '2014-04-03'
 column_slug: daily-deck

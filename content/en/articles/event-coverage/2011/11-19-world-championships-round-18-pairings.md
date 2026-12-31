@@ -2,7 +2,6 @@
 id: bbfzsaqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-world-championships-round-18-pairings
 title: World Championships Round 18 Pairings
 published: '2011-11-19'
 column_slug: event-coverage

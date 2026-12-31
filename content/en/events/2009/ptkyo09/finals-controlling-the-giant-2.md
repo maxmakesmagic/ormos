@@ -2,7 +2,6 @@
 id: ghhmnj64
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/finals-controlling-the-giant-2
 title: 'Finals: Controlling the Giant'
 published: '2009-02-28'
 column_slug: null

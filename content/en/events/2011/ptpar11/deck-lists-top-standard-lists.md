@@ -2,7 +2,6 @@
 id: erpzmjd3
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: '2011-02-13'
 column_slug: null

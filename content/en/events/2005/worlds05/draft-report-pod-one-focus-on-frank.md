@@ -2,7 +2,6 @@
 id: 2cnc7s46
 kind: event
 lang: en
-path: /en/events/2005/worlds05/draft-report-pod-one-focus-on-frank
 title: 'Draft Report: Pod One – Focus on Frank'
 published: null
 column_slug: null

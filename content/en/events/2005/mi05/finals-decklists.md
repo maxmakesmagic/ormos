@@ -2,7 +2,6 @@
 id: a5rtgd38
 kind: event
 lang: en
-path: /en/events/2005/mi05/finals-decklists
 title: Finals Decklists
 published: null
 column_slug: null

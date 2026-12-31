@@ -2,7 +2,6 @@
 id: 6y1d2fz5
 kind: article
 lang: de
-path: /de/articles/feature/2002/12-23-product-information
 title: Die Produktpalette
 published: '2002-12-23'
 column_slug: feature

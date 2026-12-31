@@ -2,7 +2,6 @@
 id: jhg1wb2d
 kind: event
 lang: en
-path: /en/events/2004/ptams04/day-one-wrap-up
 title: 'Day One: Wrap-up'
 published: null
 column_slug: null

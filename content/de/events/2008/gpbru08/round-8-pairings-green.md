@@ -2,7 +2,6 @@
 id: tyd6s1tb
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: null
 column_slug: null

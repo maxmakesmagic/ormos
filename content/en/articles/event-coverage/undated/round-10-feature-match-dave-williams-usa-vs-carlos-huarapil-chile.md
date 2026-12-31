@@ -2,7 +2,6 @@
 id: 8verwzrz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-dave-williams-usa-vs-carlos-huarapil-chile
 title: 'Round 10 Feature Match: Dave Williams (USA) vs. Carlos Huarapil (Chile)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 56y60sdk
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-05-pro-tourkyoto-qualifying-season-top-8-decklists
 title: 'Pro Tour–Kyoto Qualifying Season: Top 8 Decklists'
 published: '2008-11-05'
 column_slug: feature

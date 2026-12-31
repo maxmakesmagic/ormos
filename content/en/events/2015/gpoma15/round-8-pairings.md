@@ -2,7 +2,6 @@
 id: 5xemqt3f
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-01-10'
 column_slug: null

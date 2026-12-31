@@ -2,7 +2,6 @@
 id: 35tr65yg
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-3-standings-blue-bracket
 title: Round 3 Standings (Blue Bracket)
 published: null
 column_slug: null

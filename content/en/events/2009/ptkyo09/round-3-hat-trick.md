@@ -2,7 +2,6 @@
 id: f39tq806
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-3-hat-trick
 title: 'Round 3: Hat Trick'
 published: '2009-02-27'
 column_slug: null

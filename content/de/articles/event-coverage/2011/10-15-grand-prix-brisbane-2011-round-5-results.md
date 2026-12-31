@@ -2,7 +2,6 @@
 id: 4a1vd8ra
 kind: event
 lang: de
-path: /de/articles/event-coverage/2011/10-15-grand-prix-brisbane-2011-round-5-results
 title: Grand Prix Brisbane 2011 Round 5 Results
 published: '2011-10-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cs4kn7wg
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 366a02sq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-5-pairings
 title: Round 5 Pairings
 published: '2006-03-25'
 column_slug: event-coverage

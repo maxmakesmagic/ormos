@@ -2,7 +2,6 @@
 id: vbjdrejr
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/03-29-magic-online-announcements-march-29-2022
 title: Magic Online Announcements, March 29, 2022
 published: '2022-03-29'
 column_slug: magiconline

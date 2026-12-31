@@ -2,7 +2,6 @@
 id: b61dvrcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tanii-monogatari-rule-hamamatsu-2
 title: Tanii Monogatari Rule Hamamatsu!
 published: null
 column_slug: event-coverage

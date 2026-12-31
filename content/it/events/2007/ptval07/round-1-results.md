@@ -2,7 +2,6 @@
 id: hjhq8v8d
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2j3q9dkp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-12-grand-prix-paris-round-5-green-standings
 title: Grand Prix Paris Round 5 Green Standings
 published: '2011-02-12'
 column_slug: event-coverage

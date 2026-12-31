@@ -2,7 +2,6 @@
 id: c6vfvf1h
 kind: event
 lang: en
-path: /en/events/2003/bangkok03/grand-prix-bangkok-byes
 title: Grand Prix Bangkok Byes
 published: null
 column_slug: null

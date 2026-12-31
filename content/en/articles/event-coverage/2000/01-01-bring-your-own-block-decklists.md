@@ -2,7 +2,6 @@
 id: nqrgrsvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-bring-your-own-block-decklists
 title: Bring Your Own Block Decklists
 published: '2000-01-01'
 column_slug: event-coverage

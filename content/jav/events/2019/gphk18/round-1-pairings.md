@@ -2,7 +2,6 @@
 id: fh7p0w40
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-09-11'
 column_slug: null

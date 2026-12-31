@@ -2,7 +2,6 @@
 id: 00qfjgbs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-21-p-s-2-vs-panzer-hunter
 title: '準決勝: P.S.2 vs. Panzer Hunter'
 published: '2003-03-21'
 column_slug: event-coverage

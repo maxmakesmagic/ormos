@@ -2,7 +2,6 @@
 id: h8gvcpah
 kind: event
 lang: dan
-path: /dan/events/2020/pioneer-challenge-2020-11-30/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-11-30'
 column_slug: null

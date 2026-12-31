@@ -2,7 +2,6 @@
 id: ks29hrq2
 kind: event
 lang: fr
-path: /fr/events/2015/vintage-premier-2015-10-25/vintage-premier
 title: Vintage Premier
 published: '2015-10-25'
 column_slug: null

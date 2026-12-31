@@ -2,7 +2,6 @@
 id: tke5wvvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-pairings-5
 title: Round 14 Pairings
 published: null
 column_slug: event-coverage

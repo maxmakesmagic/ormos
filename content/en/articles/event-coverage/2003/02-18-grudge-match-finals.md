@@ -2,7 +2,6 @@
 id: 66cfqyxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-18-grudge-match-finals
 title: Grudge Match Finals
 published: '2003-02-18'
 column_slug: event-coverage

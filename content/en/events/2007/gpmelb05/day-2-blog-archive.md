@@ -2,7 +2,6 @@
 id: v8j8mrcf
 kind: event
 lang: en
-path: /en/events/2007/gpmelb05/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

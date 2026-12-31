@@ -2,7 +2,6 @@
 id: p92nkknn
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-5-standings
 title: Round 5 Standings
 published: '2018-10-25'
 column_slug: null

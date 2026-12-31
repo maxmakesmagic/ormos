@@ -2,7 +2,6 @@
 id: pkt4b4bw
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-11-23'
 column_slug: null

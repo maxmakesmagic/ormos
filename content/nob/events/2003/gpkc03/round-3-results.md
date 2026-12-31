@@ -2,7 +2,6 @@
 id: kk5y0z1y
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

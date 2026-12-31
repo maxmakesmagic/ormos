@@ -2,7 +2,6 @@
 id: wetbspp0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-8-pairings-green-bracket
 title: Round 8 Pairings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

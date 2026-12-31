@@ -2,7 +2,6 @@
 id: fj93wfab
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-2-standings
 title: Round 2 Standings
 published: '2005-09-02'
 column_slug: event-coverage

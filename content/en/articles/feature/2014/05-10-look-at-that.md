@@ -2,7 +2,6 @@
 id: gcgy8062
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-look-at-that
 title: LOOK AT THAT
 published: '2014-05-10'
 column_slug: feature

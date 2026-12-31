@@ -2,7 +2,6 @@
 id: 26g2wzj5
 kind: article
 lang: en
-path: /en/articles/play-design/2017/10-27-solving-for-strength
 title: Solving for Strength
 published: '2017-10-27'
 column_slug: play-design

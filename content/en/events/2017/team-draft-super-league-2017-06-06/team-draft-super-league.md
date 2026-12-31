@@ -2,7 +2,6 @@
 id: m72r7p11
 kind: event
 lang: en
-path: /en/events/2017/team-draft-super-league-2017-06-06/team-draft-super-league
 title: Team Draft Super League
 published: '2017-06-06'
 column_slug: null

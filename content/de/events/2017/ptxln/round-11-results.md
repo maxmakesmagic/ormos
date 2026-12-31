@@ -2,7 +2,6 @@
 id: sdcx1bfv
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-11-04'
 column_slug: null

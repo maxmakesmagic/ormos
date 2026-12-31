@@ -2,7 +2,6 @@
 id: v6bwpb14
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-8-results
 title: Round 8 Results
 published: '2008-06-28'
 column_slug: event-coverage

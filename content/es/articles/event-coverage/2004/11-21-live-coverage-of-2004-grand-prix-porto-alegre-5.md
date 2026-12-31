@@ -2,7 +2,6 @@
 id: p9qh0416
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-porto-alegre-5
 title: Live Coverage of 2004 Grand Prix Porto Alegre
 published: '2004-11-21'
 column_slug: event-coverage

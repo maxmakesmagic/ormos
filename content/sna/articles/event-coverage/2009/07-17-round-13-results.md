@@ -2,7 +2,6 @@
 id: qbb6tz1s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-17-round-13-results
 title: Round 13 Results
 published: '2009-07-17'
 column_slug: event-coverage

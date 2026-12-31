@@ -2,7 +2,6 @@
 id: 91pa9n2g
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/5-vs-tomi-walamies
 title: 'ラウンド 5: 森田雅彦 vs. Tomi Walamies'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m818x8w9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-15-anton-jonsson-vs-jose-enrique-veifa-peon
 title: 'Round 15: Anton Jonsson vs. Jose Enrique Veifa Peon'
 published: '2002-12-01'
 column_slug: event-coverage

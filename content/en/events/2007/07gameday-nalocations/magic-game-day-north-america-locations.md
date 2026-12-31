@@ -2,7 +2,6 @@
 id: 9be6q4wy
 kind: event
 lang: en
-path: /en/events/2007/07gameday-nalocations/magic-game-day-north-america-locations
 title: 'Magic Game Day: North America Locations'
 published: null
 column_slug: null

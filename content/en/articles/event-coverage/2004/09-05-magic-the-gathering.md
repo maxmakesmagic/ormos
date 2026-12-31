@@ -2,7 +2,6 @@
 id: sfbvezz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-05-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2004-09-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6rh2end9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-amiel-tenenbaum-vs-yann-hamon-english
 title: Round 8 - Amiel Tenenbaum vs. Yann Hamon (English)
 published: '2000-01-01'
 column_slug: event-coverage

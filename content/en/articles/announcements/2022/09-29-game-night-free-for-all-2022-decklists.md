@@ -2,7 +2,6 @@
 id: g6q9q3nv
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-29-game-night-free-for-all-2022-decklists
 title: 'Game Night: Free-for-All 2022 Decklists'
 published: '2022-09-29'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: jmk6gc4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-quick-interviews
 title: Quick Interviews
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4wzy5gr6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-17-magic-merchandise
 title: Magic Merchandise
 published: '2012-01-17'
 column_slug: arcana

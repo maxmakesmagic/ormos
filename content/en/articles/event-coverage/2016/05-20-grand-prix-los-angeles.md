@@ -2,7 +2,6 @@
 id: aejvwzr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/05-20-grand-prix-los-angeles
 title: Grand Prix Los Angeles
 published: '2016-05-20'
 column_slug: event-coverage

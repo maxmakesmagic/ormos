@@ -2,7 +2,6 @@
 id: j47d0hdw
 kind: event
 lang: en
-path: /en/events/2016/sealed-bfz-block-champ-qual-2016-02-19-6/sealed-bfz-block-champ-qual
 title: Sealed BFZ Block Champ Qual
 published: '2016-02-19'
 column_slug: null

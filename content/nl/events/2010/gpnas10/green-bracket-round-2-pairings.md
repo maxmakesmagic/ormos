@@ -2,7 +2,6 @@
 id: s9phs21d
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/green-bracket-round-2-pairings
 title: GREEN BRACKET ROUND 2 PAIRINGS
 published: '2010-11-20'
 column_slug: null

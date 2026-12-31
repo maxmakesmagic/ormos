@@ -2,7 +2,6 @@
 id: vhg2bqvt
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-31-round-2-pairings
 title: Round 2 Pairings
 published: '2015-10-31'
 column_slug: event-coverage

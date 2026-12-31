@@ -2,7 +2,6 @@
 id: x0ncxagv
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-4-andrew-stokinger-vs-rob-dougherty
 title: 'Round 4: Andrew Stokinger vs. Rob Dougherty'
 published: '2016-01-04'
 column_slug: feature

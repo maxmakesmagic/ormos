@@ -2,7 +2,6 @@
 id: fm4r373q
 kind: event
 lang: it
-path: /it/events/2016/gpny16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-05-08'
 column_slug: null

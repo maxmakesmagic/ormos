@@ -2,7 +2,6 @@
 id: hv7rbmh3
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-know-their-roles
 title: Know Their Roles
 published: '2014-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0khvppnr
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-03-13'
 column_slug: null

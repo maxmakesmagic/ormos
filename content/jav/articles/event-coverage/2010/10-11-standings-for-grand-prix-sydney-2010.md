@@ -2,7 +2,6 @@
 id: ygs2shky
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/10-11-standings-for-grand-prix-sydney-2010
 title: Standings for Grand Prix Sydney 2010
 published: '2010-10-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 708advah
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-20-agents-of-artifice
 title: Agents of Artifice
 published: '2009-01-20'
 column_slug: feature

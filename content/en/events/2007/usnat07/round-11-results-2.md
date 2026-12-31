@@ -2,7 +2,6 @@
 id: kqnfcjb0
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-11-results-2
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2e0q1d63
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/gp-montreal-2017-day-one-highlights
 title: GP Montreal 2017 Day One Highlights
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3d1mz7vs
 kind: event
 lang: de
-path: /de/events/2002/gptam02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xv5ay4w5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-standings-by-player
 title: Round 13 Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

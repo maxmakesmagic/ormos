@@ -2,7 +2,6 @@
 id: hcf85r7s
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-05-14-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-14'
 column_slug: null

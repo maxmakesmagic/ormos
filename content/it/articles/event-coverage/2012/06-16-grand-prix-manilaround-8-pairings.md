@@ -2,7 +2,6 @@
 id: sehfn8t4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-8-pairings
 title: Grand Prix ManilaRound 8 Pairings
 published: '2012-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: epqmzbtf
 kind: event
 lang: fr
-path: /fr/events/2016/standard-mocs-2016-05-01/standard-mocs
 title: Standard MOCS
 published: '2016-05-01'
 column_slug: null

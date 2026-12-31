@@ -2,7 +2,6 @@
 id: 9d9n7aje
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-corsairs-crew-2016-17-team-series
 title: Magic Corsairs Crew | 2016-17 Team Series
 published: null
 column_slug: event-coverage

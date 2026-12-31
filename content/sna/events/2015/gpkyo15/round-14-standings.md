@@ -2,7 +2,6 @@
 id: 07b3dr45
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-04-19'
 column_slug: null

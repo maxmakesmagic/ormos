@@ -2,7 +2,6 @@
 id: eahd5178
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-09-sketches-relentless-rats
 title: 'Sketches: Relentless Rats'
 published: '2004-06-09'
 column_slug: arcana

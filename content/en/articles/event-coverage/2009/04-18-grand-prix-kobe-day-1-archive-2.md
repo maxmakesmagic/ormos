@@ -2,7 +2,6 @@
 id: wd8p38hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/04-18-grand-prix-kobe-day-1-archive-2
 title: 'Grand-Prix Kobe: Day 1 Archive'
 published: '2009-04-18'
 column_slug: event-coverage

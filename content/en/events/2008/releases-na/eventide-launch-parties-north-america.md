@@ -2,7 +2,6 @@
 id: ww06yhej
 kind: event
 lang: en
-path: /en/events/2008/releases-na/eventide-launch-parties-north-america
 title: Eventide Launch Parties - North America
 published: null
 column_slug: null

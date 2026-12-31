@@ -2,7 +2,6 @@
 id: jkmmstae
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/04-17-this-week-in-magic-history-april-11-17
 title: 'This Week in Magic History: April 11-17'
 published: '2009-04-17'
 column_slug: this-week-in-magic-history

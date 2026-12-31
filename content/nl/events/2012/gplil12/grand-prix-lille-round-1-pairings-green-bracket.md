@@ -2,7 +2,6 @@
 id: 7f4435cw
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-1-pairings-green-bracket
 title: Grand Prix Lille Round 1 Pairings Green Bracket
 published: '2012-03-03'
 column_slug: null

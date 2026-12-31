@@ -2,7 +2,6 @@
 id: eqmzv0fm
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-10-pairings
 title: 'France Nationals: Round 10 Pairings'
 published: '2011-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jp4vnpr6
 kind: event
 lang: dan
-path: /dan/events/2021/standard-ptq-2017-10-15/standard-ptq
 title: Standard PTQ
 published: '2017-10-15'
 column_slug: null

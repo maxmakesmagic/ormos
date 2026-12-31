@@ -2,7 +2,6 @@
 id: ajapf2dd
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-9-standings
 title: 'Grand Prix Minneapolis: Round 9 Standings'
 published: '2009-11-14'
 column_slug: null

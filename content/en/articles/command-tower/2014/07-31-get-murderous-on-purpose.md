@@ -2,7 +2,6 @@
 id: cc1qvwjm
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/07-31-get-murderous-on-purpose
 title: Get Murderous on Purpose
 published: '2014-07-31'
 column_slug: command-tower

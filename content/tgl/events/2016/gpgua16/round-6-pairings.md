@@ -2,7 +2,6 @@
 id: bmk69r6t
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-08-22'
 column_slug: null

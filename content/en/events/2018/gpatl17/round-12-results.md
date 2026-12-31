@@ -2,7 +2,6 @@
 id: h0eypp2v
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j8q13697
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-13-pro-tour-dark-ascension-winner
 title: Pro Tour Dark Ascension Winner
 published: '2012-02-13'
 column_slug: feature

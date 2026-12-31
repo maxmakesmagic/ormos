@@ -2,7 +2,6 @@
 id: 5a0k26xa
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/06-21-hour-of-glory
 title: Hour of Glory
 published: '2017-06-21'
 column_slug: magic-story

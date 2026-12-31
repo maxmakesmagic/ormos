@@ -2,7 +2,6 @@
 id: btk8y8hv
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/03-30-milk-and-cookies-with-jana-schirmer-johannes-voss
 title: Milk and Cookies with Jana Schirmer & Johannes Voss
 published: '2011-03-30'
 column_slug: savortheflavor

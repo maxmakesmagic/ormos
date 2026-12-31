@@ -2,7 +2,6 @@
 id: th31jbqk
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-31-planechase-boxes-and-sleeves-2
 title: Planechase Boxes and Sleeves
 published: '2009-08-31'
 column_slug: arcana

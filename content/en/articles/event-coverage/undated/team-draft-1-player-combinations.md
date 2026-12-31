@@ -2,7 +2,6 @@
 id: 8zpe4x9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-draft-1-player-combinations
 title: 'Team Draft 1: Player Combinations'
 published: null
 column_slug: event-coverage

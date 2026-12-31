@@ -2,7 +2,6 @@
 id: ygemat32
 kind: event
 lang: en
-path: /en/events/2020/sealed-2xm-block-super-qualifier-2020-08-12/sealed-2xm-block-super-qualifier
 title: Sealed 2XM Block Super Qualifier
 published: '2020-08-12'
 column_slug: null

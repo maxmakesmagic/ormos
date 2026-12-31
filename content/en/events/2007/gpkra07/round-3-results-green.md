@@ -2,7 +2,6 @@
 id: ehstkp08
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-3-results-green
 title: Round 3 Results (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qv38mpka
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-29-prismatic-in-the-darksteel-era
 title: Prismatic in the Darksteel Era
 published: '2004-03-29'
 column_slug: magiconline

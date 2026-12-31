@@ -2,7 +2,6 @@
 id: r4gs2qj6
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-14-brian-hegstad-vs-alex-shvartsman
 title: 'Round 14: Brian Hegstad vs. Alex Shvartsman'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6w0zmd4h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/03-06-signals
 title: Signals
 published: '2013-03-06'
 column_slug: limitedinformation

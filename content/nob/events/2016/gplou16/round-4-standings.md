@@ -2,7 +2,6 @@
 id: zqxtbdh4
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-09-10'
 column_slug: null

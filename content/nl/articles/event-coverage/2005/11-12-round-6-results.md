@@ -2,7 +2,6 @@
 id: wac056yc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/11-12-round-6-results
 title: Round 6 Results
 published: '2005-11-12'
 column_slug: event-coverage

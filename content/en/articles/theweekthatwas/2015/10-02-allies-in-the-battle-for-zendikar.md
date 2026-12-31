@@ -2,7 +2,6 @@
 id: 22a1gnek
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/10-02-allies-in-the-battle-for-zendikar
 title: Allies in the Battle for Zendikar
 published: '2015-10-02'
 column_slug: theweekthatwas

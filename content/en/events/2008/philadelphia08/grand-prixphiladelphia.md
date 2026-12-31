@@ -2,7 +2,6 @@
 id: ne8vk967
 kind: event
 lang: en
-path: /en/events/2008/philadelphia08/grand-prixphiladelphia
 title: Grand Prix–Philadelphia
 published: null
 column_slug: null

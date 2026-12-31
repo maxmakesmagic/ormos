@@ -2,7 +2,6 @@
 id: b2thcn6p
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/11-20-spotlight-cube-series-new-core-set-cube
 title: Spotlight Cube Series – New Core Set Cube
 published: '2020-11-20'
 column_slug: magiconline

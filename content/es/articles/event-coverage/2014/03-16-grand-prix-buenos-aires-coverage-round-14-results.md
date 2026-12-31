@@ -2,7 +2,6 @@
 id: d6xptgyx
 kind: event
 lang: es
-path: /es/articles/event-coverage/2014/03-16-grand-prix-buenos-aires-coverage-round-14-results
 title: Grand Prix Buenos Aires Coverage Round 14 Results
 published: '2014-03-16'
 column_slug: event-coverage

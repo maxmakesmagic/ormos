@@ -2,7 +2,6 @@
 id: 2szm6bx6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-finale-3-4-posto-gionata-dal-farra-mono-red-vs-jacopo-bartollini-ur-splinter
 title: Finale 3°-4° Posto - Gionata Dal Farra (Mono Red) vs. Jacopo Bartollini (UR
   Splinter Twin)
 published: '2011-07-31'

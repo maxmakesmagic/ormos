@@ -2,7 +2,6 @@
 id: hrqygm5y
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/11-04-brain-tricks
 title: Brain Tricks
 published: '2015-11-04'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: rf008zj9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/limited-resources-2-2
 title: Limited Resources - レギオンからスカージへ
 published: null
 column_slug: event-coverage

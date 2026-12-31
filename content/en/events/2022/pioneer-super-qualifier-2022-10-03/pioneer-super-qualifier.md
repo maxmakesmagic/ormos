@@ -2,7 +2,6 @@
 id: yf2mfng2
 kind: event
 lang: en
-path: /en/events/2022/pioneer-super-qualifier-2022-10-03/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2022-10-03'
 column_slug: null

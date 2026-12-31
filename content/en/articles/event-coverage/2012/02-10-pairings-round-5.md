@@ -2,7 +2,6 @@
 id: nfra8zvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pairings-round-5
 title: Pairings Round 5
 published: '2012-02-10'
 column_slug: event-coverage

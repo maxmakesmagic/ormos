@@ -2,7 +2,6 @@
 id: d3geq5g6
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-12-16'
 column_slug: null

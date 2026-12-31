@@ -2,7 +2,6 @@
 id: dwes5er5
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-21-2008-irish-national-championshipformat-and-schedule
 title: 2008 Irish National ChampionshipFormat and Schedule
 published: '2007-06-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tgfce7w4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/12-30-legacy-of-the-game
 title: Legacy of the Game
 published: '2005-12-30'
 column_slug: theweekthatwas

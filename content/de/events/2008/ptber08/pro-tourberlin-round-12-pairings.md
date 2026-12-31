@@ -2,7 +2,6 @@
 id: 6dvvxyc4
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-12-pairings
 title: Pro Tour–Berlin Round 12 Pairings
 published: null
 column_slug: null

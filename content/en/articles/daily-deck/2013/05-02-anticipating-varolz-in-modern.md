@@ -2,7 +2,6 @@
 id: 4evn20vh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-02-anticipating-varolz-in-modern
 title: Anticipating Varolz in Modern
 published: '2013-05-02'
 column_slug: daily-deck

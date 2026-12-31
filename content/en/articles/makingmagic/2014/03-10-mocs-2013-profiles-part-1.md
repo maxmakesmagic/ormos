@@ -2,7 +2,6 @@
 id: 7fy86fw2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-10-mocs-2013-profiles-part-1
 title: MOCS 2013 Profiles,Part 1
 published: '2014-03-10'
 column_slug: makingmagic

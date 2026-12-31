@@ -2,7 +2,6 @@
 id: gzm66jsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-result-21
 title: Finals Result
 published: null
 column_slug: event-coverage

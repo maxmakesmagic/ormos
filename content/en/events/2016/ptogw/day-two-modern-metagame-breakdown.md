@@ -2,7 +2,6 @@
 id: z3np6gqa
 kind: event
 lang: en
-path: /en/events/2016/ptogw/day-two-modern-metagame-breakdown
 title: Day Two Modern Metagame Breakdown
 published: '2016-02-06'
 column_slug: null

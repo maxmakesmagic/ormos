@@ -2,7 +2,6 @@
 id: 24x4tzz1
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-11-pairings
 title: Round 11 Pairings
 published: '2018-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdgb6czg
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-03-11'
 column_slug: null

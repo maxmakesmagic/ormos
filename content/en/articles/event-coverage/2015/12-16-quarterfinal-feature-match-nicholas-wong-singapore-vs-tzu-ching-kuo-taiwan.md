@@ -2,7 +2,6 @@
 id: ajg8ynfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-nicholas-wong-singapore-vs-tzu-ching-kuo-taiwan
 title: 'Quarterfinal Feature Match: Nicholas Wong (Singapore) vs. Tzu-Ching Kuo (Taiwan)'
 published: '2015-12-16'
 column_slug: event-coverage

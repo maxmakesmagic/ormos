@@ -2,7 +2,6 @@
 id: spvsgjrx
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/quick-questions-1-what-are-you-playing-in-the-legacy-championship-and-why
 title: 'Quick Questions #1: What are you playing in the Legacy Championship, and why?'
 published: '2015-08-22'
 column_slug: null

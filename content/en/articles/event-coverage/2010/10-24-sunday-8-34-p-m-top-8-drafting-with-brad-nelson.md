@@ -2,7 +2,6 @@
 id: m31pffex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-sunday-8-34-p-m-top-8-drafting-with-brad-nelson
 title: Sunday, 8:34 p.m. – Top 8 Drafting with Brad Nelson
 published: '2010-10-24'
 column_slug: event-coverage

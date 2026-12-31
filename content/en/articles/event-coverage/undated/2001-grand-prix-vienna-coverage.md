@@ -2,7 +2,6 @@
 id: nqf7jqa3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-vienna-coverage
 title: 2001 Grand Prix Vienna Coverage
 published: null
 column_slug: event-coverage

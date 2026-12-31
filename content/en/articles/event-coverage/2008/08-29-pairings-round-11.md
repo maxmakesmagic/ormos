@@ -2,7 +2,6 @@
 id: qc9s1rmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-pairings-round-11
 title: Pairings Round 11
 published: '2008-08-29'
 column_slug: event-coverage

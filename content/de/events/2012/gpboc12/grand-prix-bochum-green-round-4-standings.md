@@ -2,7 +2,6 @@
 id: r2h5m3b0
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-4-standings
 title: Grand Prix Bochum Green Round 4 Standings
 published: '2012-11-17'
 column_slug: null

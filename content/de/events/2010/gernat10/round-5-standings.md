@@ -2,7 +2,6 @@
 id: dmxg7agq
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-5-standings
 title: Round 5 Standings
 published: '2010-08-20'
 column_slug: null

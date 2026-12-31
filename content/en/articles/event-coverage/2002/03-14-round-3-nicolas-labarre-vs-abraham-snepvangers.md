@@ -2,7 +2,6 @@
 id: 144fsdt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-3-nicolas-labarre-vs-abraham-snepvangers
 title: 'Round 3: Nicolas Labarre vs. Abraham Snepvangers'
 published: '2002-03-14'
 column_slug: event-coverage

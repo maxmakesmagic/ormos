@@ -2,7 +2,6 @@
 id: w7ekn0sr
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-25-walking-the-planes-grinders
 title: 'Walking the Planes: Grinders'
 published: '2013-10-25'
 column_slug: feature

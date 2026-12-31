@@ -2,7 +2,6 @@
 id: 63y0vwr0
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zspxf8ra
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-22-grand-prix-paris-champ
 title: Grand Prix Paris Champ
 published: '2008-10-22'
 column_slug: daily-deck

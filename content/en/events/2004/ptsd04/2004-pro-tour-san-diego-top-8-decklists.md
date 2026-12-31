@@ -2,7 +2,6 @@
 id: djsfg9sf
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/2004-pro-tour-san-diego-top-8-decklists
 title: 2004 Pro Tour San Diego Top 8 Decklists
 published: null
 column_slug: null

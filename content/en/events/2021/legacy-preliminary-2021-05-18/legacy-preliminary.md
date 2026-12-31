@@ -2,7 +2,6 @@
 id: zmg049jv
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-05-18/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-05-18'
 column_slug: null

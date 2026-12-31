@@ -2,7 +2,6 @@
 id: jn2da64d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-26-round-1-country-breakdown
 title: Round 1 Country Breakdown
 published: '2004-02-26'
 column_slug: event-coverage

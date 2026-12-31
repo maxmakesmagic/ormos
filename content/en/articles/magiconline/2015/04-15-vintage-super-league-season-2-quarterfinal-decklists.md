@@ -2,7 +2,6 @@
 id: 3qxrndtx
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-15-vintage-super-league-season-2-quarterfinal-decklists
 title: 'Vintage Super League Season 2: Quarterfinal Decklists'
 published: '2015-04-15'
 column_slug: magiconline

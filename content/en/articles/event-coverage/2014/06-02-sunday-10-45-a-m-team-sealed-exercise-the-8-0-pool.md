@@ -2,7 +2,6 @@
 id: yjmtdpxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-02-sunday-10-45-a-m-team-sealed-exercise-the-8-0-pool
 title: 'Sunday, 10:45 a.m. – Team Sealed Exercise: The 8-0 Pool'
 published: '2014-06-02'
 column_slug: event-coverage

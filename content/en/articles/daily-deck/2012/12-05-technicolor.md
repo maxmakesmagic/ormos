@@ -2,7 +2,6 @@
 id: pztgdz2z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-05-technicolor
 title: Technicolor
 published: '2012-12-05'
 column_slug: daily-deck

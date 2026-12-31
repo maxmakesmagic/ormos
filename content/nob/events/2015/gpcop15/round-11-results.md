@@ -2,7 +2,6 @@
 id: byxaba99
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-06-21'
 column_slug: null

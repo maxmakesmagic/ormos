@@ -2,7 +2,6 @@
 id: wgvv3kem
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-10-vs-2
 title: 'Round 10: 塚本 俊樹 vs 安藤 玲二'
 published: null
 column_slug: event-coverage

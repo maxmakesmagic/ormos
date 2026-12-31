@@ -2,7 +2,6 @@
 id: e3p8c268
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-9-results
 title: Round 9 Results
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 72pjak4t
 kind: event
 lang: en
-path: /en/events/2015/gppar15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-10'
 column_slug: null

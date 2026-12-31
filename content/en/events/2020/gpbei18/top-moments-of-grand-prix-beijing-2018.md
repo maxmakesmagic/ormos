@@ -2,7 +2,6 @@
 id: cvy28pw3
 kind: event
 lang: en
-path: /en/events/2020/gpbei18/top-moments-of-grand-prix-beijing-2018
 title: Top Moments of Grand Prix Beijing 2018
 published: '2018-05-06'
 column_slug: null

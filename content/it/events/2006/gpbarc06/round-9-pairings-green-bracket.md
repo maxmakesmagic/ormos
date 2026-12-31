@@ -2,7 +2,6 @@
 id: c5rps76v
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: null
 column_slug: null

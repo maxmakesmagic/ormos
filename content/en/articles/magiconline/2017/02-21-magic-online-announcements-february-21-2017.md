@@ -2,7 +2,6 @@
 id: xt8vjryf
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-21-magic-online-announcements-february-21-2017
 title: Magic Online Announcements February 21, 2017
 published: '2017-02-21'
 column_slug: magiconline

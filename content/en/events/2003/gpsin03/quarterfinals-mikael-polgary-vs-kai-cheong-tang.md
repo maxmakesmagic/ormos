@@ -2,7 +2,6 @@
 id: 7zra06nz
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/quarterfinals-mikael-polgary-vs-kai-cheong-tang
 title: 'Quarterfinals: Mikael Polgary vs. Kai Cheong Tang'
 published: null
 column_slug: null

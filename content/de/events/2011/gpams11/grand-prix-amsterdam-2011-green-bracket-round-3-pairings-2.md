@@ -2,7 +2,6 @@
 id: 4ec9b9dj
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-green-bracket-round-3-pairings-2
 title: Grand Prix Amsterdam 2011 Green Bracket Round 3 Pairings
 published: '2011-10-15'
 column_slug: null

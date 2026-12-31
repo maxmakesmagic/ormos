@@ -2,7 +2,6 @@
 id: nh22py8a
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-03-return-to-ravnica-trailer
 title: Return to Ravnica Trailer
 published: '2012-09-03'
 column_slug: arcana

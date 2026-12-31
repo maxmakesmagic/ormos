@@ -2,7 +2,6 @@
 id: sd9mb03x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-25-grand-prix-tampa-2009-final-standings
 title: 'Grand Prix Tampa 2009: Final Standings'
 published: '2009-10-25'
 column_slug: event-coverage

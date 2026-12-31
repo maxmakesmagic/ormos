@@ -2,7 +2,6 @@
 id: k2kwenv9
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-semifinal-achieving-the-improbably-hannes-kerem-vs-antti-malin
 title: '2008 WORLD SEMIFINAL: ACHIEVING THE IMPROBABLY - HANNES KEREM VS ANTTI MALIN'
 published: '2008-12-14'
 column_slug: null

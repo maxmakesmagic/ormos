@@ -2,7 +2,6 @@
 id: cb8665d5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-4-pairings
 title: Round 4 Pairings
 published: '2008-08-23'
 column_slug: event-coverage

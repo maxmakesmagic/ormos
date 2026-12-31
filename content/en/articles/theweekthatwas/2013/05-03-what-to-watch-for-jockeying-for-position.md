@@ -2,7 +2,6 @@
 id: t1mbd3kq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/05-03-what-to-watch-for-jockeying-for-position
 title: 'What to Watch For: Jockeying for Position'
 published: '2013-05-03'
 column_slug: theweekthatwas

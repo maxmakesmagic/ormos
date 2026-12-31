@@ -2,7 +2,6 @@
 id: e6ph32cd
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/04-09-the-ravnican-advent-calendar
 title: The Ravnican Advent Calendar
 published: '2013-04-09'
 column_slug: reconstructed

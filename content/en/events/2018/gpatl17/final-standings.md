@@ -2,7 +2,6 @@
 id: xrbxtcdr
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/final-standings
 title: Final Standings
 published: '2017-11-12'
 column_slug: null

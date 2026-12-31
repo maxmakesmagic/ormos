@@ -2,7 +2,6 @@
 id: w3qjbab4
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-8-pairings
 title: Grand Prix Shanghai Round 8 Pairings
 published: '2012-07-28'
 column_slug: null

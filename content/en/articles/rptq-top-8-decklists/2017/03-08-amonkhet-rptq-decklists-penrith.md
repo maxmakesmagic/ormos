@@ -2,7 +2,6 @@
 id: hjq93aa3
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-08-amonkhet-rptq-decklists-penrith
 title: Amonkhet RPTQ Decklists Penrith
 published: '2017-03-08'
 column_slug: rptq-top-8-decklists

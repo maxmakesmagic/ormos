@@ -2,7 +2,6 @@
 id: 8x9vcpxc
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/final-standings
 title: Final Standings
 published: null
 column_slug: null

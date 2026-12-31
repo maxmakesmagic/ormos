@@ -2,7 +2,6 @@
 id: 3pzgnret
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

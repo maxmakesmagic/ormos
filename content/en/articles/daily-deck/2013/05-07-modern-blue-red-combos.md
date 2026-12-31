@@ -2,7 +2,6 @@
 id: 2vzx0nrm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-07-modern-blue-red-combos
 title: Modern Blue-Red Combos
 published: '2013-05-07'
 column_slug: daily-deck

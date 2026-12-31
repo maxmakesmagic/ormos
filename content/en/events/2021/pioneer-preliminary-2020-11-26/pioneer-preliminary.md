@@ -2,7 +2,6 @@
 id: 7dk01gx1
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2020-11-26/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-11-26'
 column_slug: null

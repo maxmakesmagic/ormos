@@ -2,7 +2,6 @@
 id: 4hj69xc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-25-2005-champs-decklists-texas
 title: '2005 Champs Decklists: Texas'
 published: '2005-10-25'
 column_slug: event-coverage

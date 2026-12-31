@@ -2,7 +2,6 @@
 id: hsnxwk0e
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-7-feature-match
 title: Round 7 Feature Match
 published: '2015-06-27'
 column_slug: null

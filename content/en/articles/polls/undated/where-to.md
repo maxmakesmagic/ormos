@@ -2,7 +2,6 @@
 id: 3x25sn9r
 kind: article
 lang: en
-path: /en/articles/polls/undated/where-to
 title: Where to?
 published: null
 column_slug: polls

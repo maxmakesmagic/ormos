@@ -2,7 +2,6 @@
 id: ws59edtj
 kind: event
 lang: en
-path: /en/events/2016/gpind16/deck-tech-kiki-evolution-with-jarvis-yu
 title: Deck tech – Kiki-Evolution with Jarvis Yu
 published: '2016-08-27'
 column_slug: null

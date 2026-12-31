@@ -2,7 +2,6 @@
 id: nvmqmvw3
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-19-heroes-vs-monsters
 title: Heroes vs. Monsters
 published: '2013-08-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m94arkhz
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-27-venturing-outward-with-the-new-magic-logo
 title: Venturing Outward with the New Magic Logo
 published: '2018-03-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9th9ahrx
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-4-feature-match-down-a-leak-without-a-paddle
 title: 'Round 4 Feature Match: Down a Leak, Without a Paddle'
 published: '2012-02-10'
 column_slug: null

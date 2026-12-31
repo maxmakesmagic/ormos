@@ -2,7 +2,6 @@
 id: jkr40s2e
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-9-jelger-wiegersma-vs-mike-schulze
 title: 'Round 9: Jelger Wiegersma vs. Mike Schulze'
 published: null
 column_slug: null

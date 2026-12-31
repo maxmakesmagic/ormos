@@ -2,7 +2,6 @@
 id: 19fw7epz
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-09-07'
 column_slug: null

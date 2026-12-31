@@ -2,7 +2,6 @@
 id: 34wm4rdp
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-06-arabian-nights-product-images
 title: Arabian Nights product images
 published: '2002-08-06'
 column_slug: arcana

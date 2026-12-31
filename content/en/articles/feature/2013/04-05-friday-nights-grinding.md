@@ -2,7 +2,6 @@
 id: j410c6v6
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-05-friday-nights-grinding
 title: Friday Nights—"Grinding"
 published: '2013-04-05'
 column_slug: feature

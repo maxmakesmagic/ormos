@@ -2,7 +2,6 @@
 id: 7kxe6rmm
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-24-grand-prix-vienna-byes
 title: Grand Prix Vienna Byes
 published: '2004-08-24'
 column_slug: feature

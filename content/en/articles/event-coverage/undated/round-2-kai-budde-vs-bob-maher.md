@@ -2,7 +2,6 @@
 id: g2731a0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-kai-budde-vs-bob-maher
 title: 'Round 2: Kai Budde vs. Bob Maher'
 published: null
 column_slug: event-coverage

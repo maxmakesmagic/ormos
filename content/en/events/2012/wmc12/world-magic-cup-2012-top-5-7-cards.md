@@ -2,7 +2,6 @@
 id: x7rcby3g
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-top-5-7-cards
 title: 'World Magic Cup 2012: Top 5 7 Cards'
 published: '2012-08-19'
 column_slug: null

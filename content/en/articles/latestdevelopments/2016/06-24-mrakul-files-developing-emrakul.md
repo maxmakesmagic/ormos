@@ -2,7 +2,6 @@
 id: 2xkaqqx9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/06-24-mrakul-files-developing-emrakul
 title: 'M’rakul Files: Developing Emrakul'
 published: '2016-06-24'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: bdd5r5w4
 kind: event
 lang: en
-path: /en/events/2015/legacy-mocs-2015-12-06/legacy-mocs
 title: Legacy MOCS
 published: '2015-12-06'
 column_slug: null

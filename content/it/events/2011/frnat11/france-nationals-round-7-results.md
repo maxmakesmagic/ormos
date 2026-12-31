@@ -2,7 +2,6 @@
 id: 5dfnjj5w
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-7-results
 title: 'France Nationals: Round 7 Results'
 published: '2011-07-22'
 column_slug: null

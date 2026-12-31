@@ -2,7 +2,6 @@
 id: qnds92vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-justin-gary-and-tuomo-nieminen
 title: 'Draft 4: Justin Gary and Tuomo Nieminen'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e7pnmpe8
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-2-pairings-by-team
 title: Round 2 Pairings (by Team)
 published: '2015-12-30'
 column_slug: feature

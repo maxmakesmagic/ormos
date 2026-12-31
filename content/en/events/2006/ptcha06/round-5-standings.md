@@ -2,7 +2,6 @@
 id: rk8tym55
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bwgeb41b
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/grand-prix-kobe-2015-photo-journal
 title: Grand Prix Kobe 2015 Photo Journal
 published: '2015-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cbp2p3fx
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/08-04-memories-of-snow-covered-swampwalk
 title: Memories of Snow-covered Swampwalk
 published: '2004-08-04'
 column_slug: swimmingwithsharks

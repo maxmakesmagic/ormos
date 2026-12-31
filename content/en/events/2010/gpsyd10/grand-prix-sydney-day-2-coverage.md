@@ -2,7 +2,6 @@
 id: 17929cde
 kind: event
 lang: en
-path: /en/events/2010/gpsyd10/grand-prix-sydney-day-2-coverage
 title: 'Grand-Prix Sydney: Day 2 Coverage'
 published: '2010-10-10'
 column_slug: null

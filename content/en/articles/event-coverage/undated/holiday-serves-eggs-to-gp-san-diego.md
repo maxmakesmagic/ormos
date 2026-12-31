@@ -2,7 +2,6 @@
 id: 5wddzm04
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/holiday-serves-eggs-to-gp-san-diego
 title: Holiday Serves Eggs to GP San Diego!
 published: null
 column_slug: event-coverage

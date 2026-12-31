@@ -2,7 +2,6 @@
 id: r707nbkv
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-05-caught-between-the-planes-2
 title: Caught Between the Planes
 published: '2006-12-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: e6hbmksj
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/12-24-magic-saved-my-life
 title: Magic Saved My Life
 published: '2015-12-24'
 column_slug: perilous-research

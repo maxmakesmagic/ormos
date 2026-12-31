@@ -2,7 +2,6 @@
 id: 1w2x9dr7
 kind: event
 lang: it
-path: /it/events/2009/gpbri09/round-11-results-2009-grand-prixbrighton
 title: 'Round 11 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qsat38je
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/03-24-standard-premier-519640013
 title: 'Standard Premier #519640013'
 published: '2013-03-24'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: h6fq776j
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-23-a-magic-journey
 title: A Magic Journey
 published: '2009-11-23'
 column_slug: feature

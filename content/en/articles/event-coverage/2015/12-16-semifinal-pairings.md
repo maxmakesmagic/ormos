@@ -2,7 +2,6 @@
 id: 49x44pdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-pairings
 title: Semifinal Pairings
 published: '2015-12-16'
 column_slug: event-coverage

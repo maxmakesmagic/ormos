@@ -2,7 +2,6 @@
 id: 663710nf
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-04-16'
 column_slug: null

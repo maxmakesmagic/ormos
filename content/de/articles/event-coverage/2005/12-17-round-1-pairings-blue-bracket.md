@@ -2,7 +2,6 @@
 id: m193zbzz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-1-pairings-blue-bracket
 title: Round 1 Pairings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gdx5rctq
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/04-17-dominating-dominaria-limited
 title: Dominating Dominaria Limited
 published: '2018-04-17'
 column_slug: how-to-play-limited

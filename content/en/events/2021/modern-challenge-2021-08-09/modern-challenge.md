@@ -2,7 +2,6 @@
 id: 44yb8kg7
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-08-09/modern-challenge
 title: Modern Challenge
 published: '2021-08-09'
 column_slug: null

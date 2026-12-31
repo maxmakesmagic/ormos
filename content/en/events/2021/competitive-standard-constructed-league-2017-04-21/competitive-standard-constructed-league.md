@@ -2,7 +2,6 @@
 id: ngna49b0
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2017-04-21/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-04-21'
 column_slug: null

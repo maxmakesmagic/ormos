@@ -2,7 +2,6 @@
 id: 9n2j7k3k
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/round-12-results
 title: Round 12 Results
 published: '2018-09-07'
 column_slug: null

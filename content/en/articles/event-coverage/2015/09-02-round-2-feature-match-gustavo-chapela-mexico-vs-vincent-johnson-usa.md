@@ -2,7 +2,6 @@
 id: 363txzj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-feature-match-gustavo-chapela-mexico-vs-vincent-johnson-usa
 title: 'Round 2 Feature Match: Gustavo Chapela (Mexico) vs. Vincent Johnson (USA)'
 published: '2015-09-02'
 column_slug: event-coverage

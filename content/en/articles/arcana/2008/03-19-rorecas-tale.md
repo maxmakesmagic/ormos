@@ -2,7 +2,6 @@
 id: bmkpkzmw
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-19-rorecas-tale
 title: Roreca's Tale
 published: '2008-03-19'
 column_slug: arcana

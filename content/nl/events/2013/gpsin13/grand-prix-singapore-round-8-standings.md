@@ -2,7 +2,6 @@
 id: be9rgdk4
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-8-standings
 title: Grand Prix Singapore Round 8 Standings
 published: '2013-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: re36smhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-drafting-with-brandon-scheel
 title: 'Feature: Drafting with Brandon Scheel'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: be6jf2wt
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/1-frenetic-efreet-vs-team-yushima
 title: 'ラウンド 1: Frenetic Efreet vs. Team Yushima'
 published: null
 column_slug: null

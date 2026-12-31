@@ -2,7 +2,6 @@
 id: 94nhk6f7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-bram-snepvangers-vs-jakub-slemr
 title: 'Round 10: Bram Snepvangers vs. Jakub Slemr'
 published: null
 column_slug: event-coverage

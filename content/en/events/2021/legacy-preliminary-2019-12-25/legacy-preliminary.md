@@ -2,7 +2,6 @@
 id: ycjj75an
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2019-12-25/legacy-preliminary
 title: Legacy Preliminary
 published: '2019-12-25'
 column_slug: null

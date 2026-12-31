@@ -2,7 +2,6 @@
 id: p3r7sh9t
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-the-vanilla-test
 title: 'Video Feature: The Vanilla Test'
 published: '2012-10-20'
 column_slug: null

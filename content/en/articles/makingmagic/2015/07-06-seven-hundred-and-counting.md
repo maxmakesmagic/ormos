@@ -2,7 +2,6 @@
 id: xjv83xf6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/07-06-seven-hundred-and-counting
 title: Seven Hundred and Counting
 published: '2015-07-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: a747r269
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-5-blood-in-the-water
 title: 'Round 5: Blood in the Water'
 published: '2014-02-21'
 column_slug: null

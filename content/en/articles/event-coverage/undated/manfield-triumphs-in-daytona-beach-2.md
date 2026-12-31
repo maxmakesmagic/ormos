@@ -2,7 +2,6 @@
 id: 2phpr0js
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/manfield-triumphs-in-daytona-beach-2
 title: Manfield Triumphs in Daytona Beach
 published: null
 column_slug: event-coverage

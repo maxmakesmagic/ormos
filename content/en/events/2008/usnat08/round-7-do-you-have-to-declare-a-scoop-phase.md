@@ -2,7 +2,6 @@
 id: 0anbz7tj
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-7-do-you-have-to-declare-a-scoop-phase
 title: 'Round 7: Do You Have to Declare a Scoop Phase?'
 published: null
 column_slug: null

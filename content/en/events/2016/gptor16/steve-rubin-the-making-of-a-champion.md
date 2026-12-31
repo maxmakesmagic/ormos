@@ -2,7 +2,6 @@
 id: 7gcx142w
 kind: event
 lang: en
-path: /en/events/2016/gptor16/steve-rubin-the-making-of-a-champion
 title: 'Steve Rubin: The Making of a Champion'
 published: '2016-04-30'
 column_slug: null

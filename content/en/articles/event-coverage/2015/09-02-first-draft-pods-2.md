@@ -2,7 +2,6 @@
 id: ab8d6zdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-first-draft-pods-2
 title: First Draft Pods
 published: '2015-09-02'
 column_slug: event-coverage

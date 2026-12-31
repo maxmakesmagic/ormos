@@ -2,7 +2,6 @@
 id: f60aksxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-seattle-2000
 title: Grand Prix Seattle 2000
 published: null
 column_slug: event-coverage

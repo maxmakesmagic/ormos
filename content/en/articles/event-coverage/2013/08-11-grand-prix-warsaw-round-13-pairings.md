@@ -2,7 +2,6 @@
 id: 47h5f8pz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-13-pairings
 title: Grand Prix Warsaw Round 13 Pairings
 published: '2013-08-11'
 column_slug: event-coverage

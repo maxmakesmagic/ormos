@@ -2,7 +2,6 @@
 id: dwbnzb75
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-8
 title: Standings Round 8
 published: '2008-10-18'
 column_slug: null

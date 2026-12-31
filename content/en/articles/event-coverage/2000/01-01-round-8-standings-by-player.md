@@ -2,7 +2,6 @@
 id: 0x0rz18x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-standings-by-player
 title: Round 8 Standings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

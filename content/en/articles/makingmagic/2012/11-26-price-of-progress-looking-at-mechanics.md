@@ -2,7 +2,6 @@
 id: ebq4r6tf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-26-price-of-progress-looking-at-mechanics
 title: 'Price of Progress: Looking at Mechanics'
 published: '2012-11-26'
 column_slug: makingmagic

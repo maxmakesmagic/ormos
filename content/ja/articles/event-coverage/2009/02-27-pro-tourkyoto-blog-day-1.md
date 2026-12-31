@@ -2,7 +2,6 @@
 id: m4m03wth
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/02-27-pro-tourkyoto-blog-day-1
 title: Pro Tour–Kyoto Blog Day 1
 published: '2009-02-27'
 column_slug: event-coverage

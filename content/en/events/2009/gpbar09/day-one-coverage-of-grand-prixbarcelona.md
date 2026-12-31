@@ -2,7 +2,6 @@
 id: qn2zwv1f
 kind: event
 lang: en
-path: /en/events/2009/gpbar09/day-one-coverage-of-grand-prixbarcelona
 title: Day One Coverage of Grand Prix–Barcelona
 published: '2009-05-23'
 column_slug: null

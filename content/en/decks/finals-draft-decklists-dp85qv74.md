@@ -2,7 +2,6 @@
 id: dp85qv74
 kind: deck
 lang: en
-path: /en/decks/finals-draft-decklists-dp85qv74
 title: Finals Draft Decklists
 published: 2015-05-17
 event_code: null

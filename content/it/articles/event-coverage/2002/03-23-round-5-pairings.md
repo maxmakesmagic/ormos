@@ -2,7 +2,6 @@
 id: 1p2dag75
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-5-pairings
 title: Round 5 Pairings
 published: '2002-03-23'
 column_slug: event-coverage

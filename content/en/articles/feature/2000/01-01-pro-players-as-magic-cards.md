@@ -2,7 +2,6 @@
 id: qheft87m
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-players-as-magic-cards
 title: Pro Players as Magic Cards
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 728d7512
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

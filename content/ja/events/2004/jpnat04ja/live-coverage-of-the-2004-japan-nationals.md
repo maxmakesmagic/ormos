@@ -2,7 +2,6 @@
 id: khmdmdgt
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/live-coverage-of-the-2004-japan-nationals
 title: Live Coverage of the 2004 Japan Nationals
 published: null
 column_slug: null

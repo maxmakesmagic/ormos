@@ -2,7 +2,6 @@
 id: vg5n7ek7
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

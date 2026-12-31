@@ -2,7 +2,6 @@
 id: pvv916we
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-10-standings
 title: Round 10 Standings
 published: '2003-12-14'
 column_slug: event-coverage

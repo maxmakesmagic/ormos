@@ -2,7 +2,6 @@
 id: p3dsdncf
 kind: event
 lang: it
-path: /it/events/2007/ptval07/pro-tour-valencia-2007-standings
 title: PRO TOUR VALENCIA 2007 STANDINGS
 published: '2007-10-14'
 column_slug: null

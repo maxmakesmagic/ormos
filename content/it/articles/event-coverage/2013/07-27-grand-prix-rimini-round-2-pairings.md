@@ -2,7 +2,6 @@
 id: kj8txh53
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-2-pairings
 title: Grand Prix Rimini Round 2 Pairings
 published: '2013-07-27'
 column_slug: event-coverage

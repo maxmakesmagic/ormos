@@ -2,7 +2,6 @@
 id: ret4wnmv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-top-8-profile-diego-ostrovich
 title: 'Top 8 Profile: Diego Ostrovich'
 published: '2002-08-17'
 column_slug: event-coverage

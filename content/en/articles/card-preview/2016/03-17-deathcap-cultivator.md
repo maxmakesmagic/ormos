@@ -2,7 +2,6 @@
 id: 5xwf2q69
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-17-deathcap-cultivator
 title: Deathcap Cultivator
 published: '2016-03-17'
 column_slug: card-preview

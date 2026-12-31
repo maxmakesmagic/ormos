@@ -2,7 +2,6 @@
 id: 2j5xqk3d
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-11-lorwyn-burn-swaps
 title: Lorwyn Burn Swaps
 published: '2007-12-11'
 column_slug: arcana

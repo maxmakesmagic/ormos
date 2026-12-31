@@ -2,7 +2,6 @@
 id: 32nr58m1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-1-pairings-by-table-2
 title: Round 1 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

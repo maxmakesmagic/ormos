@@ -2,7 +2,6 @@
 id: e8gd1ghz
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2019-07-20/legacy-league
 title: Legacy League
 published: '2019-07-20'
 column_slug: null

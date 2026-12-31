@@ -2,7 +2,6 @@
 id: 8rfcz0vs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-blog-day-2
 title: 'Pro Tour–Berlin Blog: Day 2'
 published: '2008-11-01'
 column_slug: event-coverage

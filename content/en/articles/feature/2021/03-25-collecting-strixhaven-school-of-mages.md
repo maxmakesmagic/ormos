@@ -2,7 +2,6 @@
 id: xpcrza5p
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-25-collecting-strixhaven-school-of-mages
 title: 'Collecting Strixhaven: School of Mages'
 published: '2021-03-25'
 column_slug: feature

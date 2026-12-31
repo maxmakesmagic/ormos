@@ -2,7 +2,6 @@
 id: bvyghc2c
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-thirteen-feature-match-simone-carboni-ita-vs-daniel-krutil-cze
 title: 'Round Thirteen Feature Match: Simone Carboni (ITA) vs. Daniel Krutil (CZE)'
 published: null
 column_slug: null

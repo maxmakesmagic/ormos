@@ -2,7 +2,6 @@
 id: r3r6r7yz
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/02-24-taking-action
 title: Taking Action
 published: '2004-02-24'
 column_slug: magiconline

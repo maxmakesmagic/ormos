@@ -2,7 +2,6 @@
 id: nzq6fvxw
 kind: event
 lang: en
-path: /en/events/2003/ptno03/looking-forward
 title: Looking Forward
 published: null
 column_slug: null

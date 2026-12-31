@@ -2,7 +2,6 @@
 id: hdb2rzs2
 kind: event
 lang: en
-path: /en/events/2013/ptthe/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2014-12-10'
 column_slug: null

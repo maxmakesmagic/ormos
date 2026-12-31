@@ -2,7 +2,6 @@
 id: mae8t0jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-3-noah-boeken-vs-patrick-mello
 title: 'Round 3: Noah Boeken vs. Patrick Mello'
 published: '2003-07-04'
 column_slug: event-coverage

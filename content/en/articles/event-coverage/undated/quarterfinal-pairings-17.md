@@ -2,7 +2,6 @@
 id: c4pndex7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-pairings-17
 title: Quarterfinal Pairings
 published: null
 column_slug: event-coverage

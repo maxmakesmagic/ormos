@@ -2,7 +2,6 @@
 id: gze5vnt4
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-11-02'
 column_slug: null

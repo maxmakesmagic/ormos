@@ -2,7 +2,6 @@
 id: pfva1dj8
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2016/09-20-walking-the-planes-episode-41-the-end
 title: 'Walking the Planes, Episode 41: "The End"'
 published: '2016-09-20'
 column_slug: walking-the-planes

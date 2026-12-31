@@ -2,7 +2,6 @@
 id: hq9aeh99
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-team-final-draft-packs
 title: 2002 World Championships Team Final Draft Packs
 published: null
 column_slug: null

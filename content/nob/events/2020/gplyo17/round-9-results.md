@@ -2,7 +2,6 @@
 id: zn827ey0
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-11-25'
 column_slug: null

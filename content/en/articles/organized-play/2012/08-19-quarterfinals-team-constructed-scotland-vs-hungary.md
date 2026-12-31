@@ -2,7 +2,6 @@
 id: xx83wdt9
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-quarterfinals-team-constructed-scotland-vs-hungary
 title: 'Quarterfinals Team Constructed: Scotland vs Hungary'
 published: '2012-08-19'
 column_slug: organized-play

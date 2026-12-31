@@ -2,7 +2,6 @@
 id: j4s8nafc
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-01-15/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-01-15'
 column_slug: null

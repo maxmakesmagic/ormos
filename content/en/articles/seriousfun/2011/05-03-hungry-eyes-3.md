@@ -2,7 +2,6 @@
 id: snmtxanj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-03-hungry-eyes-3
 title: Hungry Eyes
 published: '2011-05-03'
 column_slug: seriousfun

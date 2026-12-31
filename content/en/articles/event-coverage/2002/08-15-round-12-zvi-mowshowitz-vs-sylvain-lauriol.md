@@ -2,7 +2,6 @@
 id: 148vgrdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-12-zvi-mowshowitz-vs-sylvain-lauriol
 title: 'Round 12: Zvi Mowshowitz vs. Sylvain Lauriol'
 published: '2002-08-15'
 column_slug: event-coverage

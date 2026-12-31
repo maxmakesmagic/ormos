@@ -2,7 +2,6 @@
 id: nr2z9qt7
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-19-pro-touryokohama-07-qualifiers
 title: Pro Tour–Yokohama 07 Qualifiers
 published: '2006-12-19'
 column_slug: feature

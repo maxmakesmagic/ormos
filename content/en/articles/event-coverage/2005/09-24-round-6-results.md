@@ -2,7 +2,6 @@
 id: 6gf2rvg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-24-round-6-results
 title: Round 6 Results
 published: '2005-09-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bykce59q
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/07-28-round-and-round
 title: Round and Round
 published: '2004-07-28'
 column_slug: swimmingwithsharks

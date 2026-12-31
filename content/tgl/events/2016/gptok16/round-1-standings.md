@@ -2,7 +2,6 @@
 id: gyrch1f3
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-05-07'
 column_slug: null

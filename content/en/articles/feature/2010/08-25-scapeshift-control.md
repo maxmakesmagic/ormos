@@ -2,7 +2,6 @@
 id: 7wyxqse3
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-25-scapeshift-control
 title: Scapeshift Control
 published: '2010-08-25'
 column_slug: feature

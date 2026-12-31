@@ -2,7 +2,6 @@
 id: jzn0708a
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

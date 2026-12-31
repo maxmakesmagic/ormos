@@ -2,7 +2,6 @@
 id: mgvexvmm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-ben-ronaldson-vs-jelger-wiegersma
 title: 'Round 5: Ben Ronaldson vs. Jelger Wiegersma'
 published: '2015-12-18'
 column_slug: event-coverage

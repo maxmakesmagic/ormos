@@ -2,7 +2,6 @@
 id: 0wdn1k4f
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qqgvg8q1
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/fact-sheet-grand-prix-minneapolis
 title: FACT SHEET GRAND PRIX MINNEAPOLIS
 published: null
 column_slug: null

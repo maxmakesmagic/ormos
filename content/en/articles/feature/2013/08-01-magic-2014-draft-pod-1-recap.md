@@ -2,7 +2,6 @@
 id: rq147jnv
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-magic-2014-draft-pod-1-recap
 title: Magic 2014 Draft Pod 1 Recap
 published: '2013-08-01'
 column_slug: feature

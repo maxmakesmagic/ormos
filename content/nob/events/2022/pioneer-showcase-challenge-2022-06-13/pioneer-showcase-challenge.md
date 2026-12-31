@@ -2,7 +2,6 @@
 id: 7q3r6c42
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-showcase-challenge-2022-06-13/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-06-13'
 column_slug: null

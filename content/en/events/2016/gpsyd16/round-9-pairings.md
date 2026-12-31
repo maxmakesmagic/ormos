@@ -2,7 +2,6 @@
 id: 4gpr33f9
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hfehscxg
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-episode-3-picture-this
 title: 'The Great Designer Search Episode #3 - "Picture This"'
 published: '2013-12-03'
 column_slug: greatdesignersearch

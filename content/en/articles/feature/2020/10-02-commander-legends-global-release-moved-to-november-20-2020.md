@@ -2,7 +2,6 @@
 id: pa0k3ftj
 kind: article
 lang: en
-path: /en/articles/feature/2020/10-02-commander-legends-global-release-moved-to-november-20-2020
 title: Commander Legends Global Release Moved to November 20, 2020
 published: '2020-10-02'
 column_slug: feature

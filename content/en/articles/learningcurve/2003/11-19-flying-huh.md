@@ -2,7 +2,6 @@
 id: 6x5k3ma2
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/11-19-flying-huh
 title: Flying, huh?
 published: '2003-11-19'
 column_slug: learningcurve

@@ -2,7 +2,6 @@
 id: d0wwcj7a
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-4-william-jensen-vs-brian-kibler
 title: 'Round 4: William Jensen vs. Brian Kibler'
 published: null
 column_slug: null

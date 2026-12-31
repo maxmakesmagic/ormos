@@ -2,7 +2,6 @@
 id: bjnw7agm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-radoslaw-gromko
 title: 'Top 8: Radoslaw Gromko'
 published: '2015-12-16'
 column_slug: event-coverage

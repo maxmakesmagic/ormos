@@ -2,7 +2,6 @@
 id: qja9wdz8
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/deck-lists-magic-online-products-game-info
 title: DECK LISTS - MAGIC ONLINE - PRODUCTS - GAME INFO
 published: null
 column_slug: magiconline

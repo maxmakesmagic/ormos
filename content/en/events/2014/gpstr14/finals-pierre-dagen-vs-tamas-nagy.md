@@ -2,7 +2,6 @@
 id: 3c5hzc1g
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/finals-pierre-dagen-vs-tamas-nagy
 title: 'FINALS: PIERRE DAGEN VS. TAMÁS NAGY'
 published: '2014-11-30'
 column_slug: null

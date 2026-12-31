@@ -2,7 +2,6 @@
 id: tyvh9xgc
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-19-grand-prixmassachussetts
 title: Grand Prix–Massachussetts
 published: '2007-02-19'
 column_slug: feature

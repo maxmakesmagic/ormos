@@ -2,7 +2,6 @@
 id: 9m8dykea
 kind: event
 lang: fr
-path: /fr/events/2007/gpbri07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dqyg8403
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-21-inside-showdown-in-new-york
 title: Inside "Showdown in New York"
 published: '2006-08-21'
 column_slug: feature

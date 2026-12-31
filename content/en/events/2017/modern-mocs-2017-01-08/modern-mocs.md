@@ -2,7 +2,6 @@
 id: dwy51q4z
 kind: event
 lang: en
-path: /en/events/2017/modern-mocs-2017-01-08/modern-mocs
 title: Modern MOCS
 published: '2017-01-08'
 column_slug: null

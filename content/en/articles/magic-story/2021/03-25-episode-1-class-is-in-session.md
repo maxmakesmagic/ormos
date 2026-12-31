@@ -2,7 +2,6 @@
 id: hcacws08
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/03-25-episode-1-class-is-in-session
 title: 'Episode 1: Class Is in Session'
 published: '2021-03-25'
 column_slug: magic-story

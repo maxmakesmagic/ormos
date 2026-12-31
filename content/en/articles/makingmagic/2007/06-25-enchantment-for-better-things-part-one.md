@@ -2,7 +2,6 @@
 id: 0twve29m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/06-25-enchantment-for-better-things-part-one
 title: Enchantment For Better Things, Part One
 published: '2007-06-25'
 column_slug: makingmagic

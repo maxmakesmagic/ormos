@@ -2,7 +2,6 @@
 id: vs836bj5
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-11-25'
 column_slug: null

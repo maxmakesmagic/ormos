@@ -2,7 +2,6 @@
 id: fg0twkgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-zvi-mowshowitz-usa-vs-gary-wise-canada
 title: 'Round 5 Feature Match: Zvi Mowshowitz (USA) vs. Gary Wise (Canada)'
 published: null
 column_slug: event-coverage

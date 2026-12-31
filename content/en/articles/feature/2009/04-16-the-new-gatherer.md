@@ -2,7 +2,6 @@
 id: rcmzdyfj
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-16-the-new-gatherer
 title: The New Gatherer
 published: '2009-04-16'
 column_slug: feature

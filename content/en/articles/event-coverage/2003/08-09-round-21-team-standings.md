@@ -2,7 +2,6 @@
 id: 169he1rs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-21-team-standings
 title: Round 21 Team Standings
 published: '2003-08-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s6q67sk8
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/01-22-gatecrash-prerelease-and-release-events
 title: Gatecrash Prerelease and Release Events
 published: '2013-01-22'
 column_slug: magiconline

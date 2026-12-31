@@ -2,7 +2,6 @@
 id: wqsp67fw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-6-results
 title: Round 6 Results
 published: '2003-12-06'
 column_slug: event-coverage

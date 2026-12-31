@@ -2,7 +2,6 @@
 id: n5ec0acr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-quarterfinal-roundup
 title: Quarterfinal Roundup
 published: '2014-01-19'
 column_slug: event-coverage

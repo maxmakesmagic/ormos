@@ -2,7 +2,6 @@
 id: b3a8nm08
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/05-27-magic-celebration-weekend
 title: Magic Celebration Weekend
 published: '2015-05-27'
 column_slug: limitedinformation

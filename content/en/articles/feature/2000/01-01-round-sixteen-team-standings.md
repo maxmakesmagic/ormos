@@ -2,7 +2,6 @@
 id: dksk7pmt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-sixteen-team-standings
 title: Round Sixteen Team Standings
 published: '2000-01-01'
 column_slug: feature

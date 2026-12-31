@@ -2,7 +2,6 @@
 id: m260ndk4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/03-18-mtg-arena-announcements-march-18-2024
 title: MTG Arena Announcements – March 18, 2024
 published: '2024-03-18'
 column_slug: mtg-arena

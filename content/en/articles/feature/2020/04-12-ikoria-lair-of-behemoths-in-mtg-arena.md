@@ -2,7 +2,6 @@
 id: gedqvph8
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-12-ikoria-lair-of-behemoths-in-mtg-arena
 title: 'Ikoria: Lair of Behemoths in MTG Arena'
 published: '2020-04-12'
 column_slug: feature

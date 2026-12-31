@@ -2,7 +2,6 @@
 id: 8nh4affs
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/results-round-11
 title: Results Round 11
 published: '2008-11-21'
 column_slug: null

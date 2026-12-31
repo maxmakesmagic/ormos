@@ -2,7 +2,6 @@
 id: 5dmgr2m1
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-5-results
 title: Round 5 Results
 published: '2019-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sq7tmbmk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-14-mono-black-infect
 title: Mono-Black Infect
 published: '2011-06-14'
 column_slug: daily-deck

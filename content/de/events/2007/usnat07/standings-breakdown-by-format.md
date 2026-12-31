@@ -2,7 +2,6 @@
 id: 0xw9xj66
 kind: event
 lang: de
-path: /de/events/2007/usnat07/standings-breakdown-by-format
 title: Standings Breakdown (by Format)
 published: null
 column_slug: null

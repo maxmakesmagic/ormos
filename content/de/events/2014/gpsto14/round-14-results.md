@@ -2,7 +2,6 @@
 id: v4vx2hq7
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gxh9hyzd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-ausnat00-989deckbreakdown1
 title: AUSNAT00-989deckbreakdown1
 published: '2000-01-01'
 column_slug: feature

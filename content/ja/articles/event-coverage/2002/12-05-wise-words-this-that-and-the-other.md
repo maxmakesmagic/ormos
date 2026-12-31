@@ -2,7 +2,6 @@
 id: 1bz8bwkg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/12-05-wise-words-this-that-and-the-other
 title: Wise Words - This, That and the Other
 published: '2002-12-05'
 column_slug: event-coverage

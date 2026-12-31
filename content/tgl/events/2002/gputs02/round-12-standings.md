@@ -2,7 +2,6 @@
 id: 95qq0j6w
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7xhvw05d
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-31-commander-2014-edition-decklists
 title: Commander (2014 Edition) Decklists
 published: '2014-10-31'
 column_slug: arcana

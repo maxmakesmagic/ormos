@@ -2,7 +2,6 @@
 id: rf8qzwjf
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-22-magic-story-podcast-mel-li
 title: 'Magic Story Podcast: Mel Li'
 published: '2017-02-22'
 column_slug: feature

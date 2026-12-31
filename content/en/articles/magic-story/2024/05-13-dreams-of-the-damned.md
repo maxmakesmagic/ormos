@@ -2,7 +2,6 @@
 id: mm6qz843
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/05-13-dreams-of-the-damned
 title: Dreams of the Damned
 published: '2024-05-13'
 column_slug: magic-story

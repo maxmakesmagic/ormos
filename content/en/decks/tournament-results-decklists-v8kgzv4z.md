@@ -2,7 +2,6 @@
 id: v8kgzv4z
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-v8kgzv4z
 title: Tournament Results & Decklists
 published: null
 event_code: null

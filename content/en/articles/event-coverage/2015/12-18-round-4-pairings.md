@@ -2,7 +2,6 @@
 id: 28tph9ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-pairings
 title: Round 4 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

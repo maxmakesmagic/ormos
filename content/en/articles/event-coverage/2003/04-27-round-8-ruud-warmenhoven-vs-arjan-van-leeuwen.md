@@ -2,7 +2,6 @@
 id: fjwm3d53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-8-ruud-warmenhoven-vs-arjan-van-leeuwen
 title: 'Round 8: Ruud Warmenhoven vs Arjan van Leeuwen'
 published: '2003-04-27'
 column_slug: event-coverage

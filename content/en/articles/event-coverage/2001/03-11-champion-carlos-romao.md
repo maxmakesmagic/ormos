@@ -2,7 +2,6 @@
 id: e2wc6mne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-11-champion-carlos-romao
 title: 'Champion: Carlos Romao'
 published: '2001-03-11'
 column_slug: event-coverage

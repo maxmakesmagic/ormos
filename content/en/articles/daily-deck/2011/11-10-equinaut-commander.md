@@ -2,7 +2,6 @@
 id: 7xhb166a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-10-equinaut-commander
 title: Equinaut Commander
 published: '2011-11-10'
 column_slug: daily-deck

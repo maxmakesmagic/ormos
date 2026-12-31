@@ -2,7 +2,6 @@
 id: 8wngk1vw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-baby-hueys-deck
 title: Baby Huey's Deck
 published: '2000-01-01'
 column_slug: event-coverage

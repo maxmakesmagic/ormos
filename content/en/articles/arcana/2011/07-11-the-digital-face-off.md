@@ -2,7 +2,6 @@
 id: cg9ascxd
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-11-the-digital-face-off
 title: The Digital Face-Off
 published: '2011-07-11'
 column_slug: arcana

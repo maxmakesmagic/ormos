@@ -2,7 +2,6 @@
 id: b4q63zy5
 kind: event
 lang: nl
-path: /nl/events/2012/gptor12/grand-prix-toronto-round-7-results
 title: Grand Prix Toronto Round 7 Results
 published: '2012-12-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xj505w5y
 kind: event
 lang: en
-path: /en/events/2010/worlds10/feature-teams-legacy-metagame-breakdown
 title: 'Feature: Teams Legacy Metagame Breakdown'
 published: '2010-12-10'
 column_slug: null

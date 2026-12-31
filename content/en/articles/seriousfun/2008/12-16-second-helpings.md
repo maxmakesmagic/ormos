@@ -2,7 +2,6 @@
 id: dx9azb3q
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/12-16-second-helpings
 title: Second Helpings
 published: '2008-12-16'
 column_slug: seriousfun

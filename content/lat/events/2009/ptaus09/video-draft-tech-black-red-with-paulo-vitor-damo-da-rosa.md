@@ -2,7 +2,6 @@
 id: frxr5mcm
 kind: event
 lang: lat
-path: /lat/events/2009/ptaus09/video-draft-tech-black-red-with-paulo-vitor-damo-da-rosa
 title: 'Video Draft Tech: Black-red with Paulo Vitor Damo da Rosa'
 published: '2009-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yfxsx0as
 kind: event
 lang: nob
-path: /nob/events/2008/gpvie08/round-8-results-blue
 title: Round 8 Results (Blue)
 published: null
 column_slug: null

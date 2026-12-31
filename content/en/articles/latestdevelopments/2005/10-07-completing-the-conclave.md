@@ -2,7 +2,6 @@
 id: wkk5cg3d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/10-07-completing-the-conclave
 title: Completing the Conclave
 published: '2005-10-07'
 column_slug: latestdevelopments

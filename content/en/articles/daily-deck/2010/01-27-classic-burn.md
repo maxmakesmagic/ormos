@@ -2,7 +2,6 @@
 id: 4sa6hkdy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-27-classic-burn
 title: Classic Burn
 published: '2010-01-27'
 column_slug: daily-deck

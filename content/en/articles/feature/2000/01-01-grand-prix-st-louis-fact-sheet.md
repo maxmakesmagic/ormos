@@ -2,7 +2,6 @@
 id: p5vqh8kg
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-fact-sheet
 title: Grand Prix St. Louis Fact Sheet
 published: '2000-01-01'
 column_slug: feature

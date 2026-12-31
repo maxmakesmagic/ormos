@@ -2,7 +2,6 @@
 id: ajb89vyt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-5
 title: MTGO奮闘記 第5回
 published: null
 column_slug: event-coverage

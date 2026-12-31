@@ -2,7 +2,6 @@
 id: 498c918p
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/vs
 title: '準々決勝: 石田格 vs. 藤田剛史'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n4hkc2h8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-30-round-1-standings
 title: Round 1 Standings
 published: '2005-07-30'
 column_slug: event-coverage

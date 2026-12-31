@@ -2,7 +2,6 @@
 id: ck10wy1c
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/introduction-to-battle-for-zendikar-draft
 title: Introduction to Battle for Zendikar Draft
 published: '2015-10-16'
 column_slug: null

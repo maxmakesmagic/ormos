@@ -2,7 +2,6 @@
 id: t568d1sg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-four-standings
 title: Round Four Standings
 published: '2000-01-01'
 column_slug: event-coverage

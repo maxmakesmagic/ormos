@@ -2,7 +2,6 @@
 id: 5a4jbnzv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-21-grand-prix-columbusround-7-standings
 title: Grand Prix ColumbusRound 7 Standings
 published: '2012-07-21'
 column_slug: event-coverage

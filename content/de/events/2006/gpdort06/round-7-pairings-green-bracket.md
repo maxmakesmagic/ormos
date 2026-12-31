@@ -2,7 +2,6 @@
 id: 82dt89a5
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-7-pairings-green-bracket
 title: 'Round 7: Pairings (Green Bracket)'
 published: null
 column_slug: null

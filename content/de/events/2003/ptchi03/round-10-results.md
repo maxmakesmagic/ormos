@@ -2,7 +2,6 @@
 id: 4xma0fna
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

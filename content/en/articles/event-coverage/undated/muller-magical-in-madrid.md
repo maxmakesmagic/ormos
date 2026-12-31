@@ -2,7 +2,6 @@
 id: npy807pw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/muller-magical-in-madrid
 title: Müller Magical in Madrid
 published: null
 column_slug: event-coverage

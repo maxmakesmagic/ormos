@@ -2,7 +2,6 @@
 id: wtsqs3q5
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/finals-michael-malone-elves-vs-wesley-see-blue-red-twin
 title: 'Finals: Michael Malone (Elves) vs. Wesley See (Blue-Red Twin)'
 published: '2015-06-14'
 column_slug: null

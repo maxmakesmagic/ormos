@@ -2,7 +2,6 @@
 id: v7kssy39
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-02-collecting-innistrad-midnight-hunt
 title: 'Collecting Innistrad: Midnight Hunt'
 published: '2021-09-02'
 column_slug: feature

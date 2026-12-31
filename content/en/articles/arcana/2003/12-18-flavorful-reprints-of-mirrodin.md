@@ -2,7 +2,6 @@
 id: fn0cp98y
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-18-flavorful-reprints-of-mirrodin
 title: Flavorful reprints of Mirrodin
 published: '2003-12-18'
 column_slug: arcana

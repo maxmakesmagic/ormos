@@ -2,7 +2,6 @@
 id: z0p02xf5
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/fact-sheet-grand-prix-brisbane
 title: FACT SHEET GRAND PRIX BRISBANE
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sre4mjz7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/11-20-mtg-arena-announcements-november-20-2023
 title: MTG Arena Announcements – November 20, 2023
 published: '2023-11-20'
 column_slug: mtg-arena

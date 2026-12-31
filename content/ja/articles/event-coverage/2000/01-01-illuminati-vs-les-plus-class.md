@@ -2,7 +2,6 @@
 id: f8xf3dv2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-illuminati-vs-les-plus-class
 title: '準決勝: Illuminati vs. Les Plus Class'
 published: '2000-01-01'
 column_slug: event-coverage

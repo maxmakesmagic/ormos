@@ -2,7 +2,6 @@
 id: n7vasyen
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/12-09-the-mvp-award
 title: The MVP Award
 published: '2003-12-09'
 column_slug: seriousfun

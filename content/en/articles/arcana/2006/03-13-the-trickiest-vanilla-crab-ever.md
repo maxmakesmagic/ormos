@@ -2,7 +2,6 @@
 id: e8rfbz2b
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-13-the-trickiest-vanilla-crab-ever
 title: The Trickiest Vanilla Crab Ever
 published: '2006-03-13'
 column_slug: arcana

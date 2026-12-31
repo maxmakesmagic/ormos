@@ -2,7 +2,6 @@
 id: 1np0yw94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-01-round-13-results
 title: Round 13 Results
 published: '2008-06-01'
 column_slug: event-coverage

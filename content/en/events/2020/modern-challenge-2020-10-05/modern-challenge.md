@@ -2,7 +2,6 @@
 id: ad2s3zcn
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-10-05/modern-challenge
 title: Modern Challenge
 published: '2020-10-05'
 column_slug: null

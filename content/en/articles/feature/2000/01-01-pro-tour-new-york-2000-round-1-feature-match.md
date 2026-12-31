@@ -2,7 +2,6 @@
 id: vnfa8gjf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-1-feature-match
 title: Pro Tour-New York 2000 Round 1 Feature Match
 published: '2000-01-01'
 column_slug: feature

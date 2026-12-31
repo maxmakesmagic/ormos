@@ -2,7 +2,6 @@
 id: xfjtaqca
 kind: event
 lang: en
-path: /en/events/2020/standard-ptq-2018-11-18/standard-ptq
 title: Standard PTQ
 published: '2018-11-18'
 column_slug: null

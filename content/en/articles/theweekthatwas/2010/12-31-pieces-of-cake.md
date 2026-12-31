@@ -2,7 +2,6 @@
 id: 4hmv1xrd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/12-31-pieces-of-cake
 title: Pieces of Cake
 published: '2010-12-31'
 column_slug: theweekthatwas

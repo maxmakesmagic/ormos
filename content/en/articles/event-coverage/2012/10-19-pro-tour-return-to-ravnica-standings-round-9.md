@@ -2,7 +2,6 @@
 id: sep1kv3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-pro-tour-return-to-ravnica-standings-round-9
 title: Pro Tour Return to Ravnica - Standings Round 9
 published: '2012-10-19'
 column_slug: event-coverage

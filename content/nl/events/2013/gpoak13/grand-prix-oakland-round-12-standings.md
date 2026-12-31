@@ -2,7 +2,6 @@
 id: mj3c8wk8
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-12-standings
 title: Grand Prix Oakland Round 12 Standings
 published: '2013-08-25'
 column_slug: null

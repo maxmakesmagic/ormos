@@ -2,7 +2,6 @@
 id: n2frnjhd
 kind: article
 lang: en
-path: /en/articles/wallpapers/2011/04-29-scars-of-mirrodin-fat-pack
 title: Scars of Mirrodin Fat Pack
 published: '2011-04-29'
 column_slug: wallpapers

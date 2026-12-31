@@ -2,7 +2,6 @@
 id: 6davxdh7
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-8-anton-jonsson-vs-franck-canu
 title: 'Round 8: Anton Jonsson vs. Franck Canu'
 published: null
 column_slug: null

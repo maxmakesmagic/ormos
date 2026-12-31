@@ -2,7 +2,6 @@
 id: qv1q3pb6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/12-23-wallpaper-of-the-week-yomiji-who-bars-the-way
 title: 'Wallpaper of the Week: Yomiji, Who Bars the Way'
 published: '2005-12-23'
 column_slug: wallpapers

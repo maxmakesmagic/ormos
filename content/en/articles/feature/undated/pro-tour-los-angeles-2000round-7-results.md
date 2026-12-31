@@ -2,7 +2,6 @@
 id: y9n626c8
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-2000round-7-results
 title: Pro Tour-Los Angeles 2000Round 7 Results
 published: null
 column_slug: feature

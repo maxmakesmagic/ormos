@@ -2,7 +2,6 @@
 id: w11rfpfn
 kind: article
 lang: fr
-path: /fr/articles/savortheflavor/2008/04-16-you-cant-handle-the-reaper-king
 title: Vous ne Pouvez Pas Appréhender le Roi Faucheur
 published: '2008-04-16'
 column_slug: savortheflavor

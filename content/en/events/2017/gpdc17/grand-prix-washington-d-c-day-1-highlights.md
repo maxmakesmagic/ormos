@@ -2,7 +2,6 @@
 id: qfey682y
 kind: event
 lang: en
-path: /en/events/2017/gpdc17/grand-prix-washington-d-c-day-1-highlights
 title: Grand Prix Washington D.C. Day 1 Highlights
 published: '2017-09-02'
 column_slug: null

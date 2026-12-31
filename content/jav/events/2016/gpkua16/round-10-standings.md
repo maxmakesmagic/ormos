@@ -2,7 +2,6 @@
 id: 013sh723
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ek6xq65n
 kind: event
 lang: en
-path: /en/events/2020/gpams18/round-9-results
 title: Round 9 Results
 published: '2018-03-30'
 column_slug: null

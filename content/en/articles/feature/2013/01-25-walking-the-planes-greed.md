@@ -2,7 +2,6 @@
 id: 1zg0t6t8
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-25-walking-the-planes-greed
 title: 'Walking the Planes: Greed'
 published: '2013-01-25'
 column_slug: feature

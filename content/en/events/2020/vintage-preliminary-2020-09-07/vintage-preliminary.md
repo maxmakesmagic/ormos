@@ -2,7 +2,6 @@
 id: h20pbtcg
 kind: event
 lang: en
-path: /en/events/2020/vintage-preliminary-2020-09-07/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: caefstrf
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-six-feature-match-gerard-fabiano-vs-david-rood
 title: 'Round Six Feature Match: Gerard Fabiano vs. David Rood'
 published: null
 column_slug: null

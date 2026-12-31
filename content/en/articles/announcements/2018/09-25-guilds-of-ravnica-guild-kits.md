@@ -2,7 +2,6 @@
 id: vws9d87t
 kind: article
 lang: en
-path: /en/articles/announcements/2018/09-25-guilds-of-ravnica-guild-kits
 title: Guilds of Ravnica Guild Kits
 published: '2018-09-25'
 column_slug: announcements

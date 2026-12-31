@@ -2,7 +2,6 @@
 id: 5kypshj3
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-new-zealand-north-island
 title: '2004 Champs: New Zealand, North Island'
 published: null
 column_slug: null

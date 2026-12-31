@@ -2,7 +2,6 @@
 id: frzmw084
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-107
 title: 'Drive to Work: Episode 107'
 published: null
 column_slug: podcasts

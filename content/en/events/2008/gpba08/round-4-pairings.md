@@ -2,7 +2,6 @@
 id: xgtmdw1q
 kind: event
 lang: en
-path: /en/events/2008/gpba08/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

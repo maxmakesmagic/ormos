@@ -2,7 +2,6 @@
 id: 5sqddr8t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-16-round-15-standings
 title: Round 15 Standings
 published: '2008-03-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e3qrq6sk
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-07-04'
 column_slug: null

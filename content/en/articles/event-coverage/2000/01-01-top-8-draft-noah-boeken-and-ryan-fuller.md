@@ -2,7 +2,6 @@
 id: w8txj7xj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-noah-boeken-and-ryan-fuller
 title: 'Top 8 Draft: Noah Boeken and Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

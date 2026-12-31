@@ -2,7 +2,6 @@
 id: nexab6q1
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-02-21'
 column_slug: null

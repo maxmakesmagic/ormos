@@ -2,7 +2,6 @@
 id: xw06k776
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/09-04-as-good-as-gold
 title: As Good as Gold
 published: '2018-09-04'
 column_slug: makingmagic

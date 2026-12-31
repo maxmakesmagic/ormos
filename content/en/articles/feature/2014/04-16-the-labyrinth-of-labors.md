@@ -2,7 +2,6 @@
 id: j93x5mkn
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-16-the-labyrinth-of-labors
 title: The Labyrinth of Labors
 published: '2014-04-16'
 column_slug: feature

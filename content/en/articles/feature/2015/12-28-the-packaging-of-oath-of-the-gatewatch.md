@@ -2,7 +2,6 @@
 id: 1jmzx5v5
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-28-the-packaging-of-oath-of-the-gatewatch
 title: The Packaging of Oath of the Gatewatch
 published: '2015-12-28'
 column_slug: feature

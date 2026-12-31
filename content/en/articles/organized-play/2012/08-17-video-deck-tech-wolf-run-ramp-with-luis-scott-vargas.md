@@ -2,7 +2,6 @@
 id: d3d5ekc7
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-video-deck-tech-wolf-run-ramp-with-luis-scott-vargas
 title: 'Video Deck Tech: Wolf Run Ramp with Luis Scott-Vargas'
 published: '2012-08-17'
 column_slug: organized-play

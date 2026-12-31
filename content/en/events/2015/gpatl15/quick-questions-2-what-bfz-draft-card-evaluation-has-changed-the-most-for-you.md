@@ -2,7 +2,6 @@
 id: v92b2edj
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/quick-questions-2-what-bfz-draft-card-evaluation-has-changed-the-most-for-you
 title: 'Quick Questions #2: What BFZ Draft Card Evaluation has Changed the Most for
   You?'
 published: '2015-11-15'

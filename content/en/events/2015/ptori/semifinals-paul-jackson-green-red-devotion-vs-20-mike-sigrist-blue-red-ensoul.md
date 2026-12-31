@@ -2,7 +2,6 @@
 id: exwj2a70
 kind: event
 lang: en
-path: /en/events/2015/ptori/semifinals-paul-jackson-green-red-devotion-vs-20-mike-sigrist-blue-red-ensoul
 title: 'Semifinals: Paul Jackson (Green-red Devotion) vs. (20) Mike Sigrist (Blue-Red
   Ensoul Artifact)'
 published: '2015-08-02'

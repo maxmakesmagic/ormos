@@ -2,7 +2,6 @@
 id: bn4yba3t
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-14-josh-rider-vs-jelger-wiegersma
 title: 'Feature Match Round 14: Josh Rider vs. Jelger Wiegersma'
 published: null
 column_slug: null

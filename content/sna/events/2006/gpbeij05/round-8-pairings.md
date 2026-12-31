@@ -2,7 +2,6 @@
 id: jbkr98ah
 kind: event
 lang: sna
-path: /sna/events/2006/gpbeij05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

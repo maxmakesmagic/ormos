@@ -2,7 +2,6 @@
 id: ppcfafrb
 kind: event
 lang: dan
-path: /dan/events/2018/gppor17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-11-19'
 column_slug: null

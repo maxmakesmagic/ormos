@@ -2,7 +2,6 @@
 id: nzc4jk5n
 kind: event
 lang: nl
-path: /nl/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-7-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 7 Pairings
 published: '2014-04-12'
 column_slug: null

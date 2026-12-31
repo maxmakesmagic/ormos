@@ -2,7 +2,6 @@
 id: ckdvv3hr
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-15-standings
 title: Pro Tour Gatecrash Round 15 Standings
 published: '2013-02-16'
 column_slug: null

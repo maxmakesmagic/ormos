@@ -2,7 +2,6 @@
 id: n3866sdp
 kind: article
 lang: fr
-path: /fr/articles/uncategorised/2007/08-04-assimilation
 title: Assimilation
 published: '2007-08-04'
 column_slug: uncategorised

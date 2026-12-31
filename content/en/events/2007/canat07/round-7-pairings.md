@@ -2,7 +2,6 @@
 id: 6tjh1s7v
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

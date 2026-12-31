@@ -2,7 +2,6 @@
 id: d910x3gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-deck-lists-top-extended-lists
 title: 'Deck Lists: Top Extended Lists'
 published: '2009-11-21'
 column_slug: event-coverage

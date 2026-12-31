@@ -2,7 +2,6 @@
 id: pjns6yw6
 kind: event
 lang: de
-path: /de/events/2019/gppra19/round-6-results
 title: Round 6 Results
 published: '2019-01-09'
 column_slug: null

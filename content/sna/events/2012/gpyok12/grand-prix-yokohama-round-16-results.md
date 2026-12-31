@@ -2,7 +2,6 @@
 id: pt2333s6
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-16-results
 title: Grand Prix Yokohama Round 16 Results
 published: '2012-06-24'
 column_slug: null

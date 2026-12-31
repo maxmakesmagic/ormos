@@ -2,7 +2,6 @@
 id: bff90x8r
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-29-the-filigree-texts
 title: The Filigree Texts
 published: '2008-09-29'
 column_slug: arcana

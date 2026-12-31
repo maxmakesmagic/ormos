@@ -2,7 +2,6 @@
 id: pt4s1vk6
 kind: event
 lang: en
-path: /en/events/2017/gpdc17/fact-sheet-grand-prix-washington-dc
 title: FACT SHEET GRAND PRIX WASHINGTON DC
 published: null
 column_slug: null

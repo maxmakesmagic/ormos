@@ -2,7 +2,6 @@
 id: gbcxykx6
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

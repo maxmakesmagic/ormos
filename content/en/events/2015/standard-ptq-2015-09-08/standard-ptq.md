@@ -2,7 +2,6 @@
 id: p70vbk2d
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-09-08/standard-ptq
 title: Standard PTQ
 published: '2015-09-08'
 column_slug: null

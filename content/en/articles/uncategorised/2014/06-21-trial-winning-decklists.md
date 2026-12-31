@@ -2,7 +2,6 @@
 id: 1jhc7szy
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-21-trial-winning-decklists
 title: Trial Winning Decklists
 published: '2014-06-21'
 column_slug: uncategorised

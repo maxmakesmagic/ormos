@@ -2,7 +2,6 @@
 id: 7nggd46g
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

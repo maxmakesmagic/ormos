@@ -2,7 +2,6 @@
 id: 3fq01fmn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-1-pairings
 title: Round 1 Pairings
 published: '2018-11-28'
 column_slug: event-coverage

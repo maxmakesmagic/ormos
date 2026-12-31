@@ -2,7 +2,6 @@
 id: 5jgek42y
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/10-23-round-5-white-pairings
 title: Round 5 White Pairings
 published: '2010-10-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mrafyc97
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-5-feature-match-sam-gomersall-vs-bob-maher-jr
 title: 'Round 5 Feature Match: Sam Gomersall vs. Bob Maher, Jr.'
 published: null
 column_slug: null

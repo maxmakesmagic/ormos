@@ -2,7 +2,6 @@
 id: 17mf8ghs
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/around-the-multiverse-grand-prix-vegas-edition
 title: 'Around the Multiverse: Grand Prix Vegas Edition'
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s8rvbjpw
 kind: article
 lang: en
-path: /en/articles/feature/2020/11-06-commander-legends-release-notes
 title: Commander Legends Release Notes
 published: '2020-11-06'
 column_slug: feature

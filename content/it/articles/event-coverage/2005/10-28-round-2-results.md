@@ -2,7 +2,6 @@
 id: srjcy734
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/10-28-round-2-results
 title: Round 2 Results
 published: '2005-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rjafrg4g
 kind: event
 lang: en
-path: /en/events/2005/leipzig05/grand-prix-leipzig-byes
 title: Grand Prix Leipzig Byes
 published: null
 column_slug: null

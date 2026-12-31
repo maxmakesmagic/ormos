@@ -2,7 +2,6 @@
 id: d4qr8yrf
 kind: event
 lang: en
-path: /en/events/2010/usnat10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6gtxnat3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-quarterfinal-matthias-kunzler-switzerland-v-yves-sele-switzerland
 title: Quarterfinal – Matthias Künzler (Switzerland) v Yves Sele (Switzerland)
 published: '2010-10-30'
 column_slug: event-coverage

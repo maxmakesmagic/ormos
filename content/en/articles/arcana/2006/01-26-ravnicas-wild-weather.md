@@ -2,7 +2,6 @@
 id: my6qkarg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-26-ravnicas-wild-weather
 title: Ravnica's Wild Weather
 published: '2006-01-26'
 column_slug: arcana

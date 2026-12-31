@@ -2,7 +2,6 @@
 id: h7mmd1q7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/03-17-building-blocks
 title: Building Blocks
 published: '2008-03-17'
 column_slug: makingmagic

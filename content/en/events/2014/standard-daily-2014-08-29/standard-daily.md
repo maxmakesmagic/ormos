@@ -2,7 +2,6 @@
 id: enrhsdqg
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-08-29/standard-daily
 title: Standard Daily
 published: '2014-08-29'
 column_slug: null

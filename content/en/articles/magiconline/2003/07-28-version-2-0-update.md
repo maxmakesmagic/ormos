@@ -2,7 +2,6 @@
 id: dvm7qra2
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-28-version-2-0-update
 title: Version 2.0 Update
 published: '2003-07-28'
 column_slug: magiconline

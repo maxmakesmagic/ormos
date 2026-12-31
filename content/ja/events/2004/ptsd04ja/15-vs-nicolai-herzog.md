@@ -2,7 +2,6 @@
 id: 6x56gm52
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/15-vs-nicolai-herzog
 title: ラウンド 15：大礒 正嗣 vs. Nicolai Herzog
 published: null
 column_slug: null

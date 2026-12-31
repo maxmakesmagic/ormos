@@ -2,7 +2,6 @@
 id: h5g99mt4
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/05-25-mtgo-iii-news-and-more
 title: MTGO III News, and More!
 published: '2006-05-25'
 column_slug: intotheaether

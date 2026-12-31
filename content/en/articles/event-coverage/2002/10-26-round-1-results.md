@@ -2,7 +2,6 @@
 id: j81v3hjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-1-results
 title: Round 1 Results
 published: '2002-10-26'
 column_slug: event-coverage

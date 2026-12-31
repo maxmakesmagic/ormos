@@ -2,7 +2,6 @@
 id: 1cpwnnxy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/09-26-tortoise-power-part1
 title: Tortoise Power, Part1
 published: '2006-09-26'
 column_slug: limitedinformation

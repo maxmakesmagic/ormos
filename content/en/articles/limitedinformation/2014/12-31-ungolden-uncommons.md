@@ -2,7 +2,6 @@
 id: pc0t09pa
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/12-31-ungolden-uncommons
 title: Ungolden Uncommons
 published: '2014-12-31'
 column_slug: limitedinformation

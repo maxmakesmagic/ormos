@@ -2,7 +2,6 @@
 id: 4vf3zkk6
 kind: article
 lang: en
-path: /en/articles/feature/2021/08-24-good-times-with-secret-lairs-out-of-time-superdrop
 title: Good Times with Secret Lair's Out of Time Superdrop
 published: '2021-08-24'
 column_slug: feature

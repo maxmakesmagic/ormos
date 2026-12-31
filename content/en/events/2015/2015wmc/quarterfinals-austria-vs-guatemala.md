@@ -2,7 +2,6 @@
 id: tajy15md
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/quarterfinals-austria-vs-guatemala
 title: 'Quarterfinals: Austria vs. Guatemala'
 published: '2015-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8r5gz0ng
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-legacy-championship-repeat-after-me
 title: '2006 Legacy Championship: Repeat After Me'
 published: null
 column_slug: event-coverage

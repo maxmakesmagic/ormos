@@ -2,7 +2,6 @@
 id: mmw6qf2g
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-14-standings-3
 title: Round 14 Standings
 published: null
 column_slug: null

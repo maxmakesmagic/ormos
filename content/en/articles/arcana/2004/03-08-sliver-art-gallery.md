@@ -2,7 +2,6 @@
 id: rr02e4fy
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-08-sliver-art-gallery
 title: Sliver art gallery
 published: '2004-03-08'
 column_slug: arcana

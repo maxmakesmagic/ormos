@@ -2,7 +2,6 @@
 id: jhxh8xby
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-11-08'
 column_slug: null

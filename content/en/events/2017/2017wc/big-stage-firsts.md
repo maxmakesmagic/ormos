@@ -2,7 +2,6 @@
 id: zynrvxrq
 kind: event
 lang: en
-path: /en/events/2017/2017wc/big-stage-firsts
 title: Big Stage Firsts
 published: '2017-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wf8s4xk0
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/final-draft-packs
 title: Final Draft Packs
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fmh0re6v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-11-building-a-better-monster
 title: Building a Better Monster
 published: '2013-11-11'
 column_slug: makingmagic

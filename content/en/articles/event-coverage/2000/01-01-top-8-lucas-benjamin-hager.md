@@ -2,7 +2,6 @@
 id: f8te6gzc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-lucas-benjamin-hager
 title: 'Top 8: Lucas Benjamin Hager'
 published: '2000-01-01'
 column_slug: event-coverage

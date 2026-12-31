@@ -2,7 +2,6 @@
 id: pvbgzy0s
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-03-on-the-origin-of-scavenge-and-overload
 title: On the Origin of Scavenge and Overload
 published: '2012-09-03'
 column_slug: feature

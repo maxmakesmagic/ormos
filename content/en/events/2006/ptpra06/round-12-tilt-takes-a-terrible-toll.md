@@ -2,7 +2,6 @@
 id: vxp1pamx
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-12-tilt-takes-a-terrible-toll
 title: 'Round 12: Tilt Takes a Terrible Toll'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9zna8pf4
 kind: event
 lang: en
-path: /en/events/2003/kyoto03/grand-prix-kyoto-artist-carl-critchlow
 title: 'Grand Prix Kyoto Artist: Carl Critchlow'
 published: null
 column_slug: null

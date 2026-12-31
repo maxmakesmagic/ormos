@@ -2,7 +2,6 @@
 id: 5yt4qmp2
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-22-puzzles
 title: Puzzles
 published: '2009-12-22'
 column_slug: feature

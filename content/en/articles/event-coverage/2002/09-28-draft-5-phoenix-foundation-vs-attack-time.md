@@ -2,7 +2,6 @@
 id: dffqjc7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-5-phoenix-foundation-vs-attack-time
 title: 'Draft 5: Phoenix Foundation vs. Attack Time'
 published: '2002-09-28'
 column_slug: event-coverage

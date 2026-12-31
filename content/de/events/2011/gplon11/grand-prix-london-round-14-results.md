@@ -2,7 +2,6 @@
 id: pwa3h0xm
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-14-results
 title: Grand Prix London Round 14 Results
 published: '2011-05-01'
 column_slug: null

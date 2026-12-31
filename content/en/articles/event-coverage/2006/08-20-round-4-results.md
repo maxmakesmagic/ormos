@@ -2,7 +2,6 @@
 id: r09925v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-4-results
 title: Round 4 Results
 published: '2006-08-20'
 column_slug: event-coverage

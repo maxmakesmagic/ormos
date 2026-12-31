@@ -2,7 +2,6 @@
 id: kd0yfajn
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-08-a-closer-look-at-the-stained-glass-planeswalkers
 title: A Closer Look at the Stained-Glass Planeswalkers
 published: '2019-03-08'
 column_slug: feature

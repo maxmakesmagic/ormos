@@ -2,7 +2,6 @@
 id: 2bqpxcee
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-1-players-by-country
 title: Round 1 Players By Country
 published: '2008-12-13'
 column_slug: null

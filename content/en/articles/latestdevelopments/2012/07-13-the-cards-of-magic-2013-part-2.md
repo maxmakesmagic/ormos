@@ -2,7 +2,6 @@
 id: 8qk8bj6t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/07-13-the-cards-of-magic-2013-part-2
 title: The Cards of Magic 2013, Part 2
 published: '2012-07-13'
 column_slug: latestdevelopments

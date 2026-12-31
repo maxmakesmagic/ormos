@@ -2,7 +2,6 @@
 id: 4pjss776
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-25th-anniversary-schedule
 title: Preliminary Pro Tour Qualifiers for Pro Tour 25th Anniversary Schedule
 published: null
 column_slug: event-coverage

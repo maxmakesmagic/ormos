@@ -2,7 +2,6 @@
 id: c0nvj9qr
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/some-near-misses
 title: Some Near Misses
 published: '2003-11-02'
 column_slug: null

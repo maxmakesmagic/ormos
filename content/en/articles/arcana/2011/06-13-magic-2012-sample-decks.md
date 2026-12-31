@@ -2,7 +2,6 @@
 id: 0axbh255
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-13-magic-2012-sample-decks
 title: Magic 2012 Sample Decks
 published: '2011-06-13'
 column_slug: arcana

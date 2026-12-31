@@ -2,7 +2,6 @@
 id: qzxn5cpd
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/03-19-the-more-things-change
 title: The More Things Change...
 published: '2009-03-19'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 5dbjv0jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-2012-season
 title: 'Pro Tour Gatecrash Statistics: 2012 Season'
 published: '2013-02-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9kbr10j1
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-10-results
 title: Round 10 Results
 published: '2018-06-29'
 column_slug: null

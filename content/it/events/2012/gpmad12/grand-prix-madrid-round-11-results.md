@@ -2,7 +2,6 @@
 id: qtc14t5w
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-11-results
 title: Grand Prix Madrid Round 11 Results
 published: '2012-02-26'
 column_slug: null

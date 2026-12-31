@@ -2,7 +2,6 @@
 id: caeadgf3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/06-02-format-matters
 title: Format Matters
 published: '2003-06-02'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: z8y18j8x
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-22-commander-2013-edition-release-notes
 title: Commander 2013 Edition Release Notes
 published: '2013-10-22'
 column_slug: feature

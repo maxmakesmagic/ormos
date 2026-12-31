@@ -2,7 +2,6 @@
 id: sxcpsj0e
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-15-know-your-spawn
 title: Know Your Spawn!
 published: '2010-06-15'
 column_slug: arcana

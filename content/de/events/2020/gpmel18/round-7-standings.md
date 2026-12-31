@@ -2,7 +2,6 @@
 id: qhwwf09b
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-7-standings
 title: Round 7 Standings
 published: '2018-11-15'
 column_slug: null

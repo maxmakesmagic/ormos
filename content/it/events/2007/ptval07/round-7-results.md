@@ -2,7 +2,6 @@
 id: 5swfa6mx
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

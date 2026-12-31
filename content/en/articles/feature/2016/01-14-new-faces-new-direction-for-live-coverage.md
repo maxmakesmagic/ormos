@@ -2,7 +2,6 @@
 id: tccwt430
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-14-new-faces-new-direction-for-live-coverage
 title: New Faces, New Direction for Live Coverage
 published: '2016-01-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e30tkp57
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-5-standings
 title: 'France Nationals: Round 5 Standings'
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a8h5xz5w
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-16-a-wing-without-color
 title: A Wing Without Color
 published: '2014-10-16'
 column_slug: uncategorised

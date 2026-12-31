@@ -2,7 +2,6 @@
 id: 2n41jsfp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/03-01-magical-powers-of-ten
 title: Magical Powers of Ten
 published: '2013-03-01'
 column_slug: latestdevelopments

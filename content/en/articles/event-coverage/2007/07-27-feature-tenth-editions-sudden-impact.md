@@ -2,7 +2,6 @@
 id: 8d061s8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-feature-tenth-editions-sudden-impact
 title: 'Feature: Tenth Edition''s Sudden Impact'
 published: '2007-07-27'
 column_slug: event-coverage

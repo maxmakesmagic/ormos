@@ -2,7 +2,6 @@
 id: k5c8x6ry
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/the-brockafellars-linde-vs-original-slackers-osterberg
 title: '決勝: The Brockafellars (Linde) vs. Original Slackers (Osterberg)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bm5pm5w8
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/duel-decks-nissa-vs-ob-nixilis-info
 title: 'Duel Decks: Nissa vs. Ob Nixilis Info'
 published: null
 column_slug: uncategorised

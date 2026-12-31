@@ -2,7 +2,6 @@
 id: vebe811g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-12-un-seen
 title: Un-Seen
 published: '2013-08-12'
 column_slug: makingmagic

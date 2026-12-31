@@ -2,7 +2,6 @@
 id: zhkpfzg7
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-14-betrayal
 title: Betrayal
 published: '2014-05-14'
 column_slug: feature

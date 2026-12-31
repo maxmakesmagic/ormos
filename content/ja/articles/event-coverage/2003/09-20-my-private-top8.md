@@ -2,7 +2,6 @@
 id: n5csddk5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-20-my-private-top8
 title: My Private TOP8
 published: '2003-09-20'
 column_slug: event-coverage

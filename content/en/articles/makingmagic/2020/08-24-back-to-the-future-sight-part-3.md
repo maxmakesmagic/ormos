@@ -2,7 +2,6 @@
 id: argq9yrv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/08-24-back-to-the-future-sight-part-3
 title: Back to the Future Sight, Part 3
 published: '2020-08-24'
 column_slug: makingmagic

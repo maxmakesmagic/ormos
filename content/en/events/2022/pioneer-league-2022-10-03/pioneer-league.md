@@ -2,7 +2,6 @@
 id: nja5z543
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-10-03/pioneer-league
 title: Pioneer League
 published: '2022-10-03'
 column_slug: null

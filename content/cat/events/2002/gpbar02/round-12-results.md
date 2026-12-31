@@ -2,7 +2,6 @@
 id: zx1086n3
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

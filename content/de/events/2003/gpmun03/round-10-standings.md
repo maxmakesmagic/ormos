@@ -2,7 +2,6 @@
 id: vmcz9a8t
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

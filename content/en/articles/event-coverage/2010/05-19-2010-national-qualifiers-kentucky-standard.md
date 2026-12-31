@@ -2,7 +2,6 @@
 id: sa39fbm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-19-2010-national-qualifiers-kentucky-standard
 title: '2010 National Qualifiers: Kentucky, Standard'
 published: '2010-05-19'
 column_slug: event-coverage

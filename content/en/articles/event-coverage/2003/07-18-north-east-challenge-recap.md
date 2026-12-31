@@ -2,7 +2,6 @@
 id: q073s7v4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-north-east-challenge-recap
 title: North East Challenge Recap
 published: '2003-07-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: krzg4j5r
 kind: event
 lang: de
-path: /de/events/2021/gptor19/round-6-standings
 title: Round 6 Standings
 published: '2019-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4d48c3ja
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-08-developing-event-decks
 title: Developing Event Decks
 published: '2011-08-08'
 column_slug: feature

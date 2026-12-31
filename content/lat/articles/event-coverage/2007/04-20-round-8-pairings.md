@@ -2,7 +2,6 @@
 id: cnjjm8y6
 kind: event
 lang: lat
-path: /lat/articles/event-coverage/2007/04-20-round-8-pairings
 title: Round 8 Pairings
 published: '2007-04-20'
 column_slug: event-coverage

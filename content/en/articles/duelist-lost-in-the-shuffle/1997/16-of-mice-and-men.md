@@ -2,7 +2,6 @@
 id: f8e607bf
 kind: article
 lang: en
-path: /en/articles/duelist-lost-in-the-shuffle/1997/16-of-mice-and-men
 title: Of Mice and Men
 published: '1997'
 column_slug: duelist-lost-in-the-shuffle

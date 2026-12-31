@@ -2,7 +2,6 @@
 id: yqd3astp
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/02-14-magic-online-bug-blog-february-14-2019
 title: Magic Online Bug Blog February 14, 2019
 published: '2019-02-14'
 column_slug: magiconline

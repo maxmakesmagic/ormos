@@ -2,7 +2,6 @@
 id: 8zmxh9k5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-phil-freneau-vs-lucas-hager
 title: 'Quarterfinal Feature Match: Phil Freneau vs. Lucas Hager'
 published: '2000-01-01'
 column_slug: event-coverage

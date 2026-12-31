@@ -2,7 +2,6 @@
 id: cgxwbm3q
 kind: event
 lang: en
-path: /en/events/2021/sealed-iko-block-super-qualifier-2020-04-30/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-04-30'
 column_slug: null

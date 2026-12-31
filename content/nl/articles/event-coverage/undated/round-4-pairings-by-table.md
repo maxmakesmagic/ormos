@@ -2,7 +2,6 @@
 id: m1be3tf1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-4-pairings-by-table
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: event-coverage

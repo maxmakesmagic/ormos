@@ -2,7 +2,6 @@
 id: 38y155c7
 kind: event
 lang: en
-path: /en/events/2007/statesmap07/2007-states-champs
 title: 2007 States/Champs
 published: '2007-03-08'
 column_slug: null

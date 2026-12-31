@@ -2,7 +2,6 @@
 id: m5y14nk4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-day-2-draft-1-scenes
 title: Pro Tour - Washington D.C.Day 2 Draft 1 Scenes
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tej7d27z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/onslaught-limited-review-birds
 title: 'Onslaught Limited Review: Birds'
 published: null
 column_slug: event-coverage

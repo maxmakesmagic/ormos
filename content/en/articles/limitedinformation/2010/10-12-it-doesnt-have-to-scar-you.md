@@ -2,7 +2,6 @@
 id: ke7w3xtj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/10-12-it-doesnt-have-to-scar-you
 title: It Doesn't Have to Scar You
 published: '2010-10-12'
 column_slug: limitedinformation

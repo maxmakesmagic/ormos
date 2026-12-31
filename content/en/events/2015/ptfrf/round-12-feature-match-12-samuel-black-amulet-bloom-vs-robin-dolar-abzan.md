@@ -2,7 +2,6 @@
 id: bdcjpp8v
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-12-feature-match-12-samuel-black-amulet-bloom-vs-robin-dolar-abzan
 title: 'Round 12 Feature Match: (12) Samuel Black (Amulet Bloom) vs. Robin Dolar (Abzan)'
 published: '2015-02-07'
 column_slug: null

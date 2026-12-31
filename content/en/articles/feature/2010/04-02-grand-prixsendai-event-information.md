@@ -2,7 +2,6 @@
 id: a4d71748
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-02-grand-prixsendai-event-information
 title: Grand Prix–Sendai Event Information
 published: '2010-04-02'
 column_slug: feature

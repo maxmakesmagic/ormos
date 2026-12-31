@@ -2,7 +2,6 @@
 id: sbmhy4n9
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-magic-tournament-video-coverage-in-2016
 title: Magic Tournament Video Coverage in 2016
 published: '2015-12-08'
 column_slug: feature

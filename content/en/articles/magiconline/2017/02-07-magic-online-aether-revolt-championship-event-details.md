@@ -2,7 +2,6 @@
 id: segyzfja
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-07-magic-online-aether-revolt-championship-event-details
 title: Magic Online Aether Revolt Championship Event Details
 published: '2017-02-07'
 column_slug: magiconline

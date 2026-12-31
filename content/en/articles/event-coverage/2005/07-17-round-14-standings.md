@@ -2,7 +2,6 @@
 id: fhf8cyqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-14-standings
 title: Round 14 Standings
 published: '2005-07-17'
 column_slug: event-coverage

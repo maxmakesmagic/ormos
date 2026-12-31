@@ -2,7 +2,6 @@
 id: k1rq0tg2
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-11-14'
 column_slug: null

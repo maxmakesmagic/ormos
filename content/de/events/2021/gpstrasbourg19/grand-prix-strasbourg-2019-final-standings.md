@@ -2,7 +2,6 @@
 id: qm1afq0j
 kind: event
 lang: de
-path: /de/events/2021/gpstrasbourg19/grand-prix-strasbourg-2019-final-standings
 title: Grand Prix Strasbourg 2019 Final Standings
 published: '2019-02-18'
 column_slug: null

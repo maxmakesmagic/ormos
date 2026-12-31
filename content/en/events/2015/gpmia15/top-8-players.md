@@ -2,7 +2,6 @@
 id: 2ba66tct
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/top-8-players
 title: Top 8 Players
 published: '2015-03-08'
 column_slug: null

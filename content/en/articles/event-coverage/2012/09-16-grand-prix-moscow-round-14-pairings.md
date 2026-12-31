@@ -2,7 +2,6 @@
 id: g13b5sts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-moscow-round-14-pairings
 title: Grand Prix Moscow Round 14 Pairings
 published: '2012-09-16'
 column_slug: event-coverage

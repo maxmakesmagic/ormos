@@ -2,7 +2,6 @@
 id: wzcbbarn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-draft-1-kai-budde-and-peter-szigeti
 title: 'Draft 1: Kai Budde and Peter Szigeti'
 published: '2002-11-08'
 column_slug: event-coverage

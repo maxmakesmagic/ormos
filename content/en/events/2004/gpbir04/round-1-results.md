@@ -2,7 +2,6 @@
 id: g3x1w0yv
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

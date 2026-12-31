@@ -2,7 +2,6 @@
 id: 410460p3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/11-15-grave-consequences
 title: Grave Consequences
 published: '2011-11-15'
 column_slug: seriousfun

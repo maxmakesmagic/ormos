@@ -2,7 +2,6 @@
 id: knyda4hc
 kind: event
 lang: de
-path: /de/events/2002/gpant02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

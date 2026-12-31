@@ -2,7 +2,6 @@
 id: we4kyegc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-round-12-pairings
 title: Round 12 Pairings
 published: '2007-09-09'
 column_slug: event-coverage

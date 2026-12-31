@@ -2,7 +2,6 @@
 id: btywghvt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/06-15-board-of-education-khans-of-tarkir
 title: 'Board of Education: Khans of Tarkir'
 published: '2015-06-15'
 column_slug: makingmagic

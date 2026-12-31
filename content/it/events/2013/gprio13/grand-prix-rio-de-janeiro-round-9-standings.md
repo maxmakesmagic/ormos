@@ -2,7 +2,6 @@
 id: 5vrn5v0z
 kind: event
 lang: it
-path: /it/events/2013/gprio13/grand-prix-rio-de-janeiro-round-9-standings
 title: Grand Prix Rio De Janeiro Round 9 Standings
 published: '2013-03-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m41kfcgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-chi-fai-teddy-ng-vs-hiroto-watanabe
 title: 'Quarterfinals: Chi Fai Teddy Ng vs. Hiroto Watanabe'
 published: '2000-01-01'
 column_slug: event-coverage

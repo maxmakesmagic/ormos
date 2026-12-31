@@ -2,7 +2,6 @@
 id: egmsehzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-21-fun-stuff-to-do-in-nagoya
 title: Fun Stuff To Do In Nagoya
 published: '2005-01-21'
 column_slug: event-coverage

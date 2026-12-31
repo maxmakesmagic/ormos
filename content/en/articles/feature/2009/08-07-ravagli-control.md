@@ -2,7 +2,6 @@
 id: k8drt776
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-07-ravagli-control
 title: Ravagli Control
 published: '2009-08-07'
 column_slug: feature

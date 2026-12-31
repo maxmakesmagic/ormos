@@ -2,7 +2,6 @@
 id: r70p9re8
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/01-05-the-panacea-pachyderm
 title: The Panacea Pachyderm
 published: '2006-01-05'
 column_slug: swimmingwithsharks

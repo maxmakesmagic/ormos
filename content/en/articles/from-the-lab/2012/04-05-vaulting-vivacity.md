@@ -2,7 +2,6 @@
 id: 12teeqy7
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/04-05-vaulting-vivacity
 title: '''Vaulting Vivacity'
 published: '2012-04-05'
 column_slug: from-the-lab

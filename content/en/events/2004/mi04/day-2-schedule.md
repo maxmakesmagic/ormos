@@ -2,7 +2,6 @@
 id: 93wazckf
 kind: event
 lang: en
-path: /en/events/2004/mi04/day-2-schedule
 title: Day 2 Schedule
 published: null
 column_slug: null

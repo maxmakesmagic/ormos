@@ -2,7 +2,6 @@
 id: hp6b8xw7
 kind: event
 lang: en
-path: /en/events/2002/gputs02/draft-1-jin-okamoto
 title: 'Draft 1: Jin Okamoto'
 published: null
 column_slug: null

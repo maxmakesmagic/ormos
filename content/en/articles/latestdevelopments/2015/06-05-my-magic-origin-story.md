@@ -2,7 +2,6 @@
 id: w2wmzqwv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/06-05-my-magic-origin-story
 title: My Magic Origin Story
 published: '2015-06-05'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 0jjvh164
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/world-champion-leads-the-way
 title: World Champion Leads the Way!
 published: null
 column_slug: null

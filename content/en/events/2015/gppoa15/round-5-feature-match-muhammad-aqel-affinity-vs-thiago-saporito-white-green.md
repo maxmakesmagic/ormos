@@ -2,7 +2,6 @@
 id: 0bmqwafs
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/round-5-feature-match-muhammad-aqel-affinity-vs-thiago-saporito-white-green
 title: 'Round 5 Feature Match: Muhammad Aqel (Affinity) VS Thiago Saporito (White-Green
   Auras)'
 published: '2015-10-31'

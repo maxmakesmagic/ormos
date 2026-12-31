@@ -2,7 +2,6 @@
 id: prcdv48c
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/09-26-contract-from-above
 title: Contract From Above
 published: '2013-09-26'
 column_slug: command-tower

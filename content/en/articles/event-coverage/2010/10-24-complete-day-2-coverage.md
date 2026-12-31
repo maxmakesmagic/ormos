@@ -2,7 +2,6 @@
 id: bygxfvq0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-complete-day-2-coverage
 title: Complete Day 2 Coverage
 published: '2010-10-24'
 column_slug: event-coverage

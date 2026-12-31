@@ -2,7 +2,6 @@
 id: 0c155x6k
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-3-standings
 title: Round 3 Standings
 published: '2015-10-31'
 column_slug: null

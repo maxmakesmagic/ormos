@@ -2,7 +2,6 @@
 id: c799anth
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/12-23-crossing-the-streams
 title: Crossing the Streams
 published: '2005-12-23'
 column_slug: latestdevelopments

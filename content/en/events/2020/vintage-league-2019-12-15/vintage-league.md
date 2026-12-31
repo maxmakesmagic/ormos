@@ -2,7 +2,6 @@
 id: bpxs3h52
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2019-12-15/vintage-league
 title: Vintage League
 published: '2019-12-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2mw0hq69
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-19-revisiting-standard-rotation
 title: Revisiting Standard Rotation
 published: '2016-10-19'
 column_slug: feature

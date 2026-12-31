@@ -2,7 +2,6 @@
 id: wwh1dr6z
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-20-aether-revolt-update-bulletinoracle-changes
 title: Aether Revolt Update Bulletin—Oracle Changes
 published: '2017-01-20'
 column_slug: feature

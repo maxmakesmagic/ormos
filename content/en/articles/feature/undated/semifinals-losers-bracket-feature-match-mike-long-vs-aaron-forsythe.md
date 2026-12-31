@@ -2,7 +2,6 @@
 id: 2cjz0xwc
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinals-losers-bracket-feature-match-mike-long-vs-aaron-forsythe
 title: Semifinals (Loser's Bracket) Feature Match - Mike Long vs. Aaron Forsythe
 published: null
 column_slug: feature

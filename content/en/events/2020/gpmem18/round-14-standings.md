@@ -2,7 +2,6 @@
 id: aw5kg807
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-14-standings
 title: Round 14 Standings
 published: '2018-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4gwhqqyh
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-10-rosheen-rosheen
 title: 'Round 10: Rosheen, Rosheen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 18kfcy4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-3-jeff-fung-vs-jeff-cunningham
 title: 'Round 3: Jeff Fung vs. Jeff Cunningham'
 published: '2002-06-14'
 column_slug: event-coverage

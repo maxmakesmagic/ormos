@@ -2,7 +2,6 @@
 id: x3jhakcb
 kind: article
 lang: ja
-path: /ja/articles/feature/2005/09-05-x3jhakcb
 title: 大都市での生活
 published: '2005-09-05'
 column_slug: feature

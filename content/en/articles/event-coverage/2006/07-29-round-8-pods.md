@@ -2,7 +2,6 @@
 id: y2j4sq1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-8-pods
 title: Round 8 Pods
 published: '2006-07-29'
 column_slug: event-coverage

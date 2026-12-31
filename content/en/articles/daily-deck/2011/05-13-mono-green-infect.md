@@ -2,7 +2,6 @@
 id: j828fpzy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-13-mono-green-infect
 title: Mono-Green Infect
 published: '2011-05-13'
 column_slug: daily-deck

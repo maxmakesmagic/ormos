@@ -2,7 +2,6 @@
 id: 9sjsnwzh
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-8-top-table-run-down
 title: ROUND 8 TOP-TABLE RUN-DOWN
 published: '2014-03-16'
 column_slug: feature

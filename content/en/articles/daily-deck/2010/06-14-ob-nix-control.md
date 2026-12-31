@@ -2,7 +2,6 @@
 id: c7zrzjj8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-14-ob-nix-control
 title: Ob Nix Control
 published: '2010-06-14'
 column_slug: daily-deck

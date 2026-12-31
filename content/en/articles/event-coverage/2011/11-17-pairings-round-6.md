@@ -2,7 +2,6 @@
 id: hnm7xdn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-pairings-round-6
 title: Pairings Round 6
 published: '2011-11-17'
 column_slug: event-coverage

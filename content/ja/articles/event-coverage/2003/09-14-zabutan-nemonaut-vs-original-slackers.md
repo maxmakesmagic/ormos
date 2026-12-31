@@ -2,7 +2,6 @@
 id: f7082xgr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-zabutan-nemonaut-vs-original-slackers
 title: '準決勝: Zabutan Nemonaut. vs Original Slackers.'
 published: '2003-09-14'
 column_slug: event-coverage

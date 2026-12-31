@@ -2,7 +2,6 @@
 id: dgwc999d
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-01'
 column_slug: null

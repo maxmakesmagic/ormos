@@ -2,7 +2,6 @@
 id: b9wecqts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-day-1-blog
 title: Grand Prix Costa Rica Day 1 Blog
 published: '2012-09-16'
 column_slug: event-coverage

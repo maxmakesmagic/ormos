@@ -2,7 +2,6 @@
 id: hjcjskx3
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-11-04'
 column_slug: null

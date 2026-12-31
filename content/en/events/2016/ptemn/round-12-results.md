@@ -2,7 +2,6 @@
 id: 3zh45pkr
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hf8rbx8r
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-4-pairings
 title: Japan National Championship Round 4 Pairings
 published: '2011-07-16'
 column_slug: null

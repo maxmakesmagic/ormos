@@ -2,7 +2,6 @@
 id: yyzb754z
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly
 title: Estratti Starts Modern Revolution in Philly
 published: '2011-09-04'
 column_slug: null

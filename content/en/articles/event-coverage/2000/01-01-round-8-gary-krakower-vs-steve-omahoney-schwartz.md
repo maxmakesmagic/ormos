@@ -2,7 +2,6 @@
 id: mchh7m0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-gary-krakower-vs-steve-omahoney-schwartz
 title: 'Round 8: Gary Krakower vs. Steve O''Mahoney Schwartz'
 published: '2000-01-01'
 column_slug: event-coverage

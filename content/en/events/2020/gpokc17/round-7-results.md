@@ -2,7 +2,6 @@
 id: 7p8tennf
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: enmky0ex
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-12-goblins
 title: Goblins
 published: '2010-02-12'
 column_slug: daily-deck

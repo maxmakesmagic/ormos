@@ -2,7 +2,6 @@
 id: rdfq5qqg
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-pairings-round-4
 title: Pairings Round 4
 published: '2013-11-03'
 column_slug: feature

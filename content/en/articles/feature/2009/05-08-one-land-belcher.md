@@ -2,7 +2,6 @@
 id: jwdt57zk
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-08-one-land-belcher
 title: One-Land Belcher
 published: '2009-05-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 760dzw8x
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-07-developing-a-battle-plan
 title: Developing a Battle Plan
 published: '2011-02-07'
 column_slug: feature

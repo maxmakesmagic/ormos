@@ -2,7 +2,6 @@
 id: y3jczq1w
 kind: event
 lang: en
-path: /en/events/2011/gpbri11/grand-prix-brisbane-2011-round-13-results
 title: Grand Prix Brisbane 2011 Round 13 Results
 published: '2011-10-16'
 column_slug: null

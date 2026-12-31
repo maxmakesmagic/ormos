@@ -2,7 +2,6 @@
 id: sm26fwe4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-5-standings-by-score
 title: Round 5 Standings (by Score)
 published: '2015-12-30'
 column_slug: feature

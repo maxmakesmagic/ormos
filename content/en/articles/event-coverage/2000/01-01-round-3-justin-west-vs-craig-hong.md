@@ -2,7 +2,6 @@
 id: pxqw05fq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-justin-west-vs-craig-hong
 title: 'Round 3: Justin West vs. Craig Hong'
 published: '2000-01-01'
 column_slug: event-coverage

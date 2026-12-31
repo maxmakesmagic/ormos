@@ -2,7 +2,6 @@
 id: 7c0460w5
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-championships-round-1-players-by-country
 title: '2008 WORLD CHAMPIONSHIPS: ROUND 1 PLAYERS BY COUNTRY'
 published: '2014-12-13'
 column_slug: null

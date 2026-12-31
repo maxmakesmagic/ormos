@@ -2,7 +2,6 @@
 id: 46qcwm86
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 520tngad
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-8-gary-wise-vs-david-humpherys
 title: 'Round 8: Gary Wise vs. David Humpherys'
 published: null
 column_slug: null

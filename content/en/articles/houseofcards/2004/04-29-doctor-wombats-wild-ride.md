@@ -2,7 +2,6 @@
 id: 347s7xz3
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/04-29-doctor-wombats-wild-ride
 title: Doctor Wombat's Wild Ride
 published: '2004-04-29'
 column_slug: houseofcards

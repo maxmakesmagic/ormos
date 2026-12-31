@@ -2,7 +2,6 @@
 id: wqb50nme
 kind: event
 lang: nob
-path: /nob/events/2015/standard-daily-2015-10-25/standard-daily
 title: Standard Daily
 published: '2015-10-25'
 column_slug: null

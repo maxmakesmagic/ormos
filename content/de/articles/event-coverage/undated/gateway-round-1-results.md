@@ -2,7 +2,6 @@
 id: jcp1nj04
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/gateway-round-1-results
 title: Gateway Round 1 Results
 published: null
 column_slug: event-coverage

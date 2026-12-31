@@ -2,7 +2,6 @@
 id: hyqd9gt5
 kind: event
 lang: nob
-path: /nob/events/2008/gpvie08/round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: null
 column_slug: null

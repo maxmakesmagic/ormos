@@ -2,7 +2,6 @@
 id: z7s7kekb
 kind: event
 lang: en
-path: /en/events/2016/ptkld/semifinals-ben-hull-red-white-vehicles-vs-7-shota-yasooka-grixis-control
 title: 'Semifinals: Ben Hull (Red-White Vehicles) vs. [7] Shota Yasooka (Grixis Control)'
 published: '2016-10-16'
 column_slug: null

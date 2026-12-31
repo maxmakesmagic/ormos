@@ -2,7 +2,6 @@
 id: fv65rzam
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-13-pairings
 title: Grand Prix Toronto Round 13 Pairings
 published: '2012-12-08'
 column_slug: null

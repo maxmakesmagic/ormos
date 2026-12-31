@@ -2,7 +2,6 @@
 id: qyj15d6j
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-21-path-of-vengeance-3
 title: 'Path of Vengeance #3'
 published: '2013-02-21'
 column_slug: arcana

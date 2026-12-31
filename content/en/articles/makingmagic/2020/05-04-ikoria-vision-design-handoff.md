@@ -2,7 +2,6 @@
 id: eppys230
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/05-04-ikoria-vision-design-handoff
 title: Ikoria Vision Design Handoff
 published: '2020-05-04'
 column_slug: makingmagic

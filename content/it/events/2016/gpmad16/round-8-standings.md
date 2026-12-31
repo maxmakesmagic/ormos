@@ -2,7 +2,6 @@
 id: rrrcgb69
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-12-03'
 column_slug: null

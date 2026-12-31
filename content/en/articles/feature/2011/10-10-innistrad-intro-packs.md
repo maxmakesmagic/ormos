@@ -2,7 +2,6 @@
 id: 866kjrcv
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-10-innistrad-intro-packs
 title: Innistrad Intro Packs
 published: '2011-10-10'
 column_slug: feature

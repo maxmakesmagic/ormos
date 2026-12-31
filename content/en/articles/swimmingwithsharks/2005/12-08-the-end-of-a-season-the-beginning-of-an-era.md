@@ -2,7 +2,6 @@
 id: fryf1115
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/12-08-the-end-of-a-season-the-beginning-of-an-era
 title: The End of a Season, the Beginning of an Era
 published: '2005-12-08'
 column_slug: swimmingwithsharks

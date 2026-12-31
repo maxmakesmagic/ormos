@@ -2,7 +2,6 @@
 id: y93nxj0c
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-and-carnage-shall-follow
 title: And Carnage Shall Follow
 published: '2010-03-01'
 column_slug: feature

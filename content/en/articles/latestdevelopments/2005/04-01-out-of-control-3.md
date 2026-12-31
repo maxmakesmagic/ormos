@@ -2,7 +2,6 @@
 id: mq75b6ea
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/04-01-out-of-control-3
 title: Out of Control
 published: '2005-04-01'
 column_slug: latestdevelopments

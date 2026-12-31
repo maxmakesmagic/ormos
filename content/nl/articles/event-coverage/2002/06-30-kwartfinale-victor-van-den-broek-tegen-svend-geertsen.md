@@ -2,7 +2,6 @@
 id: e7wvajz5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/06-30-kwartfinale-victor-van-den-broek-tegen-svend-geertsen
 title: 'Kwartfinale: Victor van den Broek tegen Svend Geertsen'
 published: '2002-06-30'
 column_slug: event-coverage

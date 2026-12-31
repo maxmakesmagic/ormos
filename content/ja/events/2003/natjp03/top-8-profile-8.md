@@ -2,7 +2,6 @@
 id: 7q3n7ted
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-8
 title: Top 8 Profile：三原槙仁
 published: null
 column_slug: null

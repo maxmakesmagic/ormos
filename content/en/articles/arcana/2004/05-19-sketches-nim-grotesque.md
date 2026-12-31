@@ -2,7 +2,6 @@
 id: bvnckzr3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-19-sketches-nim-grotesque
 title: 'Sketches: Nim Grotesque'
 published: '2004-05-19'
 column_slug: arcana

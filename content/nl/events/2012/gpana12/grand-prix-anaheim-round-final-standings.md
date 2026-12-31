@@ -2,7 +2,6 @@
 id: j70wz87t
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-final-standings
 title: Grand Prix Anaheim Round Final Standings
 published: '2012-05-27'
 column_slug: null

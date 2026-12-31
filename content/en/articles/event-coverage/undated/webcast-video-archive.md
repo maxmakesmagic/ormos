@@ -2,7 +2,6 @@
 id: sg7yj33b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/webcast-video-archive
 title: Webcast Video Archive
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7tds9yad
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/02-01-intotheaether-seriousfun-teamup
 title: IntoTheAether+SeriousFun TeamUp
 published: '2005-02-01'
 column_slug: intotheaether

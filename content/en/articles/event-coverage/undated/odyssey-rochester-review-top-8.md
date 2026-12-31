@@ -2,7 +2,6 @@
 id: 693ngxfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/odyssey-rochester-review-top-8
 title: 'Odyssey Rochester Review: Top 8'
 published: null
 column_slug: event-coverage

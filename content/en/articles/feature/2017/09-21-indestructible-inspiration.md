@@ -2,7 +2,6 @@
 id: wqmgyq12
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-21-indestructible-inspiration
 title: Indestructible Inspiration
 published: '2017-09-21'
 column_slug: feature

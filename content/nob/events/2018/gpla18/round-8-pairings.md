@@ -2,7 +2,6 @@
 id: fyfd6ef6
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-08-17'
 column_slug: null

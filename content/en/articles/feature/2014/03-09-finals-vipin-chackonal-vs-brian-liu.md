@@ -2,7 +2,6 @@
 id: 2g305kdt
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-finals-vipin-chackonal-vs-brian-liu
 title: FINALS - VIPIN CHACKONAL VS. BRIAN LIU
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wx7n66v7
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/final-standings
 title: Final Standings
 published: '2016-02-01'
 column_slug: null

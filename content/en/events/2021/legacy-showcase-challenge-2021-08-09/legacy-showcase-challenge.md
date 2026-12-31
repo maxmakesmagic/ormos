@@ -2,7 +2,6 @@
 id: 7q0ddrnt
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2021-08-09/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2021-08-09'
 column_slug: null

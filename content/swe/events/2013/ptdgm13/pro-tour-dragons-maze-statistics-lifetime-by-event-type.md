@@ -2,7 +2,6 @@
 id: kse6pm85
 kind: event
 lang: swe
-path: /swe/events/2013/ptdgm13/pro-tour-dragons-maze-statistics-lifetime-by-event-type
 title: 'Pro Tour Dragon''s Maze Statistics: Lifetime by Event Type'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rpk5zwjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

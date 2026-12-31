@@ -2,7 +2,6 @@
 id: hdmt0he0
 kind: event
 lang: nob
-path: /nob/events/2002/mastersnice02/pro-tour-nice-masters-gateway-round-1-pairings
 title: Pro Tour Nice Masters Gateway Round 1 Pairings
 published: null
 column_slug: null

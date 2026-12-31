@@ -2,7 +2,6 @@
 id: 2rme6fy5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/10-28-grand-prixkansas-city
 title: Grand Prix–Kansas City
 published: '2008-10-28'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 35txy27w
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-04-ultimate-masters-art-descriptions
 title: Ultimate Masters Art Descriptions
 published: '2018-12-04'
 column_slug: feature

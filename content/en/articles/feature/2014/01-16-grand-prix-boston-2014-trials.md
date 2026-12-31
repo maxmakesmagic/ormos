@@ -2,7 +2,6 @@
 id: z7harxc0
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-boston-2014-trials
 title: Grand Prix Boston 2014 Trials
 published: '2014-01-16'
 column_slug: feature

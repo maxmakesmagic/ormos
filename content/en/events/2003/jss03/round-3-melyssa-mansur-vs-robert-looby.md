@@ -2,7 +2,6 @@
 id: c53s6nf7
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-3-melyssa-mansur-vs-robert-looby
 title: 'Round 3: Melyssa Mansur vs. Robert Looby'
 published: null
 column_slug: null

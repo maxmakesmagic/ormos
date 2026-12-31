@@ -2,7 +2,6 @@
 id: rp2tktyp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-23-standard-daily-63653509
 title: 'Standard Daily #63653509'
 published: '2009-10-23'
 column_slug: magic-online-results

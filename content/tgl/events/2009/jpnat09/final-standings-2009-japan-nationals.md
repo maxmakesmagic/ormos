@@ -2,7 +2,6 @@
 id: s8vkqw3v
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/final-standings-2009-japan-nationals
 title: 'Final Standings: 2009 Japan Nationals'
 published: '2009-07-18'
 column_slug: null

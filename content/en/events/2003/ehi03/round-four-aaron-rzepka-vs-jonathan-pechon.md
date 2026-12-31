@@ -2,7 +2,6 @@
 id: z598r98z
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-four-aaron-rzepka-vs-jonathan-pechon
 title: 'Round four: Aaron Rzepka vs. Jonathan Pechon'
 published: null
 column_slug: null

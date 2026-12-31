@@ -2,7 +2,6 @@
 id: b51vdzk9
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-player-profiles-part-1
 title: PLAYER PROFILES, PART 1
 published: '2014-03-10'
 column_slug: feature

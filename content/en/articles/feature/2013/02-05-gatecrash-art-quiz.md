@@ -2,7 +2,6 @@
 id: xj9vhy77
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-05-gatecrash-art-quiz
 title: Gatecrash Art Quiz
 published: '2013-02-05'
 column_slug: feature

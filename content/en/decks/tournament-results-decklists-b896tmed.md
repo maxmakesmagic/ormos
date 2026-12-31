@@ -2,7 +2,6 @@
 id: b896tmed
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-b896tmed
 title: Tournament Results & Decklists
 published: null
 event_code: null

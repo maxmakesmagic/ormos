@@ -2,7 +2,6 @@
 id: et7zg4rb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-5-results
 title: Round 5 Results
 published: '2005-06-11'
 column_slug: event-coverage

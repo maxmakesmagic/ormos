@@ -2,7 +2,6 @@
 id: hatt9355
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-27-jeskai-tempo-at-grand-prix-seville
 title: Jeskai Tempo at Grand Prix Seville
 published: '2015-02-27'
 column_slug: daily-deck

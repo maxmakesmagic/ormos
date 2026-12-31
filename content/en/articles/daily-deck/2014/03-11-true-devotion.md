@@ -2,7 +2,6 @@
 id: yczsdyvw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-11-true-devotion
 title: True Devotion
 published: '2014-03-11'
 column_slug: daily-deck

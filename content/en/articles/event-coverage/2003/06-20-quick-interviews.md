@@ -2,7 +2,6 @@
 id: 6ta7n5rq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-quick-interviews
 title: Quick Interviews
 published: '2003-06-20'
 column_slug: event-coverage

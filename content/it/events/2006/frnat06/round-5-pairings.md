@@ -2,7 +2,6 @@
 id: aswfk1wy
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

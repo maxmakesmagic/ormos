@@ -2,7 +2,6 @@
 id: j7e6t277
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/08-05-core-split-pearl-division-decklists
 title: Core Split Pearl Division Decklists
 published: '2019-08-05'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: x1mwy5ds
 kind: event
 lang: it
-path: /it/events/2014/gppar14/grand-prix-paris-coverage-round-12-standings
 title: Grand Prix Paris Coverage Round 12 Standings
 published: '2014-02-16'
 column_slug: null

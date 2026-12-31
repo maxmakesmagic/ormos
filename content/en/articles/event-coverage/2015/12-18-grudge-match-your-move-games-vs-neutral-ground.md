@@ -2,7 +2,6 @@
 id: w8w046d5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-grudge-match-your-move-games-vs-neutral-ground
 title: 'Grudge Match: Your Move Games vs. Neutral Ground'
 published: '2015-12-18'
 column_slug: event-coverage

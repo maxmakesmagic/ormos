@@ -2,7 +2,6 @@
 id: d999q97y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-2010-magic-the-gathering-world-championships-round-12-pairings
 title: '2010 Magic: The Gathering World Championships Round 12 Pairings'
 published: '2010-12-10'
 column_slug: event-coverage

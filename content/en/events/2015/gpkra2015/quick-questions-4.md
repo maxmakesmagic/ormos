@@ -2,7 +2,6 @@
 id: r7zhxpjn
 kind: event
 lang: en
-path: /en/events/2015/gpkra2015/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2015-04-19'
 column_slug: null

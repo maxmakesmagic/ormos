@@ -2,7 +2,6 @@
 id: x9zmqz61
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-10-09'
 column_slug: null

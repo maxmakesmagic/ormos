@@ -2,7 +2,6 @@
 id: p8repwew
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-finals-joel-lim-reel-fish-vs-aj-grasso-rug-delver
 title: Finals - Joel Lim (Reel Fish) vs. AJ Grasso (RUG Delver)
 published: '2013-11-03'
 column_slug: feature

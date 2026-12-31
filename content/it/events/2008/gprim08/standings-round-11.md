@@ -2,7 +2,6 @@
 id: nf05xp6a
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-11
 title: Standings Round 11
 published: '2008-09-13'
 column_slug: null

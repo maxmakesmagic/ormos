@@ -2,7 +2,6 @@
 id: xrbe3yfb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-feature-draft-skills-or-opens
 title: 'Feature: Draft Skills or Opens?'
 published: '2007-06-30'
 column_slug: event-coverage

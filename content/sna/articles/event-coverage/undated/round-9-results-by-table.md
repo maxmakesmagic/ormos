@@ -2,7 +2,6 @@
 id: 6940yavs
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-9-results-by-table
 title: Round 9 Results (by Table)
 published: null
 column_slug: event-coverage

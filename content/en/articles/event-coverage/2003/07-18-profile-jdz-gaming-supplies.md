@@ -2,7 +2,6 @@
 id: z94bvypz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-profile-jdz-gaming-supplies
 title: 'Profile: JD’z Gaming Supplies'
 published: '2003-07-18'
 column_slug: event-coverage

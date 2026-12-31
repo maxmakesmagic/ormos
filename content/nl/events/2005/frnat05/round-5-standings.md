@@ -2,7 +2,6 @@
 id: pp2f9eth
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

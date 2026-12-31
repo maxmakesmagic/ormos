@@ -2,7 +2,6 @@
 id: fk63g39j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nakamura-freezes-all-opposition
 title: Nakamura Freezes All Opposition
 published: null
 column_slug: event-coverage

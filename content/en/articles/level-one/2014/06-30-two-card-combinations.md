@@ -2,7 +2,6 @@
 id: f4j80qer
 kind: article
 lang: en
-path: /en/articles/level-one/2014/06-30-two-card-combinations
 title: Two-Card Combinations
 published: '2014-06-30'
 column_slug: level-one

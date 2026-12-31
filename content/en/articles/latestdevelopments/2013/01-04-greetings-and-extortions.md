@@ -2,7 +2,6 @@
 id: jnd3agky
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/01-04-greetings-and-extortions
 title: Greetings and Extortions!
 published: '2013-01-04'
 column_slug: latestdevelopments

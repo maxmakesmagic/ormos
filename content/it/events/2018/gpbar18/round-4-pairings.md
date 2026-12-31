@@ -2,7 +2,6 @@
 id: m173h8rb
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-06-29'
 column_slug: null

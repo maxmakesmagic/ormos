@@ -2,7 +2,6 @@
 id: r6bfk7v4
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

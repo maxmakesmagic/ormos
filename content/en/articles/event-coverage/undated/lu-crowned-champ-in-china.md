@@ -2,7 +2,6 @@
 id: h30v06jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lu-crowned-champ-in-china
 title: Lu Crowned Champ in China!
 published: null
 column_slug: event-coverage

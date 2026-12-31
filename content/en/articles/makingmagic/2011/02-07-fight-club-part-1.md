@@ -2,7 +2,6 @@
 id: wr581ap7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/02-07-fight-club-part-1
 title: Fight Club, Part 1
 published: '2011-02-07'
 column_slug: makingmagic

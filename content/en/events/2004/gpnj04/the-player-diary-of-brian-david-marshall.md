@@ -2,7 +2,6 @@
 id: 4m6xk0x0
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/the-player-diary-of-brian-david-marshall
 title: The Player Diary of Brian David-Marshall
 published: null
 column_slug: null

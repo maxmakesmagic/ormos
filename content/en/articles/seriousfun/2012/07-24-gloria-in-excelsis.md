@@ -2,7 +2,6 @@
 id: 4s9rnavy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/07-24-gloria-in-excelsis
 title: Gloria in Excelsis
 published: '2012-07-24'
 column_slug: seriousfun

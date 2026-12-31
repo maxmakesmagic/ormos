@@ -2,7 +2,6 @@
 id: wqh8dhzd
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-18-building-the-great-henge
 title: Building the Great Henge
 published: '2019-09-18'
 column_slug: card-preview

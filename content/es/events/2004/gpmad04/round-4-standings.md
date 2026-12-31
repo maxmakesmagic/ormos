@@ -2,7 +2,6 @@
 id: kwx3bhxn
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

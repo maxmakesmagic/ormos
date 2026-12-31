@@ -2,7 +2,6 @@
 id: ea2rycjz
 kind: event
 lang: en
-path: /en/events/2014/ptktk/finals-ari-lax-vs-shaun-mclaren
 title: 'FINALS: ARI LAX VS SHAUN MCLAREN'
 published: '2014-10-12'
 column_slug: null

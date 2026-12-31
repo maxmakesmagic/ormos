@@ -2,7 +2,6 @@
 id: 9xthetjw
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-15-core-set-2019-release-date-changed
 title: Core Set 2019 Release Date Changed
 published: '2018-01-15'
 column_slug: feature

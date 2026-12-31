@@ -2,7 +2,6 @@
 id: ttgwm0tg
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-24-demystifying-presence
 title: Demystifying Presence
 published: '2007-10-24'
 column_slug: feature

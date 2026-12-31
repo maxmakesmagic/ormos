@@ -2,7 +2,6 @@
 id: fchsdqmg
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/09-12-your-destiny-has-been-chosen
 title: Your Destiny Has Been Chosen
 published: '2013-09-12'
 column_slug: command-tower

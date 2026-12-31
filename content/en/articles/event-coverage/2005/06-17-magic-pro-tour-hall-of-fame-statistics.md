@@ -2,7 +2,6 @@
 id: 24b869xm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-17-magic-pro-tour-hall-of-fame-statistics
 title: Magic Pro Tour Hall of Fame Statistics
 published: '2005-06-17'
 column_slug: event-coverage

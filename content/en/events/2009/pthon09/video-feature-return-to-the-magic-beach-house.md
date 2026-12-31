@@ -2,7 +2,6 @@
 id: rmhyw457
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-feature-return-to-the-magic-beach-house
 title: 'Video Feature: Return to the Magic Beach House'
 published: '2009-06-05'
 column_slug: null

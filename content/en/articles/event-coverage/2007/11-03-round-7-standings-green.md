@@ -2,7 +2,6 @@
 id: 3y3yahwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-7-standings-green
 title: Round 7 Standings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

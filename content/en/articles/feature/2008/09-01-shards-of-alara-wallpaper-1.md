@@ -2,7 +2,6 @@
 id: 5xtv7s7f
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-shards-of-alara-wallpaper-1
 title: Shards of Alara Wallpaper 1
 published: '2008-09-01'
 column_slug: feature

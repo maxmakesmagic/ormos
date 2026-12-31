@@ -2,7 +2,6 @@
 id: 56wknymx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-14-results
 title: Grand Prix London Round 14 Results
 published: '2011-05-01'
 column_slug: event-coverage

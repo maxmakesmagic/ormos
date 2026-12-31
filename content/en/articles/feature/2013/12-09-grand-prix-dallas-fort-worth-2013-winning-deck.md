@@ -2,7 +2,6 @@
 id: 33bqy9nq
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-grand-prix-dallas-fort-worth-2013-winning-deck
 title: Grand Prix Dallas/Fort Worth 2013 Winning Deck
 published: '2013-12-09'
 column_slug: feature

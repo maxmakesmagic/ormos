@@ -2,7 +2,6 @@
 id: e5fawzv5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-round-1-pairings
 title: Round 1 Pairings
 published: '2002-03-02'
 column_slug: event-coverage

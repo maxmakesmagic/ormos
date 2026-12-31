@@ -2,7 +2,6 @@
 id: 5vmvc2j4
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x3n1nhg0
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-06-11'
 column_slug: null

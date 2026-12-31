@@ -2,7 +2,6 @@
 id: vdxybjgy
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/09-25-alternate-fat-pack
 title: Alternate Fat Pack
 published: '2009-09-25'
 column_slug: wallpapers

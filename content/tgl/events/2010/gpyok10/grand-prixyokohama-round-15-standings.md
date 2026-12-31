@@ -2,7 +2,6 @@
 id: vfx0p27z
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-15-standings
 title: 'Grand Prix–Yokohama: Round 15 Standings'
 published: '2010-03-21'
 column_slug: null

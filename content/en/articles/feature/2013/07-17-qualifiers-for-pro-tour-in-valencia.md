@@ -2,7 +2,6 @@
 id: v5my7xqm
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-17-qualifiers-for-pro-tour-in-valencia
 title: Qualifiers for Pro Tour in Valencia
 published: '2013-07-17'
 column_slug: feature

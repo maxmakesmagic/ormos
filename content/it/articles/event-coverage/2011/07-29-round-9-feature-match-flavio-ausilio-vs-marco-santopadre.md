@@ -2,7 +2,6 @@
 id: 0w7skg1g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-29-round-9-feature-match-flavio-ausilio-vs-marco-santopadre
 title: 'Round 9: Feature Match – Flavio Ausilio vs. Marco Santopadre'
 published: '2011-07-29'
 column_slug: event-coverage

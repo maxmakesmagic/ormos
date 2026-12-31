@@ -2,7 +2,6 @@
 id: 70rgatf7
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-14-feature-match
 title: 'Round 14 Feature Match:'
 published: null
 column_slug: null

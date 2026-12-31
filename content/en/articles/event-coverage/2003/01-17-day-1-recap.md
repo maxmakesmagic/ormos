@@ -2,7 +2,6 @@
 id: 3y6yq66x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-day-1-recap
 title: Day 1 Recap
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bvwgz680
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-22-happy-holidays
 title: Happy Holidays!
 published: '2008-12-22'
 column_slug: feature

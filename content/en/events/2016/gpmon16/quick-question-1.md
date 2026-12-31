@@ -2,7 +2,6 @@
 id: x5bsn0gk
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/quick-question-1
 title: Quick Question 1
 published: '2016-07-30'
 column_slug: null

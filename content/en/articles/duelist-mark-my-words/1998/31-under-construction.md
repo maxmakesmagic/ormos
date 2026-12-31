@@ -2,7 +2,6 @@
 id: 256f25b2
 kind: article
 lang: en
-path: /en/articles/duelist-mark-my-words/1998/31-under-construction
 title: Under Construction
 published: '1998'
 column_slug: duelist-mark-my-words

@@ -2,7 +2,6 @@
 id: szazd51e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pairings-round-1
 title: Pairings Round 1
 published: '2012-02-10'
 column_slug: event-coverage

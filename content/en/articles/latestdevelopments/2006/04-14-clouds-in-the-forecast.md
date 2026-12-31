@@ -2,7 +2,6 @@
 id: b9n5102h
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/04-14-clouds-in-the-forecast
 title: Clouds in the Forecast
 published: '2006-04-14'
 column_slug: latestdevelopments

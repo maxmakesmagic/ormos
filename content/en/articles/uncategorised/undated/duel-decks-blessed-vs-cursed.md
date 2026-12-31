@@ -2,7 +2,6 @@
 id: 3xp9kjtb
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/duel-decks-blessed-vs-cursed
 title: 'DUEL DECKS: BLESSED VS. CURSED'
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 535w72b5
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-02-07/standard-challenge
 title: Standard Challenge
 published: '2022-02-07'
 column_slug: null

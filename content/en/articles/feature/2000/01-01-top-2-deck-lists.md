@@ -2,7 +2,6 @@
 id: s1zbca8j
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-top-2-deck-lists
 title: Top 2 Deck Lists
 published: '2000-01-01'
 column_slug: feature

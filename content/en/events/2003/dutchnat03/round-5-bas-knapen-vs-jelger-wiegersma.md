@@ -2,7 +2,6 @@
 id: 5jxycpm2
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-5-bas-knapen-vs-jelger-wiegersma
 title: 'Round 5: Bas Knapen vs Jelger Wiegersma'
 published: null
 column_slug: null

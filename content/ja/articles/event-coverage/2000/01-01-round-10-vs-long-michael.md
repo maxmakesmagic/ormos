@@ -2,7 +2,6 @@
 id: cngd43jc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-vs-long-michael
 title: 'Round 10: 藤田憲一 vs Long, Michael'
 published: '2000-01-01'
 column_slug: event-coverage

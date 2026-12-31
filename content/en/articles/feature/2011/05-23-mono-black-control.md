@@ -2,7 +2,6 @@
 id: 2gxb7vgg
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-23-mono-black-control
 title: Mono-Black Control
 published: '2011-05-23'
 column_slug: feature

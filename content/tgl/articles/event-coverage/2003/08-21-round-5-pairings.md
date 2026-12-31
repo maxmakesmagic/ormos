@@ -2,7 +2,6 @@
 id: 9jtw2fe0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-5-pairings
 title: Round 5 Pairings
 published: '2003-08-21'
 column_slug: event-coverage

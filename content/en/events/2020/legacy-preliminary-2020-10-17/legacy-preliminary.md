@@ -2,7 +2,6 @@
 id: m65xf4nm
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-10-17/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-10-17'
 column_slug: null

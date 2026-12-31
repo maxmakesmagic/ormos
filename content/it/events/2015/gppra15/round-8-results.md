@@ -2,7 +2,6 @@
 id: dafz73dt
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-08-30'
 column_slug: null

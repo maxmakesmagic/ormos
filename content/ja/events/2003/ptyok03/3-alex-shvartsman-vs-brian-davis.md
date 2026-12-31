@@ -2,7 +2,6 @@
 id: mk568ezw
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/3-alex-shvartsman-vs-brian-davis
 title: 'ラウンド 3: Alex Shvartsman vs. Brian Davis'
 published: null
 column_slug: null

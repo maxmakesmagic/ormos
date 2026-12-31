@@ -2,7 +2,6 @@
 id: szayck6k
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2020-07-21/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-07-21'
 column_slug: null

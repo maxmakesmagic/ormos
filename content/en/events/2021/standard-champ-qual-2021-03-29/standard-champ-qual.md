@@ -2,7 +2,6 @@
 id: 0a8aygdv
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2021-03-29/standard-champ-qual
 title: Standard Champ Qual
 published: '2021-03-29'
 column_slug: null

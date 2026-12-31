@@ -2,7 +2,6 @@
 id: gyfp00tc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gyfp00tc
 title: オンスロート･リミテッドレヴュー：鳥
 published: null
 column_slug: event-coverage

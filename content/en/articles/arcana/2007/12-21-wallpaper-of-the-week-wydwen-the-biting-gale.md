@@ -2,7 +2,6 @@
 id: wh0nkz2w
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-21-wallpaper-of-the-week-wydwen-the-biting-gale
 title: 'Wallpaper of the Week: Wydwen, the Biting Gale'
 published: '2007-12-21'
 column_slug: arcana

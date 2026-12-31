@@ -2,7 +2,6 @@
 id: jzaex4qh
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-04-december-4-2023-banned-and-restricted-announcement
 title: December 4, 2023, Banned and Restricted Announcement
 published: '2023-12-04'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: sw6wdac9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/invitational-change
 title: Invitational Change
 published: null
 column_slug: event-coverage

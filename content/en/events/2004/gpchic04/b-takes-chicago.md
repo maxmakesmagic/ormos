@@ -2,7 +2,6 @@
 id: prf5j56j
 kind: event
 lang: en
-path: /en/events/2004/gpchic04/b-takes-chicago
 title: :B Takes Chicago!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1dd45ywm
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-23-future-sight-augur-cycle-2
 title: Future Sight Augur Cycle
 published: '2007-04-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cmk3q0a5
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/03-14-wallpaper-of-the-week-borderland-behemoth
 title: 'Wallpaper of the Week: Borderland Behemoth'
 published: '2008-03-14'
 column_slug: wallpapers

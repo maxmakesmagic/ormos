@@ -2,7 +2,6 @@
 id: p8jvjxrc
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-round-12-pairings
 title: Grand Prix Amsterdam 2011 Round 12 Pairings
 published: '2011-10-22'
 column_slug: null

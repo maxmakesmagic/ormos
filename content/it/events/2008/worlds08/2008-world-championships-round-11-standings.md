@@ -2,7 +2,6 @@
 id: q4svkg90
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-11-standings
 title: '2008 World Championships: Round 11 Standings'
 published: null
 column_slug: null

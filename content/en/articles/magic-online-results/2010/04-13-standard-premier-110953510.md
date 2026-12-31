@@ -2,7 +2,6 @@
 id: syshrs83
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-13-standard-premier-110953510
 title: 'Standard Premier #110953510'
 published: '2010-04-13'
 column_slug: magic-online-results

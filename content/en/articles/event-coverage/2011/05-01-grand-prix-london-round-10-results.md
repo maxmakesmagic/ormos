@@ -2,7 +2,6 @@
 id: 63ntz6m3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-10-results
 title: Grand Prix London Round 10 Results
 published: '2011-05-01'
 column_slug: event-coverage

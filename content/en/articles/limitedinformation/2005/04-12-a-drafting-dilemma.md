@@ -2,7 +2,6 @@
 id: bgj8wfg3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/04-12-a-drafting-dilemma
 title: A Drafting Dilemma
 published: '2005-04-12'
 column_slug: limitedinformation

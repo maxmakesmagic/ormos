@@ -2,7 +2,6 @@
 id: p881f843
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-5-pairings
 title: Grand Prix Vancouver Round 5 Pairings
 published: '2012-06-23'
 column_slug: null

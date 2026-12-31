@@ -2,7 +2,6 @@
 id: n8wvxwtk
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/04-09-stronghold-release-events
 title: Stronghold Release Events
 published: '2009-04-09'
 column_slug: magiconline

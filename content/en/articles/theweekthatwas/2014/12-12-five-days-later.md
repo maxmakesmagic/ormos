@@ -2,7 +2,6 @@
 id: n0pwhqhv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/12-12-five-days-later
 title: Five Days Later
 published: '2014-12-12'
 column_slug: theweekthatwas

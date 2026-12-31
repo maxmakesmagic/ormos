@@ -2,7 +2,6 @@
 id: gc3btpf4
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-06-24'
 column_slug: null

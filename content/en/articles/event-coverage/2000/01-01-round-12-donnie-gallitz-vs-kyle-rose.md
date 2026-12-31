@@ -2,7 +2,6 @@
 id: 7jcx557s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-donnie-gallitz-vs-kyle-rose
 title: 'Round 12: Donnie Gallitz vs. Kyle Rose'
 published: '2000-01-01'
 column_slug: event-coverage

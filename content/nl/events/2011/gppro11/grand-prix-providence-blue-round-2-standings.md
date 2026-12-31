@@ -2,7 +2,6 @@
 id: 5hc3207h
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-blue-round-2-standings
 title: Grand Prix Providence Blue Round 2 Standings
 published: '2011-05-28'
 column_slug: null

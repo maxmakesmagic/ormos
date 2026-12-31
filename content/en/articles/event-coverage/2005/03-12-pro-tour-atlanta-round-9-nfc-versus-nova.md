@@ -2,7 +2,6 @@
 id: n0y4xwsm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-round-9-nfc-versus-nova
 title: 'Pro Tour Atlanta Round 9: NFC versus Nova'
 published: '2005-03-12'
 column_slug: event-coverage

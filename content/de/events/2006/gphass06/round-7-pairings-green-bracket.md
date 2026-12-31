@@ -2,7 +2,6 @@
 id: spa7ckdk
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-7-pairings-green-bracket
 title: 'Round 7: Pairings (Green Bracket)'
 published: null
 column_slug: null

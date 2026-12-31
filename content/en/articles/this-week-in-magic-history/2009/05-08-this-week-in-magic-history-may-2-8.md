@@ -2,7 +2,6 @@
 id: 336atbr9
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/05-08-this-week-in-magic-history-may-2-8
 title: 'This Week in Magic History: May 2-8'
 published: '2009-05-08'
 column_slug: this-week-in-magic-history

@@ -2,7 +2,6 @@
 id: 1y71e3z4
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-26-resurgent-robots
 title: Resurgent Robots
 published: '2009-02-26'
 column_slug: feature

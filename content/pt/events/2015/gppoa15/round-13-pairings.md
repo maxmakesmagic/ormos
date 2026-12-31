@@ -2,7 +2,6 @@
 id: 5rw34xhv
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k7yy4ypm
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/super-sunday-series-championship-2016-event-information
 title: SUPER SUNDAY SERIES CHAMPIONSHIP 2016 EVENT INFORMATION
 published: null
 column_slug: uncategorised

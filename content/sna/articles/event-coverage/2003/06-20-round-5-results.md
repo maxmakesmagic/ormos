@@ -2,7 +2,6 @@
 id: 1qz4sg5h
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-5-results
 title: Round 5 Results
 published: '2003-06-20'
 column_slug: event-coverage

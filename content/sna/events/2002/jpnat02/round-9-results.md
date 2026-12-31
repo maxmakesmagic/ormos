@@ -2,7 +2,6 @@
 id: 4cf97ndg
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-9-results
 title: Round 9 Results
 published: '2002-06-01'
 column_slug: null

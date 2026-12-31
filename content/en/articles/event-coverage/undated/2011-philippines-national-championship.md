@@ -2,7 +2,6 @@
 id: 15kx24rf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-philippines-national-championship
 title: 2011 Philippines National Championship
 published: null
 column_slug: event-coverage

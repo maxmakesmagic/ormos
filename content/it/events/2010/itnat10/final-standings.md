@@ -2,7 +2,6 @@
 id: sh5y05eh
 kind: event
 lang: it
-path: /it/events/2010/itnat10/final-standings
 title: Final Standings
 published: '2010-08-01'
 column_slug: null

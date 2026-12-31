@@ -2,7 +2,6 @@
 id: er540wva
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-25-style-guide-akroma
 title: 'Style Guide: Akroma'
 published: '2003-06-25'
 column_slug: arcana

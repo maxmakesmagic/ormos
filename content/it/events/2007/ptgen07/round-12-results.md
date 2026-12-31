@@ -2,7 +2,6 @@
 id: pa7kx1ng
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

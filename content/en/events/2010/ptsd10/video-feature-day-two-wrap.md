@@ -2,7 +2,6 @@
 id: 6c2xe6rm
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-feature-day-two-wrap
 title: 'Video Feature: Day Two Wrap'
 published: '2010-02-20'
 column_slug: null

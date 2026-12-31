@@ -2,7 +2,6 @@
 id: 5r9h89xr
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-08-09'
 column_slug: null

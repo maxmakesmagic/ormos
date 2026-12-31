@@ -2,7 +2,6 @@
 id: kp478gcy
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-12-standings
 title: Round 12 Standings
 published: '2002-06-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1ae4aj7s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-round-12-pairings
 title: Round 12 Pairings
 published: '2007-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5f2wf48r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-04-round-11-pairings
 title: Round 11 Pairings
 published: '2005-09-04'
 column_slug: event-coverage

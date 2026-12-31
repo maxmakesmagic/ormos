@@ -2,7 +2,6 @@
 id: bhx99knp
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/finals-jeremy-dezani-vs-adam-jansen
 title: 'Finals: Jeremy Dezani vs. Adam Jansen'
 published: '2016-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ecmw306
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-houston-coverage
 title: Grand Prix Houston Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x3ffypeb
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-03-08'
 column_slug: null

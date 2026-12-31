@@ -2,7 +2,6 @@
 id: mc2h9fd3
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-10-19'
 column_slug: null

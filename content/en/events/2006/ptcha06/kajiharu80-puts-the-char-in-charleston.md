@@ -2,7 +2,6 @@
 id: ean6r6v7
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/kajiharu80-puts-the-char-in-charleston
 title: Kajiharu80 puts the Char in Charleston!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b5w76h11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-18-standings
 title: Round 18 Standings
 published: '2005-12-02'
 column_slug: event-coverage

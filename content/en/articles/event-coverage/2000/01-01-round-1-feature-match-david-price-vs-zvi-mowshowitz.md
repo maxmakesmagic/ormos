@@ -2,7 +2,6 @@
 id: nwbxdfgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-david-price-vs-zvi-mowshowitz
 title: 'Round 1 Feature Match: David Price vs. Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

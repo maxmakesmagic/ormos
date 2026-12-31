@@ -2,7 +2,6 @@
 id: 1vgk6r5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-quarterfinal-shuhei-nakamura-vs-tommi-lindgren
 title: Quarterfinal – Shuhei Nakamura vs. Tommi Lindgren
 published: '2010-11-28'
 column_slug: event-coverage

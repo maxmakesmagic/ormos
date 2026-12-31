@@ -2,7 +2,6 @@
 id: q7x8aast
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-semifinals-reid-duke-vs-mark-evaldi
 title: 'SEMIFINALS: REID DUKE VS. MARK EVALDI'
 published: '2014-04-13'
 column_slug: feature

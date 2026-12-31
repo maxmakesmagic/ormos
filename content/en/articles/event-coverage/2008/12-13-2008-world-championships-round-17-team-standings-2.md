@@ -2,7 +2,6 @@
 id: q53mxc5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-world-championships-round-17-team-standings-2
 title: '2008 World Championships: Round 17 Team Standings'
 published: '2008-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ybqm7vxa
 kind: event
 lang: en
-path: /en/events/2017/gpams17/top-stories-of-gp-amsterdam
 title: Top Stories of GP Amsterdam
 published: '2017-06-04'
 column_slug: null

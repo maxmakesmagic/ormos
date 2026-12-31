@@ -2,7 +2,6 @@
 id: s6qvkrks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-13-kai-budde-vs-raphael-levy
 title: 'Feature Match Round 13: Kai Budde vs. Raphael Levy'
 published: '2003-11-23'
 column_slug: event-coverage

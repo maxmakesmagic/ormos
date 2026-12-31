@@ -2,7 +2,6 @@
 id: 2x74r9aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-04-grand-prix-lyon-round-15-pairings
 title: Grand Prix Lyon Round 15 Pairings
 published: '2012-11-04'
 column_slug: event-coverage

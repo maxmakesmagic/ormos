@@ -2,7 +2,6 @@
 id: tq79v0y8
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-07-pro-tour-dragons-maze-2013-invitations
 title: Pro Tour Dragon’s Maze 2013 Invitations
 published: '2013-02-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7fvdp1n7
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/11-20-ultimate-masters
 title: Ultimate Masters
 published: '2018-11-20'
 column_slug: card-image-gallery

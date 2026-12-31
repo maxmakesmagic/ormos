@@ -2,7 +2,6 @@
 id: d91sb7xg
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-12-magic-online-holiday-festival
 title: Magic Online Holiday Festival
 published: '2014-11-12'
 column_slug: magiconline

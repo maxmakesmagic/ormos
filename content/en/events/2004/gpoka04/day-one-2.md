@@ -2,7 +2,6 @@
 id: p60phj9y
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/day-one-2
 title: 'Day One:'
 published: null
 column_slug: null

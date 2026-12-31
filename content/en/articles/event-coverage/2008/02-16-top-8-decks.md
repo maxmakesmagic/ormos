@@ -2,7 +2,6 @@
 id: j51yjmtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-top-8-decks
 title: Top 8 Decks
 published: '2008-02-16'
 column_slug: event-coverage

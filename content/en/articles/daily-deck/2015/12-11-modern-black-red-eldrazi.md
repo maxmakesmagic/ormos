@@ -2,7 +2,6 @@
 id: 8grfsdkd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-11-modern-black-red-eldrazi
 title: Modern Black-Red Eldrazi
 published: '2015-12-11'
 column_slug: daily-deck

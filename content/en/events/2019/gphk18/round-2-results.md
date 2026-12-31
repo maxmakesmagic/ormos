@@ -2,7 +2,6 @@
 id: 39xgsw26
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-2-results
 title: Round 2 Results
 published: '2018-09-11'
 column_slug: null

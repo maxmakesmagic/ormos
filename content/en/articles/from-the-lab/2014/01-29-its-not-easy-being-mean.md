@@ -2,7 +2,6 @@
 id: 6dvptzwe
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/01-29-its-not-easy-being-mean
 title: It's Not Easy Being Mean
 published: '2014-01-29'
 column_slug: from-the-lab

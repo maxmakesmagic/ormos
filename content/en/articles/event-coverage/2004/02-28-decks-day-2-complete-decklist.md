@@ -2,7 +2,6 @@
 id: 38tqfzyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-decks-day-2-complete-decklist
 title: 'Decks: Day 2 Complete Decklist'
 published: '2004-02-28'
 column_slug: event-coverage

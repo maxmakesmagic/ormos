@@ -2,7 +2,6 @@
 id: x9by0w35
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/10-23-wallpaper-of-the-week-gift-of-immortality
 title: 'Wallpaper of the Week: Gift of Immortality'
 published: '2013-10-23'
 column_slug: wallpapers

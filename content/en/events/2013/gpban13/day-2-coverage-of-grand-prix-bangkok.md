@@ -2,7 +2,6 @@
 id: 4h6qecyk
 kind: event
 lang: en
-path: /en/events/2013/gpban13/day-2-coverage-of-grand-prix-bangkok
 title: Day 2 Coverage of Grand Prix Bangkok
 published: '2013-06-23'
 column_slug: null

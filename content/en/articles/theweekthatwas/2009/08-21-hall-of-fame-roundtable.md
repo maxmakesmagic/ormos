@@ -2,7 +2,6 @@
 id: kzr4cdb6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/08-21-hall-of-fame-roundtable
 title: Hall of Fame Roundtable
 published: '2009-08-21'
 column_slug: theweekthatwas

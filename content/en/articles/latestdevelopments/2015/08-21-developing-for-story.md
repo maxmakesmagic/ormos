@@ -2,7 +2,6 @@
 id: 175gn5qv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/08-21-developing-for-story
 title: Developing for Story
 published: '2015-08-21'
 column_slug: latestdevelopments

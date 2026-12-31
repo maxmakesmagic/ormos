@@ -2,7 +2,6 @@
 id: h638fx0p
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-14-standings
 title: Round 14 Standings
 published: '2018-04-24'
 column_slug: null

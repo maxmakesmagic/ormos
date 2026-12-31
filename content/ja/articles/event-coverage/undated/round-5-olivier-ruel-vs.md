@@ -2,7 +2,6 @@
 id: 1z18jkf1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-5-olivier-ruel-vs
 title: 'Round 5: Olivier Ruel vs. 八朔人平'
 published: null
 column_slug: event-coverage

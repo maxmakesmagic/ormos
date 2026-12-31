@@ -2,7 +2,6 @@
 id: kwweypdt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/03-05-you-know-who
 title: You Know Who
 published: '2019-03-05'
 column_slug: makingmagic

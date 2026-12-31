@@ -2,7 +2,6 @@
 id: h6jtk4rd
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

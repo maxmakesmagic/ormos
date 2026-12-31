@@ -2,7 +2,6 @@
 id: 7dppq4jk
 kind: event
 lang: en
-path: /en/events/2003/natus03/gunslinging-two-headed-giant
 title: Gunslinging – Two-Headed Giant
 published: null
 column_slug: null

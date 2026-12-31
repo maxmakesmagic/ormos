@@ -2,7 +2,6 @@
 id: 4c966tcp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-pairings-by-table-5
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: event-coverage

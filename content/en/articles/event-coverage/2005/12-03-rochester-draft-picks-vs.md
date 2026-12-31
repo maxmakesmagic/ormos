@@ -2,7 +2,6 @@
 id: tbkvhqex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-rochester-draft-picks-vs
 title: 'Rochester Draft Picks: 日本代表 vs. 中国代表'
 published: '2005-12-03'
 column_slug: event-coverage

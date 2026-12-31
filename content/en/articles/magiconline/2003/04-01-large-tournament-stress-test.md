@@ -2,7 +2,6 @@
 id: jv15yvww
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/04-01-large-tournament-stress-test
 title: Large Tournament Stress Test
 published: '2003-04-01'
 column_slug: magiconline

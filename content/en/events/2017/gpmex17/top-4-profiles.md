@@ -2,7 +2,6 @@
 id: b4vfdd84
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/top-4-profiles
 title: TOP 4 PROFILES
 published: '2017-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gqn3d1m0
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/the-hall-of-fame-at-the-pro-tour
 title: The Hall of Fame at the Pro Tour
 published: '2010-05-29'
 column_slug: null

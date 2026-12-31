@@ -2,7 +2,6 @@
 id: k9t074bs
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

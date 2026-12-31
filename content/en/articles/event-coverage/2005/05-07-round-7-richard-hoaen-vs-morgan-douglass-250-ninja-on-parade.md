@@ -2,7 +2,6 @@
 id: nqxyyx80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-7-richard-hoaen-vs-morgan-douglass-250-ninja-on-parade
 title: 'Round 7: Richard Hoaen vs. Morgan Douglass ($250) : Ninja on Parade'
 published: '2005-05-07'
 column_slug: event-coverage

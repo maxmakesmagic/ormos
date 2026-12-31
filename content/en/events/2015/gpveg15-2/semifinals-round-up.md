@@ -2,7 +2,6 @@
 id: ecgsrkb4
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/semifinals-round-up
 title: Semifinals Round-up
 published: '2015-06-01'
 column_slug: null

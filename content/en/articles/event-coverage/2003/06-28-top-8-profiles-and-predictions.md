@@ -2,7 +2,6 @@
 id: wcx3parw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-top-8-profiles-and-predictions
 title: Top 8 Profiles and Predictions
 published: '2003-06-28'
 column_slug: event-coverage

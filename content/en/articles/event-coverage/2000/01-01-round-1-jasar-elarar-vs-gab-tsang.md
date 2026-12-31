@@ -2,7 +2,6 @@
 id: 5ffqenkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-jasar-elarar-vs-gab-tsang
 title: 'Round 1: Jasar Elarar vs. Gab Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

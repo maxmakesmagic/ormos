@@ -2,7 +2,6 @@
 id: z4v0a0n9
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-10-22'
 column_slug: null

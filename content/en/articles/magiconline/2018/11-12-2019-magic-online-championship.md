@@ -2,7 +2,6 @@
 id: 01m9qj20
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/11-12-2019-magic-online-championship
 title: 2019 Magic Online Championship
 published: '2018-11-12'
 column_slug: magiconline

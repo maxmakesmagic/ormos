@@ -2,7 +2,6 @@
 id: x4tx22ra
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-02-wallpaper-of-the-week-thoughtseize
 title: 'Wallpaper of the Week: Thoughtseize'
 published: '2007-11-02'
 column_slug: arcana

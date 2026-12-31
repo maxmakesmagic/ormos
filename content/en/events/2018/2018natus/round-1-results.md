@@ -2,7 +2,6 @@
 id: 2qk6r5rf
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-1-results
 title: Round 1 Results
 published: '2018-06-29'
 column_slug: null

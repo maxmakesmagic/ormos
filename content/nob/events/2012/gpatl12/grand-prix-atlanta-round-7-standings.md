@@ -2,7 +2,6 @@
 id: 9sg0gyyv
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-7-standings
 title: Grand Prix Atlanta Round 7 Standings
 published: '2012-06-30'
 column_slug: null

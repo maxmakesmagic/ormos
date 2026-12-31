@@ -2,7 +2,6 @@
 id: hgnxm6s9
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-prague-czech-republic
 title: Prague, Czech Republic
 published: '2015-09-11'
 column_slug: feature

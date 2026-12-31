@@ -2,7 +2,6 @@
 id: xe6p5k6v
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/11-30-le-plus-grand-des-grand-prix-francais
 title: Le plus grand des Grand Prix français
 published: '2002-11-30'
 column_slug: event-coverage

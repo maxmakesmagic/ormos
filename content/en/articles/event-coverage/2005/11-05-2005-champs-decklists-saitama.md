@@ -2,7 +2,6 @@
 id: vz79xvk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-saitama
 title: '2005 Champs Decklists: Saitama'
 published: '2005-11-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fktw7q6r
 kind: event
 lang: en
-path: /en/events/2002/pthou02/crazy-combos
 title: Crazy Combos
 published: null
 column_slug: null

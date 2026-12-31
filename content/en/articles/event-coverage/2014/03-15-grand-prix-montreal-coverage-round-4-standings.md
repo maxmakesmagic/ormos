@@ -2,7 +2,6 @@
 id: 0v6kjgrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-4-standings
 title: Grand Prix Montreal Coverage Round 4 Standings
 published: '2014-03-15'
 column_slug: event-coverage

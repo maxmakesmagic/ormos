@@ -2,7 +2,6 @@
 id: q6ryngb9
 kind: event
 lang: nob
-path: /nob/events/2016/gpind16/final-standings
 title: Final Standings
 published: '2016-08-29'
 column_slug: null

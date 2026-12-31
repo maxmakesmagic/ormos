@@ -2,7 +2,6 @@
 id: 0zry2zma
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/10-29-canali-crushes-columbus
 title: Canali Crushes Columbus
 published: '2004-10-29'
 column_slug: event-coverage

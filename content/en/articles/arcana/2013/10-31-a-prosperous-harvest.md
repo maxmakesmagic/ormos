@@ -2,7 +2,6 @@
 id: 8th9fjp0
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-31-a-prosperous-harvest
 title: A Prosperous Harvest
 published: '2013-10-31'
 column_slug: arcana

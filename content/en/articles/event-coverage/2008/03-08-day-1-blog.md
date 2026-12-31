@@ -2,7 +2,6 @@
 id: f5vmnbjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-08-day-1-blog
 title: Day 1 Blog
 published: '2008-03-08'
 column_slug: event-coverage

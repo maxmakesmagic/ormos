@@ -2,7 +2,6 @@
 id: cmhyydqs
 kind: event
 lang: cat
-path: /cat/events/2003/masterschi03/cmhyydqs
 title: Untitled document
 published: null
 column_slug: null

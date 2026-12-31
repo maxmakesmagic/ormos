@@ -2,7 +2,6 @@
 id: ynsyhykw
 kind: event
 lang: nl
-path: /nl/events/2008/gpphi08/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

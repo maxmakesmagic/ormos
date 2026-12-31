@@ -2,7 +2,6 @@
 id: kde4hc3s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/02-27-preview-pt
 title: 'Preview: 八十岡×川崎のスタンダードウォッチング PT京都直前編'
 published: '2009-02-27'
 column_slug: event-coverage

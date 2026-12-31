@@ -2,7 +2,6 @@
 id: gxpsxtrb
 kind: event
 lang: en
-path: /en/events/2020/gpbol18/day-one-highlights-of-grand-prix-bologna
 title: Day One Highlights of Grand Prix Bologna
 published: '2018-04-28'
 column_slug: null

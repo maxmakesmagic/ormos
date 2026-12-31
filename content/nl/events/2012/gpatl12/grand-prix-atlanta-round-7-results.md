@@ -2,7 +2,6 @@
 id: h22s16wf
 kind: event
 lang: nl
-path: /nl/events/2012/gpatl12/grand-prix-atlanta-round-7-results
 title: Grand Prix Atlanta Round 7 Results
 published: '2012-06-30'
 column_slug: null

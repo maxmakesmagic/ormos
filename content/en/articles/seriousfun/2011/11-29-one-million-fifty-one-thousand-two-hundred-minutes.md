@@ -2,7 +2,6 @@
 id: 0j4naz96
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/11-29-one-million-fifty-one-thousand-two-hundred-minutes
 title: One Million, Fifty-One Thousand, Two Hundred Minutes
 published: '2011-11-29'
 column_slug: seriousfun

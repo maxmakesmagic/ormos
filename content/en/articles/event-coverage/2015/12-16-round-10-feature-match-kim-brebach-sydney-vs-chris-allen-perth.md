@@ -2,7 +2,6 @@
 id: 1b8a1ed2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-kim-brebach-sydney-vs-chris-allen-perth
 title: 'Round 10 Feature Match: Kim Brebach (Sydney) vs. Chris Allen (Perth)'
 published: '2015-12-16'
 column_slug: event-coverage

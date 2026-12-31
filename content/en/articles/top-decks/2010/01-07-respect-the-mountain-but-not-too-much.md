@@ -2,7 +2,6 @@
 id: 97jvtmaq
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/01-07-respect-the-mountain-but-not-too-much
 title: Respect the Mountain (But Not Too Much)
 published: '2010-01-07'
 column_slug: top-decks

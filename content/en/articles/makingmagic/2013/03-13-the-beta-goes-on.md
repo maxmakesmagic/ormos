@@ -2,7 +2,6 @@
 id: n3w1xf43
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-13-the-beta-goes-on
 title: The Beta Goes On
 published: '2013-03-13'
 column_slug: makingmagic

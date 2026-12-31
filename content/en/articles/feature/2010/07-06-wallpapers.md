@@ -2,7 +2,6 @@
 id: pghnqmn4
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-06-wallpapers
 title: Wallpapers
 published: '2010-07-06'
 column_slug: feature

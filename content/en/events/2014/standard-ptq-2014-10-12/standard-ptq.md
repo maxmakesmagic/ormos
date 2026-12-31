@@ -2,7 +2,6 @@
 id: rm525pqv
 kind: event
 lang: en
-path: /en/events/2014/standard-ptq-2014-10-12/standard-ptq
 title: Standard PTQ
 published: '2014-10-12'
 column_slug: null

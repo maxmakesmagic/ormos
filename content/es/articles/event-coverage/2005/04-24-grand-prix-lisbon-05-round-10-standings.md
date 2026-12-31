@@ -2,7 +2,6 @@
 id: 5hepnmwx
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-round-10-standings
 title: Grand Prix Lisbon 05 - Round 10 Standings
 published: '2005-04-24'
 column_slug: event-coverage

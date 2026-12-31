@@ -2,7 +2,6 @@
 id: 16ghv36n
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/09-30-three-adventures
 title: Three Adventures
 published: '2005-09-30'
 column_slug: theweekthatwas

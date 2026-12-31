@@ -2,7 +2,6 @@
 id: 4x27qhf1
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-undefeated-drafters
 title: '2008 Worlds Feature: Undefeated Drafters'
 published: null
 column_slug: null

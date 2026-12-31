@@ -2,7 +2,6 @@
 id: 1r2fns76
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-02-wallpaper-of-the-week-ravnica-forest
 title: 'Wallpaper of the Week: Ravnica Forest'
 published: '2005-09-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c43rvkax
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/4-vs
 title: 'ラウンド 4: 森勝洋 vs.今澤良彦'
 published: null
 column_slug: null

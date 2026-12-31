@@ -2,7 +2,6 @@
 id: ctkr2an4
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-8-feature-match-nicolai-herzog-vs-raphael-levy
 title: 'Round 8 Feature Match: Nicolai Herzog vs. Raphael Levy'
 published: '2015-03-07'
 column_slug: null

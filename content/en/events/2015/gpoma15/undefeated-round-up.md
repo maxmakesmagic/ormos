@@ -2,7 +2,6 @@
 id: v1wxvryx
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/undefeated-round-up
 title: Undefeated Round-Up
 published: '2015-01-11'
 column_slug: null

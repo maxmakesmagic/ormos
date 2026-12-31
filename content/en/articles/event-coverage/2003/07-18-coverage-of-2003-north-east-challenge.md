@@ -2,7 +2,6 @@
 id: 5tyt7twz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-coverage-of-2003-north-east-challenge
 title: Coverage of 2003 North East Challenge
 published: '2003-07-18'
 column_slug: event-coverage

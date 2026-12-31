@@ -2,7 +2,6 @@
 id: 4pgy4h9k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-09-running-the-maze
 title: Running the Maze
 published: '2013-09-09'
 column_slug: daily-deck

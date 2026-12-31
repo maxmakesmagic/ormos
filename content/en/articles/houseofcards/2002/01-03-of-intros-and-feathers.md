@@ -2,7 +2,6 @@
 id: 0fa7j334
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/01-03-of-intros-and-feathers
 title: Of Intros And Feathers
 published: '2002-01-03'
 column_slug: houseofcards

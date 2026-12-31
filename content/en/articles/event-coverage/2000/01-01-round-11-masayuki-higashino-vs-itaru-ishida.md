@@ -2,7 +2,6 @@
 id: 95mregnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-masayuki-higashino-vs-itaru-ishida
 title: 'Round 11: Masayuki Higashino vs. Itaru Ishida'
 published: '2000-01-01'
 column_slug: event-coverage

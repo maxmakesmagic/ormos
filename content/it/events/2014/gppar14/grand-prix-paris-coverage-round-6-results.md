@@ -2,7 +2,6 @@
 id: k1738385
 kind: event
 lang: it
-path: /it/events/2014/gppar14/grand-prix-paris-coverage-round-6-results
 title: Grand Prix Paris Coverage Round 6 Results
 published: '2014-02-15'
 column_slug: null

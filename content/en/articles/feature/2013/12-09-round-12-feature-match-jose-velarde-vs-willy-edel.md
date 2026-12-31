@@ -2,7 +2,6 @@
 id: 5gcx1d17
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-12-feature-match-jose-velarde-vs-willy-edel
 title: ROUND 12 FEATURE MATCH - JOSE VELARDE VS. WILLY EDEL
 published: '2013-12-09'
 column_slug: feature

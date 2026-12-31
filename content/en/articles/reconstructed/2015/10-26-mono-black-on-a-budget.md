@@ -2,7 +2,6 @@
 id: rsg8dd02
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/10-26-mono-black-on-a-budget
 title: Mono-Black on a Budget
 published: '2015-10-26'
 column_slug: reconstructed

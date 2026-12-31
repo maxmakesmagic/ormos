@@ -2,7 +2,6 @@
 id: gma1m06v
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

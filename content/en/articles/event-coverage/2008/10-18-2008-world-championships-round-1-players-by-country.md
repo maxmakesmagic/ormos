@@ -2,7 +2,6 @@
 id: q53mke3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-2008-world-championships-round-1-players-by-country
 title: '2008 World Championships: Round 1 Players By Country'
 published: '2008-10-18'
 column_slug: event-coverage

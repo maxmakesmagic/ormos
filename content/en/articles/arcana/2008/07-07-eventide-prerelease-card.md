@@ -2,7 +2,6 @@
 id: ftj0gm8n
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-07-eventide-prerelease-card
 title: Eventide Prerelease Card
 published: '2008-07-07'
 column_slug: arcana

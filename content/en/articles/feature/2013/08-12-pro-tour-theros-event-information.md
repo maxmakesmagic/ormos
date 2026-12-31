@@ -2,7 +2,6 @@
 id: h9rb9dg4
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-12-pro-tour-theros-event-information
 title: Pro Tour Theros Event Information
 published: '2013-08-12'
 column_slug: feature

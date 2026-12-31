@@ -2,7 +2,6 @@
 id: yfwprdfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-13-bram-snepvangers-vs-chris-benafel
 title: 'Round 13: Bram Snepvangers vs. Chris Benafel'
 published: '2003-01-18'
 column_slug: event-coverage

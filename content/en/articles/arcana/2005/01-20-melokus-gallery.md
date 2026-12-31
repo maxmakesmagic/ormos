@@ -2,7 +2,6 @@
 id: cs3sppv5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-20-melokus-gallery
 title: Meloku's Gallery
 published: '2005-01-20'
 column_slug: arcana

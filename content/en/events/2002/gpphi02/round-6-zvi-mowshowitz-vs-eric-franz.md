@@ -2,7 +2,6 @@
 id: r8twdet8
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-6-zvi-mowshowitz-vs-eric-franz
 title: 'Round 6: Zvi Mowshowitz vs. Eric Franz'
 published: null
 column_slug: null

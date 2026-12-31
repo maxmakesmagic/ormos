@@ -2,7 +2,6 @@
 id: cg7572js
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/final-standings
 title: Final Standings
 published: '2019-01-28'
 column_slug: null

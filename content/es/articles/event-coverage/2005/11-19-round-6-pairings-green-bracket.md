@@ -2,7 +2,6 @@
 id: x84yd49c
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-6-pairings-green-bracket
 title: Round 6 Pairings (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fr85qesn
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

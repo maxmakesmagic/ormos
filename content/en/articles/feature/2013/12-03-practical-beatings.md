@@ -2,7 +2,6 @@
 id: gmfjnkky
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-practical-beatings
 title: Practical Beatings
 published: '2013-12-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hbg6rapb
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-1-richard-hoaen-vs-jeff-fung
 title: 'Round 1: Richard Hoaen vs. Jeff Fung'
 published: null
 column_slug: null

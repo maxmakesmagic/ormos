@@ -2,7 +2,6 @@
 id: rwwmyspp
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-02-oath-of-the-gatewatch-story-summary
 title: Oath of the Gatewatch Story Summary
 published: '2016-03-02'
 column_slug: feature

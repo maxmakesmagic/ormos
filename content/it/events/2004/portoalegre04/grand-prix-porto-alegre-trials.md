@@ -2,7 +2,6 @@
 id: revvz00m
 kind: event
 lang: it
-path: /it/events/2004/portoalegre04/grand-prix-porto-alegre-trials
 title: Grand Prix - Porto Alegre Trials
 published: null
 column_slug: null

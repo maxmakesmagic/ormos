@@ -2,7 +2,6 @@
 id: a8e0hrft
 kind: event
 lang: en
-path: /en/events/2017/gppro17/fact-sheet-grand-prix-providence
 title: FACT SHEET GRAND PRIX PROVIDENCE
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ry5agcf5
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-17-core-set-2020-promos-and-packaging
 title: Core Set 2020 Promos and Packaging
 published: '2019-06-17'
 column_slug: card-preview

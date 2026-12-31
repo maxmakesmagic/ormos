@@ -2,7 +2,6 @@
 id: nnk9w6hg
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-5-black-standings
 title: Grand Prix Paris Round 5 Black Standings
 published: '2011-02-12'
 column_slug: null

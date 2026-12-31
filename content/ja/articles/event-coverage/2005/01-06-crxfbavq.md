@@ -2,7 +2,6 @@
 id: crxfbavq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/01-06-crxfbavq
 title: 二年半ぶりのチーム・グランプリ
 published: '2005-01-06'
 column_slug: event-coverage

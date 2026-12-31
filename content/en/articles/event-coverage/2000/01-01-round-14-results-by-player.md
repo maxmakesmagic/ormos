@@ -2,7 +2,6 @@
 id: 9few6zr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-results-by-player
 title: Round 14 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

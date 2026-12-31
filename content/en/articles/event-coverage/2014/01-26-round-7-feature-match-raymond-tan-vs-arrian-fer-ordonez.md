@@ -2,7 +2,6 @@
 id: 4shsex7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-round-7-feature-match-raymond-tan-vs-arrian-fer-ordonez
 title: ROUND 7 FEATURE MATCH - RAYMOND TAN VS. ARRIAN FER ORDONEZ
 published: '2014-01-26'
 column_slug: event-coverage

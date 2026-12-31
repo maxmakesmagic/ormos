@@ -2,7 +2,6 @@
 id: 6pjhhg6t
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/01-22-modern-reforged
 title: Modern Reforged!
 published: '2015-01-22'
 column_slug: perilous-research

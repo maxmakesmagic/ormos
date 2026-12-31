@@ -2,7 +2,6 @@
 id: 6nfkq411
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-09-super-sunday-series-championship-round-8-standings
 title: Super Sunday Series Championship Round 8 Standings
 published: '2014-02-09'
 column_slug: event-coverage

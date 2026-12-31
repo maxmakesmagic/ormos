@@ -2,7 +2,6 @@
 id: tbxzymgx
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-3-standings
 title: 2011 Germany National Championship - Round 3 Standings
 published: '2011-08-12'
 column_slug: null

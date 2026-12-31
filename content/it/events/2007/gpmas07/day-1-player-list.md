@@ -2,7 +2,6 @@
 id: fq28cw0k
 kind: event
 lang: it
-path: /it/events/2007/gpmas07/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

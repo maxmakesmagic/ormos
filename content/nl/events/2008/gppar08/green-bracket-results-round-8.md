@@ -2,7 +2,6 @@
 id: jy4ckgbe
 kind: event
 lang: nl
-path: /nl/events/2008/gppar08/green-bracket-results-round-8
 title: 'Green Bracket: Results Round 8'
 published: '2008-10-18'
 column_slug: null

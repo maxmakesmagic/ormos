@@ -2,7 +2,6 @@
 id: 4tnx5yma
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-04-11'
 column_slug: null

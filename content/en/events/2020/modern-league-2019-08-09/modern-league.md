@@ -2,7 +2,6 @@
 id: vws1egak
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2019-08-09/modern-league
 title: Modern League
 published: '2019-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4byr3675
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/05-11-tools-of-the-trade
 title: Tools of the Trade
 published: '2010-05-11'
 column_slug: seriousfun

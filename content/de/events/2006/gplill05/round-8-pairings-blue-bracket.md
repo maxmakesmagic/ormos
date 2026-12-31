@@ -2,7 +2,6 @@
 id: 79ntqzf7
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-8-pairings-blue-bracket
 title: Round 8 Pairings (Blue Bracket)
 published: null
 column_slug: null

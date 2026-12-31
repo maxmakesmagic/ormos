@@ -2,7 +2,6 @@
 id: mrzfy0fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-26-round-14-pairings
 title: Round 14 Pairings
 published: '2007-08-26'
 column_slug: event-coverage

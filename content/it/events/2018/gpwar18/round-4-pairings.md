@@ -2,7 +2,6 @@
 id: b7rga6kj
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-11-21'
 column_slug: null

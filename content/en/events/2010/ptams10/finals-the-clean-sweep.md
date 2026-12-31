@@ -2,7 +2,6 @@
 id: p3f1z7wn
 kind: event
 lang: en
-path: /en/events/2010/ptams10/finals-the-clean-sweep
 title: 'Finals: The Clean Sweep'
 published: '2010-09-05'
 column_slug: null

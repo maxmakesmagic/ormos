@@ -2,7 +2,6 @@
 id: tje1fbta
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-1-standings
 title: BLUE ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

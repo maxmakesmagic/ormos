@@ -2,7 +2,6 @@
 id: 90f1s228
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/04-08-2011-magic-online-player-of-the-year-standings
 title: 2011 Magic Online Player of the Year Standings
 published: '2010-04-08'
 column_slug: buildingonabudget

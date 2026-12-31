@@ -2,7 +2,6 @@
 id: 0wk5v9b5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-25th-anniversary-list
 title: Pro Tour 25th Anniversary List
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v8prgsh4
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/results-round-10
 title: Results Round 10
 published: '2008-09-13'
 column_slug: null

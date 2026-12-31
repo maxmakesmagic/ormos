@@ -2,7 +2,6 @@
 id: r5gtdxg5
 kind: event
 lang: en
-path: /en/events/2016/gpla16/u-b-faeries-with-christian-calcano
 title: U/B Faeries with Christian Calcano
 published: '2016-05-22'
 column_slug: null

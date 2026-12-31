@@ -2,7 +2,6 @@
 id: 908zm8hs
 kind: event
 lang: en
-path: /en/events/2002/gptai02/grand-prix-taipei-day-1-deck-breakdown
 title: Grand Prix Taipei Day 1 Deck Breakdown
 published: null
 column_slug: null

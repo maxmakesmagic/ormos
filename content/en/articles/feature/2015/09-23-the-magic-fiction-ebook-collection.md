@@ -2,7 +2,6 @@
 id: 16ay97p9
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-23-the-magic-fiction-ebook-collection
 title: The Magic Fiction eBook Collection
 published: '2015-09-23'
 column_slug: feature

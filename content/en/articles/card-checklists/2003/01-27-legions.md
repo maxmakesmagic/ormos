@@ -2,7 +2,6 @@
 id: bvpk0pcz
 kind: article
 lang: en
-path: /en/articles/card-checklists/2003/01-27-legions
 title: Legions
 published: '2003-01-27'
 column_slug: card-checklists

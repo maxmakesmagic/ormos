@@ -2,7 +2,6 @@
 id: pjdcepb4
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-04-16'
 column_slug: null

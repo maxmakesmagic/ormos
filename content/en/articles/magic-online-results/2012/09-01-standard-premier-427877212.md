@@ -2,7 +2,6 @@
 id: 1fasdt51
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/09-01-standard-premier-427877212
 title: 'Standard Premier #427877212'
 published: '2012-09-01'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: rc07ncwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-truc-bui-vs-tony-dobson
 title: 'Round 3 Feature Match: Truc Bui vs. Tony Dobson'
 published: '2000-01-01'
 column_slug: event-coverage

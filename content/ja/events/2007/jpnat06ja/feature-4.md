@@ -2,7 +2,6 @@
 id: 98vcxkbv
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature-4
 title: 'Feature: 日本選手権「から」のスタンダード'
 published: null
 column_slug: null

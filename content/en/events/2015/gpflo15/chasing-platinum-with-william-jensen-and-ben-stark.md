@@ -2,7 +2,6 @@
 id: eggw5nnb
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/chasing-platinum-with-william-jensen-and-ben-stark
 title: Chasing Platinum with William Jensen and Ben Stark
 published: '2015-05-17'
 column_slug: null

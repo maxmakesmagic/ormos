@@ -2,7 +2,6 @@
 id: jb4mcf8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-david-price-vs-daniel-mandel
 title: 'Round 10: David Price vs. Daniel Mandel'
 published: '2000-01-01'
 column_slug: event-coverage

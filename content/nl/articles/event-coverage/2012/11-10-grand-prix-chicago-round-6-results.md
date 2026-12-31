@@ -2,7 +2,6 @@
 id: h7nan3s8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/11-10-grand-prix-chicago-round-6-results
 title: Grand Prix Chicago Round 6 Results
 published: '2012-11-10'
 column_slug: event-coverage

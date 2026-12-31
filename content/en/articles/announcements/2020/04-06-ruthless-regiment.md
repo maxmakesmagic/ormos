@@ -2,7 +2,6 @@
 id: 85adf4jx
 kind: article
 lang: en
-path: /en/articles/announcements/2020/04-06-ruthless-regiment
 title: Ruthless Regiment
 published: '2020-04-06'
 column_slug: announcements

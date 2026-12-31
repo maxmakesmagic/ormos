@@ -2,7 +2,6 @@
 id: jr3ke2jz
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-09-10/legacy-league
 title: Legacy League
 published: '2022-09-10'
 column_slug: null

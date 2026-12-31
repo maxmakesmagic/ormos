@@ -2,7 +2,6 @@
 id: 041wnknr
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-02-mtg-arena-state-of-the-game-adventures-in-the-forgotten-realms
 title: 'MTG Arena: State of the Game – Adventures in the Forgotten Realms'
 published: '2021-07-02'
 column_slug: mtg-arena

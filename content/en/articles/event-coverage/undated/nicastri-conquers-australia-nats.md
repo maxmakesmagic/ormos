@@ -2,7 +2,6 @@
 id: sbde3bx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nicastri-conquers-australia-nats
 title: Nicastri Conquers Australia Nats
 published: null
 column_slug: event-coverage

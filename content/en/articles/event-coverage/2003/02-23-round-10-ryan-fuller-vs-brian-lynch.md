@@ -2,7 +2,6 @@
 id: 9c7n2fwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-10-ryan-fuller-vs-brian-lynch
 title: 'Round 10: Ryan Fuller vs. Brian Lynch'
 published: '2003-02-23'
 column_slug: event-coverage

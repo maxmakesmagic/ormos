@@ -2,7 +2,6 @@
 id: 6jm6wgdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-09-grand-prix-heidelberg-coverage
 title: Grand Prix Heidelberg Coverage
 published: '2002-02-09'
 column_slug: event-coverage

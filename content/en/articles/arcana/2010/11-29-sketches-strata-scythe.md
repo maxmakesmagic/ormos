@@ -2,7 +2,6 @@
 id: eew2f666
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-29-sketches-strata-scythe
 title: 'Sketches: Strata Scythe'
 published: '2010-11-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1ffxxwxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sliver-kids-stun-san-diego
 title: Sliver Kids Stun San Diego
 published: null
 column_slug: event-coverage

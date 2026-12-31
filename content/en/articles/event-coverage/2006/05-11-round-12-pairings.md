@@ -2,7 +2,6 @@
 id: 619yqjjf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-round-12-pairings
 title: Round 12 Pairings
 published: '2006-05-11'
 column_slug: event-coverage

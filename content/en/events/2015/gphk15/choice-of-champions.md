@@ -2,7 +2,6 @@
 id: r3gzwrxf
 kind: event
 lang: en
-path: /en/events/2015/gphk15/choice-of-champions
 title: Choice of Champions
 published: '2015-08-08'
 column_slug: null

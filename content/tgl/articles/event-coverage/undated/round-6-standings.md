@@ -2,7 +2,6 @@
 id: c936e02p
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: event-coverage

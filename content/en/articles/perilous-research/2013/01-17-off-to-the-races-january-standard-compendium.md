@@ -2,7 +2,6 @@
 id: 1vcf9yg7
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/01-17-off-to-the-races-january-standard-compendium
 title: Off to the Races! (January Standard Compendium)
 published: '2013-01-17'
 column_slug: perilous-research

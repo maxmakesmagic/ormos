@@ -2,7 +2,6 @@
 id: tqpwv266
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-12-standings
 title: Round 12 Standings
 published: '2003-10-05'
 column_slug: event-coverage

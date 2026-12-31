@@ -2,7 +2,6 @@
 id: 446dta5e
 kind: event
 lang: dan
-path: /dan/events/2018/gpind18/round-6-results
 title: Round 6 Results
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xw3srk4b
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-01-11'
 column_slug: null

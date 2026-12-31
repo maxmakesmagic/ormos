@@ -2,7 +2,6 @@
 id: 12qabw0y
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-results-round-3
 title: Results Round 3
 published: '2013-11-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fafd7bwv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/06-08-the-big-bad-wolf
 title: The Big, Bad Wolf
 published: '2010-06-08'
 column_slug: seriousfun

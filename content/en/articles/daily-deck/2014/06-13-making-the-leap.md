@@ -2,7 +2,6 @@
 id: pm0hw7te
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-13-making-the-leap
 title: Making the Leap
 published: '2014-06-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: p8d727ye
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-9-pairings
 title: Grand Prix Bangkok Round 9 Pairings
 published: '2013-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kfjy3we6
 kind: event
 lang: en
-path: /en/events/2020/gpnag18/day-1-highlights-of-grand-prix-nagoya-2018
 title: Day 1 Highlights of Grand Prix Nagoya 2018
 published: '2018-10-13'
 column_slug: null

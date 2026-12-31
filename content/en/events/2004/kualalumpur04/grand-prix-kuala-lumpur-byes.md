@@ -2,7 +2,6 @@
 id: qmf6b8a5
 kind: event
 lang: en
-path: /en/events/2004/kualalumpur04/grand-prix-kuala-lumpur-byes
 title: Grand Prix Kuala Lumpur Byes
 published: null
 column_slug: null

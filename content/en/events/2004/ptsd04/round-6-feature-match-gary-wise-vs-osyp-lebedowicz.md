@@ -2,7 +2,6 @@
 id: e1z2vg4e
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-6-feature-match-gary-wise-vs-osyp-lebedowicz
 title: 'Round 6 Feature Match: Gary Wise vs. Osyp Lebedowicz'
 published: null
 column_slug: null

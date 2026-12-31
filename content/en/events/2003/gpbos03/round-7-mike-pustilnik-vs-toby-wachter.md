@@ -2,7 +2,6 @@
 id: 2zcg845r
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-7-mike-pustilnik-vs-toby-wachter
 title: 'Round 7: Mike Pustilnik vs. Toby Wachter'
 published: null
 column_slug: null

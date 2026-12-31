@@ -2,7 +2,6 @@
 id: d9dq43q9
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

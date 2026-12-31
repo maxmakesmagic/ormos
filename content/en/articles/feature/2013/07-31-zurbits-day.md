@@ -2,7 +2,6 @@
 id: mbmv17t2
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-zurbits-day
 title: Zurbit's Day
 published: '2013-07-31'
 column_slug: feature

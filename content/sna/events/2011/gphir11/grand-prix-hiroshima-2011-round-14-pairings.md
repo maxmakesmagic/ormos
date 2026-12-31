@@ -2,7 +2,6 @@
 id: yhwnsm6r
 kind: event
 lang: sna
-path: /sna/events/2011/gphir11/grand-prix-hiroshima-2011-round-14-pairings
 title: Grand Prix Hiroshima 2011 Round 14 Pairings
 published: '2011-10-30'
 column_slug: null

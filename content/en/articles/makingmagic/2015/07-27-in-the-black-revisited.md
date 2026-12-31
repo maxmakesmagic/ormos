@@ -2,7 +2,6 @@
 id: jfycyvcs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/07-27-in-the-black-revisited
 title: In the Black Revisited
 published: '2015-07-27'
 column_slug: makingmagic

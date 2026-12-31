@@ -2,7 +2,6 @@
 id: pwkn1rz6
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-round-16-pairings
 title: Grand Prix Milan 2011 Round 16 Pairings
 published: '2011-10-09'
 column_slug: null

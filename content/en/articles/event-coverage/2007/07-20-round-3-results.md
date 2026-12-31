@@ -2,7 +2,6 @@
 id: jwj7xqhm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-20-round-3-results
 title: Round 3 Results
 published: '2007-07-20'
 column_slug: event-coverage

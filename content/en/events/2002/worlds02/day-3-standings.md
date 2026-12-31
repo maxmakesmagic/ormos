@@ -2,7 +2,6 @@
 id: tdzd3g89
 kind: event
 lang: en
-path: /en/events/2002/worlds02/day-3-standings
 title: Day 3 Standings
 published: null
 column_slug: null

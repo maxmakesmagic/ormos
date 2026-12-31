@@ -2,7 +2,6 @@
 id: r4sq8sh7
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/final
 title: 'Final:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j6zzsggw
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-j6zzsggw
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-11-16
 event_code: null

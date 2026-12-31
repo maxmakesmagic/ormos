@@ -2,7 +2,6 @@
 id: gr0dgqgz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-3-results-blue
 title: Round 3 Results (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: anvfxgvy
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/12-10-decks-of-the-week-12-10-2009
 title: 'Decks of the Week: 12/10/2009'
 published: '2009-12-10'
 column_slug: decks-of-the-week

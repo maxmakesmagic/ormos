@@ -2,7 +2,6 @@
 id: b42t69p5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-7-pairings
 title: Round 7 Pairings
 published: '2018-08-30'
 column_slug: event-coverage

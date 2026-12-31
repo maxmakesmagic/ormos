@@ -2,7 +2,6 @@
 id: ebyx1wcr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/01-08-chaos-theory
 title: Chaos Theory
 published: '2007-01-08'
 column_slug: makingmagic

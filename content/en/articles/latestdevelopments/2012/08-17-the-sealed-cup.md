@@ -2,7 +2,6 @@
 id: 53ys4sqy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/08-17-the-sealed-cup
 title: The Sealed Cup
 published: '2012-08-17'
 column_slug: latestdevelopments

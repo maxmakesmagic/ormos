@@ -2,7 +2,6 @@
 id: 8mazd7vn
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

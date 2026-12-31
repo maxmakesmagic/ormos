@@ -2,7 +2,6 @@
 id: 3g6b29rv
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/07-23-fire-and-ice-godo-style
 title: Fire and Ice, Godo Style
 published: '2020-07-23'
 column_slug: card-preview

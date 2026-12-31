@@ -2,7 +2,6 @@
 id: 87bqejav
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-27-wallpaper-of-the-week-noble-hierarch
 title: 'Wallpaper of the Week: Noble Hierarch'
 published: '2009-03-27'
 column_slug: feature

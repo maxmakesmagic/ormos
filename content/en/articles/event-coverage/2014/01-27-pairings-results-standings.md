@@ -2,7 +2,6 @@
 id: nwq9pgfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-27-pairings-results-standings
 title: Pairings, Results & Standings
 published: '2014-01-27'
 column_slug: event-coverage

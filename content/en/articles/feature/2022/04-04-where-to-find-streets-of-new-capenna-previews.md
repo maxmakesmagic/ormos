@@ -2,7 +2,6 @@
 id: bwmqv77x
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-04-where-to-find-streets-of-new-capenna-previews
 title: Where to Find Streets of New Capenna Previews
 published: '2022-04-04'
 column_slug: feature

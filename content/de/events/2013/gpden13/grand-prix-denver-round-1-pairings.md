@@ -2,7 +2,6 @@
 id: 2jkvwe12
 kind: event
 lang: de
-path: /de/events/2013/gpden13/grand-prix-denver-round-1-pairings
 title: Grand Prix Denver Round 1 Pairings
 published: '2013-01-05'
 column_slug: null

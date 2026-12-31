@@ -2,7 +2,6 @@
 id: cg2tm8m6
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/semifinals-keith-mclaughlin-vs-marco-blume
 title: 'Semifinals: Keith McLaughlin vs. Marco Blume'
 published: null
 column_slug: null

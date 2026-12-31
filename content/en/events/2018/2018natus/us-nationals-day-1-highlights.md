@@ -2,7 +2,6 @@
 id: jksy42vg
 kind: event
 lang: en
-path: /en/events/2018/2018natus/us-nationals-day-1-highlights
 title: US Nationals Day 1 Highlights
 published: '2018-07-01'
 column_slug: null

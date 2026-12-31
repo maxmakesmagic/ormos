@@ -2,7 +2,6 @@
 id: jqx8jd9w
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/12-25-zero-to-sixty
 title: Zero to Sixty
 published: '2012-12-25'
 column_slug: reconstructed

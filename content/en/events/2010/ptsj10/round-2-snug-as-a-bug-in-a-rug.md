@@ -2,7 +2,6 @@
 id: c1egg321
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-2-snug-as-a-bug-in-a-rug
 title: 'Round 2: Snug as a BUG in a RUG'
 published: '2010-05-28'
 column_slug: null

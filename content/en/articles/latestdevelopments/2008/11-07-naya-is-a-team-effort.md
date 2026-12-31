@@ -2,7 +2,6 @@
 id: 4tfdmh13
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/11-07-naya-is-a-team-effort
 title: Naya Is a Team Effort
 published: '2008-11-07'
 column_slug: latestdevelopments

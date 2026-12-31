@@ -2,7 +2,6 @@
 id: fmymfxqt
 kind: event
 lang: en
-path: /en/events/2005/minneapolis05/grand-prix-minneapolis
 title: Grand Prix - Minneapolis
 published: null
 column_slug: null

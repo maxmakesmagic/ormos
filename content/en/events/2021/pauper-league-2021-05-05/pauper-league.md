@@ -2,7 +2,6 @@
 id: ssrhcxfc
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-05-05/pauper-league
 title: Pauper League
 published: '2021-05-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 60g3qkk8
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/07-15-magic-online-questions-and-answers
 title: Magic Online Questions and Answers
 published: '2002-07-15'
 column_slug: magiconline

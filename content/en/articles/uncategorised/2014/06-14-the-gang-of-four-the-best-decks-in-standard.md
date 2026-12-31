@@ -2,7 +2,6 @@
 id: xqcay3nq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-14-the-gang-of-four-the-best-decks-in-standard
 title: THE GANG OF FOUR - THE BEST DECKS IN STANDARD
 published: '2014-06-14'
 column_slug: uncategorised

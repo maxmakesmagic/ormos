@@ -2,7 +2,6 @@
 id: ccyvkem3
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-4-green-pairings
 title: Round 4 Green Pairings
 published: '2010-07-31'
 column_slug: null

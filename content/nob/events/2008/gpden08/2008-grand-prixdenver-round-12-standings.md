@@ -2,7 +2,6 @@
 id: k5y72jzq
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-12-standings
 title: 2008 Grand Prix–Denver Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f60a9cmw
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-20-tempest-storyboard-2
 title: Tempest Storyboard
 published: '2002-12-20'
 column_slug: feature

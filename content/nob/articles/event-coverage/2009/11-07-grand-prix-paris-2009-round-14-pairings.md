@@ -2,7 +2,6 @@
 id: vpdn7jj2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-14-pairings
 title: 'Grand Prix Paris 2009: Round 14 Pairings'
 published: '2009-11-07'
 column_slug: event-coverage

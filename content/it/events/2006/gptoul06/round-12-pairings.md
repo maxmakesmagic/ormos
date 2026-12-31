@@ -2,7 +2,6 @@
 id: p52s17gk
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

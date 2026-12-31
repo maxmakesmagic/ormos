@@ -2,7 +2,6 @@
 id: bhjcatyb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-11-a-few-more-words-from-r-d
 title: A Few More Words from R&D
 published: '2013-06-11'
 column_slug: makingmagic

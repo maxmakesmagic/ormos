@@ -2,7 +2,6 @@
 id: qajb596g
 kind: event
 lang: ja
-path: /ja/events/2009/sandiego10-japan/pro-tour-san-diego-2010-qualifiers
 title: Pro Tour San Diego 2010 - Qualifiers
 published: null
 column_slug: null

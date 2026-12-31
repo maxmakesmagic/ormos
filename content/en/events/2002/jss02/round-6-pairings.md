@@ -2,7 +2,6 @@
 id: rsrgssb6
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

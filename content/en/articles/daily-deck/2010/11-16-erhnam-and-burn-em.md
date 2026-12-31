@@ -2,7 +2,6 @@
 id: 933e26cc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-16-erhnam-and-burn-em
 title: Erhnam and Burn 'Em
 published: '2010-11-16'
 column_slug: daily-deck

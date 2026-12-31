@@ -2,7 +2,6 @@
 id: k8mydpt6
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-round-13-pairings
 title: '2009 World Championships: Round 13 Pairings'
 published: '2009-11-21'
 column_slug: null

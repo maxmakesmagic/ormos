@@ -2,7 +2,6 @@
 id: xmerm22x
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-6-feature-match-dato-carboni
 title: 'Round 6: Feature Match Dato - Carboni'
 published: null
 column_slug: null

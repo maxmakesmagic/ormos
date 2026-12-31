@@ -2,7 +2,6 @@
 id: 5734p73h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-11-standings
 title: Round 11 Standings
 published: '2003-06-28'
 column_slug: event-coverage

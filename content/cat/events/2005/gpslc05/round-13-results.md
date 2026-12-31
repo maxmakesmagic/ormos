@@ -2,7 +2,6 @@
 id: p3h0p8p7
 kind: event
 lang: cat
-path: /cat/events/2005/gpslc05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mynxq33z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-feature-match-christian-luhrs-vs-stephan-valkyser
 title: 'Semifinal Feature Match: Christian Lührs vs. Stephan Valkyser'
 published: '2015-09-02'
 column_slug: event-coverage

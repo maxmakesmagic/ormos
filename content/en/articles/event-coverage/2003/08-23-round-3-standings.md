@@ -2,7 +2,6 @@
 id: da2kvx8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-3-standings
 title: Round 3 Standings
 published: '2003-08-23'
 column_slug: event-coverage

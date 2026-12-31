@@ -2,7 +2,6 @@
 id: m4q2ke7b
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-10-vs
 title: 'Feature Match Round 10: 黒田正城 vs. 藤田剛史'
 published: null
 column_slug: null

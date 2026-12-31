@@ -2,7 +2,6 @@
 id: 33dhxjbm
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: Changements à partir de l'extension Les éclats d'Alara
 published: '2008-06-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7xzzkdyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-quebec
 title: '2005 Champs Decklists: Quebec'
 published: '2005-10-24'
 column_slug: event-coverage

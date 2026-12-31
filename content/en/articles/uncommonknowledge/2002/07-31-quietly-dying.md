@@ -2,7 +2,6 @@
 id: 3p9ehsjw
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/07-31-quietly-dying
 title: Quietly Dying
 published: '2002-07-31'
 column_slug: uncommonknowledge

@@ -2,7 +2,6 @@
 id: f13zq72p
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hhr5jc4k
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-f/florida-regionals
 title: Florida Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jaqgrbf0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-09-finland
 title: Finland
 published: '2013-04-09'
 column_slug: daily-deck

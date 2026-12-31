@@ -2,7 +2,6 @@
 id: 279pjhsx
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-05-10/legacy-challenge
 title: Legacy Challenge
 published: '2021-05-10'
 column_slug: null

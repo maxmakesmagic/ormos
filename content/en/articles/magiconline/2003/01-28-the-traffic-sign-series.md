@@ -2,7 +2,6 @@
 id: esspbqtn
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/01-28-the-traffic-sign-series
 title: The Traffic Sign Series
 published: '2003-01-28'
 column_slug: magiconline

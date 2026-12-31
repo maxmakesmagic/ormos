@@ -2,7 +2,6 @@
 id: 3hvk4c7g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-31-standard-monoblack
 title: Standard Monoblack
 published: '2009-08-31'
 column_slug: daily-deck

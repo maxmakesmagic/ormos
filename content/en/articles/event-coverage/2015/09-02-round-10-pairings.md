@@ -2,7 +2,6 @@
 id: qtehpm8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-pairings
 title: Round 10 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zndwb47y
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-1-jens-thoren-vs-noah-boeken
 title: 'Round 1: Jens Thoren vs. Noah Boeken'
 published: null
 column_slug: null

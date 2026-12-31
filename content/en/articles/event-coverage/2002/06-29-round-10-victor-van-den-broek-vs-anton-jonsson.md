@@ -2,7 +2,6 @@
 id: eh3fs1xk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-10-victor-van-den-broek-vs-anton-jonsson
 title: 'Round 10: Victor van den Broek vs. Anton Jonsson'
 published: '2002-06-29'
 column_slug: event-coverage

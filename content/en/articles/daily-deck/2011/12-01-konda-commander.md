@@ -2,7 +2,6 @@
 id: c3pqv155
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-01-konda-commander
 title: Konda Commander
 published: '2011-12-01'
 column_slug: daily-deck

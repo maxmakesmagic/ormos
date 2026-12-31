@@ -2,7 +2,6 @@
 id: kv8578bm
 kind: event
 lang: en
-path: /en/events/2011/gpsin11/grand-prix-singapore-2011-day-1-country-breakdown
 title: 'Grand Prix Singapore 2011: Day 1 Country Breakdown'
 published: '2011-06-05'
 column_slug: null

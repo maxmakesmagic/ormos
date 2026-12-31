@@ -2,7 +2,6 @@
 id: ewhrvww3
 kind: event
 lang: en
-path: /en/events/2011/worlds11/semifinals-so-many-soldiers
 title: 'Semifinals: So Many Soldiers'
 published: '2011-11-19'
 column_slug: null

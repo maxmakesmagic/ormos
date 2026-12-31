@@ -2,7 +2,6 @@
 id: nmzfnfa0
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-22-draft-simulator-11-22-2010
 title: 'Draft Simulator: 11/22/2010'
 published: '2010-11-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5w45x9p9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-12-feature-match-jarrod-kwan-vs-tan-chuen-hwa
 title: 'Round 12 Feature Match: Jarrod Kwan vs. Tan Chuen Hwa'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9mjfhvew
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-19-magic-2013-packaging
 title: Magic 2013 Packaging
 published: '2012-06-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: zc697332
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-semifinals-simon-hockwin-vs-patrick-plosser
 title: 'Semifinals: Simon Hockwin vs Patrick Plösser'
 published: '2002-09-29'
 column_slug: event-coverage

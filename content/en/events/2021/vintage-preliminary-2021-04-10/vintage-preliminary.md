@@ -2,7 +2,6 @@
 id: qm10r9k7
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-04-10/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nq6wvhwc
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/quarterfinals-fire-and-niceties
 title: 'Quarterfinals: Fire and Niceties'
 published: null
 column_slug: null

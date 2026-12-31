@@ -2,7 +2,6 @@
 id: revpkv1t
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-27-the-april-27-2016-update
 title: The April 27, 2016 Update
 published: '2016-04-27'
 column_slug: daily-magic-update

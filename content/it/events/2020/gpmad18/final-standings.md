@@ -2,7 +2,6 @@
 id: kcz786nd
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/final-standings
 title: Final Standings
 published: '2018-03-12'
 column_slug: null

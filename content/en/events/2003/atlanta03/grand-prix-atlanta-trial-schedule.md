@@ -2,7 +2,6 @@
 id: gpy4f784
 kind: event
 lang: en
-path: /en/events/2003/atlanta03/grand-prix-atlanta-trial-schedule
 title: Grand Prix - Atlanta Trial Schedule
 published: null
 column_slug: null

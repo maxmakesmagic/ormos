@@ -2,7 +2,6 @@
 id: shevkbbg
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-03-12'
 column_slug: null

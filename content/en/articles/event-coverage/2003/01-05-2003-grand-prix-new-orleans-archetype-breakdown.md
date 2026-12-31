@@ -2,7 +2,6 @@
 id: crmrnkw7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-2003-grand-prix-new-orleans-archetype-breakdown
 title: 2003 Grand Prix New Orleans Archetype Breakdown
 published: '2003-01-05'
 column_slug: event-coverage

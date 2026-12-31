@@ -2,7 +2,6 @@
 id: arktwsre
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/03-18-the-power-of-theft
 title: The Power of Theft
 published: '2008-03-18'
 column_slug: seriousfun

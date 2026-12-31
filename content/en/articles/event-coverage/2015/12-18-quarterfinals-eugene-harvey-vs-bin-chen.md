@@ -2,7 +2,6 @@
 id: zz6eq6xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-eugene-harvey-vs-bin-chen
 title: 'Quarterfinals: Eugene Harvey vs. Bin Chen'
 published: '2015-12-18'
 column_slug: event-coverage

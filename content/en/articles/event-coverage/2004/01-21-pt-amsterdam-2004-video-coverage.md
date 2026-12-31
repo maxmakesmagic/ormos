@@ -2,7 +2,6 @@
 id: x5q14xap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-21-pt-amsterdam-2004-video-coverage
 title: PT Amsterdam 2004 Video Coverage
 published: '2004-01-21'
 column_slug: event-coverage

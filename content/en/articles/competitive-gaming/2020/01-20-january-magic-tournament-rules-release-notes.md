@@ -2,7 +2,6 @@
 id: 5nnbhnst
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2020/01-20-january-magic-tournament-rules-release-notes
 title: January Magic Tournament Rules Release Notes
 published: '2020-01-20'
 column_slug: competitive-gaming

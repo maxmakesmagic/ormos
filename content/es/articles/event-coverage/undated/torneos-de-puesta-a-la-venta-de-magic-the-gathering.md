@@ -2,7 +2,6 @@
 id: 3x0m8ra8
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/torneos-de-puesta-a-la-venta-de-magic-the-gathering
 title: 'Torneos de puesta a la venta de Magic: The Gathering'
 published: null
 column_slug: event-coverage

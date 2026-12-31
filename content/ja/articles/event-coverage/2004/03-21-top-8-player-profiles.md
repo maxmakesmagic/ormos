@@ -2,7 +2,6 @@
 id: 2vrekfse
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/03-21-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2004-03-21'
 column_slug: event-coverage

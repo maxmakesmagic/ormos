@@ -2,7 +2,6 @@
 id: a6828awz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-round-1-toshiki-tsukamoto-vs-hisaya-tanaka
 title: 'Round 1: Toshiki Tsukamoto vs. Hisaya Tanaka'
 published: '2004-06-10'
 column_slug: event-coverage

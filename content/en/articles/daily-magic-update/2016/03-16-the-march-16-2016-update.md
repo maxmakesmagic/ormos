@@ -2,7 +2,6 @@
 id: jmwspymz
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-16-the-march-16-2016-update
 title: The March 16, 2016 Update
 published: '2016-03-16'
 column_slug: daily-magic-update

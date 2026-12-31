@@ -2,7 +2,6 @@
 id: y479j6e3
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-13-pairings
 title: Grand Prix Salt Lake City Round 13 Pairings
 published: '2012-04-01'
 column_slug: null

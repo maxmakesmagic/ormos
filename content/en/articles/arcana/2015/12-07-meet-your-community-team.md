@@ -2,7 +2,6 @@
 id: be1ksgmr
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-07-meet-your-community-team
 title: Meet Your Community Team!
 published: '2015-12-07'
 column_slug: arcana

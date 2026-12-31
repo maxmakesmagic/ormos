@@ -2,7 +2,6 @@
 id: ne6vqfrm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/08-26-the-power-that-is-equipment
 title: The Power That is Equipment
 published: '2005-08-26'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 0pzn3bjr
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-04-commander-2014-edition-tokens-part-2
 title: Commander (2014 Edition) Tokens, Part 2
 published: '2014-11-04'
 column_slug: arcana

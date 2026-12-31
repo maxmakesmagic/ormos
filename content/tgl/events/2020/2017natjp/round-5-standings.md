@@ -2,7 +2,6 @@
 id: 58150esp
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-09-09'
 column_slug: null

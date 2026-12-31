@@ -2,7 +2,6 @@
 id: 9mybnpg0
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/09-01-card-of-the-day-september-2004-2
 title: Card of the Day - September, 2004
 published: '2004-09-01'
 column_slug: cardoftheday

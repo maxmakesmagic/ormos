@@ -2,7 +2,6 @@
 id: 1cnfn0am
 kind: event
 lang: nob
-path: /nob/events/2022/competitive-standard-constructed-league-2018-04-19/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-04-19'
 column_slug: null

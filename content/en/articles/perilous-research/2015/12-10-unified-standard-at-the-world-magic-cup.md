@@ -2,7 +2,6 @@
 id: 52zq9s2m
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/12-10-unified-standard-at-the-world-magic-cup
 title: Unified Standard at the World Magic Cup
 published: '2015-12-10'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 915qe4d5
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/02-20-shadows-over-innistrad-rptq-decklists-berlin
 title: Shadows over Innistrad RPTQ Decklists Berlin
 published: '2016-02-20'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: q181s8q3
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-01-23'
 column_slug: null

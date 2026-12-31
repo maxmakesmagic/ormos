@@ -2,7 +2,6 @@
 id: hy7zj99s
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/top-5-cards
 title: Top 5 Cards
 published: '2015-06-14'
 column_slug: null

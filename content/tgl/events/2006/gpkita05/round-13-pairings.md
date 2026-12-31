@@ -2,7 +2,6 @@
 id: 46ngb5am
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

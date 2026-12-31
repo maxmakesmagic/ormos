@@ -2,7 +2,6 @@
 id: fy96ezy3
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/le-retour-des-morts-vivants
 title: Le retour des morts vivants
 published: null
 column_slug: null

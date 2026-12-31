@@ -2,7 +2,6 @@
 id: ngqrngd5
 kind: event
 lang: en
-path: /en/events/2007/gpams07/the-professors-field-journal
 title: The Professor's Field Journal
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ggh24cdr
 kind: event
 lang: ind
-path: /ind/events/2007/worlds07/team-draft-2-player-combinations
 title: 'Team Draft 2: Player Combinations'
 published: null
 column_slug: null

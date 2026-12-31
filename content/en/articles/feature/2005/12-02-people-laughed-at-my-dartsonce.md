@@ -2,7 +2,6 @@
 id: 47vzp7mm
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-02-people-laughed-at-my-dartsonce
 title: People Laughed At My Darts—Once
 published: '2005-12-02'
 column_slug: feature

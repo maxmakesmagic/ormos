@@ -2,7 +2,6 @@
 id: ksvf0k5b
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-6-results
 title: Grand Prix Melbourne Coverage Round 6 Results
 published: '2014-03-01'
 column_slug: null

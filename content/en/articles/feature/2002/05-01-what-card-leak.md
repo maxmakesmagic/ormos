@@ -2,7 +2,6 @@
 id: mktgz8bt
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-01-what-card-leak
 title: '"What Card Leak?"'
 published: '2002-05-01'
 column_slug: feature

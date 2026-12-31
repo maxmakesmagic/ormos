@@ -2,7 +2,6 @@
 id: gmhayg9k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/08-04-making-enemies
 title: Making Enemies
 published: '2014-08-04'
 column_slug: makingmagic

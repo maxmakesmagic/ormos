@@ -2,7 +2,6 @@
 id: p8d783eh
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

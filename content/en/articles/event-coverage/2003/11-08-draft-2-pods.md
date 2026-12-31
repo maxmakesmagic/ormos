@@ -2,7 +2,6 @@
 id: t86c6gnr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-draft-2-pods
 title: Draft 2 Pods
 published: '2003-11-08'
 column_slug: event-coverage

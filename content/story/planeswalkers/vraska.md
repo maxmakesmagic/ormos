@@ -2,7 +2,6 @@
 id: 837bx05j
 kind: story
 lang: en
-path: /story/planeswalkers/vraska
 title: VRASKA
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: fkrmn2hg
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-26-garruk-wildspeaker
 title: Garruk Wildspeaker
 published: '2009-01-26'
 column_slug: feature

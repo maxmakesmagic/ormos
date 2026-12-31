@@ -2,7 +2,6 @@
 id: tte414dp
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/top-20-fate-reforged-cards-for-standard
 title: Top 20 Fate Reforged cards for Standard
 published: '2015-02-14'
 column_slug: null

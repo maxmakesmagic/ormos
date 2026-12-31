@@ -2,7 +2,6 @@
 id: g64wywqe
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-alphabetaunlimited-com-vs-absolute
 title: 'Round 9: AlphaBetaUnlimited.com vs. Absolute'
 published: '2000-01-01'
 column_slug: feature

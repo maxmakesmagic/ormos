@@ -2,7 +2,6 @@
 id: j51tnjjk
 kind: event
 lang: de
-path: /de/events/2003/gpams03/team-list
 title: Team List
 published: null
 column_slug: null

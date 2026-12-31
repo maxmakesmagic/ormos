@@ -2,7 +2,6 @@
 id: 9nptmxcz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-15-results
 title: Round 15 Results
 published: '2003-08-08'
 column_slug: event-coverage

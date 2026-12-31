@@ -2,7 +2,6 @@
 id: spnb03g7
 kind: event
 lang: en
-path: /en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam
 title: Rietzl Sweeps to Victory in Amsterdam
 published: '2010-09-05'
 column_slug: null

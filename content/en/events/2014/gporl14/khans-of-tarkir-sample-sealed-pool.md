@@ -2,7 +2,6 @@
 id: pmafqtqf
 kind: event
 lang: en
-path: /en/events/2014/gporl14/khans-of-tarkir-sample-sealed-pool
 title: KHANS OF TARKIR - SAMPLE SEALED POOL
 published: '2014-10-04'
 column_slug: null

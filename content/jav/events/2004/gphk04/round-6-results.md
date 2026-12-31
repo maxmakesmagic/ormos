@@ -2,7 +2,6 @@
 id: denec9je
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

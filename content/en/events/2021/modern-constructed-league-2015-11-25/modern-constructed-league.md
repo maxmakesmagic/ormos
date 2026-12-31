@@ -2,7 +2,6 @@
 id: 5z5aqvkv
 kind: event
 lang: en
-path: /en/events/2021/modern-constructed-league-2015-11-25/modern-constructed-league
 title: Modern Constructed League
 published: '2015-11-25'
 column_slug: null

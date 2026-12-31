@@ -2,7 +2,6 @@
 id: n0a05cjv
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-01-form-of-a-dragon
 title: Form of… a Dragon!
 published: '2003-05-01'
 column_slug: feature

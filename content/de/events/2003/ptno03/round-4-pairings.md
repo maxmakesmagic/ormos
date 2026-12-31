@@ -2,7 +2,6 @@
 id: 8c9xj7jp
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

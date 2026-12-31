@@ -2,7 +2,6 @@
 id: wf13d285
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-11-photo-essay-out-and-about-at-the-community-cup
 title: 'Photo Essay: Out and About at the Community Cup'
 published: '2010-06-11'
 column_slug: event-coverage

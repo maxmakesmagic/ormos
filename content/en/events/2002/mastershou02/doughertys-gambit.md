@@ -2,7 +2,6 @@
 id: 0st3y3vx
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/doughertys-gambit
 title: Dougherty's Gambit
 published: null
 column_slug: null

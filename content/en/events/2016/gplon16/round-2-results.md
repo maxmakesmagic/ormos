@@ -2,7 +2,6 @@
 id: 2vv10qkp
 kind: event
 lang: en
-path: /en/events/2016/gplon16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-10-08'
 column_slug: null

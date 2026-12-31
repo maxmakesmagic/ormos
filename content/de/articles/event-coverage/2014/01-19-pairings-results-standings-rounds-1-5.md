@@ -2,7 +2,6 @@
 id: 05vz6bpq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/01-19-pairings-results-standings-rounds-1-5
 title: Pairings, Results & Standings (Rounds 1-5)
 published: '2014-01-19'
 column_slug: event-coverage

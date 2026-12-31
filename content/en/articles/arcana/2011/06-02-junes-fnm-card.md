@@ -2,7 +2,6 @@
 id: chq3jxng
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-02-junes-fnm-card
 title: June's FNM Card
 published: '2011-06-02'
 column_slug: arcana

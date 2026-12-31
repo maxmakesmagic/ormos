@@ -2,7 +2,6 @@
 id: p96b2e40
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-02-21'
 column_slug: null

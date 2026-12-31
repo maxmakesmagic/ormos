@@ -2,7 +2,6 @@
 id: kfzvgg35
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-2015-world-magic-cup-preview
 title: 2015 World Magic Cup Preview
 published: '2015-12-07'
 column_slug: feature

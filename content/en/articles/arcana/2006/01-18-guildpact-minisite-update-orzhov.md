@@ -2,7 +2,6 @@
 id: 372abgdq
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-18-guildpact-minisite-update-orzhov
 title: 'Guildpact Minisite Update: Orzhov'
 published: '2006-01-18'
 column_slug: arcana

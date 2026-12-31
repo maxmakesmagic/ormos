@@ -2,7 +2,6 @@
 id: kzazj78d
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/03-06-always-be-closing
 title: ALWAYS BE CLOSING
 published: '2014-03-06'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: 86qbknn7
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/03-04-an-etherium-tale
 title: An Etherium Tale
 published: '2009-03-04'
 column_slug: savortheflavor

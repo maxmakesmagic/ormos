@@ -2,7 +2,6 @@
 id: dg5xntd6
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

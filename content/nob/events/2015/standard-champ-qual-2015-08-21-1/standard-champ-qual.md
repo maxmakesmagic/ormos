@@ -2,7 +2,6 @@
 id: mgmdpgdr
 kind: event
 lang: nob
-path: /nob/events/2015/standard-champ-qual-2015-08-21-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-08-21'
 column_slug: null

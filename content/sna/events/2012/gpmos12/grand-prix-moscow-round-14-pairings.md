@@ -2,7 +2,6 @@
 id: y9e44g68
 kind: event
 lang: sna
-path: /sna/events/2012/gpmos12/grand-prix-moscow-round-14-pairings
 title: Grand Prix Moscow Round 14 Pairings
 published: '2012-09-16'
 column_slug: null

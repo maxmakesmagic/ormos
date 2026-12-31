@@ -2,7 +2,6 @@
 id: 8cc71n0y
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-08-06'
 column_slug: null

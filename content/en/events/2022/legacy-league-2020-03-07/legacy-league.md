@@ -2,7 +2,6 @@
 id: 85rv28g2
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2020-03-07/legacy-league
 title: Legacy League
 published: '2020-03-07'
 column_slug: null

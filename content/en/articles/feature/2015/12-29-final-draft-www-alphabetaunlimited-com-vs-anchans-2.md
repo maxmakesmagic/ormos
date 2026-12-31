@@ -2,7 +2,6 @@
 id: bkv9fa3y
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-final-draft-www-alphabetaunlimited-com-vs-anchans-2
 title: 'Final Draft: www.alphabetaunlimited.com/ VS Anchans'
 published: '2015-12-29'
 column_slug: feature

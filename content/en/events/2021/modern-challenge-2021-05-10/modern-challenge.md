@@ -2,7 +2,6 @@
 id: pnex9v01
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-05-10/modern-challenge
 title: Modern Challenge
 published: '2021-05-10'
 column_slug: null

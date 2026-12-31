@@ -2,7 +2,6 @@
 id: d6wzssc0
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-round-9-bubble-match-round-up
 title: ROUND 9 BUBBLE MATCH ROUND-UP
 published: '2014-05-24'
 column_slug: feature

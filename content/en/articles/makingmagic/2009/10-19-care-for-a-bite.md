@@ -2,7 +2,6 @@
 id: 7ew8mhw2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/10-19-care-for-a-bite
 title: Care for a Bite?
 published: '2009-10-19'
 column_slug: makingmagic

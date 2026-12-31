@@ -2,7 +2,6 @@
 id: y7vrjvjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-top-5-cards
 title: TOP 5 CARDS
 published: '2013-11-07'
 column_slug: event-coverage

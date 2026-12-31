@@ -2,7 +2,6 @@
 id: qd1f75t2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-04-four-color-doran
 title: Four-Color Doran
 published: '2009-03-04'
 column_slug: daily-deck

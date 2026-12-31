@@ -2,7 +2,6 @@
 id: ne2y8zwd
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/12-03-tis-the-spike-season
 title: Tis the Spike Season
 published: '2009-12-03'
 column_slug: from-the-lab

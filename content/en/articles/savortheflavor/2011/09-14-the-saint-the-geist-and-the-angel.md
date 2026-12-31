@@ -2,7 +2,6 @@
 id: d4dv5tsh
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/09-14-the-saint-the-geist-and-the-angel
 title: The Saint, the Geist, and the Angel
 published: '2011-09-14'
 column_slug: savortheflavor

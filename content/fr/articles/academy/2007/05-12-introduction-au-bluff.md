@@ -2,7 +2,6 @@
 id: r10zhqha
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/05-12-introduction-au-bluff
 title: Introduction au bluff
 published: '2007-05-12'
 column_slug: academy

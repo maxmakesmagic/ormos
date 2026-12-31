@@ -2,7 +2,6 @@
 id: zf816h6y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-atlantic-city-round-16-results
 title: Grand Prix Atlantic City Round 16 Results
 published: '2013-01-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 035akk6d
 kind: event
 lang: en
-path: /en/events/2008/ptber08/grand-prix-trial-extended
 title: Grand Prix Trial - Extended
 published: null
 column_slug: null

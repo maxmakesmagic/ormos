@@ -2,7 +2,6 @@
 id: 6qa7qmv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-john-ou-vs-kim-brebach
 title: 'Round 6 Feature Match: John Ou vs. Kim Brebach'
 published: '2000-01-01'
 column_slug: event-coverage

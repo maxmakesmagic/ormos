@@ -2,7 +2,6 @@
 id: pg4q399b
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-4-yellow-results
 title: Grand Prix Philadelphia Round 4 Yellow Results
 published: '2012-10-27'
 column_slug: null

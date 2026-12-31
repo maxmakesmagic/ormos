@@ -2,7 +2,6 @@
 id: 9982kn7r
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/06-10-unsealing-shadowmoor
 title: Unsealing Shadowmoor
 published: '2008-06-10'
 column_slug: limitedinformation

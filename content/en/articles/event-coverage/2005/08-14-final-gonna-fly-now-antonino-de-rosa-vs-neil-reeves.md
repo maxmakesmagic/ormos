@@ -2,7 +2,6 @@
 id: kgpc6nnm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-final-gonna-fly-now-antonino-de-rosa-vs-neil-reeves
 title: 'Final: Gonna Fly Now: Antonino De Rosa vs. Neil Reeves'
 published: '2005-08-14'
 column_slug: event-coverage

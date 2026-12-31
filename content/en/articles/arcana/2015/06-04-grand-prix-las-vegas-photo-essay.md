@@ -2,7 +2,6 @@
 id: 52cyj6cs
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-04-grand-prix-las-vegas-photo-essay
 title: Grand Prix Las Vegas Photo Essay
 published: '2015-06-04'
 column_slug: arcana

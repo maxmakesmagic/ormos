@@ -2,7 +2,6 @@
 id: gask8rxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-12-feature-match-2
 title: 'Round 12 Feature Match:'
 published: '2004-03-28'
 column_slug: event-coverage

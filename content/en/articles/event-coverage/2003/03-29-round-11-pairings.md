@@ -2,7 +2,6 @@
 id: 73sc0tjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-11-pairings
 title: Round 11 Pairings
 published: '2003-03-29'
 column_slug: event-coverage

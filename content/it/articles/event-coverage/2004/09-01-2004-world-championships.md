@@ -2,7 +2,6 @@
 id: 1dn1wv4a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/09-01-2004-world-championships
 title: 2004 World Championships
 published: '2004-09-01'
 column_slug: event-coverage

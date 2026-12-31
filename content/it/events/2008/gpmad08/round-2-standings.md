@@ -2,7 +2,6 @@
 id: 16h2c6t1
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

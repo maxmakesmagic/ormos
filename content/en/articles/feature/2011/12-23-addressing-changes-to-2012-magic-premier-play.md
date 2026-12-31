@@ -2,7 +2,6 @@
 id: m0krk7qz
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-23-addressing-changes-to-2012-magic-premier-play
 title: Addressing Changes to 2012 Magic Premier Play
 published: '2011-12-23'
 column_slug: feature

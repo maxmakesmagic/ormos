@@ -2,7 +2,6 @@
 id: 5jz90mcx
 kind: article
 lang: en
-path: /en/articles/feature/1999/07-17-preparing-to-judge-and-organize-a-tournament
 title: Preparing to Judge (and Organize) a Tournament
 published: '1999-07-17'
 column_slug: feature

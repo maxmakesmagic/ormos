@@ -2,7 +2,6 @@
 id: eygafrqr
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/05-31-pride-of-the-kraul
 title: Pride of the Kraul
 published: '2017-05-31'
 column_slug: magic-story

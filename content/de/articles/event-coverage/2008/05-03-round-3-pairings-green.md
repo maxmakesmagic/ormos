@@ -2,7 +2,6 @@
 id: 6ymwvv6j
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-03-round-3-pairings-green
 title: Round 3 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

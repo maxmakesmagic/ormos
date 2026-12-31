@@ -2,7 +2,6 @@
 id: gbfdt612
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-15-wallpaper-of-the-week-scent-of-nightshade
 title: 'Wallpaper of the Week: Scent of Nightshade'
 published: '2011-04-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7szbv5pj
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-15-inside-r-d-battle-for-zendikareldrazi-and-zendikar
 title: 'Inside R&D: Battle for Zendikar—Eldrazi and Zendikar'
 published: '2015-10-15'
 column_slug: arcana

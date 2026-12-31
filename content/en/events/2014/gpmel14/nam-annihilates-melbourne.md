@@ -2,7 +2,6 @@
 id: 55wdcrtv
 kind: event
 lang: en
-path: /en/events/2014/gpmel14/nam-annihilates-melbourne
 title: Nam Annihilates Melbourne!
 published: '2014-03-01'
 column_slug: null

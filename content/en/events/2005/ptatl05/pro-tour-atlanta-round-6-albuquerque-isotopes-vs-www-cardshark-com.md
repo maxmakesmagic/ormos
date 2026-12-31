@@ -2,7 +2,6 @@
 id: kc5g1x92
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-6-albuquerque-isotopes-vs-www-cardshark-com
 title: 'Pro Tour Atlanta Round 6: Albuquerque Isotopes vs. www.cardshark.com'
 published: null
 column_slug: null

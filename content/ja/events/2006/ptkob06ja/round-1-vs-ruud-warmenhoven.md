@@ -2,7 +2,6 @@
 id: m5qev9jc
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-1-vs-ruud-warmenhoven
 title: 'Round 1: 大礒 正嗣(広島) vs. Ruud Warmenhoven(オランダ)'
 published: null
 column_slug: null

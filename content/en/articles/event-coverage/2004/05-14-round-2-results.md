@@ -2,7 +2,6 @@
 id: zsnp860k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-round-2-results
 title: Round 2 Results
 published: '2004-05-14'
 column_slug: event-coverage

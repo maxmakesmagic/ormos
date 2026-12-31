@@ -2,7 +2,6 @@
 id: gxkyjepf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-17-som-block-constructed-daily-228299911
 title: 'SOM Block Constructed Daily #228299911'
 published: '2011-04-17'
 column_slug: magic-online-results

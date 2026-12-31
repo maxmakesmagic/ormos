@@ -2,7 +2,6 @@
 id: 2exxpxfz
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-11-tsuyoshi-fujita-vs-kazumasa-shiki
 title: 'Round 11: Tsuyoshi Fujita vs. Kazumasa Shiki'
 published: null
 column_slug: null

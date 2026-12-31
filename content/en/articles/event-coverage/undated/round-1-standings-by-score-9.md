@@ -2,7 +2,6 @@
 id: gxpa9ta4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-standings-by-score-9
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

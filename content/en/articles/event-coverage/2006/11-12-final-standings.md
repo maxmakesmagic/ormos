@@ -2,7 +2,6 @@
 id: 724t166p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-final-standings
 title: Final Standings
 published: '2006-11-12'
 column_slug: event-coverage

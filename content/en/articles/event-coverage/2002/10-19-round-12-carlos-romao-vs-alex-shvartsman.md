@@ -2,7 +2,6 @@
 id: sx10h6g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-12-carlos-romao-vs-alex-shvartsman
 title: 'Round 12: Carlos Romao vs. Alex Shvartsman'
 published: '2002-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m0qheq2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-team-draft-3-usa-vs-japan
 title: 'Team Draft 3: USA vs. Japan'
 published: '2003-08-09'
 column_slug: event-coverage

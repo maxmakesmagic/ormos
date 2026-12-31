@@ -2,7 +2,6 @@
 id: 7vg863k3
 kind: article
 lang: en
-path: /en/articles/announcements/2023/06-06-the-lord-of-the-rings-tales-of-middle-earthtm-jumpstart-booster-contents
 title: 'The Lord of the Rings: Tales of Middle-earth™ Jumpstart Booster Contents'
 published: '2023-06-06'
 column_slug: announcements

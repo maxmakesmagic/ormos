@@ -2,7 +2,6 @@
 id: 1n1rst1a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-5-black-results
 title: Grand Prix Nagoya 2014 Coverage Round 5 Black Results
 published: '2014-04-12'
 column_slug: event-coverage

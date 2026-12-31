@@ -2,7 +2,6 @@
 id: 4hweh7wj
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-15-dragons-of-tarkir-ptq-dothan
 title: Dragons of Tarkir PTQ Dothan
 published: '2015-01-15'
 column_slug: ptq-top-8-decklists

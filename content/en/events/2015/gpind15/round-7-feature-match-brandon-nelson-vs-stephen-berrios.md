@@ -2,7 +2,6 @@
 id: pww4mzrg
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-7-feature-match-brandon-nelson-vs-stephen-berrios
 title: 'Round 7 Feature Match: Brandon Nelson vs. Stephen Berrios'
 published: '2015-10-31'
 column_slug: null

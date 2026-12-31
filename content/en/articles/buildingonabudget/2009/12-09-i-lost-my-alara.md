@@ -2,7 +2,6 @@
 id: 9js4ttvn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/12-09-i-lost-my-alara
 title: I Lost My Alara
 published: '2009-12-09'
 column_slug: buildingonabudget

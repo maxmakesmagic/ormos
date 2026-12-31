@@ -2,7 +2,6 @@
 id: ebvk7mh7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/06-01-world-magic-quart
 title: World Magic Quart
 published: '2012-06-01'
 column_slug: theweekthatwas

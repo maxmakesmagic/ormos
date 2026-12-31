@@ -2,7 +2,6 @@
 id: 2f726y0d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/03-12-adventures-in-game-day
 title: Adventures in Game Day
 published: '2010-03-12'
 column_slug: theweekthatwas

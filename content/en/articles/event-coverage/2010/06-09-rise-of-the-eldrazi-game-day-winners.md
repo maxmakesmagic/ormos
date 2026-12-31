@@ -2,7 +2,6 @@
 id: 3gha7aes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-09-rise-of-the-eldrazi-game-day-winners
 title: Rise of the Eldrazi Game Day Winners
 published: '2010-06-09'
 column_slug: event-coverage

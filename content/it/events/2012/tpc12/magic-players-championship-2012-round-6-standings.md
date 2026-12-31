@@ -2,7 +2,6 @@
 id: pp442v11
 kind: event
 lang: it
-path: /it/events/2012/tpc12/magic-players-championship-2012-round-6-standings
 title: Magic Players Championship 2012 Round 6 Standings
 published: '2012-08-29'
 column_slug: null

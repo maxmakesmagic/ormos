@@ -2,7 +2,6 @@
 id: t7hcpt3r
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-9-2
 title: 'Round 9:'
 published: null
 column_slug: null

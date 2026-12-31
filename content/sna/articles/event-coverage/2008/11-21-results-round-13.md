@@ -2,7 +2,6 @@
 id: 56jn13az
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-results-round-13
 title: Results Round 13
 published: '2008-11-21'
 column_slug: event-coverage

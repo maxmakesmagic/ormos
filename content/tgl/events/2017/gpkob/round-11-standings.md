@@ -2,7 +2,6 @@
 id: 1tfgpvj4
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jqf9811y
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-round-5-feature-match
 title: ROUND 5 FEATURE MATCH
 published: '2014-05-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: teg76gcb
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-07-26'
 column_slug: null

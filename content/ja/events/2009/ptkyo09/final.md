@@ -2,7 +2,6 @@
 id: 5p3q707s
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/final
 title: Final
 published: null
 column_slug: null

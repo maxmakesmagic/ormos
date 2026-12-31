@@ -2,7 +2,6 @@
 id: w8608mrq
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-09-07'
 column_slug: null

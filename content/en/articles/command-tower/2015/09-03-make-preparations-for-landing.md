@@ -2,7 +2,6 @@
 id: bqe1hx2k
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/09-03-make-preparations-for-landing
 title: Make Preparations for Landing
 published: '2015-09-03'
 column_slug: command-tower

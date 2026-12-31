@@ -2,7 +2,6 @@
 id: t2pnpwkw
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2018-01-15/legacy-challenge
 title: Legacy Challenge
 published: '2018-01-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g8s5vrvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-sigurd-eskeland-vs-svend-geertsen
 title: 'Round 11: Sigurd Eskeland vs. Svend Geertsen'
 published: '2000-01-01'
 column_slug: event-coverage

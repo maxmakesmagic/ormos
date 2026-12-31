@@ -2,7 +2,6 @@
 id: y5s2khah
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-02-12'
 column_slug: null

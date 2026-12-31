@@ -2,7 +2,6 @@
 id: a37ht19g
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/grand-prix-stockholm-2016-fact-sheet
 title: GRAND PRIX STOCKHOLM 2016 FACT SHEET
 published: null
 column_slug: null

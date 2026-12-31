@@ -2,7 +2,6 @@
 id: 7tjz94ye
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/feature
 title: Feature
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3my6z7cp
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-08-09'
 column_slug: null

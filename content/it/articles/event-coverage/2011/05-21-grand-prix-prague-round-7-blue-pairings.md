@@ -2,7 +2,6 @@
 id: n5kejctv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/05-21-grand-prix-prague-round-7-blue-pairings
 title: Grand Prix Prague Round 7 Blue Pairings
 published: '2011-05-21'
 column_slug: event-coverage

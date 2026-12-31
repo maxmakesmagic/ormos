@@ -2,7 +2,6 @@
 id: 7jg7vnny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-03-building-the-new-extended-part-3
 title: 'Building the New Extended: Part 3'
 published: '2002-06-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c70tgg9k
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

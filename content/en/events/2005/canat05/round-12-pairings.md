@@ -2,7 +2,6 @@
 id: berzx3b3
 kind: event
 lang: en
-path: /en/events/2005/canat05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

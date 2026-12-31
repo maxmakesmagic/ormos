@@ -2,7 +2,6 @@
 id: zmtw0521
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/07-17-san-diego-potpourri
 title: San Diego Potpourri
 published: '2015-07-17'
 column_slug: theweekthatwas

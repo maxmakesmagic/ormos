@@ -2,7 +2,6 @@
 id: cctav45x
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-9-results-blue
 title: Grand Prix Lisbon 05 - Round 9 Results (Blue)
 published: null
 column_slug: null

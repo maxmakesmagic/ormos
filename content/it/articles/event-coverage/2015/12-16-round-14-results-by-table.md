@@ -2,7 +2,6 @@
 id: f4tpy7gx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-14-results-by-table
 title: Round 14 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

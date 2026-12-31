@@ -2,7 +2,6 @@
 id: 9e5ea6jx
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-05-27'
 column_slug: null

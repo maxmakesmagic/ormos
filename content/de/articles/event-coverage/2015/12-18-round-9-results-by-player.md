@@ -2,7 +2,6 @@
 id: aefxzxtg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-18-round-9-results-by-player
 title: Round 9 Results by Player
 published: '2015-12-18'
 column_slug: event-coverage

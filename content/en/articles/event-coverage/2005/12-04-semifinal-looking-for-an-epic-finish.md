@@ -2,7 +2,6 @@
 id: 88vr78vr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-semifinal-looking-for-an-epic-finish
 title: 'Semifinal: Looking for an Epic Finish'
 published: '2005-12-04'
 column_slug: event-coverage

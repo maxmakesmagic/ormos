@@ -2,7 +2,6 @@
 id: dvm3d2tf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-22-round-10-standings
 title: Round 10 Standings
 published: '2003-03-22'
 column_slug: event-coverage

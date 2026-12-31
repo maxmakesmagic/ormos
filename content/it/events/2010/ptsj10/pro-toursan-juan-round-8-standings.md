@@ -2,7 +2,6 @@
 id: r158ps5f
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-8-standings
 title: Pro Tour–San Juan Round 8 Standings
 published: '2010-05-28'
 column_slug: null

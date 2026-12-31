@@ -2,7 +2,6 @@
 id: vm8fj4ts
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-11-standings
 title: Round 11 Standings
 published: '2018-06-29'
 column_slug: null

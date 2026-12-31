@@ -2,7 +2,6 @@
 id: x8eytpre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-feature-match-decklist-ben-rubin-vs-gerard-fabiano
 title: 'Feature Match Decklist: Ben Rubin vs Gerard Fabiano'
 published: '2003-12-13'
 column_slug: event-coverage

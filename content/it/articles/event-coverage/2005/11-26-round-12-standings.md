@@ -2,7 +2,6 @@
 id: 61ktmt2g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-26-round-12-standings
 title: Round 12 Standings
 published: '2005-11-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: atsk6t90
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-9-feature-match
 title: ROUND 9 FEATURE MATCH
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7h7s29yx
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/07-06-campaign-of-vengeance
 title: Campaign of Vengeance
 published: '2016-07-06'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: rvyqdjng
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-7-results
 title: Round 7 Results
 published: '2010-07-24'
 column_slug: null

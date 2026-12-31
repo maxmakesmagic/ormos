@@ -2,7 +2,6 @@
 id: jw7ewzzh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-9-eugene-harvey-vs-jeff-cunningham
 title: 'Round 9: Eugene Harvey vs. Jeff Cunningham'
 published: '2002-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vh7fgy79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-round-11-no-retreat-no-surrender
 title: '2008 Worlds Round 11: No Retreat, No Surrender'
 published: '2008-12-12'
 column_slug: event-coverage

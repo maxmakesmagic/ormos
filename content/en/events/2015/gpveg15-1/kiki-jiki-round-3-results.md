@@ -2,7 +2,6 @@
 id: 52mskv4e
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-3-results
 title: KIKI-JIKI ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

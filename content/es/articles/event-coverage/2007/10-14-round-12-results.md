@@ -2,7 +2,6 @@
 id: j2zq5syt
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/10-14-round-12-results
 title: Round 12 Results
 published: '2007-10-14'
 column_slug: event-coverage

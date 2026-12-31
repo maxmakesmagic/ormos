@@ -2,7 +2,6 @@
 id: 78fk7sqx
 kind: event
 lang: en
-path: /en/events/2014/ptm15/quick-question-2
 title: 'QUICK QUESTION #2'
 published: '2014-08-02'
 column_slug: null

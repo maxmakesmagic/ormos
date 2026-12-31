@@ -2,7 +2,6 @@
 id: s7q2q7nz
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

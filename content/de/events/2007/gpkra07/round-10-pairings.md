@@ -2,7 +2,6 @@
 id: dsj4xbxa
 kind: event
 lang: de
-path: /de/events/2007/gpkra07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

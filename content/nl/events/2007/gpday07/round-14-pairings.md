@@ -2,7 +2,6 @@
 id: zzv4brt4
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

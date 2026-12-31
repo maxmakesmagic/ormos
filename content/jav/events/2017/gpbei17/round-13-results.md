@@ -2,7 +2,6 @@
 id: 7aq4pafq
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-05-07'
 column_slug: null

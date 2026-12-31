@@ -2,7 +2,6 @@
 id: v23w61kb
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-13-standings-2
 title: Round 13 Standings
 published: null
 column_slug: null

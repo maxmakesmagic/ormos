@@ -2,7 +2,6 @@
 id: bya6ah94
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-05-01'
 column_slug: null

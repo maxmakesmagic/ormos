@@ -2,7 +2,6 @@
 id: tpjgyf68
 kind: event
 lang: dan
-path: /dan/events/2012/gpsan12/grand-prix-san-antonio-round-8-pairings
 title: Grand Prix San Antonio Round 8 Pairings
 published: '2012-11-24'
 column_slug: null

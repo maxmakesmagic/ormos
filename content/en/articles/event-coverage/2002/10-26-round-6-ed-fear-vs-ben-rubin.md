@@ -2,7 +2,6 @@
 id: k6c7a1fk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-6-ed-fear-vs-ben-rubin
 title: 'Round 6: Ed Fear vs. Ben Rubin'
 published: '2002-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xcjv19h7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/09-29-domo-arigato-mr-roboto-2
 title: Domo Arigato, Mr. Roboto
 published: '2003-09-29'
 column_slug: makingmagic

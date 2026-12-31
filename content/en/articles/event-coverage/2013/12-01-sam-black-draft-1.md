@@ -2,7 +2,6 @@
 id: 675eryq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-sam-black-draft-1
 title: Sam Black - Draft 1
 published: '2013-12-01'
 column_slug: event-coverage

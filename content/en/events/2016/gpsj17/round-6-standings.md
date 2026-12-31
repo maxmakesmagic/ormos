@@ -2,7 +2,6 @@
 id: rvg9qp7m
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-01-28'
 column_slug: null

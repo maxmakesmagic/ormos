@@ -2,7 +2,6 @@
 id: j06n8zxq
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-4-green-white-gaining-momentum
 title: 'Round 4: Green-white Gaining Momentum'
 published: null
 column_slug: null

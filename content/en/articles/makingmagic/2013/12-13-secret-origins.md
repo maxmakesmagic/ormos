@@ -2,7 +2,6 @@
 id: 4an2rs9m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-13-secret-origins
 title: Secret Origins
 published: '2013-12-13'
 column_slug: makingmagic

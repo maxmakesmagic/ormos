@@ -2,7 +2,6 @@
 id: gfqs7cgs
 kind: event
 lang: en
-path: /en/events/2014/gppar14/day-2-coverage-of-grand-prix-paris-2014
 title: Day 2 Coverage of Grand Prix Paris 2014
 published: '2014-02-16'
 column_slug: null

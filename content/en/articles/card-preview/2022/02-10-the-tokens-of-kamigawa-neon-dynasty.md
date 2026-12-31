@@ -2,7 +2,6 @@
 id: 72wf5kng
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/02-10-the-tokens-of-kamigawa-neon-dynasty
 title: 'The Tokens of Kamigawa: Neon Dynasty'
 published: '2022-02-10'
 column_slug: card-preview

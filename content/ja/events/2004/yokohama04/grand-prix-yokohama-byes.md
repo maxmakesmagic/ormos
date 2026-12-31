@@ -2,7 +2,6 @@
 id: 3ywdtbrf
 kind: event
 lang: ja
-path: /ja/events/2004/yokohama04/grand-prix-yokohama-byes
 title: Grand Prix Yokohama Byes
 published: null
 column_slug: null

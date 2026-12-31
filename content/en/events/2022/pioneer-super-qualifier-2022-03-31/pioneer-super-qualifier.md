@@ -2,7 +2,6 @@
 id: fr277r3k
 kind: event
 lang: en
-path: /en/events/2022/pioneer-super-qualifier-2022-03-31/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2022-03-31'
 column_slug: null

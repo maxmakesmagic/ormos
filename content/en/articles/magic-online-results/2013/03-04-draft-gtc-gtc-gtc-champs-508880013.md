@@ -2,7 +2,6 @@
 id: mbjjh5dm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/03-04-draft-gtc-gtc-gtc-champs-508880013
 title: 'Draft GTC GTC GTC Champs #508880013'
 published: '2013-03-04'
 column_slug: magic-online-results

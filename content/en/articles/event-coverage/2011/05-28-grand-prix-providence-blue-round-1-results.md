@@ -2,7 +2,6 @@
 id: 0sp6rcrm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-1-results
 title: Grand Prix Providence Blue Round 1 Results
 published: '2011-05-28'
 column_slug: event-coverage

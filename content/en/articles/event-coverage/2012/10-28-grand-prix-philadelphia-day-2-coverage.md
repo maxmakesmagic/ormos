@@ -2,7 +2,6 @@
 id: e5v1hw86
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-day-2-coverage
 title: Grand Prix Philadelphia Day 2 Coverage
 published: '2012-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: db40vhcx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/03-04-nuts-bolts-16-play-boosters
 title: 'Nuts & Bolts #16: Play Boosters'
 published: '2024-03-04'
 column_slug: makingmagic

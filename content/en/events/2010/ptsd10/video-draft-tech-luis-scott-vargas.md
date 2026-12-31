@@ -2,7 +2,6 @@
 id: 5v9nq77q
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-draft-tech-luis-scott-vargas
 title: 'Video Draft Tech: Luis Scott-Vargas'
 published: '2010-02-20'
 column_slug: null

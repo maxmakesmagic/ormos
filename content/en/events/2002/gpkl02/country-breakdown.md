@@ -2,7 +2,6 @@
 id: 4mp92e8d
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

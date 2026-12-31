@@ -2,7 +2,6 @@
 id: 8vt49cr5
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-5-standings
 title: Magic Online Championship Round 5 Standings
 published: '2013-02-22'
 column_slug: null

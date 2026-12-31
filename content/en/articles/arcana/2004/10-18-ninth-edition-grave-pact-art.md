@@ -2,7 +2,6 @@
 id: y6qae5pf
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-18-ninth-edition-grave-pact-art
 title: Ninth Edition Grave Pact Art
 published: '2004-10-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9bde5ycj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-11-mtg-daily-arcana-1470
 title: mtg_daily_arcana_1470
 published: '2014-04-11'
 column_slug: arcana

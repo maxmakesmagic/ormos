@@ -2,7 +2,6 @@
 id: h56hzwp2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-27-lyzolda-and-the-dagger
 title: Lyzolda and the Dagger
 published: '2006-04-27'
 column_slug: arcana

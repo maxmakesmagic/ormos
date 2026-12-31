@@ -2,7 +2,6 @@
 id: hnzzfe2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-feature-player-of-the-year-shuhei-nakamura
 title: '2008 Worlds Feature: Player of the Year - Shuhei Nakamura'
 published: '2008-12-13'
 column_slug: event-coverage

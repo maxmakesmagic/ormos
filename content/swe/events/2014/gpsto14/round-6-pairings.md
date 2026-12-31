@@ -2,7 +2,6 @@
 id: jqntyx9p
 kind: event
 lang: swe
-path: /swe/events/2014/gpsto14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kc7jhedr
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-overview
 title: Grinder Overview
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j5qxk1w6
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-3-standings
 title: Grand Prix Gothenburg Round 3 Standings
 published: '2013-06-08'
 column_slug: event-coverage

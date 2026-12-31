@@ -2,7 +2,6 @@
 id: 3whr8dwg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-2011-world-championships-round-1-team-standings
 title: 2011 World Championships Round 1 Team Standings
 published: '2011-11-17'
 column_slug: event-coverage

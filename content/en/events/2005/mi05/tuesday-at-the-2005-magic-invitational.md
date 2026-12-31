@@ -2,7 +2,6 @@
 id: 8smjadbk
 kind: event
 lang: en
-path: /en/events/2005/mi05/tuesday-at-the-2005-magic-invitational
 title: Tuesday at the 2005 Magic Invitational
 published: null
 column_slug: null

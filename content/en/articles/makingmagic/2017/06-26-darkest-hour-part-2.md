@@ -2,7 +2,6 @@
 id: n11km5f2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/06-26-darkest-hour-part-2
 title: Darkest Hour, Part 2
 published: '2017-06-26'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ryyygc9p
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-04-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bta8smfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-6-standings
 title: Round 6 Standings
 published: '2003-02-22'
 column_slug: event-coverage

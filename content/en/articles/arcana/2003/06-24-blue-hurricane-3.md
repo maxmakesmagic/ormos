@@ -2,7 +2,6 @@
 id: wfmgc1kq
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-24-blue-hurricane-3
 title: Blue Hurricane
 published: '2003-06-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sv3cjwrj
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-4-pairings-blue
 title: Grand Prix Lisbon 05 - Round 4 Pairings (Blue)
 published: '2005-04-23'
 column_slug: event-coverage

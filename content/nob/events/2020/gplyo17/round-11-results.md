@@ -2,7 +2,6 @@
 id: kay2y5eq
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-11-26'
 column_slug: null

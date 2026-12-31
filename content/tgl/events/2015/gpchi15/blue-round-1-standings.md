@@ -2,7 +2,6 @@
 id: hfw48jz8
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-1-standings
 title: BLUE ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

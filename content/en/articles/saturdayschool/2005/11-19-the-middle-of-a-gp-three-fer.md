@@ -2,7 +2,6 @@
 id: hdj9hnxa
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/11-19-the-middle-of-a-gp-three-fer
 title: The Middle of a GP Three-fer
 published: '2005-11-19'
 column_slug: saturdayschool

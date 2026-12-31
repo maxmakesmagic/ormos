@@ -2,7 +2,6 @@
 id: c6wsm1xx
 kind: event
 lang: jav
-path: /jav/events/2011/gppra11/grand-prix-prague-round-6-green-results
 title: Grand Prix Prague Round 6 Green Results
 published: '2011-05-21'
 column_slug: null

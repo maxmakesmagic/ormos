@@ -2,7 +2,6 @@
 id: 9g4f3dvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-02-magic-2011-buy-a-box-promotion
 title: Magic 2011 Buy a Box Promotion
 published: '2010-07-02'
 column_slug: event-coverage

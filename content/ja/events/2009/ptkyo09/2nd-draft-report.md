@@ -2,7 +2,6 @@
 id: wnd7gmax
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/2nd-draft-report
 title: 2nd Draft Report
 published: '2009-02-28'
 column_slug: null

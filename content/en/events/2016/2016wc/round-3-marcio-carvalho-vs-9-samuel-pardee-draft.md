@@ -2,7 +2,6 @@
 id: dvv85ax4
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-3-marcio-carvalho-vs-9-samuel-pardee-draft
 title: 'Round 3: Márcio Carvalho vs. (9) Samuel Pardee (Draft)'
 published: '2016-09-01'
 column_slug: null

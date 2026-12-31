@@ -2,7 +2,6 @@
 id: 4njp7vej
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/02-08-mtg-arena-state-of-the-game-kamigawa-neon-dynasty
 title: 'MTG Arena: State of the Game – Kamigawa: Neon Dynasty'
 published: '2022-02-08'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 5t23d6h9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/10-20-building-on-a-budget-budget-beatdown
 title: Building On A Budget - Budget Beatdown
 published: '2003-10-20'
 column_slug: buildingonabudget

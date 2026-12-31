@@ -2,7 +2,6 @@
 id: fx02g8v1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/01-09-developing-indestructibility
 title: Developing Indestructibility
 published: '2004-01-09'
 column_slug: latestdevelopments

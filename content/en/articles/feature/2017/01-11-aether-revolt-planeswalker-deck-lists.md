@@ -2,7 +2,6 @@
 id: 223k4r85
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-11-aether-revolt-planeswalker-deck-lists
 title: Aether Revolt Planeswalker Deck Lists
 published: '2017-01-11'
 column_slug: feature

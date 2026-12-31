@@ -2,7 +2,6 @@
 id: daw9mt1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-3-antoine-menard-vs-bram-snepvangers
 title: 'Feature Match Round 3: Antoine Menard vs. Bram Snepvangers'
 published: '2003-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jc78y03s
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-20-aggro-black-green
 title: Aggro Black-Green
 published: '2009-03-20'
 column_slug: feature

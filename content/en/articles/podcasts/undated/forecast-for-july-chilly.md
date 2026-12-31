@@ -2,7 +2,6 @@
 id: vep40cw9
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/forecast-for-july-chilly
 title: 'Forecast for July: Chilly'
 published: null
 column_slug: podcasts

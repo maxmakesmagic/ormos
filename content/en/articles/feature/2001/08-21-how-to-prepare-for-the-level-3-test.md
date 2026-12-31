@@ -2,7 +2,6 @@
 id: eg8xtp6w
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-21-how-to-prepare-for-the-level-3-test
 title: How to prepare for the Level 3 test
 published: '2001-08-21'
 column_slug: feature

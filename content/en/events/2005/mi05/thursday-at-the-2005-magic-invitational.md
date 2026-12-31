@@ -2,7 +2,6 @@
 id: m4gvcdzh
 kind: event
 lang: en
-path: /en/events/2005/mi05/thursday-at-the-2005-magic-invitational
 title: Thursday at the 2005 Magic Invitational
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dqmt7xpw
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-13-magic-2015-sample-decks
 title: Magic 2015 Sample Decks
 published: '2014-06-13'
 column_slug: arcana

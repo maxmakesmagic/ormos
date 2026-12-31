@@ -2,7 +2,6 @@
 id: dtm2phr9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-30-wallpaper-of-the-week-emrakul-the-aeons-torn
 title: 'Wallpaper of the Week: Emrakul, the Aeons Torn'
 published: '2010-04-30'
 column_slug: arcana

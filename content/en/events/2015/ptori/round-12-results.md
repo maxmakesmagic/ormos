@@ -2,7 +2,6 @@
 id: vymq1sjz
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-08-01'
 column_slug: null

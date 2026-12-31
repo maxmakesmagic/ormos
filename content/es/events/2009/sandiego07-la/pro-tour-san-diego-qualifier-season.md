@@ -2,7 +2,6 @@
 id: 0kqge80p
 kind: event
 lang: es
-path: /es/events/2009/sandiego07-la/pro-tour-san-diego-qualifier-season
 title: Pro Tour San Diego Qualifier Season
 published: null
 column_slug: null

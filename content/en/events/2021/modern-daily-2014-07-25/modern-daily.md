@@ -2,7 +2,6 @@
 id: pbrwbr50
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-07-25/modern-daily
 title: Modern Daily
 published: '2014-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dc6gnb3t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-15-black-multiplayer-hall-of-fame
 title: BLACK - MULTIPLAYER HALL OF FAME
 published: '2014-10-15'
 column_slug: uncategorised

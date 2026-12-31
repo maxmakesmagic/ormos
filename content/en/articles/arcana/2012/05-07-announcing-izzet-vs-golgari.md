@@ -2,7 +2,6 @@
 id: jcavxvxk
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-07-announcing-izzet-vs-golgari
 title: Announcing Izzet vs. Golgari
 published: '2012-05-07'
 column_slug: arcana

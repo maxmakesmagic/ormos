@@ -2,7 +2,6 @@
 id: 3ry856nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-deck-lists-top-block-constructed-lists
 title: 'Deck Lists: Top Block Constructed Lists'
 published: '2010-05-29'
 column_slug: event-coverage

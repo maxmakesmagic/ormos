@@ -2,7 +2,6 @@
 id: 6vt52tsz
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

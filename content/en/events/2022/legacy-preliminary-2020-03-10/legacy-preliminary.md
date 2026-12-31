@@ -2,7 +2,6 @@
 id: fns0zje1
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-03-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-10'
 column_slug: null

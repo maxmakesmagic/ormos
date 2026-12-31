@@ -2,7 +2,6 @@
 id: 6nxw0xzh
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/03-24-streets-of-new-capenna-card-image-gallery
 title: Streets of New Capenna Card Image Gallery
 published: '2022-03-24'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 5j2wk6r5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/03-31-round-1-standings
 title: Round 1 Standings
 published: '2007-03-31'
 column_slug: event-coverage

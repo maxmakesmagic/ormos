@@ -2,7 +2,6 @@
 id: q08srk0d
 kind: event
 lang: fr
-path: /fr/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet
 title: Avant-premières mondiales Lèveciel - Informations
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j5zcbk8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-15-pairings
 title: Round 15 Pairings
 published: '2004-03-28'
 column_slug: event-coverage

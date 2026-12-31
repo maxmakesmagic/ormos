@@ -2,7 +2,6 @@
 id: 84j07wyc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-7-results
 title: PINK ROUND 7 RESULTS
 published: '2014-03-09'
 column_slug: feature

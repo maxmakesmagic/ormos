@@ -2,7 +2,6 @@
 id: 72hwhc7j
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

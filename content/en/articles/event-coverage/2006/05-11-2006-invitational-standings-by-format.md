@@ -2,7 +2,6 @@
 id: bq713tm7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-2006-invitational-standings-by-format
 title: 2006 Invitational Standings by Format
 published: '2006-05-11'
 column_slug: event-coverage

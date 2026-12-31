@@ -2,7 +2,6 @@
 id: y83ez9xs
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-3-results
 title: Round 3 Results
 published: '2003-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4g20vskw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/11-09-maro-on-maro-part-i
 title: Maro on Maro, Part I
 published: '2009-11-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 7yrk11xt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/03-21-the-troubled-one-2
 title: The Troubled One
 published: '2005-03-21'
 column_slug: makingmagic

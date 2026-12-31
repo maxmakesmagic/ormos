@@ -2,7 +2,6 @@
 id: fk60t2jh
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-12-results
 title: '2009 Grand Prix Singapore: Round 12 Results'
 published: '2009-03-21'
 column_slug: null

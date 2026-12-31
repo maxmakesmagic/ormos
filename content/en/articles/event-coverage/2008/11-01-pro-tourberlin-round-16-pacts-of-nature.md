@@ -2,7 +2,6 @@
 id: vm9r5579
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-round-16-pacts-of-nature
 title: 'Pro Tour–Berlin Round 16: Pacts of Nature'
 published: '2008-11-01'
 column_slug: event-coverage

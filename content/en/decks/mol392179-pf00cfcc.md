@@ -2,7 +2,6 @@
 id: pf00cfcc
 kind: deck
 lang: en
-path: /en/decks/mol392179-pf00cfcc
 title: Magic Online Premier Event Top 8 Decklists (mol392179)
 published: null
 event_code: null

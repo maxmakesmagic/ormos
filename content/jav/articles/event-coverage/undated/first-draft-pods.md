@@ -2,7 +2,6 @@
 id: 82geh87h
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/first-draft-pods
 title: First Draft Pods
 published: null
 column_slug: event-coverage

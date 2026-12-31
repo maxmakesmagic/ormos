@@ -2,7 +2,6 @@
 id: xvqpr311
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-6-feature-match-gary-krakower-vs-rob-dougherty
 title: Round 6 Feature Match - Gary Krakower vs. Rob Dougherty
 published: null
 column_slug: null

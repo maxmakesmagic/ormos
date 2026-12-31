@@ -2,7 +2,6 @@
 id: 4j4raj45
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-28-demons-and-dragons
 title: Demons and Dragons
 published: '2014-08-28'
 column_slug: daily-deck

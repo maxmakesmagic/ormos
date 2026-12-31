@@ -2,7 +2,6 @@
 id: q3w2yt54
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-19-magic-online-leagues-update
 title: Magic Online Leagues Update
 published: '2014-11-19'
 column_slug: magiconline

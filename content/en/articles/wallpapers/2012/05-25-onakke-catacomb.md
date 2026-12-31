@@ -2,7 +2,6 @@
 id: qk0dhgnd
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/05-25-onakke-catacomb
 title: Onakke Catacomb
 published: '2012-05-25'
 column_slug: wallpapers

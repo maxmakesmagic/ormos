@@ -2,7 +2,6 @@
 id: 0j03rzg7
 kind: event
 lang: en
-path: /en/events/2021/pauper-showcase-challenge-2020-03-02/pauper-showcase-challenge
 title: Pauper Showcase Challenge
 published: '2020-03-02'
 column_slug: null

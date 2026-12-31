@@ -2,7 +2,6 @@
 id: 3jpakkhz
 kind: event
 lang: en
-path: /en/events/2019/pioneer-ptq-2019-12-02/pioneer-ptq
 title: Pioneer PTQ
 published: '2019-12-02'
 column_slug: null

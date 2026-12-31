@@ -2,7 +2,6 @@
 id: nh7v398v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-9-stick-to-your-sideboard
 title: 'Round 9: Stick to Your Sideboard'
 published: '2007-10-13'
 column_slug: event-coverage

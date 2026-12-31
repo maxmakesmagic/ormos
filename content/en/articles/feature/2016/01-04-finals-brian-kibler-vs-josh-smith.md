@@ -2,7 +2,6 @@
 id: jqgdam05
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-finals-brian-kibler-vs-josh-smith
 title: 'Finals: Brian Kibler vs. Josh Smith'
 published: '2016-01-04'
 column_slug: feature

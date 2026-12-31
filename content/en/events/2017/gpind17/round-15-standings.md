@@ -2,7 +2,6 @@
 id: mc2e9xq6
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-08-27'
 column_slug: null

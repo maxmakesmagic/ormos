@@ -2,7 +2,6 @@
 id: 1bn6nvqv
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-william-jensen-vs-doctor-wong-pattern-of-rebirth-vs-angry-hermit
 title: 'Round 1: William Jensen vs. Doctor Wong Pattern of Rebirth vs. Angry Hermit'
 published: null
 column_slug: feature

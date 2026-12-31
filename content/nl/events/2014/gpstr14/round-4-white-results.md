@@ -2,7 +2,6 @@
 id: j8z5884d
 kind: event
 lang: nl
-path: /nl/events/2014/gpstr14/round-4-white-results
 title: ROUND 4 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

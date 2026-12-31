@@ -2,7 +2,6 @@
 id: nm8wtxyd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-09-grand-prix-richmond-coverage-round-11-results
 title: Grand Prix Richmond Coverage Round 11 Results
 published: '2014-03-09'
 column_slug: daily-deck

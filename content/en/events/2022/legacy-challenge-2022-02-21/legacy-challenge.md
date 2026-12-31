@@ -2,7 +2,6 @@
 id: mmkh78yp
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-02-21/legacy-challenge
 title: Legacy Challenge
 published: '2022-02-21'
 column_slug: null

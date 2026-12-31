@@ -2,7 +2,6 @@
 id: arkwbwqq
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-09-10'
 column_slug: null

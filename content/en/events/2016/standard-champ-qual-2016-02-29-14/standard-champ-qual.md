@@ -2,7 +2,6 @@
 id: 1ah79pna
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-02-29-14/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-29'
 column_slug: null

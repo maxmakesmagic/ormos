@@ -2,7 +2,6 @@
 id: 794qmhfe
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-the-3-0-constructed-metagame
 title: 'Feature: The 3-0 Constructed Metagame'
 published: null
 column_slug: null

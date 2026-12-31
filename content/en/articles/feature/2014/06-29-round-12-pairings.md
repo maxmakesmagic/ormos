@@ -2,7 +2,6 @@
 id: 2map1ah6
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-06-29'
 column_slug: feature

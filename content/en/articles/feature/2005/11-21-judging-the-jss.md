@@ -2,7 +2,6 @@
 id: tyjwapfx
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-21-judging-the-jss
 title: Judging the JSS
 published: '2005-11-21'
 column_slug: feature

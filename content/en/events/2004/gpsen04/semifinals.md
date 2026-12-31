@@ -2,7 +2,6 @@
 id: yj9jmn4x
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

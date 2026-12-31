@@ -2,7 +2,6 @@
 id: mz1bcsgs
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/05-26-clock-of-omens
 title: Clock of Omens
 published: '2004-05-26'
 column_slug: singlecardstrategies

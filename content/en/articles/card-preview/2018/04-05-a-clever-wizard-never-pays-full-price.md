@@ -2,7 +2,6 @@
 id: 4vz39vdr
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-05-a-clever-wizard-never-pays-full-price
 title: A Clever Wizard Never Pays Full Price
 published: '2018-04-05'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: t70cn9a8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-pro-tour-gatecrash-round-10-pairings
 title: Pro Tour Gatecrash Round 10 Pairings
 published: '2013-02-16'
 column_slug: event-coverage

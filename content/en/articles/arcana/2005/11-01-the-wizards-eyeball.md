@@ -2,7 +2,6 @@
 id: yhmw003s
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-01-the-wizards-eyeball
 title: The Wizard's Eyeball
 published: '2005-11-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 70vymevm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/03-31-call-him-the-lorax
 title: Call Him the Lorax
 published: '2010-03-31'
 column_slug: buildingonabudget

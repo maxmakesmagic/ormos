@@ -2,7 +2,6 @@
 id: zy5e5dkc
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-16-announcing-rise-of-the-eldrazi-2
 title: 'Announcing: Rise of the Eldrazi'
 published: '2009-11-16'
 column_slug: arcana

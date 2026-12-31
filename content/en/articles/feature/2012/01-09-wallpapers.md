@@ -2,7 +2,6 @@
 id: 2whmhd9g
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-09-wallpapers
 title: Wallpapers
 published: '2012-01-09'
 column_slug: feature

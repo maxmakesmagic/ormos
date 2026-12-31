@@ -2,7 +2,6 @@
 id: 5n6pwfvr
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yr8mv296
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-3-faces-in-the-crowd
 title: 'Round 3: Faces in the Crowd'
 published: null
 column_slug: null

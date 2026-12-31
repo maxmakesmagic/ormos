@@ -2,7 +2,6 @@
 id: hjk3d7gt
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

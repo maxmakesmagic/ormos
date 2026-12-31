@@ -2,7 +2,6 @@
 id: 2zkaes16
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/photo-essay-scenes-from-day-two
 title: 'Photo Essay: Scenes from Day Two'
 published: null
 column_slug: null

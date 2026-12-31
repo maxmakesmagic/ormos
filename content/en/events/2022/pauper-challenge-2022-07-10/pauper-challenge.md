@@ -2,7 +2,6 @@
 id: vpmq0ygr
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-07-10/pauper-challenge
 title: Pauper Challenge
 published: '2022-07-10'
 column_slug: null

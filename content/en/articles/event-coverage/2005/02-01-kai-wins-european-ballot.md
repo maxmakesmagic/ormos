@@ -2,7 +2,6 @@
 id: 0wkn3yh0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-01-kai-wins-european-ballot
 title: Kai Wins European Ballot
 published: '2005-02-01'
 column_slug: event-coverage

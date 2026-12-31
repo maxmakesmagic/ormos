@@ -2,7 +2,6 @@
 id: fc58fae8
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-6-results
 title: ROUND 6 RESULTS
 published: '2018-02-28'
 column_slug: null

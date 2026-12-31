@@ -2,7 +2,6 @@
 id: pd1p0aaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-12-pairings
 title: Grand Prix Philadelphia Round 12 Pairings
 published: '2012-10-28'
 column_slug: event-coverage

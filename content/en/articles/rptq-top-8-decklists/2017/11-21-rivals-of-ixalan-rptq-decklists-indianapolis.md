@@ -2,7 +2,6 @@
 id: cmjh5d2b
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-21-rivals-of-ixalan-rptq-decklists-indianapolis
 title: Rivals of Ixalan RPTQ Decklists Indianapolis
 published: '2017-11-21'
 column_slug: rptq-top-8-decklists

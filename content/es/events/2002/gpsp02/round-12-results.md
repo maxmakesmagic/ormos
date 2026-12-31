@@ -2,7 +2,6 @@
 id: gdbqapp7
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

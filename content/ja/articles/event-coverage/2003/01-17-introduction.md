@@ -2,7 +2,6 @@
 id: ms66p7k8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-introduction
 title: Introduction
 published: '2003-01-17'
 column_slug: event-coverage

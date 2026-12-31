@@ -2,7 +2,6 @@
 id: q675j9ye
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-27-grand-prix-las-vegas-2013-trials
 title: Grand Prix Las Vegas 2013 Trials
 published: '2012-11-27'
 column_slug: feature

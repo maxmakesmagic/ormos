@@ -2,7 +2,6 @@
 id: gdqvt6ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-round-15-results
 title: Round 15 Results
 published: '2002-10-20'
 column_slug: event-coverage

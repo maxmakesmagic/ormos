@@ -2,7 +2,6 @@
 id: yzmpgpwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-bronwyn-bruce-vs-torbjorn-helvik
 title: 'Round 6 Feature Match: Bronwyn Bruce vs. Torbjorn Helvik'
 published: '2015-12-16'
 column_slug: event-coverage

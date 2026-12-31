@@ -2,7 +2,6 @@
 id: dfspsff8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-11-sidisi-whip-at-sunday-super-series
 title: Sidisi-Whip at Sunday Super Series
 published: '2015-02-11'
 column_slug: daily-deck

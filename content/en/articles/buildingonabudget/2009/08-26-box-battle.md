@@ -2,7 +2,6 @@
 id: 9rmvpbhr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/08-26-box-battle
 title: Box Battle
 published: '2009-08-26'
 column_slug: buildingonabudget

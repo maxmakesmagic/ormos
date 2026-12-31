@@ -2,7 +2,6 @@
 id: gbbpjgh1
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2020-08-17/vintage-challenge
 title: Vintage Challenge
 published: '2020-08-17'
 column_slug: null

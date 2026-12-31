@@ -2,7 +2,6 @@
 id: cez0e1d3
 kind: article
 lang: en
-path: /en/articles/announcements/2022/08-26-statement-on-dominaria-united-artwork-for-heroic-charge
 title: Statement on Dominaria United Artwork for Heroic Charge
 published: '2022-08-26'
 column_slug: announcements

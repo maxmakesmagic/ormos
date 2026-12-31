@@ -2,7 +2,6 @@
 id: 1c5cr5mg
 kind: event
 lang: nl
-path: /nl/events/2009/gptam09/grand-prix-tampa-2009-round-7-results
 title: 'Grand Prix Tampa 2009: Round 7 Results'
 published: '2009-10-24'
 column_slug: null

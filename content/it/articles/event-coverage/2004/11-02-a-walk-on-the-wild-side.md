@@ -2,7 +2,6 @@
 id: n1yygd93
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/11-02-a-walk-on-the-wild-side
 title: A walk on the wild side
 published: '2004-11-02'
 column_slug: event-coverage

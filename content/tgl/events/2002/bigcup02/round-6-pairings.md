@@ -2,7 +2,6 @@
 id: j01cm0b7
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

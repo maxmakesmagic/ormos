@@ -2,7 +2,6 @@
 id: vkv8p3kq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-15-grand-prix-fukuoka-coverage
 title: Grand Prix Fukuoka Coverage
 published: '2002-02-15'
 column_slug: event-coverage

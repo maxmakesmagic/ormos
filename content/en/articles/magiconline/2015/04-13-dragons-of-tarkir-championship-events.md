@@ -2,7 +2,6 @@
 id: 1scqthwv
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-13-dragons-of-tarkir-championship-events
 title: Dragons of Tarkir Championship Events
 published: '2015-04-13'
 column_slug: magiconline

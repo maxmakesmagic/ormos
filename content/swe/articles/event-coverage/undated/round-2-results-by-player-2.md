@@ -2,7 +2,6 @@
 id: 93c72ag2
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-2-results-by-player-2
 title: Round 2 Results (by Player)
 published: null
 column_slug: event-coverage

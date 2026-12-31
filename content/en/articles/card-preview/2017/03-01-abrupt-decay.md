@@ -2,7 +2,6 @@
 id: fd7hhzrx
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/03-01-abrupt-decay
 title: Abrupt Decay
 published: '2017-03-01'
 column_slug: card-preview

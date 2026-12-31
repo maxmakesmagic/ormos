@@ -2,7 +2,6 @@
 id: manmtkc1
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/finals-wescoe-hoaen-hron-vs-watanabe-mihara-ichikawa
 title: 'Finals: Wescoe/Hoaen/Hron vs. Watanabe/Mihara/Ichikawa'
 published: '2015-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9fqh6rc6
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-nevada
 title: '2004 Champs: Nevada'
 published: null
 column_slug: null

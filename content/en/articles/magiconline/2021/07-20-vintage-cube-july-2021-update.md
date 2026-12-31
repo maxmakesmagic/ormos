@@ -2,7 +2,6 @@
 id: 142mrv2f
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/07-20-vintage-cube-july-2021-update
 title: Vintage Cube July 2021 Update
 published: '2021-07-20'
 column_slug: magiconline

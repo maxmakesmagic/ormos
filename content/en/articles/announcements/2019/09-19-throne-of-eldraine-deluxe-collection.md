@@ -2,7 +2,6 @@
 id: yrb9jxj2
 kind: article
 lang: en
-path: /en/articles/announcements/2019/09-19-throne-of-eldraine-deluxe-collection
 title: Throne of Eldraine Deluxe Collection
 published: '2019-09-19'
 column_slug: announcements

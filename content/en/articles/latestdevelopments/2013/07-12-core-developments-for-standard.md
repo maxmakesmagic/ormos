@@ -2,7 +2,6 @@
 id: pax50bwa
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/07-12-core-developments-for-standard
 title: Core Developments for Standard
 published: '2013-07-12'
 column_slug: latestdevelopments

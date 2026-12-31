@@ -2,7 +2,6 @@
 id: t0feb4rb
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-10-results
 title: Pro Tour Theros Round 10 Results
 published: '2013-10-12'
 column_slug: null

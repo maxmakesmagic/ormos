@@ -2,7 +2,6 @@
 id: m3ztv6d5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-4-pairings-blue
 title: Round 4 Pairings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

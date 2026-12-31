@@ -2,7 +2,6 @@
 id: pdczgkds
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-08-scar-striped
 title: Scar Striped
 published: '2013-05-08'
 column_slug: arcana

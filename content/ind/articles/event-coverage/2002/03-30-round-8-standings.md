@@ -2,7 +2,6 @@
 id: f5cj4fen
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-8-standings
 title: Round 8 Standings
 published: '2002-03-30'
 column_slug: event-coverage

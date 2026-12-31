@@ -2,7 +2,6 @@
 id: 08vj7bbe
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/11-02-standard-bearers
 title: Standard Bearers
 published: '2007-11-02'
 column_slug: theweekthatwas

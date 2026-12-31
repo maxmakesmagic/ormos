@@ -2,7 +2,6 @@
 id: 9yhwstqf
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/top-100-archetype-breakdown
 title: Top 100 Archetype Breakdown
 published: '2016-05-29'
 column_slug: null

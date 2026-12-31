@@ -2,7 +2,6 @@
 id: eerbcxcr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-27-control-in-block-constructed
 title: Control in Block Constructed
 published: '2014-05-27'
 column_slug: daily-deck

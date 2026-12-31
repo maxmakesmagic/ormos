@@ -2,7 +2,6 @@
 id: 39ydbej1
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-16-grand-prixnew-jersey
 title: Grand Prix–New Jersey
 published: '2006-08-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6kjqfwg3
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-8-results-blue-bracket
 title: Round 8 Results (Blue Bracket)
 published: null
 column_slug: null

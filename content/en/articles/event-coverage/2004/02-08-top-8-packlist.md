@@ -2,7 +2,6 @@
 id: 0rfmtwv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-top-8-packlist
 title: Top 8 Packlist
 published: '2004-02-08'
 column_slug: event-coverage

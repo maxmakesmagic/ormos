@@ -2,7 +2,6 @@
 id: 57v7syxw
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/01-09-the-spirit-of-fate-reforged
 title: The Spirit of Fate Reforged
 published: '2015-01-09'
 column_slug: top-decks

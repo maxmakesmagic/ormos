@@ -2,7 +2,6 @@
 id: w0thmkqt
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/02-18-on-the-mirrodin-site-february-12-18-2011
 title: 'On the Mirrodin Site: February 12-18, 2011'
 published: '2011-02-18'
 column_slug: on-the-mirrodin-site

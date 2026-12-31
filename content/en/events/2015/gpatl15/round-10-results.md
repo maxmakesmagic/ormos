@@ -2,7 +2,6 @@
 id: dzqpgecz
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: amq8d91z
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/10-28-kamahl-heart-of-krosa
 title: Kamahl, Heart of Krosa
 published: '2020-10-28'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: e6pkzppz
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-14-antonino-de-rosa-vs-gerard-fabiano
 title: 'Round 14: Antonino De Rosa vs. Gerard Fabiano'
 published: null
 column_slug: null

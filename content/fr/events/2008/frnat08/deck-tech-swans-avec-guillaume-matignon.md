@@ -2,7 +2,6 @@
 id: cr2jt68h
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/deck-tech-swans-avec-guillaume-matignon
 title: 'Deck Tech: Swans avec Guillaume Matignon'
 published: null
 column_slug: null

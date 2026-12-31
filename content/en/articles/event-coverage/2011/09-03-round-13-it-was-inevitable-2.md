@@ -2,7 +2,6 @@
 id: s105apwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-13-it-was-inevitable-2
 title: 'Round 13: It Was... Inevitable'
 published: '2011-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 620rnz9n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-bram-snepvangers-vs-cyrille-de-foucaud
 title: 'Round 2: Bram Snepvangers vs. Cyrille De Foucaud'
 published: '2000-01-01'
 column_slug: event-coverage

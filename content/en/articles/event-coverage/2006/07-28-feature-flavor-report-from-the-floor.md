@@ -2,7 +2,6 @@
 id: k7ka6em3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-feature-flavor-report-from-the-floor
 title: 'Feature: Flavor Report from the Floor'
 published: '2006-07-28'
 column_slug: event-coverage

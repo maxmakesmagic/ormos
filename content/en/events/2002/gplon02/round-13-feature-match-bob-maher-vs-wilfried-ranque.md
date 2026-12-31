@@ -2,7 +2,6 @@
 id: ravh1y0j
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-13-feature-match-bob-maher-vs-wilfried-ranque
 title: 'Round 13 Feature Match: Bob Maher vs Wilfried Ranque'
 published: null
 column_slug: null

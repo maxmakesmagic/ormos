@@ -2,7 +2,6 @@
 id: vkhtjh2j
 kind: article
 lang: en
-path: /en/articles/uncategorised/2009/08-17-studying-for-your-judge-exam
 title: Studying for Your Judge Exam
 published: '2009-08-17'
 column_slug: uncategorised

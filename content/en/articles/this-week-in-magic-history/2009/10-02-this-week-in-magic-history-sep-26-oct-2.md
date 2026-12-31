@@ -2,7 +2,6 @@
 id: wca1x7hp
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/10-02-this-week-in-magic-history-sep-26-oct-2
 title: 'This Week in Magic History: Sep 26-Oct 2'
 published: '2009-10-02'
 column_slug: this-week-in-magic-history

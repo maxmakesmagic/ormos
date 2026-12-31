@@ -2,7 +2,6 @@
 id: w50pe8s7
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-08-10'
 column_slug: null

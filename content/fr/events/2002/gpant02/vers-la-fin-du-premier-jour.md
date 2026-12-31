@@ -2,7 +2,6 @@
 id: 21bf568h
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/vers-la-fin-du-premier-jour
 title: Vers la fin du premier jour
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9w62vdd3
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-5-standings
 title: China National Championship Round 5 Standings
 published: '2011-07-01'
 column_slug: null

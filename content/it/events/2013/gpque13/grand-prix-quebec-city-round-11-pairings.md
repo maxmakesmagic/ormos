@@ -2,7 +2,6 @@
 id: 0kdras1z
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-11-pairings
 title: Grand Prix Quebec City Round 11 Pairings
 published: '2013-02-24'
 column_slug: null

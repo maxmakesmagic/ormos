@@ -2,7 +2,6 @@
 id: tnsxy0k4
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-12-results-3
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b8fzacwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-semifinal-in-the-balance
 title: 'Semifinal: In the Balance'
 published: '2007-10-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2t1t6jj6
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

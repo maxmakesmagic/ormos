@@ -2,7 +2,6 @@
 id: 1yf19zs5
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-08-books-by-the-cover
 title: Books by the Cover
 published: '2010-03-08'
 column_slug: arcana

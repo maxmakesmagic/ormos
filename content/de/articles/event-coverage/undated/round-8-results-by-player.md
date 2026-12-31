@@ -2,7 +2,6 @@
 id: 0vt36mqg
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-8-results-by-player
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

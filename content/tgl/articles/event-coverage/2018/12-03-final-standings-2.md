@@ -2,7 +2,6 @@
 id: txd755ma
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/12-03-final-standings-2
 title: Final Standings
 published: '2018-12-03'
 column_slug: event-coverage

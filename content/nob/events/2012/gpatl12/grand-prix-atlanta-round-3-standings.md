@@ -2,7 +2,6 @@
 id: gd0rkjhq
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-3-standings
 title: Grand Prix Atlanta Round 3 Standings
 published: '2012-06-30'
 column_slug: null

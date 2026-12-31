@@ -2,7 +2,6 @@
 id: fgaxp47m
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-6-results-green
 title: Round 6 Results (Green)
 published: '2008-07-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0tcg19kr
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-11-remnant-of-a-morph-shell
 title: Remnant of a Morph Shell
 published: '2007-06-11'
 column_slug: arcana

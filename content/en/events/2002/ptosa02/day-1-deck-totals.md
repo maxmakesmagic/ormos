@@ -2,7 +2,6 @@
 id: jm4bp57y
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/day-1-deck-totals
 title: Day 1 Deck Totals
 published: null
 column_slug: null

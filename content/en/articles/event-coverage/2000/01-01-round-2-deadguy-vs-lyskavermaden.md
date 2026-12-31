@@ -2,7 +2,6 @@
 id: agb47wp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-deadguy-vs-lyskavermaden
 title: 'Round 2: Deadguy vs. Lyskavermaden'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: psk4jvea
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/3-vs
 title: 'ラウンド 3: 有田 隆一 vs. 浅利 浩三'
 published: null
 column_slug: null

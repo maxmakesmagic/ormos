@@ -2,7 +2,6 @@
 id: w4zbrayq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-6-feature-match-farid-meraghni-vs-olivier-ruel
 title: 'Round 6 Feature Match: Farid Meraghni vs. Olivier Ruel'
 published: '2004-05-29'
 column_slug: event-coverage

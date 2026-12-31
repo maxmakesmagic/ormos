@@ -2,7 +2,6 @@
 id: gmg6ttah
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-4-pairings
 title: Grand Prix Kansas City Round 4 Pairings
 published: '2011-06-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4vwn725n
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/results-round-7
 title: Results Round 7
 published: '2008-10-18'
 column_slug: null

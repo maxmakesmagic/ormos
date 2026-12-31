@@ -2,7 +2,6 @@
 id: 593q0nse
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/16-steven-omahoney-schwartz-vs-david-humpherys
 title: 'ラウンド 16: Steven O''mahoney-Schwartz vs. David Humpherys'
 published: null
 column_slug: null

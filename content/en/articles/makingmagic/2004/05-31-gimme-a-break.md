@@ -2,7 +2,6 @@
 id: eyt4bjx8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/05-31-gimme-a-break
 title: Gimme a Break
 published: '2004-05-31'
 column_slug: makingmagic

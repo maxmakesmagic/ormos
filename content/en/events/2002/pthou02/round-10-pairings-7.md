@@ -2,7 +2,6 @@
 id: pnaaw8vs
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-10-pairings-7
 title: Round 10 Pairings
 published: null
 column_slug: null

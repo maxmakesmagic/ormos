@@ -2,7 +2,6 @@
 id: 8v8fkvej
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/06-11-here-we-go-again
 title: Here We Go Again
 published: '2004-06-11'
 column_slug: latestdevelopments

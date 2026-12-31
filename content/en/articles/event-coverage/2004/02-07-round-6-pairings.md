@@ -2,7 +2,6 @@
 id: 65kvs7fv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-6-pairings
 title: Round 6 Pairings
 published: '2004-02-07'
 column_slug: event-coverage

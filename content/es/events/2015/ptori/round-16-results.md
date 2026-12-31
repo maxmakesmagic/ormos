@@ -2,7 +2,6 @@
 id: cgz7603e
 kind: event
 lang: es
-path: /es/events/2015/ptori/round-16-results
 title: ROUND 16 RESULTS
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rj7mtrm
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-04-exploring-ixalan-wakening-suns-avatar
 title: Exploring Ixalan – Wakening Sun's Avatar
 published: '2017-09-04'
 column_slug: feature

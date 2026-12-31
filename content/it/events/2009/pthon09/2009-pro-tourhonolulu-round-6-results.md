@@ -2,7 +2,6 @@
 id: sarycfjd
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-round-6-results
 title: '2009 Pro Tour–Honolulu: Round 6 Results'
 published: '2009-06-05'
 column_slug: null

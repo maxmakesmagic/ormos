@@ -2,7 +2,6 @@
 id: jftztvyf
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2014-09-07/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-09-07'
 column_slug: null

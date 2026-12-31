@@ -2,7 +2,6 @@
 id: fege2b6k
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-19-how-low-can-you-go
 title: How Low Can You Go?
 published: '2017-10-19'
 column_slug: feature

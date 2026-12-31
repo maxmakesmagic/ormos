@@ -2,7 +2,6 @@
 id: 098j9qt8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-19-japan-vs-belgium
 title: 'Round 19: Japan vs. Belgium'
 published: '2000-01-01'
 column_slug: event-coverage

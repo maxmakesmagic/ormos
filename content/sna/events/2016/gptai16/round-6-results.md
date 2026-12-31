@@ -2,7 +2,6 @@
 id: x85yngvq
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t9m3vkqj
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/01-13-decks-of-the-week-1-13-2011
 title: 'Decks of the Week: 1/13/2011'
 published: '2011-01-13'
 column_slug: decks-of-the-week

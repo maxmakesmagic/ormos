@@ -2,7 +2,6 @@
 id: 1mvnv6xz
 kind: event
 lang: es
-path: /es/events/2007/valencia07-invitations/pro-tourvalencia-2007
 title: Pro Tour–Valencia 2007
 published: null
 column_slug: null

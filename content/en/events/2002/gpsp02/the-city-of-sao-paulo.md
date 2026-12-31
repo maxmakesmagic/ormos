@@ -2,7 +2,6 @@
 id: myksctm9
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/the-city-of-sao-paulo
 title: The City of São Paulo
 published: null
 column_slug: null

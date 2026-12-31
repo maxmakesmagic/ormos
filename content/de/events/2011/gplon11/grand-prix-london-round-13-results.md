@@ -2,7 +2,6 @@
 id: 7p45a3ex
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-13-results
 title: Grand Prix London Round 13 Results
 published: '2011-05-01'
 column_slug: null

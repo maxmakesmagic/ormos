@@ -2,7 +2,6 @@
 id: rd45ryf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-world-championships-team-results-round-4-results
 title: World Championships Team Results Round 4 Results
 published: '2011-11-19'
 column_slug: event-coverage

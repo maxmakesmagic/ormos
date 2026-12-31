@@ -2,7 +2,6 @@
 id: qt2jrzke
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-12-15'
 column_slug: null

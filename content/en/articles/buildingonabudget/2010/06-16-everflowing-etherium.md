@@ -2,7 +2,6 @@
 id: ay989z1v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/06-16-everflowing-etherium
 title: Everflowing Etherium
 published: '2010-06-16'
 column_slug: buildingonabudget

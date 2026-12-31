@@ -2,7 +2,6 @@
 id: vqwr9p1v
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-12-eric-froehlichs-origin-story
 title: Eric Froehlich's Origin Story
 published: '2015-08-12'
 column_slug: feature

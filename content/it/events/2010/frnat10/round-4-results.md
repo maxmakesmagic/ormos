@@ -2,7 +2,6 @@
 id: ac10vvza
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-4-results
 title: Round 4 Results
 published: '2010-07-23'
 column_slug: null

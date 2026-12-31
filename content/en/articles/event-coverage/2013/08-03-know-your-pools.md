@@ -2,7 +2,6 @@
 id: 1rm6x24a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-know-your-pools
 title: Know Your Pools
 published: '2013-08-03'
 column_slug: event-coverage

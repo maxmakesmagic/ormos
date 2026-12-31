@@ -2,7 +2,6 @@
 id: str2jpjw
 kind: event
 lang: en
-path: /en/events/2013/providence13/grand-prix-providence-2013-trials
 title: Grand Prix Providence 2013 Trials
 published: null
 column_slug: null

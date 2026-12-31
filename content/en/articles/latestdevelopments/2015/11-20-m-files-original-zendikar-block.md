@@ -2,7 +2,6 @@
 id: snfqz6gp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/11-20-m-files-original-zendikar-block
 title: 'M-Files: Original Zendikar Block'
 published: '2015-11-20'
 column_slug: latestdevelopments

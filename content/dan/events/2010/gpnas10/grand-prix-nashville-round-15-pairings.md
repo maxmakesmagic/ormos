@@ -2,7 +2,6 @@
 id: 1stk1r8e
 kind: event
 lang: dan
-path: /dan/events/2010/gpnas10/grand-prix-nashville-round-15-pairings
 title: Grand Prix-Nashville Round 15 Pairings
 published: '2010-11-20'
 column_slug: null

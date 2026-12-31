@@ -2,7 +2,6 @@
 id: 57qzaawh
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-12-14'
 column_slug: null

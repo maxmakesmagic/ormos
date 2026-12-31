@@ -2,7 +2,6 @@
 id: snh67nhv
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/quarterfinals-ricky-chin-green-white-megamorph-vs-ryoichi-tamada-jeskai
 title: 'Quarterfinals: Ricky Chin (Green-White Megamorph) vs. Ryoichi Tamada (Jeskai)'
 published: '2015-10-18'
 column_slug: null

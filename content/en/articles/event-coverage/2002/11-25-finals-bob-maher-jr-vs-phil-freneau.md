@@ -2,7 +2,6 @@
 id: vcv86gx0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-finals-bob-maher-jr-vs-phil-freneau
 title: 'Finals: Bob Maher, Jr. vs. Phil Freneau'
 published: '2002-11-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z888w2pb
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-13-results-6
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: js4k73h2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-olle-rade-sweden-vs-ole-christian-fjeld-norway
 title: 'Round 7 Feature Match: Olle Rade (Sweden) vs. Ole Christian Fjeld (Norway)'
 published: '2015-12-16'
 column_slug: event-coverage

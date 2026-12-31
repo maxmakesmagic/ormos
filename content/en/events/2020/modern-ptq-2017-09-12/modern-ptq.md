@@ -2,7 +2,6 @@
 id: 0bmd2123
 kind: event
 lang: en
-path: /en/events/2020/modern-ptq-2017-09-12/modern-ptq
 title: Modern PTQ
 published: '2017-09-12'
 column_slug: null

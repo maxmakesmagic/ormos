@@ -2,7 +2,6 @@
 id: 137tj5sc
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-12-sketches-arcane-teachings
 title: 'Sketches: Arcane Teachings'
 published: '2002-08-12'
 column_slug: arcana

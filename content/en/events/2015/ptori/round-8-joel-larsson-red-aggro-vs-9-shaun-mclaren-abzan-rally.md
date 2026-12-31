@@ -2,7 +2,6 @@
 id: ncgkqwex
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-8-joel-larsson-red-aggro-vs-9-shaun-mclaren-abzan-rally
 title: 'Round 8: Joel Larsson (Red Aggro) vs. (9) Shaun McLaren (Abzan Rally)'
 published: '2015-07-31'
 column_slug: null

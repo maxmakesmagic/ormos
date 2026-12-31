@@ -2,7 +2,6 @@
 id: zd3hjgbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-feature-ghosts-of-magic-past
 title: 'Feature: Ghosts of Magic Past'
 published: '2012-10-19'
 column_slug: event-coverage

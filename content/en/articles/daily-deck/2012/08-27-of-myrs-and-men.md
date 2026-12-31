@@ -2,7 +2,6 @@
 id: edt72j0e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-27-of-myrs-and-men
 title: Of Myrs and Men
 published: '2012-08-27'
 column_slug: daily-deck

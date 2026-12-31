@@ -2,7 +2,6 @@
 id: n02khfd0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-16-faerie-fire
 title: Faerie Fire
 published: '2013-07-16'
 column_slug: daily-deck

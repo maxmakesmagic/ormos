@@ -2,7 +2,6 @@
 id: a4a46a4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-10-pierre-malherbaud-vs-mattias-jorstedt
 title: 'Round 10: Pierre Malherbaud vs. Mattias Jorstedt'
 published: '2002-10-13'
 column_slug: event-coverage

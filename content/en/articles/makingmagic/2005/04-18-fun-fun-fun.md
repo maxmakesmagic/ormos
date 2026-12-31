@@ -2,7 +2,6 @@
 id: 8x34a74s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/04-18-fun-fun-fun
 title: Fun, Fun, Fun
 published: '2005-04-18'
 column_slug: makingmagic

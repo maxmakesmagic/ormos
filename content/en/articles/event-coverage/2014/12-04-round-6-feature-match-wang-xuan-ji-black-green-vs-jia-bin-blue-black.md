@@ -2,7 +2,6 @@
 id: swaptxem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-round-6-feature-match-wang-xuan-ji-black-green-vs-jia-bin-blue-black
 title: 'Round 6: Feature Match – Wang Xuan Ji (Black-Green) vs. Jia Bin (Blue-Black)'
 published: '2014-12-04'
 column_slug: event-coverage

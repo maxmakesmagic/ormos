@@ -2,7 +2,6 @@
 id: dfz1pnwf
 kind: event
 lang: it
-path: /it/events/2016/gpoak16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-01-10'
 column_slug: null

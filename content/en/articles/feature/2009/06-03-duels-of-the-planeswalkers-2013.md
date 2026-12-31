@@ -2,7 +2,6 @@
 id: xn026wan
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-2013
 title: Duels of the Planeswalkers 2013
 published: '2009-06-03'
 column_slug: feature

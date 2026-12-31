@@ -2,7 +2,6 @@
 id: hh21btbt
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-hh21btbt
 title: Day 1 Undefeated Decklists
 published: 2015-10-11
 event_code: null

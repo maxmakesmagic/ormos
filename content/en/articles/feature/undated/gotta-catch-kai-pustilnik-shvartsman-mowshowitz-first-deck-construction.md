@@ -2,7 +2,6 @@
 id: gex10ph1
 kind: article
 lang: en
-path: /en/articles/feature/undated/gotta-catch-kai-pustilnik-shvartsman-mowshowitz-first-deck-construction
 title: '"Gotta Catch Kai" (Pustilnik, Shvartsman, Mowshowitz) first deck construction'
 published: null
 column_slug: feature

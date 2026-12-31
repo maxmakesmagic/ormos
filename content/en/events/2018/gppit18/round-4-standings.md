@@ -2,7 +2,6 @@
 id: m826f5qz
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-4-standings
 title: Round 4 Standings
 published: '2018-06-21'
 column_slug: null

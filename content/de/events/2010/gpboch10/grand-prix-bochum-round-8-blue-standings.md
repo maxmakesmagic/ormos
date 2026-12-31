@@ -2,7 +2,6 @@
 id: 2q3w68r9
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-8-blue-standings
 title: 'Grand-Prix Bochum: Round 8 Blue Standings'
 published: '2010-10-30'
 column_slug: null

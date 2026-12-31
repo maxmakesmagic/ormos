@@ -2,7 +2,6 @@
 id: qnkxv0rm
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-6-silence-is-deadly
 title: 'Round 6: Silence is Deadly'
 published: null
 column_slug: null

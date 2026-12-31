@@ -2,7 +2,6 @@
 id: ct5r5mvr
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-16-kai-budde-vs-sasha-zorc
 title: 'Round 16: Kai Budde vs. Sasha Zorc'
 published: null
 column_slug: null

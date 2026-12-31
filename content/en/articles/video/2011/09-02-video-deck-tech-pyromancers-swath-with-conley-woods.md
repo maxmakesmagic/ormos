@@ -2,7 +2,6 @@
 id: 31wz7svc
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-deck-tech-pyromancers-swath-with-conley-woods
 title: 'Video Deck Tech: Pyromancer''s Swath with Conley Woods'
 published: '2011-09-02'
 column_slug: video

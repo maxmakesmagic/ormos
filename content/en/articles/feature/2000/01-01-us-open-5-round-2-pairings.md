@@ -2,7 +2,6 @@
 id: 0w79tasz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-5-round-2-pairings
 title: US Open 5 Round 2 Pairings
 published: '2000-01-01'
 column_slug: feature

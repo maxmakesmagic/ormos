@@ -2,7 +2,6 @@
 id: jjtaw8mj
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/wizards-of-the-coast-2
 title: Wizards of the Coast インビテーショナル
 published: '2003-02-08'
 column_slug: null

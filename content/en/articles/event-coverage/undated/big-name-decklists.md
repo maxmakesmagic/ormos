@@ -2,7 +2,6 @@
 id: eqh6y1xf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/big-name-decklists
 title: Big Name Decklists
 published: null
 column_slug: event-coverage

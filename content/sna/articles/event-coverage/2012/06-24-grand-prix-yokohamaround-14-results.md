@@ -2,7 +2,6 @@
 id: yzkr5k31
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-14-results
 title: Grand Prix YokohamaRound 14 Results
 published: '2012-06-24'
 column_slug: event-coverage

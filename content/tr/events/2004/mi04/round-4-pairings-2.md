@@ -2,7 +2,6 @@
 id: nb5nhkz6
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-4-pairings-2
 title: Round 4 Pairings
 published: null
 column_slug: null

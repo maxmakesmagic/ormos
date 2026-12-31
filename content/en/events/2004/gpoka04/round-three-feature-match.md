@@ -2,7 +2,6 @@
 id: mgr4e677
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/round-three-feature-match
 title: 'Round Three Feature Match:'
 published: null
 column_slug: null

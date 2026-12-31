@@ -2,7 +2,6 @@
 id: kh92jz13
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-10-09/legacy-league
 title: Legacy League
 published: '2021-10-09'
 column_slug: null

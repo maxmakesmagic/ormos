@@ -2,7 +2,6 @@
 id: v97vcms0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-4-results-2
 title: Round 4 Results
 published: '2003-01-17'
 column_slug: event-coverage

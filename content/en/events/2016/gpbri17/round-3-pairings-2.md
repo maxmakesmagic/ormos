@@ -2,7 +2,6 @@
 id: jd06xgzd
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-3-pairings-2
 title: ROUND 3 PAIRINGS
 published: '2017-02-18'
 column_slug: null

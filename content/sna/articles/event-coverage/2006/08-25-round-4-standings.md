@@ -2,7 +2,6 @@
 id: je5fmdes
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-4-standings
 title: Round 4 Standings
 published: '2006-08-25'
 column_slug: event-coverage

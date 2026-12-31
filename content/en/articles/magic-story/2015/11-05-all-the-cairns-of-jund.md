@@ -2,7 +2,6 @@
 id: 38328bx2
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/11-05-all-the-cairns-of-jund
 title: All the Cairns of Jund
 published: '2015-11-05'
 column_slug: magic-story

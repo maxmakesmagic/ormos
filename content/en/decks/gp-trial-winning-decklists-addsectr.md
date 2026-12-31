@@ -2,7 +2,6 @@
 id: addsectr
 kind: deck
 lang: en
-path: /en/decks/gp-trial-winning-decklists-addsectr
 title: GP Trial Winning Decklists
 published: 2015-02-14
 event_code: null

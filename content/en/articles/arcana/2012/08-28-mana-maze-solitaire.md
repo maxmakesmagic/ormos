@@ -2,7 +2,6 @@
 id: h1sa2f6g
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-28-mana-maze-solitaire
 title: Mana Maze Solitaire
 published: '2012-08-28'
 column_slug: arcana

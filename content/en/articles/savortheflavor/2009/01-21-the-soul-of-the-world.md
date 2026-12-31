@@ -2,7 +2,6 @@
 id: 07yjs8we
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/01-21-the-soul-of-the-world
 title: The Soul of the World
 published: '2009-01-21'
 column_slug: savortheflavor

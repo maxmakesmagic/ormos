@@ -2,7 +2,6 @@
 id: en8mtdet
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/09-04-tales-of-texas
 title: Tales of Texas
 published: '2009-09-04'
 column_slug: theweekthatwas

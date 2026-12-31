@@ -2,7 +2,6 @@
 id: 024shq2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lopes-goes-nuts-in-brazil
 title: Lopes Goes Nuts In Brazil
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fthbd8et
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/07-26-prismatic-in-the-fifth-dawn-era
 title: Prismatic in the Fifth Dawn Era
 published: '2004-07-26'
 column_slug: magiconline

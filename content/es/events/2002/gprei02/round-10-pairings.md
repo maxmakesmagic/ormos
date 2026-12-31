@@ -2,7 +2,6 @@
 id: kk0c21qg
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

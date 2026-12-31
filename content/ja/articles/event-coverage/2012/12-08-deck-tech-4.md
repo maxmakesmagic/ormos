@@ -2,7 +2,6 @@
 id: wfa4ntwv
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-08-deck-tech-4
 title: 【戦略記事】 Deck Tech:遠藤 亮太の緑白ミッドレンジ
 published: '2012-12-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sq7rykj7
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/10-29-the-blazing-style-of-chandra-dressed-to-kill
 title: The Blazing Style of Chandra, Dressed to Kill
 published: '2021-10-29'
 column_slug: card-preview

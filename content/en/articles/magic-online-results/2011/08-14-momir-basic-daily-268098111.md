@@ -2,7 +2,6 @@
 id: xtbzyver
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/08-14-momir-basic-daily-268098111
 title: 'Momir Basic Daily #268098111'
 published: '2011-08-14'
 column_slug: magic-online-results

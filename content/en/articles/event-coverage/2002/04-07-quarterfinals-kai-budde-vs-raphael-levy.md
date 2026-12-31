@@ -2,7 +2,6 @@
 id: 2a1v3e8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-quarterfinals-kai-budde-vs-raphael-levy
 title: 'Quarterfinals: Kai Budde vs. Raphaël Lévy'
 published: '2002-04-07'
 column_slug: event-coverage

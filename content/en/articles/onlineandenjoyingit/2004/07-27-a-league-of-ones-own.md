@@ -2,7 +2,6 @@
 id: jp8p7f69
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/07-27-a-league-of-ones-own
 title: A League of One's Own
 published: '2004-07-27'
 column_slug: onlineandenjoyingit

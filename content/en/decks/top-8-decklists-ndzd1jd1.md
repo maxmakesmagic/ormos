@@ -2,7 +2,6 @@
 id: ndzd1jd1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-ndzd1jd1
 title: Top 8 Decklists
 published: 2015-07-05
 event_code: null

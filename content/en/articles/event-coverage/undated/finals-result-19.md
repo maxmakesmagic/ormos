@@ -2,7 +2,6 @@
 id: f3xx09jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-result-19
 title: Finals Result
 published: null
 column_slug: event-coverage

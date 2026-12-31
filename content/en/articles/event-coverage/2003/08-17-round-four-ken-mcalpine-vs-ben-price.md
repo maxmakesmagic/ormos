@@ -2,7 +2,6 @@
 id: n0q3qz8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-four-ken-mcalpine-vs-ben-price
 title: 'Round Four: Ken McAlpine vs. Ben Price'
 published: '2003-08-17'
 column_slug: event-coverage

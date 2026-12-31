@@ -2,7 +2,6 @@
 id: dag73qzs
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/country-breakdown-day-2
 title: Country Breakdown - Day 2
 published: null
 column_slug: null

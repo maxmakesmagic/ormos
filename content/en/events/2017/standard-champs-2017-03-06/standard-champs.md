@@ -2,7 +2,6 @@
 id: bt89qfkh
 kind: event
 lang: en
-path: /en/events/2017/standard-champs-2017-03-06/standard-champs
 title: Standard Champs
 published: '2017-03-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x35dmd0z
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-round-14-results
 title: Grand Prix Lisbon 05 - Round 14 Results
 published: null
 column_slug: null

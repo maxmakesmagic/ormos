@@ -2,7 +2,6 @@
 id: nd2c8072
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-13-the-hunter-and-the-veil-part-3
 title: 'The Hunter and the Veil: Part 3'
 published: '2008-08-13'
 column_slug: feature

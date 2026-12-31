@@ -2,7 +2,6 @@
 id: pfn5anf4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/10-18-mtg-arena-formats
 title: MTG Arena Formats
 published: '2019-10-18'
 column_slug: mtg-arena

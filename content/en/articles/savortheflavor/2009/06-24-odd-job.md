@@ -2,7 +2,6 @@
 id: 8jx4whcn
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/06-24-odd-job
 title: Odd Job
 published: '2009-06-24'
 column_slug: savortheflavor

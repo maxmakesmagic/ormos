@@ -2,7 +2,6 @@
 id: 4at70k4f
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-18-pro-tour-gauntlet-kaladesh
 title: 'Pro Tour Gauntlet: Kaladesh'
 published: '2016-10-18'
 column_slug: magiconline

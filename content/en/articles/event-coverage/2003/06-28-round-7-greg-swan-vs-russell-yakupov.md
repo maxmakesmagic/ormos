@@ -2,7 +2,6 @@
 id: 4h16z048
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-7-greg-swan-vs-russell-yakupov
 title: 'Round 7: Greg Swan vs. Russell Yakupov'
 published: '2003-06-28'
 column_slug: event-coverage

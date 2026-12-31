@@ -2,7 +2,6 @@
 id: dehshcf0
 kind: event
 lang: en
-path: /en/events/2016/gpla16/semifinals-pascal-maynard-bant-eldrazi-vs-ethan-brown-affinity
 title: 'Semifinals: Pascal Maynard (Bant Eldrazi) vs. Ethan Brown (Affinity)'
 published: '2016-05-23'
 column_slug: null

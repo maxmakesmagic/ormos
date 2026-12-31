@@ -2,7 +2,6 @@
 id: 9s5n3fzr
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-20-the-january-20-2017-update
 title: The January 20, 2017 Update
 published: '2017-01-20'
 column_slug: daily-magic-update

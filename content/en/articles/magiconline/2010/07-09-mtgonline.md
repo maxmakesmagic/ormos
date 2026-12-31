@@ -2,7 +2,6 @@
 id: y3anp98r
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/07-09-mtgonline
 title: MTGOnline
 published: '2010-07-09'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: w083ja6v
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-april-2003
 title: Ask the Pros - April, 2003
 published: null
 column_slug: null

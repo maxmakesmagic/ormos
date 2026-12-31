@@ -2,7 +2,6 @@
 id: 7q4t40ac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-2001-pro-tour-new-york-fantasy-pro-tour
 title: 2000-2001 Pro Tour - New York Fantasy Pro Tour
 published: '2000-01-01'
 column_slug: event-coverage

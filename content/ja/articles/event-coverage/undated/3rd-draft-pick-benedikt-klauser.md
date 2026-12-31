@@ -2,7 +2,6 @@
 id: 54kp00tx
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/3rd-draft-pick-benedikt-klauser
 title: 3rd Draft Pick ：Benedikt Klauser
 published: null
 column_slug: event-coverage

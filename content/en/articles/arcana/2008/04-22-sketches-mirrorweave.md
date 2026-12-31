@@ -2,7 +2,6 @@
 id: 321ewb3c
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-22-sketches-mirrorweave
 title: 'Sketches: Mirrorweave'
 published: '2008-04-22'
 column_slug: arcana

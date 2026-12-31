@@ -2,7 +2,6 @@
 id: w1gydmqb
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/04-11-out-for-blood
 title: Out for Blood
 published: '2013-04-11'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: ap36jpsp
 kind: event
 lang: en
-path: /en/events/2014/eternal13vintage/eternal-championships-2013-round-8-standings
 title: Eternal Championships 2013 Round 8 Standings
 published: '2013-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6x7mxgjm
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-25-ninth-edition-sortable-spoiler-2
 title: Ninth Edition Sortable Spoiler
 published: '2005-07-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gnv6zkp4
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-27-the-favors
 title: The Favors
 published: '2011-07-27'
 column_slug: arcana

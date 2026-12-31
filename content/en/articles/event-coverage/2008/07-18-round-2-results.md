@@ -2,7 +2,6 @@
 id: bhfwsx6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-18-round-2-results
 title: Round 2 Results
 published: '2008-07-18'
 column_slug: event-coverage

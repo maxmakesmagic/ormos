@@ -2,7 +2,6 @@
 id: n0w0f0z4
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-06-swans
 title: Swans
 published: '2009-04-06'
 column_slug: feature

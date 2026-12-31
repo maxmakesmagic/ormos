@@ -2,7 +2,6 @@
 id: j9xmkfxv
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-13-the-art-of-masters-25
 title: The Art of Masters 25
 published: '2018-03-13'
 column_slug: feature

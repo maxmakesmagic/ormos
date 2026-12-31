@@ -2,7 +2,6 @@
 id: k41jk53x
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-07'
 column_slug: null

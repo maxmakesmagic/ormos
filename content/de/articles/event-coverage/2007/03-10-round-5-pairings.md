@@ -2,7 +2,6 @@
 id: p8x22w5f
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-10-round-5-pairings
 title: Round 5 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

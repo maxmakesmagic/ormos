@@ -2,7 +2,6 @@
 id: jd5mn6se
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-23-grand-prix-london-2011-trials
 title: Grand Prix London 2011 Trials
 published: '2011-02-23'
 column_slug: feature

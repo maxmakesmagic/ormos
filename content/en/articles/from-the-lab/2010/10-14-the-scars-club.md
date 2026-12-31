@@ -2,7 +2,6 @@
 id: asfewz6n
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/10-14-the-scars-club
 title: The Scars Club
 published: '2010-10-14'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 03dfk4dy
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: null
 column_slug: null

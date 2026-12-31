@@ -2,7 +2,6 @@
 id: t7ge3k7x
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-product-information
 title: Product Information
 published: '2014-03-10'
 column_slug: feature

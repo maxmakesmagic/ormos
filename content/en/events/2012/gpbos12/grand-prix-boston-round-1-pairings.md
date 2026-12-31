@@ -2,7 +2,6 @@
 id: wd19caz6
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-1-pairings
 title: Grand Prix Boston Round 1 Pairings
 published: '2012-08-25'
 column_slug: null

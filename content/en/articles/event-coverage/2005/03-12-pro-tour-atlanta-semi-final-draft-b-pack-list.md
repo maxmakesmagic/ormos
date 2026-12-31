@@ -2,7 +2,6 @@
 id: k337f4cq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-semi-final-draft-b-pack-list
 title: 'Pro Tour Atlanta: Semi-Final Draft B Pack List'
 published: '2005-03-12'
 column_slug: event-coverage

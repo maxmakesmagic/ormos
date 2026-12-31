@@ -2,7 +2,6 @@
 id: sd1h1rz7
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-blog-day-3
 title: '2008 Worlds Blog: Day 3'
 published: null
 column_slug: null

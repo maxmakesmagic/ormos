@@ -2,7 +2,6 @@
 id: csxwztbe
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-08-05'
 column_slug: null

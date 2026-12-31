@@ -2,7 +2,6 @@
 id: h8374ed0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-worlds-week-a-photo-essay
 title: Worlds Week - A Photo Essay
 published: '2013-08-03'
 column_slug: event-coverage

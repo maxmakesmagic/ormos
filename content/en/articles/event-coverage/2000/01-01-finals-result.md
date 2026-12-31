@@ -2,7 +2,6 @@
 id: bgm6wzww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-result
 title: Finals Result
 published: '2000-01-01'
 column_slug: event-coverage

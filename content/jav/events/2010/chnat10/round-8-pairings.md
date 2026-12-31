@@ -2,7 +2,6 @@
 id: 5a4en0ky
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-08-16'
 column_slug: null

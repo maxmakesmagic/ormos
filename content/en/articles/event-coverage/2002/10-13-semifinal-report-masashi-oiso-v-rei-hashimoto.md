@@ -2,7 +2,6 @@
 id: ja62knwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-semifinal-report-masashi-oiso-v-rei-hashimoto
 title: 'Semifinal Report: Masashi Oiso v. Rei Hashimoto'
 published: '2002-10-13'
 column_slug: event-coverage

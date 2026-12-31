@@ -2,7 +2,6 @@
 id: 9wh8k14p
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zpnne8c6
 kind: event
 lang: dan
-path: /dan/events/2021/pioneer-league-2021-02-25/pioneer-league
 title: Pioneer League
 published: '2021-02-25'
 column_slug: null

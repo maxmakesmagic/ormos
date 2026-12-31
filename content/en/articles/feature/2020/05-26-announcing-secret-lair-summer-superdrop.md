@@ -2,7 +2,6 @@
 id: 1f4vfctc
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-26-announcing-secret-lair-summer-superdrop
 title: 'Announcing Secret Lair: Summer Superdrop'
 published: '2020-05-26'
 column_slug: feature

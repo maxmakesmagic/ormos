@@ -2,7 +2,6 @@
 id: zepjh0w3
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-zepjh0w3
 title: TOP 8 DECKLISTS
 published: 2016-12-04
 event_code: null

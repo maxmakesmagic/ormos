@@ -2,7 +2,6 @@
 id: 4dwwcqxe
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

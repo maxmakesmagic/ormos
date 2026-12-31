@@ -2,7 +2,6 @@
 id: 3ftqwzjx
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-decktech-ad-nauseam-minds-desire
 title: 'Pro Tour–Berlin Decktech: Ad Nauseam / Mind''s Desire'
 published: null
 column_slug: null

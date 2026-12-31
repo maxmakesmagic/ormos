@@ -2,7 +2,6 @@
 id: vmv38skx
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-27-decks-of-the-week-9-27-2013
 title: 'Decks of the Week: 9/27/2013'
 published: '2013-09-27'
 column_slug: feature

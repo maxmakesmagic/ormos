@@ -2,7 +2,6 @@
 id: gn1cyn9e
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/2013-magic-online-community-cup
 title: 2013 Magic Online Community Cup
 published: '2013-08-31'
 column_slug: null

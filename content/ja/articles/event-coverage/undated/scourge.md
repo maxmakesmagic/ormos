@@ -2,7 +2,6 @@
 id: 3557sn5q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/scourge
 title: Scourgeを語る
 published: null
 column_slug: event-coverage

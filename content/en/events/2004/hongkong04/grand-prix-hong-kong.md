@@ -2,7 +2,6 @@
 id: czv3m2ha
 kind: event
 lang: en
-path: /en/events/2004/hongkong04/grand-prix-hong-kong
 title: Grand Prix - Hong Kong
 published: null
 column_slug: null

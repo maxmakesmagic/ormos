@@ -2,7 +2,6 @@
 id: kj31gjby
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-twelve-feature-match-2
 title: 'Round Twelve Feature Match:'
 published: null
 column_slug: null

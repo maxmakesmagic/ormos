@@ -2,7 +2,6 @@
 id: 2ymkcd8c
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-10-standings
 title: Grand Prix Pittsburgh Round 10 Standings
 published: '2013-03-23'
 column_slug: null

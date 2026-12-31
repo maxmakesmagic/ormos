@@ -2,7 +2,6 @@
 id: 7545fcvc
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/05-23-the-may-23-2016-update
 title: The May 23, 2016 Update
 published: '2016-05-23'
 column_slug: daily-magic-update

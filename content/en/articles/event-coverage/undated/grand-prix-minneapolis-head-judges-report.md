@@ -2,7 +2,6 @@
 id: shpa9dpj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-minneapolis-head-judges-report
 title: Grand Prix Minneapolis Head Judge's Report
 published: null
 column_slug: event-coverage

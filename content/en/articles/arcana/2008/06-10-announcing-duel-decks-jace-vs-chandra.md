@@ -2,7 +2,6 @@
 id: jchgcmcm
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-10-announcing-duel-decks-jace-vs-chandra
 title: 'Announcing Duel Decks: Jace vs. Chandra'
 published: '2008-06-10'
 column_slug: arcana

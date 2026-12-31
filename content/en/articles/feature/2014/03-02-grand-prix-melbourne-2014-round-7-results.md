@@ -2,7 +2,6 @@
 id: 2573vfc5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-grand-prix-melbourne-2014-round-7-results
 title: GRAND PRIX MELBOURNE 2014 ROUND 7 RESULTS
 published: '2014-03-02'
 column_slug: feature

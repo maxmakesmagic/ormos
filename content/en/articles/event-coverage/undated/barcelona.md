@@ -2,7 +2,6 @@
 id: 28n2g4x5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/barcelona
 title: Barcelona
 published: null
 column_slug: event-coverage

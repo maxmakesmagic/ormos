@@ -2,7 +2,6 @@
 id: esyzjzyf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-27-modern-ooze
 title: Modern Ooze
 published: '2013-02-27'
 column_slug: daily-deck

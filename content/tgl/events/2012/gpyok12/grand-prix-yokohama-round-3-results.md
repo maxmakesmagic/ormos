@@ -2,7 +2,6 @@
 id: n2aj4mz2
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-3-results
 title: Grand Prix Yokohama Round 3 Results
 published: '2012-06-23'
 column_slug: null

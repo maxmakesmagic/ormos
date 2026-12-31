@@ -2,7 +2,6 @@
 id: nmx6mqhs
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-06-25'
 column_slug: null

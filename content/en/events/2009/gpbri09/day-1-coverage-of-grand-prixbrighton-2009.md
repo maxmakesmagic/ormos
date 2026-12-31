@@ -2,7 +2,6 @@
 id: db2j8mgt
 kind: event
 lang: en
-path: /en/events/2009/gpbri09/day-1-coverage-of-grand-prixbrighton-2009
 title: 'Day 1: Coverage of Grand Prix–Brighton 2009'
 published: '2009-07-25'
 column_slug: null

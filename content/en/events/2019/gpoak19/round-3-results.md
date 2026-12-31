@@ -2,7 +2,6 @@
 id: yzwy98eh
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-3-results
 title: Round 3 Results
 published: '2019-01-03'
 column_slug: null

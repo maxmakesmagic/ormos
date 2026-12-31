@@ -2,7 +2,6 @@
 id: 7v03kf1b
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-10-autumn-schedule-features-seattle-pro-tour-fourteen-grand-prix
 title: Autumn Schedule Features Seattle Pro Tour, Fourteen Grand Prix
 published: '2012-02-10'
 column_slug: feature

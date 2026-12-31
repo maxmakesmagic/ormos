@@ -2,7 +2,6 @@
 id: d29rcby4
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-29-national-championship-greece-2007
 title: National Championship Greece 2007
 published: '2006-08-29'
 column_slug: feature

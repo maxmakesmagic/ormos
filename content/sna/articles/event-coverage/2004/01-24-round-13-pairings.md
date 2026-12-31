@@ -2,7 +2,6 @@
 id: s28vkmpm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-13-pairings
 title: Round 13 Pairings
 published: '2004-01-24'
 column_slug: event-coverage

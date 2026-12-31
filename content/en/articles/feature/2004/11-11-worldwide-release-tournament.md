@@ -2,7 +2,6 @@
 id: 43hvyhvp
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-11-worldwide-release-tournament
 title: Worldwide Release Tournament
 published: '2004-11-11'
 column_slug: feature

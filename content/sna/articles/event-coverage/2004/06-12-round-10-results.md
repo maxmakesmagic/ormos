@@ -2,7 +2,6 @@
 id: 799net2b
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-10-results
 title: Round 10 Results
 published: '2004-06-12'
 column_slug: event-coverage

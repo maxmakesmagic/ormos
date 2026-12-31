@@ -2,7 +2,6 @@
 id: gv6gnk9d
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-02-22/standard-mocs
 title: Standard MOCS
 published: '2016-02-22'
 column_slug: null

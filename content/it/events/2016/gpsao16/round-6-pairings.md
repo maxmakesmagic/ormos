@@ -2,7 +2,6 @@
 id: b1atxv3z
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-07-02'
 column_slug: null

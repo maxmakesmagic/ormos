@@ -2,7 +2,6 @@
 id: 4m4d9pmm
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

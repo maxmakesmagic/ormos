@@ -2,7 +2,6 @@
 id: n333fwn7
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-01-how-do-i-know-i-am-qualified
 title: How do I know I am Qualified?
 published: '2019-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wd67371q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tournament-results-2
 title: Tournament Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kz6s1ajb
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-19-your-gauntlet-for-regionals-2004
 title: Your Gauntlet for Regionals 2004
 published: '2004-04-19'
 column_slug: feature

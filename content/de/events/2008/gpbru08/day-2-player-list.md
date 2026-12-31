@@ -2,7 +2,6 @@
 id: z4hyta6d
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

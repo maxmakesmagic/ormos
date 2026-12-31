@@ -2,7 +2,6 @@
 id: tkb52jrz
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/player-list-2
 title: Player List
 published: null
 column_slug: event-coverage

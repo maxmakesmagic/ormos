@@ -2,7 +2,6 @@
 id: na9h1thy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-round-10-feature-match-bulnes-berrios-farnung-vs-melichar-matousek-ristovsky
 title: Round 10 Feature Match – Bulnes/Berrios/Farnung vs. Melichar/Matousek/Ristovsky
 published: '2014-06-01'
 column_slug: event-coverage

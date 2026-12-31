@@ -2,7 +2,6 @@
 id: nd9s0a3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-2011-magic-online-championship-final-2
 title: 2011 Magic Online Championship Final
 published: '2011-11-19'
 column_slug: event-coverage

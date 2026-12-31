@@ -2,7 +2,6 @@
 id: 26xhe26r
 kind: event
 lang: en
-path: /en/events/2022/pioneer-showcase-challenge-2022-01-24/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-01-24'
 column_slug: null

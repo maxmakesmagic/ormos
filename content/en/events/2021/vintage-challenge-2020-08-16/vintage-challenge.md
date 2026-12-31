@@ -2,7 +2,6 @@
 id: bqymahnm
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-08-16/vintage-challenge
 title: Vintage Challenge
 published: '2020-08-16'
 column_slug: null

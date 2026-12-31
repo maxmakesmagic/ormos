@@ -2,7 +2,6 @@
 id: 44hcr106
 kind: event
 lang: de
-path: /de/events/2010/ptsd10/pro-toursan-diego-round-11-pairings
 title: Pro Tour–San Diego Round 11 Pairings
 published: '2010-02-20'
 column_slug: null

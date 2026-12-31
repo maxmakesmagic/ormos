@@ -2,7 +2,6 @@
 id: wmj4s1ha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-five-feature-match-jeff-zandi-vs-brian-kibler
 title: 'Round Five Feature Match: Jeff Zandi vs. Brian Kibler'
 published: '2003-10-18'
 column_slug: event-coverage

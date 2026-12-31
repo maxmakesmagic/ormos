@@ -2,7 +2,6 @@
 id: m69p9gxj
 kind: event
 lang: dan
-path: /dan/events/2022/standard-showcase-challenge-2022-09-25/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2022-09-25'
 column_slug: null

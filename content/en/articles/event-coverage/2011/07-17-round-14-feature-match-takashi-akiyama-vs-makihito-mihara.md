@@ -2,7 +2,6 @@
 id: exra8pf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-round-14-feature-match-takashi-akiyama-vs-makihito-mihara
 title: 'Round 14: Feature Match – Takashi Akiyama vs. Makihito Mihara'
 published: '2011-07-17'
 column_slug: event-coverage

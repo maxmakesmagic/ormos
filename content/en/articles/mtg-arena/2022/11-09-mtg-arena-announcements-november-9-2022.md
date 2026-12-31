@@ -2,7 +2,6 @@
 id: bj415w8a
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-09-mtg-arena-announcements-november-9-2022
 title: MTG Arena Announcements, November 9, 2022
 published: '2022-11-09'
 column_slug: mtg-arena

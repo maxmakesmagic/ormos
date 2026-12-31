@@ -2,7 +2,6 @@
 id: 2zc67107
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/04-26-my-name-is-joey-fatone-and-ill-be-your-waiter
 title: My Name Is Joey Fatone, and I'll Be Your Waiter
 published: '2007-04-26'
 column_slug: savortheflavor

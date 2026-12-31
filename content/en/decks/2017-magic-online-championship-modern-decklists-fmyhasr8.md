@@ -2,7 +2,6 @@
 id: fmyhasr8
 kind: deck
 lang: en
-path: /en/decks/2017-magic-online-championship-modern-decklists-fmyhasr8
 title: 2017 Magic Online Championship Modern Decklists
 published: 2018-03-02
 event_code: null

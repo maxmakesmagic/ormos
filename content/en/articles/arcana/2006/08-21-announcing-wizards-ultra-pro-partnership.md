@@ -2,7 +2,6 @@
 id: 0d81sxt6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-21-announcing-wizards-ultra-pro-partnership
 title: 'Announcing: Wizards/Ultra Pro Partnership'
 published: '2006-08-21'
 column_slug: arcana

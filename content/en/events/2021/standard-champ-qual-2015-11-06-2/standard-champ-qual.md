@@ -2,7 +2,6 @@
 id: yaw2jhz6
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-11-06-2/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-06'
 column_slug: null

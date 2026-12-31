@@ -2,7 +2,6 @@
 id: hp2zd7tv
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-13-unstable-packaging
 title: Unstable Packaging
 published: '2017-11-13'
 column_slug: feature

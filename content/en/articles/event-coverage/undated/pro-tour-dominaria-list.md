@@ -2,7 +2,6 @@
 id: byky47y8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dominaria-list
 title: Pro Tour Dominaria List
 published: null
 column_slug: event-coverage

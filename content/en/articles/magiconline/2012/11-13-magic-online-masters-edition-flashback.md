@@ -2,7 +2,6 @@
 id: 7jf6a04n
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/11-13-magic-online-masters-edition-flashback
 title: Magic Online Masters Edition Flashback
 published: '2012-11-13'
 column_slug: magiconline

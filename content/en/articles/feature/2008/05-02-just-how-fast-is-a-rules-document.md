@@ -2,7 +2,6 @@
 id: a55z60a2
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-02-just-how-fast-is-a-rules-document
 title: Just how fast is a rules document?
 published: '2008-05-02'
 column_slug: feature

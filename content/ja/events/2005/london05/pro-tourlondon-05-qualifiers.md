@@ -2,7 +2,6 @@
 id: be18gssj
 kind: event
 lang: ja
-path: /ja/events/2005/london05/pro-tourlondon-05-qualifiers
 title: プロツアー・ロンドン予選案内
 published: null
 column_slug: null

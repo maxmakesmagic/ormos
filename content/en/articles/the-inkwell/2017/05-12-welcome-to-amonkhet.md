@@ -2,7 +2,6 @@
 id: qccnyvcy
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/05-12-welcome-to-amonkhet
 title: Welcome to Amonkhet
 published: '2017-05-12'
 column_slug: the-inkwell

@@ -2,7 +2,6 @@
 id: 2fd5znts
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-15-aether-revolt-rptq-decklists-roma
 title: Aether Revolt RPTQ Decklists Roma
 published: '2016-12-15'
 column_slug: rptq-top-8-decklists

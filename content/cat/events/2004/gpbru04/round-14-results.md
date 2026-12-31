@@ -2,7 +2,6 @@
 id: x5708hfj
 kind: event
 lang: cat
-path: /cat/events/2004/gpbru04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

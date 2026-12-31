@@ -2,7 +2,6 @@
 id: mfn3x9kg
 kind: event
 lang: en
-path: /en/events/2008/gpman08/sugaya-dominates-manila
 title: Sugaya Dominates Manila!
 published: '2008-08-28'
 column_slug: null

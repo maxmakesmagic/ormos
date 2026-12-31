@@ -2,7 +2,6 @@
 id: jx0tpd89
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-04-watch-the-panels-of-magic-30
 title: Watch the Panels of Magic 30
 published: '2022-11-04'
 column_slug: feature

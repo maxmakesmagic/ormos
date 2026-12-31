@@ -2,7 +2,6 @@
 id: d7vd3gfq
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-11-15'
 column_slug: null

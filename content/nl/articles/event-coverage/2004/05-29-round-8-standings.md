@@ -2,7 +2,6 @@
 id: a70kpjhx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-29-round-8-standings
 title: Round 8 Standings
 published: '2004-05-29'
 column_slug: event-coverage

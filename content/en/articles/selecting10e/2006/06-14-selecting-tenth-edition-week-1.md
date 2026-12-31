@@ -2,7 +2,6 @@
 id: 422x2j36
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/06-14-selecting-tenth-edition-week-1
 title: Selecting Tenth Edition Week 1
 published: '2006-06-14'
 column_slug: selecting10e

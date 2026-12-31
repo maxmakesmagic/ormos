@@ -2,7 +2,6 @@
 id: 1vywc0ep
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-25-wallpaper-of-the-week-mirrodin-besieged-fat-pack
 title: 'Wallpaper of the Week: Mirrodin Besieged Fat Pack'
 published: '2011-02-25'
 column_slug: arcana

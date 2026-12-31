@@ -2,7 +2,6 @@
 id: 23377hj2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2009/10-17-2009-pro-touraustin-round-16-pairings
 title: '2009 Pro Tour–Austin: Round 16 Pairings'
 published: '2009-10-17'
 column_slug: event-coverage

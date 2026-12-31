@@ -2,7 +2,6 @@
 id: 2d7swjsk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-23-karn-deck-wins
 title: Karn Deck Wins
 published: '2011-03-23'
 column_slug: daily-deck

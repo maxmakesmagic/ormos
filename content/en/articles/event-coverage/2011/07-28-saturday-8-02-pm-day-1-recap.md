@@ -2,7 +2,6 @@
 id: 25p80srw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-28-saturday-8-02-pm-day-1-recap
 title: Saturday, 8:02 pm – Day 1 Recap
 published: '2011-07-28'
 column_slug: event-coverage

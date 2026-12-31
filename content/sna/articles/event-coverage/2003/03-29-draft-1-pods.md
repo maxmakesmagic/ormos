@@ -2,7 +2,6 @@
 id: 9ad7esks
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/03-29-draft-1-pods
 title: Draft 1 Pods
 published: '2003-03-29'
 column_slug: event-coverage

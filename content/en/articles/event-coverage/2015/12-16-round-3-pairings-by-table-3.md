@@ -2,7 +2,6 @@
 id: 9t9xqcx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-3-pairings-by-table-3
 title: Round 3 Pairings by Table
 published: '2015-12-16'
 column_slug: event-coverage

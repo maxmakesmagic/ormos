@@ -2,7 +2,6 @@
 id: kv96vb6x
 kind: event
 lang: fr
-path: /fr/events/2002/reims02/2002-grand-prix-reims
 title: Grand Prix Reims 2002
 published: null
 column_slug: null

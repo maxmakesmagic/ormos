@@ -2,7 +2,6 @@
 id: fxad8t1p
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/10-17-that-wily-arcanis
 title: That Wily Arcanis!
 published: '2007-10-17'
 column_slug: buildingonabudget

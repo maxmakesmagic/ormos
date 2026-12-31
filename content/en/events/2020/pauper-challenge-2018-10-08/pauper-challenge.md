@@ -2,7 +2,6 @@
 id: hbw3rz16
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2018-10-08/pauper-challenge
 title: Pauper Challenge
 published: '2018-10-08'
 column_slug: null

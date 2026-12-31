@@ -2,7 +2,6 @@
 id: rp194n76
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-04-18'
 column_slug: null

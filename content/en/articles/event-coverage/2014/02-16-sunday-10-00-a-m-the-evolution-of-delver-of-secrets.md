@@ -2,7 +2,6 @@
 id: t9vqbrbx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-sunday-10-00-a-m-the-evolution-of-delver-of-secrets
 title: Sunday, 10:00 a.m. – The Evolution of Delver of Secrets
 published: '2014-02-16'
 column_slug: event-coverage

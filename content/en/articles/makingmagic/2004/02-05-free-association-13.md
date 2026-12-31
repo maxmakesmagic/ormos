@@ -2,7 +2,6 @@
 id: 3bb7gxms
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-13
 title: "Free Association: Offbeat"
 published: '2004-02-05'
 column_slug: makingmagic

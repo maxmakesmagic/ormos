@@ -2,7 +2,6 @@
 id: v0brczg0
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-16-block-robots
 title: Block Robots
 published: '2009-06-16'
 column_slug: feature

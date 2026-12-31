@@ -2,7 +2,6 @@
 id: t63b6h24
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/06-20-jumpstart
 title: Jumpstart
 published: '2020-06-20'
 column_slug: card-image-gallery

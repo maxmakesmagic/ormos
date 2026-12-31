@@ -2,7 +2,6 @@
 id: h222z0j2
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/05-23-decks-of-the-week-5-23-2014
 title: 'Decks of the Week: 5/23/2014'
 published: '2014-05-23'
 column_slug: decks-of-the-week

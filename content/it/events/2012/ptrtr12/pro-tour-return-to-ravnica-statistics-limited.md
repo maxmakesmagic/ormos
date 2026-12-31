@@ -2,7 +2,6 @@
 id: dgc04qpy
 kind: event
 lang: it
-path: /it/events/2012/ptrtr12/pro-tour-return-to-ravnica-statistics-limited
 title: 'Pro Tour Return to Ravnica Statistics: Limited'
 published: null
 column_slug: null

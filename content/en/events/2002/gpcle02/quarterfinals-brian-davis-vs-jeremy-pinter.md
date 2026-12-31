@@ -2,7 +2,6 @@
 id: hahsb8s9
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/quarterfinals-brian-davis-vs-jeremy-pinter
 title: 'Quarterfinals: Brian Davis vs. Jeremy Pinter'
 published: null
 column_slug: null

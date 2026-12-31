@@ -2,7 +2,6 @@
 id: 0bhmv5qs
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/04-13-promises-old-and-new
 title: Promises Old and New
 published: '2016-04-13'
 column_slug: magic-story

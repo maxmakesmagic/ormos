@@ -2,7 +2,6 @@
 id: fxjqpeh4
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/cube-draft-decklists
 title: Cube Draft Decklists
 published: '2012-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wtn0sm1p
 kind: event
 lang: en
-path: /en/events/2002/gplon02/deck-analysis-pirates
 title: Deck Analysis – Pirates
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdvnz8td
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-02-take-this-job-and-love-it
 title: Take This Job and Love It
 published: '2012-03-02'
 column_slug: makingmagic

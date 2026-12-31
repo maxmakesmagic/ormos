@@ -2,7 +2,6 @@
 id: 4v3bx294
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/09-17-big-game-hunter
 title: Big Game Hunter
 published: '2013-09-17'
 column_slug: reconstructed

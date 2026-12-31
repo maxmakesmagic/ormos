@@ -2,7 +2,6 @@
 id: w17ekahq
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

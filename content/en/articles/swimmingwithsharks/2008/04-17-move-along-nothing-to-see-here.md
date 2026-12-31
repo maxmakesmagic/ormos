@@ -2,7 +2,6 @@
 id: 4trt2cna
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/04-17-move-along-nothing-to-see-here
 title: Move Along, Nothing to See Here...
 published: '2008-04-17'
 column_slug: swimmingwithsharks

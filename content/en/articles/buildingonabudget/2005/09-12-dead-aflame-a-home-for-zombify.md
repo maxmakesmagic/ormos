@@ -2,7 +2,6 @@
 id: dmxtt0bp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/09-12-dead-aflame-a-home-for-zombify
 title: 'Dead/Aflame: A Home For Zombify'
 published: '2005-09-12'
 column_slug: buildingonabudget

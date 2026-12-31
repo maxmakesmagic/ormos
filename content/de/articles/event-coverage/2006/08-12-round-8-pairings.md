@@ -2,7 +2,6 @@
 id: hm6pjm8c
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-8-pairings
 title: Round 8 Pairings
 published: '2006-08-12'
 column_slug: event-coverage

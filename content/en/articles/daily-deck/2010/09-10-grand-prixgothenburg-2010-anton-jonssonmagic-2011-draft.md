@@ -2,7 +2,6 @@
 id: b52e4kwc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-10-grand-prixgothenburg-2010-anton-jonssonmagic-2011-draft
 title: Grand Prix–Gothenburg 2010, Anton Jonsson—Magic 2011 Draft
 published: '2010-09-10'
 column_slug: daily-deck

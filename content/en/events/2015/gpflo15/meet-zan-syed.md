@@ -2,7 +2,6 @@
 id: zhtf5asy
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/meet-zan-syed
 title: Meet Zan Syed
 published: '2015-05-16'
 column_slug: null

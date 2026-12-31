@@ -2,7 +2,6 @@
 id: 7mwt0pcv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-4-standings-blue
 title: Round 4 Standings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

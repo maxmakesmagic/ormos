@@ -2,7 +2,6 @@
 id: 6ct5c1f0
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-06-21'
 column_slug: null

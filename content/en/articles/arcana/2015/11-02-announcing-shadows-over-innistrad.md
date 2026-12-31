@@ -2,7 +2,6 @@
 id: k963pm00
 kind: article
 lang: en
-path: /en/articles/arcana/2015/11-02-announcing-shadows-over-innistrad
 title: Announcing Shadows over Innistrad
 published: '2015-11-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: x1116gt7
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2v6xcne9
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-9-vincent-shek-vs-sean-buckley
 title: 'Round 9: Vincent Shek vs. Sean Buckley'
 published: null
 column_slug: null

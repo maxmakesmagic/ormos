@@ -2,7 +2,6 @@
 id: dh5y1fw9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/11-18-backstage-pass
 title: Backstage Pass
 published: '2014-11-18'
 column_slug: theweekthatwas

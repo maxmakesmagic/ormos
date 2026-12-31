@@ -2,7 +2,6 @@
 id: qyb9nxt6
 kind: event
 lang: jav
-path: /jav/events/2008/pthol08/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wfdmkjvx
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-13-results-5
 title: Round 13 Results
 published: null
 column_slug: null

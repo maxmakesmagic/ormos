@@ -2,7 +2,6 @@
 id: 28p96rke
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-11-pairings
 title: Grand Prix Lisbon Round 11 Pairings
 published: '2012-12-02'
 column_slug: null

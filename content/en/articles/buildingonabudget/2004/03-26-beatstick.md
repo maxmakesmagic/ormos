@@ -2,7 +2,6 @@
 id: 2pdad9qn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/03-26-beatstick
 title: Beatstick
 published: '2004-03-26'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: e370gn9g
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-2-round-1-belgium-vs-spain
 title: 'Stage 2, Round 1: Belgium vs. Spain'
 published: '2016-11-19'
 column_slug: null

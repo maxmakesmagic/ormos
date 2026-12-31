@@ -2,7 +2,6 @@
 id: 23caqjwq
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-30-ask-the-pro-july
 title: 'Ask the Pro: July'
 published: '2006-06-30'
 column_slug: feature

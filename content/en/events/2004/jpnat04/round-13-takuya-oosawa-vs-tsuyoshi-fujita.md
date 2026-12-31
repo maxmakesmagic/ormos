@@ -2,7 +2,6 @@
 id: t5k2pcn9
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-13-takuya-oosawa-vs-tsuyoshi-fujita
 title: 'Round 13: Takuya Oosawa vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

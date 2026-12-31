@@ -2,7 +2,6 @@
 id: vnwq19aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-dave-price-tommi-hovi-and-steve-omahoney-schwartz
 title: 'Draft 2: Dave Price, Tommi Hovi, and Steve O''Mahoney-Schwartz'
 published: '2000-01-01'
 column_slug: event-coverage

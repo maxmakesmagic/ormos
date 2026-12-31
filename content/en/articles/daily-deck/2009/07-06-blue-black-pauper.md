@@ -2,7 +2,6 @@
 id: zcgdh1k4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-06-blue-black-pauper
 title: Blue-Black Pauper
 published: '2009-07-06'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8rtczbj2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-01-round-12-pairings
 title: Round 12 Pairings
 published: '2007-04-01'
 column_slug: event-coverage

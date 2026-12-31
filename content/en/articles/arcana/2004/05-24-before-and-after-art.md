@@ -2,7 +2,6 @@
 id: 4a9g7ytj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-24-before-and-after-art
 title: Before and After Art
 published: '2004-05-24'
 column_slug: arcana

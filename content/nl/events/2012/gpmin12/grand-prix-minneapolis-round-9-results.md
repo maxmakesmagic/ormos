@@ -2,7 +2,6 @@
 id: zenq54bm
 kind: event
 lang: nl
-path: /nl/events/2012/gpmin12/grand-prix-minneapolis-round-9-results
 title: Grand Prix Minneapolis Round 9 Results
 published: '2012-05-19'
 column_slug: null

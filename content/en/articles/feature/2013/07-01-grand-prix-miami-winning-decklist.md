@@ -2,7 +2,6 @@
 id: g6r4f11c
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-01-grand-prix-miami-winning-decklist
 title: Grand Prix Miami Winning Decklist
 published: '2013-07-01'
 column_slug: feature

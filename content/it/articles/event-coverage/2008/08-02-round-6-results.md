@@ -2,7 +2,6 @@
 id: 6zjsbpdn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-6-results
 title: Round 6 Results
 published: '2008-08-02'
 column_slug: event-coverage

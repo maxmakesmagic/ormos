@@ -2,7 +2,6 @@
 id: c219a874
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1999/34-punish-penetrate-and-prevent
 title: 'Punish, Penetrate, and Prevent: Building to Beat the Dominant Deck'
 published: '1999'
 column_slug: duelist-the-drafting-table

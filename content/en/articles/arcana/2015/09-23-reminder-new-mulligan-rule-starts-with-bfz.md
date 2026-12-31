@@ -2,7 +2,6 @@
 id: 8v60xwm2
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-23-reminder-new-mulligan-rule-starts-with-bfz
 title: 'Reminder: New mulligan rule starts with BFZ'
 published: '2015-09-23'
 column_slug: arcana

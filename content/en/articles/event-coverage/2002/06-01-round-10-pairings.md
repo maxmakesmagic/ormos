@@ -2,7 +2,6 @@
 id: rs2y7hqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-10-pairings
 title: Round 10 Pairings
 published: '2002-06-01'
 column_slug: event-coverage

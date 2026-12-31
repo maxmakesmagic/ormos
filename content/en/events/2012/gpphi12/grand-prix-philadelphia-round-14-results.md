@@ -2,7 +2,6 @@
 id: vxnh3cba
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-round-14-results
 title: Grand Prix Philadelphia Round 14 Results
 published: '2012-10-28'
 column_slug: null

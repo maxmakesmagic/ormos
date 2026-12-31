@@ -2,7 +2,6 @@
 id: jwab4vdb
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-two-headed-giant-limited-2
 title: '2006 Champs: Two-Headed Giant Limited'
 published: '2006-03-20'
 column_slug: null

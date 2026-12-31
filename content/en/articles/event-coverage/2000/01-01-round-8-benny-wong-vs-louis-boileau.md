@@ -2,7 +2,6 @@
 id: tdx9cynk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-benny-wong-vs-louis-boileau
 title: 'Round 8: Benny Wong vs. Louis Boileau'
 published: '2000-01-01'
 column_slug: event-coverage

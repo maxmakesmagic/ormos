@@ -2,7 +2,6 @@
 id: vcydhe7k
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-25-washingmachine-dec
 title: WashingMachine.dec
 published: '2007-10-25'
 column_slug: arcana

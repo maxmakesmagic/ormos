@@ -2,7 +2,6 @@
 id: 2myb3sjh
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-08-born-of-the-gods-credits
 title: Born of the Gods Credits
 published: '2014-01-08'
 column_slug: feature

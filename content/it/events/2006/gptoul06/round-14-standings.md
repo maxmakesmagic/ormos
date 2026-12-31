@@ -2,7 +2,6 @@
 id: 38hm9d5j
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

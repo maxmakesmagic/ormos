@@ -2,7 +2,6 @@
 id: 48mtfb8h
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/02-06-the-five-lost-tribes-of-morningtide
 title: The Five Lost Tribes of Morningtide
 published: '2008-02-06'
 column_slug: buildingonabudget

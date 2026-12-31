@@ -2,7 +2,6 @@
 id: 97n0bwd6
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-12-mystery-booster-revealed
 title: Mystery Booster Revealed
 published: '2019-11-12'
 column_slug: feature

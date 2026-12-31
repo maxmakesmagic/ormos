@@ -2,7 +2,6 @@
 id: z5eh3vga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-joost-winter
 title: 'Player Profile: Joost Winter'
 published: '2015-12-16'
 column_slug: event-coverage

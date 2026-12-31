@@ -2,7 +2,6 @@
 id: x9nxsnsk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-5-standings
 title: Round 5 Standings
 published: '2002-06-01'
 column_slug: event-coverage

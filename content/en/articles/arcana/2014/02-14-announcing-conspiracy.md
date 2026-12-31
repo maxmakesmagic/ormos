@@ -2,7 +2,6 @@
 id: 92d6mtph
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-14-announcing-conspiracy
 title: Announcing Conspiracy
 published: '2014-02-14'
 column_slug: arcana

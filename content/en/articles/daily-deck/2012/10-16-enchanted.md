@@ -2,7 +2,6 @@
 id: 2yydx866
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-16-enchanted
 title: Enchanted
 published: '2012-10-16'
 column_slug: daily-deck

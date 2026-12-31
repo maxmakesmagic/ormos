@@ -2,7 +2,6 @@
 id: jcq4serb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-16-vintage-fro-bots
 title: Vintage Fro-Bots
 published: '2015-07-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 3420jeqx
 kind: event
 lang: en
-path: /en/events/2009/gpbri09/round-2-results-2009-grand-prixbrighton
 title: 'Round 2 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

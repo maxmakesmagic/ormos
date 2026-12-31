@@ -2,7 +2,6 @@
 id: evh454dv
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-08-08'
 column_slug: null

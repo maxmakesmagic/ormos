@@ -2,7 +2,6 @@
 id: yr9dx9qs
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-31-why-is-lingering-souls-in-your-deck
 title: Why is Lingering Souls in Your Deck?
 published: '2013-08-31'
 column_slug: feature

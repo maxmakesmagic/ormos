@@ -2,7 +2,6 @@
 id: 7xmfjc69
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-11-16'
 column_slug: null

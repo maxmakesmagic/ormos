@@ -2,7 +2,6 @@
 id: 51yf4fdz
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-08-17'
 column_slug: null

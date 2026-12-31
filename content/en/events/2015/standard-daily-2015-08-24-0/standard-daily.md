@@ -2,7 +2,6 @@
 id: xkv8yga1
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-08-24-0/standard-daily
 title: Standard Daily
 published: '2015-08-24'
 column_slug: null

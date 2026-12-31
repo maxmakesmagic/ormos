@@ -2,7 +2,6 @@
 id: xnemhmm6
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-03-return-to-ravnica-mechanics
 title: Return to Ravnica Mechanics
 published: '2012-09-03'
 column_slug: feature

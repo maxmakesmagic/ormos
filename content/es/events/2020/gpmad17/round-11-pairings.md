@@ -2,7 +2,6 @@
 id: 57cnht1j
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-12-10'
 column_slug: null

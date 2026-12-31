@@ -2,7 +2,6 @@
 id: p9qty91h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-9-pairings
 title: Round 9 Pairings
 published: '2005-07-17'
 column_slug: event-coverage

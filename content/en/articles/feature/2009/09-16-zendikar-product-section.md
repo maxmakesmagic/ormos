@@ -2,7 +2,6 @@
 id: 3e9fre5g
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-16-zendikar-product-section
 title: Zendikar Product Section
 published: '2009-09-16'
 column_slug: feature

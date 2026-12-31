@@ -2,7 +2,6 @@
 id: g81h0vvc
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-9-frederico-bastos-vs-jan-doise
 title: 'Round 9: Frederico Bastos vs. Jan Doise'
 published: null
 column_slug: null

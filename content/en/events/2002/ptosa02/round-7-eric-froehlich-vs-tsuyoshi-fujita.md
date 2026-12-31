@@ -2,7 +2,6 @@
 id: vn1vpbep
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-7-eric-froehlich-vs-tsuyoshi-fujita
 title: 'Round 7: Eric Froehlich vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

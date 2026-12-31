@@ -2,7 +2,6 @@
 id: dv823nam
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-21-japanese-wmcq-winning-decklist
 title: Japanese WMCQ Winning Decklist
 published: '2014-08-21'
 column_slug: daily-deck

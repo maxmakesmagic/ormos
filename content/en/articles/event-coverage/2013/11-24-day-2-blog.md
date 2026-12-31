@@ -2,7 +2,6 @@
 id: 03za2hkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-day-2-blog
 title: Day 2 Blog
 published: '2013-11-24'
 column_slug: event-coverage

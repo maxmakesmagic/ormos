@@ -2,7 +2,6 @@
 id: 065nkw6e
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-09-06'
 column_slug: null

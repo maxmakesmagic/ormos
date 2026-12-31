@@ -2,7 +2,6 @@
 id: gs0wza9v
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-9-results-blue-bracket
 title: Round 9 Results (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

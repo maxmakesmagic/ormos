@@ -2,7 +2,6 @@
 id: k0by03nw
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/07-12-the-tokens-of-adventures-in-the-forgotten-realms
 title: The Tokens of Adventures in the Forgotten Realms
 published: '2021-07-12'
 column_slug: card-preview

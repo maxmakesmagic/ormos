@@ -2,7 +2,6 @@
 id: 9f8j8d16
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-05-15'
 column_slug: null

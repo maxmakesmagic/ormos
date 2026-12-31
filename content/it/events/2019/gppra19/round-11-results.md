@@ -2,7 +2,6 @@
 id: m8n4xrk3
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-11-results
 title: Round 11 Results
 published: '2019-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0s06qck6
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-19-cabs-theory
 title: CABS Theory
 published: '2015-08-19'
 column_slug: feature

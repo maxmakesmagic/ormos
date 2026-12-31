@@ -2,7 +2,6 @@
 id: e41v1kwd
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-10-03/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-10-03'
 column_slug: null

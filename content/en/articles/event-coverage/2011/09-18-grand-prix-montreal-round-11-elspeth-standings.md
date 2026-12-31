@@ -2,7 +2,6 @@
 id: 2rf22j66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-11-elspeth-standings
 title: Grand Prix Montreal Round 11 "Elspeth" Standings
 published: '2011-09-18'
 column_slug: event-coverage

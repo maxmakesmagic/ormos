@@ -2,7 +2,6 @@
 id: d1y5hd0g
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-05-31'
 column_slug: null

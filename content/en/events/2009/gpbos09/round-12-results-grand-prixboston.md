@@ -2,7 +2,6 @@
 id: fm9hf33g
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-12-results-grand-prixboston
 title: Round 12 Results - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vgsyfnjx
 kind: event
 lang: en
-path: /en/events/2017/team-draft-super-league-2017-07-11-0/team-draft-super-league
 title: Team Draft Super League
 published: '2017-07-11'
 column_slug: null

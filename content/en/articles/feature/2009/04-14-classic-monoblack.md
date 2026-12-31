@@ -2,7 +2,6 @@
 id: 4whn87zb
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-14-classic-monoblack
 title: Classic Monoblack
 published: '2009-04-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ngp3c6ae
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-12-standings
 title: Round 12 Standings
 published: '2002-08-24'
 column_slug: event-coverage

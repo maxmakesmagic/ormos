@@ -2,7 +2,6 @@
 id: qgh6krc6
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 867rsjrb
 kind: event
 lang: de
-path: /de/events/2007/usnat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

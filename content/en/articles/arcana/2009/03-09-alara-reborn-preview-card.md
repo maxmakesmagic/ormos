@@ -2,7 +2,6 @@
 id: eq2m2x50
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-09-alara-reborn-preview-card
 title: Alara Reborn Preview Card!
 published: '2009-03-09'
 column_slug: arcana

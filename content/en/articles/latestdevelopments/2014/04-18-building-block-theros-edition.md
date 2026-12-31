@@ -2,7 +2,6 @@
 id: xcp1e6w9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/04-18-building-block-theros-edition
 title: 'Building Block: Theros Edition'
 published: '2014-04-18'
 column_slug: latestdevelopments

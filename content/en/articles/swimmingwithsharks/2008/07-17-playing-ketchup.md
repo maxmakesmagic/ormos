@@ -2,7 +2,6 @@
 id: fdb1yrpa
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/07-17-playing-ketchup
 title: Playing Ketchup
 published: '2008-07-17'
 column_slug: swimmingwithsharks

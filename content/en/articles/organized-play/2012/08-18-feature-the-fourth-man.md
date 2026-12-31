@@ -2,7 +2,6 @@
 id: g3hj4qd8
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-feature-the-fourth-man
 title: 'Feature: The Fourth Man'
 published: '2012-08-18'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: b4cy9qh3
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-03-12'
 column_slug: null

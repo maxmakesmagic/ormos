@@ -2,7 +2,6 @@
 id: tgn06vgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-michael-doecke-vs-john-denz
 title: 'Round 4 Feature Match: Michael Doecke vs John Denz'
 published: '2015-12-16'
 column_slug: event-coverage

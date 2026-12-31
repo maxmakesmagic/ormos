@@ -2,7 +2,6 @@
 id: 59gyhx1e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-24-round-1-results
 title: Round 1 Results
 published: '2006-08-24'
 column_slug: event-coverage

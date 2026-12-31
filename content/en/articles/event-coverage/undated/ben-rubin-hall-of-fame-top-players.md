@@ -2,7 +2,6 @@
 id: k14n1zz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ben-rubin-hall-of-fame-top-players
 title: BEN RUBIN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

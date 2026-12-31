@@ -2,7 +2,6 @@
 id: pfkwx2nj
 kind: article
 lang: en
-path: /en/articles/announcements/2021/04-20-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2021-04-20'
 column_slug: announcements

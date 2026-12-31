@@ -2,7 +2,6 @@
 id: m1qtjq70
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-finals-mark-ziegner-germany-vs-andrew-ranks-united-states
 title: 'Team Finals: Mark Ziegner (Germany) vs. Andrew Ranks (United States)'
 published: null
 column_slug: null

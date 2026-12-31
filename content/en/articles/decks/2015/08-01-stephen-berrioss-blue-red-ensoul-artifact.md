@@ -2,7 +2,6 @@
 id: 2r0nx5k5
 kind: article
 lang: en
-path: /en/articles/decks/2015/08-01-stephen-berrioss-blue-red-ensoul-artifact
 title: Stephen Berrios's Blue-Red Ensoul Artifact
 published: '2015-08-01'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: 4z0s9x6v
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-10-pairings
 title: Round 10 Pairings
 published: '2003-08-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r0144p1x
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

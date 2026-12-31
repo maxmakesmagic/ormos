@@ -2,7 +2,6 @@
 id: 4j329qg9
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-14-ritual-of-soot
 title: Ritual of Soot
 published: '2018-09-14'
 column_slug: card-preview

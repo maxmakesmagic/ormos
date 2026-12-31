@@ -2,7 +2,6 @@
 id: a73fn296
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-09-26/standard-league
 title: Standard League
 published: '2019-09-26'
 column_slug: null

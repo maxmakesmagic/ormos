@@ -2,7 +2,6 @@
 id: 0q03gehp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-03-draft-roe-roe-roe-boosters-premier-137408310
 title: 'Draft ROE ROE ROE Boosters Premier #137408310'
 published: '2010-07-03'
 column_slug: magic-online-results

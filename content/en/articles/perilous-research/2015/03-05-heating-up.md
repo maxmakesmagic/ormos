@@ -2,7 +2,6 @@
 id: xhb4z0jn
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/03-05-heating-up
 title: Heating Up
 published: '2015-03-05'
 column_slug: perilous-research

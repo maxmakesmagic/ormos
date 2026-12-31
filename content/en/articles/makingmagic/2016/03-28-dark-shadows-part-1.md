@@ -2,7 +2,6 @@
 id: brkrbwkx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/03-28-dark-shadows-part-1
 title: Dark Shadows, Part 1
 published: '2016-03-28'
 column_slug: makingmagic

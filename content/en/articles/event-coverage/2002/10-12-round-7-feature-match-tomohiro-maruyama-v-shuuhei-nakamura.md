@@ -2,7 +2,6 @@
 id: z4wdh9ds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-7-feature-match-tomohiro-maruyama-v-shuuhei-nakamura
 title: 'Round 7 Feature Match: Tomohiro Maruyama v. Shuuhei Nakamura'
 published: '2002-10-12'
 column_slug: event-coverage

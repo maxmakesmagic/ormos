@@ -2,7 +2,6 @@
 id: xggz02q2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bram-snepvangers-hall-of-fame-top-players
 title: BRAM SNEPVANGERS - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

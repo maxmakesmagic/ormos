@@ -2,7 +2,6 @@
 id: j1dmkpj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-rock-shines-in-the-emerald-city-2
 title: The Rock Shines in the Emerald City!
 published: null
 column_slug: event-coverage

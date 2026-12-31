@@ -2,7 +2,6 @@
 id: rcmx3wmx
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-03-01/standard-challenge
 title: Standard Challenge
 published: '2021-03-01'
 column_slug: null

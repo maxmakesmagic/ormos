@@ -2,7 +2,6 @@
 id: 0ft6c1p6
 kind: event
 lang: en
-path: /en/events/2004/gporl04/decklists-the-top-4-trials-decklists
 title: 'Decklists: The Top 4 Trials Decklists'
 published: null
 column_slug: null

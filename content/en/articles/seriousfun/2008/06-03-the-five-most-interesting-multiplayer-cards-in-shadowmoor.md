@@ -2,7 +2,6 @@
 id: btw3nt48
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/06-03-the-five-most-interesting-multiplayer-cards-in-shadowmoor
 title: The Five Most Interesting Multiplayer Cards in Shadowmoor
 published: '2008-06-03'
 column_slug: seriousfun

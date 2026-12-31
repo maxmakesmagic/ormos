@@ -2,7 +2,6 @@
 id: j948ae2k
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/09-12-community-hijinks
 title: Community Hijinks
 published: '2014-09-12'
 column_slug: viewers-guide

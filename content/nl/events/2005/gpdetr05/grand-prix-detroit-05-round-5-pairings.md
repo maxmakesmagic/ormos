@@ -2,7 +2,6 @@
 id: yhhkg9bb
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-5-pairings
 title: Grand Prix Detroit 05 - Round 5 Pairings
 published: null
 column_slug: null

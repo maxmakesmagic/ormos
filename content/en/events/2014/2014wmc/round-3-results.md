@@ -2,7 +2,6 @@
 id: cwxfr957
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-12-05'
 column_slug: null

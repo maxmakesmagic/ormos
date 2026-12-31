@@ -2,7 +2,6 @@
 id: 2ememztr
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-11-rivals-of-ixalan-promos-packaging-and-more
 title: Rivals of Ixalan Promos, Packaging, and More
 published: '2017-12-11'
 column_slug: feature

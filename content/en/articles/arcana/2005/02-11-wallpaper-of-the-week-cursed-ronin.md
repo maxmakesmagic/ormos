@@ -2,7 +2,6 @@
 id: s4mpjbhd
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-11-wallpaper-of-the-week-cursed-ronin
 title: 'Wallpaper of the Week: Cursed Ronin'
 published: '2005-02-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2wh5fbx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-09-feature-the-invitational-debate
 title: 'Feature: The Invitational Debate'
 published: '2006-04-09'
 column_slug: event-coverage

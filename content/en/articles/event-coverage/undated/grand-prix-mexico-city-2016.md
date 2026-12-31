@@ -2,7 +2,6 @@
 id: jbywqz5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-mexico-city-2016
 title: GRAND PRIX MEXICO CITY 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6s423pqb
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-20-grand-prixniigata-event-information
 title: Grand Prix–Niigata Event Information
 published: '2009-07-20'
 column_slug: feature

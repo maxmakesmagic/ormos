@@ -2,7 +2,6 @@
 id: cyh3nyye
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-2-standings-green
 title: Grand Prix Leipzig 05 - Round 2 Standings (Green)
 published: null
 column_slug: null

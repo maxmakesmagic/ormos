@@ -2,7 +2,6 @@
 id: j6181e8c
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-4-results-green
 title: Grand Prix Turin Round 4 Results (Green)
 published: '2012-03-31'
 column_slug: null

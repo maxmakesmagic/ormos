@@ -2,7 +2,6 @@
 id: dxsjtpfh
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-15-grand-prixbangkok
 title: Grand Prix–Bangkok
 published: '2007-08-15'
 column_slug: feature

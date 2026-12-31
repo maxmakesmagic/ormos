@@ -2,7 +2,6 @@
 id: d02vpwpf
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/quarterfinals-finnish-him
 title: 'Quarterfinals: Finnish Him!'
 published: null
 column_slug: null

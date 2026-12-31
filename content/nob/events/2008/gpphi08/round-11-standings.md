@@ -2,7 +2,6 @@
 id: m5296as3
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

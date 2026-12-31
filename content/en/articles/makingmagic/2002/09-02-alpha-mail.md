@@ -2,7 +2,6 @@
 id: awy0ys6v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/09-02-alpha-mail
 title: Alpha Mail
 published: '2002-09-02'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0pwhgj26
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-29-shards-of-alara-lexicon
 title: Shards of Alara Lexicon
 published: '2008-10-29'
 column_slug: arcana

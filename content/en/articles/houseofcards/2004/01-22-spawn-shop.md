@@ -2,7 +2,6 @@
 id: kp2zafx8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/01-22-spawn-shop
 title: Spawn Shop
 published: '2004-01-22'
 column_slug: houseofcards

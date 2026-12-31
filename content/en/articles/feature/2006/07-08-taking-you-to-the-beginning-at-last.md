@@ -2,7 +2,6 @@
 id: c0c0ty01
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-08-taking-you-to-the-beginning-at-last
 title: Taking You To The Beginning, At Last
 published: '2006-07-08'
 column_slug: feature

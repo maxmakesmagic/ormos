@@ -2,7 +2,6 @@
 id: sgtxpyz0
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/semifinals-chang-chua-vs-zhou-yujian
 title: 'Semifinals: Chang Chua vs. Zhou Yujian'
 published: null
 column_slug: null

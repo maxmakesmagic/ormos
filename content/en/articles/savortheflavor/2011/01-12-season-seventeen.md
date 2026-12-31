@@ -2,7 +2,6 @@
 id: wy5vgrpk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/01-12-season-seventeen
 title: Season Seventeen
 published: '2011-01-12'
 column_slug: savortheflavor

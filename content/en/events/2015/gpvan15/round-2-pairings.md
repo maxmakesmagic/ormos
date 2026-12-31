@@ -2,7 +2,6 @@
 id: vj1f52dd
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-02-22'
 column_slug: null

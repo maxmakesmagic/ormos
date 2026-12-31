@@ -2,7 +2,6 @@
 id: 585gz7nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-11-pairings
 title: Round 11 Pairings
 published: '2006-04-08'
 column_slug: event-coverage

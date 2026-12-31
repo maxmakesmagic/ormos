@@ -2,7 +2,6 @@
 id: fhs4cm5x
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2017-06-22-0/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-06-22'
 column_slug: null

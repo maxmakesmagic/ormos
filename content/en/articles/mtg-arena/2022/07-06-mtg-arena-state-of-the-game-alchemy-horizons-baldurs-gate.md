@@ -2,7 +2,6 @@
 id: zex41n7m
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-06-mtg-arena-state-of-the-game-alchemy-horizons-baldurs-gate
 title: 'MTG Arena: State of the Game – Alchemy Horizons: Baldur''s Gate'
 published: '2022-07-06'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: km414r11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-decklists-the-top-50-decks
 title: 'Decklists: The Top 50 Decks'
 published: '2007-04-21'
 column_slug: event-coverage

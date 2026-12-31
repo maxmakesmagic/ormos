@@ -2,7 +2,6 @@
 id: r2wm0ab0
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-16-results
 title: Round 16 Results
 published: '2010-09-04'
 column_slug: null

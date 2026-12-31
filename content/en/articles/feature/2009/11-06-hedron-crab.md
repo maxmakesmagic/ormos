@@ -2,7 +2,6 @@
 id: ftvb5794
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-06-hedron-crab
 title: Hedron Crab
 published: '2009-11-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k6z5sjja
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-14-feature-match-tetsuya-kitano-vs-satoshi-harada
 title: 'Round 14 Feature Match: Tetsuya Kitano vs. Satoshi Harada'
 published: null
 column_slug: null

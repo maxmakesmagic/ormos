@@ -2,7 +2,6 @@
 id: 68bqqna3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-05-the-horrors
 title: The Horrors!
 published: '2004-07-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 29kj74ez
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/05-04-round-12-standings
 title: Round 12 Standings
 published: '2003-05-04'
 column_slug: event-coverage

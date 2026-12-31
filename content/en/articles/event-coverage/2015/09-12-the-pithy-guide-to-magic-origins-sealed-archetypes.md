@@ -2,7 +2,6 @@
 id: xb0pt93j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-the-pithy-guide-to-magic-origins-sealed-archetypes
 title: The Pithy Guide to Magic Origins Sealed Archetypes
 published: '2015-09-12'
 column_slug: event-coverage

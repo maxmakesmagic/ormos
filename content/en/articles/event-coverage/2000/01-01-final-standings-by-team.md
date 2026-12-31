@@ -2,7 +2,6 @@
 id: 4jzhq87h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-standings-by-team
 title: Final Standings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

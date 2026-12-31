@@ -2,7 +2,6 @@
 id: 1y2nza1p
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-11-03'
 column_slug: null

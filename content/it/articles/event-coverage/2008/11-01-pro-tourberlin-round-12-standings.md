@@ -2,7 +2,6 @@
 id: qqcv6mhq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-12-standings
 title: Pro Tour–Berlin Round 12 Standings
 published: '2008-11-01'
 column_slug: event-coverage

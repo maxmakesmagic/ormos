@@ -2,7 +2,6 @@
 id: 1q6n0f6m
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-thirteen-feature-match-jonathan-becker-vs-jon-sonne
 title: 'Round Thirteen Feature Match: Jonathan Becker vs. Jon Sonne'
 published: null
 column_slug: null

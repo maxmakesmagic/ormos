@@ -2,7 +2,6 @@
 id: crbn0yk7
 kind: event
 lang: nl
-path: /nl/events/2007/canat07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

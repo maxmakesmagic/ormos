@@ -2,7 +2,6 @@
 id: te361wb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/baudys-blows-away-the-competition
 title: Baudys Blows Away the Competition
 published: null
 column_slug: event-coverage

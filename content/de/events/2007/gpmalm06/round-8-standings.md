@@ -2,7 +2,6 @@
 id: m130gj6m
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

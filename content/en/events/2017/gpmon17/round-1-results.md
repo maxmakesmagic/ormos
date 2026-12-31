@@ -2,7 +2,6 @@
 id: 8stk5b1k
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-20'
 column_slug: null

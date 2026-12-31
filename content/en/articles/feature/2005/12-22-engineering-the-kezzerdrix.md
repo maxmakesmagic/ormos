@@ -2,7 +2,6 @@
 id: m96jmtdp
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-22-engineering-the-kezzerdrix
 title: Engineering the Kezzerdrix
 published: '2005-12-22'
 column_slug: feature

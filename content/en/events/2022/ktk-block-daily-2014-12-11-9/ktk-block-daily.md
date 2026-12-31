@@ -2,7 +2,6 @@
 id: 8wpamqwq
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2014-12-11-9/ktk-block-daily
 title: KTK Block Daily
 published: '2014-12-11'
 column_slug: null

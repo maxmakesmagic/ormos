@@ -2,7 +2,6 @@
 id: 6jt811nj
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

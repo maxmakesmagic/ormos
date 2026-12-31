@@ -2,7 +2,6 @@
 id: rjwbc6ve
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/04-17-gruul-the-wilding-part-2
 title: 'Gruul: The Wilding (Part 2)'
 published: '2006-04-17'
 column_slug: buildingonabudget

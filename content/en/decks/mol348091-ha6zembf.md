@@ -2,7 +2,6 @@
 id: ha6zembf
 kind: deck
 lang: en
-path: /en/decks/mol348091-ha6zembf
 title: Magic Online Premier Event Top 8 Decklists (mol348091)
 published: null
 event_code: null

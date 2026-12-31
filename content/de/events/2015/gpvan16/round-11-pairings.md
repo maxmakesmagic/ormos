@@ -2,7 +2,6 @@
 id: v1svq64t
 kind: event
 lang: de
-path: /de/events/2015/gpvan16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-01-31'
 column_slug: null

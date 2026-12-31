@@ -2,7 +2,6 @@
 id: 5frry8px
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/8-jon-finkel-vs-alex-shvartsman
 title: 'ラウンド 8: Jon Finkel vs. Alex Shvartsman'
 published: null
 column_slug: null

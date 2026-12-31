@@ -2,7 +2,6 @@
 id: spt289yw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-11-tsuyoshi-fujita-vs-kazumasa-shiki
 title: 'Round 11: Tsuyoshi Fujita vs. Kazumasa Shiki'
 published: '2004-06-12'
 column_slug: event-coverage

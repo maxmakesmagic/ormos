@@ -2,7 +2,6 @@
 id: rzm0d4db
 kind: deck
 lang: en
-path: /en/decks/legacy-last-chance-trial-winning-decklists-rzm0d4db
 title: Legacy Last Chance Trial Winning Decklists
 published: 2018-08-31
 event_code: null

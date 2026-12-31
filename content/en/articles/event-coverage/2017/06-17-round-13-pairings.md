@@ -2,7 +2,6 @@
 id: vfgdbtx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

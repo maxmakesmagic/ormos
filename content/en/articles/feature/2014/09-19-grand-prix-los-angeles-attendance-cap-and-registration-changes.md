@@ -2,7 +2,6 @@
 id: knsptqwg
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-19-grand-prix-los-angeles-attendance-cap-and-registration-changes
 title: GRAND PRIX LOS ANGELES ATTENDANCE CAP AND REGISTRATION CHANGES
 published: '2014-09-19'
 column_slug: feature

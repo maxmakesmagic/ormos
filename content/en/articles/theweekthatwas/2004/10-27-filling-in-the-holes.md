@@ -2,7 +2,6 @@
 id: 8rx8jkx4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/10-27-filling-in-the-holes
 title: Filling in the Holes
 published: '2004-10-27'
 column_slug: theweekthatwas

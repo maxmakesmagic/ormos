@@ -2,7 +2,6 @@
 id: 7784vz22
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-06-01'
 column_slug: null

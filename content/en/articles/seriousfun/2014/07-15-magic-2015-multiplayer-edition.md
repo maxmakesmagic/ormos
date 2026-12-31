@@ -2,7 +2,6 @@
 id: 1vs1feja
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/07-15-magic-2015-multiplayer-edition
 title: 'Magic 2015: Multiplayer Edition'
 published: '2014-07-15'
 column_slug: seriousfun

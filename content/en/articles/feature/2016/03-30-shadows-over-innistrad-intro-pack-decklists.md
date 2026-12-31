@@ -2,7 +2,6 @@
 id: 6h0zc2y1
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-30-shadows-over-innistrad-intro-pack-decklists
 title: Shadows over Innistrad Intro Pack Decklists
 published: '2016-03-30'
 column_slug: feature

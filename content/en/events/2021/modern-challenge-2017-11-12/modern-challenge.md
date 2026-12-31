@@ -2,7 +2,6 @@
 id: gvw10qgb
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2017-11-12/modern-challenge
 title: Modern Challenge
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1e2a8f9p
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-06-the-shadowmoor-web-behind-the-scenes
 title: 'The Shadowmoor Web: Behind the Scenes!'
 published: '2008-05-06'
 column_slug: arcana

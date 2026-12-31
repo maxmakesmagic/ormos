@@ -2,7 +2,6 @@
 id: q6n0z68n
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-7-pairings-by-table
 title: Round 7 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

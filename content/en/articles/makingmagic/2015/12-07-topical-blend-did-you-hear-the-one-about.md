@@ -2,7 +2,6 @@
 id: 9r0nr8de
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/12-07-topical-blend-did-you-hear-the-one-about
 title: 'Topical Blend: Did You Hear the One About...'
 published: '2015-12-07'
 column_slug: makingmagic

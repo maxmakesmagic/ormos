@@ -2,7 +2,6 @@
 id: w5wfc5je
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-quarterfinal-vs-3
 title: 'Quarterfinal: 森田雅彦 vs. 加藤英宝'
 published: '2000-01-01'
 column_slug: event-coverage

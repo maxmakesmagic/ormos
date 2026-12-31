@@ -2,7 +2,6 @@
 id: fp3aew5h
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/09-23-the-sweet-music-of-innistrad
 title: The Sweet Music of Innistrad
 published: '2011-09-23'
 column_slug: theweekthatwas

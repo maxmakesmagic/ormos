@@ -2,7 +2,6 @@
 id: fjzrshe2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-27-tenth-edition-lord-of-the-pit-art
 title: Tenth Edition Lord of the Pit Art
 published: '2006-09-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wz2tswcq
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-10-26'
 column_slug: null

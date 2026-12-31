@@ -2,7 +2,6 @@
 id: mx62jqza
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/quarterfinals-yuuki-ichikawa-vs-yuusei-gotou
 title: 'QUARTERFINALS: YUUKI ICHIKAWA VS. YUUSEI GOTOU'
 published: '2014-08-24'
 column_slug: null

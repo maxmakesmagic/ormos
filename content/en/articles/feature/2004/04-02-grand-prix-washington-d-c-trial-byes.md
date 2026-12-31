@@ -2,7 +2,6 @@
 id: ywbj24gm
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-02-grand-prix-washington-d-c-trial-byes
 title: Grand Prix - Washington D.C. Trial Byes
 published: '2004-04-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 53x3pmxr
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2017-12-03/modern-challenge
 title: Modern Challenge
 published: '2017-12-03'
 column_slug: null

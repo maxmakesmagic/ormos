@@ -2,7 +2,6 @@
 id: kpvgm53q
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-07-28'
 column_slug: null

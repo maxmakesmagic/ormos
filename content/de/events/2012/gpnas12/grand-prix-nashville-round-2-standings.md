@@ -2,7 +2,6 @@
 id: r6n5js4h
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-round-2-standings
 title: Grand Prix Nashville Round 2 Standings
 published: '2012-03-17'
 column_slug: null

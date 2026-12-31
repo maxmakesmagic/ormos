@@ -2,7 +2,6 @@
 id: vdeatkwg
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/05-03-friday-nights-guild-battle
 title: Friday Nights—"Guild Battle"
 published: '2013-05-03'
 column_slug: friday-night-magic

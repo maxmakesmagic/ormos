@@ -2,7 +2,6 @@
 id: vrycxz60
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2002/11-04-behind-the-canvas-mark-tedin
 title: 'Behind the Canvas: Mark Tedin'
 published: '2002-11-04'
 column_slug: behind-the-canvas

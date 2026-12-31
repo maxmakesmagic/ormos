@@ -2,7 +2,6 @@
 id: axxn3nkh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-11-reid-the-thunes
 title: Reid the Thunes
 published: '2014-04-11'
 column_slug: daily-deck

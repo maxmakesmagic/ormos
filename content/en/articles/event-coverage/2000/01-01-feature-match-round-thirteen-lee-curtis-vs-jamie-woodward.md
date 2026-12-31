@@ -2,7 +2,6 @@
 id: dt963bjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-thirteen-lee-curtis-vs-jamie-woodward
 title: Feature Match Round Thirteen - Lee Curtis vs Jamie Woodward
 published: '2000-01-01'
 column_slug: event-coverage

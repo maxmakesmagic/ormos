@@ -2,7 +2,6 @@
 id: g2469hmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2003-pro-tour-chicago-standings
 title: 2003 Pro Tour Chicago Standings
 published: null
 column_slug: event-coverage

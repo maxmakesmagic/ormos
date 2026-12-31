@@ -2,7 +2,6 @@
 id: tpxzt4g1
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/09-01-ask-the-pro-september
 title: 'Ask the Pro: September'
 published: '2007-09-01'
 column_slug: askthepro

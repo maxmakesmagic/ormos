@@ -2,7 +2,6 @@
 id: hp614mw8
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/round-1-mike-pustilnik-vs-tomi-walamies
 title: 'Round 1: Mike Pustilnik vs. Tomi Walamies'
 published: null
 column_slug: null

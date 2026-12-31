@@ -2,7 +2,6 @@
 id: 6rbxgfp4
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

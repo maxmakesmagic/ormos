@@ -2,7 +2,6 @@
 id: eth2zrdc
 kind: event
 lang: en
-path: /en/events/2015/gppra15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-31'
 column_slug: null

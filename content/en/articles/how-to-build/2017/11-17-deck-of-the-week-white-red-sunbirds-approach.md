@@ -2,7 +2,6 @@
 id: dr62q7cx
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/11-17-deck-of-the-week-white-red-sunbirds-approach
 title: 'Deck of the Week: White-Red Sunbird''s Approach'
 published: '2017-11-17'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: 6q90t6w4
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-01-ask-wizards-april-2002
 title: Ask Wizards - April, 2002
 published: '2002-04-01'
 column_slug: feature

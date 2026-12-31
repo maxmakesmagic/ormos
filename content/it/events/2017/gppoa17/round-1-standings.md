@@ -2,7 +2,6 @@
 id: wshkjcr5
 kind: event
 lang: it
-path: /it/events/2017/gppoa17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-03-18'
 column_slug: null

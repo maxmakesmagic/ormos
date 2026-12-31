@@ -2,7 +2,6 @@
 id: 7a3f0eyq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-16-standings
 title: Pro Tour–Berlin Round 16 Standings
 published: '2008-11-01'
 column_slug: event-coverage

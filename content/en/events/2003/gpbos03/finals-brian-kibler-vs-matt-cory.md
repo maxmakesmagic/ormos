@@ -2,7 +2,6 @@
 id: nbh1ee4z
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/finals-brian-kibler-vs-matt-cory
 title: 'Finals: Brian Kibler vs. Matt Cory'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kbs6227s
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/04-19-up-for-auction
 title: Up for Auction
 published: '2005-04-19'
 column_slug: houseofcards

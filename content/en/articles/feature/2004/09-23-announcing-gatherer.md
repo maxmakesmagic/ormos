@@ -2,7 +2,6 @@
 id: ehrh18s5
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-23-announcing-gatherer
 title: Announcing Gatherer
 published: '2004-09-23'
 column_slug: feature

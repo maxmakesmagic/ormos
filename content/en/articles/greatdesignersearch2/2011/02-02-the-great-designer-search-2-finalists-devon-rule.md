@@ -2,7 +2,6 @@
 id: mt7shgad
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/02-02-the-great-designer-search-2-finalists-devon-rule
 title: 'The Great Designer Search 2 Finalists: Devon Rule'
 published: '2011-02-02'
 column_slug: greatdesignersearch2

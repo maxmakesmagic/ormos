@@ -2,7 +2,6 @@
 id: 1gnad67q
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-2011-finland-national-championship
 title: 2011 Finland National Championship
 published: '2009-04-27'
 column_slug: feature

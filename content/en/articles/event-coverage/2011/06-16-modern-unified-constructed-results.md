@@ -2,7 +2,6 @@
 id: 03xye47s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-16-modern-unified-constructed-results
 title: Modern Unified Constructed Results
 published: '2011-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yy2a0wct
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-singapore-coverage
 title: 2001 Grand Prix Singapore Coverage
 published: null
 column_slug: event-coverage

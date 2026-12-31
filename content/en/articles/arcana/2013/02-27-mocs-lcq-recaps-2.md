@@ -2,7 +2,6 @@
 id: qp9bxyzy
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-27-mocs-lcq-recaps-2
 title: MOCS LCQ Recaps
 published: '2013-02-27'
 column_slug: arcana

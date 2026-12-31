@@ -2,7 +2,6 @@
 id: 358w4gxp
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-7-green-pairings
 title: Grand Prix Paris Round 7 Green Pairings
 published: '2011-02-12'
 column_slug: null

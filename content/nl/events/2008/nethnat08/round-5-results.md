@@ -2,7 +2,6 @@
 id: ygdzrr8q
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

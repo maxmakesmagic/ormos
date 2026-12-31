@@ -2,7 +2,6 @@
 id: 01epevbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/deck-lists-other-standard-lists-a-g
 title: 'Deck Lists: Other Standard Lists A-G'
 published: null
 column_slug: event-coverage

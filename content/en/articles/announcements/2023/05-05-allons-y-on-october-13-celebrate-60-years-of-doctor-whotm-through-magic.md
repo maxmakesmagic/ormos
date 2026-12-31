@@ -2,7 +2,6 @@
 id: bwq8h1a8
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-05-allons-y-on-october-13-celebrate-60-years-of-doctor-whotm-through-magic
 title: Allons-y! On October 13, Celebrate 60 Years of Doctor Who™ through Magic
 published: '2023-05-05'
 column_slug: announcements

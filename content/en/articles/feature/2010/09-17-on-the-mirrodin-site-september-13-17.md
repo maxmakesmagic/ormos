@@ -2,7 +2,6 @@
 id: sbm0wm4g
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-17-on-the-mirrodin-site-september-13-17
 title: 'On the Mirrodin Site: September 13-17'
 published: '2010-09-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j8ycy72q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/08-27-state-of-design-2012
 title: State of Design 2012
 published: '2012-08-27'
 column_slug: makingmagic

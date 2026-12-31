@@ -2,7 +2,6 @@
 id: 1rv92t8h
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/final-standings
 title: FINAL STANDINGS
 published: '2016-12-04'
 column_slug: null

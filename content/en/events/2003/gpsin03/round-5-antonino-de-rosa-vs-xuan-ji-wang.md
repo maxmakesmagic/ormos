@@ -2,7 +2,6 @@
 id: r4y75yhm
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-5-antonino-de-rosa-vs-xuan-ji-wang
 title: 'Round 5: Antonino De Rosa vs. Xuan-Ji Wang'
 published: null
 column_slug: null

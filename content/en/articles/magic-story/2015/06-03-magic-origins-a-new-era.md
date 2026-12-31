@@ -2,7 +2,6 @@
 id: qahxta9q
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/06-03-magic-origins-a-new-era
 title: 'Magic Origins: A New Era'
 published: '2015-06-03'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: kjcfrzeb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-4-feature-match-green-monsters-vs-lovespell
 title: 'Round 4 Feature Match: Green Monsters vs. Lovespell'
 published: '2002-06-29'
 column_slug: event-coverage

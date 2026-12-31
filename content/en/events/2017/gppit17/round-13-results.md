@@ -2,7 +2,6 @@
 id: 1b3dp638
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-02-12'
 column_slug: null

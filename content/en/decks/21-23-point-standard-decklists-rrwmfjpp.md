@@ -2,7 +2,6 @@
 id: rrwmfjpp
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-rrwmfjpp
 title: 21-23 Point Standard Decklists
 published: 2015-04-12
 event_code: null

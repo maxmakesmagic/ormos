@@ -2,7 +2,6 @@
 id: d70b1bht
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-01-shards-of-alara-fat-pack
 title: Shards of Alara Fat Pack
 published: '2008-09-01'
 column_slug: arcana

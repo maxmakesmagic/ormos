@@ -2,7 +2,6 @@
 id: 60twtyc5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-7-results-blue
 title: Round 7 Results (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

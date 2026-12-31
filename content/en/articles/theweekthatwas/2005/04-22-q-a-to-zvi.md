@@ -2,7 +2,6 @@
 id: cq5veapr
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/04-22-q-a-to-zvi
 title: Q&A to Zvi
 published: '2005-04-22'
 column_slug: theweekthatwas

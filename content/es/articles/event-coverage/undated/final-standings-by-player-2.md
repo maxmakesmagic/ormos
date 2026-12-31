@@ -2,7 +2,6 @@
 id: a5x8dra9
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/final-standings-by-player-2
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dw0emsnc
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-07-a-flavorful-guide-to-the-guilds-of-ravnica-allegiance
 title: A Flavorful Guide to the Guilds of Ravnica Allegiance
 published: '2019-02-07'
 column_slug: feature

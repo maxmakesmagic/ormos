@@ -2,7 +2,6 @@
 id: h0bjtyy9
 kind: event
 lang: de
-path: /de/events/2013/gpsin13/grand-prix-singapore-round-5-results
 title: Grand Prix Singapore Round 5 Results
 published: '2013-01-12'
 column_slug: null

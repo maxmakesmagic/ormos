@@ -2,7 +2,6 @@
 id: dqhm7v0n
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/01-25-round-7-pairings
 title: Round 7 Pairings
 published: '2003-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bh5jqah9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-25-day-two
 title: 'Day Two:'
 published: '2004-01-25'
 column_slug: event-coverage

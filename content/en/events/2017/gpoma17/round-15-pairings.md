@@ -2,7 +2,6 @@
 id: w1hnd3kx
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-06-04'
 column_slug: null

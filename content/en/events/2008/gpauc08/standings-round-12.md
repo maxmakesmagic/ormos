@@ -2,7 +2,6 @@
 id: 5rr0kv2d
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-12
 title: Standings Round 12
 published: '2008-11-21'
 column_slug: null

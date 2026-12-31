@@ -2,7 +2,6 @@
 id: akx1z7n8
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-05-elf-rock
 title: Elf Rock
 published: '2009-08-05'
 column_slug: feature

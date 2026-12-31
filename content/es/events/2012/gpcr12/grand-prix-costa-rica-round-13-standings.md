@@ -2,7 +2,6 @@
 id: mevgqj11
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-13-standings
 title: Grand Prix Costa Rica Round 13 Standings
 published: '2012-09-16'
 column_slug: null

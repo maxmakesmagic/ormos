@@ -2,7 +2,6 @@
 id: c1hsar4d
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-14-pairings
 title: Grand Prix Yokohama Round 14 Pairings
 published: '2012-06-24'
 column_slug: null

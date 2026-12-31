@@ -2,7 +2,6 @@
 id: qmzweae5
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-deck-tech-red-green-wolf-run-with-matthias-hunt
 title: 'Feature: Deck Tech Red-Green Wolf Run with Matthias Hunt'
 published: '2012-05-12'
 column_slug: null

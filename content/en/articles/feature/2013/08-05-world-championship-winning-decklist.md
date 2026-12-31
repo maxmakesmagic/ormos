@@ -2,7 +2,6 @@
 id: c5ja60tp
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-05-world-championship-winning-decklist
 title: World Championship Winning Decklist
 published: '2013-08-05'
 column_slug: feature

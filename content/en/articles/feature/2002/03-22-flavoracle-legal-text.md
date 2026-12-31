@@ -2,7 +2,6 @@
 id: qmnk97j2
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-22-flavoracle-legal-text
 title: FlavOracle Legal Text
 published: '2002-03-22'
 column_slug: feature

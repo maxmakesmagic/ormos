@@ -2,7 +2,6 @@
 id: 26et17za
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-02-magic-manga
 title: Magic Manga
 published: '2010-03-02'
 column_slug: arcana

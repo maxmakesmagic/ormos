@@ -2,7 +2,6 @@
 id: z5whfkp3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/09-11-that-sinking-feeling
 title: That Sinking Feeling
 published: '2007-09-11'
 column_slug: seriousfun

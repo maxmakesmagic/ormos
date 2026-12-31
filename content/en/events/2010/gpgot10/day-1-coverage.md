@@ -2,7 +2,6 @@
 id: 3chmancx
 kind: event
 lang: en
-path: /en/events/2010/gpgot10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-08-28'
 column_slug: null

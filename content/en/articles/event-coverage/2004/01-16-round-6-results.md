@@ -2,7 +2,6 @@
 id: 0491q7je
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-6-results
 title: Round 6 Results
 published: '2004-01-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5gdb5120
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/semifinals-ross-merriam-vs-dan-jordan
 title: 'Semifinals: Ross Merriam vs. Dan Jordan'
 published: '2015-07-27'
 column_slug: null

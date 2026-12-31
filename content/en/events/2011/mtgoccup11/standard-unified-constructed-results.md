@@ -2,7 +2,6 @@
 id: 1yes1rbp
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/standard-unified-constructed-results
 title: Standard Unified Constructed Results
 published: '2011-06-18'
 column_slug: null

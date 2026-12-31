@@ -2,7 +2,6 @@
 id: ckyyg78k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-7-standings
 title: Round 7 Standings
 published: '2003-10-25'
 column_slug: event-coverage

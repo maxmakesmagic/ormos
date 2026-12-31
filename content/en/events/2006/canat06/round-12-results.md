@@ -2,7 +2,6 @@
 id: v3ykv4dq
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

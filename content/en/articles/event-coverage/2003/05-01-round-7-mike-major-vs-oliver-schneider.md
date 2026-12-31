@@ -2,7 +2,6 @@
 id: cmcf406g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-7-mike-major-vs-oliver-schneider
 title: 'Round 7: Mike Major vs Oliver Schneider'
 published: '2003-05-01'
 column_slug: event-coverage

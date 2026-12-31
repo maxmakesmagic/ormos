@@ -2,7 +2,6 @@
 id: hhqr7j9v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-19-conspiracy-talk
 title: Conspiracy Talk
 published: '2014-05-19'
 column_slug: makingmagic

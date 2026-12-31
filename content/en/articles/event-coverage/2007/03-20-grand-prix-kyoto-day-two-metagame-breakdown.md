@@ -2,7 +2,6 @@
 id: vvcpdnm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-20-grand-prix-kyoto-day-two-metagame-breakdown
 title: 'Grand Prix Kyoto: Day Two Metagame Breakdown'
 published: '2007-03-20'
 column_slug: event-coverage

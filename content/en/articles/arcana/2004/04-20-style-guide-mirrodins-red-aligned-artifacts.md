@@ -2,7 +2,6 @@
 id: 4fe4b48v
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-20-style-guide-mirrodins-red-aligned-artifacts
 title: 'Style guide: Mirrodin''s red-aligned artifacts'
 published: '2004-04-20'
 column_slug: arcana

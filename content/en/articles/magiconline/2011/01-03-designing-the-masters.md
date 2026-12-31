@@ -2,7 +2,6 @@
 id: 2xmm90wp
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/01-03-designing-the-masters
 title: Designing the Masters
 published: '2011-01-03'
 column_slug: magiconline

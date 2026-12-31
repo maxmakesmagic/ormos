@@ -2,7 +2,6 @@
 id: agne13xz
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-5-vs
 title: 'Feature Match Round 5: 藤田憲一 vs. 森田雅彦'
 published: null
 column_slug: null

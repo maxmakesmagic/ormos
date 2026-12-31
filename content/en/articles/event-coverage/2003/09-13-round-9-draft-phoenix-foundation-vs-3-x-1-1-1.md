@@ -2,7 +2,6 @@
 id: 8jyb7hjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-9-draft-phoenix-foundation-vs-3-x-1-1-1
 title: 'Round 9 Draft: Phoenix Foundation vs. (3 x 1) -1 + 1'
 published: '2003-09-13'
 column_slug: event-coverage

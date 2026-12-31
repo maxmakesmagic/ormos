@@ -2,7 +2,6 @@
 id: kk11cq8x
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-9-pods
 title: 'Round 9: Pods'
 published: null
 column_slug: null

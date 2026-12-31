@@ -2,7 +2,6 @@
 id: 86hg2z9y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

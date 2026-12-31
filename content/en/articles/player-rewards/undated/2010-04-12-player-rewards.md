@@ -2,7 +2,6 @@
 id: dn1qs1cy
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/2010-04-12-player-rewards
 title: 'Magic Online Player Rewards: first seen April 12, 2010'
 column_slug: player-rewards
 column: Player Rewards

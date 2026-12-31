@@ -2,7 +2,6 @@
 id: j3m06kqe
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-4-standings
 title: Grand Prix-Manila Round 4 Standings
 published: '2010-06-12'
 column_slug: null

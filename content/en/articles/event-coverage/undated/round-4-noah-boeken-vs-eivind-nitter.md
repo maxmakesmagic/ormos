@@ -2,7 +2,6 @@
 id: znyx59bh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-noah-boeken-vs-eivind-nitter
 title: 'Round 4: Noah Boeken vs. Eivind Nitter'
 published: null
 column_slug: event-coverage

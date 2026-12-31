@@ -2,7 +2,6 @@
 id: 821q42f3
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

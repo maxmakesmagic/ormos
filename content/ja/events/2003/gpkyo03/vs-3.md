@@ -2,7 +2,6 @@
 id: mx788p2s
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/vs-3
 title: '準決勝: 高桑祥広 vs. 浅原晃'
 published: null
 column_slug: null

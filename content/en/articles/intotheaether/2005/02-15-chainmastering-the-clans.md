@@ -2,7 +2,6 @@
 id: r7wrsc2h
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/02-15-chainmastering-the-clans
 title: ChainMastering the Clans
 published: '2005-02-15'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: d3mcrrr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-19-the-silver-lining
 title: The Silver Lining
 published: '2003-02-19'
 column_slug: event-coverage

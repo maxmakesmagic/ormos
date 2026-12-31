@@ -2,7 +2,6 @@
 id: z3n8fktn
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/2004-grand-prix-madrid-top-8-decks
 title: 2004 Grand Prix Madrid Top 8 Decks
 published: null
 column_slug: null

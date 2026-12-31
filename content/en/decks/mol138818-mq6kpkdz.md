@@ -2,7 +2,6 @@
 id: mq6kpkdz
 kind: deck
 lang: en
-path: /en/decks/mol138818-mq6kpkdz
 title: Magic Online Premier Event Top 8 Decklists (mol138818)
 published: null
 event_code: null

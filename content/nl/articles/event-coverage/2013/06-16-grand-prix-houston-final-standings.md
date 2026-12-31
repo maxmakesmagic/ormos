@@ -2,7 +2,6 @@
 id: refat28f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-16-grand-prix-houston-final-standings
 title: Grand Prix Houston Final Standings
 published: '2013-06-16'
 column_slug: event-coverage

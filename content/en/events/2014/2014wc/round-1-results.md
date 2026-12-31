@@ -2,7 +2,6 @@
 id: zqddyr6b
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-12-02'
 column_slug: null

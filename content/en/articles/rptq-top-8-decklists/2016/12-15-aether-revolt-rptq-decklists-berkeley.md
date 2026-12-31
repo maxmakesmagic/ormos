@@ -2,7 +2,6 @@
 id: 6k4frctq
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-15-aether-revolt-rptq-decklists-berkeley
 title: Aether Revolt RPTQ Decklists Berkeley
 published: '2016-12-15'
 column_slug: rptq-top-8-decklists

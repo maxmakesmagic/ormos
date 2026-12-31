@@ -2,7 +2,6 @@
 id: y315s1z7
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-14-pairings
 title: Grand Prix Bilbao Round 14 Pairings
 published: '2013-01-20'
 column_slug: null

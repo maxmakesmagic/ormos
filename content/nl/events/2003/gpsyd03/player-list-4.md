@@ -2,7 +2,6 @@
 id: kcs7zsh5
 kind: event
 lang: nl
-path: /nl/events/2003/gpsyd03/player-list-4
 title: Player List
 published: null
 column_slug: null

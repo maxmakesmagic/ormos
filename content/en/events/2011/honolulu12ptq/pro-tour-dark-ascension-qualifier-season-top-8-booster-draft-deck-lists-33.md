@@ -2,7 +2,6 @@
 id: x2pm69xa
 kind: event
 lang: en
-path: /en/events/2011/honolulu12ptq/pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists-33
 title: 'Pro Tour Dark Ascension Qualifier Season: Top 8 Booster Draft Deck Lists'
 published: null
 column_slug: null

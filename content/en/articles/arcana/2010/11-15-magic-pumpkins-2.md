@@ -2,7 +2,6 @@
 id: q9svn7wk
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-15-magic-pumpkins-2
 title: Magic Pumpkins
 published: '2010-11-15'
 column_slug: arcana

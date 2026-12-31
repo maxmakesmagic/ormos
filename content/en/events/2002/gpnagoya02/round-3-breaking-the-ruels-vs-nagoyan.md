@@ -2,7 +2,6 @@
 id: daj5f8y7
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-3-breaking-the-ruels-vs-nagoyan
 title: 'Round 3: Breaking the Ruels vs. Nagoyan'
 published: null
 column_slug: null

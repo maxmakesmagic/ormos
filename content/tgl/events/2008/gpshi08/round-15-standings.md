@@ -2,7 +2,6 @@
 id: q61rt2b8
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

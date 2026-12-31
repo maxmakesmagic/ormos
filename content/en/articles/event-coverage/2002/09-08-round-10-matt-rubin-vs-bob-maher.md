@@ -2,7 +2,6 @@
 id: qrpdvdvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-10-matt-rubin-vs-bob-maher
 title: 'Round 10: Matt Rubin vs. Bob Maher'
 published: '2002-09-08'
 column_slug: event-coverage

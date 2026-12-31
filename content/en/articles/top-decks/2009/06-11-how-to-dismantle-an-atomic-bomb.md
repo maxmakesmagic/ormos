@@ -2,7 +2,6 @@
 id: gx18a8v3
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/06-11-how-to-dismantle-an-atomic-bomb
 title: How to Dismantle an Atomic Bomb
 published: '2009-06-11'
 column_slug: top-decks

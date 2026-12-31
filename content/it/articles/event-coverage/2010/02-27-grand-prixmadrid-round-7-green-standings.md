@@ -2,7 +2,6 @@
 id: hdtfmqfn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-7-green-standings
 title: 'Grand Prix–Madrid: Round 7 Green Standings'
 published: '2010-02-27'
 column_slug: event-coverage

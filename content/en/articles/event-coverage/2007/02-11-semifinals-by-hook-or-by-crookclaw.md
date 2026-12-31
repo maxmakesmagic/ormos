@@ -2,7 +2,6 @@
 id: vkapsmx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-semifinals-by-hook-or-by-crookclaw
 title: 'Semifinals: By Hook or by Crookclaw'
 published: '2007-02-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b1x61wnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-01-december-1-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'December 1 2007 DCI Banned and Restricted List Announcement -- Magic: The
   Gathering'
 published: '2007-12-01'

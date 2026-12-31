@@ -2,7 +2,6 @@
 id: t9z279yy
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-03-15'
 column_slug: null

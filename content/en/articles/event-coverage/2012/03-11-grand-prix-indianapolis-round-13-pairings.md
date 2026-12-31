@@ -2,7 +2,6 @@
 id: 1k380vmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-11-grand-prix-indianapolis-round-13-pairings
 title: Grand Prix Indianapolis Round 13 Pairings
 published: '2012-03-11'
 column_slug: event-coverage

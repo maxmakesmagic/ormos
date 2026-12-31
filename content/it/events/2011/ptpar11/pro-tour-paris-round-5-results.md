@@ -2,7 +2,6 @@
 id: 5763tnnn
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-5-results
 title: Pro Tour Paris Round 5 Results
 published: '2011-02-10'
 column_slug: null

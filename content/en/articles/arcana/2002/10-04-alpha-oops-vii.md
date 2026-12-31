@@ -2,7 +2,6 @@
 id: pjrad7kg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-04-alpha-oops-vii
 title: Alpha "Oops..." VII
 published: '2002-10-04'
 column_slug: arcana

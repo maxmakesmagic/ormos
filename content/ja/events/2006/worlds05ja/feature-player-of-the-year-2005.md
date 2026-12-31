@@ -2,7 +2,6 @@
 id: h4e0g6hz
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-player-of-the-year-2005
 title: 'Feature: Player of the Year 2005 津村 健志(広島)'
 published: null
 column_slug: null

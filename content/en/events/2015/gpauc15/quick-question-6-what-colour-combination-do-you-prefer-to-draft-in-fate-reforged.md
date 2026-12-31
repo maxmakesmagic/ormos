@@ -2,7 +2,6 @@
 id: b1k66463
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-6-what-colour-combination-do-you-prefer-to-draft-in-fate-reforged
 title: 'Quick Question #6: What colour combination do you prefer to draft in Fate
   Reforged?'
 published: '2015-03-14'

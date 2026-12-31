@@ -2,7 +2,6 @@
 id: het7qw5d
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-11-13'
 column_slug: null

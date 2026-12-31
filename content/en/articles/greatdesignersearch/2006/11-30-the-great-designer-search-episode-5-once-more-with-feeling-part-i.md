@@ -2,7 +2,6 @@
 id: msm7byky
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/11-30-the-great-designer-search-episode-5-once-more-with-feeling-part-i
 title: 'The Great Designer Search Episode #5 “Once More With Feeling”, Part I'
 published: '2006-11-30'
 column_slug: greatdesignersearch

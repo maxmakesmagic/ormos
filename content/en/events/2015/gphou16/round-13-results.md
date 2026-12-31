@@ -2,7 +2,6 @@
 id: fx3r170v
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-02-28'
 column_slug: null

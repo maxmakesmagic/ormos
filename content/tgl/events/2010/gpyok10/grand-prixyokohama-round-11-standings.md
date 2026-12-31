@@ -2,7 +2,6 @@
 id: 8c1wb4bc
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-11-standings
 title: 'Grand Prix–Yokohama: Round 11 Standings'
 published: '2010-03-21'
 column_slug: null

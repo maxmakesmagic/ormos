@@ -2,7 +2,6 @@
 id: fg2wpw2g
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-12-results
 title: Round 12 Results
 published: '2010-09-04'
 column_slug: null

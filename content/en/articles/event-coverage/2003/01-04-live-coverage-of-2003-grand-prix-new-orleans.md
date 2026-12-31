@@ -2,7 +2,6 @@
 id: vh05d0ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-live-coverage-of-2003-grand-prix-new-orleans
 title: Live Coverage of 2003 Grand Prix New Orleans
 published: '2003-01-04'
 column_slug: event-coverage

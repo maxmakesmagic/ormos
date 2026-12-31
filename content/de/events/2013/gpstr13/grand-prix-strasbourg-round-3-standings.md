@@ -2,7 +2,6 @@
 id: z11bs2tk
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-3-standings
 title: Grand Prix Strasbourg Round 3 Standings
 published: '2013-04-13'
 column_slug: null

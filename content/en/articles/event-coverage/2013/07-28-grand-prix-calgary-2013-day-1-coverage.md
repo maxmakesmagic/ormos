@@ -2,7 +2,6 @@
 id: bbd7vj46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-28-grand-prix-calgary-2013-day-1-coverage
 title: Grand Prix Calgary 2013 Day 1 Coverage
 published: '2013-07-28'
 column_slug: event-coverage

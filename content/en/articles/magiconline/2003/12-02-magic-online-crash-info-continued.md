@@ -2,7 +2,6 @@
 id: 6w2wa62y
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/12-02-magic-online-crash-info-continued
 title: Magic Online Crash Info - Continued
 published: '2003-12-02'
 column_slug: magiconline

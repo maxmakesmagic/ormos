@@ -2,7 +2,6 @@
 id: ww5hxzp7
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-the-great-white-way
 title: The Great White Way
 published: '2013-12-03'
 column_slug: feature

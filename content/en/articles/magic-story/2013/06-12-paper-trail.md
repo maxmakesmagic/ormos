@@ -2,7 +2,6 @@
 id: t8ng64pb
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/06-12-paper-trail
 title: Paper Trail
 published: '2013-06-12'
 column_slug: magic-story

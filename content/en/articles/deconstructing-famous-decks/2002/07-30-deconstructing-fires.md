@@ -2,7 +2,6 @@
 id: e1546zj0
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/07-30-deconstructing-fires
 title: Deconstructing Fires
 published: '2002-07-30'
 column_slug: deconstructing-famous-decks

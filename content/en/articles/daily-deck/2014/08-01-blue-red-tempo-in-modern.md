@@ -2,7 +2,6 @@
 id: jbxg4nc0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-01-blue-red-tempo-in-modern
 title: Blue-Red Tempo in Modern
 published: '2014-08-01'
 column_slug: daily-deck

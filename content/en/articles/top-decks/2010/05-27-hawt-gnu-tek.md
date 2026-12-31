@@ -2,7 +2,6 @@
 id: d5dvbebh
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/05-27-hawt-gnu-tek
 title: Hawt Gnu Tek
 published: '2010-05-27'
 column_slug: top-decks

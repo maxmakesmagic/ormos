@@ -2,7 +2,6 @@
 id: 6d9a0r9z
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-quarterfinal-match-vs-yeong-lance-chin-wei
 title: 'Quarterfinal Match: 小野田倫久 vs. Yeong, Lance, Chin Wei'
 published: '2000-01-01'
 column_slug: event-coverage

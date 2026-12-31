@@ -2,7 +2,6 @@
 id: vctn48fr
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-12-pairings
 title: Round 12 Pairings
 published: '2009-07-18'
 column_slug: null

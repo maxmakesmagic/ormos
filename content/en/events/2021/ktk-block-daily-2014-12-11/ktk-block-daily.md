@@ -2,7 +2,6 @@
 id: q34z15be
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2014-12-11/ktk-block-daily
 title: KTK Block Daily
 published: '2014-12-11'
 column_slug: null

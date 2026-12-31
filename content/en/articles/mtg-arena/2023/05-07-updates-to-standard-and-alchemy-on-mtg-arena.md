@@ -2,7 +2,6 @@
 id: jnvmbdmz
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-07-updates-to-standard-and-alchemy-on-mtg-arena
 title: Updates to Standard and Alchemy on MTG Arena
 published: '2023-05-07'
 column_slug: mtg-arena

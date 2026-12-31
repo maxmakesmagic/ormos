@@ -2,7 +2,6 @@
 id: sarnzmae
 kind: deck
 lang: en
-path: /en/decks/modern-last-chance-trial-undefeated-decklists-sarnzmae
 title: Modern Last Chance Trial Undefeated Decklists
 published: 2017-06-17
 event_code: null

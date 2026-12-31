@@ -2,7 +2,6 @@
 id: fdwjvgv9
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-video-deck-tech-hippoblade-with-caleb-durward
 title: 'Video Deck Tech: HippoBlade with Caleb Durward'
 published: '2012-02-11'
 column_slug: organized-play

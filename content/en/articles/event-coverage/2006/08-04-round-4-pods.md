@@ -2,7 +2,6 @@
 id: 6jpeeggn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-04-round-4-pods
 title: Round 4 Pods
 published: '2006-08-04'
 column_slug: event-coverage

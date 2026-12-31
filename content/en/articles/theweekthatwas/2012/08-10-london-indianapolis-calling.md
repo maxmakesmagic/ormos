@@ -2,7 +2,6 @@
 id: fp8pdftd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/08-10-london-indianapolis-calling
 title: London Indianapolis Calling!
 published: '2012-08-10'
 column_slug: theweekthatwas

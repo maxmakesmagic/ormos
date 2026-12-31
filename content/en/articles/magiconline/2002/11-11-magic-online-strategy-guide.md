@@ -2,7 +2,6 @@
 id: e73n3049
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/11-11-magic-online-strategy-guide
 title: Magic Online Strategy Guide
 published: '2002-11-11'
 column_slug: magiconline

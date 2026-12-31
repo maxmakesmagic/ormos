@@ -2,7 +2,6 @@
 id: 8a2ytyyt
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-04-18'
 column_slug: null

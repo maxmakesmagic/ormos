@@ -2,7 +2,6 @@
 id: 6b3855dp
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-quarterfinals-team-constructed-chinese-taipei-vs-slovak-republic
 title: 'Quarterfinals Team Constructed: Chinese Taipei vs Slovak Republic'
 published: '2012-08-19'
 column_slug: organized-play

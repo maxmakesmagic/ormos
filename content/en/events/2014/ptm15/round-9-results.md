@@ -2,7 +2,6 @@
 id: 21pvk1w3
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-08-02'
 column_slug: null

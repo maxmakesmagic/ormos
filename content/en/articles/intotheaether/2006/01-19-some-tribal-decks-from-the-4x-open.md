@@ -2,7 +2,6 @@
 id: 5p75g48e
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/01-19-some-tribal-decks-from-the-4x-open
 title: Some Tribal Decks from the 4x Open
 published: '2006-01-19'
 column_slug: intotheaether

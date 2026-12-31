@@ -2,7 +2,6 @@
 id: tz2zcaz6
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-12-10'
 column_slug: null

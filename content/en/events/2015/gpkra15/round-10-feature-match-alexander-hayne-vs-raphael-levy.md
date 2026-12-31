@@ -2,7 +2,6 @@
 id: 2xc60rfa
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-10-feature-match-alexander-hayne-vs-raphael-levy
 title: 'Round 10 Feature Match: Alexander Hayne vs. Raphaël Lévy'
 published: '2015-04-19'
 column_slug: null

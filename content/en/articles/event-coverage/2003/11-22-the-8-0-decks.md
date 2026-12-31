@@ -2,7 +2,6 @@
 id: knbx4cky
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-the-8-0-decks
 title: The 8-0 Decks
 published: '2003-11-22'
 column_slug: event-coverage

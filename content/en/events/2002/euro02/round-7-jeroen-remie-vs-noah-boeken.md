@@ -2,7 +2,6 @@
 id: 5bv6jg4d
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-7-jeroen-remie-vs-noah-boeken
 title: 'Round 7: Jeroen Remie vs. Noah Boeken'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gdr38r02
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-28-fate-reforged-championship-events
 title: Fate Reforged Championship Events
 published: '2015-01-28'
 column_slug: magiconline

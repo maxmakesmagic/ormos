@@ -2,7 +2,6 @@
 id: pr2ers0q
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-9-pairings
 title: Round 9 Pairings
 published: '2006-08-25'
 column_slug: event-coverage

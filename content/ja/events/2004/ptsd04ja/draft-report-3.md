@@ -2,7 +2,6 @@
 id: ypn4wzce
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/draft-report-3
 title: Draft Report：志村 一郎
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: txsne6v5
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

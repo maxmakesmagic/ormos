@@ -2,7 +2,6 @@
 id: dd17qg4r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-06-grand-prix-orlando-2014-winning-decklist
 title: Grand Prix Orlando 2014 Winning Decklist
 published: '2014-10-06'
 column_slug: daily-deck

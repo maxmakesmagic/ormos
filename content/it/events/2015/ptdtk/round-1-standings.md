@@ -2,7 +2,6 @@
 id: 4vrdv8e2
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-04-10'
 column_slug: null

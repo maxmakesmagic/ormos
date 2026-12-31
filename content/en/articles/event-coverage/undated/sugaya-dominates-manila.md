@@ -2,7 +2,6 @@
 id: en03t2r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sugaya-dominates-manila
 title: Sugaya Dominates Manila!
 published: null
 column_slug: event-coverage

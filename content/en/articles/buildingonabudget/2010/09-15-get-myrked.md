@@ -2,7 +2,6 @@
 id: 0s1h11yx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/09-15-get-myrked
 title: Get Myrked!
 published: '2010-09-15'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: rx05m1fa
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/bienvenue-a-chambery
 title: Bienvenue à Chambéry !
 published: null
 column_slug: null

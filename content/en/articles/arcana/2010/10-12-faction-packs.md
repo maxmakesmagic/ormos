@@ -2,7 +2,6 @@
 id: 6z89hz9m
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-12-faction-packs
 title: Faction Packs
 published: '2010-10-12'
 column_slug: arcana

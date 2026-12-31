@@ -2,7 +2,6 @@
 id: e29z1s0c
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-10-standings
 title: Grand Prix London Round 10 Standings
 published: '2011-05-01'
 column_slug: null

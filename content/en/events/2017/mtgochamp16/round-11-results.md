@@ -2,7 +2,6 @@
 id: zncyy0a2
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-03-04'
 column_slug: null

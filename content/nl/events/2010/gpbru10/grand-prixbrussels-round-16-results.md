@@ -2,7 +2,6 @@
 id: x3d03jh5
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-16-results
 title: 'Grand Prix–Brussels: Round 16 Results'
 published: '2010-03-28'
 column_slug: null

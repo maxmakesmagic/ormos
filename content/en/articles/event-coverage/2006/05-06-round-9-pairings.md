@@ -2,7 +2,6 @@
 id: 7dmpdtps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-9-pairings
 title: Round 9 Pairings
 published: '2006-05-06'
 column_slug: event-coverage

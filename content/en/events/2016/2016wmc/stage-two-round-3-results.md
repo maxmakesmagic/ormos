@@ -2,7 +2,6 @@
 id: emaxpx4v
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-two-round-3-results
 title: STAGE TWO ROUND 3 RESULTS
 published: '2016-11-19'
 column_slug: null

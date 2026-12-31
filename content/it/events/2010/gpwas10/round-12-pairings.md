@@ -2,7 +2,6 @@
 id: 416c0cjp
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-05-22'
 column_slug: null

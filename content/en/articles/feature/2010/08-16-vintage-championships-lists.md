@@ -2,7 +2,6 @@
 id: j990rdeb
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-vintage-championships-lists
 title: Vintage Championships Lists
 published: '2010-08-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wm28hzxg
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-11-pairings
 title: Grand Prix Toronto 2013 Round 11 Pairings
 published: '2013-12-01'
 column_slug: null

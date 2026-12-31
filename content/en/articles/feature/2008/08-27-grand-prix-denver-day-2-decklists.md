@@ -2,7 +2,6 @@
 id: g1ne40np
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-27-grand-prix-denver-day-2-decklists
 title: Grand Prix Denver Day 2 Decklists
 published: '2008-08-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rksx9vhw
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-11-pairings-6
 title: Round 11 Pairings
 published: null
 column_slug: null

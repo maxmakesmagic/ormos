@@ -2,7 +2,6 @@
 id: aa8marq8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-grand-prix-montreal-coverage-round-14-results
 title: Grand Prix Montreal Coverage Round 14 Results
 published: '2014-03-16'
 column_slug: daily-deck

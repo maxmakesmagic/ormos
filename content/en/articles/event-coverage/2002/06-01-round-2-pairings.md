@@ -2,7 +2,6 @@
 id: w6hwny8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-2-pairings
 title: Round 2 Pairings
 published: '2002-06-01'
 column_slug: event-coverage

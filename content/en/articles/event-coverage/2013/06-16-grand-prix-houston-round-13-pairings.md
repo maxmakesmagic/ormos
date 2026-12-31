@@ -2,7 +2,6 @@
 id: b0hjz9jx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-13-pairings
 title: Grand Prix Houston Round 13 Pairings
 published: '2013-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ejc8q0z3
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-05-07'
 column_slug: null

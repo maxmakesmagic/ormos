@@ -2,7 +2,6 @@
 id: sv1n5b34
 kind: event
 lang: it
-path: /it/events/2007/ptval07/final-standings
 title: Final Standings
 published: null
 column_slug: null

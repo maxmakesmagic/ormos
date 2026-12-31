@@ -2,7 +2,6 @@
 id: t8pdm921
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/05-08-march-of-the-machine-vision-design-handoff-document-part-1
 title: March of the Machine Vision Design Handoff Document, Part 1
 published: '2023-05-08'
 column_slug: makingmagic

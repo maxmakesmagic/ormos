@@ -2,7 +2,6 @@
 id: 2g9c3rq3
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-10-suleiman-and-the-genies
 title: Suleiman and the genies
 published: '2002-07-10'
 column_slug: arcana

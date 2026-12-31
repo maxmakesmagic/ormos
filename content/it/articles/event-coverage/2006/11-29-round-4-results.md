@@ -2,7 +2,6 @@
 id: f9pe4mj1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-29-round-4-results
 title: Round 4 Results
 published: '2006-11-29'
 column_slug: event-coverage

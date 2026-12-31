@@ -2,7 +2,6 @@
 id: hgab4e0z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/05-13-shadows-over-innistrad-mailbag
 title: Shadows over Innistrad Mailbag
 published: '2016-05-13'
 column_slug: latestdevelopments

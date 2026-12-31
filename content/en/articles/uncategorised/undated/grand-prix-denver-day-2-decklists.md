@@ -2,7 +2,6 @@
 id: a7ekr89g
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-denver-day-2-decklists
 title: Grand Prix Denver Day 2 Decklists
 published: null
 column_slug: uncategorised

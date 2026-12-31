@@ -2,7 +2,6 @@
 id: rtbf32kz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/09-01-vorthos-personified-mike-linnemann
 title: 'Vorthos Personified: Mike Linnemann'
 published: '2015-09-01'
 column_slug: seriousfun

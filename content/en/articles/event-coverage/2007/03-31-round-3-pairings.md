@@ -2,7 +2,6 @@
 id: dc229qjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-31-round-3-pairings
 title: Round 3 Pairings
 published: '2007-03-31'
 column_slug: event-coverage

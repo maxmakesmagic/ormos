@@ -2,7 +2,6 @@
 id: anq3p4qc
 kind: event
 lang: en
-path: /en/events/2008/gpkob08/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

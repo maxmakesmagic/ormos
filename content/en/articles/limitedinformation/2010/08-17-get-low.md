@@ -2,7 +2,6 @@
 id: r43sr12a
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/08-17-get-low
 title: Get Low
 published: '2010-08-17'
 column_slug: limitedinformation

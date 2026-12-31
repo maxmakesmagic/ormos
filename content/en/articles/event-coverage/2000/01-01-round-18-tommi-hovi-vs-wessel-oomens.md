@@ -2,7 +2,6 @@
 id: dznxnz6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-18-tommi-hovi-vs-wessel-oomens
 title: 'Round 18: Tommi Hovi vs. Wessel Oomens'
 published: '2000-01-01'
 column_slug: event-coverage

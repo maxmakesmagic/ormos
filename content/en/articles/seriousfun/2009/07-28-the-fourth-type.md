@@ -2,7 +2,6 @@
 id: cjfnyag7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/07-28-the-fourth-type
 title: The Fourth Type
 published: '2009-07-28'
 column_slug: seriousfun

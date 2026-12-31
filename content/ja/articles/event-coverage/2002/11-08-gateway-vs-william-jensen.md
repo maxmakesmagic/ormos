@@ -2,7 +2,6 @@
 id: bjtvbnzd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-08-gateway-vs-william-jensen
 title: 'Gateway 決勝: 石田格 vs. William Jensen'
 published: '2002-11-08'
 column_slug: event-coverage

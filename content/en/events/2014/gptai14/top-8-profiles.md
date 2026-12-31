@@ -2,7 +2,6 @@
 id: skmc9tbc
 kind: event
 lang: en
-path: /en/events/2014/gptai14/top-8-profiles
 title: Top 8 Profiles
 published: '2014-07-27'
 column_slug: null

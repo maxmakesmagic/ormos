@@ -2,7 +2,6 @@
 id: gx03c567
 kind: event
 lang: en
-path: /en/events/2015/gppit15/the-road-to-the-cup
 title: The Road to the Cup
 published: '2015-11-21'
 column_slug: null

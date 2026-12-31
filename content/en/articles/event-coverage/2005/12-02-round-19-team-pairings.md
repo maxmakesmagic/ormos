@@ -2,7 +2,6 @@
 id: mv0e8m9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-19-team-pairings
 title: Round 19 (Team) Pairings
 published: '2005-12-02'
 column_slug: event-coverage

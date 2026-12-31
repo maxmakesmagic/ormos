@@ -2,7 +2,6 @@
 id: ws534289
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/07-08-magic-world-cup
 title: Magic World Cup
 published: '2010-07-08'
 column_slug: from-the-lab

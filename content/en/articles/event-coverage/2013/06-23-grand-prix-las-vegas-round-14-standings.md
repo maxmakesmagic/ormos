@@ -2,7 +2,6 @@
 id: xezm6gve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-14-standings
 title: Grand Prix Las Vegas Round 14 Standings
 published: '2013-06-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 519n9fsh
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-23-avacyn-restored-basic-lands
 title: Avacyn Restored Basic Lands
 published: '2012-04-23'
 column_slug: arcana

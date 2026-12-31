@@ -2,7 +2,6 @@
 id: 4hjm7255
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-12-14'
 column_slug: null

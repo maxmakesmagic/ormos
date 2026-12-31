@@ -2,7 +2,6 @@
 id: saz3aabc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-pairings-by-team
 title: Round 6 Pairings (by Team)
 published: '2000-01-01'
 column_slug: feature

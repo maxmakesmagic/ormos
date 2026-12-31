@@ -2,7 +2,6 @@
 id: av5xyc5d
 kind: event
 lang: en
-path: /en/events/2002/gpham02/day-2-sideboards
 title: Day 2 Sideboards
 published: null
 column_slug: null

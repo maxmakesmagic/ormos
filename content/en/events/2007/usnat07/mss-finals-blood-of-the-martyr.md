@@ -2,7 +2,6 @@
 id: dh3t127p
 kind: event
 lang: en
-path: /en/events/2007/usnat07/mss-finals-blood-of-the-martyr
 title: 'MSS Finals: Blood of the Martyr'
 published: null
 column_slug: null

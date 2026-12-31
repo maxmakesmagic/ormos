@@ -2,7 +2,6 @@
 id: 51dafn1b
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-portland-round-3-pairings
 title: Grand Prix Portland Round 3 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

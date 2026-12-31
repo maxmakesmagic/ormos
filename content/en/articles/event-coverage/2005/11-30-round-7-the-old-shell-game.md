@@ -2,7 +2,6 @@
 id: 5pd030eq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-7-the-old-shell-game
 title: 'Round 7: The Old Shell Game'
 published: '2005-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b0g3j1r4
 kind: article
 lang: en
-path: /en/articles/announcements/2021/11-02-dates-to-know-for-kamigawa-neon-dynasty-and-more-in-2022
 title: 'Dates to Know for Kamigawa: Neon Dynasty and More in 2022'
 published: '2021-11-02'
 column_slug: announcements

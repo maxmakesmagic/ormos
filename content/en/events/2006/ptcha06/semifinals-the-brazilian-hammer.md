@@ -2,7 +2,6 @@
 id: wj7a3dv1
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/semifinals-the-brazilian-hammer
 title: 'Semifinals: The Brazilian Hammer'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9cqm6yh2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-4-results
 title: Round 4 Results
 published: '2006-05-05'
 column_slug: event-coverage

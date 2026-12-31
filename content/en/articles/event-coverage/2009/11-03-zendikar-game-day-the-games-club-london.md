@@ -2,7 +2,6 @@
 id: f8chrs4c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-the-games-club-london
 title: 'Zendikar Game Day: The Games Club, London'
 published: '2009-11-03'
 column_slug: event-coverage

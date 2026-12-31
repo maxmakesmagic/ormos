@@ -2,7 +2,6 @@
 id: xzkskms3
 kind: article
 lang: fr
-path: /fr/articles/buildingonabudget/2007/11-07-la-milice-des-sangamis-victorieuse-premiere-partie
 title: La milice des sangamis victorieuse ! (Première partie)
 published: '2007-11-07'
 column_slug: buildingonabudget

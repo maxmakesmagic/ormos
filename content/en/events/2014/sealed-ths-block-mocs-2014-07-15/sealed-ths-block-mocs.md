@@ -2,7 +2,6 @@
 id: 8fake7db
 kind: event
 lang: en
-path: /en/events/2014/sealed-ths-block-mocs-2014-07-15/sealed-ths-block-mocs
 title: Sealed THS Block MOCS
 published: '2014-07-15'
 column_slug: null

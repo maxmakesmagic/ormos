@@ -2,7 +2,6 @@
 id: vat0d7n6
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-08-introducing-the-magic-online-community-cup-wizards-team
 title: Introducing the Magic Online Community Cup Wizards Team
 published: '2014-08-08'
 column_slug: magiconline

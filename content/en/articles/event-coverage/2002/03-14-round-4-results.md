@@ -2,7 +2,6 @@
 id: g6yf3fhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-4-results
 title: Round 4 Results
 published: '2002-03-14'
 column_slug: event-coverage

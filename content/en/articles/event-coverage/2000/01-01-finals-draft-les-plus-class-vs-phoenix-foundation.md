@@ -2,7 +2,6 @@
 id: g5d7a3pg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-draft-les-plus-class-vs-phoenix-foundation
 title: 'Finals Draft: Les Plus Class vs. Phoenix Foundation'
 published: '2000-01-01'
 column_slug: event-coverage

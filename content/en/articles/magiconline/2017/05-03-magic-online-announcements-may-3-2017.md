@@ -2,7 +2,6 @@
 id: g14m089w
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-03-magic-online-announcements-may-3-2017
 title: Magic Online Announcements May 3, 2017
 published: '2017-05-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: zcy28e2p
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-9-results-6
 title: Round 9 Results
 published: null
 column_slug: null

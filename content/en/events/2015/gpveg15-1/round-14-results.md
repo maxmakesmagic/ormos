@@ -2,7 +2,6 @@
 id: ds9n3sv3
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-05-31'
 column_slug: null

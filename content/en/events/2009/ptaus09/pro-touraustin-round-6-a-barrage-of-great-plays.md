@@ -2,7 +2,6 @@
 id: nchqfrer
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-6-a-barrage-of-great-plays
 title: 'Pro Tour–Austin Round 6: A Barrage of Great Plays'
 published: '2009-10-16'
 column_slug: null

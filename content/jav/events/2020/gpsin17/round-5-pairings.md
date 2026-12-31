@@ -2,7 +2,6 @@
 id: zx8dgyh4
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-12-16'
 column_slug: null

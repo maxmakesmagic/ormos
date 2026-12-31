@@ -2,7 +2,6 @@
 id: rak304yb
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/video-deck-tech-living-end-with-michael-hetrick
 title: 'Video Deck Tech: Living End with Michael Hetrick'
 published: '2014-02-22'
 column_slug: null

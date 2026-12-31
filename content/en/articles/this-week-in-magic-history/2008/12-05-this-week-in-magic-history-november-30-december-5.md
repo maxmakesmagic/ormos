@@ -2,7 +2,6 @@
 id: gw144vc1
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2008/12-05-this-week-in-magic-history-november-30-december-5
 title: 'This Week in Magic History: November 30-December 5'
 published: '2008-12-05'
 column_slug: this-week-in-magic-history

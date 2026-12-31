@@ -2,7 +2,6 @@
 id: 2qhtbkzf
 kind: event
 lang: dan
-path: /dan/events/2020/competitive-standard-constructed-league-2018-10-11/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-10-11'
 column_slug: null

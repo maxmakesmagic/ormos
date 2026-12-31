@@ -2,7 +2,6 @@
 id: 49f3yjsj
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-49f3yjsj
 title: Tournament Results & Decklists
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 3fm5xhte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-day-one-intro
 title: 'Day One: Intro'
 published: '2004-01-17'
 column_slug: event-coverage

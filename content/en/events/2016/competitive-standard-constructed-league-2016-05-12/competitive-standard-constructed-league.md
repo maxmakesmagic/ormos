@@ -2,7 +2,6 @@
 id: j100drs1
 kind: event
 lang: en
-path: /en/events/2016/competitive-standard-constructed-league-2016-05-12/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-05-12'
 column_slug: null

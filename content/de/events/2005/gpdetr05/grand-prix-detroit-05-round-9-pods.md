@@ -2,7 +2,6 @@
 id: ax3f7ned
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-9-pods
 title: Grand Prix Detroit 05 - Round 9 Pods
 published: null
 column_slug: null

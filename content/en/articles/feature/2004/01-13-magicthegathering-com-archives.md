@@ -2,7 +2,6 @@
 id: 06v167vr
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-13-magicthegathering-com-archives
 title: Magicthegathering.com Archives
 published: '2004-01-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xjahqtz3
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-xjahqtz3
 title: Top 32 Decklists
 published: 2016-03-06
 event_code: null

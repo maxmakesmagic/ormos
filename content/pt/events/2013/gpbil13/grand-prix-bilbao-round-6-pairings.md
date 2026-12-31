@@ -2,7 +2,6 @@
 id: makffqyc
 kind: event
 lang: pt
-path: /pt/events/2013/gpbil13/grand-prix-bilbao-round-6-pairings
 title: Grand Prix Bilbao Round 6 Pairings
 published: '2013-01-19'
 column_slug: null

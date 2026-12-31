@@ -2,7 +2,6 @@
 id: nkhgtgn7
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

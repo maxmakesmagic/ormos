@@ -2,7 +2,6 @@
 id: 33rfc0bm
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-14-standings
 title: Round 14 Standings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qr73xvvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-12-grand-prix-singapore-round-5-results
 title: Grand Prix Singapore Round 5 Results
 published: '2013-01-12'
 column_slug: event-coverage

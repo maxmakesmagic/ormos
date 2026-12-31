@@ -2,7 +2,6 @@
 id: tddc36et
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/finals-les-plus-class-contre-phoenix-foundation
 title: 'Finals: Les Plus Class Contre Phoenix Foundation'
 published: null
 column_slug: event-coverage

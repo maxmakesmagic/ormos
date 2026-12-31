@@ -2,7 +2,6 @@
 id: eydae2bb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-8-kai-budde-vs-simon-carlsson-300-march-of-the-white-weenies
 title: 'Round 8: Kai Budde vs. Simon Carlsson ($300): March of the White Weenies'
 published: '2005-05-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g0t80m56
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-24-turbo-land
 title: Turbo Land
 published: '2010-05-24'
 column_slug: daily-deck

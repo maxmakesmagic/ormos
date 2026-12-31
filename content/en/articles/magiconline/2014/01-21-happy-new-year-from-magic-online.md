@@ -2,7 +2,6 @@
 id: fd0wzexd
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/01-21-happy-new-year-from-magic-online
 title: Happy New Year from Magic Online!
 published: '2014-01-21'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: efttanq4
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-4-green-standings
 title: Round 4 Green Standings
 published: '2010-08-28'
 column_slug: null

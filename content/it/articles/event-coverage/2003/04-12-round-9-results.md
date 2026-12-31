@@ -2,7 +2,6 @@
 id: hfmktv9x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/04-12-round-9-results
 title: Round 9 Results
 published: '2003-04-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gx4r3aeq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/09-16-cycling-cycling
 title: Cycling Cycling
 published: '2002-09-16'
 column_slug: makingmagic

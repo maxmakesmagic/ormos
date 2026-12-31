@@ -2,7 +2,6 @@
 id: ev7djrb9
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/02-28-the-past-is-the-future-is-now-again
 title: The Past is the Future is Now... Again!
 published: '2008-02-28'
 column_slug: swimmingwithsharks

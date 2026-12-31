@@ -2,7 +2,6 @@
 id: 3fq2h8zh
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

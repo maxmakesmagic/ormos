@@ -2,7 +2,6 @@
 id: j4000f1f
 kind: event
 lang: en
-path: /en/events/2016/gppra16/finals-nicolas-tholance-vs-rodrigo-togores
 title: 'Finals: Nicolas Tholance vs. Rodrigo Togores'
 published: '2016-06-12'
 column_slug: null

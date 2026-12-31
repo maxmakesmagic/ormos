@@ -2,7 +2,6 @@
 id: 9rvefe9q
 kind: event
 lang: nl
-path: /nl/events/2011/gppar11/grand-prix-paris-round-14-results
 title: Grand Prix Paris Round 14 Results
 published: '2011-02-13'
 column_slug: null

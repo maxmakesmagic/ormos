@@ -2,7 +2,6 @@
 id: gjvcx14d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-2-results
 title: Round 2 Results
 published: '2008-03-15'
 column_slug: event-coverage

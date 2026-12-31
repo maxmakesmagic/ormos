@@ -2,7 +2,6 @@
 id: x6mnmzgs
 kind: event
 lang: en
-path: /en/events/2015/gptor15/day-two-archetype-breakdown
 title: Day Two Archetype Breakdown
 published: '2015-05-03'
 column_slug: null

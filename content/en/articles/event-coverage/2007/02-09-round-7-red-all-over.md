@@ -2,7 +2,6 @@
 id: 8yfja2jn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-7-red-all-over
 title: 'Round 7: Red All Over'
 published: '2007-02-09'
 column_slug: event-coverage

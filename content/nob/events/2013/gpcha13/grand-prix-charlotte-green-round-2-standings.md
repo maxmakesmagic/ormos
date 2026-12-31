@@ -2,7 +2,6 @@
 id: dgt1nf4y
 kind: event
 lang: nob
-path: /nob/events/2013/gpcha13/grand-prix-charlotte-green-round-2-standings
 title: Grand Prix Charlotte Green Round 2 Standings
 published: '2013-02-23'
 column_slug: null

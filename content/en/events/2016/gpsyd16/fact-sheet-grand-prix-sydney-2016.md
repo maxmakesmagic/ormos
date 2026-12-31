@@ -2,7 +2,6 @@
 id: fqpamtan
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/fact-sheet-grand-prix-sydney-2016
 title: FACT SHEET GRAND PRIX SYDNEY 2016
 published: null
 column_slug: null

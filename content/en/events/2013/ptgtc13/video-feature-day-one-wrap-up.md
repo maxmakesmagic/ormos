@@ -2,7 +2,6 @@
 id: q9qz0y06
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-Up'
 published: '2013-02-15'
 column_slug: null

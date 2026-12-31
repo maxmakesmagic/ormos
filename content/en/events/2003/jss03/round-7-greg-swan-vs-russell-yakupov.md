@@ -2,7 +2,6 @@
 id: z8y1nxfk
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-7-greg-swan-vs-russell-yakupov
 title: 'Round 7: Greg Swan vs. Russell Yakupov'
 published: null
 column_slug: null

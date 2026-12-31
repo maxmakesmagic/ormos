@@ -2,7 +2,6 @@
 id: 6kz6crxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-14-results
 title: Round 14 Results
 published: '2002-09-08'
 column_slug: event-coverage

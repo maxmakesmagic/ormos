@@ -2,7 +2,6 @@
 id: gqx27mb3
 kind: deck
 lang: en
-path: /en/decks/us-nationals-9-16-standard-decklists-gqx27mb3
 title: US Nationals 9-16 Standard Decklists
 published: 2018-07-01
 event_code: null

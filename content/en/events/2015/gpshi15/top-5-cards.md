@@ -2,7 +2,6 @@
 id: n9f4bk61
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-01-11'
 column_slug: null

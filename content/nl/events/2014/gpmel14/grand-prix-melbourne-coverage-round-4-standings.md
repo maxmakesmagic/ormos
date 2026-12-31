@@ -2,7 +2,6 @@
 id: jra3rexj
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-4-standings
 title: Grand Prix Melbourne Coverage Round 4 Standings
 published: '2014-03-01'
 column_slug: null

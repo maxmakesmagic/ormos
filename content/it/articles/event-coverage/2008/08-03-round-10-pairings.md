@@ -2,7 +2,6 @@
 id: zg217pd8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-10-pairings
 title: Round 10 Pairings
 published: '2008-08-03'
 column_slug: event-coverage

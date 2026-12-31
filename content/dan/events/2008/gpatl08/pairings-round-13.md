@@ -2,7 +2,6 @@
 id: ba8fsk5f
 kind: event
 lang: dan
-path: /dan/events/2008/gpatl08/pairings-round-13
 title: Pairings Round 13
 published: '2008-10-18'
 column_slug: null

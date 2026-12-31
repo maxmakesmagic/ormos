@@ -2,7 +2,6 @@
 id: 6zydw564
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/07-15-character-building
 title: Character Building
 published: '2004-07-15'
 column_slug: houseofcards

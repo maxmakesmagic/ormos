@@ -2,7 +2,6 @@
 id: fcwanvmz
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

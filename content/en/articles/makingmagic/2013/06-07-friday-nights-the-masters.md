@@ -2,7 +2,6 @@
 id: j4c142rt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-07-friday-nights-the-masters
 title: Friday Nights—"The Masters"
 published: '2013-06-07'
 column_slug: makingmagic

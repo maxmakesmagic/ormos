@@ -2,7 +2,6 @@
 id: j2n7rm3y
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-30-statement-on-crux-of-fate
 title: Statement on Crux of Fate
 published: '2021-03-30'
 column_slug: feature

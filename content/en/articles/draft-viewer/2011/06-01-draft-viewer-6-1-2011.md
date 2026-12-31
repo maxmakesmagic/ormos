@@ -2,7 +2,6 @@
 id: 2c72xztv
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2011/06-01-draft-viewer-6-1-2011
 title: 'Draft Viewer: 6/1/2011'
 published: '2011-06-01'
 column_slug: draft-viewer

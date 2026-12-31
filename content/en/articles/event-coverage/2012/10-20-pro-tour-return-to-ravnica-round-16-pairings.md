@@ -2,7 +2,6 @@
 id: 7chcbs4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-pro-tour-return-to-ravnica-round-16-pairings
 title: Pro Tour Return to Ravnica Round 16 Pairings
 published: '2012-10-20'
 column_slug: event-coverage

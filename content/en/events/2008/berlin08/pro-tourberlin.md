@@ -2,7 +2,6 @@
 id: p1awyz9m
 kind: event
 lang: en
-path: /en/events/2008/berlin08/pro-tourberlin
 title: Pro Tour–Berlin
 published: null
 column_slug: null

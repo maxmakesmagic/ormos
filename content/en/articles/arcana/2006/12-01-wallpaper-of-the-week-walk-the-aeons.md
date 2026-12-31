@@ -2,7 +2,6 @@
 id: ac5gmfzj
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-01-wallpaper-of-the-week-walk-the-aeons
 title: 'Wallpaper of the Week: Walk the Aeons'
 published: '2006-12-01'
 column_slug: arcana

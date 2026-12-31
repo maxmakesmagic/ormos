@@ -2,7 +2,6 @@
 id: tbdh8573
 kind: event
 lang: en
-path: /en/events/2013/gpsyd13/zhang-shreds-sydney
 title: Zhang Shreds Sydney!
 published: '2013-01-20'
 column_slug: null

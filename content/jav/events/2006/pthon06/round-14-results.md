@@ -2,7 +2,6 @@
 id: sd8edqd8
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/round-14-results
 title: 'Round 14: Results'
 published: null
 column_slug: null

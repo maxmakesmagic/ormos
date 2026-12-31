@@ -2,7 +2,6 @@
 id: 5pn52sfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-14-results
 title: Round 14 Results
 published: '2006-10-21'
 column_slug: event-coverage

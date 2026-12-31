@@ -2,7 +2,6 @@
 id: 9sn5ke73
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-grand-prix-pittsburgh-2000-fact-sheet
 title: Grand Prix Pittsburgh 2000 Fact Sheet
 published: '2015-12-18'
 column_slug: event-coverage

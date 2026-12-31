@@ -2,7 +2,6 @@
 id: vfv02hbn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-07-final-standings
 title: Final Standings
 published: '2003-12-07'
 column_slug: event-coverage

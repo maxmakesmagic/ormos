@@ -2,7 +2,6 @@
 id: r8g8th26
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-08-22'
 column_slug: null

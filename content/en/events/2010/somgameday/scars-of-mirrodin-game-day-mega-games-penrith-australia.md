@@ -2,7 +2,6 @@
 id: j23gke7z
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-mega-games-penrith-australia
 title: 'Scars of Mirrodin Game Day: Mega Games, Penrith, Australia'
 published: null
 column_slug: null

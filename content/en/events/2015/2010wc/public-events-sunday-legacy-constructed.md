@@ -2,7 +2,6 @@
 id: nyxp748s
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-sunday-legacy-constructed
 title: 'Public Events: Sunday Legacy Constructed'
 published: '2010-12-13'
 column_slug: null

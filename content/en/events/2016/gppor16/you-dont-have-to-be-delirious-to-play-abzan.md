@@ -2,7 +2,6 @@
 id: hd5wedmm
 kind: event
 lang: en
-path: /en/events/2016/gppor16/you-dont-have-to-be-delirious-to-play-abzan
 title: You Don’t Have to be Delirious to Play Abzan
 published: '2016-08-14'
 column_slug: null

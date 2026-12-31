@@ -2,7 +2,6 @@
 id: ex4y57v3
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/grand-prix-tampa-2002-final-standings
 title: Grand Prix Tampa 2002 Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m0n0p8z8
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-08-streaming-magic-online
 title: Streaming Magic Online
 published: '2014-07-08'
 column_slug: magiconline

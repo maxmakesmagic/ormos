@@ -2,7 +2,6 @@
 id: e464e1zb
 kind: event
 lang: en
-path: /en/events/2012/gpana12/grand-prix-anaheim-round-8-pairings
 title: Grand Prix Anaheim Round 8 Pairings
 published: '2012-05-26'
 column_slug: null

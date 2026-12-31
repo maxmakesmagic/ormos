@@ -2,7 +2,6 @@
 id: cv0sht6z
 kind: event
 lang: en
-path: /en/events/2009/gphan09/hometown-hero-takes-the-gold
 title: Hometown Hero Takes the Gold
 published: '2009-03-14'
 column_slug: null

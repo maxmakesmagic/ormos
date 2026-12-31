@@ -2,7 +2,6 @@
 id: ffxkr2en
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-30-magic-the-gathering-2
 title: '| MAGIC: THE GATHERING'
 published: '2004-10-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jhd2zr7h
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

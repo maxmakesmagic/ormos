@@ -2,7 +2,6 @@
 id: y8jqd9p7
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/final-standings
 title: Final Standings
 published: null
 column_slug: null

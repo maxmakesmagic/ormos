@@ -2,7 +2,6 @@
 id: hgwgcjpx
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-11-standings
 title: Grand Prix Bilbao Round 11 Standings
 published: '2013-01-20'
 column_slug: null

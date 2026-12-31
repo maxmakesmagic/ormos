@@ -2,7 +2,6 @@
 id: zh7qk9fn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/01-11-evolutions
 title: Evolutions
 published: '2011-01-11'
 column_slug: limitedinformation

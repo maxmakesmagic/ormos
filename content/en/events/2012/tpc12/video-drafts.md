@@ -2,7 +2,6 @@
 id: m4mmsgbv
 kind: event
 lang: en
-path: /en/events/2012/tpc12/video-drafts
 title: Video Drafts
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9zqqve2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-2-mike-turian-vs-andrew-stokinger
 title: 'Gateway Round 2: Mike Turian vs. Andrew Stokinger'
 published: '2000-01-01'
 column_slug: event-coverage

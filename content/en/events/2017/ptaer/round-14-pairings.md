@@ -2,7 +2,6 @@
 id: syv6tv1d
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-02-04'
 column_slug: null

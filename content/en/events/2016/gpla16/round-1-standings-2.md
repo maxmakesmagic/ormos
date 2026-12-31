@@ -2,7 +2,6 @@
 id: ddec7r8s
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-1-standings-2
 title: ROUND 1 STANDINGS
 published: '2016-05-22'
 column_slug: null

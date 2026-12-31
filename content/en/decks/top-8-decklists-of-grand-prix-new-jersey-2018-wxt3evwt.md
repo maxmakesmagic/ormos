@@ -2,7 +2,6 @@
 id: wxt3evwt
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-new-jersey-2018-wxt3evwt
 title: Top 8 Decklists of Grand Prix New Jersey 2018
 published: 2018-10-28
 event_code: null

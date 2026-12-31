@@ -2,7 +2,6 @@
 id: svy0sx6w
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-24-pjtest-article2
 title: PJTEST article2
 published: '2014-09-24'
 column_slug: feature

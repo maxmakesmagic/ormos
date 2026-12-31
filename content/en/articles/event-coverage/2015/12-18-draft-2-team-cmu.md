@@ -2,7 +2,6 @@
 id: 3vaywrsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-2-team-cmu
 title: 'Draft 2: Team CMU'
 published: '2015-12-18'
 column_slug: event-coverage

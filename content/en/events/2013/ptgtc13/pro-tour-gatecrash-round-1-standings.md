@@ -2,7 +2,6 @@
 id: j758g7jq
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-1-standings
 title: Pro Tour Gatecrash Round 1 Standings
 published: '2013-02-15'
 column_slug: null

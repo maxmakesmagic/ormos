@@ -2,7 +2,6 @@
 id: 18k1cx4s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/06-18-modern-masters-for-the-multiplayer-maven
 title: Modern Masters for the Multiplayer Maven
 published: '2013-06-18'
 column_slug: seriousfun

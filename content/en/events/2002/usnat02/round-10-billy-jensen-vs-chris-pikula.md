@@ -2,7 +2,6 @@
 id: t4e7k8x6
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-10-billy-jensen-vs-chris-pikula
 title: 'Round 10: Billy Jensen vs. Chris Pikula'
 published: null
 column_slug: null

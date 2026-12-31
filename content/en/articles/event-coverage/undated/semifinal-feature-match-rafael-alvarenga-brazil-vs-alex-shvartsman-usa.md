@@ -2,7 +2,6 @@
 id: 7nzb1hcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-rafael-alvarenga-brazil-vs-alex-shvartsman-usa
 title: 'Semifinal Feature Match: Rafael Alvarenga (Brazil) vs. Alex Shvartsman (USA)'
 published: null
 column_slug: event-coverage

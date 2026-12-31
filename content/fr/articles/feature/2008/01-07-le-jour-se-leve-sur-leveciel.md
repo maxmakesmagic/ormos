@@ -2,7 +2,6 @@
 id: nspa9f89
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/01-07-le-jour-se-leve-sur-leveciel
 title: Le jour se lève sur Lèveciel
 published: '2008-01-07'
 column_slug: feature

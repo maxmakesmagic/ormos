@@ -2,7 +2,6 @@
 id: g54bfdr5
 kind: deck
 lang: en
-path: /en/decks/top-modern-decklists-s-z-g54bfdr5
 title: 'Top Modern Decklists: S-Z'
 published: 2015-02-08
 event_code: null

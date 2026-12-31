@@ -2,7 +2,6 @@
 id: cdptygvh
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-2-results-blue
 title: Round 2 Results (Blue)
 published: null
 column_slug: null

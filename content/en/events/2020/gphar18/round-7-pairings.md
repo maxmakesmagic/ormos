@@ -2,7 +2,6 @@
 id: m7xsztzh
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-04-13'
 column_slug: null

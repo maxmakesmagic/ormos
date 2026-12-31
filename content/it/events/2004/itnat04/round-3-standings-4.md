@@ -2,7 +2,6 @@
 id: 2g07e2h0
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-3-standings-4
 title: Round 3 Standings
 published: null
 column_slug: null

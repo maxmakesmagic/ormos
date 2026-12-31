@@ -2,7 +2,6 @@
 id: 3f43wyq2
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-2011-world-championships-saturday-photo-essay
 title: 'Feature: 2011 World Championships Saturday Photo Essay'
 published: '2011-11-19'
 column_slug: null

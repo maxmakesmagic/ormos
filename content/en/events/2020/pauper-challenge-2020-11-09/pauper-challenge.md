@@ -2,7 +2,6 @@
 id: kaf32vnv
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-11-09/pauper-challenge
 title: Pauper Challenge
 published: '2020-11-09'
 column_slug: null

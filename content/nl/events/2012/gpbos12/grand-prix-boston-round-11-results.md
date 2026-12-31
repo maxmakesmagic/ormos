@@ -2,7 +2,6 @@
 id: 218mzcrj
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-11-results
 title: Grand Prix Boston Round 11 Results
 published: '2012-08-26'
 column_slug: null

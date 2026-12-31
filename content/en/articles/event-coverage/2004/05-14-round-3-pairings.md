@@ -2,7 +2,6 @@
 id: avs6d1ky
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-round-3-pairings
 title: Round 3 Pairings
 published: '2004-05-14'
 column_slug: event-coverage

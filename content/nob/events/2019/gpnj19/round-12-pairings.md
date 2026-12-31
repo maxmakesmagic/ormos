@@ -2,7 +2,6 @@
 id: 6h28fwde
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-12-pairings
 title: Round 12 Pairings
 published: '2019-01-24'
 column_slug: null

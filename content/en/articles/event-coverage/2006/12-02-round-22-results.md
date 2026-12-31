@@ -2,7 +2,6 @@
 id: fc768n4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-round-22-results
 title: Round 22 Results
 published: '2006-12-02'
 column_slug: event-coverage

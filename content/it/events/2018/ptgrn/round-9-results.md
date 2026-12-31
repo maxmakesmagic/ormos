@@ -2,7 +2,6 @@
 id: 21jkcen4
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-9-results
 title: Round 9 Results
 published: '2018-11-07'
 column_slug: null

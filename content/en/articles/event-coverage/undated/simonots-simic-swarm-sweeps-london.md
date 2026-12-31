@@ -2,7 +2,6 @@
 id: q859ctxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/simonots-simic-swarm-sweeps-london
 title: Simonot’s Simic Swarm Sweeps London
 published: null
 column_slug: event-coverage

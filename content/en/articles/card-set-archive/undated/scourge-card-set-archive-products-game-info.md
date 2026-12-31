@@ -2,7 +2,6 @@
 id: r60anje7
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/scourge-card-set-archive-products-game-info
 title: SCOURGE - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

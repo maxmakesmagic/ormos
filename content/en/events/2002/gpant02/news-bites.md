@@ -2,7 +2,6 @@
 id: y4pteggk
 kind: event
 lang: en
-path: /en/events/2002/gpant02/news-bites
 title: News Bites
 published: null
 column_slug: null

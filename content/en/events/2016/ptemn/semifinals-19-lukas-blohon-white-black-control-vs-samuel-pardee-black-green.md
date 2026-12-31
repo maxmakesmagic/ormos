@@ -2,7 +2,6 @@
 id: 3sqwq6s7
 kind: event
 lang: en
-path: /en/events/2016/ptemn/semifinals-19-lukas-blohon-white-black-control-vs-samuel-pardee-black-green
 title: 'Semifinals: (19) Lukas Blohon (White-Black Control) vs. Samuel Pardee (Black-Green
   Delirium)'
 published: '2016-08-07'

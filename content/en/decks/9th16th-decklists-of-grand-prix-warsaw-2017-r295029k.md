@@ -2,7 +2,6 @@
 id: r295029k
 kind: deck
 lang: en
-path: /en/decks/9th16th-decklists-of-grand-prix-warsaw-2017-r295029k
 title: 9th–16th Decklists of Grand Prix Warsaw 2017
 published: 2017-11-12
 event_code: null

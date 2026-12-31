@@ -2,7 +2,6 @@
 id: h46byekj
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-12-no-rares
 title: 'Round 12: "No, Rares!"'
 published: '2010-12-11'
 column_slug: null

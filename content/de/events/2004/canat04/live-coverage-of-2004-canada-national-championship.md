@@ -2,7 +2,6 @@
 id: vevst2gf
 kind: event
 lang: de
-path: /de/events/2004/canat04/live-coverage-of-2004-canada-national-championship
 title: Live Coverage of 2004 Canada National Championship
 published: null
 column_slug: null

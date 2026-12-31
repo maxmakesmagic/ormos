@@ -2,7 +2,6 @@
 id: jqkt9arh
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-6-standings-2
 title: Round 6 Standings
 published: null
 column_slug: null

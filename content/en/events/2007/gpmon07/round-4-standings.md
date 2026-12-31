@@ -2,7 +2,6 @@
 id: tb35xnrm
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

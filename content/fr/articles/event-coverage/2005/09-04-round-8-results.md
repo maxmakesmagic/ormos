@@ -2,7 +2,6 @@
 id: 7a879a0y
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/09-04-round-8-results
 title: Round 8 Results
 published: '2005-09-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2fzxnhv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-maurizio-vergendo-vs-bram-snepvangers
 title: 'Round 14: Maurizio Vergendo vs. Bram Snepvangers'
 published: '2000-01-01'
 column_slug: event-coverage

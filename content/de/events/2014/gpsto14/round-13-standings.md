@@ -2,7 +2,6 @@
 id: 2ejtxc72
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-10-26'
 column_slug: null

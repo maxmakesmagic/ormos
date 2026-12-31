@@ -2,7 +2,6 @@
 id: 67t41tvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-kenichi-fujita-u-w-vs-olivier-ruel-r-g-w
 title: 'Round 12 Feature Match: Kenichi Fujita (U/W) vs. Olivier Ruel (R/G/w)'
 published: null
 column_slug: event-coverage

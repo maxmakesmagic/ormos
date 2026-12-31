@@ -2,7 +2,6 @@
 id: xswc4shq
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/pairings-round-9
 title: Pairings Round 9
 published: '2008-11-21'
 column_slug: null

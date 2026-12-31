@@ -2,7 +2,6 @@
 id: r6tv57sb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/06-07-alchemical-reaction
 title: Alchemical Reaction
 published: '2013-06-07'
 column_slug: theweekthatwas

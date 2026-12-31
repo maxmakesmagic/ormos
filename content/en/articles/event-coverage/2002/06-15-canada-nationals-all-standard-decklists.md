@@ -2,7 +2,6 @@
 id: ss1a35ha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-canada-nationals-all-standard-decklists
 title: Canada Nationals All Standard Decklists
 published: '2002-06-15'
 column_slug: event-coverage

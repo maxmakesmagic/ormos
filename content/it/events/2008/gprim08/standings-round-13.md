@@ -2,7 +2,6 @@
 id: s93sh7c4
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-13
 title: Standings Round 13
 published: '2008-09-13'
 column_slug: null

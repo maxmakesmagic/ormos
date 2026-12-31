@@ -2,7 +2,6 @@
 id: h1q6v15r
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-06-19/vintage-daily
 title: Vintage Daily
 published: '2014-06-19'
 column_slug: null

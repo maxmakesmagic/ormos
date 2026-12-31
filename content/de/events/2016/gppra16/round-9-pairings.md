@@ -2,7 +2,6 @@
 id: 7fcyk2td
 kind: event
 lang: de
-path: /de/events/2016/gppra16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-06-11'
 column_slug: null

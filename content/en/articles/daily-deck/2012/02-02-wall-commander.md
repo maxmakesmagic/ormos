@@ -2,7 +2,6 @@
 id: k5t648r3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-02-wall-commander
 title: Wall Commander
 published: '2012-02-02'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: h2351fb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-joost-vollebregt-vs-niklaus-hugi
 title: 'Round 14 Feature Match: Joost Vollebregt vs. Niklaus Hugi'
 published: '2000-01-01'
 column_slug: event-coverage

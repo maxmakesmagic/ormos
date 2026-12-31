@@ -2,7 +2,6 @@
 id: 6snwh12b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/02-17-multiplayerizing
 title: Multiplayerizing
 published: '2009-02-17'
 column_slug: seriousfun

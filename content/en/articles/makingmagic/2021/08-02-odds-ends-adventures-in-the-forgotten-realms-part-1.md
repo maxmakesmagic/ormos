@@ -2,7 +2,6 @@
 id: pvg8dbz5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/08-02-odds-ends-adventures-in-the-forgotten-realms-part-1
 title: 'Odds & Ends: Adventures in the Forgotten Realms, Part 1'
 published: '2021-08-02'
 column_slug: makingmagic

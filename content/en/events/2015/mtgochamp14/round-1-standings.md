@@ -2,7 +2,6 @@
 id: wtz9wt5w
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-05-15'
 column_slug: null

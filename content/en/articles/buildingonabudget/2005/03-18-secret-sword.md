@@ -2,7 +2,6 @@
 id: 08pdd7s1
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/03-18-secret-sword
 title: Secret Sword
 published: '2005-03-18'
 column_slug: buildingonabudget

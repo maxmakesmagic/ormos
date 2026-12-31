@@ -2,7 +2,6 @@
 id: 8x9zv15s
 kind: event
 lang: en
-path: /en/events/2018/gpla18/grand-prix-los-angeles-top-8-profiles
 title: Grand Prix Los Angeles Top 8 Profiles
 published: '2018-08-20'
 column_slug: null

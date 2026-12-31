@@ -2,7 +2,6 @@
 id: vrwt9acn
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-state-of-design-2009
 title: State of Design 2009
 published: '2013-12-03'
 column_slug: feature

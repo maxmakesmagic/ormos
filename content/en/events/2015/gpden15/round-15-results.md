@@ -2,7 +2,6 @@
 id: 8nrdxzj5
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-01-04'
 column_slug: null

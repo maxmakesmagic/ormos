@@ -2,7 +2,6 @@
 id: 7wv01z68
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-16-intranational-intrigue
 title: 'Round 16: Intranational Intrigue'
 published: null
 column_slug: null

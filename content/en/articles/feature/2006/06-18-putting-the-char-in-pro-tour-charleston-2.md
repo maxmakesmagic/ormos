@@ -2,7 +2,6 @@
 id: ypepx5wq
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-18-putting-the-char-in-pro-tour-charleston-2
 title: Putting the Char in Pro Tour-Charleston
 published: '2006-06-18'
 column_slug: feature

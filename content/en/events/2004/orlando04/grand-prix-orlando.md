@@ -2,7 +2,6 @@
 id: fyb38ebs
 kind: event
 lang: en
-path: /en/events/2004/orlando04/grand-prix-orlando
 title: Grand Prix - Orlando
 published: null
 column_slug: null

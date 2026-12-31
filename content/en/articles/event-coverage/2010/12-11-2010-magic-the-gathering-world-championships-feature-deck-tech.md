@@ -2,7 +2,6 @@
 id: wkz6qn14
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-feature-deck-tech
 title: '2010 Magic: The Gathering World Championships Feature: Deck Tech'
 published: '2010-12-11'
 column_slug: event-coverage

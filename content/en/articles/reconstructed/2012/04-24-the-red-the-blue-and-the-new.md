@@ -2,7 +2,6 @@
 id: qmedj485
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/04-24-the-red-the-blue-and-the-new
 title: The Red, the Blue, and the New
 published: '2012-04-24'
 column_slug: reconstructed

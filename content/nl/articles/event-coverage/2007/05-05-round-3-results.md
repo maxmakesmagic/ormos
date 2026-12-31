@@ -2,7 +2,6 @@
 id: x9v60v1a
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-05-round-3-results
 title: Round 3 Results
 published: '2007-05-05'
 column_slug: event-coverage

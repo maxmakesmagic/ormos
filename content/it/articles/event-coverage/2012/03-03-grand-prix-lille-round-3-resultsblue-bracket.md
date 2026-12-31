@@ -2,7 +2,6 @@
 id: k1nq35nw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-03-grand-prix-lille-round-3-resultsblue-bracket
 title: Grand Prix Lille Round 3 ResultsBlue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

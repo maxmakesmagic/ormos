@@ -2,7 +2,6 @@
 id: ng4f724e
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-07-30'
 column_slug: null

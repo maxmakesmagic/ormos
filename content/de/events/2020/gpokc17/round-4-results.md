@@ -2,7 +2,6 @@
 id: 6e51y2qg
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-12-09'
 column_slug: null

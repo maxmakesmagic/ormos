@@ -2,7 +2,6 @@
 id: m493kxtm
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/draft-1-wei-ren-khoo
 title: 'Draft 1: Wei Ren Khoo'
 published: null
 column_slug: null

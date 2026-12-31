@@ -2,7 +2,6 @@
 id: ya2y12vj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/03-27-grand-prixbrussels-round-9-blue-pairings
 title: 'Grand Prix–Brussels: Round 9 Blue Pairings'
 published: '2010-03-27'
 column_slug: event-coverage

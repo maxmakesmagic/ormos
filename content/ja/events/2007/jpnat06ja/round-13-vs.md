@@ -2,7 +2,6 @@
 id: 1sxme1yk
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-13-vs
 title: 'Round 13: 片山 英典（大阪） vs. 山本 昇平（広島）'
 published: null
 column_slug: null

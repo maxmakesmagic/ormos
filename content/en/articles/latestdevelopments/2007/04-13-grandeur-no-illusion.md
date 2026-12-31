@@ -2,7 +2,6 @@
 id: r73628q7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/04-13-grandeur-no-illusion
 title: Grandeur, No Illusion
 published: '2007-04-13'
 column_slug: latestdevelopments

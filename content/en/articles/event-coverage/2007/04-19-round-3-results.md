@@ -2,7 +2,6 @@
 id: s79vzwa8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-3-results
 title: Round 3 Results
 published: '2007-04-19'
 column_slug: event-coverage

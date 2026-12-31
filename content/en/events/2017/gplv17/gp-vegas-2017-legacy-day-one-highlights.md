@@ -2,7 +2,6 @@
 id: v6mv3pd4
 kind: event
 lang: en
-path: /en/events/2017/gplv17/gp-vegas-2017-legacy-day-one-highlights
 title: GP Vegas 2017 Legacy Day One Highlights
 published: '2017-06-15'
 column_slug: null

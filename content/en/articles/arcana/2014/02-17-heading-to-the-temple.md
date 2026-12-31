@@ -2,7 +2,6 @@
 id: 541jzx7b
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-17-heading-to-the-temple
 title: Heading to the Temple
 published: '2014-02-17'
 column_slug: arcana

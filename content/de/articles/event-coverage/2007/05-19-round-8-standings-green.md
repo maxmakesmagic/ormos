@@ -2,7 +2,6 @@
 id: 6w8618jj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-8-standings-green
 title: Round 8 Standings (Green)
 published: '2007-05-19'
 column_slug: event-coverage

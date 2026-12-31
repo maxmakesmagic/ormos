@@ -2,7 +2,6 @@
 id: 0t5jqwty
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-8-results
 title: Round 8 Results
 published: '2018-09-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zsdp041e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-eleven-felix-schneiders-versus-alex-strakhov
 title: Feature Match Round Eleven - Felix Schneiders versus Alex Strakhov
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: br3r08e9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-12-results
 title: Round 12 Results
 published: '2005-10-29'
 column_slug: event-coverage

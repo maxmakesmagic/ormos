@@ -2,7 +2,6 @@
 id: bzk0sa8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-2003-grand-prix-anahiem-player-list
 title: 2003 Grand Prix Anahiem Player List
 published: '2003-12-13'
 column_slug: event-coverage

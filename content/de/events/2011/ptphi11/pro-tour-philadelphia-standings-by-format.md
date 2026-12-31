@@ -2,7 +2,6 @@
 id: 53s8ys5d
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-standings-by-format
 title: Pro Tour Philadelphia Standings by Format
 published: '2011-09-04'
 column_slug: null

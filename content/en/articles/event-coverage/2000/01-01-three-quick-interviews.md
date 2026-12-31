@@ -2,7 +2,6 @@
 id: rwg2z4s1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-three-quick-interviews
 title: Three Quick Interviews
 published: '2000-01-01'
 column_slug: event-coverage

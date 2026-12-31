@@ -2,7 +2,6 @@
 id: 1pcz94wc
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-02-07'
 column_slug: null

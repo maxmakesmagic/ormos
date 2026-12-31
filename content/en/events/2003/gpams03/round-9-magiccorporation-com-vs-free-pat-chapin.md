@@ -2,7 +2,6 @@
 id: d02wtjsp
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-9-magiccorporation-com-vs-free-pat-chapin
 title: 'Round 9: magiccorporation.com vs. Free Pat Chapin'
 published: null
 column_slug: null

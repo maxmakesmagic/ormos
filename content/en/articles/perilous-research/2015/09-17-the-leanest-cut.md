@@ -2,7 +2,6 @@
 id: pxvq3p1w
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/09-17-the-leanest-cut
 title: The Leanest Cut
 published: '2015-09-17'
 column_slug: perilous-research

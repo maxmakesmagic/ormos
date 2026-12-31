@@ -2,7 +2,6 @@
 id: 40wxjcb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-13-pairings
 title: Round 13 Pairings
 published: '2006-08-20'
 column_slug: event-coverage

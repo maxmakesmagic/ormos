@@ -2,7 +2,6 @@
 id: 32pb6jvg
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-06-sideboard-45
 title: 'Sideboard #45'
 published: '2003-03-06'
 column_slug: arcana

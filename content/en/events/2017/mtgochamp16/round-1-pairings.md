@@ -2,7 +2,6 @@
 id: s9xkec9n
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-03-03'
 column_slug: null

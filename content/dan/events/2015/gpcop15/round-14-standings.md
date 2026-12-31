@@ -2,7 +2,6 @@
 id: vv4p0gx2
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d5crgc7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-8-results
 title: Round 8 Results
 published: '2002-08-14'
 column_slug: event-coverage

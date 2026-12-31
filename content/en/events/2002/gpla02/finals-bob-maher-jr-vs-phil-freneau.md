@@ -2,7 +2,6 @@
 id: 1a9pypc6
 kind: event
 lang: en
-path: /en/events/2002/gpla02/finals-bob-maher-jr-vs-phil-freneau
 title: 'Finals: Bob Maher, Jr. vs. Phil Freneau'
 published: null
 column_slug: null

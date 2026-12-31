@@ -2,7 +2,6 @@
 id: wjkvhgmw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/06-23-first-and-foremost
 title: First and Foremost
 published: '2006-06-23'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 2h7jha10
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-7-results
 title: NISSA ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

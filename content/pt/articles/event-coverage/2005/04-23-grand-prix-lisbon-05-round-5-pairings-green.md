@@ -2,7 +2,6 @@
 id: wypfa4v6
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-5-pairings-green
 title: Grand Prix Lisbon 05 - Round 5 Pairings (Green)
 published: '2005-04-23'
 column_slug: event-coverage

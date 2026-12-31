@@ -2,7 +2,6 @@
 id: 33pm7yk9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-round-4-slippery-slopes
 title: 'Round 4: Slippery Slopes'
 published: '2014-02-21'
 column_slug: daily-deck

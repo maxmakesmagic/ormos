@@ -2,7 +2,6 @@
 id: efv178ma
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

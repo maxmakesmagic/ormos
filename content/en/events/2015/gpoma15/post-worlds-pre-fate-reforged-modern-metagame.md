@@ -2,7 +2,6 @@
 id: ndqnfc7d
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/post-worlds-pre-fate-reforged-modern-metagame
 title: Post-Worlds, Pre-Fate Reforged Modern Metagame
 published: '2015-01-10'
 column_slug: null

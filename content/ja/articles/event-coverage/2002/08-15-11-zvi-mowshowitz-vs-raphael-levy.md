@@ -2,7 +2,6 @@
 id: z60zhteg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-11-zvi-mowshowitz-vs-raphael-levy
 title: 'ラウンド 11: Zvi Mowshowitz vs Raphael Levy'
 published: '2002-08-15'
 column_slug: event-coverage

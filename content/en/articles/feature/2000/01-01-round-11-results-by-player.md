@@ -2,7 +2,6 @@
 id: wrk4ft7r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-results-by-player
 title: Round 11 Results (by Player)
 published: '2000-01-01'
 column_slug: feature

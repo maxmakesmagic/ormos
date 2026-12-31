@@ -2,7 +2,6 @@
 id: kgggesjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-4-pairings
 title: Grand Prix Detroit 05 - Round 4 Pairings
 published: '2005-04-23'
 column_slug: event-coverage

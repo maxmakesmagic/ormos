@@ -2,7 +2,6 @@
 id: 3rhvarc2
 kind: event
 lang: en
-path: /en/events/2003/gphir03/day-1-top-16-decks
 title: Day 1 Top 16 Decks
 published: null
 column_slug: null

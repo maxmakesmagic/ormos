@@ -2,7 +2,6 @@
 id: 4x0bpk5h
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-20-a-look-at-traditional-transitions
 title: A Look at Traditional Transitions
 published: '2014-03-20'
 column_slug: arcana

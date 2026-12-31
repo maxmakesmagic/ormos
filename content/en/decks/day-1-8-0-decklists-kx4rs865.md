@@ -2,7 +2,6 @@
 id: kx4rs865
 kind: deck
 lang: en
-path: /en/decks/day-1-8-0-decklists-kx4rs865
 title: Day 1 8-0 Decklists
 published: 2018-12-02
 event_code: null

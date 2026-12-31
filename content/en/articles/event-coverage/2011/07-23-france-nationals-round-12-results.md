@@ -2,7 +2,6 @@
 id: 9n9xajet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-france-nationals-round-12-results
 title: 'France Nationals: Round 12 Results'
 published: '2011-07-23'
 column_slug: event-coverage

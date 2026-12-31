@@ -2,7 +2,6 @@
 id: st1550zz
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2013/01-31-sealed-deck-builder-1-31-2013
 title: 'Sealed Deck Builder: 1/31/2013'
 published: '2013-01-31'
 column_slug: sealed-deck-builder

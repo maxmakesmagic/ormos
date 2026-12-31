@@ -2,7 +2,6 @@
 id: 5bvhzs77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-9-ben-rubin-vs-darwin-kastle
 title: 'Round 9: Ben Rubin vs. Darwin Kastle'
 published: '2002-02-24'
 column_slug: event-coverage

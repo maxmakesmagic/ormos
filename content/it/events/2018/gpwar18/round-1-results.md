@@ -2,7 +2,6 @@
 id: w604a43h
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-1-results
 title: Round 1 Results
 published: '2018-11-21'
 column_slug: null

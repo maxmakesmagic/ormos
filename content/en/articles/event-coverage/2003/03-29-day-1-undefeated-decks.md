@@ -2,7 +2,6 @@
 id: a5z10zr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2003-03-29'
 column_slug: event-coverage

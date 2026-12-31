@@ -2,7 +2,6 @@
 id: em7fb36x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-feature-2011-world-championships-saturday-photo-essay
 title: 'Feature: 2011 World Championships Saturday Photo Essay'
 published: '2011-11-19'
 column_slug: event-coverage

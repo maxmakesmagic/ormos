@@ -2,7 +2,6 @@
 id: 0vv75k0z
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-10-matt-rubin-vs-bob-maher
 title: 'Round 10: Matt Rubin vs. Bob Maher'
 published: null
 column_slug: null

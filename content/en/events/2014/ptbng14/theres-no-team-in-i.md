@@ -2,7 +2,6 @@
 id: rem77y2w
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/theres-no-team-in-i
 title: There's No "Team" in "I"
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h18k4ktk
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

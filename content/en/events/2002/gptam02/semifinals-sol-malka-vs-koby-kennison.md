@@ -2,7 +2,6 @@
 id: fbnd4m21
 kind: event
 lang: en
-path: /en/events/2002/gptam02/semifinals-sol-malka-vs-koby-kennison
 title: 'Semifinals: Sol Malka vs. Koby Kennison'
 published: null
 column_slug: null

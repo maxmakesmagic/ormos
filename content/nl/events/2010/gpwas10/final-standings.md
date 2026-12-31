@@ -2,7 +2,6 @@
 id: sxx87tn3
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/final-standings
 title: Final Standings
 published: '2010-05-22'
 column_slug: null

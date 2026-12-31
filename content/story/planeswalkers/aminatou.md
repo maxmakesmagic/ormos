@@ -2,7 +2,6 @@
 id: 0abcfe03
 kind: story
 lang: en
-path: /story/planeswalkers/aminatou
 title: Aminatou
 published: null
 authors: []

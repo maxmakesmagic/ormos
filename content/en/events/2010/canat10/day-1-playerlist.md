@@ -2,7 +2,6 @@
 id: 4qnrfxy3
 kind: event
 lang: en
-path: /en/events/2010/canat10/day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-07-23'
 column_slug: null

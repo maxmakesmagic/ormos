@@ -2,7 +2,6 @@
 id: rptfr1qd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-1st-draft-pod-4
 title: '1st Draft:Pod # 4'
 published: '2000-01-01'
 column_slug: event-coverage

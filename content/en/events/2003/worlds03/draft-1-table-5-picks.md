@@ -2,7 +2,6 @@
 id: symn1zhv
 kind: event
 lang: en
-path: /en/events/2003/worlds03/draft-1-table-5-picks
 title: 'Draft 1: Table 5 Picks'
 published: null
 column_slug: null

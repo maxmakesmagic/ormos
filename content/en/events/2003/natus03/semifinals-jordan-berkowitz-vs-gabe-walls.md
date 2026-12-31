@@ -2,7 +2,6 @@
 id: npaxwgev
 kind: event
 lang: en
-path: /en/events/2003/natus03/semifinals-jordan-berkowitz-vs-gabe-walls
 title: 'Semifinals: Jordan Berkowitz vs. Gabe Walls'
 published: null
 column_slug: null

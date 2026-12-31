@@ -2,7 +2,6 @@
 id: tr107qcp
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-10-gab-tsang-vs-matt-vienneau
 title: 'Round 10: Gab Tsang vs. Matt Vienneau'
 published: null
 column_slug: null

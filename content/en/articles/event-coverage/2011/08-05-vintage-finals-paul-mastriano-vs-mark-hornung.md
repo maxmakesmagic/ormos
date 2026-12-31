@@ -2,7 +2,6 @@
 id: 9t4hn1x2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-vintage-finals-paul-mastriano-vs-mark-hornung
 title: Vintage Finals – Paul Mastriano vs. Mark Hornung
 published: '2011-08-05'
 column_slug: event-coverage

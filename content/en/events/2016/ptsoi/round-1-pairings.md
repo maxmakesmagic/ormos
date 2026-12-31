@@ -2,7 +2,6 @@
 id: pe0x51dt
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-04-22'
 column_slug: null

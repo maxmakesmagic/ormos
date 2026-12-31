@@ -2,7 +2,6 @@
 id: 4np4zrwr
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-03-investment
 title: Investment
 published: '2015-03-03'
 column_slug: feature

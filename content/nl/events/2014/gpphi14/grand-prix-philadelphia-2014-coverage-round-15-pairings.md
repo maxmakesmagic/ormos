@@ -2,7 +2,6 @@
 id: d62ar0ye
 kind: event
 lang: nl
-path: /nl/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-15-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 15 Pairings
 published: '2014-04-13'
 column_slug: null

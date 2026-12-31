@@ -2,7 +2,6 @@
 id: 7rgnbqrp
 kind: event
 lang: ja
-path: /ja/events/2004/yokohama04/grand-prix-yokohama-trials
 title: Grand Prix - Yokohama Trials
 published: null
 column_slug: null

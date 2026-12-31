@@ -2,7 +2,6 @@
 id: a7gjc9zh
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2015-07-24/pauper-daily
 title: Pauper Daily
 published: '2015-07-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qe7fzwwe
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/11-02-the-november-2-2017-update
 title: The November 2, 2017 Update
 published: '2017-11-02'
 column_slug: daily-magic-update

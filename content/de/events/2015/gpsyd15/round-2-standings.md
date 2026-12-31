@@ -2,7 +2,6 @@
 id: a9xm07rc
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-10-10'
 column_slug: null

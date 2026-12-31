@@ -2,7 +2,6 @@
 id: sqys3tjn
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-13-allen-sun-vs-paul-rietzl
 title: 'ROUND 13: ALLEN SUN VS. PAUL RIETZL'
 published: '2014-09-07'
 column_slug: null

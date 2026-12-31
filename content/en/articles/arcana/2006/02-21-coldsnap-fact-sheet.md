@@ -2,7 +2,6 @@
 id: egqj4w6t
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-21-coldsnap-fact-sheet
 title: Coldsnap Fact Sheet
 published: '2006-02-21'
 column_slug: arcana

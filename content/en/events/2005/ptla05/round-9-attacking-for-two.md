@@ -2,7 +2,6 @@
 id: d17w03fx
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-9-attacking-for-two
 title: 'Round 9: Attacking for Two'
 published: null
 column_slug: null

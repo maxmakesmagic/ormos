@@ -2,7 +2,6 @@
 id: zn3164mc
 kind: event
 lang: en
-path: /en/events/2003/gppit03/semifinal-draft-illuminati-vs-phoque-foundation
 title: 'Semifinal Draft: Illuminati vs. Phoque Foundation'
 published: null
 column_slug: null

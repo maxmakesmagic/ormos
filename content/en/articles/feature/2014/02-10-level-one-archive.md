@@ -2,7 +2,6 @@
 id: mefb8bbp
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-10-level-one-archive
 title: Level One Archive
 published: '2014-02-10'
 column_slug: feature

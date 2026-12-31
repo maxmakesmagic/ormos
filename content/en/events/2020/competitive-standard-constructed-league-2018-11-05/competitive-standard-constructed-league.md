@@ -2,7 +2,6 @@
 id: 51fvsvkw
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2018-11-05/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-11-05'
 column_slug: null

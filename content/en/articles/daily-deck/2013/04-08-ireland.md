@@ -2,7 +2,6 @@
 id: 83xbxc57
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-08-ireland
 title: Ireland
 published: '2013-04-08'
 column_slug: daily-deck

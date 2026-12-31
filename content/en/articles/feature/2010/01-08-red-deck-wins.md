@@ -2,7 +2,6 @@
 id: kymn1njx
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-08-red-deck-wins
 title: Red Deck Wins
 published: '2010-01-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: km0v5f15
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-5-pairings
 title: Grand Prix São Paulo Round 5 Pairings
 published: '2012-07-21'
 column_slug: null

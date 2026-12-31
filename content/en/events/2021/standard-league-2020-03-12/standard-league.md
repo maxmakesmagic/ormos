@@ -2,7 +2,6 @@
 id: p93yqjzp
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-03-12/standard-league
 title: Standard League
 published: '2020-03-12'
 column_slug: null

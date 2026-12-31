@@ -2,7 +2,6 @@
 id: 8bqgx9hh
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2014-12-27/standard-daily
 title: Standard Daily
 published: '2014-12-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cqmmpkp6
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-06-guildpact-worldwide-prerelease-locations
 title: Guildpact Worldwide Prerelease Locations
 published: '2005-12-06'
 column_slug: feature

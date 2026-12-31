@@ -2,7 +2,6 @@
 id: ne7x5p86
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-14-feature-match-roelof-sasbrug-vs-tobias-henke
 title: 'Round 14 Feature Match: Roelof Sasbrug vs. Tobias Henke'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r3pjc5td
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-6-pairings
 title: Round 6 Pairings
 published: '2002-08-24'
 column_slug: event-coverage

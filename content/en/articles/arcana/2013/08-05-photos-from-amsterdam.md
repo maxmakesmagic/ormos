@@ -2,7 +2,6 @@
 id: 1kwges76
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-05-photos-from-amsterdam
 title: Photos from Amsterdam
 published: '2013-08-05'
 column_slug: arcana

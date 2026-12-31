@@ -2,7 +2,6 @@
 id: dkahj6sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-seven-solomon-draft-splits
 title: Round Seven Solomon Draft Splits
 published: '2000-01-01'
 column_slug: event-coverage

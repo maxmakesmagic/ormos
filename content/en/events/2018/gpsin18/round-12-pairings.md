@@ -2,7 +2,6 @@
 id: e5dfby4f
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-06-21'
 column_slug: null

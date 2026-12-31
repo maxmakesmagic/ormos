@@ -2,7 +2,6 @@
 id: kym6jys2
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-5-team-standings
 title: Round 5 Team Standings
 published: null
 column_slug: null

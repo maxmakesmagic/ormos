@@ -2,7 +2,6 @@
 id: 2mv8ncrt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/05-30-big-red
 title: Big Red
 published: '2012-05-30'
 column_slug: buildingonabudget

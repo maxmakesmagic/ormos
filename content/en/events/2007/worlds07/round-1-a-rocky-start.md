@@ -2,7 +2,6 @@
 id: 89km3wm6
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-1-a-rocky-start
 title: 'Round 1: A Rocky Start'
 published: null
 column_slug: null

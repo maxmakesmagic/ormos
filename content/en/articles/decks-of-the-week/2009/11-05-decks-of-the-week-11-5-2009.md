@@ -2,7 +2,6 @@
 id: k3pmjcms
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/11-05-decks-of-the-week-11-5-2009
 title: 'Decks of the Week: 11/5/2009'
 published: '2009-11-05'
 column_slug: decks-of-the-week

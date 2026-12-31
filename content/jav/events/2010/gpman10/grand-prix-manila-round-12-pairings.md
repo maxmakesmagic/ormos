@@ -2,7 +2,6 @@
 id: hq21zsj7
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-12-pairings
 title: Grand Prix-Manila Round 12 Pairings
 published: '2010-06-12'
 column_slug: null

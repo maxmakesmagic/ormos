@@ -2,7 +2,6 @@
 id: rr8qd1cn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-14-pairings-by-player
 title: Round 14 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

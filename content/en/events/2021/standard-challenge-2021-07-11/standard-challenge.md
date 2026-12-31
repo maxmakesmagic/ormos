@@ -2,7 +2,6 @@
 id: 72nhaw8n
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-07-11/standard-challenge
 title: Standard Challenge
 published: '2021-07-11'
 column_slug: null

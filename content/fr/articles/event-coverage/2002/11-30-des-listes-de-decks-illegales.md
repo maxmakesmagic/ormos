@@ -2,7 +2,6 @@
 id: 945k6btz
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/11-30-des-listes-de-decks-illegales
 title: Des listes de decks illégales
 published: '2002-11-30'
 column_slug: event-coverage

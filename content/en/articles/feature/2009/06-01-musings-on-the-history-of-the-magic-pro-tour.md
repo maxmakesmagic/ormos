@@ -2,7 +2,6 @@
 id: 40xh9gk9
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-musings-on-the-history-of-the-magic-pro-tour
 title: Musings on the History of the Magic Pro Tour
 published: '2009-06-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: evegc75h
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-24-extended-daily-88918210
 title: 'Extended Daily #88918210'
 published: '2010-01-24'
 column_slug: magic-online-results

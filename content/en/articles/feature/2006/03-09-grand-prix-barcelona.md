@@ -2,7 +2,6 @@
 id: dkg8ssec
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-09-grand-prix-barcelona
 title: Grand Prix - Barcelona
 published: '2006-03-09'
 column_slug: feature

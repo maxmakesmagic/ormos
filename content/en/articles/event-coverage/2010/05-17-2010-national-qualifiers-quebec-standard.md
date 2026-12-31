@@ -2,7 +2,6 @@
 id: jngev9d8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-quebec-standard
 title: '2010 National Qualifiers: Quebec, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

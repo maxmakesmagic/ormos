@@ -2,7 +2,6 @@
 id: az50jnrp
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-duplicate-sealed-decklists
 title: 2006 Magic Invitational Duplicate Sealed Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aftha5wd
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/quarterfinals-kai-budde-vs-raphael-levy
 title: 'Quarterfinals: Kai Budde vs. Raphaël Lévy'
 published: null
 column_slug: null

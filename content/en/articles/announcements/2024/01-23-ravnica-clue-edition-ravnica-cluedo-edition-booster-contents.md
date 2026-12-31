@@ -2,7 +2,6 @@
 id: 8t2bntj1
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-23-ravnica-clue-edition-ravnica-cluedo-edition-booster-contents
 title: 'Ravnica: Clue Edition (Ravnica: Cluedo Edition) Booster Contents'
 published: '2024-01-23'
 column_slug: announcements

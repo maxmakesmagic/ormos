@@ -2,7 +2,6 @@
 id: javt3fr5
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/07-26-round-13-results
 title: ROUND 13 RESULTS
 published: '2015-07-26'
 column_slug: event-coverage

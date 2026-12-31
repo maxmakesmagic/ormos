@@ -2,7 +2,6 @@
 id: 2kg3qk87
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-07-13/pioneer-league
 title: Pioneer League
 published: '2020-07-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nh06tg18
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/04-12-amonkhet-on-magic-online-is-earlier-than-ever
 title: Amonkhet on Magic Online Is Earlier than Ever
 published: '2017-04-12'
 column_slug: magiconline

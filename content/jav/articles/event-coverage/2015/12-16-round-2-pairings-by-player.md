@@ -2,7 +2,6 @@
 id: yqffdqbr
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-2-pairings-by-player
 title: Round 2 Pairings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

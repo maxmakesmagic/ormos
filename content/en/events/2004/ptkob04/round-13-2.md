@@ -2,7 +2,6 @@
 id: jh4d3r7c
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-13-2
 title: 'Round 13:'
 published: null
 column_slug: null

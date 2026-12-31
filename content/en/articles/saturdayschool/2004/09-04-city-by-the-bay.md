@@ -2,7 +2,6 @@
 id: n7sx0mhc
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/09-04-city-by-the-bay
 title: City By the Bay
 published: '2004-09-04'
 column_slug: saturdayschool

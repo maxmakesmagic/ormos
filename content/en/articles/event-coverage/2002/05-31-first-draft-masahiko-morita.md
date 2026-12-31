@@ -2,7 +2,6 @@
 id: mbq0fnvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-first-draft-masahiko-morita
 title: 'First Draft: Masahiko Morita'
 published: '2002-05-31'
 column_slug: event-coverage

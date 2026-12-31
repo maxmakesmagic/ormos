@@ -2,7 +2,6 @@
 id: w9ham83z
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/premier-event-support
 title: Premier Event Support
 published: null
 column_slug: magiconline

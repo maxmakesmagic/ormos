@@ -2,7 +2,6 @@
 id: b93ajqx7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-24-the-new-look-of-tokens
 title: The new look of tokens
 published: '2003-09-24'
 column_slug: arcana

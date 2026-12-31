@@ -2,7 +2,6 @@
 id: 298a42yj
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-12-wallpaper-of-the-week-molten-tail-masticore
 title: 'Wallpaper of the Week: Molten-Tail Masticore'
 published: '2010-11-12'
 column_slug: arcana

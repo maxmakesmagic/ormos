@@ -2,7 +2,6 @@
 id: tdrkx42x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-29-arcades-sabboth-commander
 title: Arcades Sabboth Commander
 published: '2009-01-29'
 column_slug: daily-deck

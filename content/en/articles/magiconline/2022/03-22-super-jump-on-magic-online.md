@@ -2,7 +2,6 @@
 id: 2s4f757s
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/03-22-super-jump-on-magic-online
 title: Super Jump! on Magic Online
 published: '2022-03-22'
 column_slug: magiconline

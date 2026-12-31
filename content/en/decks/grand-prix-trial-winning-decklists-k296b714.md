@@ -2,7 +2,6 @@
 id: k296b714
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-k296b714
 title: Grand Prix Trial Winning Decklists
 published: 2015-06-20
 event_code: null

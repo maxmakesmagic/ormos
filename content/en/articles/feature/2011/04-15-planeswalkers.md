@@ -2,7 +2,6 @@
 id: bat7wkk6
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-15-planeswalkers
 title: Planeswalkers
 published: '2011-04-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vvh0emf0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-2-pairings-2
 title: Round 2 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

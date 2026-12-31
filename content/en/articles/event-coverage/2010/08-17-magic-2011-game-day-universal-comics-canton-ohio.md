@@ -2,7 +2,6 @@
 id: s5h4ss6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-universal-comics-canton-ohio
 title: 'Magic 2011 Game Day: Universal Comics, Canton, Ohio'
 published: '2010-08-17'
 column_slug: event-coverage

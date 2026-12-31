@@ -2,7 +2,6 @@
 id: 3ee3cawt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-day-1-player-list
 title: Day 1 Player List
 published: '2007-07-27'
 column_slug: event-coverage

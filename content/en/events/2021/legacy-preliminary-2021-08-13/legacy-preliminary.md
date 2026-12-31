@@ -2,7 +2,6 @@
 id: etq7c4w8
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-08-13/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-08-13'
 column_slug: null

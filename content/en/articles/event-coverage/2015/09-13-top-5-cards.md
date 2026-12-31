@@ -2,7 +2,6 @@
 id: kd6dj6n3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-top-5-cards
 title: TOP 5 CARDS
 published: '2015-09-13'
 column_slug: event-coverage

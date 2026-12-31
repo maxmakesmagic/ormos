@@ -2,7 +2,6 @@
 id: 989ad61q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/12-09-even-more-maro-on-maro
 title: Even More Maro on Maro
 published: '2019-12-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: t2ya0pzq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/06-06-combat-instants-in-avacyn-restored
 title: Combat Instants in Avacyn Restored
 published: '2012-06-06'
 column_slug: limitedinformation

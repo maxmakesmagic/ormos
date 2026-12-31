@@ -2,7 +2,6 @@
 id: mw2x668c
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/11-30-swimming-in-the-seine
 title: Swimming in the Seine
 published: '2006-11-30'
 column_slug: swimmingwithsharks

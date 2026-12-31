@@ -2,7 +2,6 @@
 id: hkb58b50
 kind: event
 lang: en
-path: /en/events/2015/gpind15/semifinals-daniel-chan-blue-abzan-vs-ray-perez-jr-esper-tokens
 title: Semifinals- Daniel Chan (Blue Abzan) vs. Ray Perez, Jr. (Esper Tokens)
 published: '2015-11-02'
 column_slug: null

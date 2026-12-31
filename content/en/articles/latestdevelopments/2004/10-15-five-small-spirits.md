@@ -2,7 +2,6 @@
 id: y1adjc0e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/10-15-five-small-spirits
 title: Five Small Spirits
 published: '2004-10-15'
 column_slug: latestdevelopments

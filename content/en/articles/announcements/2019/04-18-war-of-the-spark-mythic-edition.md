@@ -2,7 +2,6 @@
 id: hnt4p78c
 kind: article
 lang: en
-path: /en/articles/announcements/2019/04-18-war-of-the-spark-mythic-edition
 title: War of the Spark Mythic Edition
 published: '2019-04-18'
 column_slug: announcements

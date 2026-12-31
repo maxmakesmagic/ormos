@@ -2,7 +2,6 @@
 id: s2kca013
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/12-22-kiki-jiki-mirror-breaker
 title: Kiki-Jiki, Mirror Breaker
 published: '2004-12-22'
 column_slug: singlecardstrategies

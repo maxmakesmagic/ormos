@@ -2,7 +2,6 @@
 id: 67nf4gms
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2016/05-20-vintage-daily
 title: Vintage Daily
 published: '2016-05-20'
 column_slug: magic-online-results

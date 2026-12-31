@@ -2,7 +2,6 @@
 id: bxvwcrx7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-1-pairings-blue
 title: Round 1 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

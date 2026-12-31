@@ -2,7 +2,6 @@
 id: tac2zpr4
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/4-eric-taylor-vs-darwin-kastle
 title: 'ラウンド 4: Eric Taylor vs. Darwin Kastle'
 published: null
 column_slug: null

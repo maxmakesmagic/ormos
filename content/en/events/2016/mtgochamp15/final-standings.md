@@ -2,7 +2,6 @@
 id: k2zyp059
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/final-standings
 title: Final Standings
 published: '2016-05-15'
 column_slug: null

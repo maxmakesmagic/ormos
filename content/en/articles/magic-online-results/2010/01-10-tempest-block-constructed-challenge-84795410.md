@@ -2,7 +2,6 @@
 id: qf67fed8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-10-tempest-block-constructed-challenge-84795410
 title: 'Tempest Block Constructed Challenge #84795410'
 published: '2010-01-10'
 column_slug: magic-online-results

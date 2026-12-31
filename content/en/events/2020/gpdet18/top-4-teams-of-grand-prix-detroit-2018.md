@@ -2,7 +2,6 @@
 id: g45n4hw3
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/top-4-teams-of-grand-prix-detroit-2018
 title: Top 4 Teams of Grand Prix Detroit 2018
 published: '2018-09-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h4z1kbqf
 kind: event
 lang: en
-path: /en/events/2020/vintage-preliminary-2020-07-23/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-07-23'
 column_slug: null

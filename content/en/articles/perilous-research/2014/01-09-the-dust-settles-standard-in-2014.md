@@ -2,7 +2,6 @@
 id: hs5ahga2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/01-09-the-dust-settles-standard-in-2014
 title: The Dust Settles (Standard in 2014)
 published: '2014-01-09'
 column_slug: perilous-research

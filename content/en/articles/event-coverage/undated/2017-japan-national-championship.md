@@ -2,7 +2,6 @@
 id: ntcg7pmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-japan-national-championship
 title: 2017 Japan National Championship
 published: null
 column_slug: event-coverage

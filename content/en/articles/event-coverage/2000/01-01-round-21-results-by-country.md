@@ -2,7 +2,6 @@
 id: t8mv266y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-21-results-by-country
 title: Round 21 Results (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

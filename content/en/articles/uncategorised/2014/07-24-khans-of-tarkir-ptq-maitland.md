@@ -2,7 +2,6 @@
 id: 3q77mz14
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-24-khans-of-tarkir-ptq-maitland
 title: Khans of Tarkir PTQ Maitland
 published: '2014-07-24'
 column_slug: uncategorised

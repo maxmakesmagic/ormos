@@ -2,7 +2,6 @@
 id: md0bmtag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-william-baby-huey-jensen-vs-dan-oms
 title: 'Round 7 Feature Match: William "Baby Huey" Jensen vs. Dan OMS'
 published: '2000-01-01'
 column_slug: event-coverage

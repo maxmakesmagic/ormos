@@ -2,7 +2,6 @@
 id: 4nc6wzbp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/03-22-the-nature-of-secrecy
 title: The Nature of Secrecy
 published: '2013-03-22'
 column_slug: latestdevelopments

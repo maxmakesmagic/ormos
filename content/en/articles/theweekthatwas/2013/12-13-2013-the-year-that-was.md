@@ -2,7 +2,6 @@
 id: mfrrsbj4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/12-13-2013-the-year-that-was
 title: '2013: The Year That Was'
 published: '2013-12-13'
 column_slug: theweekthatwas

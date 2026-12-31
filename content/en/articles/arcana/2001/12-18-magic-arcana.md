@@ -2,7 +2,6 @@
 id: dzqyf25n
 kind: article
 lang: en
-path: /en/articles/arcana/2001/12-18-magic-arcana
 title: Magic Arcana
 published: '2001-12-18'
 column_slug: arcana

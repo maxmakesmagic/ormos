@@ -2,7 +2,6 @@
 id: vyjf45ce
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/05-11-grand-prix-warsaw-2014-coverage-final-standings
 title: Grand Prix Warsaw 2014 Coverage Final Standings
 published: '2014-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g51jb21f
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-7-pairings-green
 title: Grand Prix Leipzig 05 - Round 7 Pairings (Green)
 published: null
 column_slug: null

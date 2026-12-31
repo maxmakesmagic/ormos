@@ -2,7 +2,6 @@
 id: e26rmega
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-11-25'
 column_slug: null

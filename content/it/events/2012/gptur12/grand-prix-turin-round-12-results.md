@@ -2,7 +2,6 @@
 id: 4w70zx49
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-12-results
 title: Grand Prix Turin Round 12 Results
 published: '2012-03-31'
 column_slug: null

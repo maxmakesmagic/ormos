@@ -2,7 +2,6 @@
 id: wnrhm3xa
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-09-15/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-09-15'
 column_slug: null

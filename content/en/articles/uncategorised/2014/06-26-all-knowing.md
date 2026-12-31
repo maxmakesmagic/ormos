@@ -2,7 +2,6 @@
 id: zgnx0y7d
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-26-all-knowing
 title: All Knowing
 published: '2014-06-26'
 column_slug: uncategorised

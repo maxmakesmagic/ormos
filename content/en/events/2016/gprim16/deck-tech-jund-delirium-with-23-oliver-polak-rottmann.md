@@ -2,7 +2,6 @@
 id: 37w5htyf
 kind: event
 lang: en
-path: /en/events/2016/gprim16/deck-tech-jund-delirium-with-23-oliver-polak-rottmann
 title: 'Deck Tech: Jund Delirium with (23) Oliver Polak-Rottmann'
 published: '2016-08-13'
 column_slug: null

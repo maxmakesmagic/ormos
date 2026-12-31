@@ -2,7 +2,6 @@
 id: fxz2z933
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/team-unified-standard-metagame-breakdown
 title: Team Unified Standard Metagame Breakdown
 published: '2018-12-14'
 column_slug: null

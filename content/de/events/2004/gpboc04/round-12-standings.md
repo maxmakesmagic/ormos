@@ -2,7 +2,6 @@
 id: fdyhn4yt
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

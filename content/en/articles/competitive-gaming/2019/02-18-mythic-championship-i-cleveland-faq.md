@@ -2,7 +2,6 @@
 id: x1mben60
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-18-mythic-championship-i-cleveland-faq
 title: Mythic Championship I, Cleveland FAQ
 published: '2019-02-18'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: w47x30z7
 kind: event
 lang: it
-path: /it/events/2015/gppar15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-05-10'
 column_slug: null

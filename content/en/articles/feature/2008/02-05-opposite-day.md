@@ -2,7 +2,6 @@
 id: m0a95qss
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-05-opposite-day
 title: Opposite Day
 published: '2008-02-05'
 column_slug: feature

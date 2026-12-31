@@ -2,7 +2,6 @@
 id: vh9mcm8d
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-team-finals-match-legacy-somethings
 title: '2010 Magic: The Gathering World Championships Team Finals Match (Legacy):
   Something''s Fishy'
 published: '2010-12-12'

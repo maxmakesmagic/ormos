@@ -2,7 +2,6 @@
 id: tfk239tv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-06-delving-the-depths
 title: Delving the Depths
 published: '2013-09-06'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: dv75v3pr
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-31'
 column_slug: null

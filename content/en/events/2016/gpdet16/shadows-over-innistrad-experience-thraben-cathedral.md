@@ -2,7 +2,6 @@
 id: gnk06n44
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/shadows-over-innistrad-experience-thraben-cathedral
 title: 'Shadows Over Innistrad Experience: Thraben Cathedral'
 published: '2016-03-05'
 column_slug: null

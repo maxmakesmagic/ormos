@@ -2,7 +2,6 @@
 id: j7gjar3z
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/11-27-giving-thanks-for-combos
 title: Giving Thanks for Combos
 published: '2003-11-27'
 column_slug: houseofcards

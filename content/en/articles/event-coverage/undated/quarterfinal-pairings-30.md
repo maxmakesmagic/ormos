@@ -2,7 +2,6 @@
 id: q2z7r0a5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-pairings-30
 title: Quarterfinal Pairings
 published: null
 column_slug: event-coverage

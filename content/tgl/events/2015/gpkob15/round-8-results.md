@@ -2,7 +2,6 @@
 id: cx0ae29c
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-11-22'
 column_slug: null

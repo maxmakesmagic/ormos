@@ -2,7 +2,6 @@
 id: qdp0mpk3
 kind: event
 lang: en
-path: /en/events/2011/natqual11/2011-national-qualifiers-standard-22
 title: '2011 National Qualifiers: Standard'
 published: null
 column_slug: null

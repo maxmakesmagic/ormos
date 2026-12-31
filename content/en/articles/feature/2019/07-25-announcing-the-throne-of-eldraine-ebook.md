@@ -2,7 +2,6 @@
 id: xh3f2j51
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-25-announcing-the-throne-of-eldraine-ebook
 title: Announcing the Throne of Eldraine Ebook
 published: '2019-07-25'
 column_slug: feature

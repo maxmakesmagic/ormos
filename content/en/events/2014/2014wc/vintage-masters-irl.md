@@ -2,7 +2,6 @@
 id: ccr67ht4
 kind: event
 lang: en
-path: /en/events/2014/2014wc/vintage-masters-irl
 title: VINTAGE MASTERS IRL
 published: '2014-12-02'
 column_slug: null

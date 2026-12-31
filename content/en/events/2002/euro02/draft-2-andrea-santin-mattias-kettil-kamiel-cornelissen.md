@@ -2,7 +2,6 @@
 id: hmay7s5k
 kind: event
 lang: en
-path: /en/events/2002/euro02/draft-2-andrea-santin-mattias-kettil-kamiel-cornelissen
 title: 'Draft 2: Andrea Santin, Mattias Kettil, Kamiel Cornelissen'
 published: null
 column_slug: null

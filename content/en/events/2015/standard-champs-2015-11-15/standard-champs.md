@@ -2,7 +2,6 @@
 id: 3rt54q2a
 kind: event
 lang: en
-path: /en/events/2015/standard-champs-2015-11-15/standard-champs
 title: Standard Champs
 published: '2015-11-15'
 column_slug: null

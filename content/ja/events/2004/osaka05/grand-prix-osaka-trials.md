@@ -2,7 +2,6 @@
 id: wxanyq9f
 kind: event
 lang: ja
-path: /ja/events/2004/osaka05/grand-prix-osaka-trials
 title: グランプリ大阪トライアル
 published: null
 column_slug: null

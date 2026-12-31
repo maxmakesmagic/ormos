@@ -2,7 +2,6 @@
 id: gjky271s
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-round-12-feature-match-alexander-hayne-vs-jeffrey-pyka
 title: ROUND 12 FEATURE MATCH - ALEXANDER HAYNE VS. JEFFREY PYKA
 published: '2014-03-24'
 column_slug: feature

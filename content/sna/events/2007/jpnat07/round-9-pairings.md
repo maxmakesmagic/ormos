@@ -2,7 +2,6 @@
 id: f3p72686
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

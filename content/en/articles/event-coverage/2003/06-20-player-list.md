@@ -2,7 +2,6 @@
 id: ccwyr1h7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-player-list
 title: Player List
 published: '2003-06-20'
 column_slug: event-coverage

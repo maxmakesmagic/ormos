@@ -2,7 +2,6 @@
 id: s5eqj5g5
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8k8xxss1
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/draft-report-2
 title: 'Draft Report:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b9dvaq6v
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-08-29'
 column_slug: null

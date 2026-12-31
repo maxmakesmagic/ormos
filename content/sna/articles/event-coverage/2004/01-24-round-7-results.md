@@ -2,7 +2,6 @@
 id: gwmv9ker
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-7-results
 title: Round 7 Results
 published: '2004-01-24'
 column_slug: event-coverage

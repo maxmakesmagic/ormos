@@ -2,7 +2,6 @@
 id: 5tgyxg3y
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-27-the-first-grand-prix-las-vegas
 title: The First Grand Prix Las Vegas
 published: '2015-05-27'
 column_slug: arcana

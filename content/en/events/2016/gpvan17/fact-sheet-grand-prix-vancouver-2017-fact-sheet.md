@@ -2,7 +2,6 @@
 id: 5mfqb0mv
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/fact-sheet-grand-prix-vancouver-2017-fact-sheet
 title: FACT SHEET GRAND PRIX VANCOUVER 2017 FACT SHEET
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: crfcc5ng
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-17-round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jpnxv04v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2014-voting-results
 title: Hall of Fame 2014 Voting Results
 published: null
 column_slug: event-coverage

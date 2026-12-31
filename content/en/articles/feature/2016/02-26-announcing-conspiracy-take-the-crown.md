@@ -2,7 +2,6 @@
 id: k5jv093b
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-26-announcing-conspiracy-take-the-crown
 title: 'Announcing Conspiracy: Take the Crown'
 published: '2016-02-26'
 column_slug: feature

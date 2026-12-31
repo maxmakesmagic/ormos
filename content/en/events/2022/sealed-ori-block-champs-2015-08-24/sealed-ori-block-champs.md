@@ -2,7 +2,6 @@
 id: gmh2tenp
 kind: event
 lang: en
-path: /en/events/2022/sealed-ori-block-champs-2015-08-24/sealed-ori-block-champs
 title: Sealed ORI Block Champs
 published: '2015-08-24'
 column_slug: null

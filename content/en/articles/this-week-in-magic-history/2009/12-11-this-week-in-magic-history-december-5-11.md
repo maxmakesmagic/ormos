@@ -2,7 +2,6 @@
 id: yxy87q86
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/12-11-this-week-in-magic-history-december-5-11
 title: 'This Week in Magic History: December 5-11'
 published: '2009-12-11'
 column_slug: this-week-in-magic-history

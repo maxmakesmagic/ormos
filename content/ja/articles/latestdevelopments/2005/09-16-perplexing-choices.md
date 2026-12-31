@@ -2,7 +2,6 @@
 id: jy4y6q8t
 kind: article
 lang: ja
-path: /ja/articles/latestdevelopments/2005/09-16-perplexing-choices
 title: 当惑の選択
 published: '2005-09-16'
 column_slug: latestdevelopments

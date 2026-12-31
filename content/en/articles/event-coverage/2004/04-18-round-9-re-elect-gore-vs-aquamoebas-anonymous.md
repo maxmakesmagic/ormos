@@ -2,7 +2,6 @@
 id: kca6pqk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-9-re-elect-gore-vs-aquamoebas-anonymous
 title: 'Round 9: Re-Elect Gore vs. Aquamoebas Anonymous'
 published: '2004-04-18'
 column_slug: event-coverage

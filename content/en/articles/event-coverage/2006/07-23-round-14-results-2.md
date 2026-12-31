@@ -2,7 +2,6 @@
 id: s6q65q5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-14-results-2
 title: Round 14 Results
 published: '2006-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z5qgd237
 kind: event
 lang: en
-path: /en/events/2013/ptthe/photo-essay-pro-tour-theros
 title: 'Photo Essay: Pro Tour Theros'
 published: '2013-10-12'
 column_slug: null

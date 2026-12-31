@@ -2,7 +2,6 @@
 id: kvgq93qa
 kind: event
 lang: en
-path: /en/events/2013/gpbil13/manders-is-modern-man-of-the-moment
 title: Manders is Modern Man of the Moment
 published: '2013-01-20'
 column_slug: null

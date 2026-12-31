@@ -2,7 +2,6 @@
 id: 6dvh5d0b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-29-day-2-wrap-up
 title: Day 2 Wrap-Up
 published: '2004-02-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ta34v27f
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-10-draft-rtr-rtr-rtr-ptq-470354612
 title: 'Draft RTR RTR RTR PTQ #470354612'
 published: '2012-12-10'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: g6qeav26
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/01-31-you-make-the-card-2
 title: You Make The Card 2
 published: '2003-01-31'
 column_slug: youmakethecard2

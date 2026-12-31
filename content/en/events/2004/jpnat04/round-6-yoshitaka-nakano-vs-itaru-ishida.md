@@ -2,7 +2,6 @@
 id: cpjg939r
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-6-yoshitaka-nakano-vs-itaru-ishida
 title: 'Round 6: Yoshitaka Nakano vs. Itaru Ishida'
 published: null
 column_slug: null

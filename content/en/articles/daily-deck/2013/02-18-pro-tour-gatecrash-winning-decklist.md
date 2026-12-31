@@ -2,7 +2,6 @@
 id: 4nphvppq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-18-pro-tour-gatecrash-winning-decklist
 title: Pro Tour Gatecrash Winning Decklist
 published: '2013-02-18'
 column_slug: daily-deck

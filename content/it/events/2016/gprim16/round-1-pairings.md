@@ -2,7 +2,6 @@
 id: z9c32xnd
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-08-13'
 column_slug: null

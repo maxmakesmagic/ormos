@@ -2,7 +2,6 @@
 id: 7cwatb27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-psychatogs-and-enforcers
 title: Psychatogs and Enforcers
 published: '2002-02-16'
 column_slug: event-coverage

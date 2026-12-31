@@ -2,7 +2,6 @@
 id: tq3xtd1y
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-02-03'
 column_slug: null

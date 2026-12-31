@@ -2,7 +2,6 @@
 id: tatwrgcx
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-9-standings-temur
 title: ROUND 9 STANDINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

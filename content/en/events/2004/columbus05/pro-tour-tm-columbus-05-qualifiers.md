@@ -2,7 +2,6 @@
 id: rxsfg22z
 kind: event
 lang: en
-path: /en/events/2004/columbus05/pro-tour-tm-columbus-05-qualifiers
 title: Pro Tour TM –Columbus 05 Qualifiers
 published: null
 column_slug: null

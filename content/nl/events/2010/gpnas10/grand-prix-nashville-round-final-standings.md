@@ -2,7 +2,6 @@
 id: f3qyw6y7
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-final-standings
 title: Grand Prix-Nashville Round Final Standings
 published: '2010-11-20'
 column_slug: null

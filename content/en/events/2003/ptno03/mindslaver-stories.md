@@ -2,7 +2,6 @@
 id: jrnythe6
 kind: event
 lang: en
-path: /en/events/2003/ptno03/mindslaver-stories
 title: Mindslaver Stories
 published: null
 column_slug: null

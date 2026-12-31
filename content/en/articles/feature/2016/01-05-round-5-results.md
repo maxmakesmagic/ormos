@@ -2,7 +2,6 @@
 id: sn69czyw
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-round-5-results
 title: Round 5 Results
 published: '2016-01-05'
 column_slug: feature

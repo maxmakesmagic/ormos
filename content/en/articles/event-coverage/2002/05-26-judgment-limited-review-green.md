@@ -2,7 +2,6 @@
 id: q6nhzf7k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-26-judgment-limited-review-green
 title: 'Judgment Limited Review: Green'
 published: '2002-05-26'
 column_slug: event-coverage

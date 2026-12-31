@@ -2,7 +2,6 @@
 id: 10dtetqn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/10-24-unearthing-grixis
 title: Unearthing Grixis
 published: '2008-10-24'
 column_slug: latestdevelopments

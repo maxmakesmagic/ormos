@@ -2,7 +2,6 @@
 id: 5d1y110t
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-8-results
 title: Round 8 Results
 published: '2018-08-17'
 column_slug: null

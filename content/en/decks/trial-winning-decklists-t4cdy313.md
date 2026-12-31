@@ -2,7 +2,6 @@
 id: t4cdy313
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-t4cdy313
 title: Trial-Winning Decklists
 published: 2015-11-07
 event_code: null

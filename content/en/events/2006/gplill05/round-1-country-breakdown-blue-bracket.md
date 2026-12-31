@@ -2,7 +2,6 @@
 id: tfdzde1k
 kind: event
 lang: en
-path: /en/events/2006/gplill05/round-1-country-breakdown-blue-bracket
 title: Round 1 Country Breakdown (Blue Bracket)
 published: null
 column_slug: null

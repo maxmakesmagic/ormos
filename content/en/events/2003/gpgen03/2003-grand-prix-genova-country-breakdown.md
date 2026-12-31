@@ -2,7 +2,6 @@
 id: a04bpv3d
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/2003-grand-prix-genova-country-breakdown
 title: 2003 Grand Prix Genova Country Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g2m79x85
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-2-feature-match-koby-okada-v-kazuyuki-momose
 title: 'Round 2 Feature Match: Koby Okada v. Kazuyuki Momose'
 published: null
 column_slug: null

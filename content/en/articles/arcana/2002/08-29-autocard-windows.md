@@ -2,7 +2,6 @@
 id: 0pbkfhat
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-29-autocard-windows
 title: AutoCard windows
 published: '2002-08-29'
 column_slug: arcana

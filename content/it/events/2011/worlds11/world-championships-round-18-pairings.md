@@ -2,7 +2,6 @@
 id: 7pzt0w7h
 kind: event
 lang: it
-path: /it/events/2011/worlds11/world-championships-round-18-pairings
 title: World Championships Round 18 Pairings
 published: '2011-11-19'
 column_slug: null

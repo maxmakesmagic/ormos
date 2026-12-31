@@ -2,7 +2,6 @@
 id: 7d1wc8gm
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-5-pairings
 title: Grand Prix New Jersey Round 5 Pairings
 published: null
 column_slug: null

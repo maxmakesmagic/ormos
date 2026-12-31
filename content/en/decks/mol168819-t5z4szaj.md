@@ -2,7 +2,6 @@
 id: t5z4szaj
 kind: deck
 lang: en
-path: /en/decks/mol168819-t5z4szaj
 title: Magic Online Premier Event Top 8 Decklists (mol168819)
 published: null
 event_code: null

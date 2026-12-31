@@ -2,7 +2,6 @@
 id: aehk8p63
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-13-victor-van-den-broek-vs-ben-seck
 title: 'Round 13: Victor van den Broek vs. Ben Seck'
 published: '2003-05-10'
 column_slug: event-coverage

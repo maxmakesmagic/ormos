@@ -2,7 +2,6 @@
 id: e6b95e6g
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-8-standings
 title: '2008 World Championships: Round 8 Standings'
 published: '2008-10-18'
 column_slug: null

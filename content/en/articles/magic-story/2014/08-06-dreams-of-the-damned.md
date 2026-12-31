@@ -2,7 +2,6 @@
 id: 7sbp3v8z
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/08-06-dreams-of-the-damned
 title: Dreams of the Damned
 published: '2014-08-06'
 column_slug: magic-story

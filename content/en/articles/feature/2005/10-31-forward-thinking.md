@@ -2,7 +2,6 @@
 id: 4t17xr4f
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-31-forward-thinking
 title: Forward Thinking
 published: '2005-10-31'
 column_slug: feature

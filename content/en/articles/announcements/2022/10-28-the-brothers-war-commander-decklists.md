@@ -2,7 +2,6 @@
 id: x3e3hft8
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-28-the-brothers-war-commander-decklists
 title: The Brothers' War Commander Decklists
 published: '2022-10-28'
 column_slug: announcements

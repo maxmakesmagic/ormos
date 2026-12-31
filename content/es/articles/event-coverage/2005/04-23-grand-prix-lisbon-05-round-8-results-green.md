@@ -2,7 +2,6 @@
 id: x6q1vemz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-8-results-green
 title: Grand Prix Lisbon 05 - Round 8 Results (Green)
 published: '2005-04-23'
 column_slug: event-coverage

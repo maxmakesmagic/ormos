@@ -2,7 +2,6 @@
 id: e7zh1cnf
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

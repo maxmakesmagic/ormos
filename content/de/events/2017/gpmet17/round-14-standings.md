@@ -2,7 +2,6 @@
 id: 34n60v78
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-08-27'
 column_slug: null

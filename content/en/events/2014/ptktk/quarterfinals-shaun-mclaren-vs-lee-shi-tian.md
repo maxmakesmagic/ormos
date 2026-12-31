@@ -2,7 +2,6 @@
 id: 0t25vntr
 kind: event
 lang: en
-path: /en/events/2014/ptktk/quarterfinals-shaun-mclaren-vs-lee-shi-tian
 title: 'QUARTERFINALS: SHAUN MCLAREN VS LEE SHI TIAN'
 published: '2014-10-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j2f19j18
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-19-announcing-khans-of-tarkir-3
 title: Announcing Khans of Tarkir
 published: '2014-05-19'
 column_slug: arcana

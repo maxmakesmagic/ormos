@@ -2,7 +2,6 @@
 id: qq26m204
 kind: event
 lang: en
-path: /en/events/2015/gputr15/finals-davide-vergoni-against-lars-rosengren
 title: 'Finals: Davide Vergoni against Lars Rosengren'
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 08grkpyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-semifinal-kang-nien-chiang-vs-albertus-law
 title: 'Semifinal: Kang Nien Chiang vs. Albertus Law'
 published: '2002-07-14'
 column_slug: event-coverage

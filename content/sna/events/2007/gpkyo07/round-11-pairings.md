@@ -2,7 +2,6 @@
 id: 1hwp63vx
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

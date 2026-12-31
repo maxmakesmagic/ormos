@@ -2,7 +2,6 @@
 id: 204r1x0j
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

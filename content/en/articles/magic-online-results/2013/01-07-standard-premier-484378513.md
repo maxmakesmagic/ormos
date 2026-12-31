@@ -2,7 +2,6 @@
 id: dgtx2r16
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/01-07-standard-premier-484378513
 title: 'Standard Premier #484378513'
 published: '2013-01-07'
 column_slug: magic-online-results

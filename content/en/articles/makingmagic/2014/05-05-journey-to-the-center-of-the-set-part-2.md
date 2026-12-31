@@ -2,7 +2,6 @@
 id: b6wpk115
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-05-journey-to-the-center-of-the-set-part-2
 title: Journey to the Center of the Set, Part 2
 published: '2014-05-05'
 column_slug: makingmagic

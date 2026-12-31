@@ -2,7 +2,6 @@
 id: wmy92sgn
 kind: event
 lang: en
-path: /en/events/2011/aunat11/australia-nationals-round-10-pairings
 title: 'Australia Nationals: Round 10 Pairings'
 published: '2011-07-22'
 column_slug: null

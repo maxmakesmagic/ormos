@@ -2,7 +2,6 @@
 id: 4kfjeknb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-mike-turian-vs-louis-boileau
 title: Finals - Mike Turian vs. Louis Boileau
 published: null
 column_slug: event-coverage

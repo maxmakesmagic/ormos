@@ -2,7 +2,6 @@
 id: 63s2hkdh
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-02-25/pauper-challenge
 title: Pauper Challenge
 published: '2019-02-25'
 column_slug: null

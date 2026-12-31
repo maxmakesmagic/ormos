@@ -2,7 +2,6 @@
 id: efefxk1y
 kind: event
 lang: cat
-path: /cat/events/2022/vintage-preliminary-2021-07-03/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-07-03'
 column_slug: null

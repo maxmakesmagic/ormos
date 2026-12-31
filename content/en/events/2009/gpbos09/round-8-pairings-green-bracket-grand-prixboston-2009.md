@@ -2,7 +2,6 @@
 id: cntnsb97
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-8-pairings-green-bracket-grand-prixboston-2009
 title: Round 8 Pairings - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

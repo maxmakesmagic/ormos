@@ -2,7 +2,6 @@
 id: h9dc1ajt
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-11-pairings
 title: Grand Prix Nagoya Round 11 Pairings
 published: '2012-12-09'
 column_slug: null

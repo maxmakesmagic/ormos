@@ -2,7 +2,6 @@
 id: 4bx4a2kx
 kind: article
 lang: es
-path: /es/articles/feature/2006/10-21-anatomy-of-a-magic-card
 title: Anatomía de una carta
 published: '2006-10-21'
 column_slug: feature

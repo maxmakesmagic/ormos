@@ -2,7 +2,6 @@
 id: tch2pysp
 kind: event
 lang: it
-path: /it/events/2007/singapore07-trials/grand-prixsingapore
 title: Grand Prix–Singapore
 published: null
 column_slug: null

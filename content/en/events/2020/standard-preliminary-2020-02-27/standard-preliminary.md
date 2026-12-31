@@ -2,7 +2,6 @@
 id: 819x6et8
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-02-27/standard-preliminary
 title: Standard Preliminary
 published: '2020-02-27'
 column_slug: null

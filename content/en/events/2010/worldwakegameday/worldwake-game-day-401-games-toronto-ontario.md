@@ -2,7 +2,6 @@
 id: n4htax8c
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-401-games-toronto-ontario
 title: 'Worldwake Game Day: 401 Games, Toronto, Ontario'
 published: null
 column_slug: null

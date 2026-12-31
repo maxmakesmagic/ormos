@@ -2,7 +2,6 @@
 id: gqk1tnzc
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-6-results
 title: WHITE ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

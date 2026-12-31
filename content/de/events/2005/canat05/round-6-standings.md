@@ -2,7 +2,6 @@
 id: sdra4w53
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

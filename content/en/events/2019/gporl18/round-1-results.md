@@ -2,7 +2,6 @@
 id: dpe5wdwv
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-1-results
 title: Round 1 Results
 published: '2018-08-10'
 column_slug: null

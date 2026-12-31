@@ -2,7 +2,6 @@
 id: rsjaccs1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-11-living-the-suite-life
 title: 'Round 11: Living the Suite Life'
 published: '2006-10-21'
 column_slug: event-coverage

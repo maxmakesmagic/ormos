@@ -2,7 +2,6 @@
 id: c7wm2tr5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/11-06-the-lost-caverns-of-ixalan-vision-design-handoff-document-part-1
 title: The Lost Caverns of Ixalan Vision Design Handoff Document, Part 1
 published: '2023-11-06'
 column_slug: makingmagic

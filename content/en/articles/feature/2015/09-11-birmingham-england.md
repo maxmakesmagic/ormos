@@ -2,7 +2,6 @@
 id: qnteq4g0
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-birmingham-england
 title: Birmingham, England
 published: '2015-09-11'
 column_slug: feature

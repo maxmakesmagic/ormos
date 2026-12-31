@@ -2,7 +2,6 @@
 id: h8p85snr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-22-100-card-singleton
 title: 100 Card Singleton
 published: '2009-01-22'
 column_slug: daily-deck

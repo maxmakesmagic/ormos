@@ -2,7 +2,6 @@
 id: ycgamn3z
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-5-phyrexian-standings
 title: Grand Prix Denver Round 5 Phyrexian Standings
 published: '2011-02-19'
 column_slug: null

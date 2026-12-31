@@ -2,7 +2,6 @@
 id: dph66ztb
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-1-vs-gabriel-nassif
 title: 'Round 1: 石田 格（東京） vs. Gabriel Nassif（フランス）'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sb2v8jdv
 kind: event
 lang: en
-path: /en/events/2017/commander-constructed-league-2017-05-17/commander-constructed-league
 title: Commander Constructed League
 published: '2017-05-17'
 column_slug: null

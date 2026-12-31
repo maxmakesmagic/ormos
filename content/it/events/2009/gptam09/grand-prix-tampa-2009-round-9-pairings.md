@@ -2,7 +2,6 @@
 id: 1qy4ffng
 kind: event
 lang: it
-path: /it/events/2009/gptam09/grand-prix-tampa-2009-round-9-pairings
 title: 'Grand Prix Tampa 2009: Round 9 Pairings'
 published: '2009-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c1vd1npw
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-1-standings-blue
 title: Round 1 Standings (Blue)
 published: null
 column_slug: null

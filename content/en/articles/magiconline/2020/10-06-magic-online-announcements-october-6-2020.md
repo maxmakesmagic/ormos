@@ -2,7 +2,6 @@
 id: jhh391ez
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/10-06-magic-online-announcements-october-6-2020
 title: Magic Online Announcements, October 6, 2020
 published: '2020-10-06'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: vgbf4jad
 kind: event
 lang: en
-path: /en/events/2007/mi07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

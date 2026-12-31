@@ -2,7 +2,6 @@
 id: c8nfpxaw
 kind: event
 lang: en
-path: /en/events/2008/aunat08/nicastri-conquers-australia-nats
 title: Nicastri Conquers Australia Nats
 published: null
 column_slug: null

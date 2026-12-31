@@ -2,7 +2,6 @@
 id: cxa447yq
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/08-01-even-more-heroes-and-monsters-of-ravnica
 title: Even More Heroes (and Monsters) of Ravnica
 published: '2013-08-01'
 column_slug: top-decks

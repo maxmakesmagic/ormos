@@ -2,7 +2,6 @@
 id: 1stebzwv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-quarterfinals-justin-gary-vs-jeroen-remie
 title: 'Quarterfinals: Justin Gary vs. Jeroen Remie'
 published: '2002-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qh5xarxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-31-round-1-results
 title: Round 1 Results
 published: '2007-03-31'
 column_slug: event-coverage

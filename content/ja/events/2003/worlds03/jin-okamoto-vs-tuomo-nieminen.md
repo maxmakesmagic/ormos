@@ -2,7 +2,6 @@
 id: mhrbtmv1
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/jin-okamoto-vs-tuomo-nieminen
 title: '準決勝: Jin Okamoto vs. Tuomo Nieminen'
 published: null
 column_slug: null

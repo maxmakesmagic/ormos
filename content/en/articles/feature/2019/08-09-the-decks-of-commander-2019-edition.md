@@ -2,7 +2,6 @@
 id: xfm2b0qy
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-09-the-decks-of-commander-2019-edition
 title: The Decks of Commander (2019 Edition)
 published: '2019-08-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tayyg2m1
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-9-standings
 title: Round 9 Standings
 published: '2018-03-08'
 column_slug: null

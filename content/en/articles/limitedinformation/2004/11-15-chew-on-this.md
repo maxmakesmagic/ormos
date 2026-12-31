@@ -2,7 +2,6 @@
 id: 13mr7ch0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/11-15-chew-on-this
 title: Chew on This!
 published: '2004-11-15'
 column_slug: limitedinformation

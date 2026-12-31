@@ -2,7 +2,6 @@
 id: v90rx50s
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-15-magic-cruise-qualifying-season-top-8-decklists
 title: 'Magic Cruise Qualifying Season: Top 8 Decklists'
 published: '2008-10-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xy20d5ge
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/02-21-strictly-anti-evil
 title: Strictly Anti-Evil
 published: '2002-02-21'
 column_slug: houseofcards

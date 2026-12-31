@@ -2,7 +2,6 @@
 id: kzwmsmfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-day-2-decklists-k-p
 title: 'Pro Tour–Berlin Day 2 Decklists: K-P'
 published: '2008-11-02'
 column_slug: event-coverage

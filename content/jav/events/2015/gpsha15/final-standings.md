@@ -2,7 +2,6 @@
 id: 0wfz8y45
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/final-standings
 title: Final Standings
 published: '2015-05-18'
 column_slug: null

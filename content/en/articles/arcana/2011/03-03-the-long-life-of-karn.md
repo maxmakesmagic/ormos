@@ -2,7 +2,6 @@
 id: 203knnge
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-03-the-long-life-of-karn
 title: The Long Life of Karn
 published: '2011-03-03'
 column_slug: arcana

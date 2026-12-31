@@ -2,7 +2,6 @@
 id: kmbaaan6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-terry-tsang-and-pete-radonjic
 title: 'Draft 2: Terry Tsang and Pete Radonjic'
 published: '2015-09-02'
 column_slug: event-coverage

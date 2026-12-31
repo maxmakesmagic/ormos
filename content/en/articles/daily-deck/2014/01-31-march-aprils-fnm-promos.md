@@ -2,7 +2,6 @@
 id: ys05rh89
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-31-march-aprils-fnm-promos
 title: "March \x1A April's FNM Promos"
 published: '2014-01-31'
 column_slug: daily-deck

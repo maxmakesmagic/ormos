@@ -2,7 +2,6 @@
 id: 57nstrzt
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-18-wrong-time-for-a-bad-matchup
 title: 'Round 18: Wrong Time for a Bad Matchup'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b6rn6skn
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-16-elspeth-t-shirt-preorder-2
 title: Elspeth T-Shirt Preorder
 published: '2013-10-16'
 column_slug: arcana

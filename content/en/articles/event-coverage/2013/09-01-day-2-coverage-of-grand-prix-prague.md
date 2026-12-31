@@ -2,7 +2,6 @@
 id: ycper3bb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-01-day-2-coverage-of-grand-prix-prague
 title: Day 2 Coverage of Grand Prix Prague
 published: '2013-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m02zjt9z
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-13-pairings
 title: Grand Prix Kansas City Round 13 Pairings
 published: '2013-07-07'
 column_slug: null

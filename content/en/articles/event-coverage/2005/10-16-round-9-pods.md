@@ -2,7 +2,6 @@
 id: g5j5jjpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-9-pods
 title: Round 9 Pods
 published: '2005-10-16'
 column_slug: event-coverage

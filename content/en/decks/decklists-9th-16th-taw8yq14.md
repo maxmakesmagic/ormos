@@ -2,7 +2,6 @@
 id: taw8yq14
 kind: deck
 lang: en
-path: /en/decks/decklists-9th-16th-taw8yq14
 title: 'Decklists: 9th - 16th'
 published: 2015-08-30
 event_code: null

@@ -2,7 +2,6 @@
 id: 414kfsbr
 kind: event
 lang: it
-path: /it/events/2002/gpphi02/2002-grand-prix-philadelphia-player-list
 title: 2002 Grand Prix Philadelphia Player List
 published: null
 column_slug: null

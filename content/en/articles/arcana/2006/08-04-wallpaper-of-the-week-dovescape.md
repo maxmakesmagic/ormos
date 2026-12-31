@@ -2,7 +2,6 @@
 id: pv05nxnh
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-04-wallpaper-of-the-week-dovescape
 title: 'Wallpaper of the Week: Dovescape'
 published: '2006-08-04'
 column_slug: arcana

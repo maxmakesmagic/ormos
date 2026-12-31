@@ -2,7 +2,6 @@
 id: q3whp9c3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-15-behind-the-art-of-rakdos-guildmage
 title: Behind the Art of Rakdos Guildmage
 published: '2006-05-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: s908tdfg
 kind: event
 lang: en
-path: /en/events/2020/vintage-format-playoff-2019-10-20/vintage-format-playoff
 title: Vintage Format Playoff
 published: '2019-10-20'
 column_slug: null

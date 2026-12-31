@@ -2,7 +2,6 @@
 id: k69jwt6j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-3-pairings
 title: Gateway Round 3 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1z7bmyak
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2020-11-05/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-11-05'
 column_slug: null

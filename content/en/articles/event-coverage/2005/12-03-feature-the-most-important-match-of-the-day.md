@@ -2,7 +2,6 @@
 id: xw0g98a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-feature-the-most-important-match-of-the-day
 title: 'Feature: The Most Important Match of the Day'
 published: '2005-12-03'
 column_slug: event-coverage

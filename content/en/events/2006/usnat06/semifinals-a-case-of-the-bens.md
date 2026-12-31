@@ -2,7 +2,6 @@
 id: q18p5f3j
 kind: event
 lang: en
-path: /en/events/2006/usnat06/semifinals-a-case-of-the-bens
 title: 'Semifinals: A Case of the Bens'
 published: null
 column_slug: null

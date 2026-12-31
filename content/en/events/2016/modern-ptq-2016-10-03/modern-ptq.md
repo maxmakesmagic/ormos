@@ -2,7 +2,6 @@
 id: csm874wv
 kind: event
 lang: en
-path: /en/events/2016/modern-ptq-2016-10-03/modern-ptq
 title: Modern PTQ
 published: '2016-10-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pytmq1e9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-born-of-the-gods-qualifier-season-top-8-limited-decklists-17
 title: 'Pro Tour BORN OF THE GODS Qualifier Season: Top 8 Limited Decklists'
 published: null
 column_slug: event-coverage

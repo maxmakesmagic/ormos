@@ -2,7 +2,6 @@
 id: 2ebp5vn5
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-22-grand-prix-shizuoka-2013-round-10-standings
 title: Grand Prix Shizuoka 2013 Round 10 Standings
 published: '2013-12-22'
 column_slug: event-coverage

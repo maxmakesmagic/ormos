@@ -2,7 +2,6 @@
 id: bnqfmyph
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-04-wallpaper-of-the-week-distant-memories
 title: 'Wallpaper of the Week: Distant Memories'
 published: '2011-02-04'
 column_slug: arcana

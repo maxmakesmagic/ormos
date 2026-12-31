@@ -2,7 +2,6 @@
 id: a3jdravg
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-08-23'
 column_slug: null

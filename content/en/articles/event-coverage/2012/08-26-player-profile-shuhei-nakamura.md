@@ -2,7 +2,6 @@
 id: ecc9e2j4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-shuhei-nakamura
 title: 'Player Profile: Shuhei Nakamura'
 published: '2012-08-26'
 column_slug: event-coverage

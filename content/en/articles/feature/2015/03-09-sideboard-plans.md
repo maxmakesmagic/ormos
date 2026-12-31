@@ -2,7 +2,6 @@
 id: 7mzes0mt
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-09-sideboard-plans
 title: Sideboard Plans
 published: '2015-03-09'
 column_slug: feature

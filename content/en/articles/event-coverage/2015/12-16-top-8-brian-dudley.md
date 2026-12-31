@@ -2,7 +2,6 @@
 id: 5dhzfetf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-brian-dudley
 title: 'Top 8: Brian Dudley'
 published: '2015-12-16'
 column_slug: event-coverage

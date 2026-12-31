@@ -2,7 +2,6 @@
 id: m7a2azhk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-day-2-finals-results
 title: Grand Prix Copenhagen 2000 - Day 2 Finals results
 published: '2000-01-01'
 column_slug: feature

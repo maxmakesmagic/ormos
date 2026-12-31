@@ -2,7 +2,6 @@
 id: rtbxtp70
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-23-sympathy-for-the-minotaur
 title: Sympathy for the Minotaur
 published: '2009-06-23'
 column_slug: feature

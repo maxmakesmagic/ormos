@@ -2,7 +2,6 @@
 id: yr1x68ws
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-quarterfinals-the-old-adage
 title: 'Pro Tour–San Diego Quarterfinals: The Old Adage'
 published: '2010-02-21'
 column_slug: null

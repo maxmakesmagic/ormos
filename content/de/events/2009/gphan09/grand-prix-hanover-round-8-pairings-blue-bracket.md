@@ -2,7 +2,6 @@
 id: psxfn2c8
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-8-pairings-blue-bracket
 title: 'Grand-Prix Hanover: Round 8 Pairings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

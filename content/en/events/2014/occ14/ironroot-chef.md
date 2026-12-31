@@ -2,7 +2,6 @@
 id: y1m484d2
 kind: event
 lang: en
-path: /en/events/2014/occ14/ironroot-chef
 title: IRONROOT CHEF
 published: '2014-09-12'
 column_slug: null

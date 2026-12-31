@@ -2,7 +2,6 @@
 id: ehsy9w41
 kind: event
 lang: en
-path: /en/events/2012/gpkl12/grand-prix-kuala-lumpur-day-2-coverage
 title: Grand Prix Kuala Lumpur Day 2 Coverage
 published: '2012-03-24'
 column_slug: null

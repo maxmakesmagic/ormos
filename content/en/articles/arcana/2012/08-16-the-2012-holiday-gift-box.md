@@ -2,7 +2,6 @@
 id: a9q8jxv6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-16-the-2012-holiday-gift-box
 title: The 2012 Holiday Gift Box
 published: '2012-08-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pgkz5vc8
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-2-tomi-walamies-vs-eugene-harvey
 title: 'Round 2: Tomi Walamies vs. Eugene Harvey'
 published: null
 column_slug: null

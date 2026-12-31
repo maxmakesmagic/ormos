@@ -2,7 +2,6 @@
 id: 10ys09g0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-quarterfinals-stuart-wright-vs-calum-stephenson
 title: 'Quarterfinals: Stuart Wright vs. Calum Stephenson'
 published: '2006-07-30'
 column_slug: event-coverage

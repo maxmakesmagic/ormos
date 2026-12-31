@@ -2,7 +2,6 @@
 id: 1m7r5my2
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-21-balthor-the-dwarf
 title: Balthor the Dwarf
 published: '2005-11-21'
 column_slug: arcana

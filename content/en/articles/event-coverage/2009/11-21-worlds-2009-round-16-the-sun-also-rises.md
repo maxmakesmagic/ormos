@@ -2,7 +2,6 @@
 id: fbkt79wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-worlds-2009-round-16-the-sun-also-rises
 title: 'Worlds 2009 Round 16: The Sun Also Rises'
 published: '2009-11-21'
 column_slug: event-coverage

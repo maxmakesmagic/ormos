@@ -2,7 +2,6 @@
 id: cryxb4ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-14-carlos-barrado-vs-anton-jonsson
 title: 'Round 14: Carlos Barrado vs. Anton Jonsson'
 published: '2015-12-18'
 column_slug: event-coverage

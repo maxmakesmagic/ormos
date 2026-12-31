@@ -2,7 +2,6 @@
 id: pkspddhr
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/02-25-tour-de-alara
 title: Tour de Alara
 published: '2009-02-25'
 column_slug: from-the-lab

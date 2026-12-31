@@ -2,7 +2,6 @@
 id: m087h8ba
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 194ab1x3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-dave-cox-vs-matt-boccio
 title: 'Round 7 Feature Match: Dave Cox vs. Matt Boccio'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v8rzc4et
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/05-03-szleifer-seizes-sunday
 title: Szleifer Seizes Sunday
 published: '2005-05-03'
 column_slug: event-coverage

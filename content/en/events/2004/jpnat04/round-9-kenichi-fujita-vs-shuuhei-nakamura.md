@@ -2,7 +2,6 @@
 id: g7z1ycw7
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-9-kenichi-fujita-vs-shuuhei-nakamura
 title: 'Round 9: Ken''ichi Fujita vs. Shuuhei Nakamura'
 published: null
 column_slug: null

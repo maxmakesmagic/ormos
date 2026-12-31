@@ -2,7 +2,6 @@
 id: 6t5h7dzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-eleven-lee-curtis-vs-brian-hegstad
 title: Feature Match Round Eleven - Lee Curtis vs Brian Hegstad
 published: null
 column_slug: event-coverage

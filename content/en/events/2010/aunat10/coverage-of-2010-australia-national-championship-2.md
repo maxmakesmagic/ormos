@@ -2,7 +2,6 @@
 id: rydhgjbp
 kind: event
 lang: en
-path: /en/events/2010/aunat10/coverage-of-2010-australia-national-championship-2
 title: Coverage of 2010 Australia National Championship
 published: '2010-07-24'
 column_slug: null

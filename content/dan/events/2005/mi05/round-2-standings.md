@@ -2,7 +2,6 @@
 id: c5cnt370
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

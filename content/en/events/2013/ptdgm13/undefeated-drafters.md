@@ -2,7 +2,6 @@
 id: 619ssm2t
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/undefeated-drafters
 title: Undefeated Drafters
 published: '2013-05-19'
 column_slug: null

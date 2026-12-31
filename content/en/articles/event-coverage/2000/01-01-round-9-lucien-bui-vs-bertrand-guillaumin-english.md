@@ -2,7 +2,6 @@
 id: 8pwske97
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-lucien-bui-vs-bertrand-guillaumin-english
 title: Round 9 - Lucien Bui vs. Bertrand Guillaumin (English)
 published: '2000-01-01'
 column_slug: event-coverage

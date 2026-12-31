@@ -2,7 +2,6 @@
 id: vty2vyby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-3-gargadon-gobbles-elephants
 title: 'Round 3: Gargadon Gobbles Elephants'
 published: '2006-11-29'
 column_slug: event-coverage

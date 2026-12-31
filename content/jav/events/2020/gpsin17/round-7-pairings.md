@@ -2,7 +2,6 @@
 id: rbdwg7mj
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-12-16'
 column_slug: null

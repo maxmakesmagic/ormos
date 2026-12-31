@@ -2,7 +2,6 @@
 id: pdy44fyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-quarterfinal-park-jun-young-wb-vs-mohd-khairul-ru
 title: Quarterfinal – Park Jun Young (WB) vs Mohd Khairul (RU)
 published: '2014-01-25'
 column_slug: event-coverage

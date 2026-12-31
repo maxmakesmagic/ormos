@@ -2,7 +2,6 @@
 id: nww194d6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-14-results
 title: Round 14 Results
 published: '2005-09-03'
 column_slug: event-coverage

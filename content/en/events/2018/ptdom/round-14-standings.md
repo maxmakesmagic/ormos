@@ -2,7 +2,6 @@
 id: z0tm3t23
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-14-standings
 title: Round 14 Standings
 published: '2018-05-30'
 column_slug: null

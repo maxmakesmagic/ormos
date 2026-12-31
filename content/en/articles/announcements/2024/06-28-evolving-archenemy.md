@@ -2,7 +2,6 @@
 id: ymh1ypk6
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-28-evolving-archenemy
 title: Evolving Archenemy
 published: '2024-06-28'
 column_slug: announcements

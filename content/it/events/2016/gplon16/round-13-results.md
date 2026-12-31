@@ -2,7 +2,6 @@
 id: jd4mh5h5
 kind: event
 lang: it
-path: /it/events/2016/gplon16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-10-08'
 column_slug: null

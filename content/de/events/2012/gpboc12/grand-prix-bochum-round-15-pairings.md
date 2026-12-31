@@ -2,7 +2,6 @@
 id: yy206rdx
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-15-pairings
 title: Grand Prix Bochum Round 15 Pairings
 published: '2012-11-18'
 column_slug: null

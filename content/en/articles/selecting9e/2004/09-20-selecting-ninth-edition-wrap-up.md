@@ -2,7 +2,6 @@
 id: r16yh3p5
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up
 title: Selecting Ninth Edition Wrap-up
 published: '2004-09-20'
 column_slug: selecting9e

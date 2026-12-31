@@ -2,7 +2,6 @@
 id: acyckta4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-10-results
 title: Round 10 Results
 published: '2007-10-13'
 column_slug: event-coverage

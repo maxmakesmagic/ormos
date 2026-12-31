@@ -2,7 +2,6 @@
 id: hcd2p0mh
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/01-17-phyrexia-all-will-be-one-variant-card-image-gallery
 title: 'Phyrexia: All Will Be One Variant Card Image Gallery'
 published: '2023-01-17'
 column_slug: card-image-gallery

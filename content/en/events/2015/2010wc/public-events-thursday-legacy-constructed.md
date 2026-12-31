@@ -2,7 +2,6 @@
 id: 27v71xka
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-thursday-legacy-constructed
 title: 'Public Events: Thursday Legacy Constructed'
 published: '2010-12-10'
 column_slug: null

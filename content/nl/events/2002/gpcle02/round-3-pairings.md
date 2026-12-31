@@ -2,7 +2,6 @@
 id: 5a02qrvf
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

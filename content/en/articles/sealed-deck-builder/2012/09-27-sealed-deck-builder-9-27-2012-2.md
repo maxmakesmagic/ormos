@@ -2,7 +2,6 @@
 id: kmgfjj13
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2012/09-27-sealed-deck-builder-9-27-2012-2
 title: 'Sealed Deck Builder: 9/27/2012'
 published: '2012-09-27'
 column_slug: sealed-deck-builder

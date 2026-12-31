@@ -2,7 +2,6 @@
 id: vr8pb2nm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-11-phoenix-foundation-vs-car-acrobatic-team
 title: 'Round 11: Phoenix Foundation vs. Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

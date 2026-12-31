@@ -2,7 +2,6 @@
 id: bm8fn641
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-day-2-country-breakdown
 title: Pro Tour–Berlin Day 2 Country Breakdown
 published: '2008-11-01'
 column_slug: event-coverage

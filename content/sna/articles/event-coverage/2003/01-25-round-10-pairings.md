@@ -2,7 +2,6 @@
 id: mgcnke68
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/01-25-round-10-pairings
 title: Round 10 Pairings
 published: '2003-01-25'
 column_slug: event-coverage

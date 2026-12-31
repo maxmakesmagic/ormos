@@ -2,7 +2,6 @@
 id: 5c3yz0pr
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-16-pauper-storm
 title: Pauper Storm
 published: '2013-04-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dtbm5hwf
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-24-dreams-of-the-city
 title: Dreams of the City
 published: '2014-04-24'
 column_slug: feature

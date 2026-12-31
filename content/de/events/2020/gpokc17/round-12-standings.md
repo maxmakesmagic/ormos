@@ -2,7 +2,6 @@
 id: hc1ne5dr
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-12-10'
 column_slug: null

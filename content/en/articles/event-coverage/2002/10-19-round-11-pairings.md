@@ -2,7 +2,6 @@
 id: c601dyyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-11-pairings
 title: Round 11 Pairings
 published: '2002-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k8xp0qdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/standard-deck-breakdown
 title: Standard Deck Breakdown
 published: null
 column_slug: event-coverage

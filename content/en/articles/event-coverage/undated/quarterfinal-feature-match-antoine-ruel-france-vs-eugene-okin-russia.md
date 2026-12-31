@@ -2,7 +2,6 @@
 id: mnceas91
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-antoine-ruel-france-vs-eugene-okin-russia
 title: 'Quarterfinal Feature Match: Antoine Ruel (France) vs. Eugene Okin (Russia)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j3cx11jf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-michael-gurney-vs-jon-finkel
 title: 'Round 12 Feature Match: Michael Gurney vs. Jon Finkel'
 published: '2000-01-01'
 column_slug: event-coverage

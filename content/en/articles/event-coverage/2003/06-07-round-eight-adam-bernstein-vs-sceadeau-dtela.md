@@ -2,7 +2,6 @@
 id: w05gfjtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-eight-adam-bernstein-vs-sceadeau-dtela
 title: 'Round eight: Adam Bernstein vs. Sceadeau D’Tela'
 published: '2003-06-07'
 column_slug: event-coverage

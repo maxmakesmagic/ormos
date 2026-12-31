@@ -2,7 +2,6 @@
 id: 2tq3z827
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-decklists-the-top-8-mss-decks
 title: 'Decklists: The Top 8 MSS Decks'
 published: '2007-07-29'
 column_slug: event-coverage

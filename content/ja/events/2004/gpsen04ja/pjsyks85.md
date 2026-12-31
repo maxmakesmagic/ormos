@@ -2,7 +2,6 @@
 id: pjsyks85
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/pjsyks85
 title: 準決勝
 published: null
 column_slug: null

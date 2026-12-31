@@ -2,7 +2,6 @@
 id: a4fdvhqs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/01-29-odds-ends-ravnica-allegiance
 title: 'Odds & Ends: Ravnica Allegiance'
 published: '2019-01-29'
 column_slug: makingmagic

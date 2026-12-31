@@ -2,7 +2,6 @@
 id: wshgb4zd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-10-scars-of-mirrodin-game-day-rockets-hideout-cards-and-games-baton-rouge-louisiana
 title: 'Scars of Mirrodin Game Day: Rockets Hideout Cards and Games, Baton Rouge,
   Louisiana'
 published: '2010-11-10'

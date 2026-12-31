@@ -2,7 +2,6 @@
 id: yymg7q63
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-20-magic-at-twitchcon-2019
 title: Magic at TwitchCon 2019!
 published: '2019-09-20'
 column_slug: feature

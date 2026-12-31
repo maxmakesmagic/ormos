@@ -2,7 +2,6 @@
 id: 4aas084y
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-8-raphael-levy-vs-dirk-baberowski
 title: 'Round 8: Raphael Levy vs. Dirk Baberowski'
 published: null
 column_slug: null

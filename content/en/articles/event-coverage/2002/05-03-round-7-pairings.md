@@ -2,7 +2,6 @@
 id: t6t019k5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-7-pairings
 title: Round 7 Pairings
 published: '2002-05-03'
 column_slug: event-coverage

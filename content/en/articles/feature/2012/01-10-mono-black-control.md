@@ -2,7 +2,6 @@
 id: v00kmktr
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-10-mono-black-control
 title: Mono Black Control
 published: '2012-01-10'
 column_slug: feature

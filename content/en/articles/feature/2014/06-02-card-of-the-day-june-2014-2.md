@@ -2,7 +2,6 @@
 id: swx0fm36
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-02-card-of-the-day-june-2014-2
 title: Card of the Day - June, 2014
 published: '2014-06-02'
 column_slug: feature

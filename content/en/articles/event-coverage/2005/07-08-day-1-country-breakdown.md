@@ -2,7 +2,6 @@
 id: zas3eb5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2005-07-08'
 column_slug: event-coverage

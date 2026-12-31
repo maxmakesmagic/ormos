@@ -2,7 +2,6 @@
 id: napjxdkk
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-08-june-2015-magic-online-event-updates
 title: June 2015 Magic Online Event Updates
 published: '2015-06-08'
 column_slug: magiconline

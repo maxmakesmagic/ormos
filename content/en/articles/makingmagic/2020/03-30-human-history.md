@@ -2,7 +2,6 @@
 id: sgdm4w37
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/03-30-human-history
 title: Human History
 published: '2020-03-30'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: jx6nrjzp
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-15'
 column_slug: null

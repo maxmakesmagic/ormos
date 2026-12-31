@@ -2,7 +2,6 @@
 id: abrhhcmm
 kind: event
 lang: en
-path: /en/events/2006/mi06/ruel-invokes-invitationalists-for-victory
 title: Ruel Invokes Invitationalists for Victory
 published: null
 column_slug: null

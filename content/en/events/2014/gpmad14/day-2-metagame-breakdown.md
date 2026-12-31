@@ -2,7 +2,6 @@
 id: hv939epj
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-11-16'
 column_slug: null

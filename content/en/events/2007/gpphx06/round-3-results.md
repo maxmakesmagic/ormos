@@ -2,7 +2,6 @@
 id: a7v3ftyp
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

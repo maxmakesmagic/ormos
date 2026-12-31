@@ -2,7 +2,6 @@
 id: j42t1zxa
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/06-04-core-samples
 title: Core Samples
 published: '2010-06-04'
 column_slug: latestdevelopments

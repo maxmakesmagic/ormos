@@ -2,7 +2,6 @@
 id: nxg9st0w
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-02-duels-of-the-planeswalkers-steam-presale
 title: Duels of the Planeswalkers Steam Presale
 published: '2010-06-02'
 column_slug: arcana

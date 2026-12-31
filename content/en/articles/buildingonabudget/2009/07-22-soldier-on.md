@@ -2,7 +2,6 @@
 id: 06qdrxcn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/07-22-soldier-on
 title: Soldier On
 published: '2009-07-22'
 column_slug: buildingonabudget

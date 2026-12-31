@@ -2,7 +2,6 @@
 id: 1cyj8sew
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/03-01-more-than-meets-the-eye
 title: More Than Meets the Eye
 published: '2011-03-01'
 column_slug: limitedinformation

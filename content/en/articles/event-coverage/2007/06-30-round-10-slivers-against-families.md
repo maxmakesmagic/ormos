@@ -2,7 +2,6 @@
 id: qkfh559s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-10-slivers-against-families
 title: 'Round 10: Slivers against Families'
 published: '2007-06-30'
 column_slug: event-coverage

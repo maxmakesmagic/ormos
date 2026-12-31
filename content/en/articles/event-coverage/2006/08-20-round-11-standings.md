@@ -2,7 +2,6 @@
 id: smpfrcyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-11-standings
 title: Round 11 Standings
 published: '2006-08-20'
 column_slug: event-coverage

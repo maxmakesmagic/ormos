@@ -2,7 +2,6 @@
 id: 3jfykb0q
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-17-theros-game-day-and-challenge-deck
 title: Theros Game Day and Challenge Deck
 published: '2013-10-17'
 column_slug: arcana

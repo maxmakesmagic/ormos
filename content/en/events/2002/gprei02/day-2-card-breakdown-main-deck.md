@@ -2,7 +2,6 @@
 id: d6cpz54m
 kind: event
 lang: en
-path: /en/events/2002/gprei02/day-2-card-breakdown-main-deck
 title: Day 2 Card Breakdown (Main Deck)
 published: null
 column_slug: null

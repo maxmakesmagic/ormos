@@ -2,7 +2,6 @@
 id: x0pj4zk9
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-sports-card-world-adelaide-australia
 title: 'Rise of the Eldrazi Game Day: Sports Card World, Adelaide, Australia'
 published: null
 column_slug: null

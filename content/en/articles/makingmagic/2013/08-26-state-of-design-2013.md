@@ -2,7 +2,6 @@
 id: 7r6n7tn8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-26-state-of-design-2013
 title: State of Design 2013
 published: '2013-08-26'
 column_slug: makingmagic

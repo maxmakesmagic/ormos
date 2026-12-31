@@ -2,7 +2,6 @@
 id: xpczqhgb
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-23-lies-my-old-pg-told-me
 title: Lies My Old PG Told Me
 published: '2007-05-23'
 column_slug: feature

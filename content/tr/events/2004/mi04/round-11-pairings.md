@@ -2,7 +2,6 @@
 id: 6hnd5yq5
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tf6amgq9
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-2-david-williams-sealed-deck
 title: 'Grinder 2: David Williams Sealed Deck'
 published: null
 column_slug: null

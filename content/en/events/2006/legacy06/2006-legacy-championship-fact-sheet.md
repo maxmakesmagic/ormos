@@ -2,7 +2,6 @@
 id: bwe4dd5v
 kind: event
 lang: en
-path: /en/events/2006/legacy06/2006-legacy-championship-fact-sheet
 title: 2006 Legacy Championship Fact Sheet
 published: null
 column_slug: null

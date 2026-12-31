@@ -2,7 +2,6 @@
 id: 6t3b2r5t
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-pro-tour-dragons-maze-metagame-breakdown
 title: Pro Tour Dragon's Maze Metagame Breakdown
 published: '2013-05-17'
 column_slug: feature

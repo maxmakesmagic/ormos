@@ -2,7 +2,6 @@
 id: whsapnr4
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

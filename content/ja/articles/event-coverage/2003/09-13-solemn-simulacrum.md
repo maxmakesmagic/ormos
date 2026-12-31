@@ -2,7 +2,6 @@
 id: qdaz7r1q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-solemn-simulacrum
 title: ミラディンカードプレビュー：《真面目な身代わり/Solemn Simulacrum》
 published: '2003-09-13'
 column_slug: event-coverage

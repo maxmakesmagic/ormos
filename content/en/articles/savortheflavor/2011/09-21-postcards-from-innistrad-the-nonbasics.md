@@ -2,7 +2,6 @@
 id: 81fyt00w
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/09-21-postcards-from-innistrad-the-nonbasics
 title: 'Postcards from Innistrad: The Nonbasics'
 published: '2011-09-21'
 column_slug: savortheflavor

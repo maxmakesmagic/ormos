@@ -2,7 +2,6 @@
 id: tn80y92k
 kind: event
 lang: en
-path: /en/events/2020/pioneer-event-2020-05-05/pioneer-event
 title: Pioneer Event
 published: '2020-05-05'
 column_slug: null

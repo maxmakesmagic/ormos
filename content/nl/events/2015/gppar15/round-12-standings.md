@@ -2,7 +2,6 @@
 id: j8phgnr3
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-05-10'
 column_slug: null

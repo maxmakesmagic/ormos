@@ -2,7 +2,6 @@
 id: f7xmsnwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-draft-1-wei-ren-khoo
 title: 'Draft 1: Wei Ren Khoo'
 published: '2003-03-29'
 column_slug: event-coverage

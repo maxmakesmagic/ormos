@@ -2,7 +2,6 @@
 id: 5ppdw7q3
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/green-bracket-round-10-pairings
 title: GREEN BRACKET ROUND 10 PAIRINGS
 published: '2010-11-20'
 column_slug: null

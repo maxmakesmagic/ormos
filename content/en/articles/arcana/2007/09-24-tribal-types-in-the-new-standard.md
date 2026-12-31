@@ -2,7 +2,6 @@
 id: 9k2nsws7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-24-tribal-types-in-the-new-standard
 title: Tribal Types in the New Standard
 published: '2007-09-24'
 column_slug: arcana

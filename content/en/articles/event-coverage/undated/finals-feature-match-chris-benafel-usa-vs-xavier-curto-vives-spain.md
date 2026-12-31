@@ -2,7 +2,6 @@
 id: 72133me4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-feature-match-chris-benafel-usa-vs-xavier-curto-vives-spain
 title: 'Finals Feature Match: Chris Benafel (USA) vs. Xavier Curto Vives (Spain)'
 published: null
 column_slug: event-coverage

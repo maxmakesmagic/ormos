@@ -2,7 +2,6 @@
 id: t14he3tm
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-01-30'
 column_slug: null

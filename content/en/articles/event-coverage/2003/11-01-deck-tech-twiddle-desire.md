@@ -2,7 +2,6 @@
 id: 6yv3h335
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-deck-tech-twiddle-desire
 title: 'Deck Tech: Twiddle Desire'
 published: '2003-11-01'
 column_slug: event-coverage

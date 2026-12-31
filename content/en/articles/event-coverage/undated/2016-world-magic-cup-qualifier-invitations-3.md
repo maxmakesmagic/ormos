@@ -2,7 +2,6 @@
 id: w2cnr7r9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-world-magic-cup-qualifier-invitations-3
 title: 2016 WORLD MAGIC CUP QUALIFIER INVITATIONS
 published: null
 column_slug: event-coverage

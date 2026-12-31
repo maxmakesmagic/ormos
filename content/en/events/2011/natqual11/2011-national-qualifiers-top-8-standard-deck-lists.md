@@ -2,7 +2,6 @@
 id: g0vtg4c2
 kind: event
 lang: en
-path: /en/events/2011/natqual11/2011-national-qualifiers-top-8-standard-deck-lists
 title: '2011 National Qualifiers: Top 8 Standard Deck Lists'
 published: null
 column_slug: null

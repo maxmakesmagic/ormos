@@ -2,7 +2,6 @@
 id: kttkzcxv
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/quick-interviews
 title: クイックインタビュー
 published: null
 column_slug: null

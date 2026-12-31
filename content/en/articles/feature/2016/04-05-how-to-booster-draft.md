@@ -2,7 +2,6 @@
 id: d3fntw7t
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-05-how-to-booster-draft
 title: How to Booster Draft
 published: '2016-04-05'
 column_slug: feature

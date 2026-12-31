@@ -2,7 +2,6 @@
 id: 5q1wvv7s
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-05-04'
 column_slug: null

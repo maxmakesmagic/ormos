@@ -2,7 +2,6 @@
 id: wy47z55t
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/03-27-changing-of-the-guard
 title: Changing of the Guard
 published: '2006-03-27'
 column_slug: buildingonabudget

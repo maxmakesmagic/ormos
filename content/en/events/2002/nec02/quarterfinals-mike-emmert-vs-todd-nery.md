@@ -2,7 +2,6 @@
 id: 54ft18qm
 kind: event
 lang: en
-path: /en/events/2002/nec02/quarterfinals-mike-emmert-vs-todd-nery
 title: 'Quarterfinals: Mike Emmert vs. Todd Nery'
 published: null
 column_slug: null

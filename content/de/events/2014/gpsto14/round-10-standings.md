@@ -2,7 +2,6 @@
 id: 59ct9976
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-10-26'
 column_slug: null

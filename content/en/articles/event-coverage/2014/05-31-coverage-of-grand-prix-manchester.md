@@ -2,7 +2,6 @@
 id: 34y09cxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-coverage-of-grand-prix-manchester
 title: Coverage of Grand Prix Manchester
 published: '2014-05-31'
 column_slug: event-coverage

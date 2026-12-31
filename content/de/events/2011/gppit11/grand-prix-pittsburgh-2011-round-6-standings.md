@@ -2,7 +2,6 @@
 id: w3g42gev
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-6-standings
 title: Grand Prix Pittsburgh 2011 - Round 6 Standings
 published: '2011-08-27'
 column_slug: null

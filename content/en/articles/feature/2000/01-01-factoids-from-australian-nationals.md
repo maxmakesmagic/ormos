@@ -2,7 +2,6 @@
 id: ars90jfx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-factoids-from-australian-nationals
 title: Factoids from Australian Nationals
 published: '2000-01-01'
 column_slug: feature

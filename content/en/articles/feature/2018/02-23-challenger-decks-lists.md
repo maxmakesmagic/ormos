@@ -2,7 +2,6 @@
 id: 3gyz5y7j
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-23-challenger-decks-lists
 title: Challenger Decks Lists
 published: '2018-02-23'
 column_slug: feature

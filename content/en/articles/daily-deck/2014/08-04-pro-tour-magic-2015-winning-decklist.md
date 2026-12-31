@@ -2,7 +2,6 @@
 id: 681q6hxh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-04-pro-tour-magic-2015-winning-decklist
 title: PRO TOUR MAGIC 2015 WINNING DECKLIST
 published: '2014-08-04'
 column_slug: daily-deck

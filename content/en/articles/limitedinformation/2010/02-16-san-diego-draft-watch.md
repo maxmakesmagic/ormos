@@ -2,7 +2,6 @@
 id: cxserpgr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/02-16-san-diego-draft-watch
 title: San Diego Draft Watch
 published: '2010-02-16'
 column_slug: limitedinformation

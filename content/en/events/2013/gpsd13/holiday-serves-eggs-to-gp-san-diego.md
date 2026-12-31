@@ -2,7 +2,6 @@
 id: 7gfnnyvk
 kind: event
 lang: en
-path: /en/events/2013/gpsd13/holiday-serves-eggs-to-gp-san-diego
 title: Holiday Serves Eggs to GP San Diego!
 published: '2013-03-17'
 column_slug: null

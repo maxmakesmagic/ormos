@@ -2,7 +2,6 @@
 id: p0m9z2vw
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-13-iwan-tan-vs-zdenek-lysak
 title: 'Round 13: Iwan Tan vs. Zdenek Lysák'
 published: null
 column_slug: null

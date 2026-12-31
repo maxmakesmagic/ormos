@@ -2,7 +2,6 @@
 id: pbmsyke1
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/09-08-i-think-im-a-clone-now
 title: I Think I'm a Clone Now
 published: '2020-09-08'
 column_slug: card-preview

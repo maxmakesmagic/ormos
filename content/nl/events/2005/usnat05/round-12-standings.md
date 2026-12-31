@@ -2,7 +2,6 @@
 id: m539gepg
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

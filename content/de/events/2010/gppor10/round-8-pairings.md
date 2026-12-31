@@ -2,7 +2,6 @@
 id: tmvn7j6z
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-09-11'
 column_slug: null

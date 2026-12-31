@@ -2,7 +2,6 @@
 id: pvdc0cs3
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bsv7ern1
 kind: deck
 lang: en
-path: /en/decks/mol104611-bsv7ern1
 title: Magic Online Premier Event Top 8 Decklists (mol104611)
 published: null
 event_code: null

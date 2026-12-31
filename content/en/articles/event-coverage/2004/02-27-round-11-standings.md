@@ -2,7 +2,6 @@
 id: fzpv2n2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-round-11-standings
 title: Round 11 Standings
 published: '2004-02-27'
 column_slug: event-coverage

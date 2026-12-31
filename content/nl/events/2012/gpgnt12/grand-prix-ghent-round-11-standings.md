@@ -2,7 +2,6 @@
 id: mt98vpsd
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-11-standings
 title: Grand Prix Ghent Round 11 Standings
 published: '2012-07-22'
 column_slug: null

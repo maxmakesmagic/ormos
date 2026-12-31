@@ -2,7 +2,6 @@
 id: 6bbv11mv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/04-08-halfway-compleated
 title: Halfway Compleated
 published: '2011-04-08'
 column_slug: latestdevelopments

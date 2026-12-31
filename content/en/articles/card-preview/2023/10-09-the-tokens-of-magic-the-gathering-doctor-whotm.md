@@ -2,7 +2,6 @@
 id: jaqcg9gy
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/10-09-the-tokens-of-magic-the-gathering-doctor-whotm
 title: 'The Tokens of Magic: The Gathering® – Doctor Who™'
 published: '2023-10-09'
 column_slug: card-preview

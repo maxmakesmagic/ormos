@@ -2,7 +2,6 @@
 id: 7w98dj4k
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-05-goblins
 title: Goblins
 published: '2009-11-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 35y1gst0
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/06-18-happy-birthday-magic-online
 title: Happy Birthday Magic Online
 published: '2004-06-18'
 column_slug: magiconline

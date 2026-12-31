@@ -2,7 +2,6 @@
 id: 2wjm778s
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-11-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q78w3z46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-feature-match-marcus-angelin-sweden-vs-markus-jobstl-austria
 title: 'Round 12 Feature Match: Marcus Angelin (Sweden) vs. Markus Jobstl (Austria)'
 published: '2015-09-02'
 column_slug: event-coverage

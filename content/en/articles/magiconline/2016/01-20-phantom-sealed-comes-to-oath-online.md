@@ -2,7 +2,6 @@
 id: 8xr1c9yb
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-20-phantom-sealed-comes-to-oath-online
 title: Phantom Sealed Comes to Oath Online
 published: '2016-01-20'
 column_slug: magiconline

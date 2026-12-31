@@ -2,7 +2,6 @@
 id: q8gd5xw1
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/drafting-with-10-fabrizio-anteri
 title: Drafting with (10) Fabrizio Anteri
 published: '2016-04-17'
 column_slug: null

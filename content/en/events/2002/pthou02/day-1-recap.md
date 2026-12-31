@@ -2,7 +2,6 @@
 id: 7n18and5
 kind: event
 lang: en
-path: /en/events/2002/pthou02/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

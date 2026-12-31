@@ -2,7 +2,6 @@
 id: f50932ek
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-7-standings
 title: Grand Prix Kuala Lumpur Round 7 Standings
 published: '2012-03-24'
 column_slug: null

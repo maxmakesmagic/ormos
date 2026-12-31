@@ -2,7 +2,6 @@
 id: xdb3vyka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-10-standings-2
 title: Round 10 Standings
 published: '2018-08-30'
 column_slug: event-coverage

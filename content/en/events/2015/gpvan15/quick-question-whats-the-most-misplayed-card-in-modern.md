@@ -2,7 +2,6 @@
 id: tqtprpyc
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/quick-question-whats-the-most-misplayed-card-in-modern
 title: 'Quick Question: What’s the Most Misplayed Card in Modern'
 published: '2015-02-22'
 column_slug: null

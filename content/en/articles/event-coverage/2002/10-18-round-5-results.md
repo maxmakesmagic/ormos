@@ -2,7 +2,6 @@
 id: eg40ve7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-5-results
 title: Round 5 Results
 published: '2002-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yms39kpb
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/08-17-world-championships-1997
 title: World Championships 1997
 published: '1997-08-17'
 column_slug: event-coverage

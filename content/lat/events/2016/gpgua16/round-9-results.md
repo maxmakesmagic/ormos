@@ -2,7 +2,6 @@
 id: 7xsw0be6
 kind: event
 lang: lat
-path: /lat/events/2016/gpgua16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-08-22'
 column_slug: null

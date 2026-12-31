@@ -2,7 +2,6 @@
 id: r8bqt52a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-8-standings
 title: Grand Prix ManilaRound 8 Standings
 published: '2012-06-16'
 column_slug: event-coverage

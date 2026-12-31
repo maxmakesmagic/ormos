@@ -2,7 +2,6 @@
 id: w59wy9kt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-12-rainbow-brawl
 title: 'Round 12: Rainbow Brawl'
 published: '2007-04-21'
 column_slug: event-coverage

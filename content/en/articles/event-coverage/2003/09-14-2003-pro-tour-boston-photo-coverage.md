@@ -2,7 +2,6 @@
 id: x3kaqb1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-2003-pro-tour-boston-photo-coverage
 title: 2003 Pro Tour Boston Photo Coverage
 published: '2003-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 81bb5jab
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-12-14'
 column_slug: null

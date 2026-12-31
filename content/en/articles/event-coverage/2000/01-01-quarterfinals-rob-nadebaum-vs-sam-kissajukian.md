@@ -2,7 +2,6 @@
 id: v59r2v2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-rob-nadebaum-vs-sam-kissajukian
 title: 'Quarterfinals: Rob Nadebaum vs. Sam Kissajukian'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 91egmw56
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-round-4-holy-cats
 title: 'Round 4: Holy Cats!'
 published: '2011-06-10'
 column_slug: event-coverage

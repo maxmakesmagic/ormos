@@ -2,7 +2,6 @@
 id: 43y5bkms
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-trollune-lyon-france
 title: 'Zendikar Game Day: Trollune, Lyon, France'
 published: null
 column_slug: null

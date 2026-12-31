@@ -2,7 +2,6 @@
 id: 1myd74zn
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-5-results-2
 title: Round 5 Results
 published: null
 column_slug: null

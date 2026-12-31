@@ -2,7 +2,6 @@
 id: 4gd02a7a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/03-05-conditional-hammers
 title: Conditional Hammers
 published: '2004-03-05'
 column_slug: latestdevelopments

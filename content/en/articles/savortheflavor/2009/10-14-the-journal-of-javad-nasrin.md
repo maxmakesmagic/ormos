@@ -2,7 +2,6 @@
 id: 6qpq466y
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/10-14-the-journal-of-javad-nasrin
 title: The Journal of Javad Nasrin
 published: '2009-10-14'
 column_slug: savortheflavor

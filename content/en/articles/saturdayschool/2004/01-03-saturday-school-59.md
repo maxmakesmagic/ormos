@@ -2,7 +2,6 @@
 id: g41kdxqh
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/01-03-saturday-school-59
 title: 'Saturday School #59'
 published: '2004-01-03'
 column_slug: saturdayschool

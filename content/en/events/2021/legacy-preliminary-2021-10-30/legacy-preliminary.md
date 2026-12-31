@@ -2,7 +2,6 @@
 id: bwqj3f6t
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-10-30/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-10-30'
 column_slug: null

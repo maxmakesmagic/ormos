@@ -2,7 +2,6 @@
 id: 8zdmgvyt
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-11-standings
 title: Round 11 Standings
 published: '2018-02-03'
 column_slug: null

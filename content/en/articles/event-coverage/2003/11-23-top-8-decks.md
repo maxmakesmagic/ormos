@@ -2,7 +2,6 @@
 id: grd8evjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-top-8-decks
 title: Top 8 Decks
 published: '2003-11-23'
 column_slug: event-coverage

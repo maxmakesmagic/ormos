@@ -2,7 +2,6 @@
 id: 7mammk9e
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-10-feature-match
 title: 'Round 10 Feature Match:'
 published: null
 column_slug: null

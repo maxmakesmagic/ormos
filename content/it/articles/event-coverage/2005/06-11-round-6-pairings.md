@@ -2,7 +2,6 @@
 id: swrbtpz4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-6-pairings
 title: Round 6 Pairings
 published: '2005-06-11'
 column_slug: event-coverage

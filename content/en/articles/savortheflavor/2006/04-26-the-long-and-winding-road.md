@@ -2,7 +2,6 @@
 id: j22ppq0y
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/04-26-the-long-and-winding-road
 title: The Long And Winding Road
 published: '2006-04-26'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: d4r4v66f
 kind: event
 lang: nl
-path: /nl/events/2022/pioneer-players-tour-qualifier-2020-04-05/pioneer-players-tour-qualifier
 title: Pioneer Players Tour Qualifier
 published: '2020-04-05'
 column_slug: null

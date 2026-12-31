@@ -2,7 +2,6 @@
 id: 2k7sv4gw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-06-mono-black-control
 title: Mono-Black Control
 published: '2011-07-06'
 column_slug: daily-deck

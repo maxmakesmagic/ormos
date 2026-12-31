@@ -2,7 +2,6 @@
 id: d69149ed
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-08-want-more-torment-previews
 title: Want more Torment previews?
 published: '2002-01-08'
 column_slug: arcana

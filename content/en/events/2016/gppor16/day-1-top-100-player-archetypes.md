@@ -2,7 +2,6 @@
 id: x0wv60qk
 kind: event
 lang: en
-path: /en/events/2016/gppor16/day-1-top-100-player-archetypes
 title: Day 1 Top 100 Player Archetypes
 published: '2016-08-14'
 column_slug: null

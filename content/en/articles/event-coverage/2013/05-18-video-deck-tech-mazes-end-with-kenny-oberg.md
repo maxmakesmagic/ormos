@@ -2,7 +2,6 @@
 id: d3jzyz5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-deck-tech-mazes-end-with-kenny-oberg
 title: 'Video Deck Tech: Maze''s End with Kenny Öberg'
 published: '2013-05-18'
 column_slug: event-coverage

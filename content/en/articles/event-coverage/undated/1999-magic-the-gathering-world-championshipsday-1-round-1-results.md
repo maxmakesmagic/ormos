@@ -2,7 +2,6 @@
 id: vsh84hsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-1-round-1-results
 title: '1999 Magic: The Gathering World ChampionshipsDay 1 Round 1 Results'
 published: null
 column_slug: event-coverage

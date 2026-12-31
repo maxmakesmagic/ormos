@@ -2,7 +2,6 @@
 id: deey58b7
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/01-23-how-to-build-standard-merfolk-rix-edition
 title: 'How to Build Standard Merfolk: RIX Edition'
 published: '2018-01-23'
 column_slug: how-to-build

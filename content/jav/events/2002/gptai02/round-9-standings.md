@@ -2,7 +2,6 @@
 id: vsjncr38
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

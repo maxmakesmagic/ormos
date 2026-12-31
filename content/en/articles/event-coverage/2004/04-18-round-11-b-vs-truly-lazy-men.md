@@ -2,7 +2,6 @@
 id: cnwwjgv3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-11-b-vs-truly-lazy-men
 title: 'Round 11: :B vs. Truly Lazy Men'
 published: '2004-04-18'
 column_slug: event-coverage

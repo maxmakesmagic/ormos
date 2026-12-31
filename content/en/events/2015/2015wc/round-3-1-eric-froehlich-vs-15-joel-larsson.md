@@ -2,7 +2,6 @@
 id: qxt4bebe
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-3-1-eric-froehlich-vs-15-joel-larsson
 title: 'Round 3: (1) Eric Froehlich vs. (15) Joel Larsson'
 published: '2015-08-27'
 column_slug: null

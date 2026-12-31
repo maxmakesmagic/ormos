@@ -2,7 +2,6 @@
 id: 0cyt4rdv
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-12-results
 title: Round 12 Results
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pw476590
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2015-04-06/modern-daily
 title: Modern Daily
 published: '2015-04-06'
 column_slug: null

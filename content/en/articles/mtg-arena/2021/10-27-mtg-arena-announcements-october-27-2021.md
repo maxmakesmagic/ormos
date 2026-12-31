@@ -2,7 +2,6 @@
 id: cm8azj5k
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/10-27-mtg-arena-announcements-october-27-2021
 title: MTG Arena Announcements, October 27, 2021
 published: '2021-10-27'
 column_slug: mtg-arena

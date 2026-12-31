@@ -2,7 +2,6 @@
 id: zyexcawb
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-profile-brian-davis
 title: Top 8:Brian Davis
 published: null
 column_slug: null

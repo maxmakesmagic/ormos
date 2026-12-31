@@ -2,7 +2,6 @@
 id: 26tr63da
 kind: event
 lang: de
-path: /de/events/2011/gpmon11/grand-prix-montreal-round-5-elspeth-results
 title: Grand Prix Montreal Round 5 "Elspeth" Results
 published: '2011-09-17'
 column_slug: null

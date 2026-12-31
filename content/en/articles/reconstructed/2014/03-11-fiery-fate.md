@@ -2,7 +2,6 @@
 id: ezagrcpw
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/03-11-fiery-fate
 title: Fiery Fate
 published: '2014-03-11'
 column_slug: reconstructed

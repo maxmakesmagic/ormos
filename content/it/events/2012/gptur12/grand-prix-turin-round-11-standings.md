@@ -2,7 +2,6 @@
 id: 01na04zq
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-11-standings
 title: Grand Prix Turin Round 11 Standings
 published: '2012-03-31'
 column_slug: null

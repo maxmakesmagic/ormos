@@ -2,7 +2,6 @@
 id: rsx35eeh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-8-pairings
 title: Round 8 Pairings
 published: '2007-10-13'
 column_slug: event-coverage

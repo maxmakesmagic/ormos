@@ -2,7 +2,6 @@
 id: 9dzwm587
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-06-introducing-planeswalker-points-what-level-are-you
 title: 'Introducing Planeswalker Points: What Level Are You?'
 published: '2011-09-06'
 column_slug: feature

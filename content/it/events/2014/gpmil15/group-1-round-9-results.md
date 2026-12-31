@@ -2,7 +2,6 @@
 id: h7j88qxe
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-9-results
 title: GROUP 1, ROUND 9 RESULTS
 published: '2014-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xnyqap6x
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-01-28'
 column_slug: null

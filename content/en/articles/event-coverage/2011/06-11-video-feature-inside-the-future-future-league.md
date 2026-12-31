@@ -2,7 +2,6 @@
 id: zrm1r3sd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-feature-inside-the-future-future-league
 title: 'Video Feature: Inside the Future Future League'
 published: '2011-06-11'
 column_slug: event-coverage

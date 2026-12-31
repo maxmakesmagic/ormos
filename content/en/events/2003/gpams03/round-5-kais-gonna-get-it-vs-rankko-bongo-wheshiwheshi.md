@@ -2,7 +2,6 @@
 id: 67mm3dnm
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-5-kais-gonna-get-it-vs-rankko-bongo-wheshiwheshi
 title: 'Round 5: Kai''s Gonna Get it! vs. Rankko Bongo Wheshiwheshi'
 published: null
 column_slug: null

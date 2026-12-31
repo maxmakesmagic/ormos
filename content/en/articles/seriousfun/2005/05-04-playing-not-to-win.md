@@ -2,7 +2,6 @@
 id: n2en2va4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/05-04-playing-not-to-win
 title: Playing Not To Win
 published: '2005-05-04'
 column_slug: seriousfun

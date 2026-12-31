@@ -2,7 +2,6 @@
 id: 10pb863z
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-12-bram-snepvangers-vs-rouven-korzetz
 title: 'Round 12: Bram Snepvangers vs. Rouven Korzetz'
 published: null
 column_slug: null

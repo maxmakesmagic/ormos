@@ -2,7 +2,6 @@
 id: qq9p3zxn
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

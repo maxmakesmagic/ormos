@@ -2,7 +2,6 @@
 id: ynrzre21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-10-results
 title: 'Australia Nationals: Round 10 Results'
 published: '2011-07-22'
 column_slug: event-coverage

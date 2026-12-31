@@ -2,7 +2,6 @@
 id: meren66v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-27-deck-spotlight-paul-dunns-agent-of-fates-aggro
 title: 'Deck Spotlight: Paul Dunn''s Agent of Fates Aggro'
 published: '2014-01-27'
 column_slug: event-coverage

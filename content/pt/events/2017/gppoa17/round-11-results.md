@@ -2,7 +2,6 @@
 id: dqrxxrm0
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-03-18'
 column_slug: null

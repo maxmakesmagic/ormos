@@ -2,7 +2,6 @@
 id: cp04yrqk
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-10-08'
 column_slug: null

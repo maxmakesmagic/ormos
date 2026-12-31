@@ -2,7 +2,6 @@
 id: d0hzjcaa
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-24-the-alternate-art
 title: The Alternate Art
 published: '2012-01-24'
 column_slug: arcana

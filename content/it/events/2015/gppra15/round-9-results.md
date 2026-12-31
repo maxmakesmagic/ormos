@@ -2,7 +2,6 @@
 id: bnc0wmkh
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-08-30'
 column_slug: null

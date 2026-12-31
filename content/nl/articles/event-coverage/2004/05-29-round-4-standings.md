@@ -2,7 +2,6 @@
 id: nc9bf7kr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-29-round-4-standings
 title: Round 4 Standings
 published: '2004-05-29'
 column_slug: event-coverage

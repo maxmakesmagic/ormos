@@ -2,7 +2,6 @@
 id: hhfvasp9
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-3-feature-match-trevor-blackwell-vs-anthony-justice
 title: 'Round 3 Feature Match: Trevor Blackwell vs. Anthony Justice'
 published: null
 column_slug: null

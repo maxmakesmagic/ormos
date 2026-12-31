@@ -2,7 +2,6 @@
 id: 0gb21rps
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-27-round-13-standings
 title: Round 13 Standings
 published: '2004-06-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mxxvaygh
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-13-standings
 title: Round 13 Standings
 published: '2018-07-01'
 column_slug: null

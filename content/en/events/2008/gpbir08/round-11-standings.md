@@ -2,7 +2,6 @@
 id: 8sg4rkbx
 kind: event
 lang: en
-path: /en/events/2008/gpbir08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

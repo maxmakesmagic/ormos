@@ -2,7 +2,6 @@
 id: paxh7kmh
 kind: event
 lang: en
-path: /en/events/2020/vintage-format-playoff-2019-06-30/vintage-format-playoff
 title: Vintage Format Playoff
 published: '2019-06-30'
 column_slug: null

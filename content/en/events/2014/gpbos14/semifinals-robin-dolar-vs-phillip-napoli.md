@@ -2,7 +2,6 @@
 id: 2wsxepk4
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/semifinals-robin-dolar-vs-phillip-napoli
 title: 'SEMIFINALS: ROBIN DOLAR VS. PHILLIP NAPOLI'
 published: '2014-07-28'
 column_slug: null

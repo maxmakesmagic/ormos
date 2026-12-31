@@ -2,7 +2,6 @@
 id: gz9dz5mf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-peter-szigeti-vs-louis-boileau
 title: Quarterfinals - Peter Szigeti vs. Louis Boileau
 published: null
 column_slug: event-coverage

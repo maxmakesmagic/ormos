@@ -2,7 +2,6 @@
 id: b6sh8gwd
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/11-14-beating-delve-in-modern
 title: Beating Delve in Modern
 published: '2014-11-14'
 column_slug: top-decks

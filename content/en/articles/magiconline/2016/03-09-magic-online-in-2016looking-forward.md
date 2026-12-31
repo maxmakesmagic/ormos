@@ -2,7 +2,6 @@
 id: gmr0w0dm
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-09-magic-online-in-2016looking-forward
 title: Magic Online in 2016—Looking Forward
 published: '2016-03-09'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ph9b9p72
 kind: event
 lang: fr
-path: /fr/events/2017/ptxln/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2017-11-04'
 column_slug: null

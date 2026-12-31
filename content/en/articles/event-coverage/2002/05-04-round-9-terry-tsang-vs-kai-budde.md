@@ -2,7 +2,6 @@
 id: 4px5hphm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-9-terry-tsang-vs-kai-budde
 title: 'Round 9: Terry Tsang vs. Kai Budde'
 published: '2002-05-04'
 column_slug: event-coverage

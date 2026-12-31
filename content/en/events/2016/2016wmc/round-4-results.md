@@ -2,7 +2,6 @@
 id: brxz4bf5
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-11-18'
 column_slug: null

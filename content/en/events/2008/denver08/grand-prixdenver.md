@@ -2,7 +2,6 @@
 id: n954sn9y
 kind: event
 lang: en
-path: /en/events/2008/denver08/grand-prixdenver
 title: Grand Prix–Denver
 published: null
 column_slug: null

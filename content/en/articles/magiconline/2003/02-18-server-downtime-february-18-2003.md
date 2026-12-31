@@ -2,7 +2,6 @@
 id: g5t0rda8
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-18-server-downtime-february-18-2003
 title: Server Downtime - February 18, 2003
 published: '2003-02-18'
 column_slug: magiconline

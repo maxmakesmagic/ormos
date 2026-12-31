@@ -2,7 +2,6 @@
 id: 5a2c5xjy
 kind: article
 lang: en
-path: /en/articles/askwizards/2005/04-01-ask-wizards-april-2005
 title: Ask Wizards - April, 2005
 published: '2005-04-01'
 column_slug: askwizards

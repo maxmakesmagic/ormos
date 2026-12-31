@@ -2,7 +2,6 @@
 id: pwnegft2
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-25-2014-world-championship-competitors-yuuki-ichikawa
 title: '2014 World Championship Competitors: Yuuki Ichikawa'
 published: '2014-11-25'
 column_slug: feature

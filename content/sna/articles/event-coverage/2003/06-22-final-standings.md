@@ -2,7 +2,6 @@
 id: wdczqa8k
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-22-final-standings
 title: Final Standings
 published: '2003-06-22'
 column_slug: event-coverage

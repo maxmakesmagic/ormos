@@ -2,7 +2,6 @@
 id: 9avmkasy
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-5-feature-match-antarctica-v-team-t-t-t
 title: 'Round 5 Feature Match: Antarctica v. Team T.T.T.'
 published: '2015-12-30'
 column_slug: feature

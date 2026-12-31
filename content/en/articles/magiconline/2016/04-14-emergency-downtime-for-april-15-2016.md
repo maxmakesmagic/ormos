@@ -2,7 +2,6 @@
 id: qpgng6fr
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-14-emergency-downtime-for-april-15-2016
 title: Emergency Downtime for April 15, 2016
 published: '2016-04-14'
 column_slug: magiconline

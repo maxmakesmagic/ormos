@@ -2,7 +2,6 @@
 id: fbn55evk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-greece-national-championship
 title: 2011 Greece National Championship
 published: null
 column_slug: event-coverage

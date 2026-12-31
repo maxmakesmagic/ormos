@@ -2,7 +2,6 @@
 id: 65eazcx0
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-08-27'
 column_slug: null

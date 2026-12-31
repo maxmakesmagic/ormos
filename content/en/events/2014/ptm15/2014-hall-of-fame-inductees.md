@@ -2,7 +2,6 @@
 id: a7s53htn
 kind: event
 lang: en
-path: /en/events/2014/ptm15/2014-hall-of-fame-inductees
 title: 2014 HALL OF FAME INDUCTEES
 published: '2014-08-01'
 column_slug: null

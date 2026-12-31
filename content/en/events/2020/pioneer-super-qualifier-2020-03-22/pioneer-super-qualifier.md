@@ -2,7 +2,6 @@
 id: 20zhtq55
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-03-22/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-03-22'
 column_slug: null

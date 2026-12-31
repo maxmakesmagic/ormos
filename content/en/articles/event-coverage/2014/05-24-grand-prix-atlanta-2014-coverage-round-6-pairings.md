@@ -2,7 +2,6 @@
 id: pts5fxak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-24-grand-prix-atlanta-2014-coverage-round-6-pairings
 title: Grand Prix Atlanta 2014 Coverage Round 6 Pairings
 published: '2014-05-24'
 column_slug: event-coverage

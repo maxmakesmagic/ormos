@@ -2,7 +2,6 @@
 id: b5vrarg4
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-02-ask-wizards-redux
 title: Ask Wizards Redux
 published: '2010-08-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 21zgp41m
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/day-one-wrap-up
 title: 'Day One: Wrap-Up'
 published: null
 column_slug: null

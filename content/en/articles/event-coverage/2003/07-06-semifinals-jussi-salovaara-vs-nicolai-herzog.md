@@ -2,7 +2,6 @@
 id: w3x0gyzq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-06-semifinals-jussi-salovaara-vs-nicolai-herzog
 title: 'Semifinals: Jussi Salovaara vs. Nicolai Herzog'
 published: '2003-07-06'
 column_slug: event-coverage

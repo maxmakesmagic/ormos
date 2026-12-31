@@ -2,7 +2,6 @@
 id: wf2jpfew
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-5-pairings-blue-bracket
 title: 'Grand-Prix Hanover: Round 5 Pairings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

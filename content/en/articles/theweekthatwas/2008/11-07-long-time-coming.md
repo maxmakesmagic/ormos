@@ -2,7 +2,6 @@
 id: 914seehy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/11-07-long-time-coming
 title: Long Time Coming
 published: '2008-11-07'
 column_slug: theweekthatwas

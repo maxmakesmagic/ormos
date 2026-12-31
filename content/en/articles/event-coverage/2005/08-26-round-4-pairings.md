@@ -2,7 +2,6 @@
 id: k8nr1nzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-26-round-4-pairings
 title: Round 4 Pairings
 published: '2005-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mf69xngt
 kind: event
 lang: en
-path: /en/events/2020/2018natjp/japan-nationals-day-1-highlights
 title: Japan Nationals Day 1 Highlights
 published: '2018-09-09'
 column_slug: null

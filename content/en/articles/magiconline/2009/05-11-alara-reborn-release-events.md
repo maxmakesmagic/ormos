@@ -2,7 +2,6 @@
 id: sdxh1jh8
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/05-11-alara-reborn-release-events
 title: Alara Reborn Release Events
 published: '2009-05-11'
 column_slug: magiconline

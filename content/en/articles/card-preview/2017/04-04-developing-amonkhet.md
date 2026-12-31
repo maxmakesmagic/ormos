@@ -2,7 +2,6 @@
 id: mcrvre0g
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-04-developing-amonkhet
 title: Developing Amonkhet
 published: '2017-04-04'
 column_slug: card-preview

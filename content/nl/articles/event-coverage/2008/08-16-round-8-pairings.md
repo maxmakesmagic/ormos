@@ -2,7 +2,6 @@
 id: 8cgbkh5r
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-8-pairings
 title: Round 8 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

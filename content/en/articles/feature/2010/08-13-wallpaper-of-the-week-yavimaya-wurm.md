@@ -2,7 +2,6 @@
 id: 1j6ttvgh
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-13-wallpaper-of-the-week-yavimaya-wurm
 title: 'Wallpaper of the Week: Yavimaya Wurm'
 published: '2010-08-13'
 column_slug: feature

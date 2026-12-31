@@ -2,7 +2,6 @@
 id: xcmsq1qb
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-9-black-results
 title: ROUND 9 BLACK RESULTS
 published: '2014-08-23'
 column_slug: null

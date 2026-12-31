@@ -2,7 +2,6 @@
 id: gpgpgd43
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-03-grand-prix-seattleround-6-results
 title: Grand Prix SeattleRound 6 Results
 published: '2012-03-03'
 column_slug: event-coverage

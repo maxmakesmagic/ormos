@@ -2,7 +2,6 @@
 id: ejm6khs8
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/02-16-i-vant-to-suck-your-actually-i-want-to-stop-sucking
 title: I Vant To Suck Your... Actually I Want To Stop Sucking
 published: '2006-02-16'
 column_slug: swimmingwithsharks

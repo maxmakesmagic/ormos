@@ -2,7 +2,6 @@
 id: 1aczac5w
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/finals-the-magic-is-back
 title: 'Finals: The Magic is Back!'
 published: null
 column_slug: null

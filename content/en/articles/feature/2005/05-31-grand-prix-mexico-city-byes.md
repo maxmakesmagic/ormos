@@ -2,7 +2,6 @@
 id: jm25886t
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-31-grand-prix-mexico-city-byes
 title: Grand Prix Mexico City Byes
 published: '2005-05-31'
 column_slug: feature

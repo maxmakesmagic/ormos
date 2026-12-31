@@ -2,7 +2,6 @@
 id: angy964q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-round-5-feature-match
 title: 'Round 5 Feature Match:'
 published: '2004-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r8z6qbbr
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-10-results
 title: Grand Prix Oakland Round 10 Results
 published: '2013-08-25'
 column_slug: null

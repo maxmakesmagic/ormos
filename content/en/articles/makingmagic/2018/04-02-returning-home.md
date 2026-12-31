@@ -2,7 +2,6 @@
 id: 5aq4x10r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/04-02-returning-home
 title: Returning Home
 published: '2018-04-02'
 column_slug: makingmagic

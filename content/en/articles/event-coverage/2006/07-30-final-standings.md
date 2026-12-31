@@ -2,7 +2,6 @@
 id: hpb43g5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-final-standings
 title: Final Standings
 published: '2006-07-30'
 column_slug: event-coverage

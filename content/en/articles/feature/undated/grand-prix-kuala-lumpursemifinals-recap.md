@@ -2,7 +2,6 @@
 id: 3sbz6tnd
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-kuala-lumpursemifinals-recap
 title: Grand Prix-Kuala LumpurSemifinals Recap
 published: null
 column_slug: feature

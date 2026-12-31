@@ -2,7 +2,6 @@
 id: 1z86v1hd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/03-16-looking-for-a-good-mechanic
 title: Looking for a Good Mechanic
 published: '2009-03-16'
 column_slug: makingmagic

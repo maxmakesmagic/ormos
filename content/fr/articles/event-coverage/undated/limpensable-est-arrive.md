@@ -2,7 +2,6 @@
 id: r20ww6aw
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/limpensable-est-arrive
 title: L'impensable est arrivé!
 published: null
 column_slug: event-coverage

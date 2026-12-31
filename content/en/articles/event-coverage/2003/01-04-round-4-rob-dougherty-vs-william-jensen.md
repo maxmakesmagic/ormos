@@ -2,7 +2,6 @@
 id: bjh5g91r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-4-rob-dougherty-vs-william-jensen
 title: 'Round 4: Rob Dougherty vs. William Jensen'
 published: '2003-01-04'
 column_slug: event-coverage

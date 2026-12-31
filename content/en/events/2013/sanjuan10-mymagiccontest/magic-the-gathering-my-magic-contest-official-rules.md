@@ -2,7 +2,6 @@
 id: 5g8avffd
 kind: event
 lang: en
-path: /en/events/2013/sanjuan10-mymagiccontest/magic-the-gathering-my-magic-contest-official-rules
 title: 'Magic: The Gathering® My Magic Contest Official Rules'
 published: null
 column_slug: null

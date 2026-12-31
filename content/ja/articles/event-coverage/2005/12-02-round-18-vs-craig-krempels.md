@@ -2,7 +2,6 @@
 id: ksv18t8e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-round-18-vs-craig-krempels
 title: 'Round 18: 浅原 晃(神奈川) vs. Craig Krempels(アメリカ)'
 published: '2005-12-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aem2hfra
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

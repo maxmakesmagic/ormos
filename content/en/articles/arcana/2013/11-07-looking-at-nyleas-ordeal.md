@@ -2,7 +2,6 @@
 id: 16gd19bt
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-07-looking-at-nyleas-ordeal
 title: Looking at Nylea's Ordeal
 published: '2013-11-07'
 column_slug: arcana

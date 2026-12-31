@@ -2,7 +2,6 @@
 id: end2mtv8
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-11-01'
 column_slug: null

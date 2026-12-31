@@ -2,7 +2,6 @@
 id: mc0savzy
 kind: event
 lang: en
-path: /en/events/2002/gptam02/semifinals-jeff-cunningham-vs-mike-emmert
 title: 'Semifinals: Jeff Cunningham vs. Mike Emmert'
 published: null
 column_slug: null

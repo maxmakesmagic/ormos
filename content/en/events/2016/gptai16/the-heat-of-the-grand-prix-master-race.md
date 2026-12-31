@@ -2,7 +2,6 @@
 id: 4wc8yf11
 kind: event
 lang: en
-path: /en/events/2016/gptai16/the-heat-of-the-grand-prix-master-race
 title: The Heat of the Grand Prix Master Race
 published: '2016-06-25'
 column_slug: null

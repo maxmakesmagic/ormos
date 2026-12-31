@@ -2,7 +2,6 @@
 id: 8b8tvebf
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-16-sketches-proteus-machine
 title: 'Sketches: Proteus Machine'
 published: '2003-06-16'
 column_slug: arcana

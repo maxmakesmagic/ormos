@@ -2,7 +2,6 @@
 id: 5v5ey409
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-6-standings
 title: Round 6 Standings
 published: '2010-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x96bwqgn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-3-standings
 title: Team Round 3 Standings
 published: '2002-08-17'
 column_slug: event-coverage

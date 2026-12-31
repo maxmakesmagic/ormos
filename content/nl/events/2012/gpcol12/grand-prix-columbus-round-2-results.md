@@ -2,7 +2,6 @@
 id: d9jngzxs
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-2-results
 title: Grand Prix Columbus Round 2 Results
 published: '2012-07-21'
 column_slug: null

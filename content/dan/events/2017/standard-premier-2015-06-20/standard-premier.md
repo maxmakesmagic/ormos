@@ -2,7 +2,6 @@
 id: kjp3g2ww
 kind: event
 lang: dan
-path: /dan/events/2017/standard-premier-2015-06-20/standard-premier
 title: Standard Premier
 published: '2015-06-20'
 column_slug: null

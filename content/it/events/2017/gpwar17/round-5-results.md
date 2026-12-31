@@ -2,7 +2,6 @@
 id: dgwzw5t3
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-11-11'
 column_slug: null

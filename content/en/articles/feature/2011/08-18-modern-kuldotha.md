@@ -2,7 +2,6 @@
 id: sb7e1hht
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-18-modern-kuldotha
 title: Modern Kuldotha
 published: '2011-08-18'
 column_slug: feature

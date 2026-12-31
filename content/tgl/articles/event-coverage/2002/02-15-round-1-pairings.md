@@ -2,7 +2,6 @@
 id: hve8x8mz
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-15-round-1-pairings
 title: Round 1 Pairings
 published: '2002-02-15'
 column_slug: event-coverage

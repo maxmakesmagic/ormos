@@ -2,7 +2,6 @@
 id: qy0xj909
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-deck-tech-upheaval-infestation
 title: 'Deck Tech: Upheaval-Infestation'
 published: '2002-08-24'
 column_slug: event-coverage

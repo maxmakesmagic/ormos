@@ -2,7 +2,6 @@
 id: 02xf734e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/03-15-fact-fiction-or-none-of-the-above
 title: Fact, Fiction, or None of the Above
 published: '2002-03-15'
 column_slug: latestdevelopments

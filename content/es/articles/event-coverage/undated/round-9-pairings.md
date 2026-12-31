@@ -2,7 +2,6 @@
 id: dwry8fy5
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: event-coverage

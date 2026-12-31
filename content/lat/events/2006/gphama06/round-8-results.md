@@ -2,7 +2,6 @@
 id: 7n5qj9z3
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

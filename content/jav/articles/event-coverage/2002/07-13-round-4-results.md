@@ -2,7 +2,6 @@
 id: bp5qhp3k
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-4-results
 title: Round 4 Results
 published: '2002-07-13'
 column_slug: event-coverage

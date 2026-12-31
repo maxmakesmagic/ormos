@@ -2,7 +2,6 @@
 id: g3bgvjx8
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winners-decklists-g3bgvjx8
 title: Grand Prix Trial Winners' Decklists
 published: 2016-06-11
 event_code: null

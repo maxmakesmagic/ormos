@@ -2,7 +2,6 @@
 id: np5t1sgs
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/10-18-top-8-decklists-2
 title: Top 8 Decklists
 published: '2008-10-18'
 column_slug: event-coverage

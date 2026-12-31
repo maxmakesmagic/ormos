@@ -2,7 +2,6 @@
 id: ns336caz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-27-deck-tech-affinity
 title: 'Deck Tech: Affinity'
 published: '2004-02-27'
 column_slug: event-coverage

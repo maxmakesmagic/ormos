@@ -2,7 +2,6 @@
 id: kv81pnf9
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-12-feature-day-two-constructed-metagame-breakdown
 title: 'Feature: Day Two Constructed Metagame Breakdown'
 published: '2012-05-12'
 column_slug: feature

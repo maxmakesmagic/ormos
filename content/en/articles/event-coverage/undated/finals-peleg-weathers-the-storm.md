@@ -2,7 +2,6 @@
 id: nf8p5g3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-peleg-weathers-the-storm
 title: 'Finals: Peleg Weathers the Storm'
 published: null
 column_slug: event-coverage

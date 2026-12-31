@@ -2,7 +2,6 @@
 id: 2xwsmtxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-thirteen-lee-curtis-vs-jamie-woodward
 title: Feature Match Round Thirteen - Lee Curtis vs Jamie Woodward
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v8qt1xn4
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/semifinal-draft-npc-all-stars-vs-schietkoe
 title: 'Semifinal Draft: NPC All Stars vs. Schietkoe'
 published: null
 column_slug: null

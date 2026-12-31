@@ -2,7 +2,6 @@
 id: m63z0n9x
 kind: event
 lang: en
-path: /en/events/2008/honolulu09ptq/pro-tourhonolulu-qualifying-season-top-8-decklists-54
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

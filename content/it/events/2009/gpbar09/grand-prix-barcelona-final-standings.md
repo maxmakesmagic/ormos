@@ -2,7 +2,6 @@
 id: 7ap5f578
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-final-standings
 title: 'Grand-Prix Barcelona: Final Standings'
 published: '2009-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 458qbs39
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/02-02-umezawas-jitte
 title: Umezawa’s Jitte
 published: '2005-02-02'
 column_slug: singlecardstrategies

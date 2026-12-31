@@ -2,7 +2,6 @@
 id: 5bapn8qt
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/sealed-deck-3-pollock-rood-and-wolfman-2020
 title: 'Sealed Deck 3: Pollock, Rood, and Wolfman (2020)'
 published: null
 column_slug: null

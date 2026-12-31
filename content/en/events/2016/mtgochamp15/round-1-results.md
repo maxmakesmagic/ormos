@@ -2,7 +2,6 @@
 id: 20nmdejt
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ycz2x1b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/11-29-live-coverage-of-2004-grand-prix-paris
 title: Live Coverage of 2004 Grand Prix Paris
 published: '2004-11-29'
 column_slug: event-coverage

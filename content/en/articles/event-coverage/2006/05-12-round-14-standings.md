@@ -2,7 +2,6 @@
 id: va09aqnj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-round-14-standings
 title: Round 14 Standings
 published: '2006-05-12'
 column_slug: event-coverage

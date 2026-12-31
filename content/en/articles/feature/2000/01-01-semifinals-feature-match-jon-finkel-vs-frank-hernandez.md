@@ -2,7 +2,6 @@
 id: xk3q2kmn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-feature-match-jon-finkel-vs-frank-hernandez
 title: Semifinals Feature Match - Jon Finkel vs. Frank Hernandez
 published: '2000-01-01'
 column_slug: feature

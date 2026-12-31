@@ -2,7 +2,6 @@
 id: sq5dmgey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-1-standings-2009-grand-prixbrighton
 title: 'Round 1 Standings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

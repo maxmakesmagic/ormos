@@ -2,7 +2,6 @@
 id: 8aj8xa7f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-4-standings-green
 title: Round 4 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

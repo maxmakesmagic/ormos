@@ -2,7 +2,6 @@
 id: b37wpa8e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-19-round-11-standings
 title: Round 11 Standings
 published: '2003-10-19'
 column_slug: event-coverage

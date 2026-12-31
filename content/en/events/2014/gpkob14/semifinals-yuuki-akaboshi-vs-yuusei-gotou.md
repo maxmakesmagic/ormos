@@ -2,7 +2,6 @@
 id: 2w3mqxdk
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/semifinals-yuuki-akaboshi-vs-yuusei-gotou
 title: 'SEMIFINALS: YUUKI AKABOSHI VS. YUUSEI GOTOU'
 published: '2014-08-24'
 column_slug: null

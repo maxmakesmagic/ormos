@@ -2,7 +2,6 @@
 id: w4yz6jwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-notes-on-the-first-sealed-deck-build
 title: Notes on the First Sealed Deck Build
 published: '2000-01-01'
 column_slug: event-coverage

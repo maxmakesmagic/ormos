@@ -2,7 +2,6 @@
 id: 41y8c829
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/regional-championship-3
 title: Regional Championship:近畿
 published: null
 column_slug: null

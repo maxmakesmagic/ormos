@@ -2,7 +2,6 @@
 id: bgzfg4ja
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-semifinals-comebacks-countered
 title: 'Semifinals: Comebacks Countered'
 published: '2013-05-19'
 column_slug: feature

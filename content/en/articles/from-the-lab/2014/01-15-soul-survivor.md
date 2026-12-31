@@ -2,7 +2,6 @@
 id: hrpszhkb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/01-15-soul-survivor
 title: Soul Survivor
 published: '2014-01-15'
 column_slug: from-the-lab

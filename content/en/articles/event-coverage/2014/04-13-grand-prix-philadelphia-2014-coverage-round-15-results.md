@@ -2,7 +2,6 @@
 id: m5kevk4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-13-grand-prix-philadelphia-2014-coverage-round-15-results
 title: Grand Prix Philadelphia 2014 Coverage Round 15 Results
 published: '2014-04-13'
 column_slug: event-coverage

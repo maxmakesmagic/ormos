@@ -2,7 +2,6 @@
 id: 3rad92hf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/05-09-draft-roe-roe-roe-boosters-mocs-119373010
 title: 'Draft ROE ROE ROE Boosters MOCS #119373010'
 published: '2010-05-09'
 column_slug: magic-online-results

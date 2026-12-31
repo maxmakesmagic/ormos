@@ -2,7 +2,6 @@
 id: ebr6r0qe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-13-the-champ-and-his-millions
 title: 'Round 13: The Champ and His Millions'
 published: '2006-12-01'
 column_slug: event-coverage

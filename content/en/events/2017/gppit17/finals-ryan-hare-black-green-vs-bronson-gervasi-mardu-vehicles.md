@@ -2,7 +2,6 @@
 id: ba2jp3hw
 kind: event
 lang: en
-path: /en/events/2017/gppit17/finals-ryan-hare-black-green-vs-bronson-gervasi-mardu-vehicles
 title: 'Finals: Ryan Hare (Black-Green) vs. Bronson Gervasi (Mardu Vehicles)'
 published: '2017-02-12'
 column_slug: null

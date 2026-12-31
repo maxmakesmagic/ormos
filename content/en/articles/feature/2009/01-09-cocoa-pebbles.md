@@ -2,7 +2,6 @@
 id: 1n2hs5e3
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-09-cocoa-pebbles
 title: Cocoa Pebbles
 published: '2009-01-09'
 column_slug: feature

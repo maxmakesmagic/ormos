@@ -2,7 +2,6 @@
 id: v1p8ba7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-world-magic-cup-2012quarterfinals-2
 title: World Magic Cup 2012Quarterfinals
 published: '2012-08-19'
 column_slug: event-coverage

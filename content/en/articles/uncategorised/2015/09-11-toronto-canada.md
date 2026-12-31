@@ -2,7 +2,6 @@
 id: zy325264
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-11-toronto-canada
 title: Toronto, Canada
 published: '2015-09-11'
 column_slug: uncategorised

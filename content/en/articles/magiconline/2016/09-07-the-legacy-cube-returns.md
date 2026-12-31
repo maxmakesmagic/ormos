@@ -2,7 +2,6 @@
 id: j3mrat7x
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-07-the-legacy-cube-returns
 title: The Legacy Cube Returns
 published: '2016-09-07'
 column_slug: magiconline

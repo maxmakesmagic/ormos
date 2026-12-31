@@ -2,7 +2,6 @@
 id: ea0d6sj2
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-03-08'
 column_slug: null

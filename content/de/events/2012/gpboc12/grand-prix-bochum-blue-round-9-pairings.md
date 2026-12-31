@@ -2,7 +2,6 @@
 id: tbbq15ak
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-9-pairings
 title: Grand Prix Bochum Blue Round 9 Pairings
 published: '2012-11-17'
 column_slug: null

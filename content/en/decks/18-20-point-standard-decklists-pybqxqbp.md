@@ -2,7 +2,6 @@
 id: pybqxqbp
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-pybqxqbp
 title: 18-20 Point Standard Decklists
 published: 2017-02-04
 event_code: null

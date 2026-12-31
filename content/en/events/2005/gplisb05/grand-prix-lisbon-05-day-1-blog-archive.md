@@ -2,7 +2,6 @@
 id: p2x0b7se
 kind: event
 lang: en
-path: /en/events/2005/gplisb05/grand-prix-lisbon-05-day-1-blog-archive
 title: Grand Prix Lisbon 05 - Day 1 Blog Archive
 published: null
 column_slug: null

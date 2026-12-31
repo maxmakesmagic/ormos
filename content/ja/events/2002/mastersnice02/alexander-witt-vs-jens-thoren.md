@@ -2,7 +2,6 @@
 id: tv2spxez
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/alexander-witt-vs-jens-thoren
 title: '準々決勝: Alexander Witt vs. Jens Thoren'
 published: null
 column_slug: null

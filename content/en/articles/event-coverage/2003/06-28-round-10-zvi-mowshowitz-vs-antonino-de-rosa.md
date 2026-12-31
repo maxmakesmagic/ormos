@@ -2,7 +2,6 @@
 id: fhr2658b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-10-zvi-mowshowitz-vs-antonino-de-rosa
 title: 'Round 10: Zvi Mowshowitz vs. Antonino De Rosa'
 published: '2003-06-28'
 column_slug: event-coverage

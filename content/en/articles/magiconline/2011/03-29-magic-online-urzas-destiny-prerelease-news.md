@@ -2,7 +2,6 @@
 id: chcqm3jn
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/03-29-magic-online-urzas-destiny-prerelease-news
 title: Magic Online Urza's Destiny Prerelease News
 published: '2011-03-29'
 column_slug: magiconline

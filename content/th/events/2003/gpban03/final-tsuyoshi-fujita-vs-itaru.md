@@ -2,7 +2,6 @@
 id: wd91xkqx
 kind: event
 lang: th
-path: /th/events/2003/gpban03/final-tsuyoshi-fujita-vs-itaru
 title: Final , Tsuyoshi fujita VS Itaru
 published: null
 column_slug: null

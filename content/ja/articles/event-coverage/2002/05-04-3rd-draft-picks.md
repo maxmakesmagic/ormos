@@ -2,7 +2,6 @@
 id: vmwt6cfg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/05-04-3rd-draft-picks
 title: 3rd Draft Picks:森勝洋
 published: '2002-05-04'
 column_slug: event-coverage

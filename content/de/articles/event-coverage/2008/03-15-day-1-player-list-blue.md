@@ -2,7 +2,6 @@
 id: the86ecz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

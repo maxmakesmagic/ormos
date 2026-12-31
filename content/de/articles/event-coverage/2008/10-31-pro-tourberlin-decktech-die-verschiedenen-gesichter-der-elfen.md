@@ -2,7 +2,6 @@
 id: fzs2bm7p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/10-31-pro-tourberlin-decktech-die-verschiedenen-gesichter-der-elfen
 title: 'Pro Tour–Berlin Decktech: Die verschiedenen Gesichter der Elfen'
 published: '2008-10-31'
 column_slug: event-coverage

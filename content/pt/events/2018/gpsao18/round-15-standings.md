@@ -2,7 +2,6 @@
 id: vbdp2fh1
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-15-standings
 title: Round 15 Standings
 published: '2018-07-05'
 column_slug: null

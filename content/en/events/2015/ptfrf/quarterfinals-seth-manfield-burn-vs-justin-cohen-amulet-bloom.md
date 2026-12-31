@@ -2,7 +2,6 @@
 id: xpn2b721
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/quarterfinals-seth-manfield-burn-vs-justin-cohen-amulet-bloom
 title: 'Quarterfinals: Seth Manfield (Burn) vs. Justin Cohen (Amulet Bloom)'
 published: '2015-02-08'
 column_slug: null

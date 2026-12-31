@@ -2,7 +2,6 @@
 id: p3mxqr35
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-three-feature-match-diego-ostrovich-vs-taer-bluett
 title: 'Round Three Feature Match: Diego Ostrovich vs. Taer Bluett'
 published: null
 column_slug: null

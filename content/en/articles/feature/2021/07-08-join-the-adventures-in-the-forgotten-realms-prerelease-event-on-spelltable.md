@@ -2,7 +2,6 @@
 id: 9kcsjef6
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-08-join-the-adventures-in-the-forgotten-realms-prerelease-event-on-spelltable
 title: Join the Adventures in the Forgotten Realms Prerelease Event on SpellTable
 published: '2021-07-08'
 column_slug: feature

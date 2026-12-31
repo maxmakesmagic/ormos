@@ -2,7 +2,6 @@
 id: nr166t1h
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-29-magic-online-magic-origins-prerelease-and-release-events
 title: Magic Online Magic Origins Prerelease and Release Events
 published: '2015-06-29'
 column_slug: magiconline

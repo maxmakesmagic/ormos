@@ -2,7 +2,6 @@
 id: kwycxhdc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-quarterfinal-redirect-ramifications
 title: 'Quarterfinal: Redirect Ramifications'
 published: '2014-02-22'
 column_slug: daily-deck

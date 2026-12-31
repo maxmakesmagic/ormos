@@ -2,7 +2,6 @@
 id: 6g2gm8m5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-round-12-feature-match-berthoud-cortez-perez-vs-fornari-appel-muller
 title: Round 12 Feature Match – Berthoud/Cortez/Perez vs. Fornari/Appel/Muller
 published: '2014-06-01'
 column_slug: event-coverage

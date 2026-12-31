@@ -2,7 +2,6 @@
 id: w9tvq37n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-08-20'
 column_slug: event-coverage

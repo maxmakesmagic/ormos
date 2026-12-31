@@ -2,7 +2,6 @@
 id: ge3bh94b
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-9-russell-yakupov-vs-thomas-sullivan
 title: 'Round 9: Russell Yakupov vs. Thomas Sullivan'
 published: null
 column_slug: null

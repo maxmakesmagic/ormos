@@ -2,7 +2,6 @@
 id: 5vfrsrqg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-justin-gary-vs-olle-rade
 title: 'Round 9 Feature Match: Justin Gary vs. Olle Råde'
 published: '2000-01-01'
 column_slug: event-coverage

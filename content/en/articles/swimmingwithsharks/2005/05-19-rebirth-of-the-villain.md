@@ -2,7 +2,6 @@
 id: 4ms755xm
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/05-19-rebirth-of-the-villain
 title: Rebirth of the Villain
 published: '2005-05-19'
 column_slug: swimmingwithsharks

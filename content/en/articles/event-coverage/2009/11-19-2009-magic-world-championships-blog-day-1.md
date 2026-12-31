@@ -2,7 +2,6 @@
 id: 1xw4mr2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-2009-magic-world-championships-blog-day-1
 title: '2009 Magic World Championships Blog: Day 1'
 published: '2009-11-19'
 column_slug: event-coverage

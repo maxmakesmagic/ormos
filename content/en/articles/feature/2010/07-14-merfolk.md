@@ -2,7 +2,6 @@
 id: nrxnqbnx
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-14-merfolk
 title: Merfolk
 published: '2010-07-14'
 column_slug: feature

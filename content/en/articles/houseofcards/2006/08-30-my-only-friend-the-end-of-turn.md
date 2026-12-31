@@ -2,7 +2,6 @@
 id: awmjrach
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/08-30-my-only-friend-the-end-of-turn
 title: My Only Friend, The End (of Turn)
 published: '2006-08-30'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: gtajfz9j
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/grumpy-old-musser
 title: Grumpy Old Musser
 published: '2016-07-31'
 column_slug: null

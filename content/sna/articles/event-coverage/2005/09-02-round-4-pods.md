@@ -2,7 +2,6 @@
 id: sa8yt4vw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-4-pods
 title: Round 4 Pods
 published: '2005-09-02'
 column_slug: event-coverage

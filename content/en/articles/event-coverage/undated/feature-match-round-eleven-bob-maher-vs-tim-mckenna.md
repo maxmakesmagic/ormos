@@ -2,7 +2,6 @@
 id: d9ps2gph
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-eleven-bob-maher-vs-tim-mckenna
 title: Feature Match Round Eleven - Bob Maher vs. Tim McKenna
 published: null
 column_slug: event-coverage

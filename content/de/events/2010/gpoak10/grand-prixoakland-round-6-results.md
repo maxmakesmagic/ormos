@@ -2,7 +2,6 @@
 id: 7r594sz8
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-6-results
 title: 'Grand Prix–Oakland: Round 6 Results'
 published: '2010-02-13'
 column_slug: null

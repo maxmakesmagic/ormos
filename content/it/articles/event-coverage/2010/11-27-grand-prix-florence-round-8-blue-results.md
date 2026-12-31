@@ -2,7 +2,6 @@
 id: 12eghetb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-grand-prix-florence-round-8-blue-results
 title: Grand Prix-Florence Round 8 Blue Results
 published: '2010-11-27'
 column_slug: event-coverage

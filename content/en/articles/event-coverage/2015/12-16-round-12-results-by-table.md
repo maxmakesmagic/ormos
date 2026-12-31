@@ -2,7 +2,6 @@
 id: 186w7msn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-results-by-table
 title: Round 12 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

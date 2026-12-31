@@ -2,7 +2,6 @@
 id: mzdgf97t
 kind: event
 lang: en
-path: /en/events/2005/bologna05/grand-prix-bologna
 title: Grand Prix - Bologna
 published: null
 column_slug: null

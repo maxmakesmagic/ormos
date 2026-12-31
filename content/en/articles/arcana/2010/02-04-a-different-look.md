@@ -2,7 +2,6 @@
 id: kqgasywz
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-04-a-different-look
 title: A Different Look
 published: '2010-02-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 14pz5251
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-12-david-rood-vs-billy-postlethwait
 title: 'Round 12: David Rood vs. Billy Postlethwait'
 published: null
 column_slug: null

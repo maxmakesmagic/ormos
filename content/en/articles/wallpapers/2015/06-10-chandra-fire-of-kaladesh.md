@@ -2,7 +2,6 @@
 id: kh9hz5d4
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/06-10-chandra-fire-of-kaladesh
 title: Chandra, Fire of Kaladesh
 published: '2015-06-10'
 column_slug: wallpapers

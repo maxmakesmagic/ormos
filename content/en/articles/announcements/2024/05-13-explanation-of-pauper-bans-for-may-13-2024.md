@@ -2,7 +2,6 @@
 id: 0ck35r4g
 kind: article
 lang: en
-path: /en/articles/announcements/2024/05-13-explanation-of-pauper-bans-for-may-13-2024
 title: Explanation of Pauper Bans for May 13, 2024
 published: '2024-05-13'
 column_slug: announcements

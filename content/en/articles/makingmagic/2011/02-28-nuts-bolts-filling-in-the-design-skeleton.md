@@ -2,7 +2,6 @@
 id: xsvfxdmp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/02-28-nuts-bolts-filling-in-the-design-skeleton
 title: 'Nuts & Bolts: Filling In the Design Skeleton'
 published: '2011-02-28'
 column_slug: makingmagic

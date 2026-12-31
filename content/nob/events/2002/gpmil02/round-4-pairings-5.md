@@ -2,7 +2,6 @@
 id: g7p4tk0e
 kind: event
 lang: nob
-path: /nob/events/2002/gpmil02/round-4-pairings-5
 title: Round 4 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bsapmn7v
 kind: article
 lang: en
-path: /en/articles/feature/2003/08-27-grandprix-shizuoka03-byes
 title: grandprix_shizuoka03_byes
 published: '2003-08-27'
 column_slug: feature

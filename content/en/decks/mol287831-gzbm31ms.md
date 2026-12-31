@@ -2,7 +2,6 @@
 id: gzbm31ms
 kind: deck
 lang: en
-path: /en/decks/mol287831-gzbm31ms
 title: Magic Online Premier Event Top 8 Decklists (mol287831)
 published: null
 event_code: null

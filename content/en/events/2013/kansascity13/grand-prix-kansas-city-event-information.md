@@ -2,7 +2,6 @@
 id: ffn5k97j
 kind: event
 lang: en
-path: /en/events/2013/kansascity13/grand-prix-kansas-city-event-information
 title: Grand Prix Kansas City Event Information
 published: null
 column_slug: null

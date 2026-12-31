@@ -2,7 +2,6 @@
 id: 1mzygavw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-21-japanese-green
 title: Japanese Green
 published: '2010-05-21'
 column_slug: daily-deck

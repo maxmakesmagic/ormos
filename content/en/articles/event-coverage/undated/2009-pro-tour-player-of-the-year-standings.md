@@ -2,7 +2,6 @@
 id: 4p05hwfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-pro-tour-player-of-the-year-standings
 title: 2009 Pro Tour Player of the Year Standings
 published: null
 column_slug: event-coverage

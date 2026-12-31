@@ -2,7 +2,6 @@
 id: ndaxt68h
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/10-vs-ken-ho
 title: 'ラウンド10: 藤田剛史 vs Ken Ho'
 published: null
 column_slug: null

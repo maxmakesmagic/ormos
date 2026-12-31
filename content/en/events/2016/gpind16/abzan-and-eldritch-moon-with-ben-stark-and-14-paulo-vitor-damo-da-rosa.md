@@ -2,7 +2,6 @@
 id: 040daq1x
 kind: event
 lang: en
-path: /en/events/2016/gpind16/abzan-and-eldritch-moon-with-ben-stark-and-14-paulo-vitor-damo-da-rosa
 title: Abzan and Eldritch Moon with Ben Stark and (14) Paulo Vitor Damo da Rosa
 published: '2016-08-27'
 column_slug: null

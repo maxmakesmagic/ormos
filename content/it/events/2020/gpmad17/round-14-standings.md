@@ -2,7 +2,6 @@
 id: v95sbrsg
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-12-10'
 column_slug: null

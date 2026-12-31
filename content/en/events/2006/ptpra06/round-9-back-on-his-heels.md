@@ -2,7 +2,6 @@
 id: hqgz16vf
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-9-back-on-his-heels
 title: 'Round 9: Back on His Heels'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t1nnmkt3
 kind: event
 lang: dan
-path: /dan/events/2022/sealed-bfz-block-mocs-2015-12-13/sealed-bfz-block-mocs
 title: Sealed BFZ Block MOCS
 published: '2015-12-13'
 column_slug: null

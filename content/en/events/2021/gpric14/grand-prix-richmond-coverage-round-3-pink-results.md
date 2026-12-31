@@ -2,7 +2,6 @@
 id: aprk67jw
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-3-pink-results
 title: Grand Prix Richmond Coverage Round 3 Pink Results
 published: '2014-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x9m8b6th
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-06-12'
 column_slug: null

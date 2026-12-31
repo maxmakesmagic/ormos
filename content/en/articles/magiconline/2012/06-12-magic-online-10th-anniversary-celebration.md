@@ -2,7 +2,6 @@
 id: 2ex45t2v
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/06-12-magic-online-10th-anniversary-celebration
 title: Magic Online 10th Anniversary Celebration!
 published: '2012-06-12'
 column_slug: magiconline

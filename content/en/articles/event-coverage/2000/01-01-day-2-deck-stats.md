@@ -2,7 +2,6 @@
 id: v7eje5s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-deck-stats
 title: Day 2 Deck Stats
 published: '2000-01-01'
 column_slug: event-coverage

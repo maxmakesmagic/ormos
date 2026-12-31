@@ -2,7 +2,6 @@
 id: 2f60neth
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-26-whose-soul-is-he-reaping
 title: Whose Soul is He Reaping?
 published: '2008-08-26'
 column_slug: arcana

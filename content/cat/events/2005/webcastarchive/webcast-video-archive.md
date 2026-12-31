@@ -2,7 +2,6 @@
 id: 4xbaw86v
 kind: event
 lang: cat
-path: /cat/events/2005/webcastarchive/webcast-video-archive
 title: Webcast Video Archive
 published: null
 column_slug: null

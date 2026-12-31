@@ -2,7 +2,6 @@
 id: 5t0gprhm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/07-19-first-impressions
 title: First Impressions
 published: '2012-07-19'
 column_slug: makingmagic

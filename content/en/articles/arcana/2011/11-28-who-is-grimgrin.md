@@ -2,7 +2,6 @@
 id: drvm13ch
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-28-who-is-grimgrin
 title: Who Is Grimgrin?
 published: '2011-11-28'
 column_slug: arcana

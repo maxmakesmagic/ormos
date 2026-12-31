@@ -2,7 +2,6 @@
 id: qd87j6b1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-decks-3
 title: Top 8 Decks
 published: '2015-12-18'
 column_slug: event-coverage

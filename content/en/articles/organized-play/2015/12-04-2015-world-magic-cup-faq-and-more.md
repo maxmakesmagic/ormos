@@ -2,7 +2,6 @@
 id: fak8j64n
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/12-04-2015-world-magic-cup-faq-and-more
 title: 2015 World Magic Cup FAQ (And More!)
 published: '2015-12-04'
 column_slug: organized-play

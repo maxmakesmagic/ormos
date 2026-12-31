@@ -2,7 +2,6 @@
 id: p69z73qk
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-13-grand-prix-prague-winning-decklist
 title: Grand Prix Prague Winning Decklist
 published: '2014-01-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rv1q5e65
 kind: event
 lang: fr
-path: /fr/events/2007/worlds06fr/portrait-de-raphael-levy
 title: Portrait de Raphaël Lévy
 published: null
 column_slug: null

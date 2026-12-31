@@ -2,7 +2,6 @@
 id: 0j3mb9sr
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-10-07'
 column_slug: null

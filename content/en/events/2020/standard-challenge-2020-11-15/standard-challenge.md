@@ -2,7 +2,6 @@
 id: vr0cc2pr
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-11-15/standard-challenge
 title: Standard Challenge
 published: '2020-11-15'
 column_slug: null

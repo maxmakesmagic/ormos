@@ -2,7 +2,6 @@
 id: pc1dkzcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-standings-archive
 title: Pro Standings Archive
 published: null
 column_slug: event-coverage

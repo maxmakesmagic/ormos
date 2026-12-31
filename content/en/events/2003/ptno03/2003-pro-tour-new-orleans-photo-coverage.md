@@ -2,7 +2,6 @@
 id: 21yn85vk
 kind: event
 lang: en
-path: /en/events/2003/ptno03/2003-pro-tour-new-orleans-photo-coverage
 title: 2003 Pro Tour New Orleans Photo Coverage
 published: null
 column_slug: null

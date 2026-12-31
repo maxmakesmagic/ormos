@@ -2,7 +2,6 @@
 id: jwynkfy1
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-the-crown-liverpool-great-britain
 title: 'Scars of Mirrodin Game Day: The Crown, Liverpool, Great Britain'
 published: null
 column_slug: null

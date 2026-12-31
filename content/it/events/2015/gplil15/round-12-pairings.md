@@ -2,7 +2,6 @@
 id: qqf2qft6
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-07-05'
 column_slug: null

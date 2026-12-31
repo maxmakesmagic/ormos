@@ -2,7 +2,6 @@
 id: d467n6zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-qualifier-decks
 title: Qualifier Decks
 published: '2003-06-21'
 column_slug: event-coverage

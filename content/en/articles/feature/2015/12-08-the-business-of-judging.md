@@ -2,7 +2,6 @@
 id: cv2jsd53
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-the-business-of-judging
 title: The Business of Judging
 published: '2015-12-08'
 column_slug: feature

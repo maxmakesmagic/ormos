@@ -2,7 +2,6 @@
 id: eack32js
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-4-teammates-to-the-death
 title: 'Round 4: Teammates to the Death'
 published: null
 column_slug: null

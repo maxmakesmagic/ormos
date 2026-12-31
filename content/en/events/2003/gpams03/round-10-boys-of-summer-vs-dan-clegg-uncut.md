@@ -2,7 +2,6 @@
 id: h1kkz6p9
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-10-boys-of-summer-vs-dan-clegg-uncut
 title: 'Round 10: Boys of Summer vs. Dan Clegg Uncut'
 published: null
 column_slug: null

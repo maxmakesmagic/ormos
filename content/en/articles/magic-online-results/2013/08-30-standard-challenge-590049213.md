@@ -2,7 +2,6 @@
 id: 5gadcwcs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-30-standard-challenge-590049213
 title: 'Standard Challenge #590049213'
 published: '2013-08-30'
 column_slug: magic-online-results

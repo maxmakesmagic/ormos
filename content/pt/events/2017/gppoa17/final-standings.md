@@ -2,7 +2,6 @@
 id: pbwsqzbx
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/final-standings
 title: Final Standings
 published: '2017-03-20'
 column_slug: null

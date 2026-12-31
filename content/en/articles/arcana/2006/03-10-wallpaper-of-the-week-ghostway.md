@@ -2,7 +2,6 @@
 id: gh66qc4a
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-10-wallpaper-of-the-week-ghostway
 title: 'Wallpaper of the Week: Ghostway'
 published: '2006-03-10'
 column_slug: arcana

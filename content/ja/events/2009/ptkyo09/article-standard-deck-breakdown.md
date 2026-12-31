@@ -2,7 +2,6 @@
 id: mr47jncy
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/article-standard-deck-breakdown
 title: 'Article : Standard Deck Breakdown ～日本勢の選択から見たスタンダード～'
 published: null
 column_slug: null

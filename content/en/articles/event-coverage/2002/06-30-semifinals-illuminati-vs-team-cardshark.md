@@ -2,7 +2,6 @@
 id: bbf82x0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-semifinals-illuminati-vs-team-cardshark
 title: 'Semifinals: Illuminati vs. Team Cardshark'
 published: '2002-06-30'
 column_slug: event-coverage

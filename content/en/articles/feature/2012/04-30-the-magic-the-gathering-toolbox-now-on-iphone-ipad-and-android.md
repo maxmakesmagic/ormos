@@ -2,7 +2,6 @@
 id: b8hq1q63
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-30-the-magic-the-gathering-toolbox-now-on-iphone-ipad-and-android
 title: 'The Magic: The Gathering Toolbox Now on iPhone, iPad, and Android'
 published: '2012-04-30'
 column_slug: feature

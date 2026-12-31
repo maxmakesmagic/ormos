@@ -2,7 +2,6 @@
 id: 74scn3b1
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ewy2gj8m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-10-glissa-control
 title: Glissa Control
 published: '2012-04-10'
 column_slug: daily-deck

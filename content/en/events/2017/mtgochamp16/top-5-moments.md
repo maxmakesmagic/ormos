@@ -2,7 +2,6 @@
 id: bqcgm7nh
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/top-5-moments
 title: Top 5 Moments
 published: '2017-03-06'
 column_slug: null

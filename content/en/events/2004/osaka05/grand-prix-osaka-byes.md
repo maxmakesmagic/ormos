@@ -2,7 +2,6 @@
 id: 93z0a9n9
 kind: event
 lang: en
-path: /en/events/2004/osaka05/grand-prix-osaka-byes
 title: Grand Prix Osaka Byes
 published: null
 column_slug: null

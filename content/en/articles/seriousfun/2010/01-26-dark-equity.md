@@ -2,7 +2,6 @@
 id: gtarsx63
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/01-26-dark-equity
 title: Dark Equity
 published: '2010-01-26'
 column_slug: seriousfun

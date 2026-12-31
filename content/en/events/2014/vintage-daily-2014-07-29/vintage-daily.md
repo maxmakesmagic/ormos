@@ -2,7 +2,6 @@
 id: 0dk2tzgc
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-07-29/vintage-daily
 title: Vintage Daily
 published: '2014-07-29'
 column_slug: null

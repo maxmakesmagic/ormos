@@ -2,7 +2,6 @@
 id: 1czhnrx5
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-pairings-by-team
 title: Round 1 Pairings (by Team)
 published: null
 column_slug: feature

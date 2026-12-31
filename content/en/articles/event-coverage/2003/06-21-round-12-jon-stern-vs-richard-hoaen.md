@@ -2,7 +2,6 @@
 id: zmmb47dw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-12-jon-stern-vs-richard-hoaen
 title: 'Round 12: Jon Stern vs. Richard Hoaen'
 published: '2003-06-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nw8z0gx7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/05-23-scratching-the-surface-of-pt-journey-into-nyx
 title: Scratching the Surface of PT Journey into Nyx
 published: '2014-05-23'
 column_slug: theweekthatwas

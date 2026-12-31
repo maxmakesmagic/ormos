@@ -2,7 +2,6 @@
 id: 294stf05
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-12-magic-online-product-updates
 title: Magic Online Product Updates
 published: '2011-10-12'
 column_slug: magiconline

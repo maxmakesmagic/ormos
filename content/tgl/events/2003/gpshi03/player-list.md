@@ -2,7 +2,6 @@
 id: jzc404a8
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/player-list
 title: Player List
 published: null
 column_slug: null

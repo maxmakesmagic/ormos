@@ -2,7 +2,6 @@
 id: t3wav2hc
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-23-clone-art
 title: Clone art
 published: '2002-10-23'
 column_slug: arcana

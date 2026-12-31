@@ -2,7 +2,6 @@
 id: deh6btjr
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

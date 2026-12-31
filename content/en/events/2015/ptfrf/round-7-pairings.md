@@ -2,7 +2,6 @@
 id: 42jpv1yk
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-02-06'
 column_slug: null

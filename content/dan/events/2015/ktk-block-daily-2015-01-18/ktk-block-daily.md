@@ -2,7 +2,6 @@
 id: bgqmh05d
 kind: event
 lang: dan
-path: /dan/events/2015/ktk-block-daily-2015-01-18/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bjm1fxrw
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-7-feature-match-eric-taylor-vs-mike-pustilnik
 title: Round 7 Feature Match - Eric Taylor vs. Mike Pustilnik
 published: null
 column_slug: null

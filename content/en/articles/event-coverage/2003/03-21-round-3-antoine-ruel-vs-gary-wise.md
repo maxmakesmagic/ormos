@@ -2,7 +2,6 @@
 id: gkmm54xp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-3-antoine-ruel-vs-gary-wise
 title: 'Round 3: Antoine Ruel vs. Gary Wise'
 published: '2003-03-21'
 column_slug: event-coverage

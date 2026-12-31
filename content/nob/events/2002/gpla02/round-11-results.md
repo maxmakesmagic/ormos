@@ -2,7 +2,6 @@
 id: ntexp0kz
 kind: event
 lang: nob
-path: /nob/events/2002/gpla02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

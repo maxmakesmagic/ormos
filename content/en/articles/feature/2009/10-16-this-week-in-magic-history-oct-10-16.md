@@ -2,7 +2,6 @@
 id: jjwv74ve
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-16-this-week-in-magic-history-oct-10-16
 title: 'This Week in Magic History: Oct 10-16'
 published: '2009-10-16'
 column_slug: feature

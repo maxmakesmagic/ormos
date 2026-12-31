@@ -2,7 +2,6 @@
 id: 6tz01zbm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-15-magic-online-shadows-over-innistrad-prerelease
 title: Magic Online Shadows over Innistrad Prerelease
 published: '2016-04-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 29ne1cem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-13-pairings
 title: Grand Prix VancouverRound 13 Pairings
 published: '2012-06-24'
 column_slug: event-coverage

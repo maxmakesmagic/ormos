@@ -2,7 +2,6 @@
 id: 15jq6n4e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/06-05-the-blade-of-goldnight
 title: The Blade of Goldnight
 published: '2012-06-05'
 column_slug: seriousfun

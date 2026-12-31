@@ -2,7 +2,6 @@
 id: tgxd0bfw
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-20-grand-prix-porto-alegre
 title: Grand Prix - Porto Alegre
 published: '2004-07-20'
 column_slug: feature

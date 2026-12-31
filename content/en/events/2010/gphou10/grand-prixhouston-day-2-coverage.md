@@ -2,7 +2,6 @@
 id: xtsnsf7r
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-day-2-coverage
 title: 'Grand Prix–Houston: Day 2 Coverage'
 published: '2010-04-04'
 column_slug: null

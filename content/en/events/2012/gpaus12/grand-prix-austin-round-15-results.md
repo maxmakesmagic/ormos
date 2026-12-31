@@ -2,7 +2,6 @@
 id: njfyk0kr
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-round-15-results
 title: Grand Prix Austin Round 15 Results
 published: '2012-01-07'
 column_slug: null

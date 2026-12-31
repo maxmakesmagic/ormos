@@ -2,7 +2,6 @@
 id: tvqeswyf
 kind: event
 lang: nob
-path: /nob/events/2013/gpcha13/grand-prix-charlotte-green-round-7-pairings
 title: Grand Prix Charlotte Green Round 7 Pairings
 published: '2013-02-23'
 column_slug: null

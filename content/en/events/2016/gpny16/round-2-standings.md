@@ -2,7 +2,6 @@
 id: 9240jy1z
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-05-07'
 column_slug: null

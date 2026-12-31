@@ -2,7 +2,6 @@
 id: wbfanch6
 kind: event
 lang: fr
-path: /fr/events/2021/vintage-daily-2014-07-23/vintage-daily
 title: Vintage Daily
 published: '2014-07-23'
 column_slug: null

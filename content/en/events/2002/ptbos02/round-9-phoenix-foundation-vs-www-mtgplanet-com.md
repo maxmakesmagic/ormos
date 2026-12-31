@@ -2,7 +2,6 @@
 id: qdbzz1t5
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-9-phoenix-foundation-vs-www-mtgplanet-com
 title: 'Round 9: Phoenix Foundation vs. www.mtgplanet.com'
 published: null
 column_slug: null

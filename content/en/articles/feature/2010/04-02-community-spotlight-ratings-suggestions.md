@@ -2,7 +2,6 @@
 id: xmssa163
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-02-community-spotlight-ratings-suggestions
 title: 'Community Spotlight: Ratings Suggestions'
 published: '2010-04-02'
 column_slug: feature

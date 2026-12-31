@@ -2,7 +2,6 @@
 id: e65wty98
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-05-aether-revolt-packaging-promos-and-planeswalker-decks
 title: Aether Revolt Packaging, Promos, and Planeswalker Decks
 published: '2016-12-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m4nqhk6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-feature-rogues-and-rainbows
 title: 'Feature: Rogues and Rainbows'
 published: '2007-04-20'
 column_slug: event-coverage

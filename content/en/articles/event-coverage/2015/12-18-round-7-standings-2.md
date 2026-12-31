@@ -2,7 +2,6 @@
 id: tw1st4k3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-standings-2
 title: Round 7 Standings
 published: '2015-12-18'
 column_slug: event-coverage

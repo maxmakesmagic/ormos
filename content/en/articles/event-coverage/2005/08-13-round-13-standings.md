@@ -2,7 +2,6 @@
 id: 29fzvvjg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-13-standings
 title: Round 13 Standings
 published: '2005-08-13'
 column_slug: event-coverage

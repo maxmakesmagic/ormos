@@ -2,7 +2,6 @@
 id: d8qfcbrf
 kind: event
 lang: jav
-path: /jav/events/2002/gputs02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

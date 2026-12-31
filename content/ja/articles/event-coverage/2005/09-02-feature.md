@@ -2,7 +2,6 @@
 id: 9cr8csty
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/09-02-feature
 title: 'Feature: スタンダード全勝デッキのできるまで'
 published: '2005-09-02'
 column_slug: event-coverage

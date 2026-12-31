@@ -2,7 +2,6 @@
 id: 79ffxv9r
 kind: event
 lang: en
-path: /en/events/2007/gpams07/grand-prix-amsterdam-top-4-draft-decklists
 title: 'Grand Prix Amsterdam: Top 4 Draft Decklists'
 published: null
 column_slug: null

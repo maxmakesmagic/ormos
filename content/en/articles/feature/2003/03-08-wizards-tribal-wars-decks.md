@@ -2,7 +2,6 @@
 id: phhsp9ps
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-08-wizards-tribal-wars-decks
 title: Wizards Tribal Wars Decks
 published: '2003-03-08'
 column_slug: feature

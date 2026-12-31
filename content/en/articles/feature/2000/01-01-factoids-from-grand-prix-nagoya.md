@@ -2,7 +2,6 @@
 id: ycvpdv5b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-factoids-from-grand-prix-nagoya
 title: Factoids from Grand Prix Nagoya
 published: '2000-01-01'
 column_slug: feature

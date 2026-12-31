@@ -2,7 +2,6 @@
 id: a2fc4hcz
 kind: event
 lang: it
-path: /it/events/2009/gptam09/grand-prix-tampa-2009-round-6-results
 title: 'Grand Prix Tampa 2009: Round 6 Results'
 published: '2009-10-24'
 column_slug: null

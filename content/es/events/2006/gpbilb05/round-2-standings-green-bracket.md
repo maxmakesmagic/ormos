@@ -2,7 +2,6 @@
 id: c0gbw6m9
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-2-standings-green-bracket
 title: Round 2 Standings (Green Bracket)
 published: null
 column_slug: null

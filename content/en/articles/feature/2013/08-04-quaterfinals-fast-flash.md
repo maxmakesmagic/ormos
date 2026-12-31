@@ -2,7 +2,6 @@
 id: gj8jm072
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-quaterfinals-fast-flash
 title: 'Quaterfinals: Fast Flash'
 published: '2013-08-04'
 column_slug: feature

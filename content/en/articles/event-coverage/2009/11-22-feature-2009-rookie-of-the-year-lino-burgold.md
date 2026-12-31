@@ -2,7 +2,6 @@
 id: pez2vb5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-feature-2009-rookie-of-the-year-lino-burgold
 title: 'Feature: 2009 Rookie of the Year Lino Burgold'
 published: '2009-11-22'
 column_slug: event-coverage

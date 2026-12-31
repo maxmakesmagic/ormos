@@ -2,7 +2,6 @@
 id: 17cj8fej
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-07-an-update-on-generative-ai-tools-and-magic
 title: An Update on Generative AI Tools and Magic
 published: '2024-01-07'
 column_slug: announcements

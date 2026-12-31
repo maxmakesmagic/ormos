@@ -2,7 +2,6 @@
 id: 6dphwg5j
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rqegfqx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-12-walking-the-planes-hes-not-that-good-anymore
 title: 'Walking the Planes: He''s Not That Good Anymore'
 published: '2013-09-12'
 column_slug: daily-deck

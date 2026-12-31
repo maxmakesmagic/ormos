@@ -2,7 +2,6 @@
 id: exm2e9a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-results-15
 title: Semifinal Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s74t54gq
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-5-martin-juza-vs-5-owen-turtenwald
 title: 'ROUND 5: MARTIN JUZA VS. (5) OWEN TURTENWALD'
 published: '2014-08-02'
 column_slug: null

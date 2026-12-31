@@ -2,7 +2,6 @@
 id: bvd6dm4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-feature-drafting-with-jon-finkel
 title: 'Feature: Drafting with Jon Finkel'
 published: '2012-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ct0k4af2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-draft-1-miguel-folgado
 title: 'Draft 1: Miguel Folgado'
 published: '2002-03-24'
 column_slug: event-coverage

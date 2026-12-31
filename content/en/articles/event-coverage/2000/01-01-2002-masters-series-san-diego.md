@@ -2,7 +2,6 @@
 id: kr2ymh4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2002-masters-series-san-diego
 title: 2002 Masters Series San Diego
 published: '2000-01-01'
 column_slug: event-coverage

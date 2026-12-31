@@ -2,7 +2,6 @@
 id: g5mk3xq4
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/07-21-dominaria-united-variant-card-image-gallery
 title: Dominaria United Variant Card Image Gallery
 published: '2022-07-21'
 column_slug: card-image-gallery

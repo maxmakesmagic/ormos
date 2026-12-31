@@ -2,7 +2,6 @@
 id: m8jsr9kb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-feature-pack-draft-wrap-up
 title: 'Feature: Pack Draft Wrap-Up'
 published: '2004-05-11'
 column_slug: event-coverage

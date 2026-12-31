@@ -2,7 +2,6 @@
 id: e60kq18z
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-12-on-the-rise-part-iii
 title: On the Rise, Part III
 published: '2010-04-12'
 column_slug: feature

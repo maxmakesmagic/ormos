@@ -2,7 +2,6 @@
 id: 8p5g8e98
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-09-branded
 title: Branded!
 published: '2005-09-09'
 column_slug: feature

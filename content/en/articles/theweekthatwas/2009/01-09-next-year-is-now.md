@@ -2,7 +2,6 @@
 id: exfryfxk
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/01-09-next-year-is-now
 title: Next Year is Now
 published: '2009-01-09'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: ksckqcsn
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/07-16-lands-under-firethe-new-modern
 title: Lands Under Fire—The New Modern
 published: '2015-07-16'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: qxw0kara
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-26-wallpaper-of-the-week-sunbond
 title: 'Wallpaper of the Week: Sunbond'
 published: '2014-03-26'
 column_slug: feature

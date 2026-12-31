@@ -2,7 +2,6 @@
 id: r193rg1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-day-2-player-list
 title: Day 2 Player List
 published: '2005-11-30'
 column_slug: event-coverage

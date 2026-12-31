@@ -2,7 +2,6 @@
 id: nr8gg4j5
 kind: event
 lang: nob
-path: /nob/events/2015/gpliv15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-03-07'
 column_slug: null

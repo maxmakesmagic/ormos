@@ -2,7 +2,6 @@
 id: 7amjq2rr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-auction-of-the-people-behind-the-scenes
 title: 'Auction of the People: Behind the Scenes'
 published: '2015-09-02'
 column_slug: event-coverage

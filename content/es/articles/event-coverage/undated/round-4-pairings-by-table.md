@@ -2,7 +2,6 @@
 id: baskyf2d
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-4-pairings-by-table
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: event-coverage

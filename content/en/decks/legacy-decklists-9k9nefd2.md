@@ -2,7 +2,6 @@
 id: 9k9nefd2
 kind: deck
 lang: en
-path: /en/decks/legacy-decklists-9k9nefd2
 title: Legacy Decklists
 published: 2016-05-11
 event_code: null

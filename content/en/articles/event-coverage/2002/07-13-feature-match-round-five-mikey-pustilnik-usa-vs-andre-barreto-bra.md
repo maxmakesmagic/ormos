@@ -2,7 +2,6 @@
 id: cg7w3dxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-feature-match-round-five-mikey-pustilnik-usa-vs-andre-barreto-bra
 title: 'Feature Match Round Five: Mikey Pustilnik (USA) vs. Andre Barreto (BRA)'
 published: '2002-07-13'
 column_slug: event-coverage

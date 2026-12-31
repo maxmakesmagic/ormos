@@ -2,7 +2,6 @@
 id: 6m519srt
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-05-08'
 column_slug: null

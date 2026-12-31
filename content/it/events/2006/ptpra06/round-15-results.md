@@ -2,7 +2,6 @@
 id: rbxpjyzz
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

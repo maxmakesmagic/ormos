@@ -2,7 +2,6 @@
 id: ndzscwqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-03-walking-to-houston-week-four
 title: 'Walking to Houston: Week Four'
 published: '2002-09-03'
 column_slug: event-coverage

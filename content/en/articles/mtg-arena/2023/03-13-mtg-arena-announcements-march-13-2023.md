@@ -2,7 +2,6 @@
 id: daehmd8s
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-13-mtg-arena-announcements-march-13-2023
 title: MTG Arena Announcements, March 13, 2023
 published: '2023-03-13'
 column_slug: mtg-arena

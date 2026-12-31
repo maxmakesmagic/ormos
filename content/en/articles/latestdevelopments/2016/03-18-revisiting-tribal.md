@@ -2,7 +2,6 @@
 id: 15tsx8xx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/03-18-revisiting-tribal
 title: Revisiting Tribal
 published: '2016-03-18'
 column_slug: latestdevelopments

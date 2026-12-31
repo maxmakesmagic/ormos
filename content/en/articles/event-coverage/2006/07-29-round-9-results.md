@@ -2,7 +2,6 @@
 id: 4r5n2t21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-9-results
 title: Round 9 Results
 published: '2006-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fdryh349
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/07-24-odds-ends-hour-of-devastation-part-1
 title: 'Odds & Ends: Hour of Devastation, Part 1'
 published: '2017-07-24'
 column_slug: makingmagic

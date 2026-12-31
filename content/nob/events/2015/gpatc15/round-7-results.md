@@ -2,7 +2,6 @@
 id: acqmkhx5
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-05-09'
 column_slug: null

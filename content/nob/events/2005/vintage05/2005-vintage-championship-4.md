@@ -2,7 +2,6 @@
 id: 93vhntsk
 kind: event
 lang: nob
-path: /nob/events/2005/vintage05/2005-vintage-championship-4
 title: 2005 Vintage Championship
 published: '2005-08-29'
 column_slug: null

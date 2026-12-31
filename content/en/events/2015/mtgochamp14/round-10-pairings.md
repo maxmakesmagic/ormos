@@ -2,7 +2,6 @@
 id: gvh11djq
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-16'
 column_slug: null

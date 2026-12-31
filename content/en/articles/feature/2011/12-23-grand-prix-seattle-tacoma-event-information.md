@@ -2,7 +2,6 @@
 id: rt2qaans
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-23-grand-prix-seattle-tacoma-event-information
 title: Grand Prix Seattle-Tacoma Event Information
 published: '2011-12-23'
 column_slug: feature

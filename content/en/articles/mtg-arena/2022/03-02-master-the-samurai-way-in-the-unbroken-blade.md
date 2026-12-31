@@ -2,7 +2,6 @@
 id: 23j1c4j7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-02-master-the-samurai-way-in-the-unbroken-blade
 title: Master the Samurai Way in The Unbroken Blade
 published: '2022-03-02'
 column_slug: mtg-arena

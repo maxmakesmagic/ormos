@@ -2,7 +2,6 @@
 id: faj66cv3
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

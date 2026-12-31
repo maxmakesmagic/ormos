@@ -2,7 +2,6 @@
 id: s8p5fwap
 kind: deck
 lang: en
-path: /en/decks/mol274635-s8p5fwap
 title: Magic Online Premier Event Top 8 Decklists (mol274635)
 published: null
 event_code: null

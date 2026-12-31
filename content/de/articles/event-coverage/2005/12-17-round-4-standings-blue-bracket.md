@@ -2,7 +2,6 @@
 id: vv708kn1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-4-standings-blue-bracket
 title: Round 4 Standings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

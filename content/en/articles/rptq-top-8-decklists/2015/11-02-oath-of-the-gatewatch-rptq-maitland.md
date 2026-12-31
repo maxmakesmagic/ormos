@@ -2,7 +2,6 @@
 id: yswxtyer
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-02-oath-of-the-gatewatch-rptq-maitland
 title: Oath of the Gatewatch RPTQ Maitland
 published: '2015-11-02'
 column_slug: rptq-top-8-decklists

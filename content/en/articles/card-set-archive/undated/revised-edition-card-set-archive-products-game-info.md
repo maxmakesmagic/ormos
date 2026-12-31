@@ -2,7 +2,6 @@
 id: fr2hgxek
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/revised-edition-card-set-archive-products-game-info
 title: REVISED EDITION - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: 4en3534b
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-9-pairings
 title: 'Grand Prix–Houston: Round 9 Pairings'
 published: '2010-04-03'
 column_slug: null

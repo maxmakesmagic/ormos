@@ -2,7 +2,6 @@
 id: m4z592wp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-scott-johns-vs-kamiel-cornelissen
 title: 'Round 1 Feature Match: Scott Johns vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

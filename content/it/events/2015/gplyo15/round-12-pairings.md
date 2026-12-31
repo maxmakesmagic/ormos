@@ -2,7 +2,6 @@
 id: 8xpc506f
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-12-pairings
 title: Round 12 Pairings
 published: '2015-11-01'
 column_slug: null

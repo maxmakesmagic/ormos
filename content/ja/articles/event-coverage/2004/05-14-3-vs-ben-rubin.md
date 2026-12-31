@@ -2,7 +2,6 @@
 id: 1fa5qhte
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-14-3-vs-ben-rubin
 title: ラウンド 3：大礒 正嗣 vs. Ben Rubin
 published: '2004-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eq0r4y90
 kind: event
 lang: de
-path: /de/events/2004/gporl04/live-coverage-of-2004-grand-prix-orlando-9
 title: Live Coverage of 2004 Grand Prix Orlando
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a02k4fcj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/01-14-silent-stick
 title: Silent Stick
 published: '2005-01-14'
 column_slug: buildingonabudget

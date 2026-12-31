@@ -2,7 +2,6 @@
 id: gvd8hdbx
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-04-19'
 column_slug: null

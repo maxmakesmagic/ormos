@@ -2,7 +2,6 @@
 id: tkbp65rw
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-12
 title: Results Round 12
 published: '2008-11-21'
 column_slug: null

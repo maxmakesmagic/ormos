@@ -2,7 +2,6 @@
 id: q9b44hzy
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-11-11'
 column_slug: null

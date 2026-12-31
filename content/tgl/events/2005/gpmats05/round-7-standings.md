@@ -2,7 +2,6 @@
 id: ekq4022d
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

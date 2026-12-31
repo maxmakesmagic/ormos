@@ -2,7 +2,6 @@
 id: kg2kvxrc
 kind: event
 lang: en
-path: /en/events/2003/gppra03/top-8-draft-jelger-wiegersma-and-anton-jonsson
 title: 'Top 8 Draft: Jelger Wiegersma and Anton Jonsson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n8hf40b8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-8-results
 title: Round 8 Results
 published: '2008-05-23'
 column_slug: event-coverage

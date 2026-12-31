@@ -2,7 +2,6 @@
 id: f3s3kfpj
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/01-31-the-evolution-of-time-spiral-block-constructed
 title: The Evolution of Time Spiral Block Constructed
 published: '2007-01-31'
 column_slug: onlinetech

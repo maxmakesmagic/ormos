@@ -2,7 +2,6 @@
 id: 7h0xp0k3
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/05-27-commander-legends-battle-for-baldurs-gate-card-image-gallery
 title: 'Commander Legends: Battle for Baldur''s Gate Card Image Gallery'
 published: '2022-05-27'
 column_slug: card-image-gallery

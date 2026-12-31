@@ -2,7 +2,6 @@
 id: eabk8n7x
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-deck-tech-demons-and-dragons-with-lukas-jaklovsky
 title: 'Video Deck Tech: Demons and Dragons with Lukas Jaklovsky'
 published: '2013-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rstz2r8m
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-07-pro-toursan-juan-in-review-2
 title: Pro Tour–San Juan in Review
 published: '2010-06-07'
 column_slug: feature

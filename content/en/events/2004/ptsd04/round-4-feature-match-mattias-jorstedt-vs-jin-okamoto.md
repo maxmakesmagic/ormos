@@ -2,7 +2,6 @@
 id: p9p1tbnv
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-4-feature-match-mattias-jorstedt-vs-jin-okamoto
 title: 'Round 4 Feature Match: Mattias Jorstedt vs. Jin Okamoto'
 published: null
 column_slug: null

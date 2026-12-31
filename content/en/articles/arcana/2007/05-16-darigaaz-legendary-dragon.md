@@ -2,7 +2,6 @@
 id: jjwzsqgg
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-16-darigaaz-legendary-dragon
 title: Darigaaz, Legendary Dragon
 published: '2007-05-16'
 column_slug: arcana

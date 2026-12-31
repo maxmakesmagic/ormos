@@ -2,7 +2,6 @@
 id: nvffrzca
 kind: event
 lang: de
-path: /de/events/2012/gpsj12/grand-prix-san-jose-round-5-results
 title: Grand Prix San Jose Round 5 Results
 published: '2012-10-13'
 column_slug: null

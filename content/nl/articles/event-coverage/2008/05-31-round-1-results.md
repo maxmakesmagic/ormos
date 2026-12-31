@@ -2,7 +2,6 @@
 id: fbmf5nm8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-1-results
 title: Round 1 Results
 published: '2008-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mefvq9zp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/cheon-conquers-in-krakow
 title: Cheon Conquers in Krakow
 published: null
 column_slug: event-coverage

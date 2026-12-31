@@ -2,7 +2,6 @@
 id: v1003nvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-william-jensen-vs-steve-omahoney-schwartz
 title: 'Round 10 Feature Match: William Jensen vs. Steve O''Mahoney-Schwartz'
 published: '2015-12-16'
 column_slug: event-coverage

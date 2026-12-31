@@ -2,7 +2,6 @@
 id: jypxa7zw
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-12-05'
 column_slug: null

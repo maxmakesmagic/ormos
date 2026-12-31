@@ -2,7 +2,6 @@
 id: 7qmpk7v3
 kind: event
 lang: dan
-path: /dan/events/2021/standard-daily-2015-11-29/standard-daily
 title: Standard Daily
 published: '2015-11-29'
 column_slug: null

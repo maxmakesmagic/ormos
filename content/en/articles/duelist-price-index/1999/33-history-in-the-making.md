@@ -2,7 +2,6 @@
 id: e84070ca
 kind: article
 lang: en
-path: /en/articles/duelist-price-index/1999/33-history-in-the-making
 title: History in the Making
 published: '1999'
 column_slug: duelist-price-index

@@ -2,7 +2,6 @@
 id: qc55xwnf
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-02-22'
 column_slug: null

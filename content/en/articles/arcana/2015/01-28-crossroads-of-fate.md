@@ -2,7 +2,6 @@
 id: b5275tjp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-28-crossroads-of-fate
 title: Crossroads of Fate
 published: '2015-01-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 858hpnyy
 kind: event
 lang: en
-path: /en/events/2015/ptori/meet-the-2014-15-player-and-rookie-of-the-year
 title: Meet the 2014-15 Player and Rookie of the Year
 published: '2015-08-02'
 column_slug: null

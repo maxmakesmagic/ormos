@@ -2,7 +2,6 @@
 id: bgs3v0xe
 kind: event
 lang: en
-path: /en/events/2004/atlanta05/2005-pro-touratlanta
 title: 2005 Pro Tour–Atlanta
 published: null
 column_slug: null

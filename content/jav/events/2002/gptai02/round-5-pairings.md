@@ -2,7 +2,6 @@
 id: 92833yw8
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

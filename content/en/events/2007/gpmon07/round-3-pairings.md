@@ -2,7 +2,6 @@
 id: s58b46g1
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

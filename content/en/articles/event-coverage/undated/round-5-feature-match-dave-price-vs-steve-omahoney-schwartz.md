@@ -2,7 +2,6 @@
 id: mx9w2de2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-dave-price-vs-steve-omahoney-schwartz
 title: 'Round 5 Feature Match: Dave Price vs. Steve O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

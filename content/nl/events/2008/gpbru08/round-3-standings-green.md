@@ -2,7 +2,6 @@
 id: ja9dv1jz
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-3-standings-green
 title: Round 3 Standings (Green)
 published: null
 column_slug: null

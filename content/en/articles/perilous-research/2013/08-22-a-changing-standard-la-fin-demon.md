@@ -2,7 +2,6 @@
 id: h3dwm20w
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/08-22-a-changing-standard-la-fin-demon
 title: 'A Changing Standard: La Fin De''mon'
 published: '2013-08-22'
 column_slug: perilous-research

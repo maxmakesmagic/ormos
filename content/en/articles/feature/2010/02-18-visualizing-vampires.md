@@ -2,7 +2,6 @@
 id: dsndtewk
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-18-visualizing-vampires
 title: Visualizing Vampires
 published: '2010-02-18'
 column_slug: feature

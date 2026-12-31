@@ -2,7 +2,6 @@
 id: 1bdp7kef
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

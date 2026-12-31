@@ -2,7 +2,6 @@
 id: x2wmnfv7
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-04-19'
 column_slug: null

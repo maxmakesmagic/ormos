@@ -2,7 +2,6 @@
 id: 3g65g00m
 kind: event
 lang: en
-path: /en/events/2003/engnat03/draft-with-oliver-schneider
 title: Draft with Oliver Schneider
 published: null
 column_slug: null

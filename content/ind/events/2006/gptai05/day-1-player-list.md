@@ -2,7 +2,6 @@
 id: r6gfxjs9
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

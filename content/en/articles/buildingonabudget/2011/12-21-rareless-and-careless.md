@@ -2,7 +2,6 @@
 id: 5qbadk00
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/12-21-rareless-and-careless
 title: Rareless and Careless
 published: '2011-12-21'
 column_slug: buildingonabudget

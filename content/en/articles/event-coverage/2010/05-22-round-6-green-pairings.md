@@ -2,7 +2,6 @@
 id: qhh70htq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-6-green-pairings
 title: Round 6 Green Pairings
 published: '2010-05-22'
 column_slug: event-coverage

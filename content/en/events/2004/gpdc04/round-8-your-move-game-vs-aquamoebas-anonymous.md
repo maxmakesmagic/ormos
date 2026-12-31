@@ -2,7 +2,6 @@
 id: ghsks81t
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-8-your-move-game-vs-aquamoebas-anonymous
 title: 'Round 8: Your Move Game vs. Aquamoebas Anonymous'
 published: null
 column_slug: null

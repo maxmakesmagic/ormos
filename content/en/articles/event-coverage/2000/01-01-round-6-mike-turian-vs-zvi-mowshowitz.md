@@ -2,7 +2,6 @@
 id: zksn9ttt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-mike-turian-vs-zvi-mowshowitz
 title: 'Round 6: Mike Turian vs. Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 782t6zq2
 kind: event
 lang: lat
-path: /lat/events/2006/ptkob06/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

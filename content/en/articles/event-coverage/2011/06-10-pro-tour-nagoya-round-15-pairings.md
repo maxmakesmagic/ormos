@@ -2,7 +2,6 @@
 id: tv3we108
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-15-pairings
 title: Pro Tour Nagoya Round 15 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

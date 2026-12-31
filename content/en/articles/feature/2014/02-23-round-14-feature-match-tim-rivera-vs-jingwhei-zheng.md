@@ -2,7 +2,6 @@
 id: stefe5bw
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-round-14-feature-match-tim-rivera-vs-jingwhei-zheng
 title: 'ROUND 14 FEATURE MATCH: TIM RIVERA VS. JINGWHEI ZHENG'
 published: '2014-02-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q57y50kq
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-21-boddy-red
 title: Boddy Red
 published: '2009-04-21'
 column_slug: feature

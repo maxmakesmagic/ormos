@@ -2,7 +2,6 @@
 id: g4rzma97
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/05-05-journey-into-nyx-championships-begin-may-28
 title: Journey into Nyx Championships Begin May 28
 published: '2014-05-05'
 column_slug: magiconline

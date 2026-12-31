@@ -2,7 +2,6 @@
 id: hdqtb2xv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-team-composition
 title: Gateway Team Composition
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qbt7az2r
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-01-28'
 column_slug: null

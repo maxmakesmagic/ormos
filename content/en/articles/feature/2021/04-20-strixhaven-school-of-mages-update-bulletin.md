@@ -2,7 +2,6 @@
 id: 3db5k3b0
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-20-strixhaven-school-of-mages-update-bulletin
 title: 'Strixhaven: School of Mages Update Bulletin'
 published: '2021-04-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7ncf387j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-30-video-feature-finals-highlights
 title: 'Video Feature: Finals Highlights'
 published: '2010-05-30'
 column_slug: event-coverage

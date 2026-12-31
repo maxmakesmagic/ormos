@@ -2,7 +2,6 @@
 id: tk6vzkwp
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 21yfw611
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-22-naya-leas-presence
 title: Naya-lea's Presence
 published: '2014-01-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8p4k0jw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-six-feature-match-daniel-meadors-vs-brian-spencer
 title: 'Round Six Feature Match: Daniel Meadors vs. Brian Spencer'
 published: '2003-08-17'
 column_slug: event-coverage

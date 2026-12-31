@@ -2,7 +2,6 @@
 id: 606902e1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/07-23-backdraft
 title: Backdraft
 published: '2013-07-23'
 column_slug: seriousfun

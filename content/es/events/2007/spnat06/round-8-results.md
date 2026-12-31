@@ -2,7 +2,6 @@
 id: d4rfae71
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

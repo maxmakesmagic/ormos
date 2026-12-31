@@ -2,7 +2,6 @@
 id: 3yvfyxg7
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-2-standings-blue-bracket
 title: Round 2 Standings (Blue Bracket)
 published: null
 column_slug: null

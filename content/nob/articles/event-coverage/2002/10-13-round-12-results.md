@@ -2,7 +2,6 @@
 id: pbr9gqpz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-12-results
 title: Round 12 Results
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: an83c5qv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tournaments-and-events-schedule
 title: Tournaments and Events Schedule
 published: null
 column_slug: event-coverage

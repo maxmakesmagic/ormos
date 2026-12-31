@@ -2,7 +2,6 @@
 id: 8cca6yfv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/07-09-painted-into-a-corner
 title: Painted into a Corner
 published: '2004-07-09'
 column_slug: latestdevelopments

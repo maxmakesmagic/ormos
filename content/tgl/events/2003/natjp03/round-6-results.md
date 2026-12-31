@@ -2,7 +2,6 @@
 id: zc6rhsr9
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

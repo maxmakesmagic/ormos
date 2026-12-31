@@ -2,7 +2,6 @@
 id: 9rfvw2qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-grand-prix-naples-recap
 title: Grand Prix Naples Recap
 published: '2002-04-07'
 column_slug: event-coverage

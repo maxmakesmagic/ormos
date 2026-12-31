@@ -2,7 +2,6 @@
 id: vmy1pvdf
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-24-draft-simulator-8-24-2009
 title: 'Draft Simulator: 8/24/2009'
 published: '2009-08-24'
 column_slug: feature

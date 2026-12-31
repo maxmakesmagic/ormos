@@ -2,7 +2,6 @@
 id: 8jm502jm
 kind: event
 lang: sna
-path: /sna/events/2003/natjp03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

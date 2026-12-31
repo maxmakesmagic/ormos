@@ -2,7 +2,6 @@
 id: 8zmng4pd
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/04-05-power-vs-reliability
 title: Power vs. Reliability
 published: '2004-04-05'
 column_slug: limitedinformation

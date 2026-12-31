@@ -2,7 +2,6 @@
 id: 9zyt0bp1
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-9-antonio-de-rosa-vs-richard-hoaen
 title: 'Round 9: Antonio de Rosa vs. Richard Hoaen'
 published: null
 column_slug: null

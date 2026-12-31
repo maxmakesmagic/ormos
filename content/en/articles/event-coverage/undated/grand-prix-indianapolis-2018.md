@@ -2,7 +2,6 @@
 id: s59preh9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-indianapolis-2018
 title: Grand Prix Indianapolis 2018
 published: null
 column_slug: event-coverage

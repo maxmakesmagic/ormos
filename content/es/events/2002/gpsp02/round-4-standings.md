@@ -2,7 +2,6 @@
 id: ddjrm1f4
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

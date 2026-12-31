@@ -2,7 +2,6 @@
 id: f1xpq40e
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-5-standings-green-bracket
 title: Round 5 Standings (Green Bracket)
 published: null
 column_slug: null

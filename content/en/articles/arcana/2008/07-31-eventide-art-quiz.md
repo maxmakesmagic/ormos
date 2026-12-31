@@ -2,7 +2,6 @@
 id: 2rs0n1kr
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-31-eventide-art-quiz
 title: Eventide Art Quiz
 published: '2008-07-31'
 column_slug: arcana

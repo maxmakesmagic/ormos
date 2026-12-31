@@ -2,7 +2,6 @@
 id: k2gf33r7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-12-results
 title: Round 12 Results
 published: '2004-05-30'
 column_slug: event-coverage

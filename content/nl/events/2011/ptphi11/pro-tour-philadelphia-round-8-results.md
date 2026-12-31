@@ -2,7 +2,6 @@
 id: 76eb9skk
 kind: event
 lang: nl
-path: /nl/events/2011/ptphi11/pro-tour-philadelphia-round-8-results
 title: Pro Tour Philadelphia Round 8 Results
 published: '2011-09-02'
 column_slug: null

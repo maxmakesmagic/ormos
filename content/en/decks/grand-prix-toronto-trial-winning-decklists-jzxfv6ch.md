@@ -2,7 +2,6 @@
 id: jzxfv6ch
 kind: deck
 lang: en
-path: /en/decks/grand-prix-toronto-trial-winning-decklists-jzxfv6ch
 title: Grand Prix Toronto – Trial-Winning Decklists
 published: 2015-05-02
 event_code: null

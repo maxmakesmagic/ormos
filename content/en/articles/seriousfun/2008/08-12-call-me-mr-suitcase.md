@@ -2,7 +2,6 @@
 id: fdb1800p
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/08-12-call-me-mr-suitcase
 title: Call Me Mr. Suitcase
 published: '2008-08-12'
 column_slug: seriousfun

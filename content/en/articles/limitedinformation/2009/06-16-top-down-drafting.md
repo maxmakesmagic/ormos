@@ -2,7 +2,6 @@
 id: b0y02xqk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/06-16-top-down-drafting
 title: Top-Down Drafting
 published: '2009-06-16'
 column_slug: limitedinformation

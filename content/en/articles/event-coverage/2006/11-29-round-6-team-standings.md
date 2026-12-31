@@ -2,7 +2,6 @@
 id: g3jxn6wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-6-team-standings
 title: Round 6 Team Standings
 published: '2006-11-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fy0heczc
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-01-magicthegathering-com-goes-premium-2
 title: magicthegathering.com Goes Premium
 published: '2005-04-01'
 column_slug: feature

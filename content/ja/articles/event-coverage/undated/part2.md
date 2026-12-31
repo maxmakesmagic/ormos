@@ -2,7 +2,6 @@
 id: 93qb98kh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/part2
 title: 世界選手権レポート Part2
 published: null
 column_slug: event-coverage

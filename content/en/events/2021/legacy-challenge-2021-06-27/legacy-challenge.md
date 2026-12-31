@@ -2,7 +2,6 @@
 id: tt897dzc
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-06-27/legacy-challenge
 title: Legacy Challenge
 published: '2021-06-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sg8t6wd2
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z5q7gxg3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-2009-world-championships-team-3-results
 title: '2009 World Championships: Team 3 Results'
 published: '2009-11-21'
 column_slug: event-coverage

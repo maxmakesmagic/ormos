@@ -2,7 +2,6 @@
 id: 4zpfpfd1
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-07-the-holiday-cube-is-now-the-vintage-cube
 title: The Holiday Cube is Now the Vintage Cube
 published: '2015-12-07'
 column_slug: magiconline

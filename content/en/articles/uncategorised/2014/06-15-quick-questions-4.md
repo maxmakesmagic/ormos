@@ -2,7 +2,6 @@
 id: rpmdfvxt
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2014-06-15'
 column_slug: uncategorised

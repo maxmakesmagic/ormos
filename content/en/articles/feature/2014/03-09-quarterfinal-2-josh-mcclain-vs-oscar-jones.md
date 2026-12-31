@@ -2,7 +2,6 @@
 id: kc0m3dzk
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-quarterfinal-2-josh-mcclain-vs-oscar-jones
 title: QUARTERFINAL 2 - JOSH MCCLAIN VS. OSCAR JONES
 published: '2014-03-09'
 column_slug: feature

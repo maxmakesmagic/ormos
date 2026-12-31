@@ -2,7 +2,6 @@
 id: wskvev4d
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-06-19/pauper-challenge
 title: Pauper Challenge
 published: '2017-06-19'
 column_slug: null

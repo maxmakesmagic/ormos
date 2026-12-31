@@ -2,7 +2,6 @@
 id: bz76096z
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-4-results
 title: Round 4 Results
 published: '2018-01-25'
 column_slug: null

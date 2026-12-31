@@ -2,7 +2,6 @@
 id: q5eamfdq
 kind: event
 lang: en
-path: /en/events/2003/ptven03/day-2-metagame
 title: Day 2 Metagame
 published: null
 column_slug: null

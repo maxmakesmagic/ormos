@@ -2,7 +2,6 @@
 id: mh6tkh26
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-08-26'
 column_slug: null

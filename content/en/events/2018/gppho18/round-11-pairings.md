@@ -2,7 +2,6 @@
 id: hr3wfjk0
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-03-15'
 column_slug: null

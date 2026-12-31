@@ -2,7 +2,6 @@
 id: thc30y33
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-01-the-power-of-theft
 title: The Power of Theft
 published: '2012-02-01'
 column_slug: seriousfun

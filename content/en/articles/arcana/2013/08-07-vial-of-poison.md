@@ -2,7 +2,6 @@
 id: yypec53t
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-07-vial-of-poison
 title: Vial of Poison
 published: '2013-08-07'
 column_slug: arcana

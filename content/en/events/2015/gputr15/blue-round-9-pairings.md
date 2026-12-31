@@ -2,7 +2,6 @@
 id: kseyg1gj
 kind: event
 lang: en
-path: /en/events/2015/gputr15/blue-round-9-pairings
 title: BLUE ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

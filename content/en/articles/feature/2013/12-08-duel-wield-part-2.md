@@ -2,7 +2,6 @@
 id: fmsryses
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-duel-wield-part-2
 title: Duel Wield, Part 2
 published: '2013-12-08'
 column_slug: feature

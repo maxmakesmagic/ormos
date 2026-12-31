@@ -2,7 +2,6 @@
 id: ep1zgyvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-3-diego-ostrovich-and-gary-wise-vs-carlos-romao-and-eivind-nitter
 title: 'Round 3: Diego Ostrovich and Gary Wise vs. Carlos Romao and Eivind Nitter'
 published: '2002-10-18'
 column_slug: event-coverage

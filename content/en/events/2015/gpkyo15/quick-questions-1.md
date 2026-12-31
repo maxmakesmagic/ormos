@@ -2,7 +2,6 @@
 id: pce6w0vg
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quick-questions-1
 title: 'Quick Questions #1'
 published: '2015-04-17'
 column_slug: null

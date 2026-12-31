@@ -2,7 +2,6 @@
 id: 1r7e0ncr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/07-18-spirit-flames-the-allure-of-lure
 title: 'Spirit Flames: The Allure of Lure'
 published: '2005-07-18'
 column_slug: buildingonabudget

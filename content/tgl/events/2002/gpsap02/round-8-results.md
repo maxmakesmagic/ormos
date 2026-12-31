@@ -2,7 +2,6 @@
 id: cadq7wkd
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

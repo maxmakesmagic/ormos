@@ -2,7 +2,6 @@
 id: 0vc8jdxg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/11-06-booster-draft-basics
 title: Booster Draft Basics
 published: '2013-11-06'
 column_slug: limitedinformation

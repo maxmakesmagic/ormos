@@ -2,7 +2,6 @@
 id: en191m5g
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-10-oracle-changes
 title: Oracle Changes
 published: '2020-04-10'
 column_slug: feature

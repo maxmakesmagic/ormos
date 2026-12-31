@@ -2,7 +2,6 @@
 id: 5re4dr9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-30-final-every-angle-covered
 title: 'Final: Every Angle Covered'
 published: '2014-03-30'
 column_slug: event-coverage

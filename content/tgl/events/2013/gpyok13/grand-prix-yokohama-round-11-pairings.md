@@ -2,7 +2,6 @@
 id: 916jeedk
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-11-pairings
 title: Grand Prix Yokohama Round 11 Pairings
 published: '2013-03-03'
 column_slug: null

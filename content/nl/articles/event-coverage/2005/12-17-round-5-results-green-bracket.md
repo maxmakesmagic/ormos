@@ -2,7 +2,6 @@
 id: janf33ss
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-5-results-green-bracket
 title: Round 5 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

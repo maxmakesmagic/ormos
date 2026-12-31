@@ -2,7 +2,6 @@
 id: pyrn7xhr
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-5-pairings-blue
 title: Grand Prix Turin Round 5 Pairings (Blue)
 published: '2012-03-31'
 column_slug: null

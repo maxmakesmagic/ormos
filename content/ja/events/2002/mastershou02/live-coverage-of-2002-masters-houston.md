@@ -2,7 +2,6 @@
 id: 7vg71zkw
 kind: event
 lang: ja
-path: /ja/events/2002/mastershou02/live-coverage-of-2002-masters-houston
 title: Live Coverage of 2002 Masters Houston
 published: '2002-11-09'
 column_slug: null

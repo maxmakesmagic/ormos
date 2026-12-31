@@ -2,7 +2,6 @@
 id: jnqc5c01
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-10-results
 title: Grand Prix Nashville Round 10 Results
 published: '2012-03-18'
 column_slug: null

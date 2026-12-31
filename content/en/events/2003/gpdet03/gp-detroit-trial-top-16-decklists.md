@@ -2,7 +2,6 @@
 id: wz5hkwq0
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/gp-detroit-trial-top-16-decklists
 title: GP Detroit Trial - Top 16 Decklists
 published: null
 column_slug: null

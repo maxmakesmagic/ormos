@@ -2,7 +2,6 @@
 id: vahsekpb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-8-pairings
 title: Round 8 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

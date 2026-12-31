@@ -2,7 +2,6 @@
 id: 09j1teqn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-13-new-art-in-elves-vs-goblins
 title: New art in Elves vs. Goblins
 published: '2007-11-13'
 column_slug: arcana

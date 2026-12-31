@@ -2,7 +2,6 @@
 id: p4xtjh6y
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-5-green-pairings
 title: Round 5 Green Pairings
 published: '2010-05-22'
 column_slug: null

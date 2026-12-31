@@ -2,7 +2,6 @@
 id: jz47zz0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-round-12-feature-match-luis-scott-vargas-vs-david-tidd
 title: 'Round 12: Feature Match – Luis Scott-Vargas vs. David Tidd'
 published: '2011-08-06'
 column_slug: event-coverage

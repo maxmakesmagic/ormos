@@ -2,7 +2,6 @@
 id: dxw3zb5f
 kind: event
 lang: pt
-path: /pt/events/2016/gpsao16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-07-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2yykyw9x
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/gp-atlanta-top-moments
 title: GP Atlanta Top Moments
 published: '2017-11-12'
 column_slug: null

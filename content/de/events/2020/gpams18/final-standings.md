@@ -2,7 +2,6 @@
 id: eawhmn8x
 kind: event
 lang: de
-path: /de/events/2020/gpams18/final-standings
 title: Final Standings
 published: '2018-04-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ehnzf5k2
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-19-duels-of-the-planeswalkers-2013-expansion
 title: Duels of the Planeswalkers 2013 Expansion
 published: '2012-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7gp3mmb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-14-results
 title: Round 14 Results
 published: '2005-10-29'
 column_slug: event-coverage

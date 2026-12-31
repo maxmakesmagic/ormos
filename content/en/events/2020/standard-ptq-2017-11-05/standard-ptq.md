@@ -2,7 +2,6 @@
 id: c7hdmxz3
 kind: event
 lang: en
-path: /en/events/2020/standard-ptq-2017-11-05/standard-ptq
 title: Standard PTQ
 published: '2017-11-05'
 column_slug: null

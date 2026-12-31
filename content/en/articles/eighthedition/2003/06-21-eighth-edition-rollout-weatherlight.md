@@ -2,7 +2,6 @@
 id: bpkp4adw
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-21-eighth-edition-rollout-weatherlight
 title: Eighth Edition Rollout - Weatherlight
 published: '2003-06-21'
 column_slug: eighthedition

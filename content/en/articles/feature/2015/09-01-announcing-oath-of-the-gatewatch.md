@@ -2,7 +2,6 @@
 id: e454a87x
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-01-announcing-oath-of-the-gatewatch
 title: Announcing Oath of the Gatewatch
 published: '2015-09-01'
 column_slug: feature

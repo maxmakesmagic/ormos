@@ -2,7 +2,6 @@
 id: 2vr1za9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-13-osyp-steals-the-show
 title: 'Round 13: Osyp Steals the Show'
 published: '2005-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: enz3j24p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/02-22-round-8-pairings
 title: Round 8 Pairings
 published: '2003-02-22'
 column_slug: event-coverage

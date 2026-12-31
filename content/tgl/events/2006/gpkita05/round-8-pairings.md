@@ -2,7 +2,6 @@
 id: acvez4e9
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

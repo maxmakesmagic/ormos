@@ -2,7 +2,6 @@
 id: q6qfvw8h
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-24-commander-2016-edition-packaging
 title: Commander (2016 Edition) Packaging
 published: '2016-10-24'
 column_slug: feature

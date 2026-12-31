@@ -2,7 +2,6 @@
 id: w95rmygn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/09-08-between-a-rock-and-a-shard-place
 title: Between a Rock and a Shard Place
 published: '2008-09-08'
 column_slug: makingmagic

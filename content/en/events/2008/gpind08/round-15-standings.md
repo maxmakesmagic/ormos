@@ -2,7 +2,6 @@
 id: 92y1ej8h
 kind: event
 lang: en
-path: /en/events/2008/gpind08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

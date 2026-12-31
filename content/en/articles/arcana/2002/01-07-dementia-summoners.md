@@ -2,7 +2,6 @@
 id: 46czh1pk
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-07-dementia-summoners
 title: Dementia Summoners
 published: '2002-01-07'
 column_slug: arcana

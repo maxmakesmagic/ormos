@@ -2,7 +2,6 @@
 id: heg3j7mr
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-18'
 column_slug: null

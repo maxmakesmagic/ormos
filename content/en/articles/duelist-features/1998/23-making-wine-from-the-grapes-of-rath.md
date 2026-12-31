@@ -2,7 +2,6 @@
 id: 74fae201
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/23-making-wine-from-the-grapes-of-rath
 title: 'Making Wine from the Grapes of Rath: Magic''s Creative Team Cooks Up a Robust Winner'
 published: '1998'
 column_slug: duelist-features

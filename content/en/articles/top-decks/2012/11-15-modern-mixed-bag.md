@@ -2,7 +2,6 @@
 id: p4ach9vr
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/11-15-modern-mixed-bag
 title: Modern Mixed Bag
 published: '2012-11-15'
 column_slug: top-decks

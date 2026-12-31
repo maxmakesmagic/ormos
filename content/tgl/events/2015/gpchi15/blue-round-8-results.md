@@ -2,7 +2,6 @@
 id: zz42v5ra
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-8-results
 title: BLUE ROUND 8 RESULTS
 published: '2015-05-30'
 column_slug: null

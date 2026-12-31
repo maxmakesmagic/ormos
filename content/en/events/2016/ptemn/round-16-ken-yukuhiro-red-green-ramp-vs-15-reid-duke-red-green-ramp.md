@@ -2,7 +2,6 @@
 id: em41v3bp
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-16-ken-yukuhiro-red-green-ramp-vs-15-reid-duke-red-green-ramp
 title: 'Round 16: Ken Yukuhiro (Red-Green Ramp) vs. (15) Reid Duke (Red-Green Ramp)'
 published: '2016-08-06'
 column_slug: null

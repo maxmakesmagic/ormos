@@ -2,7 +2,6 @@
 id: s7rz78g6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-24-round-1-results
 title: Round 1 Results
 published: '2010-07-24'
 column_slug: event-coverage

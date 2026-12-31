@@ -2,7 +2,6 @@
 id: m2mbgnts
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-11-out-of-office
 title: Out of Office
 published: '2006-05-11'
 column_slug: olivierscorner

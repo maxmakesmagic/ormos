@@ -2,7 +2,6 @@
 id: 2ptbpkxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-12-01'
 column_slug: event-coverage

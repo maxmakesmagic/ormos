@@ -2,7 +2,6 @@
 id: hz82pvgb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/07-17-round-4-pairings-2009-grand-prixbrighton
 title: 'Round 4 Pairings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

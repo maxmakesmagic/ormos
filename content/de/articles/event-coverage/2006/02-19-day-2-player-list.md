@@ -2,7 +2,6 @@
 id: g7jva94b
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-day-2-player-list
 title: Day 2 Player List
 published: '2006-02-19'
 column_slug: event-coverage

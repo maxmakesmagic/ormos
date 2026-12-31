@@ -2,7 +2,6 @@
 id: s7x9xxe5
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-4-no-free-wins
 title: 'Round 4: No Free Wins'
 published: '2010-09-03'
 column_slug: null

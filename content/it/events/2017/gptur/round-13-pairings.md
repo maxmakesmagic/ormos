@@ -2,7 +2,6 @@
 id: 69xthjew
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-09-03'
 column_slug: null

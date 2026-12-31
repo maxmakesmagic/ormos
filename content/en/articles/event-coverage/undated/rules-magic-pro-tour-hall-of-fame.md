@@ -2,7 +2,6 @@
 id: 5er1sfaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rules-magic-pro-tour-hall-of-fame
 title: 'Rules : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

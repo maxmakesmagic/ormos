@@ -2,7 +2,6 @@
 id: 785z3j3s
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/02-29-wallpaper-of-the-week-oonas-blackguard
 title: 'Wallpaper of the Week: Oona''s Blackguard'
 published: '2008-02-29'
 column_slug: wallpapers

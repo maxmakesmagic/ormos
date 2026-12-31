@@ -2,7 +2,6 @@
 id: wrw9pbf7
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-09-08'
 column_slug: null

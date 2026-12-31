@@ -2,7 +2,6 @@
 id: r7bp9n2f
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

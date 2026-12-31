@@ -2,7 +2,6 @@
 id: 6sstpccn
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-07-11/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-07-11'
 column_slug: null

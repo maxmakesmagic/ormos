@@ -2,7 +2,6 @@
 id: bfb0aa70
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/magic-2014-booster-box-promotion-locations
 title: Magic 2014 Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

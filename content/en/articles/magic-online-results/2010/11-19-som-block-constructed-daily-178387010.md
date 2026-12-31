@@ -2,7 +2,6 @@
 id: h770erhj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-19-som-block-constructed-daily-178387010
 title: 'SOM Block Constructed Daily #178387010'
 published: '2010-11-19'
 column_slug: magic-online-results

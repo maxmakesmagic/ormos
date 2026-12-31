@@ -2,7 +2,6 @@
 id: kwk3srpp
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/01-31-the-mtg-arena-mythic-invitational
 title: The MTG Arena Mythic Invitational
 published: '2019-01-31'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 68d6e5jc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/trial-decklists
 title: Trial Decklists
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mwh31a9c
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-6-kamiel-cornelissen-vs-mike-long
 title: 'Round 6: Kamiel Cornelissen vs. Mike Long'
 published: null
 column_slug: null

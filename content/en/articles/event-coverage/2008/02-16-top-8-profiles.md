@@ -2,7 +2,6 @@
 id: mrh89254
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-top-8-profiles
 title: Top 8 Profiles
 published: '2008-02-16'
 column_slug: event-coverage

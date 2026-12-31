@@ -2,7 +2,6 @@
 id: j4t1890k
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5rdcvp2a
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-01-ask-wizards-may-2008
 title: Ask Wizards - May, 2008
 published: '2008-05-01'
 column_slug: feature

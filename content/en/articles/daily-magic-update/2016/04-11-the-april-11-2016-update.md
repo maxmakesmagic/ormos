@@ -2,7 +2,6 @@
 id: ghc9tcey
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-11-the-april-11-2016-update
 title: The April 11, 2016 Update
 published: '2016-04-11'
 column_slug: daily-magic-update

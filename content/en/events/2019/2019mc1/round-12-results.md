@@ -2,7 +2,6 @@
 id: r8qvgwnq
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-12-results
 title: Round 12 Results
 published: '2019-02-19'
 column_slug: null

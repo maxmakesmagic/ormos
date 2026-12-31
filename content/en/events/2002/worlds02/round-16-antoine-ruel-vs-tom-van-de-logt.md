@@ -2,7 +2,6 @@
 id: 0wmmg407
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-16-antoine-ruel-vs-tom-van-de-logt
 title: 'Round 16: Antoine Ruel vs. Tom Van de Logt'
 published: null
 column_slug: null

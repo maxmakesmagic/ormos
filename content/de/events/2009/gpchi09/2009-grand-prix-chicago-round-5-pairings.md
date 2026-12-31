@@ -2,7 +2,6 @@
 id: es75r09c
 kind: event
 lang: de
-path: /de/events/2009/gpchi09/2009-grand-prix-chicago-round-5-pairings
 title: '2009 Grand Prix Chicago: Round 5 Pairings'
 published: '2009-03-07'
 column_slug: null

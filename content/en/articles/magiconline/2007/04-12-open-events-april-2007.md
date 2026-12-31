@@ -2,7 +2,6 @@
 id: 226244j0
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/04-12-open-events-april-2007
 title: Open Events – April 2007
 published: '2007-04-12'
 column_slug: magiconline

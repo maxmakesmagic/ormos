@@ -2,7 +2,6 @@
 id: 92vg84nf
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-09-06/vintage-daily
 title: Vintage Daily
 published: '2015-09-06'
 column_slug: null

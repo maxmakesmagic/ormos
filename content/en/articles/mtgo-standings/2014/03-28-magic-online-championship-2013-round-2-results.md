@@ -2,7 +2,6 @@
 id: p556y29y
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-28-magic-online-championship-2013-round-2-results
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 2 RESULTS
 published: '2014-03-28'
 column_slug: mtgo-standings

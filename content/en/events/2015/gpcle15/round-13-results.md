@@ -2,7 +2,6 @@
 id: jzx3xnbg
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-03-16'
 column_slug: null

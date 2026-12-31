@@ -2,7 +2,6 @@
 id: s10b647y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-kyle-rose-usa-vs-bob-maher-jr-usa
 title: 'Round 3 Feature Match: Kyle Rose (USA) vs. Bob Maher, Jr. (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

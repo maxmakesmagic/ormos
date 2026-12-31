@@ -2,7 +2,6 @@
 id: bh1me300
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-26-daily-deck-a-real-boonnoggle
 title: 'Daily Deck: A Real BoonNoggle'
 published: '2008-08-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rc6vecrj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-11-5cblack
 title: 5cBlack
 published: '2008-12-11'
 column_slug: daily-deck

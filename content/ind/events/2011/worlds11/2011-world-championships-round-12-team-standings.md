@@ -2,7 +2,6 @@
 id: p7rn5fd4
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-12-team-standings
 title: 2011 World Championships Round 12 Team Standings
 published: '2011-11-18'
 column_slug: null

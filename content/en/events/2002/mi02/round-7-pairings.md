@@ -2,7 +2,6 @@
 id: gd7xtmnf
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

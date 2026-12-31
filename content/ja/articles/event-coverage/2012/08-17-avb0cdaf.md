@@ -2,7 +2,6 @@
 id: avb0cdaf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-17-avb0cdaf
 title: 特集：ワールド・マジック・カップへの知られざる道
 published: '2012-08-17'
 column_slug: event-coverage

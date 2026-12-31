@@ -2,7 +2,6 @@
 id: gst0q0y0
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-1-standings
 title: Grand Prix Kuala Lumpur 2014 Round 1 Standings
 published: '2014-01-25'
 column_slug: null

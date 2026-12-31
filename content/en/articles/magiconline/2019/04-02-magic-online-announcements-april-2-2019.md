@@ -2,7 +2,6 @@
 id: 89ghcp1q
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-02-magic-online-announcements-april-2-2019
 title: Magic Online Announcements, April 2, 2019
 published: '2019-04-02'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ed5rjchm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-13-gary-wise-vs-mike-turian
 title: 'Round 13: Gary Wise vs. Mike Turian'
 published: '2002-10-27'
 column_slug: event-coverage

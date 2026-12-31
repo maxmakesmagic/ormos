@@ -2,7 +2,6 @@
 id: rrht0n80
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-zendikar-vs-eldrazi-card-set-archive-products-game-info
 title: 'DUEL DECKS: ZENDIKAR VS ELDRAZI- CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

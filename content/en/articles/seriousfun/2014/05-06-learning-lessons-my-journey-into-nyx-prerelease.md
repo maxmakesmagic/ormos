@@ -2,7 +2,6 @@
 id: f88pjj6w
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/05-06-learning-lessons-my-journey-into-nyx-prerelease
 title: 'Learning Lessons: My Journey into Nyx Prerelease'
 published: '2014-05-06'
 column_slug: seriousfun

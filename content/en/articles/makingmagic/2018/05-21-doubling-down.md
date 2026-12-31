@@ -2,7 +2,6 @@
 id: 9trdskyc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/05-21-doubling-down
 title: Doubling Down
 published: '2018-05-21'
 column_slug: makingmagic

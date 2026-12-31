@@ -2,7 +2,6 @@
 id: 8n9wya8e
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

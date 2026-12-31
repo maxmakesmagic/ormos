@@ -2,7 +2,6 @@
 id: xn127cyn
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/2004-grand-prix-brussels-top-64-decklists
 title: 2004 Grand Prix Brussels Top 64 Decklists
 published: null
 column_slug: null

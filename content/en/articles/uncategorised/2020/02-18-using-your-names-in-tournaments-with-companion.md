@@ -2,7 +2,6 @@
 id: hmwfs91z
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/02-18-using-your-names-in-tournaments-with-companion
 title: Using Your Names in Tournaments with Companion
 published: '2020-02-18'
 column_slug: uncategorised

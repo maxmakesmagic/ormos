@@ -2,7 +2,6 @@
 id: 2d7znqf8
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7bkzck7w
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-12-09'
 column_slug: null

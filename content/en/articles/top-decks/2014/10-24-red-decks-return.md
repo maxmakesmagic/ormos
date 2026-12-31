@@ -2,7 +2,6 @@
 id: zfr6ff4g
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/10-24-red-decks-return
 title: Red Decks Return
 published: '2014-10-24'
 column_slug: top-decks

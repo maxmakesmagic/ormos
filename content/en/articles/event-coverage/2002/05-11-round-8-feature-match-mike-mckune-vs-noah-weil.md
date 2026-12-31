@@ -2,7 +2,6 @@
 id: w5r1g53h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-8-feature-match-mike-mckune-vs-noah-weil
 title: Round 8 Feature Match - Mike McKune vs. Noah Weil
 published: '2002-05-11'
 column_slug: event-coverage

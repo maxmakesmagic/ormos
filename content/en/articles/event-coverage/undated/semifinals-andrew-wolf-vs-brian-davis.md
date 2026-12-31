@@ -2,7 +2,6 @@
 id: v5cr52qj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-andrew-wolf-vs-brian-davis
 title: Semifinals - Andrew Wolf vs Brian Davis
 published: null
 column_slug: event-coverage

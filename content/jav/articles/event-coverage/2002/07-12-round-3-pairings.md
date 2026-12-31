@@ -2,7 +2,6 @@
 id: rwdtgdr1
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-12-round-3-pairings
 title: Round 3 Pairings
 published: '2002-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xykfhypt
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-24-the-lost-caverns-of-ixalan-mastery-details
 title: The Lost Caverns of Ixalan Mastery Details
 published: '2023-10-24'
 column_slug: mtg-arena

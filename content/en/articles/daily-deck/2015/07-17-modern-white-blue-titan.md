@@ -2,7 +2,6 @@
 id: 857tg6zj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-17-modern-white-blue-titan
 title: Modern White-Blue Titan
 published: '2015-07-17'
 column_slug: daily-deck

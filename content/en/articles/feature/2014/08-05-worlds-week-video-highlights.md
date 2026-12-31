@@ -2,7 +2,6 @@
 id: zh61v0g8
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-05-worlds-week-video-highlights
 title: Worlds Week Video Highlights
 published: '2014-08-05'
 column_slug: feature

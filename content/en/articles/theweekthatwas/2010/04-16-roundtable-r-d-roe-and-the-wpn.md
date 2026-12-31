@@ -2,7 +2,6 @@
 id: sk32sae5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/04-16-roundtable-r-d-roe-and-the-wpn
 title: 'Roundtable: R&D, ROE, and the WPN'
 published: '2010-04-16'
 column_slug: theweekthatwas

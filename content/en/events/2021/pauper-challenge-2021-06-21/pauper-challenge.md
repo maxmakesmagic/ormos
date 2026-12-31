@@ -2,7 +2,6 @@
 id: n3y65b57
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-06-21/pauper-challenge
 title: Pauper Challenge
 published: '2021-06-21'
 column_slug: null

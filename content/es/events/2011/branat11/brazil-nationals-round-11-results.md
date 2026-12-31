@@ -2,7 +2,6 @@
 id: e67vgex1
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-11-results
 title: Brazil Nationals Round 11 Results
 published: '2011-09-18'
 column_slug: null

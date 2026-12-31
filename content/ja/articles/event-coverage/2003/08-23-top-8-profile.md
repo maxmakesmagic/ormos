@@ -2,7 +2,6 @@
 id: y1r96fj8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-23-top-8-profile
 title: Top 8 Profile
 published: '2003-08-23'
 column_slug: event-coverage

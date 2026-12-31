@@ -2,7 +2,6 @@
 id: 967r3jmz
 kind: event
 lang: en
-path: /en/events/2004/atlanta05/pro-tour-atlanta-artist-ben-thompson
 title: Pro Tour Atlanta Artist - Ben Thompson
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7yf6fkfq
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-12-03'
 column_slug: null

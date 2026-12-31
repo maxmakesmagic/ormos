@@ -2,7 +2,6 @@
 id: wsvx8jdv
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-11-12'
 column_slug: null

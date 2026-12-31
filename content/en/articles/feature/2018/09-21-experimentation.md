@@ -2,7 +2,6 @@
 id: 2gwnkehp
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-21-experimentation
 title: Experimentation
 published: '2018-09-21'
 column_slug: feature

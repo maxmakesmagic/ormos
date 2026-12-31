@@ -2,7 +2,6 @@
 id: 4az8nvcr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-2-results
 title: Round 2 Results
 published: '2007-08-25'
 column_slug: event-coverage

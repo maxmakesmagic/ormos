@@ -2,7 +2,6 @@
 id: 0edw8fj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ruel-rules-over-helsinki-2
 title: Ruel Rules over Helsinki
 published: null
 column_slug: event-coverage

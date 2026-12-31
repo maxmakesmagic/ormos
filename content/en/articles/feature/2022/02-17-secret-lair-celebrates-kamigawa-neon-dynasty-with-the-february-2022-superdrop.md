@@ -2,7 +2,6 @@
 id: 2jeehxaw
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-17-secret-lair-celebrates-kamigawa-neon-dynasty-with-the-february-2022-superdrop
 title: 'Secret Lair Celebrates Kamigawa: Neon Dynasty with the February 2022 Superdrop'
 published: '2022-02-17'
 column_slug: feature

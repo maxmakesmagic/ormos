@@ -2,7 +2,6 @@
 id: 40q3zvxx
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

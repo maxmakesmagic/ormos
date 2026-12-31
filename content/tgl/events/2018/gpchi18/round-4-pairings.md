@@ -2,7 +2,6 @@
 id: q8vd03kh
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-07-18'
 column_slug: null

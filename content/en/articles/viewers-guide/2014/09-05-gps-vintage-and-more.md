@@ -2,7 +2,6 @@
 id: p7c58pkc
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/09-05-gps-vintage-and-more
 title: GPs, Vintage, and More!
 published: '2014-09-05'
 column_slug: viewers-guide

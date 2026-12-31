@@ -2,7 +2,6 @@
 id: cyw7twb1
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-6-standings-3
 title: Round 6 Standings
 published: null
 column_slug: null

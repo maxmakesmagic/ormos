@@ -2,7 +2,6 @@
 id: mmvt6ffr
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-07-30/vintage-daily
 title: Vintage Daily
 published: '2017-07-30'
 column_slug: null

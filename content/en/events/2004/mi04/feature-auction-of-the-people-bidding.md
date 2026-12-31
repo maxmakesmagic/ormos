@@ -2,7 +2,6 @@
 id: e22dm6qw
 kind: event
 lang: en
-path: /en/events/2004/mi04/feature-auction-of-the-people-bidding
 title: Feature - Auction of the People - Bidding
 published: null
 column_slug: null

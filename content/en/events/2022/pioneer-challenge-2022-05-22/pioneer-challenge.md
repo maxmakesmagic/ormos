@@ -2,7 +2,6 @@
 id: hs7pt4wt
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-05-22/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-05-22'
 column_slug: null

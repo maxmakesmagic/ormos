@@ -2,7 +2,6 @@
 id: wpf4qnpf
 kind: article
 lang: en
-path: /en/articles/pressreleases/2003/06-18-magic-online-celebrates-one-year
 title: Magic Online Celebrates One Year
 published: '2003-06-18'
 column_slug: pressreleases

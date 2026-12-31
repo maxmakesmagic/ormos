@@ -2,7 +2,6 @@
 id: 2bxg5k2x
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/02-10-who-to-watch-for
 title: Who to Watch For
 published: '2012-02-10'
 column_slug: theweekthatwas

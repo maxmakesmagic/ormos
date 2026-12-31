@@ -2,7 +2,6 @@
 id: 5tp733wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-7-standings
 title: Round 7 Standings
 published: '2003-03-29'
 column_slug: event-coverage

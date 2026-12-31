@@ -2,7 +2,6 @@
 id: f5d6808k
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-30-a-mutant-vedalken-in-ravnica
 title: A Mutant Vedalken in Ravnica
 published: '2006-05-30'
 column_slug: arcana

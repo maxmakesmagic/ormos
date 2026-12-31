@@ -2,7 +2,6 @@
 id: cmxsh090
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-30-friday-nights-heros-path-the-refusal
 title: 'Friday Nights: Hero''s Path - "The Refusal"'
 published: '2014-04-30'
 column_slug: feature

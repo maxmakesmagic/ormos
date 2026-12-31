@@ -2,7 +2,6 @@
 id: 8r6vtmpe
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-12-modern-masters-2015-edition-release-notes
 title: Modern Masters 2015 Edition Release Notes
 published: '2015-05-12'
 column_slug: feature

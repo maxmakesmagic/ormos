@@ -2,7 +2,6 @@
 id: kwss6xvg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-6-results
 title: Round 6 Results
 published: '2003-04-27'
 column_slug: event-coverage

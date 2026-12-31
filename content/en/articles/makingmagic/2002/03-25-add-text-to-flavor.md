@@ -2,7 +2,6 @@
 id: 09a9ja2n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/03-25-add-text-to-flavor
 title: Add Text to Flavor
 published: '2002-03-25'
 column_slug: makingmagic

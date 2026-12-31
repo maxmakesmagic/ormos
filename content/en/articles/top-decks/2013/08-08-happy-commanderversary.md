@@ -2,7 +2,6 @@
 id: wvn9zxsq
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/08-08-happy-commanderversary
 title: Happy Commanderversary!
 published: '2013-08-08'
 column_slug: top-decks

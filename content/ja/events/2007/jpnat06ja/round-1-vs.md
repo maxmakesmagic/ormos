@@ -2,7 +2,6 @@
 id: 29s9tq7g
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-1-vs
 title: 'Round 1: 石田 格（東京） vs. 鹿島 彰浩（埼玉）'
 published: null
 column_slug: null

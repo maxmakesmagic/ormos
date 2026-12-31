@@ -2,7 +2,6 @@
 id: 5fnmvram
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/09-18-attack-of-the-clones
 title: Attack of the Clones
 published: '2002-09-18'
 column_slug: uncommonknowledge

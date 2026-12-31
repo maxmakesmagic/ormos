@@ -2,7 +2,6 @@
 id: kh5ba563
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-06-2-tomi-walamies-vs-joseph-gary-wise
 title: 'ラウンド 2: Tomi Walamies vs. Joseph Gary Wise'
 published: '2003-08-06'
 column_slug: event-coverage

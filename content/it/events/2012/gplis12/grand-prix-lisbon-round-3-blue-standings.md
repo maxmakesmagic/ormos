@@ -2,7 +2,6 @@
 id: nzzp7z4x
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-3-blue-standings
 title: Grand Prix Lisbon Round 3 Blue Standings
 published: '2012-12-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rsn66fp9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-grand-prix-barcelona-top-8-decks
 title: Grand Prix Barcelona Top 8 Decks
 published: '2002-03-24'
 column_slug: event-coverage

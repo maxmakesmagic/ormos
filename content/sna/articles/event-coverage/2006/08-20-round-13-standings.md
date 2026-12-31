@@ -2,7 +2,6 @@
 id: p0346c2g
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-20-round-13-standings
 title: Round 13 Standings
 published: '2006-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v6ewbv6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/decklists-the-top-50-decks
 title: 'Decklists: The Top 50 Decks'
 published: null
 column_slug: event-coverage

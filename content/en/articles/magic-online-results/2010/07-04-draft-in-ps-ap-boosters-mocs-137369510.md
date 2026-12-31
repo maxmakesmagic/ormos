@@ -2,7 +2,6 @@
 id: wn30h07z
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-04-draft-in-ps-ap-boosters-mocs-137369510
 title: 'Draft IN, PS, AP boosters MOCS #137369510'
 published: '2010-07-04'
 column_slug: magic-online-results

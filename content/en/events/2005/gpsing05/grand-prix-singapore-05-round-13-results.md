@@ -2,7 +2,6 @@
 id: 93e8n8re
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-round-13-results
 title: Grand Prix Singapore 05 - Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5jwvh6a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-round-2-matt-stone-vs-brad-baker
 title: 'Round 2: Matt Stone vs. Brad Baker'
 published: '2002-06-12'
 column_slug: event-coverage

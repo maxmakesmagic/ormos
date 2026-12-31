@@ -2,7 +2,6 @@
 id: 761g52xj
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2021-05-06/standard-league
 title: Standard League
 published: '2021-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ayz4dacm
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/vs-2
 title: '準決勝: 中村聡 vs. 熊谷真一'
 published: null
 column_slug: null

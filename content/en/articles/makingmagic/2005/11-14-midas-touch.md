@@ -2,7 +2,6 @@
 id: 0mepm8g1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/11-14-midas-touch
 title: Midas Touch
 published: '2005-11-14'
 column_slug: makingmagic

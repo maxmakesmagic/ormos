@@ -2,7 +2,6 @@
 id: 7fpznjay
 kind: event
 lang: en
-path: /en/events/2022/pioneer-super-qualifier-2022-08-28/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2022-08-28'
 column_slug: null

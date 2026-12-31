@@ -2,7 +2,6 @@
 id: 2v815arh
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-magic-online-report-conduct
 title: 'Magic Online: Report Conduct'
 published: '2013-12-08'
 column_slug: feature

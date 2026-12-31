@@ -2,7 +2,6 @@
 id: azq4m5hv
 kind: event
 lang: en
-path: /en/events/2015/gppra15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-08-31'
 column_slug: null

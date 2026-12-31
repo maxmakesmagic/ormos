@@ -2,7 +2,6 @@
 id: 87xhz57g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-8-standings
 title: Round 8 Standings
 published: '2003-10-31'
 column_slug: event-coverage

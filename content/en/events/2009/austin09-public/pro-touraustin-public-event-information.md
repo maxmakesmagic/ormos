@@ -2,7 +2,6 @@
 id: p77c2av4
 kind: event
 lang: en
-path: /en/events/2009/austin09-public/pro-touraustin-public-event-information
 title: Pro Tour–Austin Public Event Information
 published: '2009-08-31'
 column_slug: null

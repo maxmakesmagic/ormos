@@ -2,7 +2,6 @@
 id: aqf9d7m9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/07-31-on-whiteboards-naps-and-living-breakthrough
 title: On Whiteboards, Naps, and Living Breakthrough
 published: '2023-07-31'
 column_slug: mtg-arena

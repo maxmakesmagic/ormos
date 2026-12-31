@@ -2,7 +2,6 @@
 id: dqd42t2c
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/02-03-mirrodin-erodin
 title: 'Mirrodin: Erodin''?'
 published: '2011-02-03'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: qq28yqy4
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/classic-sixth-edition-card-set-archive-products-game-info
 title: CLASSIC SIXTH EDITION - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

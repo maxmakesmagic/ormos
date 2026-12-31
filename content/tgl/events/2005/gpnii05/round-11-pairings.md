@@ -2,7 +2,6 @@
 id: 5987hn4b
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

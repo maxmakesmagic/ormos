@@ -2,7 +2,6 @@
 id: 7xszjm35
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/09-25-draft-with-the-masters
 title: Draft with the Masters
 published: '2007-09-25'
 column_slug: limitedinformation

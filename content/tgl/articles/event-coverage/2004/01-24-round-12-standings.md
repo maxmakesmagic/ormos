@@ -2,7 +2,6 @@
 id: 35awxxgn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-24-round-12-standings
 title: Round 12 Standings
 published: '2004-01-24'
 column_slug: event-coverage

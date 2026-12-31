@@ -2,7 +2,6 @@
 id: dcvw2fs5
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

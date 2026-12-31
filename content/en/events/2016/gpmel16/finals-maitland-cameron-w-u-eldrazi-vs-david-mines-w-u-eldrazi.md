@@ -2,7 +2,6 @@
 id: z0h31vzr
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/finals-maitland-cameron-w-u-eldrazi-vs-david-mines-w-u-eldrazi
 title: 'Finals: Maitland Cameron (W/U Eldrazi) vs. David Mines (W/U Eldrazi)'
 published: '2016-03-06'
 column_slug: null

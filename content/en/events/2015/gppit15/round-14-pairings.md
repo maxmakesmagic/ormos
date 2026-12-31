@@ -2,7 +2,6 @@
 id: s21btk7c
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-11-22'
 column_slug: null

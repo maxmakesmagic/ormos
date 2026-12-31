@@ -2,7 +2,6 @@
 id: k0z4dmwk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/06-20-decking-the-hall
 title: Decking the Hall
 published: '2005-06-20'
 column_slug: makingmagic

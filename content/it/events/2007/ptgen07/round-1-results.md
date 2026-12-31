@@ -2,7 +2,6 @@
 id: 5d4k2386
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

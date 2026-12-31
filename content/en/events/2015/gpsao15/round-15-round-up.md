@@ -2,7 +2,6 @@
 id: brey758v
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/round-15-round-up
 title: Round 15 Round Up!
 published: '2015-05-03'
 column_slug: null

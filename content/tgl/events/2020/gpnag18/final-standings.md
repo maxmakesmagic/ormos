@@ -2,7 +2,6 @@
 id: 8mm94nw8
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/final-standings
 title: Final Standings
 published: '2018-10-15'
 column_slug: null

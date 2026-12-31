@@ -2,7 +2,6 @@
 id: hg6ztqwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-21-team-pairings
 title: Round 21 (Team) Pairings
 published: '2005-12-02'
 column_slug: event-coverage

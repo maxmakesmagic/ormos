@@ -2,7 +2,6 @@
 id: aaj80e2k
 kind: event
 lang: nob
-path: /nob/events/2016/gpsto16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-07-08'
 column_slug: null

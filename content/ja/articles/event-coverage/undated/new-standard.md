@@ -2,7 +2,6 @@
 id: 4f9kb2m1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/new-standard
 title: New Standard-エルフ単
 published: null
 column_slug: event-coverage

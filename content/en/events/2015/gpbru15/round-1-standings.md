@@ -2,7 +2,6 @@
 id: a6tnwvyn
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-11-14'
 column_slug: null

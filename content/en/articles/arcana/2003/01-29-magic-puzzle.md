@@ -2,7 +2,6 @@
 id: axca3a25
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-29-magic-puzzle
 title: Magic Puzzle
 published: '2003-01-29'
 column_slug: arcana

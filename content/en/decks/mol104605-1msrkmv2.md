@@ -2,7 +2,6 @@
 id: 1msrkmv2
 kind: deck
 lang: en
-path: /en/decks/mol104605-1msrkmv2
 title: Magic Online Premier Event Top 8 Decklists (mol104605)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4a3h9yck
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-03-round-5-results
 title: Round 5 Results
 published: '2010-09-03'
 column_slug: event-coverage

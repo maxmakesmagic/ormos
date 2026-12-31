@@ -2,7 +2,6 @@
 id: hyaf6r0z
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-11-team-standings
 title: Round 11 Team Standings
 published: null
 column_slug: null

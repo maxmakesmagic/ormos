@@ -2,7 +2,6 @@
 id: r88qf82r
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-11-18'
 column_slug: null

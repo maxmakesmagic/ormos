@@ -2,7 +2,6 @@
 id: tzh54ygt
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-04-02'
 column_slug: null

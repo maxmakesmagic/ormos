@@ -2,7 +2,6 @@
 id: yb4jkmmp
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-02-wake-of-destruction
 title: Wake of Destruction
 published: '2008-12-02'
 column_slug: feature

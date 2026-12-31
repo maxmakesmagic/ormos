@@ -2,7 +2,6 @@
 id: 50n0rmxm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-27-anthony-huynhs-blue-black-faeries
 title: Anthony Huynh's Blue-Black Faeries
 published: '2015-04-27'
 column_slug: daily-deck

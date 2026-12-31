@@ -2,7 +2,6 @@
 id: pj3t3gmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-18-bernardo-cabral-vs-jens-thoren
 title: 'Round 18: Bernardo Cabral vs. Jens Thoren'
 published: '2003-08-08'
 column_slug: event-coverage

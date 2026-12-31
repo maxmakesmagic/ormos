@@ -2,7 +2,6 @@
 id: b47wds9q
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/04-17-2004-grand-prix-bochum-team-player-list
 title: 2004 Grand Prix Bochum Team/Player List
 published: '2004-04-17'
 column_slug: event-coverage

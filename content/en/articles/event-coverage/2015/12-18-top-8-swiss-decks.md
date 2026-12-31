@@ -2,7 +2,6 @@
 id: 3mvhyb3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-swiss-decks
 title: Top 8 Swiss Decks
 published: '2015-12-18'
 column_slug: event-coverage

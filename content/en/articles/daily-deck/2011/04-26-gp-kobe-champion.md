@@ -2,7 +2,6 @@
 id: frgy3kzr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-26-gp-kobe-champion
 title: GP Kobe Champion
 published: '2011-04-26'
 column_slug: daily-deck

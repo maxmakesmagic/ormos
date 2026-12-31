@@ -2,7 +2,6 @@
 id: xhn650fh
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-1-pairings-by-player-2
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hkd80hbp
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-seven-feature-match
 title: 'Round Seven Feature Match:'
 published: null
 column_slug: null

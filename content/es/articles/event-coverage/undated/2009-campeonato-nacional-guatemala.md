@@ -2,7 +2,6 @@
 id: 94t83q4y
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2009-campeonato-nacional-guatemala
 title: 2009 Campeonato Nacional Guatemala
 published: null
 column_slug: event-coverage

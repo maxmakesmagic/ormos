@@ -2,7 +2,6 @@
 id: 9ntvts1z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/02-03-swamp-thing
 title: Swamp Thing
 published: '2004-02-03'
 column_slug: seriousfun

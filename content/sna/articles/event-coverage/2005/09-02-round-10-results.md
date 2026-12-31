@@ -2,7 +2,6 @@
 id: x24kxmbc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-10-results
 title: Round 10 Results
 published: '2005-09-02'
 column_slug: event-coverage

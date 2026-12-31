@@ -2,7 +2,6 @@
 id: jy1mkvgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-11-standings
 title: Round 11 Standings
 published: '2006-06-17'
 column_slug: event-coverage

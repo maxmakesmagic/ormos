@@ -2,7 +2,6 @@
 id: jz4y40h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-04-round-8-pairings
 title: Round 8 Pairings
 published: '2005-09-04'
 column_slug: event-coverage

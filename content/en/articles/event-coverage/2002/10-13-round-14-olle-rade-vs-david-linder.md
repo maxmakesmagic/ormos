@@ -2,7 +2,6 @@
 id: 5t7sk8yv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-14-olle-rade-vs-david-linder
 title: 'Round 14: Olle Rade vs. David Linder'
 published: '2002-10-13'
 column_slug: event-coverage

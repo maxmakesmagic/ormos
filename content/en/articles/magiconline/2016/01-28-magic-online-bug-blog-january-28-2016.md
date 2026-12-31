@@ -2,7 +2,6 @@
 id: peanc4p7
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-28-magic-online-bug-blog-january-28-2016
 title: Magic Online Bug Blog January 28, 2016
 published: '2016-01-28'
 column_slug: magiconline

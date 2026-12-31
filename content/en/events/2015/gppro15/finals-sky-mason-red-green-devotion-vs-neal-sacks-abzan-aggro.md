@@ -2,7 +2,6 @@
 id: nc561mr6
 kind: event
 lang: en
-path: /en/events/2015/gppro15/finals-sky-mason-red-green-devotion-vs-neal-sacks-abzan-aggro
 title: 'Finals: Sky Mason (Red-Green Devotion) vs. Neal Sacks (Abzan Aggro)'
 published: '2015-06-21'
 column_slug: null

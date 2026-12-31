@@ -2,7 +2,6 @@
 id: ngat49wm
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-10-standings-3
 title: Round 10 Standings
 published: null
 column_slug: null

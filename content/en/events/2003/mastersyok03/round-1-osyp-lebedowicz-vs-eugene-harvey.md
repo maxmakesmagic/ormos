@@ -2,7 +2,6 @@
 id: 6r7e75yz
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-1-osyp-lebedowicz-vs-eugene-harvey
 title: 'Round 1: Osyp Lebedowicz vs. Eugene Harvey'
 published: null
 column_slug: null

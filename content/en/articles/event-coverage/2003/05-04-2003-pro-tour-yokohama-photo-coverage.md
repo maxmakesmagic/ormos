@@ -2,7 +2,6 @@
 id: c37695ek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-2003-pro-tour-yokohama-photo-coverage
 title: 2003 Pro Tour Yokohama Photo Coverage
 published: '2003-05-04'
 column_slug: event-coverage

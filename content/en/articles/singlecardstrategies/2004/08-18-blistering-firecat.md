@@ -2,7 +2,6 @@
 id: x10fwmz0
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/08-18-blistering-firecat
 title: Blistering Firecat
 published: '2004-08-18'
 column_slug: singlecardstrategies

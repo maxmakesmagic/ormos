@@ -2,7 +2,6 @@
 id: rv8rcb8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-13-results
 title: Pro Tour Philadelphia Round 13 Results
 published: '2011-09-03'
 column_slug: event-coverage

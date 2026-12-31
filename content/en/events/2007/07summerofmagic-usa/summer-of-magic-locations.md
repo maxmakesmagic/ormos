@@ -2,7 +2,6 @@
 id: zyqrvfrd
 kind: event
 lang: en
-path: /en/events/2007/07summerofmagic-usa/summer-of-magic-locations
 title: Summer of Magic Locations
 published: null
 column_slug: null

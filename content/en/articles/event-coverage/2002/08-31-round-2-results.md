@@ -2,7 +2,6 @@
 id: 14ey420b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-2-results
 title: Round 2 Results
 published: '2002-08-31'
 column_slug: event-coverage

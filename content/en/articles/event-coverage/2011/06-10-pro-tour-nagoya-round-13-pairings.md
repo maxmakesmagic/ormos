@@ -2,7 +2,6 @@
 id: sbxhw9d2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-13-pairings
 title: Pro Tour Nagoya Round 13 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

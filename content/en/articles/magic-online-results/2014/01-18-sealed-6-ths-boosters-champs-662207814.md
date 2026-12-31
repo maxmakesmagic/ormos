@@ -2,7 +2,6 @@
 id: 9hpm5tgg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-18-sealed-6-ths-boosters-champs-662207814
 title: 'Sealed 6 THS boosters Champs #662207814'
 published: '2014-01-18'
 column_slug: magic-online-results

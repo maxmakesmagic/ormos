@@ -2,7 +2,6 @@
 id: 8k7sdtpp
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-28-hypercube
 title: Hypercube
 published: '2012-05-28'
 column_slug: feature

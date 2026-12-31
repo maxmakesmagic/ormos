@@ -2,7 +2,6 @@
 id: awqwsb84
 kind: deck
 lang: en
-path: /en/decks/mol132794-awqwsb84
 title: Magic Online Premier Event Top 8 Decklists (mol132794)
 published: null
 event_code: null

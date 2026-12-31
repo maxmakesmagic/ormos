@@ -2,7 +2,6 @@
 id: g2ht15dt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-the-brockafellars-linde-vs-original-slackers-osterberg
 title: '決勝: The Brockafellars (Linde) vs. Original Slackers (Osterberg)'
 published: '2003-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: camv26sa
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/08-21-three-letters
 title: Three Letters
 published: '2008-08-21'
 column_slug: houseofcards

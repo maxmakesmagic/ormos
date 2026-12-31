@@ -2,7 +2,6 @@
 id: ahbyv4vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-grand-prix-lisbon-coverage
 title: 2002 Grand Prix Lisbon Coverage
 published: null
 column_slug: event-coverage

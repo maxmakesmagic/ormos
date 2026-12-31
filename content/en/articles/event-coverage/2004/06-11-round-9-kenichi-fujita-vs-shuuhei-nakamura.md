@@ -2,7 +2,6 @@
 id: v5gvmyzc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-9-kenichi-fujita-vs-shuuhei-nakamura
 title: 'Round 9: Ken''ichi Fujita vs. Shuuhei Nakamura'
 published: '2004-06-11'
 column_slug: event-coverage

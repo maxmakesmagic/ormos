@@ -2,7 +2,6 @@
 id: 9egwm5j0
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/01-12-aether-revolt-gp-playmat-bonanza
 title: Aether Revolt GP Playmat Bonanza
 published: '2017-01-12'
 column_slug: organized-play

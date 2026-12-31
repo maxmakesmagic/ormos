@@ -2,7 +2,6 @@
 id: 0px3agef
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/02-17-joel-larsson-vs-tom-martell
 title: 決勝：勝利の貴種Joel Larsson(スウェーデン) vs. Tom Martell(アメリカ)
 published: '2013-02-17'
 column_slug: event-coverage

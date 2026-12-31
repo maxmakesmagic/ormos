@@ -2,7 +2,6 @@
 id: 50kkqpk2
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/02-21-decks-of-the-week-2-21-2014
 title: 'Decks of the Week: 2/21/2014'
 published: '2014-02-21'
 column_slug: decks-of-the-week

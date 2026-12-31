@@ -2,7 +2,6 @@
 id: 498442nm
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-25-round-14-pairings
 title: Round 14 Pairings
 published: '2015-10-25'
 column_slug: event-coverage

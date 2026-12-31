@@ -2,7 +2,6 @@
 id: 3c5ncf5v
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/9-vs-jeff-fung
 title: 'ラウンド 9: 森勝洋 vs Jeff Fung'
 published: null
 column_slug: null

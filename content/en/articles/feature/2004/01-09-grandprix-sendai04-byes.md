@@ -2,7 +2,6 @@
 id: k7hzdd2j
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-09-grandprix-sendai04-byes
 title: grandprix_sendai04_byes
 published: '2004-01-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q4j2tn1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinals-olivier-ruel-france-vs-david-williams-usa
 title: 'Semifinals: Olivier Ruel (France) vs. David Williams (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

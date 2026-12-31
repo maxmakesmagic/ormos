@@ -2,7 +2,6 @@
 id: m9re09jq
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/m9re09jq
 title: 龍王寇安甘
 published: null
 column_slug: uncategorised

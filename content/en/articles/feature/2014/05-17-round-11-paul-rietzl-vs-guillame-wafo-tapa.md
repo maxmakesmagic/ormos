@@ -2,7 +2,6 @@
 id: bhm0bhes
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-11-paul-rietzl-vs-guillame-wafo-tapa
 title: 'ROUND 11: PAUL RIETZL VS. GUILLAME WAFO-TAPA'
 published: '2014-05-17'
 column_slug: feature

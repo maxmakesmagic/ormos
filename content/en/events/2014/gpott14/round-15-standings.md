@@ -2,7 +2,6 @@
 id: sxkwqe24
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-11-24'
 column_slug: null

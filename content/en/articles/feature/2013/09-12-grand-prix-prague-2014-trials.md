@@ -2,7 +2,6 @@
 id: v095xmax
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-12-grand-prix-prague-2014-trials
 title: Grand Prix Prague 2014 Trials
 published: '2013-09-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6kyabtxc
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-06-whos-that-centaur
 title: Who's That Centaur?
 published: '2009-07-06'
 column_slug: arcana

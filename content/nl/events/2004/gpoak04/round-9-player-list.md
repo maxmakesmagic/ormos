@@ -2,7 +2,6 @@
 id: vcjzqssz
 kind: event
 lang: nl
-path: /nl/events/2004/gpoak04/round-9-player-list
 title: Round 9 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9dma0d2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/zhou-brings-back-beijing
 title: Zhou Brings Back Beijing!
 published: null
 column_slug: event-coverage

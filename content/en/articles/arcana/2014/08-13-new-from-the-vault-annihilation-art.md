@@ -2,7 +2,6 @@
 id: 1ngzkfb3
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-13-new-from-the-vault-annihilation-art
 title: 'New From the Vault: Annihilation Art'
 published: '2014-08-13'
 column_slug: arcana

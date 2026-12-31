@@ -2,7 +2,6 @@
 id: djtp5th8
 kind: event
 lang: it
-path: /it/events/2012/wmc12/world-magic-cup-2012-round-3-pairings
 title: World Magic Cup 2012 Round 3 Pairings
 published: '2012-08-17'
 column_slug: null

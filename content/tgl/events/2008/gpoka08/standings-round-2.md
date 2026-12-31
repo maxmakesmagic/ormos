@@ -2,7 +2,6 @@
 id: xnb82w48
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-2
 title: Standings Round 2
 published: '2008-11-21'
 column_slug: null

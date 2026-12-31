@@ -2,7 +2,6 @@
 id: 5yr877gy
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-20-sketchcradle-witch
 title: Sketchcradle Witch
 published: '2008-08-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: zbwmf8w8
 kind: article
 lang: en
-path: /en/articles/announcements/2021/10-13-october-13-2021-banned-and-restricted-announcement
 title: October 13, 2021 Banned and Restricted Announcement
 published: '2021-10-13'
 column_slug: announcements

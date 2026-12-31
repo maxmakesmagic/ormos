@@ -2,7 +2,6 @@
 id: a3dsd58n
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinal-pairings
 title: Semifinal Pairings
 published: null
 column_slug: feature

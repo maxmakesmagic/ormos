@@ -2,7 +2,6 @@
 id: gc6rx17f
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-world-championship-decks-2002
 title: World Championship Decks 2002
 published: '2008-08-12'
 column_slug: feature

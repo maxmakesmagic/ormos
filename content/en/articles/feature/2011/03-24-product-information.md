@@ -2,7 +2,6 @@
 id: 2819s5m3
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-24-product-information
 title: Product Information
 published: '2011-03-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zps4rz94
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/06-03-expanding-your-horizons-eldrazi
 title: 'Expanding Your Horizons: Eldrazi'
 published: '2024-06-03'
 column_slug: makingmagic

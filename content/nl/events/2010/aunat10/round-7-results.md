@@ -2,7 +2,6 @@
 id: t8fw3nhn
 kind: event
 lang: nl
-path: /nl/events/2010/aunat10/round-7-results
 title: Round 7 Results
 published: '2010-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0jxp1k5q
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2000/01-01-friday-portuguese
 title: Friday (Portuguese)
 published: '2000-01-01'
 column_slug: event-coverage

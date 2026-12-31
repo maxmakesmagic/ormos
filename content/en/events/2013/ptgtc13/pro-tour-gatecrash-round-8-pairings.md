@@ -2,7 +2,6 @@
 id: e4hrx30a
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-8-pairings
 title: Pro Tour Gatecrash Round 8 Pairings
 published: '2013-02-15'
 column_slug: null

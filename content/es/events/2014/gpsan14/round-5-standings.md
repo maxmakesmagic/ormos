@@ -2,7 +2,6 @@
 id: qmsbdz9h
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-11-01'
 column_slug: null

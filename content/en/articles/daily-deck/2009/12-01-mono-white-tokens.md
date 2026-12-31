@@ -2,7 +2,6 @@
 id: a47vmsve
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-01-mono-white-tokens
 title: Mono-White Tokens
 published: '2009-12-01'
 column_slug: daily-deck

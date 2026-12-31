@@ -2,7 +2,6 @@
 id: 9b7z59hy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/04-24-family-feuds
 title: Family Feuds
 published: '2003-04-24'
 column_slug: houseofcards

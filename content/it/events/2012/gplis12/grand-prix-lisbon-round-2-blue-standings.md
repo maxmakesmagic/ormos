@@ -2,7 +2,6 @@
 id: vw6ymcd9
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-2-blue-standings
 title: Grand Prix Lisbon Round 2 Blue Standings
 published: '2012-12-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: padf7s8n
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/11-28-deckbuilding-challenge-hostile-intentions
 title: 'Deckbuilding Challenge: Hostile Intentions'
 published: '2007-11-28'
 column_slug: buildingonabudget

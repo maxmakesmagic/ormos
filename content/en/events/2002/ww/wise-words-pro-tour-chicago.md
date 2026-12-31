@@ -2,7 +2,6 @@
 id: mbdg6wj2
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-pro-tour-chicago
 title: 'Wise Words: Pro Tour-Chicago'
 published: '2003-01-23'
 column_slug: null

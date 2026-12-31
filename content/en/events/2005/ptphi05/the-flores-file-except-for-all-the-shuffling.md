@@ -2,7 +2,6 @@
 id: ygpjk95v
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/the-flores-file-except-for-all-the-shuffling
 title: 'The Flores File: "Except for All the Shuffling"'
 published: null
 column_slug: null

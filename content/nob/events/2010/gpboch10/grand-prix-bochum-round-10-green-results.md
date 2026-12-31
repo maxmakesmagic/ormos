@@ -2,7 +2,6 @@
 id: ne4112jp
 kind: event
 lang: nob
-path: /nob/events/2010/gpboch10/grand-prix-bochum-round-10-green-results
 title: 'Grand-Prix Bochum: Round 10 Green Results'
 published: '2010-10-30'
 column_slug: null

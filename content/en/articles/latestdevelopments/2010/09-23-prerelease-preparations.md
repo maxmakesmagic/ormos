@@ -2,7 +2,6 @@
 id: sa6443kp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/09-23-prerelease-preparations
 title: Prerelease Preparations
 published: '2010-09-23'
 column_slug: latestdevelopments

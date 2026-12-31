@@ -2,7 +2,6 @@
 id: 45swm6c7
 kind: event
 lang: en
-path: /en/events/2017/gppho17/grand-prix-phoenix-highlights
 title: Grand Prix Phoenix Highlights
 published: '2017-10-29'
 column_slug: null

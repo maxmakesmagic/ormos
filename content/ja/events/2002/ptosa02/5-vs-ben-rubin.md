@@ -2,7 +2,6 @@
 id: fa8az6w5
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/5-vs-ben-rubin
 title: 'ラウンド 5: 森勝洋 vs. Ben Rubin'
 published: null
 column_slug: null

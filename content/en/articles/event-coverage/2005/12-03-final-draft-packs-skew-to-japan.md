@@ -2,7 +2,6 @@
 id: rx6m9z38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-final-draft-packs-skew-to-japan
 title: 'Final Draft: Packs Skew to Japan'
 published: '2005-12-03'
 column_slug: event-coverage

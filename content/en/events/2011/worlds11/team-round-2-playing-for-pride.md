@@ -2,7 +2,6 @@
 id: 7eqy9bsq
 kind: event
 lang: en
-path: /en/events/2011/worlds11/team-round-2-playing-for-pride
 title: 'Team Round 2: Playing for Pride'
 published: '2011-11-17'
 column_slug: null

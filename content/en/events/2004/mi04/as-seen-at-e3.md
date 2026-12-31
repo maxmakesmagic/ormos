@@ -2,7 +2,6 @@
 id: 3jrsxc0w
 kind: event
 lang: en
-path: /en/events/2004/mi04/as-seen-at-e3
 title: As Seen at E3
 published: null
 column_slug: null

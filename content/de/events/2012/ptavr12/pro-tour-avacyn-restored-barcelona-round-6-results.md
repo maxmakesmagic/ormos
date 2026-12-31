@@ -2,7 +2,6 @@
 id: ajrb39k5
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-6-results
 title: Pro Tour Avacyn Restored Barcelona Round 6 Results
 published: '2012-05-11'
 column_slug: null

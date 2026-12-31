@@ -2,7 +2,6 @@
 id: xc0mhxv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-09-grand-prix-sydney-round-8-results
 title: 'Grand-Prix Sydney: Round 8 Results'
 published: '2010-10-09'
 column_slug: event-coverage

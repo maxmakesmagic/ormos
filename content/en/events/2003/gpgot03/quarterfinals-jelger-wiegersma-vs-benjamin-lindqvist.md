@@ -2,7 +2,6 @@
 id: 3znbn94r
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/quarterfinals-jelger-wiegersma-vs-benjamin-lindqvist
 title: 'Quarterfinals: Jelger Wiegersma vs. Benjamin Lindqvist'
 published: null
 column_slug: null

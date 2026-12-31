@@ -2,7 +2,6 @@
 id: k1n3dwwv
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-jose-francisco-d-silva-south-american-gp-master
 title: JOSE FRANCISCO D SILVA, SOUTH AMERICAN GP MASTER
 published: '2013-12-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: chqhwskb
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/quarterfinals-greece-vs-south-korea
 title: 'QUARTERFINALS: GREECE VS. SOUTH KOREA'
 published: '2014-12-07'
 column_slug: null

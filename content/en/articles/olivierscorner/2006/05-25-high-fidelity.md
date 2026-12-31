@@ -2,7 +2,6 @@
 id: e56z163p
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-25-high-fidelity
 title: High Fidelity
 published: '2006-05-25'
 column_slug: olivierscorner

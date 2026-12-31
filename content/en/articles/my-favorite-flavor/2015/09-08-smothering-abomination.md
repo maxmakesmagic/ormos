@@ -2,7 +2,6 @@
 id: 1bw0mv0p
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/09-08-smothering-abomination
 title: Smothering Abomination
 published: '2015-09-08'
 column_slug: my-favorite-flavor

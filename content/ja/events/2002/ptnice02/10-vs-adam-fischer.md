@@ -2,7 +2,6 @@
 id: vgs1p1az
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/10-vs-adam-fischer
 title: 'ラウンド 10: 金子聖徳 vs Adam Fischer'
 published: null
 column_slug: null

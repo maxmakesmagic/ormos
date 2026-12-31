@@ -2,7 +2,6 @@
 id: d55vsn7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-12-pods
 title: 'Round 12: Pods'
 published: '2006-02-05'
 column_slug: event-coverage

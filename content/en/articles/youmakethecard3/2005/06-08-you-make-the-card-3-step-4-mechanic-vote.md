@@ -2,7 +2,6 @@
 id: pgzfettc
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/06-08-you-make-the-card-3-step-4-mechanic-vote
 title: You Make the Card 3 Step 4 - Mechanic Vote
 published: '2005-06-08'
 column_slug: youmakethecard3

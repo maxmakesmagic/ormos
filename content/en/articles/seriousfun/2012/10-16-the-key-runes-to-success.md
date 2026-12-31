@@ -2,7 +2,6 @@
 id: v8epsxgy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/10-16-the-key-runes-to-success
 title: The Key(runes) to Success
 published: '2012-10-16'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 0gsr93fv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-top-8-predictions
 title: Top 8 Predictions
 published: '2002-06-16'
 column_slug: event-coverage

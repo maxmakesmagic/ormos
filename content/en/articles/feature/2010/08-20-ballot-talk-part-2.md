@@ -2,7 +2,6 @@
 id: dcz3aspe
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-20-ballot-talk-part-2
 title: Ballot Talk, Part 2
 published: '2010-08-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w3e4c67x
 kind: deck
 lang: en
-path: /en/decks/top-4-standard-decklists-w3e4c67x
 title: TOP 4 STANDARD DECKLISTS
 published: 2014-12-07
 event_code: null

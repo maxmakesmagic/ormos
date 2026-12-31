@@ -2,7 +2,6 @@
 id: tw45kd2n
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/looking-forward
 title: Looking Forward
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xa3gxzkw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-9-pairings
 title: Round 9 Pairings
 published: '2003-12-06'
 column_slug: event-coverage

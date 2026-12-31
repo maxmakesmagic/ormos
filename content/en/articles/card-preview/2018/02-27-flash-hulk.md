@@ -2,7 +2,6 @@
 id: eqs6vvwn
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/02-27-flash-hulk
 title: Flash Hulk
 published: '2018-02-27'
 column_slug: card-preview

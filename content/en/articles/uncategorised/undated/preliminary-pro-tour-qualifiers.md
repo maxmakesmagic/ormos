@@ -2,7 +2,6 @@
 id: 623qab1z
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/preliminary-pro-tour-qualifiers
 title: PRELIMINARY PRO TOUR QUALIFIERS
 published: null
 column_slug: uncategorised

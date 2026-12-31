@@ -2,7 +2,6 @@
 id: 1sr9qkgr
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-06-magic-online-update-delve-deeper
 title: 'Magic Online Update: Delve Deeper'
 published: '2014-10-06'
 column_slug: magiconline

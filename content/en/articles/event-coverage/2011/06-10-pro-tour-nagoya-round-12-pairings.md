@@ -2,7 +2,6 @@
 id: 6s6tjezw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-12-pairings
 title: Pro Tour Nagoya Round 12 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

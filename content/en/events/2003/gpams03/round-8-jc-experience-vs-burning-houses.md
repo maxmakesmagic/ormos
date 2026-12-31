@@ -2,7 +2,6 @@
 id: kmhgfv49
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-8-jc-experience-vs-burning-houses
 title: 'Round 8: JC Experience vs. Burning Houses'
 published: null
 column_slug: null

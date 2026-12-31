@@ -2,7 +2,6 @@
 id: sa2ew9p8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-29-top-100-archetype-breakdown
 title: Top 100 Archetype Breakdown
 published: '2016-05-29'
 column_slug: event-coverage

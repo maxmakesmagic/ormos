@@ -2,7 +2,6 @@
 id: y66gcgkb
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-12-pairings
 title: Grand Prix Paris Round 12 Pairings
 published: '2011-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tqj6wx59
 kind: event
 lang: en
-path: /en/events/2007/mss/magic-scholarship-series
 title: Magic Scholarship Series
 published: null
 column_slug: null

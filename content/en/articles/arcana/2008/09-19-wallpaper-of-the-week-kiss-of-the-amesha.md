@@ -2,7 +2,6 @@
 id: wktwxhny
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-19-wallpaper-of-the-week-kiss-of-the-amesha
 title: 'Wallpaper of the Week: Kiss of the Amesha'
 published: '2008-09-19'
 column_slug: arcana

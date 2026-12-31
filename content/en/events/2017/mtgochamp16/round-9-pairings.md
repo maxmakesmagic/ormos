@@ -2,7 +2,6 @@
 id: 5dewxs7t
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-03-04'
 column_slug: null

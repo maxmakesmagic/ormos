@@ -2,7 +2,6 @@
 id: j41yda54
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-1-pairings
 title: Round 1 Pairings
 published: '2002-05-31'
 column_slug: null

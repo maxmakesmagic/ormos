@@ -2,7 +2,6 @@
 id: mwwxtqbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-12-top-8-players-of-grand-prix-birmingham-2018-legacy
 title: Top 8 Players of Grand Prix Birmingham 2018 (Legacy)
 published: '2018-05-12'
 column_slug: event-coverage

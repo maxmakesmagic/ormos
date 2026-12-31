@@ -2,7 +2,6 @@
 id: mm1twrbx
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/finals-akira-asahara-vs-hayashi-tanaka
 title: 'Finals: Akira Asahara vs. Hayashi Tanaka'
 published: null
 column_slug: null

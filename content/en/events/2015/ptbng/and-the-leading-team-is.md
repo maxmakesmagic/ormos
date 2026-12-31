@@ -2,7 +2,6 @@
 id: p5hzj9kh
 kind: event
 lang: en
-path: /en/events/2015/ptbng/and-the-leading-team-is
 title: And the Leading Team Is...
 published: '2014-02-22'
 column_slug: null

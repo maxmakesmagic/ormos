@@ -2,7 +2,6 @@
 id: dega1ktw
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-09-11'
 column_slug: null

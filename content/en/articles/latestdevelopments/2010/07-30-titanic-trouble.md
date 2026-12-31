@@ -2,7 +2,6 @@
 id: z5k6b7tj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/07-30-titanic-trouble
 title: Titanic Trouble
 published: '2010-07-30'
 column_slug: latestdevelopments

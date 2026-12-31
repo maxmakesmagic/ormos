@@ -2,7 +2,6 @@
 id: dxj15t4g
 kind: article
 lang: it
-path: /it/articles/feature/2007/03-31-your-first-combo-deck
 title: Il tuo primo mazzo Combo
 published: '2007-03-31'
 column_slug: feature

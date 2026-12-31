@@ -2,7 +2,6 @@
 id: 117pd97y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-12-strobe-red
 title: Strobe Red
 published: '2010-10-12'
 column_slug: daily-deck

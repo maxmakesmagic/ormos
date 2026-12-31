@@ -2,7 +2,6 @@
 id: yddbpgn3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/09-09-building-on-a-budget-husky-caller
 title: Building on a Budget - Husky Caller
 published: '2003-09-09'
 column_slug: buildingonabudget

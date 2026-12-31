@@ -2,7 +2,6 @@
 id: vn7zr2gh
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-01-ask-wizards-august-2002
 title: Ask Wizards - August, 2002
 published: '2002-08-01'
 column_slug: feature

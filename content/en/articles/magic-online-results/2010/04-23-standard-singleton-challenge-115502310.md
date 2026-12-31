@@ -2,7 +2,6 @@
 id: banwjgvt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-23-standard-singleton-challenge-115502310
 title: 'Standard Singleton Challenge #115502310'
 published: '2010-04-23'
 column_slug: magic-online-results

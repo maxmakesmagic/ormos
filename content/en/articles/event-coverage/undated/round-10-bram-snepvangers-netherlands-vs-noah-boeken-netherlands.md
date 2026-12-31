@@ -2,7 +2,6 @@
 id: 44q3js8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-bram-snepvangers-netherlands-vs-noah-boeken-netherlands
 title: 'Round 10: Bram Snepvangers (Netherlands) vs. Noah Boeken (Netherlands)'
 published: null
 column_slug: event-coverage

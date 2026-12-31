@@ -2,7 +2,6 @@
 id: fwytxqps
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-19-wallpaper-of-the-week-trevas-attendant
 title: 'Wallpaper of the Week: Treva''s Attendant'
 published: '2003-09-19'
 column_slug: arcana

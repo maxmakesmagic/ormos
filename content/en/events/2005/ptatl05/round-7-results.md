@@ -2,7 +2,6 @@
 id: z5yw451r
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

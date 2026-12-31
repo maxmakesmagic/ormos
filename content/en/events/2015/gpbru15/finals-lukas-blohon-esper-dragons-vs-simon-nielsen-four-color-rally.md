@@ -2,7 +2,6 @@
 id: tgc96476
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/finals-lukas-blohon-esper-dragons-vs-simon-nielsen-four-color-rally
 title: 'Finals: Lukas Blohon (Esper Dragons) vs. Simon Nielsen (Four-Color Rally)'
 published: '2015-11-15'
 column_slug: null

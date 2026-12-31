@@ -2,7 +2,6 @@
 id: 91scshnw
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/fact-sheet-grand-prix-warsaw
 title: FACT SHEET GRAND PRIX WARSAW
 published: null
 column_slug: null

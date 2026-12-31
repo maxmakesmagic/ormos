@@ -2,7 +2,6 @@
 id: krremrss
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/07-27-decisions-decisions-part-i
 title: Decisions, Decisions, Part I
 published: '2009-07-27'
 column_slug: makingmagic

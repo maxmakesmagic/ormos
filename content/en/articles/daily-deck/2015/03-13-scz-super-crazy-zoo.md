@@ -2,7 +2,6 @@
 id: 9tkwzcjy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-13-scz-super-crazy-zoo
 title: SCZ (Super Crazy Zoo)
 published: '2015-03-13'
 column_slug: daily-deck

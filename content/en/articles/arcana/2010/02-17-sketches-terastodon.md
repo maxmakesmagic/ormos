@@ -2,7 +2,6 @@
 id: 2yfxgyjj
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-17-sketches-terastodon
 title: 'Sketches: Terastodon'
 published: '2010-02-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vn6w5edm
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-31-legacy-format-deck-construction
 title: Legacy Format Deck Construction
 published: '2003-01-31'
 column_slug: feature

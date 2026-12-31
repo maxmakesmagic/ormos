@@ -2,7 +2,6 @@
 id: 352sw5j0
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-26-allies-of-zendikar-quiz
 title: Allies of Zendikar Quiz
 published: '2015-10-26'
 column_slug: arcana

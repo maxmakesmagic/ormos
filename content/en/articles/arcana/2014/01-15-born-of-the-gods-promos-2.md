@@ -2,7 +2,6 @@
 id: cj5wt44n
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-15-born-of-the-gods-promos-2
 title: Born of the Gods Promos
 published: '2014-01-15'
 column_slug: arcana

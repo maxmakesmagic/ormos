@@ -2,7 +2,6 @@
 id: znwmbtk7
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-five-will-copeman-vs-david-robertson
 title: 'Feature Match Round Five: Will Copeman vs David Robertson'
 published: null
 column_slug: null

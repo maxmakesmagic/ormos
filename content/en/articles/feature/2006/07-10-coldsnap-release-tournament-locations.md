@@ -2,7 +2,6 @@
 id: s76jhtyn
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-10-coldsnap-release-tournament-locations
 title: Coldsnap Release Tournament Locations
 published: '2006-07-10'
 column_slug: feature

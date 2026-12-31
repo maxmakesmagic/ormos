@@ -2,7 +2,6 @@
 id: 336ssdsv
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-14-the-april-14-2016-update
 title: The April 14, 2016 Update
 published: '2016-04-14'
 column_slug: daily-magic-update

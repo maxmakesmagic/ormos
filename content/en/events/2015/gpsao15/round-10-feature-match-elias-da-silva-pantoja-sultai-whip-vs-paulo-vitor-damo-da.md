@@ -2,7 +2,6 @@
 id: wwpsaq78
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/round-10-feature-match-elias-da-silva-pantoja-sultai-whip-vs-paulo-vitor-damo-da
 title: 'Round 10 Feature Match: Elias da Silva Pantoja (Sultai Whip) vs. Paulo Vitor
   Damo da Rosa (Esper Dragons)'
 published: '2015-05-03'

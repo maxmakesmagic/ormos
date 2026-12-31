@@ -2,7 +2,6 @@
 id: ddbkx2g8
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-30-grand-prix-bangkok-byes
 title: Grand Prix Bangkok Byes
 published: '2003-04-30'
 column_slug: feature

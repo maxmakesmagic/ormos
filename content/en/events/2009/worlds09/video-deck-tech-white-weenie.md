@@ -2,7 +2,6 @@
 id: t3jxqtxn
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-white-weenie
 title: 'Video Deck Tech: White Weenie'
 published: '2009-11-19'
 column_slug: null

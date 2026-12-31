@@ -2,7 +2,6 @@
 id: 8w5m70jd
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2018-02-28'
 column_slug: null

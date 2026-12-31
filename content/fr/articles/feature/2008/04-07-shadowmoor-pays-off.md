@@ -2,7 +2,6 @@
 id: wg301rk5
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/04-07-shadowmoor-pays-off
 title: 'Sombrelande : la vengeance !'
 published: '2008-04-07'
 column_slug: feature

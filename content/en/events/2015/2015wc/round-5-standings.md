@@ -2,7 +2,6 @@
 id: qv45wjqb
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j36kqg7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-1-pairings-by-player
 title: Round 1 Pairings by Player
 published: '2015-12-18'
 column_slug: event-coverage

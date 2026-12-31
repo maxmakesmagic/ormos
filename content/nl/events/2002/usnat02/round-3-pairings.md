@@ -2,7 +2,6 @@
 id: r5hf006z
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

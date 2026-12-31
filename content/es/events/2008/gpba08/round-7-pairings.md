@@ -2,7 +2,6 @@
 id: 87xymqq9
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

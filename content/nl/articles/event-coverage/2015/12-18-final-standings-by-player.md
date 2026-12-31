@@ -2,7 +2,6 @@
 id: 0jtshbse
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-18-final-standings-by-player
 title: Final Standings by Player
 published: '2015-12-18'
 column_slug: event-coverage

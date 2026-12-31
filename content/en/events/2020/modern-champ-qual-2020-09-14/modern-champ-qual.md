@@ -2,7 +2,6 @@
 id: nhkr1x0r
 kind: event
 lang: en
-path: /en/events/2020/modern-champ-qual-2020-09-14/modern-champ-qual
 title: Modern Champ Qual
 published: '2020-09-14'
 column_slug: null

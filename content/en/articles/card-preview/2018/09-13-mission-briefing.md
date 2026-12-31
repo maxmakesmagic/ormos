@@ -2,7 +2,6 @@
 id: e98dknw8
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-13-mission-briefing
 title: Mission Briefing
 published: '2018-09-13'
 column_slug: card-preview

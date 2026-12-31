@@ -2,7 +2,6 @@
 id: crekx1a2
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/01-23-hymns-and-lizards
 title: Hymns and Lizards
 published: '2002-01-23'
 column_slug: uncommonknowledge

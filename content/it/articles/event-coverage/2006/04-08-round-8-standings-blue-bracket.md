@@ -2,7 +2,6 @@
 id: g4bw8067
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-8-standings-blue-bracket
 title: Round 8 Standings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

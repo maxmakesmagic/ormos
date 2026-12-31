@@ -2,7 +2,6 @@
 id: k4xhrh5p
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-4-results
 title: Grand Prix Toronto Round 4 Results
 published: '2012-12-08'
 column_slug: null

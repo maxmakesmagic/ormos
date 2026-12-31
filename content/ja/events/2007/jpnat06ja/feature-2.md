@@ -2,7 +2,6 @@
 id: 7pp52zzg
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature-2
 title: 'Feature: プロツアーチャンピオンの横顔'
 published: null
 column_slug: null

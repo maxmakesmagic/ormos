@@ -2,7 +2,6 @@
 id: hjemysfq
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: va1aneja
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-19-pro-tour-hollywood-qualifier-season
 title: Pro Tour Hollywood Qualifier Season
 published: '2007-12-19'
 column_slug: feature

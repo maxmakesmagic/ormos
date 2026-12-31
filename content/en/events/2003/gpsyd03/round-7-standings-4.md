@@ -2,7 +2,6 @@
 id: q2pxpj4m
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-7-standings-4
 title: Round 7 Standings
 published: null
 column_slug: null

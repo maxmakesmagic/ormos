@@ -2,7 +2,6 @@
 id: g45185t4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals
 title: Quarterfinals
 published: '2015-09-02'
 column_slug: event-coverage

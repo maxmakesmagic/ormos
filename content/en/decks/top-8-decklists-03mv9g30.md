@@ -2,7 +2,6 @@
 id: 03mv9g30
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-03mv9g30
 title: Top 8 Decklists
 published: 2017-11-04
 event_code: null

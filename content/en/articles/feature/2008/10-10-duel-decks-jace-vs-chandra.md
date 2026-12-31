@@ -2,7 +2,6 @@
 id: 30z45yad
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-10-duel-decks-jace-vs-chandra
 title: 'Duel Decks: Jace Vs Chandra'
 published: '2008-10-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 568j40w3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-8-results
 title: Grand Prix Toronto Round 8 Results
 published: '2012-12-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2ybgd0g9
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-19-outlaws-of-thunder-junction-a-long-way-from-home
 title: Outlaws of Thunder Junction | A Long Way from Home
 published: '2024-03-19'
 column_slug: magic-story

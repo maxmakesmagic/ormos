@@ -2,7 +2,6 @@
 id: 5ndacagp
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-11-itaru-ishida-vs-jun-nobushita
 title: 'Round 11: Itaru Ishida vs. Jun Nobushita'
 published: null
 column_slug: null

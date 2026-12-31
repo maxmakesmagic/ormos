@@ -2,7 +2,6 @@
 id: 5dyj83x6
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-8-standings
 title: Round 8 Standings
 published: '2018-11-15'
 column_slug: null

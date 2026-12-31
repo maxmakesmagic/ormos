@@ -2,7 +2,6 @@
 id: yhtgy688
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-13-eugene-harvey-vs-gary-talim
 title: 'Round 13: Eugene Harvey vs. Gary Talim'
 published: null
 column_slug: null

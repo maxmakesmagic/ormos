@@ -2,7 +2,6 @@
 id: t9tjvq9d
 kind: event
 lang: en
-path: /en/events/2014/ptktk/standard-metagame-expectations-and-payoffs
 title: STANDARD METAGAME EXPECTATIONS AND PAYOFFS
 published: '2014-10-13'
 column_slug: null

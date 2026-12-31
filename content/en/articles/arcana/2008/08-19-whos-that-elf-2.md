@@ -2,7 +2,6 @@
 id: phfn68es
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-19-whos-that-elf-2
 title: Who's That Elf?
 published: '2008-08-19'
 column_slug: arcana

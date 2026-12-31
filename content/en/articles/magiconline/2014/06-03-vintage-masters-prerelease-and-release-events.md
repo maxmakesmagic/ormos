@@ -2,7 +2,6 @@
 id: hc1535f4
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-03-vintage-masters-prerelease-and-release-events
 title: Vintage Masters Prerelease and Release Events
 published: '2014-06-03'
 column_slug: magiconline

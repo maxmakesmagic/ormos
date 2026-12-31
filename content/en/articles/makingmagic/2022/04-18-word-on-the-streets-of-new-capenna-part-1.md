@@ -2,7 +2,6 @@
 id: f3xq6pg5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/04-18-word-on-the-streets-of-new-capenna-part-1
 title: Word on the Streets of New Capenna, Part 1
 published: '2022-04-18'
 column_slug: makingmagic

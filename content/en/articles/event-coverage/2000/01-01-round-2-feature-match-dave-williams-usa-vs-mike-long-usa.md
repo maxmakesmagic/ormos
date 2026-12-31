@@ -2,7 +2,6 @@
 id: z2c6y6xb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-dave-williams-usa-vs-mike-long-usa
 title: 'Round 2 Feature Match: Dave Williams (USA) vs. Mike Long (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wrr75rze
 kind: event
 lang: es
-path: /es/events/2007/ptval07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

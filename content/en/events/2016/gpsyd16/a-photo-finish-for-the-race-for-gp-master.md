@@ -2,7 +2,6 @@
 id: rq1bmbbm
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/a-photo-finish-for-the-race-for-gp-master
 title: A Photo Finish for the Race for GP Master
 published: '2016-07-30'
 column_slug: null

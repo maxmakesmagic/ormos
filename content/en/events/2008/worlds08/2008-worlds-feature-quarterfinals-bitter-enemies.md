@@ -2,7 +2,6 @@
 id: 6e28gqqj
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-quarterfinals-bitter-enemies
 title: '2008 Worlds Feature - Quarterfinals: Bitter Enemies'
 published: null
 column_slug: null

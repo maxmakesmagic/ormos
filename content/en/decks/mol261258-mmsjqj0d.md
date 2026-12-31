@@ -2,7 +2,6 @@
 id: mmsjqj0d
 kind: deck
 lang: en
-path: /en/decks/mol261258-mmsjqj0d
 title: Magic Online Premier Event Top 8 Decklists (mol261258)
 published: null
 event_code: null

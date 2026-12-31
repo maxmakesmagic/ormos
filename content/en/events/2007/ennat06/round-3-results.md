@@ -2,7 +2,6 @@
 id: 0kk1s9na
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

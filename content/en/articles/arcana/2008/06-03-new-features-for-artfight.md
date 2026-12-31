@@ -2,7 +2,6 @@
 id: 17nw8976
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-03-new-features-for-artfight
 title: New Features for ArtFight!
 published: '2008-06-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: q8jf5hrg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-gab-tsang-vs-ryan-fuller
 title: 'Round 7: Gab Tsang vs. Ryan Fuller'
 published: '2015-09-02'
 column_slug: event-coverage

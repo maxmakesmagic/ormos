@@ -2,7 +2,6 @@
 id: 7aj3sq86
 kind: event
 lang: en
-path: /en/events/2009/gpsao09/daniel-dominates-defending-brazil
 title: Daniel Dominates Defending Brazil
 published: '2009-06-14'
 column_slug: null

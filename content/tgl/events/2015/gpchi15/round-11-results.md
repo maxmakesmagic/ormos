@@ -2,7 +2,6 @@
 id: d28jprgb
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-31'
 column_slug: null

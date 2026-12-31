@@ -2,7 +2,6 @@
 id: jvfbhyz3
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-04-21/vintage-challenge
 title: Vintage Challenge
 published: '2019-04-21'
 column_slug: null

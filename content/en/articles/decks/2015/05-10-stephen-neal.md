@@ -2,7 +2,6 @@
 id: eq83x6zt
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-10-stephen-neal
 title: Stephen Neal
 published: '2015-05-10'
 column_slug: decks

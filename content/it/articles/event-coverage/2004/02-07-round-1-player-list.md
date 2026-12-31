@@ -2,7 +2,6 @@
 id: 9gjrjt7r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-07-round-1-player-list
 title: Round 1 Player List
 published: '2004-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 27efdh4c
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: null
 column_slug: null

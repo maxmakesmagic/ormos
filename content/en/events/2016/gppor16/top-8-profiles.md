@@ -2,7 +2,6 @@
 id: gc43khce
 kind: event
 lang: en
-path: /en/events/2016/gppor16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-08-14'
 column_slug: null

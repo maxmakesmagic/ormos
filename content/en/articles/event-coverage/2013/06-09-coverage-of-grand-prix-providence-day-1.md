@@ -2,7 +2,6 @@
 id: qr1amt7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-coverage-of-grand-prix-providence-day-1
 title: Coverage of Grand Prix Providence Day 1
 published: '2013-06-09'
 column_slug: event-coverage

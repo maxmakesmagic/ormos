@@ -2,7 +2,6 @@
 id: bz4vmphx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/06-04-grand-prix-sendai-round-15-results
 title: Grand Prix-Sendai Round 15 Results
 published: '2010-06-04'
 column_slug: event-coverage

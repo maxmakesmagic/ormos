@@ -2,7 +2,6 @@
 id: ehhkbqtf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-dave-williams-vs-bryan-hubble
 title: 'Round 14 Feature Match: Dave Williams vs. Bryan Hubble'
 published: '2000-01-01'
 column_slug: event-coverage

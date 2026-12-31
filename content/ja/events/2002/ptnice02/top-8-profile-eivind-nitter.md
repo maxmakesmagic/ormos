@@ -2,7 +2,6 @@
 id: z808ds29
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-profile-eivind-nitter
 title: Top 8:Eivind Nitter
 published: null
 column_slug: null

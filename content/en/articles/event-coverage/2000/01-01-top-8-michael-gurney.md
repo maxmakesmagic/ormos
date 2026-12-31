@@ -2,7 +2,6 @@
 id: mk47211y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-michael-gurney
 title: 'Top 8: Michael Gurney'
 published: '2000-01-01'
 column_slug: event-coverage

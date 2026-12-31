@@ -2,7 +2,6 @@
 id: 4gt9er52
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-12-27/legacy-challenge
 title: Legacy Challenge
 published: '2020-12-27'
 column_slug: null

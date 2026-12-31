@@ -2,7 +2,6 @@
 id: 7fqgvyy1
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-08-24'
 column_slug: null

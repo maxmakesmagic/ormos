@@ -2,7 +2,6 @@
 id: 12yxek0c
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-01-the-standout-enchantments
 title: The Standout Enchantments
 published: '2012-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dj7ff5c1
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-20-announcing-alara-reborn
 title: Announcing Alara Reborn
 published: '2008-10-20'
 column_slug: feature

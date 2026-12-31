@@ -2,7 +2,6 @@
 id: zbr48xqf
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/04-02-april-schools-day
 title: April School’s Day
 published: '2005-04-02'
 column_slug: saturdayschool

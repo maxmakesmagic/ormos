@@ -2,7 +2,6 @@
 id: wc9m7yyj
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/01-11-spotlight-cube-series-temur-cube
 title: Spotlight Cube Series – Temur Cube
 published: '2021-01-11'
 column_slug: magiconline

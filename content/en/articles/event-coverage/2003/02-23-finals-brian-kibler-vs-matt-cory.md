@@ -2,7 +2,6 @@
 id: 2n3d76a1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-finals-brian-kibler-vs-matt-cory
 title: 'Finals: Brian Kibler vs. Matt Cory'
 published: '2003-02-23'
 column_slug: event-coverage

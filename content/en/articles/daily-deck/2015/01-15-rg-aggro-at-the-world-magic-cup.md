@@ -2,7 +2,6 @@
 id: g6x2jt4c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-15-rg-aggro-at-the-world-magic-cup
 title: RG Aggro at the World Magic Cup
 published: '2015-01-15'
 column_slug: daily-deck

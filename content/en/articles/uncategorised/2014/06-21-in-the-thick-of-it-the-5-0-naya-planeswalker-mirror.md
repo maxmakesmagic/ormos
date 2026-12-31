@@ -2,7 +2,6 @@
 id: scr57zee
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-21-in-the-thick-of-it-the-5-0-naya-planeswalker-mirror
 title: In The Thick of It - The 5-0 Naya Planeswalker Mirror
 published: '2014-06-21'
 column_slug: uncategorised

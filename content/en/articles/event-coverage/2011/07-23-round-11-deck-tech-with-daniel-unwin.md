@@ -2,7 +2,6 @@
 id: kdq9gch7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-round-11-deck-tech-with-daniel-unwin
 title: 'Round 11: Deck Tech with Daniel Unwin'
 published: '2011-07-23'
 column_slug: event-coverage

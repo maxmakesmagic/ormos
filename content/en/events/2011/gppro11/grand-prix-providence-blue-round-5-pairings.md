@@ -2,7 +2,6 @@
 id: qsbshqd0
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-blue-round-5-pairings
 title: Grand Prix Providence Blue Round 5 Pairings
 published: '2011-05-28'
 column_slug: null

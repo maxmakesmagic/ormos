@@ -2,7 +2,6 @@
 id: t4fcjms2
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-9-standings
 title: Grand Prix Shanghai 2011 - Round 9 Standings
 published: '2011-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 55g61j6g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-13-jawbone-skulkin
 title: Jawbone Skulkin
 published: '2009-07-13'
 column_slug: daily-deck

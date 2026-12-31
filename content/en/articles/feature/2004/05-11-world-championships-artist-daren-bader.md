@@ -2,7 +2,6 @@
 id: b6vs5tjv
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-11-world-championships-artist-daren-bader
 title: 'World Championships Artist: Daren Bader'
 published: '2004-05-11'
 column_slug: feature

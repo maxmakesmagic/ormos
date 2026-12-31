@@ -2,7 +2,6 @@
 id: y0j17h0m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/07-28-ability-word-to-your-mother
 title: Ability Word To Your Mother
 published: '2008-07-28'
 column_slug: makingmagic

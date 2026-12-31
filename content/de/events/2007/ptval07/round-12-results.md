@@ -2,7 +2,6 @@
 id: vc71t620
 kind: event
 lang: de
-path: /de/events/2007/ptval07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

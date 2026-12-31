@@ -2,7 +2,6 @@
 id: dz5v691x
 kind: event
 lang: en
-path: /en/events/2016/gppar16/semifinals-ben-stark-dark-jeskai-vs-martin-juza-abzan
 title: 'Semifinals: Ben Stark (Dark Jeskai) vs. Martin Jůza (Abzan)'
 published: '2016-03-20'
 column_slug: null

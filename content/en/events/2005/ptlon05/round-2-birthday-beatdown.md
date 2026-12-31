@@ -2,7 +2,6 @@
 id: ngcg47bd
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-2-birthday-beatdown
 title: 'Round 2: Birthday Beatdown'
 published: null
 column_slug: null

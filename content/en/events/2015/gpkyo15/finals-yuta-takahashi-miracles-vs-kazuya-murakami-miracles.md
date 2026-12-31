@@ -2,7 +2,6 @@
 id: r3kwet7w
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/finals-yuta-takahashi-miracles-vs-kazuya-murakami-miracles
 title: 'Finals: Yūta Takahashi (Miracles) vs Kazuya Murakami (Miracles)'
 published: '2015-04-19'
 column_slug: null

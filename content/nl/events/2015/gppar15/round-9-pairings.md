@@ -2,7 +2,6 @@
 id: xcwb019c
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-05-09'
 column_slug: null

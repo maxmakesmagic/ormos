@@ -2,7 +2,6 @@
 id: cdj67r59
 kind: event
 lang: en
-path: /en/events/2002/nec02/round-5-andrew-stokinger-vs-jason-stowe
 title: 'Round 5: Andrew Stokinger vs. Jason Stowe'
 published: null
 column_slug: null

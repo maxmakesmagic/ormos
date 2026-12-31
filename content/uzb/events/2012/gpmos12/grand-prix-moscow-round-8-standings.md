@@ -2,7 +2,6 @@
 id: j2vert62
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-8-standings
 title: Grand Prix Moscow Round 8 Standings
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vymaayne
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-03-meet-the-digital-event-coordinators
 title: Meet The Digital Event Coordinators
 published: '2014-06-03'
 column_slug: feature

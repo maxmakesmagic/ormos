@@ -2,7 +2,6 @@
 id: k7rbsk4t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/08-23-gp-shanghai-champ
 title: GP Shanghai Champ
 published: '2011-08-23'
 column_slug: daily-deck

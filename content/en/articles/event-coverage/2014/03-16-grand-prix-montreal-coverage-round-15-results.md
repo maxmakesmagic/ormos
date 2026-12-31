@@ -2,7 +2,6 @@
 id: 7pr2jhjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-15-results
 title: Grand Prix Montreal Coverage Round 15 Results
 published: '2014-03-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d3gqt288
 kind: event
 lang: en
-path: /en/events/2009/austin09-northamerica/pro-tour-austin-2009-qualifiers
 title: Pro Tour Austin 2009 - Qualifiers
 published: null
 column_slug: null

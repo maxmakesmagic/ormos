@@ -2,7 +2,6 @@
 id: 5rn3tvz9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-1-pairings
 title: Round 1 Pairings
 published: '2005-11-05'
 column_slug: event-coverage

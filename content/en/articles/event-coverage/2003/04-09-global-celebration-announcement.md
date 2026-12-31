@@ -2,7 +2,6 @@
 id: hebngyzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-09-global-celebration-announcement
 title: Global Celebration Announcement
 published: '2003-04-09'
 column_slug: event-coverage

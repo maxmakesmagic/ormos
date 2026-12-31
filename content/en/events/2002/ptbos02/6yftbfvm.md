@@ -2,7 +2,6 @@
 id: 6yftbfvm
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/6yftbfvm
 title: '-'
 published: null
 column_slug: null

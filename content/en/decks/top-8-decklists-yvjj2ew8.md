@@ -2,7 +2,6 @@
 id: yvjj2ew8
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-yvjj2ew8
 title: TOP 8 DECKLISTS
 published: 2015-03-08
 event_code: null

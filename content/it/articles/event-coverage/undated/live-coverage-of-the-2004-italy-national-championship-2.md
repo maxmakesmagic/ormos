@@ -2,7 +2,6 @@
 id: 48h75sr7
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/live-coverage-of-the-2004-italy-national-championship-2
 title: Live Coverage of the 2004 Italy National Championship
 published: null
 column_slug: event-coverage

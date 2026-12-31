@@ -2,7 +2,6 @@
 id: abxm7ccg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/07-10-developing-double-sided-planeswalkers
 title: Developing Double-Sided Planeswalkers
 published: '2015-07-10'
 column_slug: latestdevelopments

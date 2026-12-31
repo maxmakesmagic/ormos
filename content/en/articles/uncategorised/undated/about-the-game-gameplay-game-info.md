@@ -2,7 +2,6 @@
 id: aaajehsr
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/about-the-game-gameplay-game-info
 title: ABOUT THE GAME - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

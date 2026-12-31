@@ -2,7 +2,6 @@
 id: 925vhs95
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/05-05-draft-picks-kai-budde
 title: 決勝 Draft Picks:Kai Budde
 published: '2002-05-05'
 column_slug: event-coverage

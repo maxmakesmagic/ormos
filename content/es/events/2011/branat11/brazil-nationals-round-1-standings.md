@@ -2,7 +2,6 @@
 id: 9cgc2ktk
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-1-standings
 title: Brazil Nationals Round 1 Standings
 published: '2011-09-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xs3m8b6f
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-22-into-the-pit
 title: Into the Pit
 published: '2006-11-22'
 column_slug: feature

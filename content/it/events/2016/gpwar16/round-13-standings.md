@@ -2,7 +2,6 @@
 id: 7jzhwhf6
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-10-26'
 column_slug: null

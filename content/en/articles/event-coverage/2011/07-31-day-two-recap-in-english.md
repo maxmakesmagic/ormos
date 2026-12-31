@@ -2,7 +2,6 @@
 id: bxhn0p8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-31-day-two-recap-in-english
 title: Day Two Recap (in English)
 published: '2011-07-31'
 column_slug: event-coverage

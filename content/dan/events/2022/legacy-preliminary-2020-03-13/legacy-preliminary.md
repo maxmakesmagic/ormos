@@ -2,7 +2,6 @@
 id: x45tx7w9
 kind: event
 lang: dan
-path: /dan/events/2022/legacy-preliminary-2020-03-13/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-13'
 column_slug: null

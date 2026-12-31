@@ -2,7 +2,6 @@
 id: hkde883x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-ymgs-reign-of-fire
 title: YMG's Reign of Fire
 published: '2003-10-31'
 column_slug: event-coverage

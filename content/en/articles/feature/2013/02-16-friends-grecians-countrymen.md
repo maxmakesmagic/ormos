@@ -2,7 +2,6 @@
 id: dapwxea4
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-friends-grecians-countrymen
 title: Friends, Grecians, Countrymen
 published: '2013-02-16'
 column_slug: feature

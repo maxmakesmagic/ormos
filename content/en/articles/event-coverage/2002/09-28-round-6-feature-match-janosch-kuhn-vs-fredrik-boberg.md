@@ -2,7 +2,6 @@
 id: rqtn5xzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-6-feature-match-janosch-kuhn-vs-fredrik-boberg
 title: 'Round 6 Feature Match: Janosch Kühn vs Fredrik Boberg'
 published: '2002-09-28'
 column_slug: event-coverage

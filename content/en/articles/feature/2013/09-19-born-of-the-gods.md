@@ -2,7 +2,6 @@
 id: 5aqrt606
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-born-of-the-gods
 title: Born of the gods
 published: '2013-09-19'
 column_slug: feature

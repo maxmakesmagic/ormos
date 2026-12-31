@@ -2,7 +2,6 @@
 id: 4jtws590
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-12-standings-by-player
 title: Round 12 Standings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z3827pdf
 kind: event
 lang: nl
-path: /nl/events/2003/gpatl03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

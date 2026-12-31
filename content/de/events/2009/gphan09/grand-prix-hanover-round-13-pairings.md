@@ -2,7 +2,6 @@
 id: ctw111s1
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-13-pairings
 title: 'Grand-Prix Hanover: Round 13 Pairings'
 published: '2009-02-21'
 column_slug: null

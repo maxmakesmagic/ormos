@@ -2,7 +2,6 @@
 id: gpfmssw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-twelve-feature-match
 title: 'Round Twelve Feature Match:'
 published: '2004-02-08'
 column_slug: event-coverage

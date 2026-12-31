@@ -2,7 +2,6 @@
 id: 52jqgn0z
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-of-grand-prix-copenhagen-2017-52jqgn0z
 title: 9-0 Decklists of Grand Prix Copenhagen 2017
 published: 2017-05-28
 event_code: null

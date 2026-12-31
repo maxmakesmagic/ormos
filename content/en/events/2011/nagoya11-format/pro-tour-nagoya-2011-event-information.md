@@ -2,7 +2,6 @@
 id: a964yj9e
 kind: event
 lang: en
-path: /en/events/2011/nagoya11-format/pro-tour-nagoya-2011-event-information
 title: Pro Tour Nagoya 2011 Event Information
 published: null
 column_slug: null

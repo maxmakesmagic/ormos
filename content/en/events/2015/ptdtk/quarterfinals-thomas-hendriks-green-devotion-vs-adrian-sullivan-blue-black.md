@@ -2,7 +2,6 @@
 id: 8911mamb
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/quarterfinals-thomas-hendriks-green-devotion-vs-adrian-sullivan-blue-black
 title: 'Quarterfinals: Thomas Hendriks (Green Devotion) vs. Adrian Sullivan (Blue-Black
   Control)'
 published: '2015-04-12'

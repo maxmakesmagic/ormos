@@ -2,7 +2,6 @@
 id: axchgjgk
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/07-14-play-dismember
 title: Play Dismember!
 published: '2011-07-14'
 column_slug: top-decks

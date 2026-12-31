@@ -2,7 +2,6 @@
 id: 23mvgkx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-may-8-16-2002
 title: 'Week In Review: May 8 - 16, 2002'
 published: null
 column_slug: event-coverage

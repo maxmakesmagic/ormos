@@ -2,7 +2,6 @@
 id: zhpgps74
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-27-wallpaper-of-the-week-angel-of-mercy
 title: 'Wallpaper of the Week: Angel of Mercy'
 published: '2007-07-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: rp99ch3f
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/01-12-building-on-a-budget-dark-sun
 title: Building On A Budget - Dark Sun
 published: '2004-01-12'
 column_slug: buildingonabudget

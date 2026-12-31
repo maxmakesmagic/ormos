@@ -2,7 +2,6 @@
 id: nc76na35
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-08-fusing-passion-and-purpose
 title: Fusing Passion and Purpose
 published: '2013-04-08'
 column_slug: feature

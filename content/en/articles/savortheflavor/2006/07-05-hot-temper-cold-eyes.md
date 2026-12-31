@@ -2,7 +2,6 @@
 id: hm5t7e86
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/07-05-hot-temper-cold-eyes
 title: Hot Temper, Cold Eyes
 published: '2006-07-05'
 column_slug: savortheflavor

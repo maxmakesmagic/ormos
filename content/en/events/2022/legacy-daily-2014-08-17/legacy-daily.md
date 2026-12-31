@@ -2,7 +2,6 @@
 id: krr98pcw
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-08-17/legacy-daily
 title: Legacy Daily
 published: '2014-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8pvagjn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-5-results
 title: China National Championship Round 5 Results
 published: '2011-07-01'
 column_slug: event-coverage

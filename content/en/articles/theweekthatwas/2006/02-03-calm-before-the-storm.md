@@ -2,7 +2,6 @@
 id: ncv7zckd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/02-03-calm-before-the-storm
 title: Calm Before the Storm
 published: '2006-02-03'
 column_slug: theweekthatwas

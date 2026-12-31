@@ -2,7 +2,6 @@
 id: nb352ckh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-1-mirran-results
 title: Grand Prix Denver Round 1 Mirran Results
 published: '2011-02-19'
 column_slug: event-coverage

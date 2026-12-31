@@ -2,7 +2,6 @@
 id: r4khfwzm
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-18-grand-prix-sydney-trial-schedule
 title: Grand Prix - Sydney Trial Schedule
 published: '2003-07-18'
 column_slug: feature

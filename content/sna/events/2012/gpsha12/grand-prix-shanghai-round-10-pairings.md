@@ -2,7 +2,6 @@
 id: ywy5zg66
 kind: event
 lang: sna
-path: /sna/events/2012/gpsha12/grand-prix-shanghai-round-10-pairings
 title: Grand Prix Shanghai Round 10 Pairings
 published: '2012-07-29'
 column_slug: null

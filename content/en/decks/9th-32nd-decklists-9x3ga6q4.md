@@ -2,7 +2,6 @@
 id: 9x3ga6q4
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-9x3ga6q4
 title: 9th-32nd Decklists
 published: 2017-09-03
 event_code: null

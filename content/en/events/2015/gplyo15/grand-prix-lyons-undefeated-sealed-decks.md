@@ -2,7 +2,6 @@
 id: y01s23fn
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/grand-prix-lyons-undefeated-sealed-decks
 title: Grand Prix Lyon's Undefeated Sealed Decks
 published: '2015-11-01'
 column_slug: null

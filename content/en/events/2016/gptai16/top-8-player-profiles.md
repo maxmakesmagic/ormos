@@ -2,7 +2,6 @@
 id: s3cbytxb
 kind: event
 lang: en
-path: /en/events/2016/gptai16/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2016-06-26'
 column_slug: null

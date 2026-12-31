@@ -2,7 +2,6 @@
 id: pyr7vfkm
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-10-04'
 column_slug: null

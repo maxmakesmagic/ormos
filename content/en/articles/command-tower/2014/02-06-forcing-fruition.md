@@ -2,7 +2,6 @@
 id: 9cwm8jvj
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/02-06-forcing-fruition
 title: Forcing Fruition
 published: '2014-02-06'
 column_slug: command-tower

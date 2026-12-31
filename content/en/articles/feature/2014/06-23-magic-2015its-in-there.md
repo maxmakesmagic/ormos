@@ -2,7 +2,6 @@
 id: y8py9tvp
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-23-magic-2015its-in-there
 title: Magic 2015—It's In There
 published: '2014-06-23'
 column_slug: feature

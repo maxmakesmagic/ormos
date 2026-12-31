@@ -2,7 +2,6 @@
 id: pvmr7hyn
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-27-addendum-to-april-24-2017-banned-and-restricted-announcement
 title: Addendum to April 24, 2017 Banned and Restricted Announcement
 published: '2017-04-27'
 column_slug: feature

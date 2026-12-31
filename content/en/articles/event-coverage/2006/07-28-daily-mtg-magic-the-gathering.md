@@ -2,7 +2,6 @@
 id: 12qnas2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: '2006-07-28'
 column_slug: event-coverage

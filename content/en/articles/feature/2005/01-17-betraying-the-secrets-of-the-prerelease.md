@@ -2,7 +2,6 @@
 id: 4fcf8zqw
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-17-betraying-the-secrets-of-the-prerelease
 title: Betraying the Secrets of the Prerelease
 published: '2005-01-17'
 column_slug: feature

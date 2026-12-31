@@ -2,7 +2,6 @@
 id: 7z9bzaen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-match-david-kwan-vs-kelvin-hoon
 title: 'Quarterfinal Match: David Kwan vs Kelvin Hoon'
 published: '2000-01-01'
 column_slug: event-coverage

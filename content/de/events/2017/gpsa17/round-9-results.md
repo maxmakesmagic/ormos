@@ -2,7 +2,6 @@
 id: casxye3y
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-04-01'
 column_slug: null

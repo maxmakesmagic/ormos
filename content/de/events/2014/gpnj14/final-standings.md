@@ -2,7 +2,6 @@
 id: p7nqf55r
 kind: event
 lang: de
-path: /de/events/2014/gpnj14/final-standings
 title: FINAL STANDINGS
 published: '2014-11-17'
 column_slug: null

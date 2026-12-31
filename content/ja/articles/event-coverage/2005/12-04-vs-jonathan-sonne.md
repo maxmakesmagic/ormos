@@ -2,7 +2,6 @@
 id: 44wjezad
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-04-vs-jonathan-sonne
 title: '団体戦決勝: 志村 一郎(日本) vs. Jonathan Sonne(アメリカ)'
 published: '2005-12-04'
 column_slug: event-coverage

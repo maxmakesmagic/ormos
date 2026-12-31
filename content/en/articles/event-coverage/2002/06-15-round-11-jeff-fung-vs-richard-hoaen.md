@@ -2,7 +2,6 @@
 id: cmxs6wgz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-11-jeff-fung-vs-richard-hoaen
 title: 'Round 11: Jeff Fung vs. Richard Hoaen'
 published: '2002-06-15'
 column_slug: event-coverage

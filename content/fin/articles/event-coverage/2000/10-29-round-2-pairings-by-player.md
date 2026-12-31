@@ -2,7 +2,6 @@
 id: f5edwt6w
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-2-pairings-by-player
 title: Round 2 Pairings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

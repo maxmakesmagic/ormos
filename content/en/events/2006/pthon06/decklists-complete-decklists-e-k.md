@@ -2,7 +2,6 @@
 id: mvw52kr1
 kind: event
 lang: en
-path: /en/events/2006/pthon06/decklists-complete-decklists-e-k
 title: 'Decklists: Complete Decklists E-K'
 published: null
 column_slug: null

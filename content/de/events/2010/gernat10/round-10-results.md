@@ -2,7 +2,6 @@
 id: jhh609v8
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-10-results
 title: Round 10 Results
 published: '2010-08-21'
 column_slug: null

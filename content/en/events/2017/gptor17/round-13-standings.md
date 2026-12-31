@@ -2,7 +2,6 @@
 id: 57a1dvc4
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-07-23'
 column_slug: null

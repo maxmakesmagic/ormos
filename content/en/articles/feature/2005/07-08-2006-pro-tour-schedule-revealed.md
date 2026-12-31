@@ -2,7 +2,6 @@
 id: qktaa0kg
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-08-2006-pro-tour-schedule-revealed
 title: 2006 Pro Tour Schedule Revealed
 published: '2005-07-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dra6mjwr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/12-02-theres-always-two-maro
 title: There's Always Two Maro
 published: '2002-12-02'
 column_slug: makingmagic

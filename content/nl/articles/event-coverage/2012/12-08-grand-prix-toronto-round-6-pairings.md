@@ -2,7 +2,6 @@
 id: jxfhbtsz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/12-08-grand-prix-toronto-round-6-pairings
 title: Grand Prix Toronto Round 6 Pairings
 published: '2012-12-08'
 column_slug: event-coverage

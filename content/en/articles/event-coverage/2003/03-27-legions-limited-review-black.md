@@ -2,7 +2,6 @@
 id: pxtpn5ew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-27-legions-limited-review-black
 title: 'Legions Limited Review: Black'
 published: '2003-03-27'
 column_slug: event-coverage

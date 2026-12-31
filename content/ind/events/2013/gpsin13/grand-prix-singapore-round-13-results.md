@@ -2,7 +2,6 @@
 id: chd50p8c
 kind: event
 lang: ind
-path: /ind/events/2013/gpsin13/grand-prix-singapore-round-13-results
 title: Grand Prix Singapore Round 13 Results
 published: '2013-01-13'
 column_slug: null

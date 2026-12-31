@@ -2,7 +2,6 @@
 id: dxxkhsdg
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-2-ive-felt-more-awkward-before
 title: 'Round 2: "I''ve Felt More Awkward Before"'
 published: null
 column_slug: null

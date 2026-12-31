@@ -2,7 +2,6 @@
 id: 35w9hj2v
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-02-28'
 column_slug: null

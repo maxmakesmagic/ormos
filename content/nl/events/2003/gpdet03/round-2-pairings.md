@@ -2,7 +2,6 @@
 id: ykwzgtv7
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

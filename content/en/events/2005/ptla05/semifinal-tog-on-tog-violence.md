@@ -2,7 +2,6 @@
 id: cktswasz
 kind: event
 lang: en
-path: /en/events/2005/ptla05/semifinal-tog-on-tog-violence
 title: 'Semifinal: Tog-on-Tog Violence'
 published: null
 column_slug: null

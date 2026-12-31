@@ -2,7 +2,6 @@
 id: 6bg7d4my
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-16-2010-world-championships-metagame-breakdown
 title: 2010 World Championships Metagame Breakdown
 published: '2010-12-16'
 column_slug: feature

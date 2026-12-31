@@ -2,7 +2,6 @@
 id: gxsr8q5s
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-gxsr8q5s
 title: TOP 8 DECKLISTS
 published: 2014-08-10
 event_code: null

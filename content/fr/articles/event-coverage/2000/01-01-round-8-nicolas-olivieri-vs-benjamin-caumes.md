@@ -2,7 +2,6 @@
 id: b4071sqt
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-8-nicolas-olivieri-vs-benjamin-caumes
 title: Round 8 - Nicolas Olivieri vs. Benjamin Caumes
 published: '2000-01-01'
 column_slug: event-coverage

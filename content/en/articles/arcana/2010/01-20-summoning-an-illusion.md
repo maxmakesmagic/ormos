@@ -2,7 +2,6 @@
 id: bax6apz9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-20-summoning-an-illusion
 title: Summoning an Illusion
 published: '2010-01-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: tc7bmjwc
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-15-grand-prixkuala-lumpur-event-information
 title: Grand Prix–Kuala Lumpur Event Information
 published: '2010-01-15'
 column_slug: feature

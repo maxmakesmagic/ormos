@@ -2,7 +2,6 @@
 id: r50rpzh7
 kind: event
 lang: en
-path: /en/events/2004/usnat04/live-coverage-of-2004-united-states-national-championship
 title: Live Coverage of 2004 United States National Championship
 published: null
 column_slug: null

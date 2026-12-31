@@ -2,7 +2,6 @@
 id: tvzf20a0
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-25-time-spiral-sortable-spoiler
 title: Time Spiral Sortable Spoiler
 published: '2006-09-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b1fd1wak
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-07-22'
 column_slug: null

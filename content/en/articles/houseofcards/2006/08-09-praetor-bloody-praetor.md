@@ -2,7 +2,6 @@
 id: n9nc7q0p
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/08-09-praetor-bloody-praetor
 title: Praetor, Bloody Praetor
 published: '2006-08-09'
 column_slug: houseofcards

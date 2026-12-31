@@ -2,7 +2,6 @@
 id: pyv4qvyr
 kind: event
 lang: nl
-path: /nl/events/2011/gpmon11/grand-prix-montreal-round-15-pairings
 title: Grand Prix Montreal Round 15 Pairings
 published: '2011-09-18'
 column_slug: null

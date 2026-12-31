@@ -2,7 +2,6 @@
 id: aatm4rba
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-7-andrew-pacifico-vs-michael-mikey-p-pustilnik
 title: 'Round 7: Andrew Pacifico vs. Michael "Mikey P" Pustilnik'
 published: null
 column_slug: null

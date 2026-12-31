@@ -2,7 +2,6 @@
 id: mdm7nx3q
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-25-alara-in-chaos
 title: Alara in Chaos
 published: '2009-03-25'
 column_slug: feature

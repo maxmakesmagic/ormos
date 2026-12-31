@@ -2,7 +2,6 @@
 id: cez8g86x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-quarterfinals-bram-snepvangers-vs-nicolai-herzog
 title: 'Quarterfinals: Bram Snepvangers vs. Nicolai Herzog'
 published: '2003-01-19'
 column_slug: event-coverage

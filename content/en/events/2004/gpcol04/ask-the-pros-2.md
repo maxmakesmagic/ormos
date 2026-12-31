@@ -2,7 +2,6 @@
 id: ey45h63c
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/ask-the-pros-2
 title: 'Ask the Pros:'
 published: null
 column_slug: null

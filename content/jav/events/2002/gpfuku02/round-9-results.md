@@ -2,7 +2,6 @@
 id: j981gce6
 kind: event
 lang: jav
-path: /jav/events/2002/gpfuku02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

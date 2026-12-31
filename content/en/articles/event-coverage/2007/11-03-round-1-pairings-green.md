@@ -2,7 +2,6 @@
 id: ytc6wbcp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

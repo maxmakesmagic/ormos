@@ -2,7 +2,6 @@
 id: etb9z6yy
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-31-double-dip-weekend-with-grand-prix-nationals
 title: Double-Dip Weekend with Grand Prix, Nationals
 published: '2010-07-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d2vt7aca
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-13-results
 title: Round 13 Results
 published: '2018-08-17'
 column_slug: null

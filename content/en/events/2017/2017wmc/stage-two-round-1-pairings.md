@@ -2,7 +2,6 @@
 id: g1r1wwe4
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-1-pairings
 title: Stage Two Round 1 Pairings
 published: '2017-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9yq79bme
 kind: event
 lang: nob
-path: /nob/events/2016/gpman16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-05-28'
 column_slug: null

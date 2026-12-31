@@ -2,7 +2,6 @@
 id: 0393s44z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-20-aggro-black-green
 title: Aggro Black-Green
 published: '2009-03-20'
 column_slug: daily-deck

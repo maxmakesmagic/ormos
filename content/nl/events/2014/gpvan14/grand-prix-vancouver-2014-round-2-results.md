@@ -2,7 +2,6 @@
 id: gz0c87zt
 kind: event
 lang: nl
-path: /nl/events/2014/gpvan14/grand-prix-vancouver-2014-round-2-results
 title: Grand Prix Vancouver 2014 Round 2 Results
 published: '2014-01-25'
 column_slug: null

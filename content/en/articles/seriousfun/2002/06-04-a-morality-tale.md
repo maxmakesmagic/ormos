@@ -2,7 +2,6 @@
 id: frnysj06
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/06-04-a-morality-tale
 title: A Morality Tale
 published: '2002-06-04'
 column_slug: seriousfun

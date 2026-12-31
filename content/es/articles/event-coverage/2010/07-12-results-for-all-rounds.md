@@ -2,7 +2,6 @@
 id: ha4dj41c
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/07-12-results-for-all-rounds
 title: Results for All Rounds
 published: '2010-07-12'
 column_slug: event-coverage

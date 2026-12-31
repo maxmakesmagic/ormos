@@ -2,7 +2,6 @@
 id: h5ndgnet
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-5-pairings
 title: Grand Prix Shanghai 2011 - Round 5 Pairings
 published: '2011-08-20'
 column_slug: event-coverage

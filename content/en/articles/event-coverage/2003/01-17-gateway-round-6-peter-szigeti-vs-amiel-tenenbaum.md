@@ -2,7 +2,6 @@
 id: 1ajjrcgg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-6-peter-szigeti-vs-amiel-tenenbaum
 title: 'Gateway Round 6: Peter Szigeti vs. Amiel Tenenbaum'
 published: '2003-01-17'
 column_slug: event-coverage

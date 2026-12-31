@@ -2,7 +2,6 @@
 id: g3yr6h1t
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/feature-3
 title: 'Feature:'
 published: null
 column_slug: null

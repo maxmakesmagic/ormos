@@ -2,7 +2,6 @@
 id: 22vz3r7t
 kind: event
 lang: en
-path: /en/events/2017/gputr17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-02-22'
 column_slug: null

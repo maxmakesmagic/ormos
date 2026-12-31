@@ -2,7 +2,6 @@
 id: r3e4c9s4
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-1-brian-davis-vs-michael-pustilnik
 title: 'Round 1: Brian Davis vs. Michael Pustilnik'
 published: null
 column_slug: null

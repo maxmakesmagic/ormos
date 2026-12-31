@@ -2,7 +2,6 @@
 id: 20qkmx7f
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-10-duels-of-the-planeswalkers-game-with-fame-nov-14
 title: Duels of the Planeswalkers Game with Fame Nov. 14
 published: '2009-11-10'
 column_slug: feature

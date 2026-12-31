@@ -2,7 +2,6 @@
 id: ng70x8qn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-brian-selden-usa-vs-kai-budde-germany
 title: 'Round 2 Feature Match: Brian Selden (USA) vs. Kai Budde (Germany)'
 published: null
 column_slug: event-coverage

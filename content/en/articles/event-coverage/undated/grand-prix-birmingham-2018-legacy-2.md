@@ -2,7 +2,6 @@
 id: k47dywg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-birmingham-2018-legacy-2
 title: Grand Prix Birmingham 2018 (Legacy)
 published: null
 column_slug: event-coverage

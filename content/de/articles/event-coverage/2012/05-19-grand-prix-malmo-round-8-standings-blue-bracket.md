@@ -2,7 +2,6 @@
 id: 6vtdht66
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/05-19-grand-prix-malmo-round-8-standings-blue-bracket
 title: Grand Prix Malmo Round 8 Standings Blue Bracket
 published: '2012-05-19'
 column_slug: event-coverage

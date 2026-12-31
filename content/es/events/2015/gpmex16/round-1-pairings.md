@@ -2,7 +2,6 @@
 id: rqwx9rd8
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-01-31'
 column_slug: null

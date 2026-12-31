@@ -2,7 +2,6 @@
 id: 6ccqa9vm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-day-1-blog-archive
 title: Grand Prix Leipzig 05 - Day 1 Blog Archive
 published: '2005-03-27'
 column_slug: event-coverage

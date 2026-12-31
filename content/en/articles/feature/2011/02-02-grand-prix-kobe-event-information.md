@@ -2,7 +2,6 @@
 id: asvt3nzw
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-02-grand-prix-kobe-event-information
 title: Grand Prix Kobe Event Information
 published: '2011-02-02'
 column_slug: feature

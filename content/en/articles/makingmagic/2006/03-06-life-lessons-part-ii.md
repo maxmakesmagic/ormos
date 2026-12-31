@@ -2,7 +2,6 @@
 id: sd6y0nah
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/03-06-life-lessons-part-ii
 title: Life Lessons, Part II
 published: '2006-03-06'
 column_slug: makingmagic

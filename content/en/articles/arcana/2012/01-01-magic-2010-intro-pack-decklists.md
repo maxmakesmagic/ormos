@@ -2,7 +2,6 @@
 id: swc3eqdp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-magic-2010-intro-pack-decklists
 title: Magic 2010 Intro Pack Decklists
 published: '2012-01-01'
 column_slug: arcana

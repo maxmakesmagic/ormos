@@ -2,7 +2,6 @@
 id: cxq72hh1
 kind: event
 lang: en
-path: /en/events/2015/modern-ptq-2015-10-04/modern-ptq
 title: Modern PTQ
 published: '2015-10-04'
 column_slug: null

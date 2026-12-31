@@ -2,7 +2,6 @@
 id: 4j6cdpka
 kind: event
 lang: en
-path: /en/events/2005/worlds05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

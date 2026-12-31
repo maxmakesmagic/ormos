@@ -2,7 +2,6 @@
 id: 2zazznft
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/draft-report-b-vs-truly-lazy-men
 title: 'Draft Report: :B vs. Truly Lazy Men'
 published: null
 column_slug: null

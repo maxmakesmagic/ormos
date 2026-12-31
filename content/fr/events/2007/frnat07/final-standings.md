@@ -2,7 +2,6 @@
 id: ya2msdgq
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

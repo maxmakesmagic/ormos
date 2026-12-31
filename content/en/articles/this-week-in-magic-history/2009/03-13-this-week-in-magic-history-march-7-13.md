@@ -2,7 +2,6 @@
 id: ycxqssxm
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/03-13-this-week-in-magic-history-march-7-13
 title: 'This Week in Magic History: March 7-13'
 published: '2009-03-13'
 column_slug: this-week-in-magic-history

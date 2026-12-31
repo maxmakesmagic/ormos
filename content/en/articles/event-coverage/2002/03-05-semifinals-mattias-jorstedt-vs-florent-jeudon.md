@@ -2,7 +2,6 @@
 id: cz5kn7wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-semifinals-mattias-jorstedt-vs-florent-jeudon
 title: 'Semifinals: Mattias Jorstedt vs. Florent Jeudon'
 published: '2002-03-05'
 column_slug: event-coverage

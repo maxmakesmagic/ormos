@@ -2,7 +2,6 @@
 id: jz94q5cv
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/02-18-take-the-oath-take-on-the-rptqs
 title: Take the Oath, Take On the RPTQs
 published: '2016-02-18'
 column_slug: organized-play

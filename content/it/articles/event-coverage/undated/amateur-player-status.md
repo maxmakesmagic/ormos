@@ -2,7 +2,6 @@
 id: arp988ag
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/amateur-player-status
 title: Amateur Player Status
 published: null
 column_slug: event-coverage

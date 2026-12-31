@@ -2,7 +2,6 @@
 id: g813c40a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-toshiki-tsukamoto-japan-v-nick-wong-singapore
 title: 'Round 8 Feature Match: Toshiki Tsukamoto (Japan) v. Nick Wong (Singapore)'
 published: null
 column_slug: event-coverage

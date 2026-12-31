@@ -2,7 +2,6 @@
 id: jzcc3vwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-1-overview
 title: Day 1 Overview
 published: null
 column_slug: event-coverage

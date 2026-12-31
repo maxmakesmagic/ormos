@@ -2,7 +2,6 @@
 id: src8mt5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-semifinal-tog-on-tog-violence
 title: 'Semifinal: Tog-on-Tog Violence'
 published: '2005-10-30'
 column_slug: event-coverage

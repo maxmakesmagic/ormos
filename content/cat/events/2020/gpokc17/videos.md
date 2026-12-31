@@ -2,7 +2,6 @@
 id: 2rgzp6f5
 kind: event
 lang: cat
-path: /cat/events/2020/gpokc17/videos
 title: Videos
 published: null
 column_slug: null

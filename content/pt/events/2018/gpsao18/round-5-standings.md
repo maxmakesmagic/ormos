@@ -2,7 +2,6 @@
 id: ap3b8r1g
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-5-standings
 title: Round 5 Standings
 published: '2018-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ep5ad012
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-06-flavor-text-guild-popularity
 title: Flavor Text Guild Popularity
 published: '2012-11-06'
 column_slug: arcana

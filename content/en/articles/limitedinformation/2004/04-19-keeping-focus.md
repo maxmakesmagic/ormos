@@ -2,7 +2,6 @@
 id: wf4gm1c4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/04-19-keeping-focus
 title: Keeping Focus
 published: '2004-04-19'
 column_slug: limitedinformation

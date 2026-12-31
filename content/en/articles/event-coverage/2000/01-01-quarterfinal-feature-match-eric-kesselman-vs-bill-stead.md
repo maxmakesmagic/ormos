@@ -2,7 +2,6 @@
 id: 1dmyc268
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-eric-kesselman-vs-bill-stead
 title: 'Quarterfinal Feature Match: Eric Kesselman vs. Bill Stead'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0x448bfp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-28-modern-poison
 title: Modern Poison
 published: '2012-03-28'
 column_slug: daily-deck

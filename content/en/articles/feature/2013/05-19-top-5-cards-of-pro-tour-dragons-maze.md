@@ -2,7 +2,6 @@
 id: 9dc02b40
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-top-5-cards-of-pro-tour-dragons-maze
 title: Top 5 Cards of Pro Tour Dragon's Maze
 published: '2013-05-19'
 column_slug: feature

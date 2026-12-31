@@ -2,7 +2,6 @@
 id: 0hwn57pj
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-05-13'
 column_slug: null

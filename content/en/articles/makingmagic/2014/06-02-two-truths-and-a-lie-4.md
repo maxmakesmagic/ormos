@@ -2,7 +2,6 @@
 id: c3b906e9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-02-two-truths-and-a-lie-4
 title: Two Truths and a Lie
 published: '2014-06-02'
 column_slug: makingmagic

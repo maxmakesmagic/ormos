@@ -2,7 +2,6 @@
 id: gyyv799h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/07-17-day-2-2009-italy-national-championship
 title: 'Day 2: 2009 Italy National Championship'
 published: '2009-07-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bz4spk0b
 kind: deck
 lang: en
-path: /en/decks/mol114351-bz4spk0b
 title: Magic Online Premier Event Top 8 Decklists (mol114351)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: eabecr43
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/finals-martin-dang-vs-nikolas-labahn
 title: 'Finals: Martin Dang vs. Nikolas Labahn'
 published: '2015-03-08'
 column_slug: null

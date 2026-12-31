@@ -2,7 +2,6 @@
 id: 8t217prw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-19-suicide-black
 title: Suicide Black
 published: '2008-12-19'
 column_slug: daily-deck

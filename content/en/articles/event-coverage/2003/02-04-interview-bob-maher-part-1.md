@@ -2,7 +2,6 @@
 id: z2kqhfwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-04-interview-bob-maher-part-1
 title: 'Interview: Bob Maher Part 1'
 published: '2003-02-04'
 column_slug: event-coverage

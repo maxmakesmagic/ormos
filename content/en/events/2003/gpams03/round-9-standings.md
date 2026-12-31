@@ -2,7 +2,6 @@
 id: fzdmw98n
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

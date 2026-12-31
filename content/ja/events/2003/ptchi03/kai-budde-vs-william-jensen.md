@@ -2,7 +2,6 @@
 id: b7ytcq2g
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/kai-budde-vs-william-jensen
 title: '準々決勝: Kai Budde vs. William Jensen'
 published: null
 column_slug: null

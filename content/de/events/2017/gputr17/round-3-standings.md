@@ -2,7 +2,6 @@
 id: vqqec39f
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-02-25'
 column_slug: null

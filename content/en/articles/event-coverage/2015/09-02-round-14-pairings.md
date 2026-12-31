@@ -2,7 +2,6 @@
 id: 8a8ymkfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-14-pairings
 title: Round 14 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

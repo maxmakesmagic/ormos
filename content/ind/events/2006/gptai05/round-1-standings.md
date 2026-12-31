@@ -2,7 +2,6 @@
 id: gn8na5t7
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

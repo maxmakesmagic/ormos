@@ -2,7 +2,6 @@
 id: wskxfh1t
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/03-16-six-secrets-behind-the-sets
 title: Six Secrets Behind the Sets
 published: '2011-03-16'
 column_slug: savortheflavor

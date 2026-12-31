@@ -2,7 +2,6 @@
 id: e4n3aajs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-15-feature-match-jon-finkel-vs-michael-long
 title: 'Round 15 Feature Match: Jon Finkel vs. Michael Long'
 published: '2000-01-01'
 column_slug: event-coverage

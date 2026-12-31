@@ -2,7 +2,6 @@
 id: ny8ymf27
 kind: event
 lang: cym
-path: /cym/events/2002/bigcup02/ny8ymf27
 title: 写真記事
 published: null
 column_slug: null

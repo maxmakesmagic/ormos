@@ -2,7 +2,6 @@
 id: 5j1akfsr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-video-deck-tech-the-markov-cocktail-with-conley-woods
 title: 'Video Deck Tech: The Markov Cocktail with Conley Woods'
 published: '2009-10-16'
 column_slug: event-coverage

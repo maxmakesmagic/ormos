@@ -2,7 +2,6 @@
 id: prdc1y6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-9-anton-jonsson-vs-jan-tomcani
 title: 'Round 9: Anton Jonsson vs. Jan Tomcani'
 published: '2003-07-05'
 column_slug: event-coverage

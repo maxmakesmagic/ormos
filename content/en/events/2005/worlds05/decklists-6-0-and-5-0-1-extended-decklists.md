@@ -2,7 +2,6 @@
 id: h8ctj9yd
 kind: event
 lang: en
-path: /en/events/2005/worlds05/decklists-6-0-and-5-0-1-extended-decklists
 title: 'Decklists: 6-0 and 5-0-1 Extended Decklists'
 published: null
 column_slug: null

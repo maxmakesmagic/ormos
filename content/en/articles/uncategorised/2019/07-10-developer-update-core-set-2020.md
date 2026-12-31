@@ -2,7 +2,6 @@
 id: v5dhbgvj
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/07-10-developer-update-core-set-2020
 title: 'Developer Update: Core Set 2020'
 published: '2019-07-10'
 column_slug: uncategorised

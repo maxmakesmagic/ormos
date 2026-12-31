@@ -2,7 +2,6 @@
 id: 53bhtcyd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/08-22-counter-point
 title: Counter-Point
 published: '2003-08-22'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 2sd3xzcb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-4-results
 title: Grand Prix St. Louis Round 4 Results
 published: '2000-01-01'
 column_slug: feature

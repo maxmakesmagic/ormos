@@ -2,7 +2,6 @@
 id: 6b95ept3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-2003-kentucky-open
 title: 2003 Kentucky Open
 published: '2003-08-17'
 column_slug: event-coverage

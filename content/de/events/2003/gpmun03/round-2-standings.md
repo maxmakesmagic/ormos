@@ -2,7 +2,6 @@
 id: z9wp1m0d
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

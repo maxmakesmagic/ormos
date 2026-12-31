@@ -2,7 +2,6 @@
 id: 0v9rpyjz
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-10-slivers-against-families
 title: 'Round 10: Slivers against Families'
 published: null
 column_slug: null

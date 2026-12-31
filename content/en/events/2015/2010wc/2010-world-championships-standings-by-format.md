@@ -2,7 +2,6 @@
 id: yzszcjx1
 kind: event
 lang: en
-path: /en/events/2015/2010wc/2010-world-championships-standings-by-format
 title: '2010 WORLD CHAMPIONSHIPS: STANDINGS BY FORMAT'
 published: '2010-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e0dsgqc5
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-4-feature-match
 title: ROUND 4 FEATURE MATCH
 published: '2014-11-29'
 column_slug: null

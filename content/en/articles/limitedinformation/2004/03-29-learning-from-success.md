@@ -2,7 +2,6 @@
 id: 3fkayfce
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/03-29-learning-from-success
 title: Learning from Success
 published: '2004-03-29'
 column_slug: limitedinformation

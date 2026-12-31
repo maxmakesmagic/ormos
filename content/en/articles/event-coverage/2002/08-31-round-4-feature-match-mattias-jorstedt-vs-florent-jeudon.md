@@ -2,7 +2,6 @@
 id: y63ap361
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-4-feature-match-mattias-jorstedt-vs-florent-jeudon
 title: 'Round 4 Feature Match: Mattias Jorstedt vs Florent Jeudon'
 published: '2002-08-31'
 column_slug: event-coverage

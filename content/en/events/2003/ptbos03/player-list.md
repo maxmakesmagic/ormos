@@ -2,7 +2,6 @@
 id: ckm8kfvb
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/player-list
 title: Player List
 published: null
 column_slug: null

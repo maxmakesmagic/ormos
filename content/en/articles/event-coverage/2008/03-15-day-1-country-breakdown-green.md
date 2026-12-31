@@ -2,7 +2,6 @@
 id: kmbysgd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-day-1-country-breakdown-green
 title: Day 1 Country Breakdown (Green)
 published: '2008-03-15'
 column_slug: event-coverage

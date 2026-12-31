@@ -2,7 +2,6 @@
 id: kh6q5ypc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/01-12-a-trip-to-the-library
 title: A Trip to the Library
 published: '2007-01-12'
 column_slug: latestdevelopments

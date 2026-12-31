@@ -2,7 +2,6 @@
 id: hx89596p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-09-ethan-fleischers-ornithopter-aggro
 title: Ethan Fleischer's Ornithopter Aggro
 published: '2015-07-09'
 column_slug: daily-deck

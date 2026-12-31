@@ -2,7 +2,6 @@
 id: kx6vam4e
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-10-results
 title: Round 10 Results
 published: '2018-05-04'
 column_slug: null

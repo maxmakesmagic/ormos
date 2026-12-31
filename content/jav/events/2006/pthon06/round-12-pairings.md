@@ -2,7 +2,6 @@
 id: vrnny4yy
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/round-12-pairings
 title: 'Round 12: Pairings'
 published: null
 column_slug: null

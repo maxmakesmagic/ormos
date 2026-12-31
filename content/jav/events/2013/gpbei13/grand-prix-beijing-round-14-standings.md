@@ -2,7 +2,6 @@
 id: rag11815
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-14-standings
 title: Grand Prix Beijing Round 14 Standings
 published: '2013-05-12'
 column_slug: null

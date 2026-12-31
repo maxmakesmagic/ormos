@@ -2,7 +2,6 @@
 id: w4315mcw
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-20-new-phyrexia-product-section
 title: New Phyrexia Product Section
 published: '2011-04-20'
 column_slug: feature

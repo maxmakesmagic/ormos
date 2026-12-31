@@ -2,7 +2,6 @@
 id: sa4316t5
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/08-09-wilds-of-eldraine-episode-2-wandering-knight-budding-hero
 title: 'Wilds of Eldraine | Episode 2: Wandering Knight, Budding Hero'
 published: '2023-08-09'
 column_slug: magic-story

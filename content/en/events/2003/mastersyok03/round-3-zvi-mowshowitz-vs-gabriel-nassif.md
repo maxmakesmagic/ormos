@@ -2,7 +2,6 @@
 id: hnp99ksj
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-3-zvi-mowshowitz-vs-gabriel-nassif
 title: 'Round 3: Zvi Mowshowitz vs. Gabriel Nassif'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kvz85pd8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/04-10-ikoria-lair-of-behemoths-variants
 title: 'Ikoria: Lair of Behemoths Variants'
 published: '2020-04-10'
 column_slug: card-image-gallery

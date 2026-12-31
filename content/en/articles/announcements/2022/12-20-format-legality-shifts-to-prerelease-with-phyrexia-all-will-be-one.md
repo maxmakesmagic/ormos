@@ -2,7 +2,6 @@
 id: 1kw3jzej
 kind: article
 lang: en
-path: /en/articles/announcements/2022/12-20-format-legality-shifts-to-prerelease-with-phyrexia-all-will-be-one
 title: 'Format Legality Shifts to Prerelease with Phyrexia: All Will Be One'
 published: '2022-12-20'
 column_slug: announcements

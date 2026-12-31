@@ -2,7 +2,6 @@
 id: js4mvqes
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-north-carolina-standard
 title: '2010 National Qualifiers: North Carolina, Standard'
 published: null
 column_slug: null

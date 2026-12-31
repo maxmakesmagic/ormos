@@ -2,7 +2,6 @@
 id: e83aj51p
 kind: event
 lang: nl
-path: /nl/events/2011/gpmon11/grand-prix-montreal-round-7-elspeth-results
 title: Grand Prix Montreal Round 7 "Elspeth" Results
 published: '2011-09-17'
 column_slug: null

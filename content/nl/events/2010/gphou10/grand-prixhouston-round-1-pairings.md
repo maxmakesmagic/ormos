@@ -2,7 +2,6 @@
 id: j6sphk4c
 kind: event
 lang: nl
-path: /nl/events/2010/gphou10/grand-prixhouston-round-1-pairings
 title: 'Grand Prix–Houston: Round 1 Pairings'
 published: '2010-04-03'
 column_slug: null

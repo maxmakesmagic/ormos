@@ -2,7 +2,6 @@
 id: gxs5w4zr
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/quick-questions-3-what-is-the-best-common-in-battle-for-zendikar-draft-and-why
 title: 'Quick Questions #3: What is the best common in Battle for Zendikar Draft,
   and why is it Blisterpod?'
 published: '2015-10-11'

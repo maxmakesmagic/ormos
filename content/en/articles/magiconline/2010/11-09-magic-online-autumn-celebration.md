@@ -2,7 +2,6 @@
 id: d9n5evdw
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/11-09-magic-online-autumn-celebration
 title: Magic Online Autumn Celebration
 published: '2010-11-09'
 column_slug: magiconline

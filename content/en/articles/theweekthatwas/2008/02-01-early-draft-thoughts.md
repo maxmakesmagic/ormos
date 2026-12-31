@@ -2,7 +2,6 @@
 id: ejf64ved
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/02-01-early-draft-thoughts
 title: Early Draft Thoughts
 published: '2008-02-01'
 column_slug: theweekthatwas

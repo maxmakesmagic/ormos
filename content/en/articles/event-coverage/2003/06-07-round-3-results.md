@@ -2,7 +2,6 @@
 id: k27hvhz6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-3-results
 title: Round 3 Results
 published: '2003-06-07'
 column_slug: event-coverage

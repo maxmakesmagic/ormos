@@ -2,7 +2,6 @@
 id: b1kgr8q8
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-01-30'
 column_slug: null

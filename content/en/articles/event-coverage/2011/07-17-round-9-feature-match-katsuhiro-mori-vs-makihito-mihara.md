@@ -2,7 +2,6 @@
 id: awrakzk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-round-9-feature-match-katsuhiro-mori-vs-makihito-mihara
 title: 'Round 9: Feature Match – Katsuhiro Mori vs. Makihito Mihara'
 published: '2011-07-17'
 column_slug: event-coverage

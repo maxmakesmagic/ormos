@@ -2,7 +2,6 @@
 id: 8z32gvke
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/04-21-building-on-a-budget-dark-confinement
 title: Building On A Budget - Dark Confinement
 published: '2003-04-21'
 column_slug: buildingonabudget

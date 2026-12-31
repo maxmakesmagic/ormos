@@ -2,7 +2,6 @@
 id: 1pchb8ff
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/08-17-pairings-round-2
 title: Pairings Round 2
 published: '2012-08-17'
 column_slug: event-coverage

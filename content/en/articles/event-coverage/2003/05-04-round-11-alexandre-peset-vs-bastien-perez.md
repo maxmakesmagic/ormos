@@ -2,7 +2,6 @@
 id: h8xj8bg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-11-alexandre-peset-vs-bastien-perez
 title: 'Round 11: Alexandre Peset vs. Bastien Perez'
 published: '2003-05-04'
 column_slug: event-coverage

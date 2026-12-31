@@ -2,7 +2,6 @@
 id: x4xk4ch5
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-13-results
 title: Round 13 Results
 published: '2016-01-04'
 column_slug: feature

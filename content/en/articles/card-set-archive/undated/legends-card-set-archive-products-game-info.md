@@ -2,7 +2,6 @@
 id: 2v3475wd
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/legends-card-set-archive-products-game-info
 title: LEGENDS - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

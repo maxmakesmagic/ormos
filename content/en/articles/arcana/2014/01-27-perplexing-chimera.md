@@ -2,7 +2,6 @@
 id: 65xe1eyj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-27-perplexing-chimera
 title: Perplexing Chimera
 published: '2014-01-27'
 column_slug: arcana

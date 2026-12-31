@@ -2,7 +2,6 @@
 id: kkkeedbe
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/10-27-filling-in-the-holes
 title: Filling in the Holes
 published: '2004-10-27'
 column_slug: swimmingwithsharks

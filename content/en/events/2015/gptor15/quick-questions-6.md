@@ -2,7 +2,6 @@
 id: zhnqtm69
 kind: event
 lang: en
-path: /en/events/2015/gptor15/quick-questions-6
 title: 'QUICK QUESTIONS #6'
 published: '2015-05-03'
 column_slug: null

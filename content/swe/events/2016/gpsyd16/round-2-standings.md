@@ -2,7 +2,6 @@
 id: xr5nrddw
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-07-30'
 column_slug: null

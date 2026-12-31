@@ -2,7 +2,6 @@
 id: rwf7s43c
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-11-wallpaper-of-the-week-armadillo-cloak
 title: 'Wallpaper of the Week: Armadillo Cloak'
 published: '2010-06-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qeb7xvpb
 kind: article
 lang: en
-path: /en/articles/announcements/2018/01-11-rivals-of-ixalan-planeswalker-deck-lists
 title: Rivals of Ixalan Planeswalker Deck Lists
 published: '2018-01-11'
 column_slug: announcements

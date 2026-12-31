@@ -2,7 +2,6 @@
 id: 9wna0dmd
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-24-because-annoyance-of-god-sounds-lame
 title: Because Annoyance of God Sounds Lame
 published: '2014-03-24'
 column_slug: uncategorised

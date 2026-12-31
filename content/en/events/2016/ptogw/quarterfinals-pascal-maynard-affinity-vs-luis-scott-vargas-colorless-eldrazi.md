@@ -2,7 +2,6 @@
 id: 9qhpqb7b
 kind: event
 lang: en
-path: /en/events/2016/ptogw/quarterfinals-pascal-maynard-affinity-vs-luis-scott-vargas-colorless-eldrazi
 title: 'Quarterfinals: Pascal Maynard (Affinity) vs. Luis Scott-Vargas (Colorless
   Eldrazi)'
 published: '2016-02-07'

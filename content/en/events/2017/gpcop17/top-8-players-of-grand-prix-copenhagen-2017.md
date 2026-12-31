@@ -2,7 +2,6 @@
 id: ys0ztyax
 kind: event
 lang: en
-path: /en/events/2017/gpcop17/top-8-players-of-grand-prix-copenhagen-2017
 title: Top 8 Players of Grand Prix Copenhagen 2017
 published: '2017-05-28'
 column_slug: null

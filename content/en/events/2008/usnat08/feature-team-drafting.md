@@ -2,7 +2,6 @@
 id: aepm76kj
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-team-drafting
 title: 'Feature: Team Drafting'
 published: null
 column_slug: null

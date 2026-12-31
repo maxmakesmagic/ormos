@@ -2,7 +2,6 @@
 id: xbnr6y3c
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/06-13-my-newest-planeswalker
 title: My Newest Planeswalker
 published: '2016-06-13'
 column_slug: magic-lifestyle

@@ -2,7 +2,6 @@
 id: 1218jfn1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/04-24-saturday-school-75
 title: 'Saturday School #75'
 published: '2004-04-24'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: g7fwq0jp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-limits-2010-season-regional-winners
 title: The Limits 2010 Season Regional Winners
 published: null
 column_slug: event-coverage

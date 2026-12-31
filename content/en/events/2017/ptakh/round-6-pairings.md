@@ -2,7 +2,6 @@
 id: q0e4m2z5
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-05-12'
 column_slug: null

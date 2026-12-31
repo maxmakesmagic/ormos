@@ -2,7 +2,6 @@
 id: 3gs4enky
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/05-23-state-of-magic-online-modern-horizons-the-play-lobby
 title: State of Magic Online – Modern Horizons & the Play Lobby
 published: '2019-05-23'
 column_slug: magiconline

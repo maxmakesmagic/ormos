@@ -2,7 +2,6 @@
 id: 21pxvndw
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-9-results-blue-bracket
 title: Round 9 Results (Blue Bracket)
 published: null
 column_slug: null

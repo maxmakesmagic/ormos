@@ -2,7 +2,6 @@
 id: 3hfzwq9c
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-5-results-green-bracket
 title: Grand Prix Lille Round 5 Results Green Bracket
 published: '2012-03-03'
 column_slug: null

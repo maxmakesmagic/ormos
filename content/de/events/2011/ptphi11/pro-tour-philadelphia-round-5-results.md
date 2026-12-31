@@ -2,7 +2,6 @@
 id: 8p8fh0fq
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-5-results
 title: Pro Tour Philadelphia Round 5 Results
 published: '2011-09-02'
 column_slug: null

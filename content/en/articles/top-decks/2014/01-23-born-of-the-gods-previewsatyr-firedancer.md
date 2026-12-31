@@ -2,7 +2,6 @@
 id: st2xyywj
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/01-23-born-of-the-gods-previewsatyr-firedancer
 title: Born of the Gods Preview—Satyr Firedancer
 published: '2014-01-23'
 column_slug: top-decks

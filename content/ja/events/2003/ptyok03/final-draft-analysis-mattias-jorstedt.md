@@ -2,7 +2,6 @@
 id: 6zn1bbp5
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/final-draft-analysis-mattias-jorstedt
 title: Final Draft Analysis：Mattias Jorstedt
 published: null
 column_slug: null

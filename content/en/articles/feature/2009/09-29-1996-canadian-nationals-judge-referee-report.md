@@ -2,7 +2,6 @@
 id: vjvff6zk
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-29-1996-canadian-nationals-judge-referee-report
 title: 1996 Canadian Nationals Judge (Referee) Report
 published: '2009-09-29'
 column_slug: feature

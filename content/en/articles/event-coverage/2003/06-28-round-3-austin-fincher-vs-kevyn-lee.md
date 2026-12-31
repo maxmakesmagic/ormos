@@ -2,7 +2,6 @@
 id: 2s8cvtbn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-3-austin-fincher-vs-kevyn-lee
 title: 'Round 3: Austin Fincher vs. Kevyn Lee'
 published: '2003-06-28'
 column_slug: event-coverage

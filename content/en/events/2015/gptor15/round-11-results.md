@@ -2,7 +2,6 @@
 id: 3rqpcqpa
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-03'
 column_slug: null

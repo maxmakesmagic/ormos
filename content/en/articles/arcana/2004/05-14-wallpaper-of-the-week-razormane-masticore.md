@@ -2,7 +2,6 @@
 id: xmzdq13d
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-14-wallpaper-of-the-week-razormane-masticore
 title: 'Wallpaper of the Week: Razormane Masticore'
 published: '2004-05-14'
 column_slug: arcana

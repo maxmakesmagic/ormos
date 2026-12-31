@@ -2,7 +2,6 @@
 id: gwnp7c6r
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/10-23-round-13-results
 title: Round 13 Results
 published: '2010-10-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qzz0r5qz
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-05-book-nook-author-interview-doug-beyer
 title: 'Book Nook Author Interview: Doug Beyer'
 published: '2009-05-05'
 column_slug: feature

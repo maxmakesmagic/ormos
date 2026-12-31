@@ -2,7 +2,6 @@
 id: vs484wyd
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-4-standings
 title: Round 4 Standings
 published: '2002-05-31'
 column_slug: null

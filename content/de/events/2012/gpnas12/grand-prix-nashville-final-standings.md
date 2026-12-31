@@ -2,7 +2,6 @@
 id: q497rd7v
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-final-standings
 title: Grand Prix Nashville Final Standings
 published: '2012-03-18'
 column_slug: null

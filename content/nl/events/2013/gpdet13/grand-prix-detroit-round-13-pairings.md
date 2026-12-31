@@ -2,7 +2,6 @@
 id: 79r0kmr7
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-13-pairings
 title: Grand Prix Detroit Round 13 Pairings
 published: '2013-09-15'
 column_slug: null

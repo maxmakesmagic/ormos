@@ -2,7 +2,6 @@
 id: s7dk75x9
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/top-moments-of-grand-prix-new-jersey-2018
 title: Top Moments of Grand Prix New Jersey 2018
 published: '2018-10-29'
 column_slug: null

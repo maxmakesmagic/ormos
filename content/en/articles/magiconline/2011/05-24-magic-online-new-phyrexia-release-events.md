@@ -2,7 +2,6 @@
 id: 6qcn6ydz
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/05-24-magic-online-new-phyrexia-release-events
 title: Magic Online New Phyrexia Release Events
 published: '2011-05-24'
 column_slug: magiconline

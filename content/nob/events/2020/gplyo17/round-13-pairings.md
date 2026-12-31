@@ -2,7 +2,6 @@
 id: v1rmjqvn
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-11-26'
 column_slug: null

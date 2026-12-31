@@ -2,7 +2,6 @@
 id: q8ybt6fg
 kind: event
 lang: en
-path: /en/events/2009/gpkit09/taisuke-ishii-steppes-all-over-the-competition
 title: Taisuke Ishii Steppes All Over the Competition
 published: '2009-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cmsnaqws
 kind: event
 lang: en
-path: /en/events/2007/mi07/paulo-vitor-damo-da-rosa-is-the-fan-favorite
 title: Paulo Vitor Damo da Rosa is the Fan Favorite!
 published: '2007-08-16'
 column_slug: null

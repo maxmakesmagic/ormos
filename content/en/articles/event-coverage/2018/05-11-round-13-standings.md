@@ -2,7 +2,6 @@
 id: pkm3a44p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-13-standings
 title: Round 13 Standings
 published: '2018-05-11'
 column_slug: event-coverage

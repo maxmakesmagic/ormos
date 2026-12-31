@@ -2,7 +2,6 @@
 id: b5qp6x9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-round-13-pairings
 title: Round 13 Pairings
 published: '2004-06-27'
 column_slug: event-coverage

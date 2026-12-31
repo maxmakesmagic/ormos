@@ -2,7 +2,6 @@
 id: zkmh8c17
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-vi-18-19-standard-match-point-decklists-zkmh8c17
 title: Mythic Championship VI 18-19 Standard Match Point Decklists
 published: null
 event_code: null

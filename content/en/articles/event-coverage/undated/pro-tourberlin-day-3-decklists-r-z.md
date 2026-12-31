@@ -2,7 +2,6 @@
 id: qasej24q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-day-3-decklists-r-z
 title: 'Pro Tour–Berlin Day 3 Decklists: R-Z'
 published: null
 column_slug: event-coverage

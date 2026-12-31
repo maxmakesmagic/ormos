@@ -2,7 +2,6 @@
 id: sj7hg4xa
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-quarterfinals-planeswalking-perils
 title: 'Quarterfinals: Planeswalking Perils'
 published: '2013-02-17'
 column_slug: feature

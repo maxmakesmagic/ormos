@@ -2,7 +2,6 @@
 id: 68d4mwzp
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2014-06-24/legacy-daily
 title: Legacy Daily
 published: '2014-06-24'
 column_slug: null

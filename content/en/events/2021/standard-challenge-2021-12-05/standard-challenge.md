@@ -2,7 +2,6 @@
 id: 2mhhne9d
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-12-05/standard-challenge
 title: Standard Challenge
 published: '2021-12-05'
 column_slug: null

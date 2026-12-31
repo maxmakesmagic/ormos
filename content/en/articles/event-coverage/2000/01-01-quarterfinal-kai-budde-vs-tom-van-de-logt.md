@@ -2,7 +2,6 @@
 id: z3brk4tn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-kai-budde-vs-tom-van-de-logt
 title: 'Quarterfinal: Kai Budde vs. Tom van de Logt'
 published: '2000-01-01'
 column_slug: event-coverage

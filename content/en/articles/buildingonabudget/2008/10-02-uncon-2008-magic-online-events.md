@@ -2,7 +2,6 @@
 id: s6by7khj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/10-02-uncon-2008-magic-online-events
 title: UNCON 2008 Magic Online Events
 published: '2008-10-02'
 column_slug: buildingonabudget

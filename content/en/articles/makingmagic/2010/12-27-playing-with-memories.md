@@ -2,7 +2,6 @@
 id: 6mgmmjm1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/12-27-playing-with-memories
 title: Playing with Memories
 published: '2010-12-27'
 column_slug: makingmagic

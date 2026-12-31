@@ -2,7 +2,6 @@
 id: 7d4j8x6b
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-04-kavu-switcheroo
 title: Kavu Switcheroo
 published: '2006-04-04'
 column_slug: arcana

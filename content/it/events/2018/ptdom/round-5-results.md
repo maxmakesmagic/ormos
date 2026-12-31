@@ -2,7 +2,6 @@
 id: jt8dzcja
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-5-results
 title: Round 5 Results
 published: '2018-05-30'
 column_slug: null

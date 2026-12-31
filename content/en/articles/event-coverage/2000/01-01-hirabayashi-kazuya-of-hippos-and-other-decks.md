@@ -2,7 +2,6 @@
 id: npw6eq1g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-hirabayashi-kazuya-of-hippos-and-other-decks
 title: 'Hirabayashi Kazuya: of Hippos and Other Decks'
 published: '2000-01-01'
 column_slug: event-coverage

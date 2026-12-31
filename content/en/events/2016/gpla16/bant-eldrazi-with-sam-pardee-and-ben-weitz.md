@@ -2,7 +2,6 @@
 id: a47e7acv
 kind: event
 lang: en
-path: /en/events/2016/gpla16/bant-eldrazi-with-sam-pardee-and-ben-weitz
 title: Bant Eldrazi with Sam Pardee and Ben Weitz
 published: '2016-05-22'
 column_slug: null

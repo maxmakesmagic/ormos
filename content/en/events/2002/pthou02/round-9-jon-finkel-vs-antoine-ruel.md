@@ -2,7 +2,6 @@
 id: cvhg8ct0
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-9-jon-finkel-vs-antoine-ruel
 title: Round 9 Jon Finkel vs. Antoine Ruel
 published: null
 column_slug: null

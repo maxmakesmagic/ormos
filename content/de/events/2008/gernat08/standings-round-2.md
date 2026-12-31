@@ -2,7 +2,6 @@
 id: 2gcdxdje
 kind: event
 lang: de
-path: /de/events/2008/gernat08/standings-round-2
 title: Standings Round 2
 published: '2008-08-29'
 column_slug: null

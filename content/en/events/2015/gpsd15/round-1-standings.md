@@ -2,7 +2,6 @@
 id: aw0ngxdt
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-08-08'
 column_slug: null

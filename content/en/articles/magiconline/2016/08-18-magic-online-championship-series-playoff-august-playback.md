@@ -2,7 +2,6 @@
 id: rkextdvm
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-18-magic-online-championship-series-playoff-august-playback
 title: Magic Online Championship Series Playoff August Playback
 published: '2016-08-18'
 column_slug: magiconline

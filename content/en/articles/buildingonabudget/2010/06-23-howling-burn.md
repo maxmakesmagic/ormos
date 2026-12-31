@@ -2,7 +2,6 @@
 id: 1akmcj4g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/06-23-howling-burn
 title: Howling Burn
 published: '2010-06-23'
 column_slug: buildingonabudget

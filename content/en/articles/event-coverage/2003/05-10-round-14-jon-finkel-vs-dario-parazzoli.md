@@ -2,7 +2,6 @@
 id: s0xc2pk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-14-jon-finkel-vs-dario-parazzoli
 title: 'Round 14: Jon Finkel vs. Dario Parazzoli'
 published: '2003-05-10'
 column_slug: event-coverage

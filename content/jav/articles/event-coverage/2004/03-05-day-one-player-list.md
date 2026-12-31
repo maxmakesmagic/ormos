@@ -2,7 +2,6 @@
 id: 35kkxw7k
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-05-day-one-player-list
 title: Day One Player List
 published: '2004-03-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8k0nt7ra
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-07-27/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-07-27'
 column_slug: null

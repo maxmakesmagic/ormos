@@ -2,7 +2,6 @@
 id: pde5fxs8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/06-21-drafting-with-saviors
 title: Drafting with Saviors
 published: '2005-06-21'
 column_slug: limitedinformation

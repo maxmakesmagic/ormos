@@ -2,7 +2,6 @@
 id: bz7zmcg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-semifinal-caleb-durward-vs-tomoharu-saito
 title: Semifinal - Caleb Durward vs. Tomoharu Saito
 published: '2010-08-01'
 column_slug: event-coverage

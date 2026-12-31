@@ -2,7 +2,6 @@
 id: 660b79kz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-28-esper-control
 title: Esper Control
 published: '2010-05-28'
 column_slug: daily-deck

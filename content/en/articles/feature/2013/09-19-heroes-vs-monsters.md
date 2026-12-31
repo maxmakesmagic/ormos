@@ -2,7 +2,6 @@
 id: vz45weem
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-heroes-vs-monsters
 title: Heroes vs. Monsters
 published: '2013-09-19'
 column_slug: feature

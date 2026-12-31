@@ -2,7 +2,6 @@
 id: 4pddtq8f
 kind: event
 lang: nob
-path: /nob/events/2013/gpveg13/grand-prix-las-vegas-round-11-standings
 title: Grand Prix Las Vegas Round 11 Standings
 published: '2013-06-23'
 column_slug: null

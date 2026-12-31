@@ -2,7 +2,6 @@
 id: 5k75n2we
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-02-26/legacy-league
 title: Legacy League
 published: '2022-02-26'
 column_slug: null

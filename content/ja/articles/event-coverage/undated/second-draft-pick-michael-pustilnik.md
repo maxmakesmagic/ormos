@@ -2,7 +2,6 @@
 id: gm6fwq27
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/second-draft-pick-michael-pustilnik
 title: Second Draft Pick ：Michael Pustilnik
 published: null
 column_slug: event-coverage

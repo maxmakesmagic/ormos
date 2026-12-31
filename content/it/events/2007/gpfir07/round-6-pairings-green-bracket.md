@@ -2,7 +2,6 @@
 id: hkjdde2v
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-6-pairings-green-bracket
 title: Round 6 Pairings (Green Bracket)
 published: null
 column_slug: null

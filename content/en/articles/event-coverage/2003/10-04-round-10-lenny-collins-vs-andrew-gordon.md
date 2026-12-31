@@ -2,7 +2,6 @@
 id: 42wnnzsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-10-lenny-collins-vs-andrew-gordon
 title: 'Round 10: Lenny Collins vs Andrew Gordon'
 published: '2003-10-04'
 column_slug: event-coverage

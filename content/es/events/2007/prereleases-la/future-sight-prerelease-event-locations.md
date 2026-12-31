@@ -2,7 +2,6 @@
 id: 2pfn4k2g
 kind: event
 lang: es
-path: /es/events/2007/prereleases-la/future-sight-prerelease-event-locations
 title: Future Sight Prerelease Event Locations
 published: null
 column_slug: null

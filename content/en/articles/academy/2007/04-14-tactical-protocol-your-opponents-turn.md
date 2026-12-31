@@ -2,7 +2,6 @@
 id: 2cf1s5gf
 kind: article
 lang: en
-path: /en/articles/academy/2007/04-14-tactical-protocol-your-opponents-turn
 title: 'Tactical Protocol: Your Opponent''s Turn'
 published: '2007-04-14'
 column_slug: academy

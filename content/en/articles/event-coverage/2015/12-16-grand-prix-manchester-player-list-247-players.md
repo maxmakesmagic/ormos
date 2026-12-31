@@ -2,7 +2,6 @@
 id: h8bp4cv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-manchester-player-list-247-players
 title: Grand Prix Manchester Player List (247 players)
 published: '2015-12-16'
 column_slug: event-coverage

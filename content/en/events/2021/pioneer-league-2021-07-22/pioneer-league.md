@@ -2,7 +2,6 @@
 id: afcaay2z
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-07-22/pioneer-league
 title: Pioneer League
 published: '2021-07-22'
 column_slug: null

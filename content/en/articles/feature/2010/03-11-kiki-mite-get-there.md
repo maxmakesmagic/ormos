@@ -2,7 +2,6 @@
 id: fcx70gmv
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-11-kiki-mite-get-there
 title: Kiki Mite Get There
 published: '2010-03-11'
 column_slug: feature

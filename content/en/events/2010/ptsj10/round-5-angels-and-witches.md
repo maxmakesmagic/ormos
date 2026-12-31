@@ -2,7 +2,6 @@
 id: ehjfz5sw
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-5-angels-and-witches
 title: 'Round 5: Angels and Witches'
 published: '2010-05-28'
 column_slug: null

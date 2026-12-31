@@ -2,7 +2,6 @@
 id: j1f9gpgv
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-29-the-kaldra-equipment
 title: The Kaldra Equipment
 published: '2004-07-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: kmabgrgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-welcome-to-grand-prix-hiroshima
 title: Welcome to Grand Prix Hiroshima
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q6e7s0ht
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-13-brain-freeze-is-boring
 title: 'Pro Tour–Berlin Round 13: "Brain Freeze is Boring"'
 published: null
 column_slug: null

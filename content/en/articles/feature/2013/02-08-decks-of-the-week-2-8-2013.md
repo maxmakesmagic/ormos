@@ -2,7 +2,6 @@
 id: 3xqtm403
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-08-decks-of-the-week-2-8-2013
 title: 'Decks of the Week: 2/8/2013'
 published: '2013-02-08'
 column_slug: feature

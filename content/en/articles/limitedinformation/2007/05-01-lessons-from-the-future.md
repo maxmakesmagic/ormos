@@ -2,7 +2,6 @@
 id: 070pjzk7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/05-01-lessons-from-the-future
 title: Lessons from the Future
 published: '2007-05-01'
 column_slug: limitedinformation

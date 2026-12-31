@@ -2,7 +2,6 @@
 id: wsw41ny5
 kind: event
 lang: en
-path: /en/events/2007/states07/2007-states-champs-two-headed-giant-2
 title: '2007 States / Champs: Two-Headed Giant'
 published: null
 column_slug: null

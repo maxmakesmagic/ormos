@@ -2,7 +2,6 @@
 id: 9330wrxn
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-08-24'
 column_slug: null

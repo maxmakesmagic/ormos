@@ -2,7 +2,6 @@
 id: e7n98sxj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-09-grand-prix-sydney-round-3-results
 title: 'Grand-Prix Sydney: Round 3 Results'
 published: '2010-10-09'
 column_slug: event-coverage

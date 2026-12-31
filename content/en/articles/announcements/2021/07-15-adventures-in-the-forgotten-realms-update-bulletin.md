@@ -2,7 +2,6 @@
 id: nvh2t0cx
 kind: article
 lang: en
-path: /en/articles/announcements/2021/07-15-adventures-in-the-forgotten-realms-update-bulletin
 title: Adventures in the Forgotten Realms Update Bulletin
 published: '2021-07-15'
 column_slug: announcements

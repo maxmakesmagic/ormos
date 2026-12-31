@@ -2,7 +2,6 @@
 id: ac3ne385
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-2-standings
 title: Round 2 Standings
 published: '2018-01-25'
 column_slug: null

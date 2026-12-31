@@ -2,7 +2,6 @@
 id: 224jdj5n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/03-01-article-standard-deck-breakdown
 title: 'Article : Standard Deck Breakdown ～日本勢の選択から見たスタンダード～'
 published: '2009-03-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mjpkcvj0
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-08-shadows-over-innistrad-weekend-experience-recap
 title: Shadows over Innistrad Weekend Experience Recap
 published: '2016-03-08'
 column_slug: feature

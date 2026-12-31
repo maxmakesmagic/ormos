@@ -2,7 +2,6 @@
 id: 8wrpkd85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-7-standings
 title: Round 7 Standings
 published: '2003-09-13'
 column_slug: event-coverage

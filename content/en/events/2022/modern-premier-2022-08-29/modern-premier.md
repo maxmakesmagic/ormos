@@ -2,7 +2,6 @@
 id: y8aknmpa
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2022-08-29/modern-premier
 title: Modern Premier
 published: '2022-08-29'
 column_slug: null

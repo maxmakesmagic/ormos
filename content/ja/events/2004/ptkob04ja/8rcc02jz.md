@@ -2,7 +2,6 @@
 id: 8rcc02jz
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/8rcc02jz
 title: '決勝:'
 published: null
 column_slug: null

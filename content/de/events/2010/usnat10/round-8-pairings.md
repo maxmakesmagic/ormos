@@ -2,7 +2,6 @@
 id: b1t4m595
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-08-21'
 column_slug: null

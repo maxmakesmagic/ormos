@@ -2,7 +2,6 @@
 id: y8fawnd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-kidforce-collectibles-berea-ohio
 title: 'Scars of Mirrodin Game Day: Kidforce Collectibles, Berea, Ohio'
 published: '2010-11-01'
 column_slug: event-coverage

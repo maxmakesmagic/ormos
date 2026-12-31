@@ -2,7 +2,6 @@
 id: 7a3g857q
 kind: event
 lang: en
-path: /en/events/2010/paris11/magic-weekend-paris-event-information
 title: Magic Weekend Paris Event Information
 published: '2010-11-29'
 column_slug: null

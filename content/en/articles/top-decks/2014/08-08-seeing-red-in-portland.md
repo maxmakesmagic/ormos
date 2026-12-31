@@ -2,7 +2,6 @@
 id: x10f4zvn
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/08-08-seeing-red-in-portland
 title: Seeing Red in Portland
 published: '2014-08-08'
 column_slug: top-decks

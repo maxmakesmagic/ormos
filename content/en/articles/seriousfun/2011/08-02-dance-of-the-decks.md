@@ -2,7 +2,6 @@
 id: 784nc7wk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/08-02-dance-of-the-decks
 title: Dance of the Decks
 published: '2011-08-02'
 column_slug: seriousfun

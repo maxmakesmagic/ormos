@@ -2,7 +2,6 @@
 id: av9m9b69
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-fourteen-feature-match-ben-stark-vs-aaron-estrin
 title: 'Round Fourteen Feature Match: Ben Stark vs. Aaron Estrin'
 published: null
 column_slug: null

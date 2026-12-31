@@ -2,7 +2,6 @@
 id: aw1ja3qa
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-02-february-through-april-fnm-promo-update
 title: February through April FNM Promo Update
 published: '2016-02-02'
 column_slug: feature

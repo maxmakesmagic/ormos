@@ -2,7 +2,6 @@
 id: ab48rwm6
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-02-22'
 column_slug: null

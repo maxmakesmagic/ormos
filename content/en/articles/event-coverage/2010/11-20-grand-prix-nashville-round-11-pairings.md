@@ -2,7 +2,6 @@
 id: r4kc0ga1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-11-pairings
 title: Grand Prix-Nashville Round 11 Pairings
 published: '2010-11-20'
 column_slug: event-coverage

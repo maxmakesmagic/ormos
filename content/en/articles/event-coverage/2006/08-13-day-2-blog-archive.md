@@ -2,7 +2,6 @@
 id: 8rzn7rme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-13-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jbadfqvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-27-grand-prix-anaheim-round-14-results
 title: Grand Prix Anaheim Round 14 Results
 published: '2012-05-27'
 column_slug: event-coverage

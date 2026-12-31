@@ -2,7 +2,6 @@
 id: prb1kvgf
 kind: story
 lang: en
-path: /story/planeswalkers/sorin-markov
 title: SORIN MARKOV
 published: null
 authors: []

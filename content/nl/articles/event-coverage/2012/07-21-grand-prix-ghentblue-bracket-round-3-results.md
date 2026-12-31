@@ -2,7 +2,6 @@
 id: 76gdmwq3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-3-results
 title: Grand Prix GhentBlue Bracket Round 3 Results
 published: '2012-07-21'
 column_slug: event-coverage

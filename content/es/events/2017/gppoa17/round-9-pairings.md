@@ -2,7 +2,6 @@
 id: z4chwfen
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-03-18'
 column_slug: null

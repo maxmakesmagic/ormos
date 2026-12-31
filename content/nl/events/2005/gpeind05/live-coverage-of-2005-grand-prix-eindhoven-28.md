@@ -2,7 +2,6 @@
 id: snszgyd4
 kind: event
 lang: nl
-path: /nl/events/2005/gpeind05/live-coverage-of-2005-grand-prix-eindhoven-28
 title: Live Coverage of 2005 Grand Prix Eindhoven
 published: null
 column_slug: null

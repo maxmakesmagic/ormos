@@ -2,7 +2,6 @@
 id: fqasbwk5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-8-patrick-mello-vs-jon-stern
 title: 'Round 8: Patrick Mello vs. Jon Stern'
 published: '2002-10-26'
 column_slug: event-coverage

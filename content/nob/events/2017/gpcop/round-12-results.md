@@ -2,7 +2,6 @@
 id: pkq5em2n
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-05-28'
 column_slug: null

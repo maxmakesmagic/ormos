@@ -2,7 +2,6 @@
 id: k7gp9zs0
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-pairings-4
 title: Round 9 Pairings
 published: null
 column_slug: null

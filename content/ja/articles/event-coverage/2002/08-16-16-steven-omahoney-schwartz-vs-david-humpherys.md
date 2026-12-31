@@ -2,7 +2,6 @@
 id: 7mfkjxz3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-16-16-steven-omahoney-schwartz-vs-david-humpherys
 title: 'ラウンド 16: Steven O''mahoney-Schwartz vs. David Humpherys'
 published: '2002-08-16'
 column_slug: event-coverage

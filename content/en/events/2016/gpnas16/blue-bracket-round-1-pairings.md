@@ -2,7 +2,6 @@
 id: jsfcvh06
 kind: event
 lang: en
-path: /en/events/2016/gpnas16/blue-bracket-round-1-pairings
 title: BLUE BRACKET ROUND 1 PAIRINGS
 published: '2010-11-20'
 column_slug: null

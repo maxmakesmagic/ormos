@@ -2,7 +2,6 @@
 id: jp1xx4n5
 kind: event
 lang: en
-path: /en/events/2016/gprim16/finals-petr-sochurek-vs-arne-huschenbeth
 title: 'Finals: Petr Sochůrek vs. Arne Huschenbeth'
 published: '2016-08-14'
 column_slug: null

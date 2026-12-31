@@ -2,7 +2,6 @@
 id: 1vh4c4jk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-05-legacy-12post
 title: Legacy 12Post
 published: '2013-12-05'
 column_slug: daily-deck

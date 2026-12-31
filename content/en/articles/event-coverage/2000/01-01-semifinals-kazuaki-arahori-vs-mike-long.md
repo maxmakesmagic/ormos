@@ -2,7 +2,6 @@
 id: 9gk8675d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-kazuaki-arahori-vs-mike-long
 title: 'Semifinals: Kazuaki Arahori vs. Mike Long'
 published: '2000-01-01'
 column_slug: event-coverage

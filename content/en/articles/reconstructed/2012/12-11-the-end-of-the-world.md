@@ -2,7 +2,6 @@
 id: 5jx9dpgm
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/12-11-the-end-of-the-world
 title: The End of the World
 published: '2012-12-11'
 column_slug: reconstructed

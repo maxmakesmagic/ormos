@@ -2,7 +2,6 @@
 id: 00k429ay
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

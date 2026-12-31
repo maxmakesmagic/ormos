@@ -2,7 +2,6 @@
 id: zyg7km85
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-05-conscription
 title: Conscription
 published: '2011-01-05'
 column_slug: daily-deck

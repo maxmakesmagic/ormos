@@ -2,7 +2,6 @@
 id: x4xs5fa5
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2019-12-17/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2019-12-17'
 column_slug: null

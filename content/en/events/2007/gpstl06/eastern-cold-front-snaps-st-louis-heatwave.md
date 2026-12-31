@@ -2,7 +2,6 @@
 id: zjsgdf9h
 kind: event
 lang: en
-path: /en/events/2007/gpstl06/eastern-cold-front-snaps-st-louis-heatwave
 title: Eastern Cold Front Snaps St. Louis Heatwave!
 published: null
 column_slug: null

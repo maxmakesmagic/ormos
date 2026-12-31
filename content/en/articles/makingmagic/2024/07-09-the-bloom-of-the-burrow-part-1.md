@@ -2,7 +2,6 @@
 id: dkdagf5g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/07-09-the-bloom-of-the-burrow-part-1
 title: The Bloom of the Burrow, Part 1
 published: '2024-07-09'
 column_slug: makingmagic

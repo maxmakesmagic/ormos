@@ -2,7 +2,6 @@
 id: dszt5hfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-9-results
 title: Round 9 Results
 published: '2007-07-28'
 column_slug: event-coverage

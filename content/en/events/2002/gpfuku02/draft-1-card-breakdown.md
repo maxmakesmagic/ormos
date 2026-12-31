@@ -2,7 +2,6 @@
 id: azf0qypq
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/draft-1-card-breakdown
 title: Draft 1 Card Breakdown
 published: null
 column_slug: null

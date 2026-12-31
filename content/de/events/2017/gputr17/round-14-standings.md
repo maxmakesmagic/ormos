@@ -2,7 +2,6 @@
 id: 5rs3txjh
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-02-26'
 column_slug: null

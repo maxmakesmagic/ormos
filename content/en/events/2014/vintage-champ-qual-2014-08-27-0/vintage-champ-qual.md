@@ -2,7 +2,6 @@
 id: 0z1m6xd9
 kind: event
 lang: en
-path: /en/events/2014/vintage-champ-qual-2014-08-27-0/vintage-champ-qual
 title: Vintage Champ Qual
 published: '2014-08-27'
 column_slug: null

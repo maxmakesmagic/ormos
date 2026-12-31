@@ -2,7 +2,6 @@
 id: gdvc4nsf
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-02-guildpact-orb-of-insight
 title: Guildpact Orb of Insight
 published: '2006-01-02'
 column_slug: feature

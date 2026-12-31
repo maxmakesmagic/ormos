@@ -2,7 +2,6 @@
 id: hmgf5aad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-5-hello-kitey
 title: 'Round 5: Hello Kitey'
 published: '2007-04-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 37t2qtmz
 kind: article
 lang: en
-path: /en/articles/decks/2015/02-02-juan-carlos-botis-grand-prix-mexico-city-2015
 title: Juan Carlos Botis - Grand Prix Mexico City 2015
 published: '2015-02-02'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: knhf2k5t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/12-28-a-breath-of-fresh-air
 title: A Breath Of Fresh Air
 published: '2004-12-28'
 column_slug: seriousfun

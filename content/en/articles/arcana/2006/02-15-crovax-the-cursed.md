@@ -2,7 +2,6 @@
 id: 2yp9vrzf
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-15-crovax-the-cursed
 title: Crovax the Cursed
 published: '2006-02-15'
 column_slug: arcana

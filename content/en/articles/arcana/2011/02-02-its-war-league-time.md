@@ -2,7 +2,6 @@
 id: bv32ffxp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-02-its-war-league-time
 title: It's War League Time!
 published: '2011-02-02'
 column_slug: arcana

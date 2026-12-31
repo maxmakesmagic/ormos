@@ -2,7 +2,6 @@
 id: 5av6qe0b
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-18-ixalan-prerelease-primer
 title: Ixalan Prerelease Primer
 published: '2017-09-18'
 column_slug: feature

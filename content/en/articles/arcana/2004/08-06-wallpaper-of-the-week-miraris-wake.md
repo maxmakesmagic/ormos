@@ -2,7 +2,6 @@
 id: dbg8qxvt
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-06-wallpaper-of-the-week-miraris-wake
 title: 'Wallpaper of the Week: Mirari''s Wake'
 published: '2004-08-06'
 column_slug: arcana

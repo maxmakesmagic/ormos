@@ -2,7 +2,6 @@
 id: e2408t07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-top-8-draft-decks
 title: Top 8 Draft Decks
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ndrsqhq3
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-6-results
 title: Pro Tour–Berlin Round 6 Results
 published: null
 column_slug: null

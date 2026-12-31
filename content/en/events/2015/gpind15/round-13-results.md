@@ -2,7 +2,6 @@
 id: yrk39bgg
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-13-results
 title: Round 13 Results
 published: '2015-11-01'
 column_slug: null

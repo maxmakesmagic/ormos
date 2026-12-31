@@ -2,7 +2,6 @@
 id: 6ep2nye4
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-11-let-the-pummeling-begin
 title: 'Round 11: Let the Pummeling Begin'
 published: null
 column_slug: null

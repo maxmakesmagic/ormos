@@ -2,7 +2,6 @@
 id: 9aj6sk4v
 kind: event
 lang: dan
-path: /dan/events/2013/gpkc13/grand-prix-kansas-city-round-6-pairings
 title: Grand Prix Kansas City Round 6 Pairings
 published: '2013-07-06'
 column_slug: null

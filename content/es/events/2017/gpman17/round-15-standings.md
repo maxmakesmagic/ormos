@@ -2,7 +2,6 @@
 id: 9m07m3fj
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-06-04'
 column_slug: null

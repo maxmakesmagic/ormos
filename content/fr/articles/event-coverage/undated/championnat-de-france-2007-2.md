@@ -2,7 +2,6 @@
 id: 7f6dac8g
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/championnat-de-france-2007-2
 title: Championnat de France 2007
 published: null
 column_slug: event-coverage

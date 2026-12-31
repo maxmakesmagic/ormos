@@ -2,7 +2,6 @@
 id: 0hyaxhwq
 kind: article
 lang: fr
-path: /fr/articles/seriousfun/2006/01-27-anything-you-can-do
 title: Anything You Can Do…
 published: '2006-01-27'
 column_slug: seriousfun

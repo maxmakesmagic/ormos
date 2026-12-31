@@ -2,7 +2,6 @@
 id: mxey9b03
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/vintage-masters-card-set-archives-products-game-info
 title: VINTAGE MASTERS - CARD SET ARCHIVES - PRODUCTS - GAME INFO
 published: null
 column_slug: magiconline

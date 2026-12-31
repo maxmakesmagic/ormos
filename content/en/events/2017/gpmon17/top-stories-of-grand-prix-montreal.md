@@ -2,7 +2,6 @@
 id: w8skn0sr
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/top-stories-of-grand-prix-montreal
 title: Top Stories of Grand Prix Montreal
 published: '2017-05-21'
 column_slug: null

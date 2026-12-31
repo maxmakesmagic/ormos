@@ -2,7 +2,6 @@
 id: 97b1n8br
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/08-06-lifeburst
 title: LifeBurst
 published: '2004-08-06'
 column_slug: buildingonabudget

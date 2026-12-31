@@ -2,7 +2,6 @@
 id: t4xrzxw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-3-kameel-john-and-erik-vs-watch-out-for-timberwatch
 title: 'Round 3: Kameel, John, and Erik vs. Watch Out for Timberwatch'
 published: '2003-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2nacxqv0
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/07-17-renewal-for-mtg-arenas-2023-standard-rotation
 title: Renewal for MTG Arena's 2023 Standard Rotation
 published: '2023-07-17'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: zjd8twk6
 kind: event
 lang: en
-path: /en/events/2014/gporl14/sealed-deck-with-a-mystery-pro
 title: SEALED DECK WITH A MYSTERY PRO
 published: '2014-10-04'
 column_slug: null

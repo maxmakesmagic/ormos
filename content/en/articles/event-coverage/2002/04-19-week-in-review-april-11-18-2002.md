@@ -2,7 +2,6 @@
 id: d5j40pap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-19-week-in-review-april-11-18-2002
 title: 'Week In Review: April 11-18, 2002'
 published: '2002-04-19'
 column_slug: event-coverage

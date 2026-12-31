@@ -2,7 +2,6 @@
 id: dat2a7w1
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-26-lorwyn-update-bulletin
 title: Lorwyn Update Bulletin
 published: '2007-09-26'
 column_slug: feature

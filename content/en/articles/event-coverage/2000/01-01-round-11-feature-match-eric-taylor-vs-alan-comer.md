@@ -2,7 +2,6 @@
 id: g2vgna0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-eric-taylor-vs-alan-comer
 title: Round 11 Feature Match - Eric Taylor vs. Alan Comer
 published: '2000-01-01'
 column_slug: event-coverage

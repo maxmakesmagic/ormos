@@ -2,7 +2,6 @@
 id: bx776vy7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-13-yann-hamon-vs-chris-benafel-u-w-control-vs-blue-beatdown
 title: 'Round 13: Yann Hamon vs. Chris Benafel U/W Control vs. Blue Beatdown'
 published: '2000-01-01'
 column_slug: feature

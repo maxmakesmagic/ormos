@@ -2,7 +2,6 @@
 id: ms83rvjt
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-9
 title: Pairings Round 9
 published: '2008-11-27'
 column_slug: null

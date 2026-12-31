@@ -2,7 +2,6 @@
 id: x7kf9tr4
 kind: event
 lang: en
-path: /en/events/2020/gpcol18/gp-columbus-day-1-highlights
 title: GP Columbus Day 1 Highlights
 published: '2018-04-29'
 column_slug: null

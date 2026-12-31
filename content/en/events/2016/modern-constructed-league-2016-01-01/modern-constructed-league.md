@@ -2,7 +2,6 @@
 id: c806gby3
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-01-01/modern-constructed-league
 title: Modern Constructed League
 published: '2016-01-01'
 column_slug: null

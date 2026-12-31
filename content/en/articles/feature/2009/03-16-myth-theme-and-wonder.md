@@ -2,7 +2,6 @@
 id: 8kqbqvch
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-16-myth-theme-and-wonder
 title: Myth, Theme, and Wonder
 published: '2009-03-16'
 column_slug: feature

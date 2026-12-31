@@ -2,7 +2,6 @@
 id: j2c09m7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-11-eugene-harvey-vs-andrew-ranks
 title: 'Round 11: Eugene Harvey vs. Andrew Ranks'
 published: '2002-06-01'
 column_slug: event-coverage

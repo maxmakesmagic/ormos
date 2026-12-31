@@ -2,7 +2,6 @@
 id: 8jzyjyy8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-rafael-le-saux-vs-scott-richards
 title: 'Round 7: Rafael Le Saux vs. Scott Richards'
 published: '2000-01-01'
 column_slug: event-coverage

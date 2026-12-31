@@ -2,7 +2,6 @@
 id: zs51h410
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-2-results
 title: Round 2 Results
 published: '2003-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f0h67wac
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-31-battle-of-wits-with-tom-delia
 title: Battle of Wits with Tom Delia
 published: '2013-08-31'
 column_slug: feature

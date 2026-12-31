@@ -2,7 +2,6 @@
 id: acw4pe4z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/05-26-spit-take
 title: Spit Take
 published: '2009-05-26'
 column_slug: seriousfun

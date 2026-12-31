@@ -2,7 +2,6 @@
 id: kxy69f89
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-return-of-d5c-in-standard
 title: The Return of D5C in Standard?
 published: null
 column_slug: event-coverage

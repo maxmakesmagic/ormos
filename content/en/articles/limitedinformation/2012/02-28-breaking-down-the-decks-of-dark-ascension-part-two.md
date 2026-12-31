@@ -2,7 +2,6 @@
 id: x4cxkjmc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/02-28-breaking-down-the-decks-of-dark-ascension-part-two
 title: Breaking Down the Decks of Dark Ascension, Part Two
 published: '2012-02-28'
 column_slug: limitedinformation

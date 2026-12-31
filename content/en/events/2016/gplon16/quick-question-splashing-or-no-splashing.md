@@ -2,7 +2,6 @@
 id: 2whet16z
 kind: event
 lang: en
-path: /en/events/2016/gplon16/quick-question-splashing-or-no-splashing
 title: 'Quick Question: Splashing or No Splashing'
 published: '2016-10-09'
 column_slug: null

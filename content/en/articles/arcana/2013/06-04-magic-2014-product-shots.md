@@ -2,7 +2,6 @@
 id: jbby7f5m
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-04-magic-2014-product-shots
 title: Magic 2014 Product Shots
 published: '2013-06-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 268z5aq3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-07-last-chance-grand-prix-trial-winning-decklists-2
 title: Last Chance Grand Prix Trial Winning Decklists
 published: '2008-03-07'
 column_slug: event-coverage

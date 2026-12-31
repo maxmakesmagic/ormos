@@ -2,7 +2,6 @@
 id: ba6j90vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-7-results
 title: Round 7 Results
 published: '2003-02-22'
 column_slug: event-coverage

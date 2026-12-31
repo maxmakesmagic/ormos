@@ -2,7 +2,6 @@
 id: z1xc50zn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-18-a-family-affair
 title: A Family Affair
 published: '2014-08-18'
 column_slug: arcana

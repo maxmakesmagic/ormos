@@ -2,7 +2,6 @@
 id: 8attm4xf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-player-profile-jakub-slemr
 title: 'Player Profile: Jakub Slemr'
 published: '2000-01-01'
 column_slug: feature

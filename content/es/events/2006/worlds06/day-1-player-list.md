@@ -2,7 +2,6 @@
 id: 5nwk3pmq
 kind: event
 lang: es
-path: /es/events/2006/worlds06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

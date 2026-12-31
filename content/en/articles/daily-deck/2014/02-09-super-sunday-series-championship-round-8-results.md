@@ -2,7 +2,6 @@
 id: qr231cna
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-09-super-sunday-series-championship-round-8-results
 title: Super Sunday Series Championship Round 8 Results
 published: '2014-02-09'
 column_slug: daily-deck

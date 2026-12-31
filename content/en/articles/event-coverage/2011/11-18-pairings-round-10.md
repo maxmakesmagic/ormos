@@ -2,7 +2,6 @@
 id: 5j6gcjp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-pairings-round-10
 title: Pairings Round 10
 published: '2011-11-18'
 column_slug: event-coverage

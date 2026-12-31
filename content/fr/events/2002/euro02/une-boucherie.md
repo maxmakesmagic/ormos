@@ -2,7 +2,6 @@
 id: k7x84avq
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/une-boucherie
 title: Une boucherie !
 published: null
 column_slug: null

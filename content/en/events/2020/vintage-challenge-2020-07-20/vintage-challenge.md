@@ -2,7 +2,6 @@
 id: m5867eps
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2020-07-20/vintage-challenge
 title: Vintage Challenge
 published: '2020-07-20'
 column_slug: null

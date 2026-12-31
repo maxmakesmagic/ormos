@@ -2,7 +2,6 @@
 id: 8wgh9zyn
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-modern-metagame-breakdown
 title: 'Feature: Modern Metagame Breakdown'
 published: '2012-10-20'
 column_slug: null

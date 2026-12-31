@@ -2,7 +2,6 @@
 id: 6yqr8qp8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-sean-tabby-fitzgerald-countersliver-vs-chris-demaci-4
 title: 'Quarterfinal Feature Match: Sean "Tabby" Fitzgerald (Countersliver) vs. Chris
   Demaci (4 Color Blue)'
 published: '2015-12-16'

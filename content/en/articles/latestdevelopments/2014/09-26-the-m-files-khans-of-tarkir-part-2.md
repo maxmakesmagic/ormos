@@ -2,7 +2,6 @@
 id: qh64258r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/09-26-the-m-files-khans-of-tarkir-part-2
 title: 'The M Files: Khans of Tarkir, Part 2'
 published: '2014-09-26'
 column_slug: latestdevelopments

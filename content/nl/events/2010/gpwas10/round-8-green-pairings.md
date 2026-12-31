@@ -2,7 +2,6 @@
 id: wzm4p7nf
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-8-green-pairings
 title: Round 8 Green Pairings
 published: '2010-05-22'
 column_slug: null

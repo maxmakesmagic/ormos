@@ -2,7 +2,6 @@
 id: 7swt688p
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-05-20'
 column_slug: null

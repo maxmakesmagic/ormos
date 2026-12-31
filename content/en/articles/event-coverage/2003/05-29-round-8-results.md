@@ -2,7 +2,6 @@
 id: vvyhkbq5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-8-results
 title: Round 8 Results
 published: '2003-05-29'
 column_slug: event-coverage

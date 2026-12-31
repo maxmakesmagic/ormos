@@ -2,7 +2,6 @@
 id: 9f35vk96
 kind: article
 lang: en
-path: /en/articles/feature/2020/12-14-creating-niko-aris
 title: Creating Niko Aris
 published: '2020-12-14'
 column_slug: feature

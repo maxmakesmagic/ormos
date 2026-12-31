@@ -2,7 +2,6 @@
 id: 97hppadh
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-12-that-bitter-taste
 title: 'Round 12: That Bitter Taste'
 published: '2009-02-28'
 column_slug: null

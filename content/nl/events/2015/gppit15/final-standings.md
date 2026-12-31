@@ -2,7 +2,6 @@
 id: rf4bjxqm
 kind: event
 lang: nl
-path: /nl/events/2015/gppit15/final-standings
 title: Final Standings
 published: '2015-11-24'
 column_slug: null

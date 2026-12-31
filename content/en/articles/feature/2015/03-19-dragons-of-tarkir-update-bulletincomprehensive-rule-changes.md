@@ -2,7 +2,6 @@
 id: pqsd5wc7
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-19-dragons-of-tarkir-update-bulletincomprehensive-rule-changes
 title: Dragons of Tarkir Update Bulletin—Comprehensive Rule Changes
 published: '2015-03-19'
 column_slug: feature

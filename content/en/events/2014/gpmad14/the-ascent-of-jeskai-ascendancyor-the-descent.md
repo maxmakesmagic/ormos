@@ -2,7 +2,6 @@
 id: jpbdemnm
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/the-ascent-of-jeskai-ascendancyor-the-descent
 title: THE ASCENT OF JESKAI ASCENDANCY—OR THE DESCENT?
 published: '2014-11-15'
 column_slug: null

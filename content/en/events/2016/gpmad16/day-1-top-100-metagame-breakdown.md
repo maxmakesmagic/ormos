@@ -2,7 +2,6 @@
 id: hbq0a2g0
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/day-1-top-100-metagame-breakdown
 title: Day 1 Top 100 Metagame Breakdown
 published: '2016-12-04'
 column_slug: null

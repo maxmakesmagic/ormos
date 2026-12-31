@@ -2,7 +2,6 @@
 id: f3k65mzn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-round-18-tempting-fate
 title: '2008 Worlds Round 18: Tempting Fate'
 published: '2008-12-13'
 column_slug: event-coverage

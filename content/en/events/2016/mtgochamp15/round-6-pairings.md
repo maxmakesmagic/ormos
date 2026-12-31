@@ -2,7 +2,6 @@
 id: 76n5h3vq
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-05-13'
 column_slug: null

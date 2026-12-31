@@ -2,7 +2,6 @@
 id: rnm8d0dc
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/10-07-limited-pillars
 title: Limited Pillars
 published: '2016-10-07'
 column_slug: how-to-play-limited

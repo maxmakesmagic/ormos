@@ -2,7 +2,6 @@
 id: vgbyf7fs
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-04-oath-of-druids
 title: Oath of Druids
 published: '2010-05-04'
 column_slug: feature

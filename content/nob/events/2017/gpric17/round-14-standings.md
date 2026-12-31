@@ -2,7 +2,6 @@
 id: eagwpk96
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-07'
 column_slug: null

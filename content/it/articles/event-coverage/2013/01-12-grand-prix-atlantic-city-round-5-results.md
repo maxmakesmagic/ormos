@@ -2,7 +2,6 @@
 id: 0zzfr7j6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/01-12-grand-prix-atlantic-city-round-5-results
 title: Grand Prix Atlantic City Round 5 Results
 published: '2013-01-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h4sw0z6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-3-results
 title: Round 3 Results
 published: '2002-03-14'
 column_slug: event-coverage

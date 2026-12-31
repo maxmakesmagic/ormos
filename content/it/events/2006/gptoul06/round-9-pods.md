@@ -2,7 +2,6 @@
 id: n30wek6j
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

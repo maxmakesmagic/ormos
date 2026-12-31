@@ -2,7 +2,6 @@
 id: r46t2qmp
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-02-who-said-that-part-two-2
 title: Who Said That? Part Two!
 published: '2010-11-02'
 column_slug: arcana

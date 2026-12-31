@@ -2,7 +2,6 @@
 id: 8ec58jkb
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

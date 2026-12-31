@@ -2,7 +2,6 @@
 id: 722gv7bc
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-1-a-burning-nightmare
 title: 'Round 1: A Burning Nightmare'
 published: '2012-08-29'
 column_slug: null

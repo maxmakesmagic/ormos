@@ -2,7 +2,6 @@
 id: f4cfn6p1
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-14-feature-match-justin-cohen-vs-reid-duke
 title: 'Round 14 Feature Match: Justin Cohen vs Reid Duke'
 published: '2016-05-29'
 column_slug: null

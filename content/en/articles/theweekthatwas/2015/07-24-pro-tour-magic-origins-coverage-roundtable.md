@@ -2,7 +2,6 @@
 id: cvjg9zd1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/07-24-pro-tour-magic-origins-coverage-roundtable
 title: Pro Tour Magic Origins Coverage Roundtable
 published: '2015-07-24'
 column_slug: theweekthatwas

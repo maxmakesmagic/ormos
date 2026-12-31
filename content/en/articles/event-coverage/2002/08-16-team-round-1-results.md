@@ -2,7 +2,6 @@
 id: 8e0fbr4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-round-1-results
 title: Team Round 1 Results
 published: '2002-08-16'
 column_slug: event-coverage

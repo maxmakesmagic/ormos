@@ -2,7 +2,6 @@
 id: 6b7ww03j
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/09-18-dear-giantbaiting
 title: Dear Giantbaiting
 published: '2008-09-18'
 column_slug: buildingonabudget

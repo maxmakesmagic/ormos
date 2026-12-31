@@ -2,7 +2,6 @@
 id: n84x50p3
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-03-19/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-19'
 column_slug: null

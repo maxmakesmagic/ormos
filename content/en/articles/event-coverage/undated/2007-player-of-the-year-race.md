@@ -2,7 +2,6 @@
 id: 4vftphg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2007-player-of-the-year-race
 title: 2007 Player of the Year Race
 published: null
 column_slug: event-coverage

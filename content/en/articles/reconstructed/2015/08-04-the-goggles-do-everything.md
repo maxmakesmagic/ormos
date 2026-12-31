@@ -2,7 +2,6 @@
 id: jgsvbfx5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/08-04-the-goggles-do-everything
 title: The Goggles Do Everything
 published: '2015-08-04'
 column_slug: reconstructed

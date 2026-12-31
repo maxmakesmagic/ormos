@@ -2,7 +2,6 @@
 id: eq573ae5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-rimini-2016
 title: GRAND PRIX RIMINI 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cjaxvae9
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/2002-grand-prix-copenhagen-draft-2-kai-budde
 title: '2002 Grand Prix Copenhagen Draft 2: Kai Budde'
 published: null
 column_slug: null

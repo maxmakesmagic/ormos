@@ -2,7 +2,6 @@
 id: 79asntd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-semifinals-irresistible-force
 title: 'Semifinals: Irresistible Force'
 published: '2007-02-11'
 column_slug: event-coverage

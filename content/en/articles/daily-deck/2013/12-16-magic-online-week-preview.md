@@ -2,7 +2,6 @@
 id: h0z05e22
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-16-magic-online-week-preview
 title: Magic Online Week Preview
 published: '2013-12-16'
 column_slug: daily-deck

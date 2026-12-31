@@ -2,7 +2,6 @@
 id: vacxt1ym
 kind: event
 lang: dan
-path: /dan/events/2004/ptsd04/vacxt1ym
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ekzthzmp
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-13-standings
 title: 'Grand Prix–Brussels: Round 13 Standings'
 published: '2010-03-28'
 column_slug: null

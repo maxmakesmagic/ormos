@@ -2,7 +2,6 @@
 id: xrmyh51b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/10results-magic-pro-tour-hall-of-fame
 title: '10results : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

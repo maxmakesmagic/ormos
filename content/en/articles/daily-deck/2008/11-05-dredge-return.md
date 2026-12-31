@@ -2,7 +2,6 @@
 id: tt3jv00n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-05-dredge-return
 title: Dredge Return
 published: '2008-11-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ncf91w1z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/03-11-current-results
 title: Current Results
 published: '2017-03-11'
 column_slug: event-coverage

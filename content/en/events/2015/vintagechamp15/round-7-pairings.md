@@ -2,7 +2,6 @@
 id: xcq60bhg
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-08-23'
 column_slug: null

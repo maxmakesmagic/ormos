@@ -2,7 +2,6 @@
 id: 1c5m9g3x
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-5-feature-match
 title: 'Round 5 Feature Match:'
 published: null
 column_slug: null

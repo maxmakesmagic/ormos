@@ -2,7 +2,6 @@
 id: m0e99trc
 kind: article
 lang: en
-path: /en/articles/top-25/2014/09-04-top-25-rankings-september-4-2014
 title: Top 25 Rankings, September 4, 2014
 published: '2014-09-04'
 column_slug: top-25

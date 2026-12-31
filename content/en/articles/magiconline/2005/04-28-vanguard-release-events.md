@@ -2,7 +2,6 @@
 id: 15e5jf10
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/04-28-vanguard-release-events
 title: Vanguard Release Events
 published: '2005-04-28'
 column_slug: magiconline

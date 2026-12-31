@@ -2,7 +2,6 @@
 id: cmx2tgmw
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-5-feature-match-itaru-ishida-v-chikara-nakajima
 title: 'Round 5 Feature Match: Itaru Ishida v. Chikara Nakajima'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2hgzqcjs
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-13-2011-grand-prix-schedule-update
 title: 2011 Grand Prix Schedule Update
 published: '2011-01-13'
 column_slug: feature

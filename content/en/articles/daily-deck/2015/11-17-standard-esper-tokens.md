@@ -2,7 +2,6 @@
 id: z6krvcwf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-17-standard-esper-tokens
 title: Standard Esper Tokens
 published: '2015-11-17'
 column_slug: daily-deck

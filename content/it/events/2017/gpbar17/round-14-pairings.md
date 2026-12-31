@@ -2,7 +2,6 @@
 id: za364qp3
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-03-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gcwh5ney
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-noah-boeken-vs-frederico-bastos
 title: 'Round 3 Feature Match: Noah Boeken vs. Frederico Bastos'
 published: '2000-01-01'
 column_slug: event-coverage

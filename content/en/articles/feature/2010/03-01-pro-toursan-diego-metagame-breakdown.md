@@ -2,7 +2,6 @@
 id: 5znyyddg
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-pro-toursan-diego-metagame-breakdown
 title: Pro Tour–San Diego Metagame Breakdown
 published: '2010-03-01'
 column_slug: feature

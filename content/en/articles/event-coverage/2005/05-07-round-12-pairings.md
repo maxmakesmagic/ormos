@@ -2,7 +2,6 @@
 id: hx4n911a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-12-pairings
 title: Round 12 Pairings
 published: '2005-05-07'
 column_slug: event-coverage

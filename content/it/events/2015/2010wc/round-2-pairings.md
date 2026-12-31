@@ -2,7 +2,6 @@
 id: 8ep09f21
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-2-pairings
 title: Round 2 Pairings
 published: '2010-12-09'
 column_slug: null

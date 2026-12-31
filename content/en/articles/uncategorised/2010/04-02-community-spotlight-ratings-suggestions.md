@@ -2,7 +2,6 @@
 id: tpyxh741
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/04-02-community-spotlight-ratings-suggestions
 title: 'Community Spotlight: Ratings Suggestions'
 published: '2010-04-02'
 column_slug: uncategorised

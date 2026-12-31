@@ -2,7 +2,6 @@
 id: 9mvr0qcz
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-01-turbo-ogre-control
 title: Turbo Ogre Control
 published: '2009-04-01'
 column_slug: feature

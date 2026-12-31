@@ -2,7 +2,6 @@
 id: 4pqcmgzq
 kind: event
 lang: dan
-path: /dan/events/2022/pioneer-league-2021-12-27/pioneer-league
 title: Pioneer League
 published: '2021-12-27'
 column_slug: null

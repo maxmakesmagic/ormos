@@ -2,7 +2,6 @@
 id: zftqmkq9
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-07-28'
 column_slug: null

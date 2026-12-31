@@ -2,7 +2,6 @@
 id: xg07knen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/04-18-city-champs-2008-top-8-decklists-3
 title: 'City Champs 2008: Top 8 Decklists'
 published: '2008-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6df1kzz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-11-standings
 title: Round 11 Standings
 published: '2007-05-20'
 column_slug: event-coverage

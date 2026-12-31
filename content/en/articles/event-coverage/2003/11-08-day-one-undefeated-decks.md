@@ -2,7 +2,6 @@
 id: nbh7cxqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-day-one-undefeated-decks
 title: Day One Undefeated Decks
 published: '2003-11-08'
 column_slug: event-coverage

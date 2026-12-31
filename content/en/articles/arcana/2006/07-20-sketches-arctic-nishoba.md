@@ -2,7 +2,6 @@
 id: vz4tavwz
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-20-sketches-arctic-nishoba
 title: 'Sketches: Arctic Nishoba'
 published: '2006-07-20'
 column_slug: arcana

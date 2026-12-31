@@ -2,7 +2,6 @@
 id: qhz7857t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-fifteen-results-auction-of-champions
 title: Round Fifteen Results (Auction of Champions)
 published: '2000-01-01'
 column_slug: event-coverage

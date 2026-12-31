@@ -2,7 +2,6 @@
 id: e5s1r6j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-7-diego-ostrovich-vs-carlos-romao
 title: 'Round 7: Diego Ostrovich vs. Carlos Romão'
 published: '2003-02-22'
 column_slug: event-coverage

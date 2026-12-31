@@ -2,7 +2,6 @@
 id: rmcw0dye
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/3-vs
 title: 'ラウンド 3: 熊谷 真一 vs. 宮森 正栄'
 published: null
 column_slug: null

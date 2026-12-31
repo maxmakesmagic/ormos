@@ -2,7 +2,6 @@
 id: t0zcdt5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-about-duplicate-limited
 title: About Duplicate Limited
 published: '2000-01-01'
 column_slug: event-coverage

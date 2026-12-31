@@ -2,7 +2,6 @@
 id: 1vmcfmc9
 kind: event
 lang: en
-path: /en/events/2007/singapore07/grand-prixsingapore
 title: Grand Prix–Singapore
 published: null
 column_slug: null

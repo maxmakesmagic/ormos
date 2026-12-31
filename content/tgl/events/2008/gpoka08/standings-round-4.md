@@ -2,7 +2,6 @@
 id: ga1zqrgx
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-4
 title: Standings Round 4
 published: '2008-11-21'
 column_slug: null

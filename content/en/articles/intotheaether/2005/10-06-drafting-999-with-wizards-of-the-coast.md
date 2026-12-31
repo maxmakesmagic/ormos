@@ -2,7 +2,6 @@
 id: ge2zvdks
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/10-06-drafting-999-with-wizards-of-the-coast
 title: Drafting 999 with Wizards of the Coast
 published: '2005-10-06'
 column_slug: intotheaether

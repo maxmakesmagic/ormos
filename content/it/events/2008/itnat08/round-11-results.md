@@ -2,7 +2,6 @@
 id: pvbhfwv0
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

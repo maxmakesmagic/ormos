@@ -2,7 +2,6 @@
 id: 9xnbpys8
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-12-14'
 column_slug: null

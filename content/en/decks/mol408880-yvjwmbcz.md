@@ -2,7 +2,6 @@
 id: yvjwmbcz
 kind: deck
 lang: en
-path: /en/decks/mol408880-yvjwmbcz
 title: Magic Online Premier Event Top 8 Decklists (mol408880)
 published: null
 event_code: null

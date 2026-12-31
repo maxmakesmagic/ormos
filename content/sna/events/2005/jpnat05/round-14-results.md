@@ -2,7 +2,6 @@
 id: dr84ewca
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

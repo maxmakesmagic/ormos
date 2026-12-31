@@ -2,7 +2,6 @@
 id: mv48j7fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-9-pairings
 title: Round 9 Pairings
 published: '2003-05-04'
 column_slug: event-coverage

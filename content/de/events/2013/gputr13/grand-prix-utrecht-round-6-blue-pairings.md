@@ -2,7 +2,6 @@
 id: qpps118v
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-6-blue-pairings
 title: Grand Prix Utrecht Round 6 Blue Pairings
 published: '2013-03-16'
 column_slug: null

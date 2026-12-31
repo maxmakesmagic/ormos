@@ -2,7 +2,6 @@
 id: 1m0ejsfh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-6-results
 title: Round 6 Results
 published: '2002-06-01'
 column_slug: event-coverage

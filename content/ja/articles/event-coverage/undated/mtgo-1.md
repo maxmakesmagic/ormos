@@ -2,7 +2,6 @@
 id: 39t1ykxx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-1
 title: MTGO奮闘記 第１回
 published: null
 column_slug: event-coverage

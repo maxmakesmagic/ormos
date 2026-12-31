@@ -2,7 +2,6 @@
 id: pnk87djs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-feature-match-round-1-hugh-glanville-vs-justin-cheung
 title: 'Feature Match Round 1: Hugh Glanville vs Justin Cheung'
 published: '2011-07-22'
 column_slug: event-coverage

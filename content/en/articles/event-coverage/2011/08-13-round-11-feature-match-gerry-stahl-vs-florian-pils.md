@@ -2,7 +2,6 @@
 id: ys5b56fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-13-round-11-feature-match-gerry-stahl-vs-florian-pils
 title: 'Round 11: Feature Match - Gerry Stahl vs. Florian Pils'
 published: '2011-08-13'
 column_slug: event-coverage

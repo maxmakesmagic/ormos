@@ -2,7 +2,6 @@
 id: p671saex
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: null
 column_slug: null

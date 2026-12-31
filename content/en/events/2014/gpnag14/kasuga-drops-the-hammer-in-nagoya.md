@@ -2,7 +2,6 @@
 id: 0x1z7ssg
 kind: event
 lang: en
-path: /en/events/2014/gpnag14/kasuga-drops-the-hammer-in-nagoya
 title: Kasuga Drops the Hammer in Nagoya
 published: '2014-04-13'
 column_slug: null

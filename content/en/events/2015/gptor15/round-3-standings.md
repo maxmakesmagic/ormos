@@ -2,7 +2,6 @@
 id: hw1qage3
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-05-02'
 column_slug: null

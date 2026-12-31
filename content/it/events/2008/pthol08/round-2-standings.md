@@ -2,7 +2,6 @@
 id: 2kppsegx
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

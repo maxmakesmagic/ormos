@@ -2,7 +2,6 @@
 id: y1dsfq0n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-18-grand-prix-shanghai-winning-decklist
 title: Grand Prix Shanghai Winning Decklist
 published: '2015-05-18'
 column_slug: daily-deck

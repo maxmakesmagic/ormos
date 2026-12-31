@@ -2,7 +2,6 @@
 id: qa9spjb9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-round-12-feature-match-william-jensen-vs-frank-skarren
 title: Round 12 Feature Match - William Jensen vs. Frank Skarren
 published: '2013-12-01'
 column_slug: event-coverage

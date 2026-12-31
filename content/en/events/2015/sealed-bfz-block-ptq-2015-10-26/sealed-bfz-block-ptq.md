@@ -2,7 +2,6 @@
 id: 031zgnrx
 kind: event
 lang: en
-path: /en/events/2015/sealed-bfz-block-ptq-2015-10-26/sealed-bfz-block-ptq
 title: Sealed BFZ Block PTQ
 published: '2015-10-26'
 column_slug: null

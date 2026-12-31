@@ -2,7 +2,6 @@
 id: h554z1y0
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-05-22'
 column_slug: null

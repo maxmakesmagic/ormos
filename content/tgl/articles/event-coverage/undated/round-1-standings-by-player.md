@@ -2,7 +2,6 @@
 id: qmqf8dzt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-1-standings-by-player
 title: Round 1 Standings (by Player)
 published: null
 column_slug: event-coverage

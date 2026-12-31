@@ -2,7 +2,6 @@
 id: j1edgbvm
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/06-04-your-cards-are-mine
 title: Your Cards Are Mine!
 published: '2013-06-04'
 column_slug: reconstructed

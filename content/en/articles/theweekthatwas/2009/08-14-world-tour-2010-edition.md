@@ -2,7 +2,6 @@
 id: shxxnykd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/08-14-world-tour-2010-edition
 title: 'World Tour: 2010 Edition'
 published: '2009-08-14'
 column_slug: theweekthatwas

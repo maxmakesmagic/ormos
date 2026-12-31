@@ -2,7 +2,6 @@
 id: vgvp5vkw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/godos-gifts-keeps-on-giving-2
 title: Godo's Gifts Keeps on Giving!
 published: null
 column_slug: event-coverage

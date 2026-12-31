@@ -2,7 +2,6 @@
 id: j7zbbgga
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-7-feature-match-nicolai-herzog-vs-jin-okamoto
 title: 'Round 7 Feature Match: Nicolai Herzog vs. Jin Okamoto'
 published: null
 column_slug: null

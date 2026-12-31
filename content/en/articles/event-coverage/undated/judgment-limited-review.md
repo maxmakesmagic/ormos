@@ -2,7 +2,6 @@
 id: chwkxm1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/judgment-limited-review
 title: Judgment Limited Review
 published: null
 column_slug: event-coverage

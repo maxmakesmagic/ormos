@@ -2,7 +2,6 @@
 id: 2w2vtjjf
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/sample-sealed-pool-1
 title: 'SAMPLE SEALED POOL #1'
 published: '2014-12-13'
 column_slug: null

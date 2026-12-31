@@ -2,7 +2,6 @@
 id: ysry02ch
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-10-chandra-light-em-up
 title: 'Chandra: Light ''Em Up'
 published: '2015-06-10'
 column_slug: arcana

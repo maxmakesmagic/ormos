@@ -2,7 +2,6 @@
 id: 8bf2xxx4
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-14-results-by-player
 title: Round 14 Results (by Player)
 published: null
 column_slug: event-coverage

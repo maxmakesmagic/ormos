@@ -2,7 +2,6 @@
 id: 2hx3nged
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-07-pauper-delver
 title: Pauper Delver
 published: '2011-12-07'
 column_slug: daily-deck

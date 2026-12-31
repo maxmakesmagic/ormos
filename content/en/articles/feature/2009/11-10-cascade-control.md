@@ -2,7 +2,6 @@
 id: q95m0brr
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-10-cascade-control
 title: Cascade Control
 published: '2009-11-10'
 column_slug: feature

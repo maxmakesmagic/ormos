@@ -2,7 +2,6 @@
 id: a0c2d2nf
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-a0c2d2nf
 title: Top 8 Decklists
 published: 2015-05-03
 event_code: null

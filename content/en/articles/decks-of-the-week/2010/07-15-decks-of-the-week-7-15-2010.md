@@ -2,7 +2,6 @@
 id: 694zj3y9
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/07-15-decks-of-the-week-7-15-2010
 title: 'Decks of the Week: 7/15/2010'
 published: '2010-07-15'
 column_slug: decks-of-the-week

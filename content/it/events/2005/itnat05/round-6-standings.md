@@ -2,7 +2,6 @@
 id: gjft2760
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

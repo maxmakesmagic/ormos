@@ -2,7 +2,6 @@
 id: 02z3nd9p
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-3-results
 title: Round 3 Results
 published: '2018-11-28'
 column_slug: event-coverage

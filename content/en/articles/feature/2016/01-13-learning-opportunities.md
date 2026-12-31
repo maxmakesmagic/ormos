@@ -2,7 +2,6 @@
 id: zym3e8qc
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-13-learning-opportunities
 title: Learning Opportunities
 published: '2016-01-13'
 column_slug: feature

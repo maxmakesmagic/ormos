@@ -2,7 +2,6 @@
 id: 65mdrwca
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-22-khans-of-tarkir-ptq-fargo-nd
 title: Khans of Tarkir PTQ Fargo, ND
 published: '2014-08-22'
 column_slug: feature

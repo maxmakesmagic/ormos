@@ -2,7 +2,6 @@
 id: b4k5vaaz
 kind: event
 lang: it
-path: /it/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-10-results
 title: Pro Tour Avacyn Restored Barcelona Round 10 Results
 published: '2012-05-12'
 column_slug: null

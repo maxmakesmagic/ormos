@@ -2,7 +2,6 @@
 id: hzsfd4jv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-2-gary-wise-vs-tomi-walamies
 title: 'Round 2: Gary Wise vs. Tomi Walamies'
 published: '2003-08-06'
 column_slug: event-coverage

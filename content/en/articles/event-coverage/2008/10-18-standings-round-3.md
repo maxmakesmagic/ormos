@@ -2,7 +2,6 @@
 id: 4y98qces
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-3
 title: Standings Round 3
 published: '2008-10-18'
 column_slug: event-coverage

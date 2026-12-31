@@ -2,7 +2,6 @@
 id: wzmgkayq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-feature-match-raphael-levy-france-vs-jesper-manne-thrane-denmark
 title: 'Semifinal Feature Match: Raphaël Lévy (France) vs. Jesper Manne Thrane (Denmark)'
 published: '2015-09-02'
 column_slug: event-coverage

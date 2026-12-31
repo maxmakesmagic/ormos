@@ -2,7 +2,6 @@
 id: f9rgjj1v
 kind: event
 lang: it
-path: /it/events/2010/worlds10/2010-magic-the-gathering-world-championships-national-team-photos
 title: '2010 Magic: The Gathering World Championships National Team Photos'
 published: '2010-12-11'
 column_slug: null

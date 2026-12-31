@@ -2,7 +2,6 @@
 id: r4cr1fz5
 kind: event
 lang: jav
-path: /jav/events/2016/gpbei16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: my28gzx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-19-grand-prix-sydney-round-8-pairings
 title: Grand Prix Sydney Round 8 Pairings
 published: '2013-01-19'
 column_slug: event-coverage

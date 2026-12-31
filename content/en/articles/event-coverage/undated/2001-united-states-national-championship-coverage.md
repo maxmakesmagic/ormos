@@ -2,7 +2,6 @@
 id: yraq86fh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-united-states-national-championship-coverage
 title: 2001 United States National Championship Coverage
 published: null
 column_slug: event-coverage

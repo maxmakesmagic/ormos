@@ -2,7 +2,6 @@
 id: ywj8m009
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-four-ken-mcalpine-vs-ben-price
 title: 'Round Four: Ken McAlpine vs. Ben Price'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vtrm3mcx
 kind: event
 lang: it
-path: /it/events/2019/2019mc1/round-7-pairings
 title: Round 7 Pairings
 published: '2019-02-19'
 column_slug: null

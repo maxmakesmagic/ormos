@@ -2,7 +2,6 @@
 id: 53hgvda4
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-01-collecting-zendikar-rising
 title: Collecting Zendikar Rising
 published: '2020-09-01'
 column_slug: feature

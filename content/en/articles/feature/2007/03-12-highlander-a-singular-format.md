@@ -2,7 +2,6 @@
 id: 5peys896
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-12-highlander-a-singular-format
 title: 'Highlander: A Singular Format'
 published: '2007-03-12'
 column_slug: feature

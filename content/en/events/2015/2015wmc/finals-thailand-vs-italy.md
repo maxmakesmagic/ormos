@@ -2,7 +2,6 @@
 id: ec44vvrk
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/finals-thailand-vs-italy
 title: 'Finals: Thailand vs. Italy'
 published: '2015-12-13'
 column_slug: null

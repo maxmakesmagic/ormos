@@ -2,7 +2,6 @@
 id: q5j7t0mf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-03-in-the-trenches-of-new-england-part-2
 title: In the Trenches of New England - Part 2
 published: '2003-01-03'
 column_slug: event-coverage

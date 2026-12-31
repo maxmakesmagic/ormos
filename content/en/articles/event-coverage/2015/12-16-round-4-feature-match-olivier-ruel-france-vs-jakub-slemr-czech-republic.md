@@ -2,7 +2,6 @@
 id: 0rpjbf17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-olivier-ruel-france-vs-jakub-slemr-czech-republic
 title: 'Round 4 Feature Match: Olivier Ruel (France) vs. Jakub Slemr (Czech Republic)'
 published: '2015-12-16'
 column_slug: event-coverage

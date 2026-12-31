@@ -2,7 +2,6 @@
 id: 8ahv3xwk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-13-premium-jace-and-vraska
 title: Premium Jace and Vraska
 published: '2014-03-13'
 column_slug: daily-deck

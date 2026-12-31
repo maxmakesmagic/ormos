@@ -2,7 +2,6 @@
 id: j4m7vrzw
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-july-september-2005-season
 title: Grand Prix July-September 2005 Season
 published: null
 column_slug: event-coverage

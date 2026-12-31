@@ -2,7 +2,6 @@
 id: tjt0ehwt
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-01-31'
 column_slug: null

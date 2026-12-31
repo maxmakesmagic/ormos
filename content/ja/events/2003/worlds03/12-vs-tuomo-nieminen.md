@@ -2,7 +2,6 @@
 id: kez9hsxa
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/12-vs-tuomo-nieminen
 title: 'ラウンド 12: 岡本尋 vs. Tuomo Nieminen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 87x4gcek
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/05-28-the-fastest-crush-in-the-west
 title: The Fastest Crush in the West
 published: '2002-05-28'
 column_slug: seriousfun

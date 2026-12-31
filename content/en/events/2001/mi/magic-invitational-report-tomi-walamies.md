@@ -2,7 +2,6 @@
 id: y8dbyyde
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-tomi-walamies
 title: 'Magic Invitational Report: Tomi Walamies'
 published: null
 column_slug: null

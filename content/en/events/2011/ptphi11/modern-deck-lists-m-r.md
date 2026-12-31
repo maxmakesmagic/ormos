@@ -2,7 +2,6 @@
 id: 974n901c
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/modern-deck-lists-m-r
 title: Modern Deck Lists, M-R
 published: '2011-09-04'
 column_slug: null

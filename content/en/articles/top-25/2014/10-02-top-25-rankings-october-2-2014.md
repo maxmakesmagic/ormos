@@ -2,7 +2,6 @@
 id: 12n08qp2
 kind: article
 lang: en
-path: /en/articles/top-25/2014/10-02-top-25-rankings-october-2-2014
 title: Top 25 Rankings, October 2, 2014
 published: '2014-10-02'
 column_slug: top-25

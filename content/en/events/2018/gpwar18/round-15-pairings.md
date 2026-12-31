@@ -2,7 +2,6 @@
 id: hynt0xk2
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-11-21'
 column_slug: null

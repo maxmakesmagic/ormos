@@ -2,7 +2,6 @@
 id: pnqm92aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-5-results-3
 title: Round 5 Results
 published: '2007-07-27'
 column_slug: event-coverage

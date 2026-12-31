@@ -2,7 +2,6 @@
 id: 1fqqcnhj
 kind: article
 lang: en
-path: /en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents
 title: 'Commander Collection: Black Packaging and Contents'
 published: '2021-08-24'
 column_slug: announcements

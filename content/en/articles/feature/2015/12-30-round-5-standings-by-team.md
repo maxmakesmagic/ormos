@@ -2,7 +2,6 @@
 id: sqgexjsc
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-5-standings-by-team
 title: Round 5 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

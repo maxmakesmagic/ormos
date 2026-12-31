@@ -2,7 +2,6 @@
 id: tfq2ew5d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-13-final-standings
 title: Final Standings
 published: '2006-08-13'
 column_slug: event-coverage

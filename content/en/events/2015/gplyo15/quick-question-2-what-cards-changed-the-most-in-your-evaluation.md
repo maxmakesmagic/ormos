@@ -2,7 +2,6 @@
 id: 12y26xw2
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/quick-question-2-what-cards-changed-the-most-in-your-evaluation
 title: 'Quick Question #2: What Card''s Changed the Most in Your Evaluation?'
 published: '2015-10-31'
 column_slug: null

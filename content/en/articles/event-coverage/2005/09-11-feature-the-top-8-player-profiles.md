@@ -2,7 +2,6 @@
 id: a1fpznyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-11-feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2005-09-11'
 column_slug: event-coverage

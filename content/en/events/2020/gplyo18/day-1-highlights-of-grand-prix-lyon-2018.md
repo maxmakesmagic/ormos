@@ -2,7 +2,6 @@
 id: w59d01s9
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/day-1-highlights-of-grand-prix-lyon-2018
 title: Day 1 Highlights of Grand Prix Lyon 2018
 published: '2018-02-17'
 column_slug: null

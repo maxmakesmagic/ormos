@@ -2,7 +2,6 @@
 id: 9rs82e66
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-06-lexicon-tenth-edition-edition
 title: 'Lexicon: Tenth Edition Edition'
 published: '2007-08-06'
 column_slug: arcana

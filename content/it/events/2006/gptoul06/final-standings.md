@@ -2,7 +2,6 @@
 id: 2wfpqvwj
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/final-standings
 title: Final Standings
 published: null
 column_slug: null

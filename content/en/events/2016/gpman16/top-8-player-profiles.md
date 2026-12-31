@@ -2,7 +2,6 @@
 id: jk49tmam
 kind: event
 lang: en
-path: /en/events/2016/gpman16/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2016-05-29'
 column_slug: null

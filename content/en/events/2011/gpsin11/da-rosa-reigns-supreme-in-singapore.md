@@ -2,7 +2,6 @@
 id: 91fqaa3r
 kind: event
 lang: en
-path: /en/events/2011/gpsin11/da-rosa-reigns-supreme-in-singapore
 title: da Rosa Reigns Supreme in Singapore
 published: '2011-06-05'
 column_slug: null

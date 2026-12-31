@@ -2,7 +2,6 @@
 id: e5t2b99e
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-24-magicthegathering-combosravnica-edition
 title: Magicthegathering.Combos—Ravnica Edition
 published: '2005-10-24'
 column_slug: feature

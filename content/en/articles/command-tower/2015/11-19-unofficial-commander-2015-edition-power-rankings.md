@@ -2,7 +2,6 @@
 id: b00ma46h
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/11-19-unofficial-commander-2015-edition-power-rankings
 title: Unofficial Commander (2015 Edition) Power Rankings
 published: '2015-11-19'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: 326mqxac
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-12-sealed-deck-building-with-antonio-del-moral-leon
 title: Sealed Deck Building with Antonio Del Moral León
 published: '2015-09-12'
 column_slug: uncategorised

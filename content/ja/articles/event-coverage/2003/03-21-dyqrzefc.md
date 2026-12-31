@@ -2,7 +2,6 @@
 id: dyqrzefc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-21-dyqrzefc
 title: インタビュー：黒田正城
 published: '2003-03-21'
 column_slug: event-coverage

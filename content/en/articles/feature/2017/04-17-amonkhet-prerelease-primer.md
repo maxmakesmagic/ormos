@@ -2,7 +2,6 @@
 id: 2jv82352
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-17-amonkhet-prerelease-primer
 title: Amonkhet Prerelease Primer
 published: '2017-04-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v4gd0wpz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/06-15-henching
 title: Henching
 published: '2010-06-15'
 column_slug: limitedinformation

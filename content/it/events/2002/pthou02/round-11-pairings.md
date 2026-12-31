@@ -2,7 +2,6 @@
 id: 1vjc17bk
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

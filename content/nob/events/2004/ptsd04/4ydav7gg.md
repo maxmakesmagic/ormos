@@ -2,7 +2,6 @@
 id: 4ydav7gg
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/4ydav7gg
 title: Untitled document
 published: null
 column_slug: null

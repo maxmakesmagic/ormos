@@ -2,7 +2,6 @@
 id: hp0agzvx
 kind: event
 lang: es
-path: /es/events/2017/ptxln/round-16-results
 title: ROUND 16 RESULTS
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w8vehr89
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-4th-draft-analysis
 title: 4th Draft Analysis：大礒正嗣
 published: '2003-05-10'
 column_slug: event-coverage

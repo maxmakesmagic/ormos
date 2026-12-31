@@ -2,7 +2,6 @@
 id: yr13qe73
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-01-the-original-magic-rulebook
 title: The Original Magic Rulebook
 published: '2012-01-01'
 column_slug: feature

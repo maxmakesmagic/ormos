@@ -2,7 +2,6 @@
 id: 3rbbpm4m
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-cq/quebec-regionals
 title: Quebec Regionals
 published: null
 column_slug: null

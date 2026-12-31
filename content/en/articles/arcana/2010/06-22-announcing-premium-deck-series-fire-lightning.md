@@ -2,7 +2,6 @@
 id: cd979521
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-22-announcing-premium-deck-series-fire-lightning
 title: 'Announcing Premium Deck Series: Fire & Lightning'
 published: '2010-06-22'
 column_slug: arcana

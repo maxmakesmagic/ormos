@@ -2,7 +2,6 @@
 id: 7x4wk2ht
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-7x4wk2ht
 title: 9-32 DECKLISTS
 published: 2016-05-29
 event_code: null

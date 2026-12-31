@@ -2,7 +2,6 @@
 id: zqcyf581
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-2002-world-championships-photo-coverage
 title: 2002 World Championships Photo Coverage
 published: '2002-08-13'
 column_slug: event-coverage

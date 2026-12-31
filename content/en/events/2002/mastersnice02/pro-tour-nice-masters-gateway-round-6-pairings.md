@@ -2,7 +2,6 @@
 id: j6qt5gzj
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/pro-tour-nice-masters-gateway-round-6-pairings
 title: Pro Tour Nice Masters Gateway Round 6 Pairings
 published: null
 column_slug: null

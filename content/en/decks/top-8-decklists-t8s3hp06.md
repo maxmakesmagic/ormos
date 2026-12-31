@@ -2,7 +2,6 @@
 id: t8s3hp06
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-t8s3hp06
 title: Tournament Results & Decklists
 published: null
 event_code: null

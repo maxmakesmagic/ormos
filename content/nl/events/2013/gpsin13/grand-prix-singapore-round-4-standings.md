@@ -2,7 +2,6 @@
 id: yesnhz7y
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-4-standings
 title: Grand Prix Singapore Round 4 Standings
 published: '2013-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pwp6kwn2
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-14-the-arena-cube-draft-august-21september-5
 title: The Arena Cube Draft, August 21–September 5
 published: '2023-08-14'
 column_slug: mtg-arena

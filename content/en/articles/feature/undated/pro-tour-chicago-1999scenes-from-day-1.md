@@ -2,7 +2,6 @@
 id: qxvqrkc3
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-chicago-1999scenes-from-day-1
 title: Pro Tour-Chicago 1999Scenes from Day 1
 published: null
 column_slug: feature

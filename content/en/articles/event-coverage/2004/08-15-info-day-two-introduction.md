@@ -2,7 +2,6 @@
 id: 53ee6hyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-info-day-two-introduction
 title: 'Info: Day Two Introduction'
 published: '2004-08-15'
 column_slug: event-coverage

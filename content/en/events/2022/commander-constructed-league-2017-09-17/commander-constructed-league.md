@@ -2,7 +2,6 @@
 id: 49jffyrh
 kind: event
 lang: en
-path: /en/events/2022/commander-constructed-league-2017-09-17/commander-constructed-league
 title: Commander Constructed League
 published: '2017-09-17'
 column_slug: null

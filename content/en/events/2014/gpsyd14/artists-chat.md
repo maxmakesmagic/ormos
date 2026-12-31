@@ -2,7 +2,6 @@
 id: vsah9sj3
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/artists-chat
 title: ARTIST'S CHAT
 published: '2014-08-23'
 column_slug: null

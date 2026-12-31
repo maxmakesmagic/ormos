@@ -2,7 +2,6 @@
 id: 1221ph67
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/4-vs-zvi-mowshowitz
 title: 'ラウンド 4 : 岡本尋 vs. Zvi Mowshowitz'
 published: null
 column_slug: null

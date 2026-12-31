@@ -2,7 +2,6 @@
 id: gq87j9ca
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/03-06-megamorphling
 title: Megamorphling
 published: '2015-03-06'
 column_slug: top-decks

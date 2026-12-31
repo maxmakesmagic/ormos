@@ -2,7 +2,6 @@
 id: bsmksv2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-feature-match-katsuhiro-mori
 title: 'Draft 2 Feature Match: Katsuhiro Mori'
 published: '2000-01-01'
 column_slug: event-coverage

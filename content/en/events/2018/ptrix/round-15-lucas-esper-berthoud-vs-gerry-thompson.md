@@ -2,7 +2,6 @@
 id: hda0gbs0
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-15-lucas-esper-berthoud-vs-gerry-thompson
 title: 'Round 15: Lucas Esper Berthoud vs. Gerry Thompson'
 published: '2018-02-03'
 column_slug: null

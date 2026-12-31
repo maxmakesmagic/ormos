@@ -2,7 +2,6 @@
 id: xrfgh1pv
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-11-standings
 title: Grand Prix Strasbourg Round 11 Standings
 published: '2013-04-14'
 column_slug: null

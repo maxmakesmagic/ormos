@@ -2,7 +2,6 @@
 id: ds2kfpt5
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-15-the-second-head-double-the-challenge
 title: 'The Second Head: Double the Challenge'
 published: '2005-08-15'
 column_slug: feature

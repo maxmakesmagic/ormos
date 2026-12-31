@@ -2,7 +2,6 @@
 id: 05y0wcag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-12-david-rood-vs-billy-postlethwait
 title: 'Round 12: David Rood vs. Billy Postlethwait'
 published: '2004-08-15'
 column_slug: event-coverage

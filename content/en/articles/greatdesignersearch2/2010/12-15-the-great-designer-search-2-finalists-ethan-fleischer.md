@@ -2,7 +2,6 @@
 id: njb6yeqs
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-15-the-great-designer-search-2-finalists-ethan-fleischer
 title: 'The Great Designer Search 2 Finalists: Ethan Fleischer'
 published: '2010-12-15'
 column_slug: greatdesignersearch2

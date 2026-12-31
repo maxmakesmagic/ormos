@@ -2,7 +2,6 @@
 id: 7qxasmd4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-10-pairings-by-player
 title: Round 10 Pairings (by Player)
 published: null
 column_slug: event-coverage

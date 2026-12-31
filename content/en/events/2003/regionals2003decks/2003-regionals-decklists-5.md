@@ -2,7 +2,6 @@
 id: 3fcgr3sa
 kind: event
 lang: en
-path: /en/events/2003/regionals2003decks/2003-regionals-decklists-5
 title: 2003 Regionals Decklists
 published: '2003-05-06'
 column_slug: null

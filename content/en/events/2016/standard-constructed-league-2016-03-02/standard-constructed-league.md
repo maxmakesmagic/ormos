@@ -2,7 +2,6 @@
 id: rqv78sxn
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-03-02/standard-constructed-league
 title: Standard Constructed League
 published: '2016-03-02'
 column_slug: null

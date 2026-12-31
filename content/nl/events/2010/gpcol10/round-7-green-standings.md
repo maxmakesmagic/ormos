@@ -2,7 +2,6 @@
 id: 47m65xw0
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-7-green-standings
 title: Round 7 Green Standings
 published: '2010-07-31'
 column_slug: null

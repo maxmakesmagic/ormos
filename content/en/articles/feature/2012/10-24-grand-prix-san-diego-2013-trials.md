@@ -2,7 +2,6 @@
 id: zy17ccr5
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-24-grand-prix-san-diego-2013-trials
 title: Grand Prix San Diego 2013 Trials
 published: '2012-10-24'
 column_slug: feature

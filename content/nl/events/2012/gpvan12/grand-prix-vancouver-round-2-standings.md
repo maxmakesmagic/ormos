@@ -2,7 +2,6 @@
 id: 1yhpq4ng
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-2-standings
 title: Grand Prix Vancouver Round 2 Standings
 published: '2012-06-23'
 column_slug: null

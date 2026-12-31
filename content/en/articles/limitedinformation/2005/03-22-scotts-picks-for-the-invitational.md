@@ -2,7 +2,6 @@
 id: 50sv6jqk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/03-22-scotts-picks-for-the-invitational
 title: Scott’s Picks for the Invitational
 published: '2005-03-22'
 column_slug: limitedinformation

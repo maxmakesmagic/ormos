@@ -2,7 +2,6 @@
 id: h912sah1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-08-round-5-standings
 title: Round 5 Standings
 published: '2002-11-08'
 column_slug: event-coverage

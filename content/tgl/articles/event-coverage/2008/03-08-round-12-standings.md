@@ -2,7 +2,6 @@
 id: w8sqp0nc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-12-standings
 title: Round 12 Standings
 published: '2008-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: awcdg3zy
 kind: story
 lang: en
-path: /story/planeswalkers/freyalise
 title: FREYALISE
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: 337y3wxe
 kind: event
 lang: en
-path: /en/events/2009/gpbri09/here-i-ruel
 title: “Here, I Ruel”
 published: '2009-08-08'
 column_slug: null

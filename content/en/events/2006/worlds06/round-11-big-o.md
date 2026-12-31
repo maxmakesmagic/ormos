@@ -2,7 +2,6 @@
 id: 475dv15q
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-11-big-o
 title: 'Round 11: Big O'
 published: null
 column_slug: null

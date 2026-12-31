@@ -2,7 +2,6 @@
 id: bhh4pw8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-10-results
 title: Round 10 Results
 published: '2005-10-29'
 column_slug: event-coverage

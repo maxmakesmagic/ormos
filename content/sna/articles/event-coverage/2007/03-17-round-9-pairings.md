@@ -2,7 +2,6 @@
 id: xey9cay5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-9-pairings
 title: Round 9 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

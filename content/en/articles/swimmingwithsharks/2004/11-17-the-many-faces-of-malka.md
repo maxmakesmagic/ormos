@@ -2,7 +2,6 @@
 id: q47rsryt
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/11-17-the-many-faces-of-malka
 title: The Many Faces of Malka
 published: '2004-11-17'
 column_slug: swimmingwithsharks

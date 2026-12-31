@@ -2,7 +2,6 @@
 id: 99ks3hy1
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-draft-watch-jon-finkel-and-josh-ravitz
 title: 'Feature: Draft Watch – Jon Finkel and Josh Ravitz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: necd6yxc
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-20-wallpaper-of-the-week-traumatic-visions
 title: 'Wallpaper of the Week: Traumatic Visions'
 published: '2009-02-20'
 column_slug: feature

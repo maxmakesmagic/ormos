@@ -2,7 +2,6 @@
 id: yqeche39
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-pro-tour-new-york
 title: 2001 Pro Tour New York
 published: '2000-01-01'
 column_slug: event-coverage

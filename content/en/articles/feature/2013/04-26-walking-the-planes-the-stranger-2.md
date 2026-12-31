@@ -2,7 +2,6 @@
 id: ab4t4an2
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-26-walking-the-planes-the-stranger-2
 title: 'Walking the Planes: The Stranger'
 published: '2013-04-26'
 column_slug: feature

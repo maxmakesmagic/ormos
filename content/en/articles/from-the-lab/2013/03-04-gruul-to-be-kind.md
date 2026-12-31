@@ -2,7 +2,6 @@
 id: 0x4s4d7f
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/03-04-gruul-to-be-kind
 title: Gruul to be Kind
 published: '2013-03-04'
 column_slug: from-the-lab

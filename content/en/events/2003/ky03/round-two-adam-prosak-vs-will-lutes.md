@@ -2,7 +2,6 @@
 id: 96wzft7q
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-two-adam-prosak-vs-will-lutes
 title: 'Round Two: Adam Prosak vs Will Lutes'
 published: null
 column_slug: null

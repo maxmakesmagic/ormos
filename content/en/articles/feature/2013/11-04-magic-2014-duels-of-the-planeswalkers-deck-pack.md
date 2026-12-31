@@ -2,7 +2,6 @@
 id: eza865zf
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-04-magic-2014-duels-of-the-planeswalkers-deck-pack
 title: Magic 2014 - Duels of the Planeswalkers Deck Pack
 published: '2013-11-04'
 column_slug: feature

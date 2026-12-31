@@ -2,7 +2,6 @@
 id: 7d2q752a
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-10-face-the-hydra-sneak-peek
 title: Face the Hydra Sneak Peek
 published: '2013-10-10'
 column_slug: feature

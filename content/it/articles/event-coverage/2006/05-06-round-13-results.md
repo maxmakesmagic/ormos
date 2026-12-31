@@ -2,7 +2,6 @@
 id: b4qqdewv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-06-round-13-results
 title: Round 13 Results
 published: '2006-05-06'
 column_slug: event-coverage

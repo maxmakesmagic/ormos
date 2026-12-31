@@ -2,7 +2,6 @@
 id: t7j8p573
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-08-10'
 column_slug: null

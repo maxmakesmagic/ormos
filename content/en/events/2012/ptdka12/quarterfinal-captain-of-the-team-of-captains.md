@@ -2,7 +2,6 @@
 id: 3zagt9yf
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/quarterfinal-captain-of-the-team-of-captains
 title: Quarterfinal Captain of the Team of Captains
 published: '2012-02-12'
 column_slug: null

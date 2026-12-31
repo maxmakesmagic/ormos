@@ -2,7 +2,6 @@
 id: rwk204a0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-australia-and-new-zealand-national-qualifiers
 title: 2010 Australia and New Zealand National Qualifiers
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: shzvjgpm
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-15-standings
 title: Round 15 Standings
 published: '2018-11-18'
 column_slug: null

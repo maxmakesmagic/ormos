@@ -2,7 +2,6 @@
 id: 15f4xdv2
 kind: article
 lang: de
-path: /de/articles/academy/2006/09-09-magic-jargon
 title: Magic Jargon
 published: '2006-09-09'
 column_slug: academy

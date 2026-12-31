@@ -2,7 +2,6 @@
 id: yge9b470
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-23-tempered-steel
 title: Tempered Steel
 published: '2011-09-23'
 column_slug: daily-deck

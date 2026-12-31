@@ -2,7 +2,6 @@
 id: 7emg9jya
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-12-fifth-dawn-booster-package-art
 title: Fifth Dawn Booster Package Art
 published: '2004-05-12'
 column_slug: arcana

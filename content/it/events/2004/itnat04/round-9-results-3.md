@@ -2,7 +2,6 @@
 id: 7yd4wzd0
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-results-3
 title: Round 9 Results
 published: null
 column_slug: null

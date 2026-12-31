@@ -2,7 +2,6 @@
 id: 33jg1asy
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-11-the-puzzling-answer
 title: The Puzzling answer
 published: '2002-12-11'
 column_slug: arcana

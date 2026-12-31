@@ -2,7 +2,6 @@
 id: 6ffc3ddr
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-11-15'
 column_slug: null

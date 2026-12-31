@@ -2,7 +2,6 @@
 id: seba1yb1
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2014-07-03/vintage-daily
 title: Vintage Daily
 published: '2014-07-03'
 column_slug: null

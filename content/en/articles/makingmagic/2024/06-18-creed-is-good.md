@@ -2,7 +2,6 @@
 id: 97kvptjh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/06-18-creed-is-good
 title: Creed Is Good
 published: '2024-06-18'
 column_slug: makingmagic

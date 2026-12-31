@@ -2,7 +2,6 @@
 id: 9ywraqb4
 kind: deck
 lang: en
-path: /en/decks/mol132810-9ywraqb4
 title: Magic Online Premier Event Top 8 Decklists (mol132810)
 published: null
 event_code: null

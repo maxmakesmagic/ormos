@@ -2,7 +2,6 @@
 id: z00kgwzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-13-bram-snepvangers-vs-jeff-fung
 title: 'Round 13: Bram Snepvangers vs. Jeff Fung'
 published: '2002-05-04'
 column_slug: event-coverage

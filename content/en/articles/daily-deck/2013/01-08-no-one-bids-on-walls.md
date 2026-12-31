@@ -2,7 +2,6 @@
 id: 9r4rz99h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-08-no-one-bids-on-walls
 title: No One Bids on Walls
 published: '2013-01-08'
 column_slug: daily-deck

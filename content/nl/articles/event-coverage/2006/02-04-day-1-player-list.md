@@ -2,7 +2,6 @@
 id: 1etycbja
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/02-04-day-1-player-list
 title: Day 1 Player List
 published: '2006-02-04'
 column_slug: event-coverage

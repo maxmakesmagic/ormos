@@ -2,7 +2,6 @@
 id: yjta5g6d
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-6-results
 title: Grand Prix Anaheim Round 6 Results
 published: '2012-05-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 31qcrqqa
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-5-pairings
 title: Round 5 Pairings
 published: '2006-08-19'
 column_slug: event-coverage

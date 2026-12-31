@@ -2,7 +2,6 @@
 id: f39n6585
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-7-going-epic
 title: 'Round 7: Going Epic'
 published: '2005-07-08'
 column_slug: event-coverage

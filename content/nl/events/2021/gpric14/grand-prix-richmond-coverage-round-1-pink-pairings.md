@@ -2,7 +2,6 @@
 id: 13vfrzdm
 kind: event
 lang: nl
-path: /nl/events/2021/gpric14/grand-prix-richmond-coverage-round-1-pink-pairings
 title: Grand Prix Richmond Coverage Round 1 Pink Pairings
 published: '2014-03-08'
 column_slug: null

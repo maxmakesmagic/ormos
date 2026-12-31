@@ -2,7 +2,6 @@
 id: 0ajvcxmq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-round-2-antoine-ruel-vs-olivier-ruel
 title: 'Round 2: Antoine Ruel vs. Olivier Ruel'
 published: '2002-05-02'
 column_slug: event-coverage

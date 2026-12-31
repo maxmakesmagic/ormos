@@ -2,7 +2,6 @@
 id: gna4z708
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

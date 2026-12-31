@@ -2,7 +2,6 @@
 id: 4m5nz6ga
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-semifinal-1-clyde-martin-vs-kyle-boggemes
 title: SEMIFINAL 1 - CLYDE MARTIN VS. KYLE BOGGEMES
 published: '2014-03-23'
 column_slug: feature

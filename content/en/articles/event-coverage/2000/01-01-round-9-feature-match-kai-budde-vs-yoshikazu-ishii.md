@@ -2,7 +2,6 @@
 id: 1grwtt76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-kai-budde-vs-yoshikazu-ishii
 title: 'Round 9 Feature Match: Kai Budde vs. Yoshikazu Ishii'
 published: '2000-01-01'
 column_slug: event-coverage

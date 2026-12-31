@@ -2,7 +2,6 @@
 id: 1fzzgpr0
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-15-standings
 title: Grand Prix Lisbon 05 - Round 15 Standings
 published: null
 column_slug: null

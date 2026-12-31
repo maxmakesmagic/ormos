@@ -2,7 +2,6 @@
 id: 1nx0g32h
 kind: event
 lang: dan
-path: /dan/events/2014/ktk-block-daily-2014-11-11/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-11'
 column_slug: null

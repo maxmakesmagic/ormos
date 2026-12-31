@@ -2,7 +2,6 @@
 id: xthd7yer
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-03-27/modern-constructed-league
 title: Modern Constructed League
 published: '2016-03-27'
 column_slug: null

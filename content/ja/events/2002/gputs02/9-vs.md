@@ -2,7 +2,6 @@
 id: dg62w1fr
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/9-vs
 title: 'ラウンド 9: 大磯正嗣 vs. 野村英司'
 published: null
 column_slug: null

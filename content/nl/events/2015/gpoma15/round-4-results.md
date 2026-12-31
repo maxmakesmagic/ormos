@@ -2,7 +2,6 @@
 id: s6vkg88b
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-01-10'
 column_slug: null

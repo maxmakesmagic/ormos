@@ -2,7 +2,6 @@
 id: k22jatwa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-finals-preview
 title: Team Finals Preview
 published: '2003-08-10'
 column_slug: event-coverage

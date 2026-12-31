@@ -2,7 +2,6 @@
 id: 6f234wvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-top-8-deck-lists
 title: Top 8 Deck Lists
 published: '2002-07-14'
 column_slug: event-coverage

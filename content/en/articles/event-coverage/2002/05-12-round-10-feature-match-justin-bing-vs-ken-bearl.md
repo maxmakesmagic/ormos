@@ -2,7 +2,6 @@
 id: k4548mge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-10-feature-match-justin-bing-vs-ken-bearl
 title: Round 10 Feature Match - Justin Bing vs. Ken Bearl
 published: '2002-05-12'
 column_slug: event-coverage

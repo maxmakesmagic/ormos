@@ -2,7 +2,6 @@
 id: mdrdxq8r
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/01-10-get-big
 title: Get Big
 published: '2013-01-10'
 column_slug: top-decks

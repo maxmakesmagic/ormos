@@ -2,7 +2,6 @@
 id: p1fan1yx
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-12
 title: 'Feature Match - Round 12:'
 published: null
 column_slug: null

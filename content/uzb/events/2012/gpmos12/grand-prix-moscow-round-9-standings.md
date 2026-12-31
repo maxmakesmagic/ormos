@@ -2,7 +2,6 @@
 id: x26sghe3
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-9-standings
 title: Grand Prix Moscow Round 9 Standings
 published: '2012-09-15'
 column_slug: null

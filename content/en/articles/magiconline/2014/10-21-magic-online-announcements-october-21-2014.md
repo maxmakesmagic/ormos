@@ -2,7 +2,6 @@
 id: y00tff0m
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-21-magic-online-announcements-october-21-2014
 title: Magic Online Announcements October 21, 2014
 published: '2014-10-21'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: g9mstfgm
 kind: event
 lang: nl
-path: /nl/events/2012/gpmin12/grand-prix-minneapolis-round-8-pairings
 title: Grand Prix Minneapolis Round 8 Pairings
 published: '2012-05-19'
 column_slug: null

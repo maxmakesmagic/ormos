@@ -2,7 +2,6 @@
 id: jbs2yn7w
 kind: event
 lang: nob
-path: /nob/events/2022/standard-daily-2015-10-24/standard-daily
 title: Standard Daily
 published: '2015-10-24'
 column_slug: null

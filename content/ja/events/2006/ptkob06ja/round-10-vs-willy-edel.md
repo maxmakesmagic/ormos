@@ -2,7 +2,6 @@
 id: kf0pwty0
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-10-vs-willy-edel
 title: 'Round 10 : 鈴木 貴大(東京) vs. Willy Edel(ブラジル)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w13b91x2
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/02-19-decks-of-the-week-2-19-2009
 title: 'Decks of the Week: 2/19/2009'
 published: '2009-02-19'
 column_slug: decks-of-the-week

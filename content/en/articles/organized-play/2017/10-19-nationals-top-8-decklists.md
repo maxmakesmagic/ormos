@@ -2,7 +2,6 @@
 id: sy302gb7
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-19-nationals-top-8-decklists
 title: Nationals Top 8 Decklists
 published: '2017-10-19'
 column_slug: organized-play

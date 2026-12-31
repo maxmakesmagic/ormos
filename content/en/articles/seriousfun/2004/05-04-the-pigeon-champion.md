@@ -2,7 +2,6 @@
 id: 18jxdatt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/05-04-the-pigeon-champion
 title: The Pigeon Champion
 published: '2004-05-04'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: pk19nq3x
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-5
 title: Standings Round 5
 published: '2008-11-21'
 column_slug: null

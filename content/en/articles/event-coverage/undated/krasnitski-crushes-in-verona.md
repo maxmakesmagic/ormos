@@ -2,7 +2,6 @@
 id: g8z1419h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/krasnitski-crushes-in-verona
 title: Krasnitski Crushes in Verona
 published: null
 column_slug: event-coverage

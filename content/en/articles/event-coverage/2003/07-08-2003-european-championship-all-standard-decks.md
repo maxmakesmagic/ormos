@@ -2,7 +2,6 @@
 id: vc3md2c9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-08-2003-european-championship-all-standard-decks
 title: '2003 European Championship: All Standard Decks'
 published: '2003-07-08'
 column_slug: event-coverage

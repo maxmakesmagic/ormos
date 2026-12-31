@@ -2,7 +2,6 @@
 id: sqyrt06x
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/results-round-6
 title: Results Round 6
 published: '2008-10-18'
 column_slug: null

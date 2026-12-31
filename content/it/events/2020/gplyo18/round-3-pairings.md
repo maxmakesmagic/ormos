@@ -2,7 +2,6 @@
 id: y3f017ra
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-02-14'
 column_slug: null

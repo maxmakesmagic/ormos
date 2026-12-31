@@ -2,7 +2,6 @@
 id: 331dpgx2
 kind: event
 lang: en
-path: /en/events/2015/ptori/its-good-to-be-king
 title: It's Good to be King
 published: '2015-08-01'
 column_slug: null

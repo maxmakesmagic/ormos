@@ -2,7 +2,6 @@
 id: 8tzqqcf3
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-toronto
 title: Magic Origins RTPQ Toronto
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

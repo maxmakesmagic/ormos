@@ -2,7 +2,6 @@
 id: 89rpmdpd
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-12-results
 title: Round 12 Results
 published: '2010-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v1yj0amc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-feature-match-round-11-mike-flores-vs-ken-bearl
 title: Feature Match Round 11 - Mike Flores vs. Ken Bearl
 published: '2002-05-12'
 column_slug: event-coverage

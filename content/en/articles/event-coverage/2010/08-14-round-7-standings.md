@@ -2,7 +2,6 @@
 id: 0g2c8e5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-7-standings
 title: Round 7 Standings
 published: '2010-08-14'
 column_slug: event-coverage

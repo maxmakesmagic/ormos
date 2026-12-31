@@ -2,7 +2,6 @@
 id: scbamdrh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/here-i-ruel
 title: “Here, I Ruel”
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a9zd0bvc
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-27-eighth-edition-rollout-arabian-nights
 title: Eighth Edition Rollout - Arabian Nights
 published: '2003-06-27'
 column_slug: eighthedition

@@ -2,7 +2,6 @@
 id: grxm45kr
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-round-9-standings
 title: Grand Prix Nashville Round 9 Standings
 published: '2012-03-17'
 column_slug: null

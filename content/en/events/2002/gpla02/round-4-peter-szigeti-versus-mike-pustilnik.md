@@ -2,7 +2,6 @@
 id: rh78k5ft
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-4-peter-szigeti-versus-mike-pustilnik
 title: 'Round 4: Peter Szigeti versus Mike Pustilnik'
 published: null
 column_slug: null

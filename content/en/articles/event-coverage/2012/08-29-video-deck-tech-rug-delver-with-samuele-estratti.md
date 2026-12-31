@@ -2,7 +2,6 @@
 id: 1w2bk2sa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-rug-delver-with-samuele-estratti
 title: 'Video Deck Tech: RUG Delver with Samuele Estratti'
 published: '2012-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n7824w92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-02-dci-news-and-notes-july-2-2003
 title: DCI News and Notes – July 2, 2003
 published: '2003-07-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y4t789r6
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-15-grand-prix-richmond-event-information-2
 title: Grand Prix Richmond Event Information
 published: '2014-01-15'
 column_slug: feature

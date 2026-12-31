@@ -2,7 +2,6 @@
 id: fvfp8et7
 kind: event
 lang: de
-path: /de/events/2007/07gameday/magic-the-gathering-worldwide-game-day
 title: 'Weltweiter Magic: The Gathering Game Day'
 published: null
 column_slug: null

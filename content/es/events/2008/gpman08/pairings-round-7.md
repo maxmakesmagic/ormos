@@ -2,7 +2,6 @@
 id: rzvvgerw
 kind: event
 lang: es
-path: /es/events/2008/gpman08/pairings-round-7
 title: Pairings Round 7
 published: '2008-08-29'
 column_slug: null

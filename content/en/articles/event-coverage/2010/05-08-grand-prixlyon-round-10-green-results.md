@@ -2,7 +2,6 @@
 id: 417c4ksk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-green-results
 title: 'Grand Prix–Lyon: Round 10 Green Results'
 published: '2010-05-08'
 column_slug: event-coverage

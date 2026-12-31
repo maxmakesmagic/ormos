@@ -2,7 +2,6 @@
 id: zfgyq775
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-12-results
 title: World Championships Round 12 Results
 published: '2011-11-18'
 column_slug: null

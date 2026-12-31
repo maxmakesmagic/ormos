@@ -2,7 +2,6 @@
 id: x9fbq7jn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-standings-by-player-2
 title: Round 8 Standings by Player
 published: '2015-09-02'
 column_slug: event-coverage

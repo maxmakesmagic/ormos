@@ -2,7 +2,6 @@
 id: h2gzwdnm
 kind: event
 lang: en
-path: /en/events/2009/gpban09/day-1-coverage-of-grand-prixbangkok
 title: Day 1 Coverage of Grand Prix–Bangkok
 published: '2009-08-21'
 column_slug: null

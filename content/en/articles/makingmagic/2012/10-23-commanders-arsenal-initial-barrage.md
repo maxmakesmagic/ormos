@@ -2,7 +2,6 @@
 id: gb0ke8y4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-23-commanders-arsenal-initial-barrage
 title: Commander's Arsenal Initial Barrage
 published: '2012-10-23'
 column_slug: makingmagic

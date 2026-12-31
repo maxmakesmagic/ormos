@@ -2,7 +2,6 @@
 id: ddrhvnvh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-14-3-vs-william-jensen
 title: 'ラウンド 3: 岡本尋 vs. William Jensen'
 published: '2002-08-14'
 column_slug: event-coverage

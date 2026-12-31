@@ -2,7 +2,6 @@
 id: bd3e89rw
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

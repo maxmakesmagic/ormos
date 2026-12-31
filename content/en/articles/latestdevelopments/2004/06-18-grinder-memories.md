@@ -2,7 +2,6 @@
 id: 6fxawd56
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/06-18-grinder-memories
 title: Grinder Memories
 published: '2004-06-18'
 column_slug: latestdevelopments

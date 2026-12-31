@@ -2,7 +2,6 @@
 id: 80y0zy0h
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-15-feature-match-causing-a-ratchet
 title: 'Round 15 Feature Match: Causing a Ratchet'
 published: '2012-02-11'
 column_slug: null

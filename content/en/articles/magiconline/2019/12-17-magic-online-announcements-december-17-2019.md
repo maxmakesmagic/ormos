@@ -2,7 +2,6 @@
 id: 5hs3kcv2
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/12-17-magic-online-announcements-december-17-2019
 title: Magic Online Announcements, December 17, 2019
 published: '2019-12-17'
 column_slug: magiconline

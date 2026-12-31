@@ -2,7 +2,6 @@
 id: cwkp4w2q
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/day-1-country-breakdown-blue
 title: Day 1 Country Breakdown (Blue)
 published: null
 column_slug: null

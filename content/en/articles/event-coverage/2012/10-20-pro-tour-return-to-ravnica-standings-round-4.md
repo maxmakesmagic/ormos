@@ -2,7 +2,6 @@
 id: 56gq2jc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-pro-tour-return-to-ravnica-standings-round-4
 title: Pro Tour Return to Ravnica - Standings Round 4
 published: '2012-10-20'
 column_slug: event-coverage

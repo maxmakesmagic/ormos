@@ -2,7 +2,6 @@
 id: xyc8jbek
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/06-01-the-not-so-secret-origin-of-maro
 title: The (Not So) Secret Origin of Maro
 published: '2015-06-01'
 column_slug: makingmagic

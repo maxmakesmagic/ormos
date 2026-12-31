@@ -2,7 +2,6 @@
 id: p29z2b5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-7-pairings-blue-bracket
 title: 'Grand Prix Prague 2009: Round 7 Pairings, Blue Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sptckpd5
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/the-brazilian-trio
 title: The Brazilian Trio
 published: '2015-06-27'
 column_slug: null

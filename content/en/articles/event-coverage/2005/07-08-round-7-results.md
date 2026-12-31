@@ -2,7 +2,6 @@
 id: w64ampxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-7-results
 title: Round 7 Results
 published: '2005-07-08'
 column_slug: event-coverage

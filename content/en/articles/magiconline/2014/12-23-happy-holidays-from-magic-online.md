@@ -2,7 +2,6 @@
 id: t560jpy6
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-23-happy-holidays-from-magic-online
 title: Happy Holidays From Magic Online
 published: '2014-12-23'
 column_slug: magiconline

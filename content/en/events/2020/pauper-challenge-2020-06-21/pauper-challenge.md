@@ -2,7 +2,6 @@
 id: rw17tp5q
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-06-21/pauper-challenge
 title: Pauper Challenge
 published: '2020-06-21'
 column_slug: null

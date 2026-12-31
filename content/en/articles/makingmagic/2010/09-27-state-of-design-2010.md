@@ -2,7 +2,6 @@
 id: zhrbqnse
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/09-27-state-of-design-2010
 title: State of Design 2010
 published: '2010-09-27'
 column_slug: makingmagic

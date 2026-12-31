@@ -2,7 +2,6 @@
 id: 0ke4rtrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-stage-2-round-2-team-results
 title: Stage 2 Round 2 Team Results
 published: '2013-08-03'
 column_slug: event-coverage

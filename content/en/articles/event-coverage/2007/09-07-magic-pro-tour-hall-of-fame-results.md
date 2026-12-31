@@ -2,7 +2,6 @@
 id: pbfh95fk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-07-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2007-09-07'
 column_slug: event-coverage

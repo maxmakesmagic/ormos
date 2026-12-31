@@ -2,7 +2,6 @@
 id: 4g069c7m
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-4-pairings
 title: Round 4 Pairings
 published: '2008-06-28'
 column_slug: event-coverage

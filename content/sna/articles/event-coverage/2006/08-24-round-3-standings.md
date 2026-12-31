@@ -2,7 +2,6 @@
 id: 9qaep84v
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-24-round-3-standings
 title: Round 3 Standings
 published: '2006-08-24'
 column_slug: event-coverage

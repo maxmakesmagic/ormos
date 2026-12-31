@@ -2,7 +2,6 @@
 id: 96zykfnv
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-true-blue
 title: True Blue
 published: '2013-12-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t4hdkx1p
 kind: event
 lang: en
-path: /en/events/2004/sendai04/grand-prix-sendai-artist-randy-gallegos
 title: 'Grand Prix Sendai Artist: Randy Gallegos'
 published: null
 column_slug: null

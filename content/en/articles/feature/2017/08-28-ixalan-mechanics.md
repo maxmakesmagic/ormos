@@ -2,7 +2,6 @@
 id: qshrq5d5
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-28-ixalan-mechanics
 title: Ixalan Mechanics
 published: '2017-08-28'
 column_slug: feature

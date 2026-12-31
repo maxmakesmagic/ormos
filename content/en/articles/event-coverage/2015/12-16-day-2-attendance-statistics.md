@@ -2,7 +2,6 @@
 id: 3f8ava0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-day-2-attendance-statistics
 title: Day 2 Attendance Statistics
 published: '2015-12-16'
 column_slug: event-coverage

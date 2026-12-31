@@ -2,7 +2,6 @@
 id: 2zj7g03p
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/04-24-wallpaper-of-the-week-vorel-of-the-hull-clade
 title: 'Wallpaper of the Week: Vorel of the Hull Clade'
 published: '2013-04-24'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: ea8nq0rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-10-eugene-harvey-vs-john-pelcak
 title: 'Round 10: Eugene Harvey vs. John Pelcak'
 published: '2004-08-15'
 column_slug: event-coverage

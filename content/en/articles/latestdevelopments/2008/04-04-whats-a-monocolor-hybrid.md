@@ -2,7 +2,6 @@
 id: zrfht35b
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/04-04-whats-a-monocolor-hybrid
 title: What's a "Monocolor Hybrid?"
 published: '2008-04-04'
 column_slug: latestdevelopments

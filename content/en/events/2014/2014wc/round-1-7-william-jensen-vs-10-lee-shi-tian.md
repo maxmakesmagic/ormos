@@ -2,7 +2,6 @@
 id: 9q2vx87f
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-1-7-william-jensen-vs-10-lee-shi-tian
 title: 'ROUND 1: (7) WILLIAM JENSEN VS. (10) LEE SHI TIAN'
 published: '2014-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k9x0gwqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-19-grand-prix-kobe-day-2-blog
 title: Grand Prix Kobe - Day 2 Blog
 published: '2012-02-19'
 column_slug: event-coverage

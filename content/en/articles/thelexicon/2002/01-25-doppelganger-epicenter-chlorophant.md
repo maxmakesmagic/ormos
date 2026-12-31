@@ -2,7 +2,6 @@
 id: r96fbm8k
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/01-25-doppelganger-epicenter-chlorophant
 title: dop·pel·gäng·er, e·pi·cen·ter, Chlor·o·phant
 published: '2002-01-25'
 column_slug: thelexicon

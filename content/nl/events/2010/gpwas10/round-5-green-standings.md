@@ -2,7 +2,6 @@
 id: 7s338ta4
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-5-green-standings
 title: Round 5 Green Standings
 published: '2010-05-22'
 column_slug: null

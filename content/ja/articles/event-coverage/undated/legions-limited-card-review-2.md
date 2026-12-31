@@ -2,7 +2,6 @@
 id: gxnen4vr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/legions-limited-card-review-2
 title: 'Legions Limited Card Review #2'
 published: null
 column_slug: event-coverage

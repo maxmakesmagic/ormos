@@ -2,7 +2,6 @@
 id: da33c604
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: event-coverage

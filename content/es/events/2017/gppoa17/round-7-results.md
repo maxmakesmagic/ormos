@@ -2,7 +2,6 @@
 id: 96c0bmsz
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-03-18'
 column_slug: null

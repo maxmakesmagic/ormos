@@ -2,7 +2,6 @@
 id: r5zdy907
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/core-set-ninth-edition-card-set-archive-products-game-info
 title: CORE SET NINTH EDITION - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: r44qevsf
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-06-29'
 column_slug: null

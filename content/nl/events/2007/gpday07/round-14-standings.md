@@ -2,7 +2,6 @@
 id: w3csw1n2
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

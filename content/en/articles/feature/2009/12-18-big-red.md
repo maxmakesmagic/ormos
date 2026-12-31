@@ -2,7 +2,6 @@
 id: 60c9r26c
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-18-big-red
 title: Big Red
 published: '2009-12-18'
 column_slug: feature

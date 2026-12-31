@@ -2,7 +2,6 @@
 id: wbf9et48
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-08-24'
 column_slug: null

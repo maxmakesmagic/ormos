@@ -2,7 +2,6 @@
 id: k6k9z7c1
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-comic-chest-virginia-beach-virginia
 title: 'Rise of the Eldrazi Game Day: Comic Chest, Virginia Beach, Virginia'
 published: null
 column_slug: null

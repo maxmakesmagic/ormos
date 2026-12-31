@@ -2,7 +2,6 @@
 id: kqec5t56
 kind: event
 lang: nob
-path: /nob/events/2012/gpbos12/grand-prix-boston-round-8-results
 title: Grand Prix Boston Round 8 Results
 published: '2012-08-25'
 column_slug: null

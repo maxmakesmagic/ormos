@@ -2,7 +2,6 @@
 id: atztwjad
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-05-21'
 column_slug: null

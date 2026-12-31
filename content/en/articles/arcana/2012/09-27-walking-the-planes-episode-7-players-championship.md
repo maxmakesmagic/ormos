@@ -2,7 +2,6 @@
 id: b6ast279
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-27-walking-the-planes-episode-7-players-championship
 title: 'Walking the Planes, Episode 7: "Players Championship"'
 published: '2012-09-27'
 column_slug: arcana

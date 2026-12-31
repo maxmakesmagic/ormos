@@ -2,7 +2,6 @@
 id: npzh72ah
 kind: event
 lang: en
-path: /en/events/2007/mss-2007winter/2007-magic-scholarship-series
 title: 2007 Magic Scholarship Series
 published: null
 column_slug: null

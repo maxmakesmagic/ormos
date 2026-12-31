@@ -2,7 +2,6 @@
 id: 37fprek1
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-17-wallpaper-of-the-week-skeletal-vampire
 title: 'Wallpaper of the Week: Skeletal Vampire'
 published: '2006-02-17'
 column_slug: arcana

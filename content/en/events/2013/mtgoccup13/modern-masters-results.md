@@ -2,7 +2,6 @@
 id: b430vwzg
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/modern-masters-results
 title: Modern Masters Results
 published: '2013-08-30'
 column_slug: null

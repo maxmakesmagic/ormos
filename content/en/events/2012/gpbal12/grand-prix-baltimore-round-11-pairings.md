@@ -2,7 +2,6 @@
 id: s4q6x40n
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-11-pairings
 title: Grand Prix Baltimore Round 11 Pairings
 published: '2012-02-26'
 column_slug: null

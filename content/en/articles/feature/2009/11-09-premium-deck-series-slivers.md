@@ -2,7 +2,6 @@
 id: 0gvf28zm
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-09-premium-deck-series-slivers
 title: 'Premium Deck Series: Slivers'
 published: '2009-11-09'
 column_slug: feature

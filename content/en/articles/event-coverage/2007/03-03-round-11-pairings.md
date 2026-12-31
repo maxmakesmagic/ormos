@@ -2,7 +2,6 @@
 id: mxza1y31
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-11-pairings
 title: Round 11 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

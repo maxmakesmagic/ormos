@@ -2,7 +2,6 @@
 id: tp17rv7z
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/finals-char-broiled-victory
 title: 'Finals: Char -Broiled Victory'
 published: null
 column_slug: null

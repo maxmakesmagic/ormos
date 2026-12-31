@@ -2,7 +2,6 @@
 id: 9e8h4956
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-24-art-of-the-alternate-past
 title: Art of the Alternate Past
 published: '2007-12-24'
 column_slug: arcana

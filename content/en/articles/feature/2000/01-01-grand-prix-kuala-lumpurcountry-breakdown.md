@@ -2,7 +2,6 @@
 id: b3kmqaap
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurcountry-breakdown
 title: Grand Prix-Kuala LumpurCountry Breakdown
 published: '2000-01-01'
 column_slug: feature

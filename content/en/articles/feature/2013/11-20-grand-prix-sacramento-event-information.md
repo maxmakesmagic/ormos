@@ -2,7 +2,6 @@
 id: bednqmrd
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-20-grand-prix-sacramento-event-information
 title: Grand Prix Sacramento Event Information
 published: '2013-11-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hm0ak7z4
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-11-pairings
 title: Grand Prix Prague Round 11 Pairings
 published: '2013-09-01'
 column_slug: null

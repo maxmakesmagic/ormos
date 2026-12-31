@@ -2,7 +2,6 @@
 id: q6bazv8t
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-12-16'
 column_slug: null

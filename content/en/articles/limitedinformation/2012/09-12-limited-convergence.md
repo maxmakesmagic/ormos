@@ -2,7 +2,6 @@
 id: 1qybbp1s
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/09-12-limited-convergence
 title: Limited Convergence
 published: '2012-09-12'
 column_slug: limitedinformation

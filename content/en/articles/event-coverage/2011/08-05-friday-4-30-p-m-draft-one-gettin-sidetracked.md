@@ -2,7 +2,6 @@
 id: c95c4n61
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-friday-4-30-p-m-draft-one-gettin-sidetracked
 title: 'Friday, 4:30 p.m.: Draft One – Gettin'' Sidetracked'
 published: '2011-08-05'
 column_slug: event-coverage

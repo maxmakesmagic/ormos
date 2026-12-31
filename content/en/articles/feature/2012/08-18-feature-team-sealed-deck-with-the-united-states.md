@@ -2,7 +2,6 @@
 id: jah6ta00
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-18-feature-team-sealed-deck-with-the-united-states
 title: 'Feature: Team Sealed Deck with the United States'
 published: '2012-08-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a68aq9ns
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/11-26-ether-or
 title: Ether/Or
 published: '2008-11-26'
 column_slug: from-the-lab

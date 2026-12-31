@@ -2,7 +2,6 @@
 id: g03vtwqa
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-10-18/pauper-challenge
 title: Pauper Challenge
 published: '2021-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vwgvafq6
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 67nvhsv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-1-standings
 title: Round 1 Standings
 published: '2003-08-23'
 column_slug: event-coverage

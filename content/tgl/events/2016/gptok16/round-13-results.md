@@ -2,7 +2,6 @@
 id: a011eanq
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-05-08'
 column_slug: null

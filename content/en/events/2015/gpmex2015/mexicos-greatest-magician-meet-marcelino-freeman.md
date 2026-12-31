@@ -2,7 +2,6 @@
 id: c90qb4m4
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/mexicos-greatest-magician-meet-marcelino-freeman
 title: Mexico’s Greatest Magician - Meet Marcelino Freeman
 published: '2015-01-31'
 column_slug: null

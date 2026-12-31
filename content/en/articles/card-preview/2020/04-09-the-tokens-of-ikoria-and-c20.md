@@ -2,7 +2,6 @@
 id: bdqwb2dv
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/04-09-the-tokens-of-ikoria-and-c20
 title: The Tokens of Ikoria and C20
 published: '2020-04-09'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: tdwsfcp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-super-sunday-series-championship
 title: 2017 SUPER SUNDAY SERIES CHAMPIONSHIP
 published: null
 column_slug: event-coverage

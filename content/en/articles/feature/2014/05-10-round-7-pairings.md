@@ -2,7 +2,6 @@
 id: fq48fyja
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-05-10'
 column_slug: feature

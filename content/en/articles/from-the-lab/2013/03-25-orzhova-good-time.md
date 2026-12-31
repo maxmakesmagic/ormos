@@ -2,7 +2,6 @@
 id: h9ajc9j9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/03-25-orzhova-good-time
 title: Orzhova Good Time
 published: '2013-03-25'
 column_slug: from-the-lab

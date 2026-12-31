@@ -2,7 +2,6 @@
 id: 1sfxrwpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-semifinals-a-case-of-the-bens
 title: 'Semifinals: A Case of the Bens'
 published: '2006-07-30'
 column_slug: event-coverage

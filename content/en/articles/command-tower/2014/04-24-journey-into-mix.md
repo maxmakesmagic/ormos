@@ -2,7 +2,6 @@
 id: 44hyybka
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/04-24-journey-into-mix
 title: Journey into Mix
 published: '2014-04-24'
 column_slug: command-tower

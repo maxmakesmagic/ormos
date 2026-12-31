@@ -2,7 +2,6 @@
 id: e35jezrh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/06-16-arcane-cards-that-might-matter
 title: Arcane Cards that Might Matter
 published: '2005-06-16'
 column_slug: swimmingwithsharks

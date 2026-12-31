@@ -2,7 +2,6 @@
 id: w31nwmfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-live-coverage-of-2003-grand-prix-amsterdam
 title: Live Coverage of 2003 Grand Prix Amsterdam
 published: '2003-06-07'
 column_slug: event-coverage

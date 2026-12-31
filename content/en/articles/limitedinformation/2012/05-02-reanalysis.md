@@ -2,7 +2,6 @@
 id: b6mv6tnq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/05-02-reanalysis
 title: Reanalysis
 published: '2012-05-02'
 column_slug: limitedinformation

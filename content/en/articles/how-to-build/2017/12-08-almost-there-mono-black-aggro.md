@@ -2,7 +2,6 @@
 id: 10qg6dq0
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/12-08-almost-there-mono-black-aggro
 title: 'Almost There: Mono-Black Aggro'
 published: '2017-12-08'
 column_slug: how-to-build

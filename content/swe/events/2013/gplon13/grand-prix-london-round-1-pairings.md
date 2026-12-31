@@ -2,7 +2,6 @@
 id: eptrb283
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-1-pairings
 title: Grand Prix London Round 1 Pairings
 published: '2013-02-09'
 column_slug: null

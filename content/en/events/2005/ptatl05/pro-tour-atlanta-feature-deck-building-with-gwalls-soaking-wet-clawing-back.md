@@ -2,7 +2,6 @@
 id: mhnx7954
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-deck-building-with-gwalls-soaking-wet-clawing-back
 title: 'Pro Tour Atlanta Feature: Deck Building with Gwalls Soaking Wet: Clawing Back'
 published: null
 column_slug: null

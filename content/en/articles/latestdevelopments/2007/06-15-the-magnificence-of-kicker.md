@@ -2,7 +2,6 @@
 id: 2a3bn43c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/06-15-the-magnificence-of-kicker
 title: The Magnificence of Kicker
 published: '2007-06-15'
 column_slug: latestdevelopments

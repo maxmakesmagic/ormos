@@ -2,7 +2,6 @@
 id: ed8hdr9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-krakow-2015
 title: GRAND PRIX KRAKÓW 2015
 published: null
 column_slug: event-coverage

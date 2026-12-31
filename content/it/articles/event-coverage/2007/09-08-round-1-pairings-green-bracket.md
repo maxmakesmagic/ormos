@@ -2,7 +2,6 @@
 id: e0q9w9da
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-1-pairings-green-bracket
 title: Round 1 Pairings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

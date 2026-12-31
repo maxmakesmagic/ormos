@@ -2,7 +2,6 @@
 id: a9rz5nrn
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-10-pairings
 title: 'Grand-Prix Barcelona: Round 10 Pairings'
 published: '2009-05-23'
 column_slug: null

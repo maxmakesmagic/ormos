@@ -2,7 +2,6 @@
 id: hdby7n3f
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-10-04'
 column_slug: null

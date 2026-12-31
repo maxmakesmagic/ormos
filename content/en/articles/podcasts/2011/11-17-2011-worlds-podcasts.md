@@ -2,7 +2,6 @@
 id: x13ak45n
 kind: article
 lang: en
-path: /en/articles/podcasts/2011/11-17-2011-worlds-podcasts
 title: 2011 Worlds Podcasts
 published: '2011-11-17'
 column_slug: podcasts

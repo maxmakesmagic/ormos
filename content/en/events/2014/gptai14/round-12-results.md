@@ -2,7 +2,6 @@
 id: 5eydn5px
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-07-27'
 column_slug: null

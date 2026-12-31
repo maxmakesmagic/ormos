@@ -2,7 +2,6 @@
 id: xywg1b4v
 kind: event
 lang: de
-path: /de/events/2006/gpbarc06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

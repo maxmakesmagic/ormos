@@ -2,7 +2,6 @@
 id: 92skbpv7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-20-goblin-gas
 title: Goblin Gas
 published: '2012-07-20'
 column_slug: daily-deck

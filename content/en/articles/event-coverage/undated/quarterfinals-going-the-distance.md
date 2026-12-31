@@ -2,7 +2,6 @@
 id: tad3fznx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-going-the-distance
 title: 'Quarterfinals: Going the Distance'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rzdn8892
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-09-round-13-pods
 title: Round 13 Pods
 published: '2005-07-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d64a85xx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-18-results
 title: Round 18 Results
 published: '2005-12-02'
 column_slug: event-coverage

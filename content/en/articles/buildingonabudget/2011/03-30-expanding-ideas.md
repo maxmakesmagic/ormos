@@ -2,7 +2,6 @@
 id: qgnbpa0q
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/03-30-expanding-ideas
 title: Expanding Ideas
 published: '2011-03-30'
 column_slug: buildingonabudget

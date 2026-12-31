@@ -2,7 +2,6 @@
 id: r31ftdjd
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/4-vs
 title: ラウンド 4 東野将幸 vs. 横山正
 published: '2002-05-31'
 column_slug: null

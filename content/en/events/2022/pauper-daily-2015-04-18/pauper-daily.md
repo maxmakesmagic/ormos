@@ -2,7 +2,6 @@
 id: ghg2ze03
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2015-04-18/pauper-daily
 title: Pauper Daily
 published: '2015-04-18'
 column_slug: null

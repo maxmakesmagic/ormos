@@ -2,7 +2,6 @@
 id: drnte2g4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/09-21-nationals-round-up
 title: Nationals Round-up
 published: '2007-09-21'
 column_slug: theweekthatwas

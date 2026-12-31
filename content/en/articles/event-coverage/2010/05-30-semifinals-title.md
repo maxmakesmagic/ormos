@@ -2,7 +2,6 @@
 id: f6kxwd4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-30-semifinals-title
 title: 'Semifinals: TITLE'
 published: '2010-05-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d9n1n3xy
 kind: event
 lang: it
-path: /it/events/2013/gplon13/grand-prix-london-round-11-results
 title: Grand Prix London Round 11 Results
 published: '2013-02-10'
 column_slug: null

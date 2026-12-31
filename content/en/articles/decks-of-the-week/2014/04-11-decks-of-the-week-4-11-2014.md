@@ -2,7 +2,6 @@
 id: rk2h4nak
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/04-11-decks-of-the-week-4-11-2014
 title: 'Decks of the Week: 4/11/2014'
 published: '2014-04-11'
 column_slug: decks-of-the-week

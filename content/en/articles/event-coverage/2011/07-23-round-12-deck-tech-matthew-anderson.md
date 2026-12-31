@@ -2,7 +2,6 @@
 id: 0cger99f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-round-12-deck-tech-matthew-anderson
 title: 'Round 12: Deck Tech Matthew Anderson'
 published: '2011-07-23'
 column_slug: event-coverage

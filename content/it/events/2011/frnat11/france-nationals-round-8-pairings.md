@@ -2,7 +2,6 @@
 id: 86s8hjvx
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-8-pairings
 title: 'France Nationals: Round 8 Pairings'
 published: '2011-07-23'
 column_slug: null

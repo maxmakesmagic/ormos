@@ -2,7 +2,6 @@
 id: 0b8r0mcx
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/top-moments-of-nagoya-mexico-city-and-vancouver-2016
 title: Top Moments of Nagoya, Mexico City, and Vancouver 2016
 published: '2016-02-01'
 column_slug: null

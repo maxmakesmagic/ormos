@@ -2,7 +2,6 @@
 id: azsxwttg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-quarterfinals-bob-maher-jr-vs-david-linder
 title: 'Quarterfinals: Bob Maher, Jr. vs. David Linder'
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qgeevjw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-wednesday-at-worlds
 title: 'Video: Wednesday at Worlds'
 published: '2009-11-19'
 column_slug: event-coverage

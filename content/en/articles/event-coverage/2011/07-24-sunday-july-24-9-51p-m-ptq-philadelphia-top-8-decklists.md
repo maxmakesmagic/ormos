@@ -2,7 +2,6 @@
 id: seq5j5hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-24-sunday-july-24-9-51p-m-ptq-philadelphia-top-8-decklists
 title: 'Sunday, July 24: 9:51p.m. – PTQ Philadelphia Top 8 Decklists'
 published: '2011-07-24'
 column_slug: event-coverage

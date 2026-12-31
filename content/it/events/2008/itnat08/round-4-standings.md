@@ -2,7 +2,6 @@
 id: 78v6chez
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

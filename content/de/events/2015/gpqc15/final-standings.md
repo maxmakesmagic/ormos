@@ -2,7 +2,6 @@
 id: zatdx7mw
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/final-standings
 title: Final Standings
 published: '2015-10-26'
 column_slug: null

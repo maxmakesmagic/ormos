@@ -2,7 +2,6 @@
 id: 0a25sk6r
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-5-pairings
 title: Grand Prix Kuala Lumpur Round 5 Pairings
 published: '2012-03-24'
 column_slug: null

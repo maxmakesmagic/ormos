@@ -2,7 +2,6 @@
 id: s4zjc8p8
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-30-battle-of-the-planes-returns
 title: Battle of the Planes Returns!
 published: '2018-05-30'
 column_slug: magiconline

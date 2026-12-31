@@ -2,7 +2,6 @@
 id: mzswkarw
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-06-27'
 column_slug: null

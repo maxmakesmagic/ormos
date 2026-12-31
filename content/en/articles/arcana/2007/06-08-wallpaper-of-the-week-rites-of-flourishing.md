@@ -2,7 +2,6 @@
 id: tqc4189j
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-08-wallpaper-of-the-week-rites-of-flourishing
 title: 'Wallpaper of the Week: Rites of Flourishing'
 published: '2007-06-08'
 column_slug: arcana

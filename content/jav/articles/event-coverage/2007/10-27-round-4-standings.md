@@ -2,7 +2,6 @@
 id: cqt901mv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-4-standings
 title: Round 4 Standings
 published: '2007-10-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 68506xa3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-feature-match-mike-bregoli-vs-david-humpherys
 title: 'Round 9 Feature Match: Mike Bregoli vs. David Humpherys'
 published: '2015-09-02'
 column_slug: event-coverage

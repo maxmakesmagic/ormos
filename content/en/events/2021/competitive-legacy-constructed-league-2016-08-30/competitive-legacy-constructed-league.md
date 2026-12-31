@@ -2,7 +2,6 @@
 id: wravfmg9
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2016-08-30/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-08-30'
 column_slug: null

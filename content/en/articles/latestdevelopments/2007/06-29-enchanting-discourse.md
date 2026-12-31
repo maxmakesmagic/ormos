@@ -2,7 +2,6 @@
 id: 7xm24164
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/06-29-enchanting-discourse
 title: Enchanting Discourse
 published: '2007-06-29'
 column_slug: latestdevelopments

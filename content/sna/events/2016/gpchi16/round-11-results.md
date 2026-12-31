@@ -2,7 +2,6 @@
 id: 6ghqzhfa
 kind: event
 lang: sna
-path: /sna/events/2016/gpchi16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-11-27'
 column_slug: null

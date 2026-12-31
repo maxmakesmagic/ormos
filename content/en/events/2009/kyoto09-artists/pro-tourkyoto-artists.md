@@ -2,7 +2,6 @@
 id: t741mjbp
 kind: event
 lang: en
-path: /en/events/2009/kyoto09-artists/pro-tourkyoto-artists
 title: Pro Tour–Kyoto Artists
 published: null
 column_slug: null

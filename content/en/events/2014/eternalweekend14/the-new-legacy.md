@@ -2,7 +2,6 @@
 id: 1c621fdb
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/the-new-legacy
 title: THE NEW LEGACY
 published: '2014-10-25'
 column_slug: null

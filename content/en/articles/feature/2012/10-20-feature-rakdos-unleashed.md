@@ -2,7 +2,6 @@
 id: xqnt5yb9
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-feature-rakdos-unleashed
 title: 'Feature: Rakdos Unleashed'
 published: '2012-10-20'
 column_slug: feature

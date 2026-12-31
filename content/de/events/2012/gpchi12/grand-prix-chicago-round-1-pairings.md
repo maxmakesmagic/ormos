@@ -2,7 +2,6 @@
 id: ba9wjhjk
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-1-pairings
 title: Grand Prix Chicago Round 1 Pairings
 published: '2012-11-10'
 column_slug: null

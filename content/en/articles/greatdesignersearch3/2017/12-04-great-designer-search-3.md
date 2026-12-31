@@ -2,7 +2,6 @@
 id: b4p95k72
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2017/12-04-great-designer-search-3
 title: Great Designer Search 3
 published: '2017-12-04'
 column_slug: greatdesignersearch3

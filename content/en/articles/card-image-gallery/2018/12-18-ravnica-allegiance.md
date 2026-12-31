@@ -2,7 +2,6 @@
 id: 1h5qvgyq
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/12-18-ravnica-allegiance
 title: Ravnica Allegiance
 published: '2018-12-18'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 25yat5yh
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-11-announcing-duel-decks-knights-vs-dragons
 title: 'Announcing Duel Decks: Knights vs. Dragons'
 published: '2010-10-11'
 column_slug: arcana

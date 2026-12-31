@@ -2,7 +2,6 @@
 id: 894e5wj3
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/semifinals-thaaaats-me-vs-re-elect-gore
 title: 'Semifinals: Thaaaat''s Me vs. Re-elect Gore'
 published: null
 column_slug: null

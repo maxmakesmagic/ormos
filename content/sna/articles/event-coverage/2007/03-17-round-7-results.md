@@ -2,7 +2,6 @@
 id: 3nsrvz7s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-7-results
 title: Round 7 Results
 published: '2007-03-17'
 column_slug: event-coverage

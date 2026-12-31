@@ -2,7 +2,6 @@
 id: pbecfddb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/04-12-room-to-grow
 title: Room to Grow
 published: '2013-04-12'
 column_slug: latestdevelopments

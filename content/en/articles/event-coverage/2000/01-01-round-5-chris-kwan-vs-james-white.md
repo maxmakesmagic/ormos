@@ -2,7 +2,6 @@
 id: a3njrm49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-chris-kwan-vs-james-white
 title: 'Round 5: Chris Kwan vs. James White'
 published: '2000-01-01'
 column_slug: event-coverage

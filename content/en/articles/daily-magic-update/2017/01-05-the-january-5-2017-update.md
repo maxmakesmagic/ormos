@@ -2,7 +2,6 @@
 id: 54tygqhf
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-05-the-january-5-2017-update
 title: The January 5, 2017 Update
 published: '2017-01-05'
 column_slug: daily-magic-update

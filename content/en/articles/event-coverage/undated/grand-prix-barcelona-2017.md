@@ -2,7 +2,6 @@
 id: mbb8jspy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-barcelona-2017
 title: GRAND PRIX BARCELONA 2017
 published: null
 column_slug: event-coverage

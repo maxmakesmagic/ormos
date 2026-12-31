@@ -2,7 +2,6 @@
 id: 8e6n6q1c
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-12-behold-a-pale-cat
 title: Behold a Pale Cat
 published: '2013-12-12'
 column_slug: arcana

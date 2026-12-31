@@ -2,7 +2,6 @@
 id: r32ncbdj
 kind: event
 lang: en
-path: /en/events/2006/gernat06/ninjas-invade-germany
 title: Ninjas Invade Germany!
 published: null
 column_slug: null

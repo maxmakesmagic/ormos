@@ -2,7 +2,6 @@
 id: pw8jvwzw
 kind: deck
 lang: en
-path: /en/decks/vintage-masters-decklists-pw8jvwzw
 title: VINTAGE MASTERS DECKLISTS
 published: 2014-12-02
 event_code: null

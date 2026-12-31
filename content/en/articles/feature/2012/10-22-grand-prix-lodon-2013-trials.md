@@ -2,7 +2,6 @@
 id: m38v8njq
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-22-grand-prix-lodon-2013-trials
 title: Grand Prix Lodon 2013 Trials
 published: '2012-10-22'
 column_slug: feature

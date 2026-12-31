@@ -2,7 +2,6 @@
 id: 2zfwxyyh
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/09-10-ironworks
 title: Ironworks
 published: '2004-09-10'
 column_slug: buildingonabudget

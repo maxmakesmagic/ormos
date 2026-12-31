@@ -2,7 +2,6 @@
 id: ysmx3mxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-9-results
 title: Round 9 Results
 published: '2004-03-27'
 column_slug: event-coverage

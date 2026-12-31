@@ -2,7 +2,6 @@
 id: gr51emam
 kind: deck
 lang: en
-path: /en/decks/mol79781-gr51emam
 title: Magic Online Premiere Event Top 8 Decklists (mol79781)
 published: null
 event_code: null

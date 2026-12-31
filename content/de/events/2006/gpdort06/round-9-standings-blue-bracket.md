@@ -2,7 +2,6 @@
 id: srq168e6
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-9-standings-blue-bracket
 title: 'Round 9: Standings (Blue Bracket)'
 published: null
 column_slug: null

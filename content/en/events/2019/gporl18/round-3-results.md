@@ -2,7 +2,6 @@
 id: ac1md37g
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-3-results
 title: Round 3 Results
 published: '2018-08-10'
 column_slug: null

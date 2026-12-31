@@ -2,7 +2,6 @@
 id: f9vegjbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/reference-guide-for-dci-judge-certification-applicants
 title: Reference Guide for DCI Judge Certification Applicants
 published: null
 column_slug: event-coverage

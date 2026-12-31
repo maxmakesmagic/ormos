@@ -2,7 +2,6 @@
 id: 5t0581g1
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-round-5-conley-woods-vs-tom-ross
 title: 'ROUND 5: CONLEY WOODS VS. TOM ROSS'
 published: '2014-05-24'
 column_slug: feature

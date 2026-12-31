@@ -2,7 +2,6 @@
 id: 8ppbjrj8
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-06-19/pauper-challenge
 title: Pauper Challenge
 published: '2022-06-19'
 column_slug: null

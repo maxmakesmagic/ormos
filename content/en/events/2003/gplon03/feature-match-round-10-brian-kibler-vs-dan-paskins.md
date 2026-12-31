@@ -2,7 +2,6 @@
 id: 87g2cvje
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-10-brian-kibler-vs-dan-paskins
 title: 'Feature Match Round 10: Brian Kibler vs. Dan Paskins'
 published: null
 column_slug: null

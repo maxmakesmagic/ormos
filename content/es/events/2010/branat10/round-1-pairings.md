@@ -2,7 +2,6 @@
 id: 3eb19nne
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-09-18'
 column_slug: null

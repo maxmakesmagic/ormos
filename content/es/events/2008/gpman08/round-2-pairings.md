@@ -2,7 +2,6 @@
 id: 4djchv13
 kind: event
 lang: es
-path: /es/events/2008/gpman08/round-2-pairings
 title: Round 2 Pairings
 published: '2008-08-29'
 column_slug: null

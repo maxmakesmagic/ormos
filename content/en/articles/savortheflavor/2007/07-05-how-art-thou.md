@@ -2,7 +2,6 @@
 id: tgphkssk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/07-05-how-art-thou
 title: How Art Thou?
 published: '2007-07-05'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: nvs0dwd5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/05-10-pro-tour-dragons-maze-event-coverage-roundtable
 title: Pro Tour Dragon's Maze Event Coverage Roundtable
 published: '2013-05-10'
 column_slug: theweekthatwas

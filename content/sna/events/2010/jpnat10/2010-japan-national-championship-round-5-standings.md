@@ -2,7 +2,6 @@
 id: h3mjth0m
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/2010-japan-national-championship-round-5-standings
 title: 2010 Japan National Championship Round 5 Standings
 published: '2010-07-02'
 column_slug: null

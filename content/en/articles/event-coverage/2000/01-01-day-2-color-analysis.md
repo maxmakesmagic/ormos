@@ -2,7 +2,6 @@
 id: qg8y5x4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-color-analysis
 title: Day 2 Color Analysis
 published: '2000-01-01'
 column_slug: event-coverage

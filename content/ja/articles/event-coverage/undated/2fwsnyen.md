@@ -2,7 +2,6 @@
 id: 2fwsnyen
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/2fwsnyen
 title: オンスロート・リミテッドレビュー ：ビースト
 published: null
 column_slug: event-coverage

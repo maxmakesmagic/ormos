@@ -2,7 +2,6 @@
 id: 8dg81766
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-07-03'
 column_slug: null

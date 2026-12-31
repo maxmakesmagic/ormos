@@ -2,7 +2,6 @@
 id: hn10jtt9
 kind: event
 lang: en
-path: /en/events/2015/gphk15/finals-chye-yian-hsiang-white-red-vs-ang-jan-red-green
 title: 'Finals: Chye Yian Hsiang (White Red) vs. Ang Jan (Red Green)'
 published: '2015-08-09'
 column_slug: null

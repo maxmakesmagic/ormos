@@ -2,7 +2,6 @@
 id: evdsy9hw
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/04-01-look-at-me-im-the-dci
 title: Look at Me, I'm the DCI
 published: '2015-04-01'
 column_slug: wallpapers

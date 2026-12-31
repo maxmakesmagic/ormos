@@ -2,7 +2,6 @@
 id: snfr64b5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-round-14-results
 title: Round 14 Results
 published: '2004-03-21'
 column_slug: event-coverage

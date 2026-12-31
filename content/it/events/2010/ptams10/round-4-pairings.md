@@ -2,7 +2,6 @@
 id: 58xtkwan
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-09-03'
 column_slug: null

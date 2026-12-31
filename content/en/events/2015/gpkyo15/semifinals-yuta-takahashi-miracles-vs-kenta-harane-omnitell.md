@@ -2,7 +2,6 @@
 id: qesvhjs7
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/semifinals-yuta-takahashi-miracles-vs-kenta-harane-omnitell
 title: 'Semifinals: Yuta Takahashi (Miracles) vs. Kenta Harane (OmniTell)'
 published: '2015-04-19'
 column_slug: null

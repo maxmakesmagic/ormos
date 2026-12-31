@@ -2,7 +2,6 @@
 id: eeja64d5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/10-24-odds-ends-unfinity
 title: 'Odds & Ends: Unfinity'
 published: '2022-10-24'
 column_slug: makingmagic

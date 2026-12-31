@@ -2,7 +2,6 @@
 id: 04hsskzt
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/01-03-new-years-deck-extravaganza
 title: New Year’s Deck Extravaganza
 published: '2007-01-03'
 column_slug: onlinetech

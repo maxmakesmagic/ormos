@@ -2,7 +2,6 @@
 id: vff85q6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-live-coverage-of-2003-pro-tour-yokohama
 title: Live Coverage of 2003 Pro Tour Yokohama
 published: '2003-05-08'
 column_slug: event-coverage

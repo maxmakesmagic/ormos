@@ -2,7 +2,6 @@
 id: a7twbw50
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-08-11/legacy-daily
 title: Legacy Daily
 published: '2014-08-11'
 column_slug: null

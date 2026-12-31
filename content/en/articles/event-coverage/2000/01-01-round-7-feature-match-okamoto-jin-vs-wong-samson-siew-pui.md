@@ -2,7 +2,6 @@
 id: p23hbatp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-okamoto-jin-vs-wong-samson-siew-pui
 title: 'Round 7 Feature Match: Okamoto, Jin vs. Wong, Samson Siew Pui'
 published: '2000-01-01'
 column_slug: event-coverage

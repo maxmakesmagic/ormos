@@ -2,7 +2,6 @@
 id: h6sbr1qf
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-13-3-lukas-blohon-scapeshift-vs-8-shota-yasooka-abzan-company
 title: 'Round 13: (3) Lukas Blohon (Scapeshift) vs. (8) Shota Yasooka (Abzan Company)'
 published: '2016-09-03'
 column_slug: null

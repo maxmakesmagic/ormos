@@ -2,7 +2,6 @@
 id: mnsk3gjd
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-soul-control-with-orrin-beasley
 title: 'Video Deck Tech: Soul Control with Orrin Beasley'
 published: '2012-02-11'
 column_slug: null

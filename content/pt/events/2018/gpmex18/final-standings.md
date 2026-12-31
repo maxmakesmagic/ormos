@@ -2,7 +2,6 @@
 id: 98j1ze8a
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/final-standings
 title: Final Standings
 published: '2018-10-08'
 column_slug: null

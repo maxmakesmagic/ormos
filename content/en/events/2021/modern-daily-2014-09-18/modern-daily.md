@@ -2,7 +2,6 @@
 id: jwy55rxe
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-09-18/modern-daily
 title: Modern Daily
 published: '2014-09-18'
 column_slug: null

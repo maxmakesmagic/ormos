@@ -2,7 +2,6 @@
 id: kwmyg7m5
 kind: event
 lang: en
-path: /en/events/2006/prague06/2006-pro-tourprague-artists
 title: 2006 Pro Tour–Prague Artists
 published: null
 column_slug: null

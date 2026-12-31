@@ -2,7 +2,6 @@
 id: 9qjfh7df
 kind: event
 lang: de
-path: /de/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-9-results
 title: 'Grand Prix Tampa 2009: Round 9 Results'
 published: '2009-10-24'
 column_slug: event-coverage

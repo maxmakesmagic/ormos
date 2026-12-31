@@ -2,7 +2,6 @@
 id: m43gaddm
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-19-june-19-2009-dci-banned-restricted-list-announcement
 title: June 19 2009 DCI Banned & Restricted List Announcement
 published: '2009-06-19'
 column_slug: feature

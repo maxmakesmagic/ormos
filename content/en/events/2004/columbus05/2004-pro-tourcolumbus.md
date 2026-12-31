@@ -2,7 +2,6 @@
 id: wh67n7yz
 kind: event
 lang: en
-path: /en/events/2004/columbus05/2004-pro-tourcolumbus
 title: 2004 Pro Tour–Columbus
 published: null
 column_slug: null

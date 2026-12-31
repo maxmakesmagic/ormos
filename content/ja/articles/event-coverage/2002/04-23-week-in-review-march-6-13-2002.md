@@ -2,7 +2,6 @@
 id: dw1bzgv8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/04-23-week-in-review-march-6-13-2002
 title: 'Week In Review: March 6-13, 2002'
 published: '2002-04-23'
 column_slug: event-coverage

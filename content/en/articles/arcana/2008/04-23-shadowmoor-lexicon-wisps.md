@@ -2,7 +2,6 @@
 id: 5x9gpaqs
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-23-shadowmoor-lexicon-wisps
 title: 'Shadowmoor Lexicon: Wisps'
 published: '2008-04-23'
 column_slug: arcana

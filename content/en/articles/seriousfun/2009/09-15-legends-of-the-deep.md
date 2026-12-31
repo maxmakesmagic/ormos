@@ -2,7 +2,6 @@
 id: 4796dx6n
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/09-15-legends-of-the-deep
 title: Legends of the Deep
 published: '2009-09-15'
 column_slug: seriousfun

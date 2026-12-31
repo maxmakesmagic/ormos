@@ -2,7 +2,6 @@
 id: vd6zh4dw
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-12-no-rares
 title: '2010 Magic: The Gathering World Championships Round 12: "No, Rares!"'
 published: '2010-12-10'
 column_slug: null

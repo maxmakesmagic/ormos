@@ -2,7 +2,6 @@
 id: bf6yy5d8
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-4-results
 title: Round 4 Results
 published: '2009-07-18'
 column_slug: null

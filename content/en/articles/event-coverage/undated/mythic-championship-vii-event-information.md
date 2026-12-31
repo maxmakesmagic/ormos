@@ -2,7 +2,6 @@
 id: jxw2zmea
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-vii-event-information
 title: Mythic Championship VII Event Information
 published: null
 column_slug: event-coverage

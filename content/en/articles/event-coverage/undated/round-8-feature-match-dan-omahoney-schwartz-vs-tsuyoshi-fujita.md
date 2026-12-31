@@ -2,7 +2,6 @@
 id: e0qmzyhj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-dan-omahoney-schwartz-vs-tsuyoshi-fujita
 title: 'Round 8 Feature Match: Dan O''Mahoney-Schwartz vs. Tsuyoshi Fujita'
 published: null
 column_slug: event-coverage

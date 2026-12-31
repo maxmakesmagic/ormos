@@ -2,7 +2,6 @@
 id: 516y9p7w
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-15-lexicon-mirrodin-edition
 title: 'Lexicon: Mirrodin edition'
 published: '2003-12-15'
 column_slug: arcana

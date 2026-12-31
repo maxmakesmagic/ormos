@@ -2,7 +2,6 @@
 id: 86j7mh3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-kai-budde-vs-ryan-fuller
 title: 'Round 10 Feature Match: Kai Budde vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

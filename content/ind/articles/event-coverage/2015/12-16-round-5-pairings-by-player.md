@@ -2,7 +2,6 @@
 id: z56k6x79
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-5-pairings-by-player
 title: Round 5 Pairings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

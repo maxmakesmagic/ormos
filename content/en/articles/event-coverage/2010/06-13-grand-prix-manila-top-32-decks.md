@@ -2,7 +2,6 @@
 id: 1s5qpda9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-13-grand-prix-manila-top-32-decks
 title: Grand Prix-Manila Top 32 Decks
 published: '2010-06-13'
 column_slug: event-coverage

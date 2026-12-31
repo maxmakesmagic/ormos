@@ -2,7 +2,6 @@
 id: 9rx7gkgp
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-3-standings
 title: Pro Tour–San Diego Round 3 Standings
 published: '2010-02-19'
 column_slug: null

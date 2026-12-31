@@ -2,7 +2,6 @@
 id: 6jrsjqg4
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/7-s-s-d-vs-n-g-o-k
 title: 'ラウンド 7: S.S.D vs. N.G.O.K'
 published: null
 column_slug: null

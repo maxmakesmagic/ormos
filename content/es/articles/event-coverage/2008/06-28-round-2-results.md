@@ -2,7 +2,6 @@
 id: 9f7w5kps
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-28-round-2-results
 title: Round 2 Results
 published: '2008-06-28'
 column_slug: event-coverage

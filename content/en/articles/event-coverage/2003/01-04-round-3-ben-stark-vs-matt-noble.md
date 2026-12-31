@@ -2,7 +2,6 @@
 id: b3bezt3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-3-ben-stark-vs-matt-noble
 title: 'Round 3: Ben Stark vs. Matt Noble'
 published: '2003-01-04'
 column_slug: event-coverage

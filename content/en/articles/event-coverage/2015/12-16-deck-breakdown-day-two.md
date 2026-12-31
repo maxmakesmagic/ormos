@@ -2,7 +2,6 @@
 id: 8nqchbwz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-deck-breakdown-day-two
 title: 'Deck Breakdown: Day Two'
 published: '2015-12-16'
 column_slug: event-coverage

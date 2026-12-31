@@ -2,7 +2,6 @@
 id: pgtdcj8s
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/08-08-magic-online-bug-blog-august-8-2019
 title: Magic Online Bug Blog August 8, 2019
 published: '2019-08-08'
 column_slug: magiconline

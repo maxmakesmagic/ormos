@@ -2,7 +2,6 @@
 id: kh6ezsbt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-video-deck-tech-trading-post-with-peter-vieren
 title: 'Video Deck Tech: Trading Post with Peter Vieren'
 published: '2012-08-17'
 column_slug: event-coverage

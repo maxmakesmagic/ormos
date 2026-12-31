@@ -2,7 +2,6 @@
 id: 55yc2j8s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtg-online
 title: ～強迫するのも楽じゃない～ 第四.五回 特別篇：MTG Online
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tgwpkweb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-6-standings-by-score
 title: Round 6 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

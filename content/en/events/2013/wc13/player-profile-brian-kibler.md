@@ -2,7 +2,6 @@
 id: 4zfm4esv
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-brian-kibler
 title: 'Player Profile: Brian Kibler'
 published: null
 column_slug: null

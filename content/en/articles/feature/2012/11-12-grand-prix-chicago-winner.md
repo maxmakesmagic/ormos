@@ -2,7 +2,6 @@
 id: kny4mnfq
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-12-grand-prix-chicago-winner
 title: Grand Prix Chicago Winner
 published: '2012-11-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f43rhnhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-december-2004-january-2005-season
 title: Grand Prix December 2004 - January 2005 Season
 published: null
 column_slug: event-coverage

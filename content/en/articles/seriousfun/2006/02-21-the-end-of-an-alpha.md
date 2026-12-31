@@ -2,7 +2,6 @@
 id: 9jgyr9xg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/02-21-the-end-of-an-alpha
 title: The End Of An Alpha
 published: '2006-02-21'
 column_slug: seriousfun

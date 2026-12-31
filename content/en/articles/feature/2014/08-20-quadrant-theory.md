@@ -2,7 +2,6 @@
 id: 27wfja6j
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-20-quadrant-theory
 title: Quadrant Theory
 published: '2014-08-20'
 column_slug: feature

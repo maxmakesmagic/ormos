@@ -2,7 +2,6 @@
 id: 03q94v2x
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-15-standings
 title: 'Grand-Prix Los Angeles: Round 15 Standings'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d03ht4db
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-7-frank-karsten-affinity-vs-ben-stark-mardu
 title: 'Round 7: Frank Karsten (Affinity) vs. Ben Stark (Mardu)'
 published: '2016-02-06'
 column_slug: null

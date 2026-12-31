@@ -2,7 +2,6 @@
 id: 6jbzx0rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-round-two-feature-match-peter-gysemans-vs-stephane-manaranche
 title: 'Round Two Feature Match: Peter Gysemans vs Stephane Manaranche'
 published: '2003-10-25'
 column_slug: event-coverage

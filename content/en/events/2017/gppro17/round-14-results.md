@@ -2,7 +2,6 @@
 id: jnchbzyj
 kind: event
 lang: en
-path: /en/events/2017/gppro17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-10-01'
 column_slug: null

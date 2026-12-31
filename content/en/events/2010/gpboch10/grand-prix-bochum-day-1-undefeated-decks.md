@@ -2,7 +2,6 @@
 id: 25jxx009
 kind: event
 lang: en
-path: /en/events/2010/gpboch10/grand-prix-bochum-day-1-undefeated-decks
 title: 'Grand-Prix Bochum: Day 1 Undefeated Decks'
 published: '2010-10-30'
 column_slug: null

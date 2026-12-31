@@ -2,7 +2,6 @@
 id: 4e159pk6
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: null
 column_slug: null

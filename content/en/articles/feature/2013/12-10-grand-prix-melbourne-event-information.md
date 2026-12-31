@@ -2,7 +2,6 @@
 id: bbdmd9qw
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-10-grand-prix-melbourne-event-information
 title: Grand Prix Melbourne Event Information
 published: '2013-12-10'
 column_slug: feature

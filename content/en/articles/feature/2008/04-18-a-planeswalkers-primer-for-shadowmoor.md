@@ -2,7 +2,6 @@
 id: 5z1avm0a
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-18-a-planeswalkers-primer-for-shadowmoor
 title: A Planeswalker's Primer for Shadowmoor
 published: '2008-04-18'
 column_slug: feature

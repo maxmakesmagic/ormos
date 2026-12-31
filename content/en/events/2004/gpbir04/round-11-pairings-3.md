@@ -2,7 +2,6 @@
 id: g09ctq49
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-11-pairings-3
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 21knc9rf
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-06-26'
 column_slug: null

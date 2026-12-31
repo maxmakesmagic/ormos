@@ -2,7 +2,6 @@
 id: 95k61n1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-6-pairings
 title: Round 6 Pairings
 published: '2006-07-28'
 column_slug: event-coverage

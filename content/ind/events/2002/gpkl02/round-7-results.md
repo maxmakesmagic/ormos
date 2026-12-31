@@ -2,7 +2,6 @@
 id: 9s3y2t7s
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jctpwnn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-saturday-7-50-p-m-just-a-little-magical-gencon-diversion
 title: Saturday, 7:50 p.m. – Just a Little Magical GenCon Diversion
 published: '2011-08-06'
 column_slug: event-coverage

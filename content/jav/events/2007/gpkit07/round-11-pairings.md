@@ -2,7 +2,6 @@
 id: 1antnqbe
 kind: event
 lang: jav
-path: /jav/events/2007/gpkit07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

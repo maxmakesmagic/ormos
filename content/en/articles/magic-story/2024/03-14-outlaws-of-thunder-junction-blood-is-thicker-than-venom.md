@@ -2,7 +2,6 @@
 id: 2kqk4pk2
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-14-outlaws-of-thunder-junction-blood-is-thicker-than-venom
 title: Outlaws of Thunder Junction | Blood Is Thicker than Venom
 published: '2024-03-14'
 column_slug: magic-story

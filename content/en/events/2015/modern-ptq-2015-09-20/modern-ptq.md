@@ -2,7 +2,6 @@
 id: hqvnpd36
 kind: event
 lang: en
-path: /en/events/2015/modern-ptq-2015-09-20/modern-ptq
 title: Modern PTQ
 published: '2015-09-20'
 column_slug: null

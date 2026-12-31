@@ -2,7 +2,6 @@
 id: y3fv98hz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/10-27-building-on-a-budget-budget-control
 title: Building on a Budget - Budget Control
 published: '2003-10-27'
 column_slug: buildingonabudget

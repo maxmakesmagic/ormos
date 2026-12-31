@@ -2,7 +2,6 @@
 id: xn5q934x
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-2-standings-green-bracket
 title: Grand Prix Madrid Round 2 Standings Green Bracket
 published: '2012-02-18'
 column_slug: null

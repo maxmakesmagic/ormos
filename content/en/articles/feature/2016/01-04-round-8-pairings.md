@@ -2,7 +2,6 @@
 id: 4b4c43ew
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-8-pairings
 title: Round 8 Pairings
 published: '2016-01-04'
 column_slug: feature

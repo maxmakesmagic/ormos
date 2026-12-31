@@ -2,7 +2,6 @@
 id: edw83r9g
 kind: event
 lang: nl
-path: /nl/events/2004/ptams04/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

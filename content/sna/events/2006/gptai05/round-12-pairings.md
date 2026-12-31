@@ -2,7 +2,6 @@
 id: s2aa25sj
 kind: event
 lang: sna
-path: /sna/events/2006/gptai05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

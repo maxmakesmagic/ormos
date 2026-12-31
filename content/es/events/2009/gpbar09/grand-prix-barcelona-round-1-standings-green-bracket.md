@@ -2,7 +2,6 @@
 id: hxqjda6g
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-1-standings-green-bracket
 title: 'Grand-Prix Barcelona: Round 1 Standings (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

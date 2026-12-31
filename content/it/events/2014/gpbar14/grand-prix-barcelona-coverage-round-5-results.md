@@ -2,7 +2,6 @@
 id: 1rynzt9w
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-5-results
 title: Grand Prix Barcelona Coverage Round 5 Results
 published: '2014-03-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1rf8vt7j
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-24-round-11-standings
 title: Round 11 Standings
 published: '2002-11-24'
 column_slug: event-coverage

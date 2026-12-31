@@ -2,7 +2,6 @@
 id: t8s07gt1
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-deck-tech-ive-got-a-feeling-deck-tech-with-denniz-rachid
 title: 'Video Deck Tech: ''I''ve Got a Feeling'' Deck Tech with Denniz Rachid'
 published: '2013-02-16'
 column_slug: null

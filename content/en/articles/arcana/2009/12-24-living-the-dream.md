@@ -2,7 +2,6 @@
 id: 1jf53jsf
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-24-living-the-dream
 title: Living the Dream
 published: '2009-12-24'
 column_slug: arcana

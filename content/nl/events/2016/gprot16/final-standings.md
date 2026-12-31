@@ -2,7 +2,6 @@
 id: h4fsfxgh
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/final-standings
 title: FINAL STANDINGS
 published: '2016-11-14'
 column_slug: null

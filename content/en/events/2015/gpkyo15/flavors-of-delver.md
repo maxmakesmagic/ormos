@@ -2,7 +2,6 @@
 id: 7m5ecxqx
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/flavors-of-delver
 title: Flavors of Delver
 published: '2015-04-18'
 column_slug: null

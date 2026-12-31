@@ -2,7 +2,6 @@
 id: 58e0f85b
 kind: story
 lang: en
-path: /story/multiverse/environments
 title: The Magic World
 published: null
 authors: []

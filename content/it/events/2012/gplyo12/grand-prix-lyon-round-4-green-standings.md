@@ -2,7 +2,6 @@
 id: h4tjq929
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-4-green-standings
 title: Grand Prix Lyon Round 4 Green Standings
 published: '2012-11-03'
 column_slug: null

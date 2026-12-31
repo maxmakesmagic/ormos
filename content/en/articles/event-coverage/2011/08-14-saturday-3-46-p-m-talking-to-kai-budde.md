@@ -2,7 +2,6 @@
 id: 3g34hh3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-saturday-3-46-p-m-talking-to-kai-budde
 title: Saturday, 3:46 p.m. – Talking to Kai Budde
 published: '2011-08-14'
 column_slug: event-coverage

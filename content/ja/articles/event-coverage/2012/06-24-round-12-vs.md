@@ -2,7 +2,6 @@
 id: 8wj6k7wg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-24-round-12-vs
 title: 'Round 12: 清水 直樹(大阪) vs. 中村 肇(神奈川)'
 published: '2012-06-24'
 column_slug: event-coverage

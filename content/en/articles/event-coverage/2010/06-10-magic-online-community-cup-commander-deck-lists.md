@@ -2,7 +2,6 @@
 id: 2wddgr2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-10-magic-online-community-cup-commander-deck-lists
 title: 'Magic Online Community Cup: Commander Deck Lists'
 published: '2010-06-10'
 column_slug: event-coverage

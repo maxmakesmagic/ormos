@@ -2,7 +2,6 @@
 id: 0bfycgec
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: event-coverage

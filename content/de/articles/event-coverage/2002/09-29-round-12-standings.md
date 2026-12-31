@@ -2,7 +2,6 @@
 id: 8cmassrp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-29-round-12-standings
 title: Round 12 Standings
 published: '2002-09-29'
 column_slug: event-coverage

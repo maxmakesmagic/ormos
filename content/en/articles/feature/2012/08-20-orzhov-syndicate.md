@@ -2,7 +2,6 @@
 id: 06kgmqe9
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-20-orzhov-syndicate
 title: Orzhov Syndicate
 published: '2012-08-20'
 column_slug: feature

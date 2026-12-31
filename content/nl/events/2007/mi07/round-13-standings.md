@@ -2,7 +2,6 @@
 id: apyt5rj1
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

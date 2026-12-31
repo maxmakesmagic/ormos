@@ -2,7 +2,6 @@
 id: 1yq5ggen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-results
 title: Round 12 Results
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ytvmv8hp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-video-deck-tech-uwr-flash-with-ben-stark-shuuhei-nakamura
 title: 'Video Deck Tech: UWR Flash with Ben Stark & Shuuhei Nakamura'
 published: '2013-07-31'
 column_slug: event-coverage

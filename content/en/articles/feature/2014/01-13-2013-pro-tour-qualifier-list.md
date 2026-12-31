@@ -2,7 +2,6 @@
 id: j9ck8kgm
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-13-2013-pro-tour-qualifier-list
 title: 2013 Pro Tour Qualifier List
 published: '2014-01-13'
 column_slug: feature

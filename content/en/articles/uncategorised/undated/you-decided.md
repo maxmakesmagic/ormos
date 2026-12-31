@@ -2,7 +2,6 @@
 id: 0bqaxq95
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/you-decided
 title: You Decided!
 published: null
 column_slug: uncategorised

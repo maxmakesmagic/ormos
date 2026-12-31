@@ -2,7 +2,6 @@
 id: 3fcyhgsg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/06-21-round-1-results
 title: Round 1 Results
 published: '2008-06-21'
 column_slug: event-coverage

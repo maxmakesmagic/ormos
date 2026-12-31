@@ -2,7 +2,6 @@
 id: mz0de410
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-01-the-many-funny-moments-of-modern-masters-weekend
 title: The Many Funny Moments of Modern Masters Weekend
 published: '2015-06-01'
 column_slug: feature

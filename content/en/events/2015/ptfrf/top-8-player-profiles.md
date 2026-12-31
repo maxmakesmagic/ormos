@@ -2,7 +2,6 @@
 id: 3419wd8g
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-02-07'
 column_slug: null

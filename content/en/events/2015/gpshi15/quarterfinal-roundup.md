@@ -2,7 +2,6 @@
 id: zz152gym
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/quarterfinal-roundup
 title: QUARTERFINAL ROUNDUP
 published: '2015-01-11'
 column_slug: null

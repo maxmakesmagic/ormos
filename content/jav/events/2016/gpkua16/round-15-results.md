@@ -2,7 +2,6 @@
 id: fszyrmen
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-10-23'
 column_slug: null

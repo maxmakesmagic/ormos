@@ -2,7 +2,6 @@
 id: jqhvww9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-18-2005-champs-decklists-miyazaki
 title: '2005 Champs Decklists: Miyazaki'
 published: '2005-11-18'
 column_slug: event-coverage

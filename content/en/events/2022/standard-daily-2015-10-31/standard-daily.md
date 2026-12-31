@@ -2,7 +2,6 @@
 id: h79mbe29
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-10-31/standard-daily
 title: Standard Daily
 published: '2015-10-31'
 column_slug: null

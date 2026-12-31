@@ -2,7 +2,6 @@
 id: g8j2b829
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k654mpbk
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-06-05'
 column_slug: null

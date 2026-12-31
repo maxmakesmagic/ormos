@@ -2,7 +2,6 @@
 id: abjbmm1y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-nine-feature-match
 title: 'Round Nine Feature Match:'
 published: '2004-02-08'
 column_slug: event-coverage

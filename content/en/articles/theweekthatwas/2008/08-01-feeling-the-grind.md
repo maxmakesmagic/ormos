@@ -2,7 +2,6 @@
 id: 619b5b1z
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/08-01-feeling-the-grind
 title: Feeling the Grind
 published: '2008-08-01'
 column_slug: theweekthatwas

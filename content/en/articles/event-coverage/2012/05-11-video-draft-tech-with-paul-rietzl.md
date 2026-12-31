@@ -2,7 +2,6 @@
 id: p1spf0h2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-draft-tech-with-paul-rietzl
 title: Video Draft Tech with Paul Rietzl
 published: '2012-05-11'
 column_slug: event-coverage

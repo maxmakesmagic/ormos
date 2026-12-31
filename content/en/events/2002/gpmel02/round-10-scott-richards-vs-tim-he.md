@@ -2,7 +2,6 @@
 id: hqgyv42w
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-10-scott-richards-vs-tim-he
 title: 'Round 10: Scott Richards vs. Tim He'
 published: null
 column_slug: null

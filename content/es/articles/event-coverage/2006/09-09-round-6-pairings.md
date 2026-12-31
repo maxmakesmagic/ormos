@@ -2,7 +2,6 @@
 id: 99316wej
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-09-round-6-pairings
 title: Round 6 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

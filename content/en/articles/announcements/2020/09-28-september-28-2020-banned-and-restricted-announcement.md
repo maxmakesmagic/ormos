@@ -2,7 +2,6 @@
 id: qtzj0ahp
 kind: article
 lang: en
-path: /en/articles/announcements/2020/09-28-september-28-2020-banned-and-restricted-announcement
 title: September 28, 2020 Banned and Restricted Announcement
 published: '2020-09-28'
 column_slug: announcements

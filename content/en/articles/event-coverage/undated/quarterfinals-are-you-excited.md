@@ -2,7 +2,6 @@
 id: pc1hwszz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-are-you-excited
 title: 'Quarterfinals: "Are You Excited?"'
 published: null
 column_slug: event-coverage

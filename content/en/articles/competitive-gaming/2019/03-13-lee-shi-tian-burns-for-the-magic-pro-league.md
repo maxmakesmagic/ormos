@@ -2,7 +2,6 @@
 id: qhmffae4
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-13-lee-shi-tian-burns-for-the-magic-pro-league
 title: Lee Shi Tian Burns for the Magic Pro League
 published: '2019-03-13'
 column_slug: competitive-gaming

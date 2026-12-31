@@ -2,7 +2,6 @@
 id: s8tqyc0w
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/06-29-wallpaper-of-the-week-aven-mindcensor
 title: 'Wallpaper of the Week: Aven Mindcensor'
 published: '2007-06-29'
 column_slug: wallpapers

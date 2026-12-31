@@ -2,7 +2,6 @@
 id: pp1mcc6p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-results-round-11
 title: Results Round 11
 published: '2011-11-18'
 column_slug: event-coverage

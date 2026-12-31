@@ -2,7 +2,6 @@
 id: zg63g609
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/03-21-judge-regional-coordinators
 title: Judge Regional Coordinators
 published: '2008-03-21'
 column_slug: event-coverage

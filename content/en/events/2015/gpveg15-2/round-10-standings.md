@@ -2,7 +2,6 @@
 id: njbn2x32
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-05-31'
 column_slug: null

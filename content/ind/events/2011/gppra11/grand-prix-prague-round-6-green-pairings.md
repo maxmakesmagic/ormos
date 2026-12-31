@@ -2,7 +2,6 @@
 id: xc3q2a17
 kind: event
 lang: ind
-path: /ind/events/2011/gppra11/grand-prix-prague-round-6-green-pairings
 title: Grand Prix Prague Round 6 Green Pairings
 published: '2011-05-21'
 column_slug: null

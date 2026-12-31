@@ -2,7 +2,6 @@
 id: 9czdnmms
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/know-their-roles
 title: Know Their Roles
 published: '2014-02-21'
 column_slug: null

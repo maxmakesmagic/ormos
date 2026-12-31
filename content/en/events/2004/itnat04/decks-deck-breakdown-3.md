@@ -2,7 +2,6 @@
 id: qk42krxc
 kind: event
 lang: en
-path: /en/events/2004/itnat04/decks-deck-breakdown-3
 title: 'Decks: Deck Breakdown'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h8pjsfbd
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-25-multiplayer
 title: Multiplayer
 published: '2010-05-25'
 column_slug: feature

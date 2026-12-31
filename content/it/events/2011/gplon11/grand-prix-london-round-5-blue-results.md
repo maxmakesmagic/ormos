@@ -2,7 +2,6 @@
 id: wd50j7aq
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-5-blue-results
 title: Grand Prix London Round 5 Blue Results
 published: '2011-04-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: txbzmhea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2010-08-29'
 column_slug: event-coverage

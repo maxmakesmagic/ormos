@@ -2,7 +2,6 @@
 id: spdhwqz8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-09-polymorph
 title: Polymorph
 published: '2010-03-09'
 column_slug: daily-deck

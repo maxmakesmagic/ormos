@@ -2,7 +2,6 @@
 id: ts6beta3
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/top-8-profiles-of-grand-prix-atlanta-2018
 title: Top 8 Profiles of Grand Prix Atlanta 2018
 published: '2018-11-04'
 column_slug: null

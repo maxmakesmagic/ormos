@@ -2,7 +2,6 @@
 id: dja2hk7x
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-05-12'
 column_slug: null

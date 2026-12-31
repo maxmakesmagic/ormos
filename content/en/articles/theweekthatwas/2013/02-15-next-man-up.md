@@ -2,7 +2,6 @@
 id: g8nm8rd3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/02-15-next-man-up
 title: Next Man Up!
 published: '2013-02-15'
 column_slug: theweekthatwas

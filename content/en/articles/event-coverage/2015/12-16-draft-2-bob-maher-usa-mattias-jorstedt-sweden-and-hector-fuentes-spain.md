@@ -2,7 +2,6 @@
 id: cjgkv1nj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-2-bob-maher-usa-mattias-jorstedt-sweden-and-hector-fuentes-spain
 title: Draft 2 - Bob Maher (USA), Mattias Jorstedt (Sweden), and Hector Fuentes (Spain)
 published: '2015-12-16'
 column_slug: event-coverage

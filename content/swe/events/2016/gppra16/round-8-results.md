@@ -2,7 +2,6 @@
 id: jtr8sg0b
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-06-11'
 column_slug: null

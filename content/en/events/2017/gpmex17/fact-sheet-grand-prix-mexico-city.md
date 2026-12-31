@@ -2,7 +2,6 @@
 id: 3e87c4ft
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/fact-sheet-grand-prix-mexico-city
 title: FACT SHEET GRAND PRIX MEXICO CITY
 published: null
 column_slug: null

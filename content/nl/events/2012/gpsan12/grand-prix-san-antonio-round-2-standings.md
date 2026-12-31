@@ -2,7 +2,6 @@
 id: k0djfy3c
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-2-standings
 title: Grand Prix San Antonio Round 2 Standings
 published: '2012-11-24'
 column_slug: null

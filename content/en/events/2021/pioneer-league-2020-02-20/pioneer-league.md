@@ -2,7 +2,6 @@
 id: zpt537t0
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-02-20/pioneer-league
 title: Pioneer League
 published: '2020-02-20'
 column_slug: null

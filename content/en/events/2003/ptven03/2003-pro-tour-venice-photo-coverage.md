@@ -2,7 +2,6 @@
 id: cvy99smk
 kind: event
 lang: en
-path: /en/events/2003/ptven03/2003-pro-tour-venice-photo-coverage
 title: 2003 Pro Tour Venice Photo Coverage
 published: null
 column_slug: null

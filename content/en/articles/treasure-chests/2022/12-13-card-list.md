@@ -2,7 +2,6 @@
 id: qfpn9kad
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2022/12-13-card-list
 title: 'Magic Online Treasure Chests: December 13, 2022'
 column_slug: treasure-chests
 column: Treasure Chests

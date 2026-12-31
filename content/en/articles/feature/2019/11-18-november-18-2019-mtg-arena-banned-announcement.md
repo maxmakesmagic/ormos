@@ -2,7 +2,6 @@
 id: 3yq57r34
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-18-november-18-2019-mtg-arena-banned-announcement
 title: 'November 18, 2019 MTG: Arena Banned Announcement'
 published: '2019-11-18'
 column_slug: feature

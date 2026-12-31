@@ -2,7 +2,6 @@
 id: 2apmhc40
 kind: event
 lang: en
-path: /en/events/2016/pauper-event-2014-08-06/pauper-event
 title: Pauper Event
 published: '2014-08-06'
 column_slug: null

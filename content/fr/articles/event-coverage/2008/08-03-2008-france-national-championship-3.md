@@ -2,7 +2,6 @@
 id: p0j21tyq
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-03-2008-france-national-championship-3
 title: 2008 France National Championship
 published: '2008-08-03'
 column_slug: event-coverage

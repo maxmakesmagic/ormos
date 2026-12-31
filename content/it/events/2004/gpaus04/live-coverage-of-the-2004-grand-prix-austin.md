@@ -2,7 +2,6 @@
 id: jzmbjmtd
 kind: event
 lang: it
-path: /it/events/2004/gpaus04/live-coverage-of-the-2004-grand-prix-austin
 title: Live Coverage of the 2004 Grand Prix Austin
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h597365s
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-4-netherlands-vs-sweden
 title: 'ROUND 4: NETHERLANDS VS. SWEDEN'
 published: '2014-12-05'
 column_slug: null

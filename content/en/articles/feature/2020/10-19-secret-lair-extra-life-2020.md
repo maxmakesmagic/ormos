@@ -2,7 +2,6 @@
 id: xgrv3e0q
 kind: article
 lang: en
-path: /en/articles/feature/2020/10-19-secret-lair-extra-life-2020
 title: 'Secret Lair: Extra Life 2020'
 published: '2020-10-19'
 column_slug: feature

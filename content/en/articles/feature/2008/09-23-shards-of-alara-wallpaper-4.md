@@ -2,7 +2,6 @@
 id: bqwvayhn
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-23-shards-of-alara-wallpaper-4
 title: Shards of Alara Wallpaper 4
 published: '2008-09-23'
 column_slug: feature

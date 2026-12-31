@@ -2,7 +2,6 @@
 id: s43vb3vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-10-pairings
 title: Grand Prix Singapore Round 10 Pairings
 published: '2011-06-05'
 column_slug: event-coverage

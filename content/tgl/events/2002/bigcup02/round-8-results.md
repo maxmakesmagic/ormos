@@ -2,7 +2,6 @@
 id: 594hcfj0
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

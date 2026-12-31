@@ -2,7 +2,6 @@
 id: a5web8c6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/11-13-the-evolution-of-fractured-crusading-sliver-fungus-part-1-of-3
 title: The Evolution of Fractured Crusading Sliver Fungus (Part 1 of 3)
 published: '2006-11-13'
 column_slug: buildingonabudget

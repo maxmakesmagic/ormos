@@ -2,7 +2,6 @@
 id: k6yx8ve7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-24-day-two-blog-2008-grand-prixindianapolis
 title: Day Two Blog - 2008 Grand Prix–Indianapolis!
 published: '2008-06-24'
 column_slug: event-coverage

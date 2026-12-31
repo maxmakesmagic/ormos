@@ -2,7 +2,6 @@
 id: bcexavq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-15-grand-prix-barcelona
 title: Grand Prix Barcelona
 published: '2016-04-15'
 column_slug: event-coverage

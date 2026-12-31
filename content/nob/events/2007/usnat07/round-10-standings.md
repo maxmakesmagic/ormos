@@ -2,7 +2,6 @@
 id: mc7wmh72
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

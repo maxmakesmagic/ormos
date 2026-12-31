@@ -2,7 +2,6 @@
 id: w88hyh5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-11-pairings
 title: Round 11 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j57e82ew
 kind: event
 lang: it
-path: /it/events/2004/itnat04/draft-2-uno-sguardo-qua-e-la
 title: 'Draft 2: Uno sguardo qua e là'
 published: null
 column_slug: null

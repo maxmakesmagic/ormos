@@ -2,7 +2,6 @@
 id: c5y2ha5y
 kind: event
 lang: en
-path: /en/events/2022/legacy-champs-2020-08-12/legacy-champs
 title: Legacy Champs
 published: '2020-08-12'
 column_slug: null

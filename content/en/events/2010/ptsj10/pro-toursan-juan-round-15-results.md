@@ -2,7 +2,6 @@
 id: xvv8x9k8
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/pro-toursan-juan-round-15-results
 title: Pro Tour–San Juan Round 15 Results
 published: '2010-05-28'
 column_slug: null

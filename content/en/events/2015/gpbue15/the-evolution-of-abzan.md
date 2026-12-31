@@ -2,7 +2,6 @@
 id: bpfs5qck
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/the-evolution-of-abzan
 title: The Evolution of Abzan
 published: '2015-06-28'
 column_slug: null

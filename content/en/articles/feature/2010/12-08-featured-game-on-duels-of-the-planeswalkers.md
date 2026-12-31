@@ -2,7 +2,6 @@
 id: x5n8sq5x
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-08-featured-game-on-duels-of-the-planeswalkers
 title: Featured Game on Duels of the Planeswalkers
 published: '2010-12-08'
 column_slug: feature

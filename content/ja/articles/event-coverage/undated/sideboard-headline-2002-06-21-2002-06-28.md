@@ -2,7 +2,6 @@
 id: 7gfx0y2x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sideboard-headline-2002-06-21-2002-06-28
 title: SideBoard Headline [2002/06/21 - 2002/06/28]
 published: null
 column_slug: event-coverage

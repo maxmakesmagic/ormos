@@ -2,7 +2,6 @@
 id: 9rwxjvtx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/07-17-japan-national-championship-round-14-results
 title: Japan National Championship Round 14 Results
 published: '2011-07-17'
 column_slug: event-coverage

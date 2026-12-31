@@ -2,7 +2,6 @@
 id: 8v2pnve9
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/06-05-saturday-school-81
 title: 'Saturday School #81'
 published: '2004-06-05'
 column_slug: saturdayschool

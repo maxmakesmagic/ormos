@@ -2,7 +2,6 @@
 id: g7yy9fkx
 kind: event
 lang: en
-path: /en/events/2016/gprim16/decks-of-fire-and-ice
 title: Decks of Fire and Ice
 published: '2016-08-13'
 column_slug: null

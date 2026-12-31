@@ -2,7 +2,6 @@
 id: js5jyx7d
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

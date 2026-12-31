@@ -2,7 +2,6 @@
 id: j5hzq3q8
 kind: event
 lang: en
-path: /en/events/2007/kyoto07/grand-prixkyoto
 title: Grand Prix–Kyoto
 published: null
 column_slug: null

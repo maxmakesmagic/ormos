@@ -2,7 +2,6 @@
 id: z192q9pt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-finals-eugene-harvey-vs-jan-pieter-groenhof
 title: 'Team Finals: Eugene Harvey vs. Jan Pieter Groenhof'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zmyty4zy
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/03-15-magic-online-announcements-march-15-2022
 title: Magic Online Announcements, March 15, 2022
 published: '2022-03-15'
 column_slug: magiconline

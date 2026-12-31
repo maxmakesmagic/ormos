@@ -2,7 +2,6 @@
 id: 8ryhsq7v
 kind: article
 lang: en
-path: /en/articles/feature/2023/09-29-where-to-find-magic-the-gathering-doctor-whotm-previews
 title: 'Where to Find Magic: The Gathering® – Doctor Who™ Previews'
 published: '2023-09-29'
 column_slug: feature

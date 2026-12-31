@@ -2,7 +2,6 @@
 id: ge6b6cd7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/11-20-white-bracket-pairings
 title: White Bracket - Pairings
 published: '2010-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 847wxh07
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

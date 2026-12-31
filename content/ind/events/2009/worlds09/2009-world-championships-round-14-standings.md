@@ -2,7 +2,6 @@
 id: 2emn7950
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-14-standings
 title: '2009 World Championships: Round 14 Standings'
 published: '2009-11-21'
 column_slug: null

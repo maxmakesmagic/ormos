@@ -2,7 +2,6 @@
 id: w2cgvvnz
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-01-rose-colored-glasses-part-1-of-4
 title: Rose-Colored Glasses, Part 1 of 4
 published: '2015-04-01'
 column_slug: feature

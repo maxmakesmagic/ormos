@@ -2,7 +2,6 @@
 id: kkzr39bg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-10-results
 title: Round 10 Results
 published: '2002-10-27'
 column_slug: event-coverage

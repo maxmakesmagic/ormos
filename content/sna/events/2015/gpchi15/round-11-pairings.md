@@ -2,7 +2,6 @@
 id: r0bh74st
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-31'
 column_slug: null

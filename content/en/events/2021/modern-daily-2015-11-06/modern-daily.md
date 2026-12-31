@@ -2,7 +2,6 @@
 id: dxysvn2b
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-11-06/modern-daily
 title: Modern Daily
 published: '2015-11-06'
 column_slug: null

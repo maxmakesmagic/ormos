@@ -2,7 +2,6 @@
 id: 085d1paa
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-08-pros-bloom
 title: Pros Bloom
 published: '2009-01-08'
 column_slug: feature

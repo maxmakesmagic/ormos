@@ -2,7 +2,6 @@
 id: few9heaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-player-of-the-year-results
 title: Player of the Year Results
 published: '2003-08-09'
 column_slug: event-coverage

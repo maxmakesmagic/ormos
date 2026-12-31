@@ -2,7 +2,6 @@
 id: 9qdkgt4q
 kind: event
 lang: en
-path: /en/events/2014/gptai14/meet-23-nam-sung-wook
 title: Meet (23) Nam Sung Wook
 published: '2014-07-27'
 column_slug: null

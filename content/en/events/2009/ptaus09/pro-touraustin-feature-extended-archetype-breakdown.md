@@ -2,7 +2,6 @@
 id: zsy9821w
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-feature-extended-archetype-breakdown
 title: 'Pro Tour–Austin Feature: Extended Archetype Breakdown'
 published: '2009-10-16'
 column_slug: null

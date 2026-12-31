@@ -2,7 +2,6 @@
 id: qn88tfef
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-26-magic-online-update
 title: Magic Online Update
 published: '2013-11-26'
 column_slug: makingmagic

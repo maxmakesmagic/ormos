@@ -2,7 +2,6 @@
 id: r761h3g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-denver-2017
 title: Grand Prix Denver 2017
 published: null
 column_slug: event-coverage

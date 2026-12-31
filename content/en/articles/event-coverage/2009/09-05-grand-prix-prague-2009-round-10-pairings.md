@@ -2,7 +2,6 @@
 id: 9en07hvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-10-pairings
 title: 'Grand Prix Prague 2009: Round 10 Pairings'
 published: '2009-09-05'
 column_slug: event-coverage

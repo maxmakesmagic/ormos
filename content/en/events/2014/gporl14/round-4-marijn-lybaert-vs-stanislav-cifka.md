@@ -2,7 +2,6 @@
 id: 6gv52zck
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-4-marijn-lybaert-vs-stanislav-cifka
 title: 'ROUND 4: MARIJN LYBAERT VS. STANISLAV CIFKA'
 published: '2014-10-04'
 column_slug: null

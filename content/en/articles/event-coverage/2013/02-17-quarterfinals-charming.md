@@ -2,7 +2,6 @@
 id: 60b14xv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-quarterfinals-charming
 title: 'Quarterfinals: Charming'
 published: '2013-02-17'
 column_slug: event-coverage

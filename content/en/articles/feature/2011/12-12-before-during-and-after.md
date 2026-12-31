@@ -2,7 +2,6 @@
 id: jjh3kbh2
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-12-before-during-and-after
 title: Before, During, and After
 published: '2011-12-12'
 column_slug: feature

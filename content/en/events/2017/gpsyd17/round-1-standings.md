@@ -2,7 +2,6 @@
 id: h2m6vbmj
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-06-24'
 column_slug: null

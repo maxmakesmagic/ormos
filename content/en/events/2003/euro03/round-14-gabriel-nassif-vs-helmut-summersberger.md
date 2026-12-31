@@ -2,7 +2,6 @@
 id: kmtf83py
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-14-gabriel-nassif-vs-helmut-summersberger
 title: 'Round 14: Gabriel Nassif vs. Helmut Summersberger'
 published: null
 column_slug: null

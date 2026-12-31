@@ -2,7 +2,6 @@
 id: swa3gxq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-17-stats2-magic-pro-tour-hall-of-fame
 title: 'Stats2 : Magic Pro Tour Hall of Fame'
 published: '2005-06-17'
 column_slug: event-coverage

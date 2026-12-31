@@ -2,7 +2,6 @@
 id: jgsa0x4d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/05-23-preparing-for-conspiracy-draft
 title: Preparing for Conspiracy Draft
 published: '2014-05-23'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: mfda8aaf
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-19-the-april-19-2016-update
 title: The April 19, 2016 Update
 published: '2016-04-19'
 column_slug: daily-magic-update

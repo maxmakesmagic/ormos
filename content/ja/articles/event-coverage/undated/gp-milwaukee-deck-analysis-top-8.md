@@ -2,7 +2,6 @@
 id: 0evret2d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp-milwaukee-deck-analysis-top-8
 title: GP Milwaukee Deck Analysis － Top 8
 published: null
 column_slug: event-coverage

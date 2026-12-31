@@ -2,7 +2,6 @@
 id: fmap9285
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-10-object-of-affection-vs-rankko-bongo-wheshiwheshi
 title: 'Round 10: Object of Affection vs. Rankko Bongo Wheshiwheshi'
 published: '2003-06-08'
 column_slug: event-coverage

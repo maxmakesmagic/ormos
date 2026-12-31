@@ -2,7 +2,6 @@
 id: brg5dmwh
 kind: deck
 lang: en
-path: /en/decks/mol325340-brg5dmwh
 title: Magic Online Premier Event Top 8 Decklists (mol325340)
 published: null
 event_code: null

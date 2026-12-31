@@ -2,7 +2,6 @@
 id: 62z1k0f4
 kind: event
 lang: en
-path: /en/events/2014/ptm15/standard-goals
 title: STANDARD GOALS
 published: '2014-08-02'
 column_slug: null

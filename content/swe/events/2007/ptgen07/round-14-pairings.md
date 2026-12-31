@@ -2,7 +2,6 @@
 id: e93z7k8a
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

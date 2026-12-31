@@ -2,7 +2,6 @@
 id: bg6v68rp
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-07-october-7-2019-banned-and-restricted-announcement
 title: October 7, 2019 Banned and Restricted Announcement
 published: '2019-10-07'
 column_slug: feature

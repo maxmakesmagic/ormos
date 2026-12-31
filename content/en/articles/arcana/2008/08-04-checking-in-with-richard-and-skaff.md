@@ -2,7 +2,6 @@
 id: 7628h4kf
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-04-checking-in-with-richard-and-skaff
 title: Checking in with Richard and Skaff
 published: '2008-08-04'
 column_slug: arcana

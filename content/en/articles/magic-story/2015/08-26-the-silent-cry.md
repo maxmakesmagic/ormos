@@ -2,7 +2,6 @@
 id: 0r1mxyjs
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/08-26-the-silent-cry
 title: The Silent Cry
 published: '2015-08-26'
 column_slug: magic-story

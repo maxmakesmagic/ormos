@@ -2,7 +2,6 @@
 id: rpjkkcnh
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-3-alex-shvartsman-vs-zvi-mowshowitz
 title: 'Round 3: Alex Shvartsman vs Zvi Mowshowitz'
 published: null
 column_slug: null

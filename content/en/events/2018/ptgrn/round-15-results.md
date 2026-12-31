@@ -2,7 +2,6 @@
 id: z3nq8ntw
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-15-results
 title: Round 15 Results
 published: '2018-11-07'
 column_slug: null

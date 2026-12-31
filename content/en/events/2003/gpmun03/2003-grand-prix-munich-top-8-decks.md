@@ -2,7 +2,6 @@
 id: 8rykdj5c
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/2003-grand-prix-munich-top-8-decks
 title: 2003 Grand Prix Munich Top 8 Decks
 published: null
 column_slug: null

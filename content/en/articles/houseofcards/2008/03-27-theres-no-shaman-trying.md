@@ -2,7 +2,6 @@
 id: r2dn85k0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/03-27-theres-no-shaman-trying
 title: There's No Shaman Trying
 published: '2008-03-27'
 column_slug: houseofcards

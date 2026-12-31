@@ -2,7 +2,6 @@
 id: b19wfg8w
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/09-13-a-taste-of-lorwyn
 title: A Taste of Lorwyn
 published: '2007-09-13'
 column_slug: savortheflavor

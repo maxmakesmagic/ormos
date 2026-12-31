@@ -2,7 +2,6 @@
 id: 7tt8xxw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-the-perfect-journey
 title: 'Feature: The Perfect Journey'
 published: '2014-05-16'
 column_slug: event-coverage

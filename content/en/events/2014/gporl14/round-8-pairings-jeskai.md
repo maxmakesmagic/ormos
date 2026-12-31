@@ -2,7 +2,6 @@
 id: tarr6q4r
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-8-pairings-jeskai
 title: ROUND 8 PAIRINGS - JESKAI
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8j1sk3vh
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-6-results-3
 title: Round 6 Results
 published: null
 column_slug: null

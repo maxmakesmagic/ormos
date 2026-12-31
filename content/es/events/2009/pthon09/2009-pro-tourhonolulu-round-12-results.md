@@ -2,7 +2,6 @@
 id: ke9axxh8
 kind: event
 lang: es
-path: /es/events/2009/pthon09/2009-pro-tourhonolulu-round-12-results
 title: '2009 Pro Tour–Honolulu: Round 12 Results'
 published: '2009-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pm94zfpc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pm94zfpc
 title: オンスロート・リミテッドレビュー ：クレリック
 published: null
 column_slug: event-coverage

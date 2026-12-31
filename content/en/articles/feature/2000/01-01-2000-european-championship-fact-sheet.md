@@ -2,7 +2,6 @@
 id: b6he5tzv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2000-european-championship-fact-sheet
 title: 2000 European Championship Fact Sheet
 published: '2000-01-01'
 column_slug: feature

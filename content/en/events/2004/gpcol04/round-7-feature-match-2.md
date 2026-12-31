@@ -2,7 +2,6 @@
 id: cep2gv8p
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-7-feature-match-2
 title: 'Round 7 Feature Match:'
 published: null
 column_slug: null

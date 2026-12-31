@@ -2,7 +2,6 @@
 id: 7nbhk5hb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-san-diego-round-10-results
 title: Grand Prix San Diego Round 10 Results
 published: '2013-03-17'
 column_slug: event-coverage

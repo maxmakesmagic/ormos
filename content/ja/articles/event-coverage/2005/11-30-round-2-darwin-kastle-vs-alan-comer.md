@@ -2,7 +2,6 @@
 id: q08ynz6x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-2-darwin-kastle-vs-alan-comer
 title: 'Round 2: Darwin Kastle (アメリカ) vs. Alan Comer（アメリカ）'
 published: '2005-11-30'
 column_slug: event-coverage

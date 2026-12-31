@@ -2,7 +2,6 @@
 id: pqs572d3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/a-day-1-recap
 title: A Day 1 Recap
 published: null
 column_slug: event-coverage

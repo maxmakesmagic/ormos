@@ -2,7 +2,6 @@
 id: n82m4639
 kind: event
 lang: en
-path: /en/events/2017/gpbol17/top-stories-of-grand-prix-bologna-2017
 title: Top Stories of Grand Prix Bologna 2017
 published: '2017-05-08'
 column_slug: null

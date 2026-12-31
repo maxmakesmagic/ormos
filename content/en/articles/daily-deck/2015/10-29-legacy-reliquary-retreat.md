@@ -2,7 +2,6 @@
 id: wh1zcspc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-29-legacy-reliquary-retreat
 title: Legacy Reliquary Retreat
 published: '2015-10-29'
 column_slug: daily-deck

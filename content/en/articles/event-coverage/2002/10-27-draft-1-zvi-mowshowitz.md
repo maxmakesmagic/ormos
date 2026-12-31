@@ -2,7 +2,6 @@
 id: vsgagh59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-draft-1-zvi-mowshowitz
 title: 'Draft 1: Zvi Mowshowitz'
 published: '2002-10-27'
 column_slug: event-coverage

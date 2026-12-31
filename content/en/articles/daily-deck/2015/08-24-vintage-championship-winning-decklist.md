@@ -2,7 +2,6 @@
 id: r3072jbe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-24-vintage-championship-winning-decklist
 title: Vintage Championship Winning Decklist
 published: '2015-08-24'
 column_slug: daily-deck

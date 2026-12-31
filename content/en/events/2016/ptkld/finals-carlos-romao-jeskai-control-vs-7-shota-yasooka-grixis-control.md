@@ -2,7 +2,6 @@
 id: 83byhp14
 kind: event
 lang: en
-path: /en/events/2016/ptkld/finals-carlos-romao-jeskai-control-vs-7-shota-yasooka-grixis-control
 title: 'Finals: Carlos Romão (Jeskai Control) vs. [7] Shota Yasooka (Grixis Control)'
 published: '2016-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e4j5nc48
 kind: event
 lang: en
-path: /en/events/2016/modern-mocs-2016-07-24/modern-mocs
 title: Modern MOCS
 published: '2016-07-24'
 column_slug: null

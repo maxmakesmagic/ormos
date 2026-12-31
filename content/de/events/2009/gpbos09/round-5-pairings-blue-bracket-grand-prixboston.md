@@ -2,7 +2,6 @@
 id: pez7ea29
 kind: event
 lang: de
-path: /de/events/2009/gpbos09/round-5-pairings-blue-bracket-grand-prixboston
 title: Round 5 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

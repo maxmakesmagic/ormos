@@ -2,7 +2,6 @@
 id: 5xx9whwn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/10-31-odds-and-ends-kaladesh-part-3
 title: 'Odds and Ends: Kaladesh, Part 3'
 published: '2016-10-31'
 column_slug: makingmagic

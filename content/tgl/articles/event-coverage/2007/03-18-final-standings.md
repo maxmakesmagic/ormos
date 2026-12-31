@@ -2,7 +2,6 @@
 id: csgpa5s7
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-18-final-standings
 title: Final Standings
 published: '2007-03-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dj2gcz4k
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-15-standings
 title: Round 15 Standings
 published: '2018-11-21'
 column_slug: null

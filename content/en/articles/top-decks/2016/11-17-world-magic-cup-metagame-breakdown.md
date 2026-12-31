@@ -2,7 +2,6 @@
 id: 07drtsnn
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/11-17-world-magic-cup-metagame-breakdown
 title: World Magic Cup Metagame Breakdown
 published: '2016-11-17'
 column_slug: top-decks

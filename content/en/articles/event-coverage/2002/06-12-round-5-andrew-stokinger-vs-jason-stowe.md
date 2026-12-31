@@ -2,7 +2,6 @@
 id: txgfpjjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-round-5-andrew-stokinger-vs-jason-stowe
 title: 'Round 5: Andrew Stokinger vs. Jason Stowe'
 published: '2002-06-12'
 column_slug: event-coverage

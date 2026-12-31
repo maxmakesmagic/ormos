@@ -2,7 +2,6 @@
 id: r9675yyt
 kind: event
 lang: en
-path: /en/events/2018/ptrix/korey-mcduffie
 title: Korey McDuffie
 published: '2018-02-03'
 column_slug: null

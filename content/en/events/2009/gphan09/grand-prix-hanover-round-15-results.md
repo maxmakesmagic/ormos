@@ -2,7 +2,6 @@
 id: 766qby3b
 kind: event
 lang: en
-path: /en/events/2009/gphan09/grand-prix-hanover-round-15-results
 title: 'Grand-Prix Hanover: Round 15 Results'
 published: '2009-02-21'
 column_slug: null

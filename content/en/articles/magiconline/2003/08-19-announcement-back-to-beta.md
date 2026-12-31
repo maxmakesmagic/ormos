@@ -2,7 +2,6 @@
 id: x8zyrf18
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/08-19-announcement-back-to-beta
 title: 'Announcement: Back To Beta'
 published: '2003-08-19'
 column_slug: magiconline

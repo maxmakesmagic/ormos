@@ -2,7 +2,6 @@
 id: n12w5yyr
 kind: event
 lang: en
-path: /en/events/2007/usnat07/photo-feature-the-game-of-the-year
 title: 'Photo Feature: The Game of the Year'
 published: null
 column_slug: null

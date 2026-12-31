@@ -2,7 +2,6 @@
 id: sr79an8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-1-pairings
 title: Gateway Round 1 Pairings
 published: '2003-05-08'
 column_slug: event-coverage

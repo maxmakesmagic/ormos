@@ -2,7 +2,6 @@
 id: d8x5r0pz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-24-round-14-results
 title: Round 14 Results
 published: '2005-07-24'
 column_slug: event-coverage

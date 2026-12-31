@@ -2,7 +2,6 @@
 id: mp1sqq05
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-jon-finkel
 title: Jon Finkel
 published: '2013-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ht2kz7jn
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-21-the-basic-lands-of-shadows-over-innistrad
 title: The Basic Lands of Shadows over Innistrad
 published: '2016-03-21'
 column_slug: card-preview

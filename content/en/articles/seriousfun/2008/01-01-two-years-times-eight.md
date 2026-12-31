@@ -2,7 +2,6 @@
 id: 0a10rbxk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/01-01-two-years-times-eight
 title: Two Years, Times Eight
 published: '2008-01-01'
 column_slug: seriousfun

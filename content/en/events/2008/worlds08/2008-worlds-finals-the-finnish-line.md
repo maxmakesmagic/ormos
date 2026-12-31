@@ -2,7 +2,6 @@
 id: ck28nt1x
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-finals-the-finnish-line
 title: '2008 Worlds Finals: The Finnish Line'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bnnvkgwv
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-20-tempest-storyboard
 title: Tempest Storyboard
 published: '2002-12-20'
 column_slug: feature

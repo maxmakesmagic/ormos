@@ -2,7 +2,6 @@
 id: 1pn5n0ca
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-10-04'
 column_slug: null

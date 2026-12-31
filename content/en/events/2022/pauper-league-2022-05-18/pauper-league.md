@@ -2,7 +2,6 @@
 id: wv83sd0n
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-05-18/pauper-league
 title: Pauper League
 published: '2022-05-18'
 column_slug: null

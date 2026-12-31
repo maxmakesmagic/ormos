@@ -2,7 +2,6 @@
 id: 1dmt7bz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-round-5-feature-match-hideki-tsujimoto-vs-terry-soh
 title: Round 5 Feature Match - Hideki Tsujimoto vs Terry Soh
 published: '2014-01-26'
 column_slug: event-coverage

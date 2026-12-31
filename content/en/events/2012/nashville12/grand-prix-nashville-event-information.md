@@ -2,7 +2,6 @@
 id: 0mx7mbe1
 kind: event
 lang: en
-path: /en/events/2012/nashville12/grand-prix-nashville-event-information
 title: Grand Prix Nashville Event Information
 published: '2012-03-13'
 column_slug: null

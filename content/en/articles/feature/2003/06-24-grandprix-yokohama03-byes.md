@@ -2,7 +2,6 @@
 id: s977qn6s
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-24-grandprix-yokohama03-byes
 title: grandprix_yokohama03_byes
 published: '2003-06-24'
 column_slug: feature

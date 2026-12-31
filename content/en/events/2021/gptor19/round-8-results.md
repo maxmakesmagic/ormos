@@ -2,7 +2,6 @@
 id: pnv97s98
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-8-results
 title: Round 8 Results
 published: '2019-02-07'
 column_slug: null

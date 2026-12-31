@@ -2,7 +2,6 @@
 id: 679yqptc
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-06-2005-pro-tourlos-angeles
 title: 2005 Pro Tour–Los Angeles
 published: '2004-12-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c2ystfwf
 kind: article
 lang: en
-path: /en/articles/player-rewards/2026/08-03-player-rewards
 title: 'Magic Online Player Rewards: August 3, 2026'
 column_slug: player-rewards
 column: Player Rewards

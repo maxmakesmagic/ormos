@@ -2,7 +2,6 @@
 id: gy4bjbma
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-08-keeping-it-current
 title: Keeping It Current
 published: '2002-04-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kg67fyke
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-11-ravnica-sketch-choices
 title: Ravnica Sketch Choices
 published: '2005-10-11'
 column_slug: arcana

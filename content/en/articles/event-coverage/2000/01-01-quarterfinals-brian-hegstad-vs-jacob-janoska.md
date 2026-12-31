@@ -2,7 +2,6 @@
 id: 1z9fvv9n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-brian-hegstad-vs-jacob-janoska
 title: Quarterfinals - Brian Hegstad vs Jacob Janoska
 published: '2000-01-01'
 column_slug: event-coverage

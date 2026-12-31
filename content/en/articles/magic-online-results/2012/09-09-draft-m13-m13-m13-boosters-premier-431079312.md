@@ -2,7 +2,6 @@
 id: 9tdzvdwt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/09-09-draft-m13-m13-m13-boosters-premier-431079312
 title: 'Draft M13 M13 M13 Boosters Premier #431079312'
 published: '2012-09-09'
 column_slug: magic-online-results

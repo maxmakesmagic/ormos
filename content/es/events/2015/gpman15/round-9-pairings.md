@@ -2,7 +2,6 @@
 id: dpw5efxm
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-01-03'
 column_slug: null

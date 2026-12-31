@@ -2,7 +2,6 @@
 id: 0pv3gars
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-1-white-standings
 title: Grand Prix-Nashville Round 1 White Standings
 published: '2010-11-20'
 column_slug: null

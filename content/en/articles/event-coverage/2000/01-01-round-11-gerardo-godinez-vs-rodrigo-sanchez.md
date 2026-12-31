@@ -2,7 +2,6 @@
 id: h7cdks3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-gerardo-godinez-vs-rodrigo-sanchez
 title: 'Round 11: Gerardo Godinez vs. Rodrigo Sanchez'
 published: '2000-01-01'
 column_slug: event-coverage

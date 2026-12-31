@@ -2,7 +2,6 @@
 id: 39hmj4yy
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/day-1-highlights-of-grand-prix-warsaw-2017
 title: Day 1 Highlights of Grand Prix Warsaw 2017
 published: '2017-11-11'
 column_slug: null

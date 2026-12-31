@@ -2,7 +2,6 @@
 id: tafcp2cd
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-08-24'
 column_slug: null

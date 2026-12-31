@@ -2,7 +2,6 @@
 id: 0ydyvej6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-attendance-statistics
 title: Attendance Statistics
 published: '2000-01-01'
 column_slug: feature

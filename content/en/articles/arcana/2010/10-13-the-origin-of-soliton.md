@@ -2,7 +2,6 @@
 id: 78n013e3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-13-the-origin-of-soliton
 title: The Origin of Soliton
 published: '2010-10-13'
 column_slug: arcana

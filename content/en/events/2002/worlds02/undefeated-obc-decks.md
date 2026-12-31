@@ -2,7 +2,6 @@
 id: wnprvhvk
 kind: event
 lang: en
-path: /en/events/2002/worlds02/undefeated-obc-decks
 title: Undefeated OBC Decks
 published: null
 column_slug: null

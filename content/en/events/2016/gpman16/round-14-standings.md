@@ -2,7 +2,6 @@
 id: 29xcpqw8
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-29'
 column_slug: null

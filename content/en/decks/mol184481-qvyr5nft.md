@@ -2,7 +2,6 @@
 id: qvyr5nft
 kind: deck
 lang: en
-path: /en/decks/mol184481-qvyr5nft
 title: Magic Online Premier Event Top 8 Decklists (mol184481)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: zamxayvw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-08-standard-premier-552745913
 title: 'Standard Premier #552745913'
 published: '2013-06-08'
 column_slug: magic-online-results

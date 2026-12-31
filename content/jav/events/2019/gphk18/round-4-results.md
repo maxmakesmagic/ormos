@@ -2,7 +2,6 @@
 id: 5xkt3jev
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-4-results
 title: Round 4 Results
 published: '2018-09-11'
 column_slug: null

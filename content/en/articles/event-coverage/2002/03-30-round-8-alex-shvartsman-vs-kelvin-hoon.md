@@ -2,7 +2,6 @@
 id: t1rw8fst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-8-alex-shvartsman-vs-kelvin-hoon
 title: 'Round 8: Alex Shvartsman vs. Kelvin Hoon'
 published: '2002-03-30'
 column_slug: event-coverage

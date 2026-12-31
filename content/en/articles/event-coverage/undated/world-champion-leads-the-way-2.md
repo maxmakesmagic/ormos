@@ -2,7 +2,6 @@
 id: r3rbvvn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/world-champion-leads-the-way-2
 title: World Champion Leads the Way!
 published: null
 column_slug: event-coverage

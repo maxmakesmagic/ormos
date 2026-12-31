@@ -2,7 +2,6 @@
 id: 6re0d6tn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-4-jean-denis-lacourse-vs-geordie-tait
 title: 'Round 4: Jean-Denis Lacourse vs. Geordie Tait'
 published: '2002-06-14'
 column_slug: event-coverage

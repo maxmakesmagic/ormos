@@ -2,7 +2,6 @@
 id: k64dfje1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/10-16-grand-prix-brisbane-2011-final-standings
 title: Grand Prix Brisbane 2011 Final Standings
 published: '2011-10-16'
 column_slug: event-coverage

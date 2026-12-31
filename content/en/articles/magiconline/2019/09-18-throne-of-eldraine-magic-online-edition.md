@@ -2,7 +2,6 @@
 id: 6e5dvyjx
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition
 title: 'Throne of Eldraine: Magic Online Edition'
 published: '2019-09-18'
 column_slug: magiconline

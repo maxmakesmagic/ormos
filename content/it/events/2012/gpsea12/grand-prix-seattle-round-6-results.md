@@ -2,7 +2,6 @@
 id: yxpfst49
 kind: event
 lang: it
-path: /it/events/2012/gpsea12/grand-prix-seattle-round-6-results
 title: Grand Prix Seattle Round 6 Results
 published: '2012-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 95dqv0yt
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/02-26-amonkhet-rptq-decklists-plano
 title: Amonkhet RPTQ Decklists Plano
 published: '2017-02-26'
 column_slug: rptq-top-8-decklists

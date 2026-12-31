@@ -2,7 +2,6 @@
 id: b9qs5n6v
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-10-standings
 title: Grand Prix Ghent Round 10 Standings
 published: '2012-07-22'
 column_slug: null

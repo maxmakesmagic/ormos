@@ -2,7 +2,6 @@
 id: fdphapcj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/07-15-playing-to-type-1
 title: Playing to Type 1
 published: '2002-07-15'
 column_slug: makingmagic

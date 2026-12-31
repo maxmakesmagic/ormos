@@ -2,7 +2,6 @@
 id: nnc9bjb4
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-03-13-1/standard-daily
 title: Standard Daily
 published: '2015-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4g4scbxw
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-14-what-i-love-about-magic-the-art
 title: 'What I Love About Magic: The Art'
 published: '2017-02-14'
 column_slug: uncategorised

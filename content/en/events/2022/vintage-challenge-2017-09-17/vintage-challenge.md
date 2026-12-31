@@ -2,7 +2,6 @@
 id: bf052pk5
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2017-09-17/vintage-challenge
 title: Vintage Challenge
 published: '2017-09-17'
 column_slug: null

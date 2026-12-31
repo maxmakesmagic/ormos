@@ -2,7 +2,6 @@
 id: m37sdxnm
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-05-27'
 column_slug: null

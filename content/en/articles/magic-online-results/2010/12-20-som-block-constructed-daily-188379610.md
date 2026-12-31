@@ -2,7 +2,6 @@
 id: sryezycs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-20-som-block-constructed-daily-188379610
 title: 'SOM Block Constructed Daily #188379610'
 published: '2010-12-20'
 column_slug: magic-online-results

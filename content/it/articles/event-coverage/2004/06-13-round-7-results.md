@@ -2,7 +2,6 @@
 id: cgtt06nd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-7-results
 title: Round 7 Results
 published: '2004-06-13'
 column_slug: event-coverage

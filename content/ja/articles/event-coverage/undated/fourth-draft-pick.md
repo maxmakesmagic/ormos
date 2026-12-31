@@ -2,7 +2,6 @@
 id: 63aa3eny
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/fourth-draft-pick
 title: Fourth Draft Pick ：吉井達郎
 published: null
 column_slug: event-coverage

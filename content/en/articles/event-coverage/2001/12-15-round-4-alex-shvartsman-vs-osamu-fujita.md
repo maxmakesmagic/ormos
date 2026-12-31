@@ -2,7 +2,6 @@
 id: wjqjxm7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-4-alex-shvartsman-vs-osamu-fujita
 title: 'Round 4: Alex Shvartsman vs. Osamu Fujita'
 published: '2001-12-15'
 column_slug: event-coverage

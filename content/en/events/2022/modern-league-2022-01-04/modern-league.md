@@ -2,7 +2,6 @@
 id: nw1j331g
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-01-04/modern-league
 title: Modern League
 published: '2022-01-04'
 column_slug: null

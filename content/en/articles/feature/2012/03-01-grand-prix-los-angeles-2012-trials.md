@@ -2,7 +2,6 @@
 id: 12p4fsx2
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-01-grand-prix-los-angeles-2012-trials
 title: Grand Prix Los Angeles 2012 Trials
 published: '2012-03-01'
 column_slug: feature

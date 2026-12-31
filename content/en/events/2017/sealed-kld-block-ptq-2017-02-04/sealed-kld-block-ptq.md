@@ -2,7 +2,6 @@
 id: jx9phybj
 kind: event
 lang: en
-path: /en/events/2017/sealed-kld-block-ptq-2017-02-04/sealed-kld-block-ptq
 title: Sealed KLD Block PTQ
 published: '2017-02-04'
 column_slug: null

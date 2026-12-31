@@ -2,7 +2,6 @@
 id: 7z0ypdbw
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

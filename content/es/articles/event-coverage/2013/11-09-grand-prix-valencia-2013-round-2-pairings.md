@@ -2,7 +2,6 @@
 id: xsmzk1c8
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-2-pairings
 title: Grand Prix Valencia 2013 Round 2 Pairings
 published: '2013-11-09'
 column_slug: event-coverage

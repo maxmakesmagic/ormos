@@ -2,7 +2,6 @@
 id: 04vyxe3w
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2019-12-19/standard-league
 title: Standard League
 published: '2019-12-19'
 column_slug: null

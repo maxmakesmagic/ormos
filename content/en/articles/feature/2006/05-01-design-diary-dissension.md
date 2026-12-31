@@ -2,7 +2,6 @@
 id: 9bpyrex7
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-01-design-diary-dissension
 title: 'Design Diary: Dissension'
 published: '2006-05-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rt923mwj
 kind: event
 lang: en
-path: /en/events/2020/legacy-constructed-league-2016-04-09/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2kdj085g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/08-01-state-of-design-2022
 title: State of Design 2022
 published: '2022-08-01'
 column_slug: makingmagic

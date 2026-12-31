@@ -2,7 +2,6 @@
 id: 1f6r74d8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/08-31-country-breakdown
 title: Country Breakdown
 published: '2015-08-31'
 column_slug: event-coverage

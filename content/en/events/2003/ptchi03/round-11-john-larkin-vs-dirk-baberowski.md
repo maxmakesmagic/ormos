@@ -2,7 +2,6 @@
 id: xaz4ht8c
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-11-john-larkin-vs-dirk-baberowski
 title: 'Round 11: John Larkin vs. Dirk Baberowski'
 published: null
 column_slug: null

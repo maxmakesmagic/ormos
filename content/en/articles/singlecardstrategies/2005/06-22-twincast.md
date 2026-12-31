@@ -2,7 +2,6 @@
 id: x6dmzx07
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/06-22-twincast
 title: Twincast
 published: '2005-06-22'
 column_slug: singlecardstrategies

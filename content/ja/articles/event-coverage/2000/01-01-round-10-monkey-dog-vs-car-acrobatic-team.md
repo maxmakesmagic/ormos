@@ -2,7 +2,6 @@
 id: w7dbnybw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-monkey-dog-vs-car-acrobatic-team
 title: 'Round 10: Monkey Dog vs. Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

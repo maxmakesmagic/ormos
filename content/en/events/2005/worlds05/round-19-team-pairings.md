@@ -2,7 +2,6 @@
 id: xp8taz5s
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-19-team-pairings
 title: Round 19 (Team) Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8wfwjz5t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/05-23-grand-prix-barcelona-round-2-pairings-green-bracket
 title: 'Grand-Prix Barcelona: Round 2 Pairings (Green Bracket)'
 published: '2009-05-23'
 column_slug: event-coverage

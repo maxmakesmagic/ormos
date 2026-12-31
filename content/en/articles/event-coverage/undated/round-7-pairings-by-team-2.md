@@ -2,7 +2,6 @@
 id: v7gtppjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-pairings-by-team-2
 title: Round 7 Pairings (by Team)
 published: null
 column_slug: event-coverage

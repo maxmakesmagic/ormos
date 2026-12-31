@@ -2,7 +2,6 @@
 id: 2cda5mvq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/04-28-developing-embalm-and-aftermath
 title: Developing Embalm and Aftermath
 published: '2017-04-28'
 column_slug: latestdevelopments

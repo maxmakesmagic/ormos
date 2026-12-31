@@ -2,7 +2,6 @@
 id: hwae8vvq
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/07-24-salvaging-your-2xm-draft
 title: Salvaging Your 2XM Draft
 published: '2020-07-24'
 column_slug: card-preview

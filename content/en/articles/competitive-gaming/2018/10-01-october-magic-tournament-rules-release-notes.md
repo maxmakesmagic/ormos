@@ -2,7 +2,6 @@
 id: 1aggjc2e
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/10-01-october-magic-tournament-rules-release-notes
 title: October Magic Tournament Rules Release Notes
 published: '2018-10-01'
 column_slug: competitive-gaming

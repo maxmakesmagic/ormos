@@ -2,7 +2,6 @@
 id: 1vn20zgp
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-ten-feature-match
 title: 'Round Ten Feature Match:'
 published: null
 column_slug: null

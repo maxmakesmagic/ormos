@@ -2,7 +2,6 @@
 id: jvygvc2v
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-8-standings-green-bracket
 title: Round 8 Standings (Green Bracket)
 published: null
 column_slug: null

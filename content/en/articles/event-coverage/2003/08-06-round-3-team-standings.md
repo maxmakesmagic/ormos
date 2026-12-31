@@ -2,7 +2,6 @@
 id: dmd8yspx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-3-team-standings
 title: Round 3 Team Standings
 published: '2003-08-06'
 column_slug: event-coverage

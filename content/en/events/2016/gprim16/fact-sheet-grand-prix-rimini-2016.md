@@ -2,7 +2,6 @@
 id: tde50tk7
 kind: event
 lang: en
-path: /en/events/2016/gprim16/fact-sheet-grand-prix-rimini-2016
 title: FACT SHEET GRAND PRIX RIMINI 2016
 published: null
 column_slug: null

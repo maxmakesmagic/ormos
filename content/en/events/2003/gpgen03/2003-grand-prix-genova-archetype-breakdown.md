@@ -2,7 +2,6 @@
 id: 4j55kqke
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/2003-grand-prix-genova-archetype-breakdown
 title: 2003 Grand Prix Genova Archetype Breakdown
 published: null
 column_slug: null

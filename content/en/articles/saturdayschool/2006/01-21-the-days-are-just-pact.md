@@ -2,7 +2,6 @@
 id: mrmeeeme
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/01-21-the-days-are-just-pact
 title: The Days are Just Pact
 published: '2006-01-21'
 column_slug: saturdayschool

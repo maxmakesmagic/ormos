@@ -2,7 +2,6 @@
 id: j49d9705
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

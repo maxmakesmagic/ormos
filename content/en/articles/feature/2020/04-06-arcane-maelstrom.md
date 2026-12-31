@@ -2,7 +2,6 @@
 id: k3sjea7n
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-06-arcane-maelstrom
 title: Arcane Maelstrom
 published: '2020-04-06'
 column_slug: feature

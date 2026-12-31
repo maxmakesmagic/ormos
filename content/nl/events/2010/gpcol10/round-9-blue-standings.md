@@ -2,7 +2,6 @@
 id: 9ncf14jb
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-9-blue-standings
 title: Round 9 Blue Standings
 published: '2010-07-31'
 column_slug: null

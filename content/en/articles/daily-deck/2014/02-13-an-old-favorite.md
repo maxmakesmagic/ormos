@@ -2,7 +2,6 @@
 id: mbjq91kr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-13-an-old-favorite
 title: An Old Favorite
 published: '2014-02-13'
 column_slug: daily-deck

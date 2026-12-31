@@ -2,7 +2,6 @@
 id: h51qr2hh
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-feature-inside-the-draft-with-sebastian-thaler
 title: 'Video Feature: Inside the Draft with Sebastian Thaler'
 published: '2011-09-03'
 column_slug: null

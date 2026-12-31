@@ -2,7 +2,6 @@
 id: abjaad3a
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists
 title: 2005 Champs Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d7jycjse
 kind: event
 lang: en
-path: /en/events/2014/sealed-ktk-block-champ-qual-2014-11-16-2/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tktrea4a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/07-22-epic-developments
 title: Epic Developments
 published: '2005-07-22'
 column_slug: latestdevelopments

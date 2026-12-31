@@ -2,7 +2,6 @@
 id: 25wty7wp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-29-2003-france-national-championships-photo-coverage
 title: 2003 France National Championships Photo Coverage
 published: '2003-04-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5hkwb759
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/core-set-seventh-edition-card-set-archive-products-game-info
 title: CORE SET SEVENTH EDITION - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

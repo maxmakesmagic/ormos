@@ -2,7 +2,6 @@
 id: a5wf000s
 kind: article
 lang: fr
-path: /fr/articles/feature/2003/01-14-for-they-are-legions
 title: Et ils vinrent par Légions
 published: '2003-01-20'
 column_slug: feature

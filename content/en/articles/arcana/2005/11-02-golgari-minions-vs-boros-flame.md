@@ -2,7 +2,6 @@
 id: s0b2d42v
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-02-golgari-minions-vs-boros-flame
 title: Golgari minions vs. Boros flame
 published: '2005-11-02'
 column_slug: arcana

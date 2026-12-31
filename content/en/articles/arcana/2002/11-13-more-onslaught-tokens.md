@@ -2,7 +2,6 @@
 id: 602xxfyg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-13-more-onslaught-tokens
 title: More Onslaught tokens
 published: '2002-11-13'
 column_slug: arcana

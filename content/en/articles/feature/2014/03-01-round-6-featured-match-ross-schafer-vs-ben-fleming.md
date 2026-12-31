@@ -2,7 +2,6 @@
 id: 4rak4n4n
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-round-6-featured-match-ross-schafer-vs-ben-fleming
 title: ROUND 6 FEATURED MATCH - ROSS SCHAFER VS. BEN FLEMING
 published: '2014-03-01'
 column_slug: feature

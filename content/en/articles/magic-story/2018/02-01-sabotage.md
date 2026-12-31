@@ -2,7 +2,6 @@
 id: t3y0rfn2
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/02-01-sabotage
 title: Sabotage
 published: '2018-02-01'
 column_slug: magic-story

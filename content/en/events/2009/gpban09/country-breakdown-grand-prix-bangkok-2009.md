@@ -2,7 +2,6 @@
 id: nkadyjvb
 kind: event
 lang: en
-path: /en/events/2009/gpban09/country-breakdown-grand-prix-bangkok-2009
 title: 'Country Breakdown: Grand Prix Bangkok 2009'
 published: '2009-07-17'
 column_slug: null

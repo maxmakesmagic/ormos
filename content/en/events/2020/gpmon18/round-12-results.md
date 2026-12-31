@@ -2,7 +2,6 @@
 id: 2q4g95pz
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-12-results
 title: Round 12 Results
 published: '2018-10-04'
 column_slug: null

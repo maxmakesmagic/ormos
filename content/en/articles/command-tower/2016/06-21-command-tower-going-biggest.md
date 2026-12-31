@@ -2,7 +2,6 @@
 id: 14q9d3dg
 kind: article
 lang: en
-path: /en/articles/command-tower/2016/06-21-command-tower-going-biggest
 title: 'Command Tower: Going Biggest'
 published: '2016-06-21'
 column_slug: command-tower

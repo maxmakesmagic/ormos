@@ -2,7 +2,6 @@
 id: 3t3qn3wy
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-schedule
 title: 2006 Magic Invitational Schedule
 published: null
 column_slug: null

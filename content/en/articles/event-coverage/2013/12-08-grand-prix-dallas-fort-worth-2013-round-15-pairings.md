@@ -2,7 +2,6 @@
 id: myhb1a8c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-08-grand-prix-dallas-fort-worth-2013-round-15-pairings
 title: Grand Prix Dallas-Fort Worth 2013 Round 15 Pairings
 published: '2013-12-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d8v8dpgj
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 10njtv9t
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/02-14-its-beginning-to-look-a-lot-like-gatecrash
 title: It's Beginning to Look a Lot Like Gatecrash
 published: '2013-02-14'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: qpy5bh24
 kind: article
 lang: en
-path: /en/articles/faq/2003/05-17-odyssey-frequently-asked-questions
 title: Odyssey Frequently Asked Questions
 published: '2003-05-17'
 column_slug: faq

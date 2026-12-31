@@ -2,7 +2,6 @@
 id: 0qq08z9b
 kind: article
 lang: en
-path: /en/articles/feature/2020/11-05-commander-legends-commander-decklists
 title: Commander Legends Commander Decklists
 published: '2020-11-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xytbwrza
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/draft-2-pods-10
 title: Draft 2 Pods
 published: null
 column_slug: null

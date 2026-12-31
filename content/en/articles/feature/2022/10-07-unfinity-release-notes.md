@@ -2,7 +2,6 @@
 id: 891kn2w0
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-07-unfinity-release-notes
 title: Unfinity Release Notes
 published: '2022-10-07'
 column_slug: feature

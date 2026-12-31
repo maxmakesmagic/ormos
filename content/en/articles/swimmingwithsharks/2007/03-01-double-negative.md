@@ -2,7 +2,6 @@
 id: 9swcb0gt
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/03-01-double-negative
 title: Double Negative
 published: '2007-03-01'
 column_slug: swimmingwithsharks

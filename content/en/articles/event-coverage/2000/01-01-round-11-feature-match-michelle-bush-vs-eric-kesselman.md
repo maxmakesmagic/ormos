@@ -2,7 +2,6 @@
 id: hy4fdryd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-michelle-bush-vs-eric-kesselman
 title: 'Round 11 Feature Match: Michelle Bush vs. Eric Kesselman'
 published: '2000-01-01'
 column_slug: event-coverage

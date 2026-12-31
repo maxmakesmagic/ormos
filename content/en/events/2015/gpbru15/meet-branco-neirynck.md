@@ -2,7 +2,6 @@
 id: af0retby
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/meet-branco-neirynck
 title: Meet Branco Neirynck
 published: '2015-11-14'
 column_slug: null

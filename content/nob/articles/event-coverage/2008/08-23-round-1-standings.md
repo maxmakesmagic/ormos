@@ -2,7 +2,6 @@
 id: zpgvvwqs
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-1-standings
 title: Round 1 Standings
 published: '2008-08-23'
 column_slug: event-coverage

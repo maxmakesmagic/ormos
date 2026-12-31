@@ -2,7 +2,6 @@
 id: vsef15z4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-round-3-frank-karsten-vs-tsuyoshi-fujita-deck-masters-at-work
 title: 'Round 3: Frank Karsten vs. Tsuyoshi Fujita: Deck Masters at Work'
 published: '2005-05-06'
 column_slug: event-coverage

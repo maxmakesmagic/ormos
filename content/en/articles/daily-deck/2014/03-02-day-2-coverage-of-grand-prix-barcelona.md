@@ -2,7 +2,6 @@
 id: pkfqzg3p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-day-2-coverage-of-grand-prix-barcelona
 title: Day 2 Coverage of Grand Prix Barcelona
 published: '2014-03-02'
 column_slug: daily-deck

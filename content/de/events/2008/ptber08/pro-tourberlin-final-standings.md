@@ -2,7 +2,6 @@
 id: 1wspbxf7
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-final-standings
 title: Pro Tour–Berlin Final Standings
 published: null
 column_slug: null

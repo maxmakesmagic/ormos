@@ -2,7 +2,6 @@
 id: 0mctr7jz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/05-28-not-my-type
 title: Not My Type
 published: '2014-05-28'
 column_slug: from-the-lab

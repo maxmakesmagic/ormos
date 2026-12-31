@@ -2,7 +2,6 @@
 id: 4h423cdv
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-24-new-player-tickets-and-updated-thursday-night-magic-online
 title: New Player Tickets and Updated Thursday Night Magic Online
 published: '2012-07-24'
 column_slug: magiconline

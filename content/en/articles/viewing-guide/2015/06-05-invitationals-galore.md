@@ -2,7 +2,6 @@
 id: nhdwka7k
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/06-05-invitationals-galore
 title: Invitationals Galore
 published: '2015-06-05'
 column_slug: viewing-guide

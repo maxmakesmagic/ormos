@@ -2,7 +2,6 @@
 id: c2gchqs2
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

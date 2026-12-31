@@ -2,7 +2,6 @@
 id: y208t43w
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-4-results
 title: Grand Prix Manila Round 4 Results
 published: '2012-06-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: htkt93xn
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-15-magicthe-gathering-combos
 title: MagicThe Gathering.Combos
 published: '2004-03-15'
 column_slug: feature

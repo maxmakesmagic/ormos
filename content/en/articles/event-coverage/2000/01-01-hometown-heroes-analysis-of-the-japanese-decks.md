@@ -2,7 +2,6 @@
 id: h44x415q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-hometown-heroes-analysis-of-the-japanese-decks
 title: 'Hometown Heroes: Analysis of the Japanese decks'
 published: '2000-01-01'
 column_slug: event-coverage

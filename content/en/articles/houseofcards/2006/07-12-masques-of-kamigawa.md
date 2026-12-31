@@ -2,7 +2,6 @@
 id: 314s3asn
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/07-12-masques-of-kamigawa
 title: Masques of Kamigawa
 published: '2006-07-12'
 column_slug: houseofcards

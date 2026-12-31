@@ -2,7 +2,6 @@
 id: qt3jstq3
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-4-24-paulo-vitor-damo-da-rosa-vs-2-mike-sigrist
 title: 'Round 4: (24) Paulo Vitor Damo da Rosa vs. (2) Mike Sigrist'
 published: '2015-08-27'
 column_slug: null

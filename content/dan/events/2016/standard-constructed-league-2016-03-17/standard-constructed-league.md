@@ -2,7 +2,6 @@
 id: cdc0v4v2
 kind: event
 lang: dan
-path: /dan/events/2016/standard-constructed-league-2016-03-17/standard-constructed-league
 title: Standard Constructed League
 published: '2016-03-17'
 column_slug: null

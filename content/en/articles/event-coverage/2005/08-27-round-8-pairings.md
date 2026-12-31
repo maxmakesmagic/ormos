@@ -2,7 +2,6 @@
 id: ncvcvjk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-round-8-pairings
 title: Round 8 Pairings
 published: '2005-08-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 07ewm1w3
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

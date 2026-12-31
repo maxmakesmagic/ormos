@@ -2,7 +2,6 @@
 id: wpttzxrw
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

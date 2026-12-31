@@ -2,7 +2,6 @@
 id: c35bftd6
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-8-pairings
 title: Round 8 Pairings
 published: '2018-06-29'
 column_slug: null

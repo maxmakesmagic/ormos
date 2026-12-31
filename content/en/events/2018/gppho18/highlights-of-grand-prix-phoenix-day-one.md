@@ -2,7 +2,6 @@
 id: g6yxx0t8
 kind: event
 lang: en
-path: /en/events/2018/gppho18/highlights-of-grand-prix-phoenix-day-one
 title: Highlights of Grand Prix Phoenix Day One
 published: '2018-03-18'
 column_slug: null

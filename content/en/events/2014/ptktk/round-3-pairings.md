@@ -2,7 +2,6 @@
 id: twe1a18z
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-10-10'
 column_slug: null

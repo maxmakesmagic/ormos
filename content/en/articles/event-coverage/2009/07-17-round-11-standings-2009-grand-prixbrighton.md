@@ -2,7 +2,6 @@
 id: 0v8p5b6j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-11-standings-2009-grand-prixbrighton
 title: 'Round 11 Standings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

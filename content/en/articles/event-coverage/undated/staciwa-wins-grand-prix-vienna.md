@@ -2,7 +2,6 @@
 id: sf2mg8c2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/staciwa-wins-grand-prix-vienna
 title: Staciwa Wins Grand Prix Vienna
 published: null
 column_slug: event-coverage

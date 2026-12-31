@@ -2,7 +2,6 @@
 id: 6fxhbqt2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-28-sketches-orochi-hatchery
 title: 'Sketches: Orochi Hatchery'
 published: '2004-10-28'
 column_slug: arcana

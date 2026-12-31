@@ -2,7 +2,6 @@
 id: gne6eh6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-thirteen-feature-match
 title: 'Round Thirteen Feature Match:'
 published: '2003-12-14'
 column_slug: event-coverage

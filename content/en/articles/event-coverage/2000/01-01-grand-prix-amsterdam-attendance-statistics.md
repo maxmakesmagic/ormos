@@ -2,7 +2,6 @@
 id: 5qj5nrnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-amsterdam-attendance-statistics
 title: Grand Prix Amsterdam Attendance Statistics
 published: '2000-01-01'
 column_slug: event-coverage

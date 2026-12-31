@@ -2,7 +2,6 @@
 id: 87g4tm04
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-87g4tm04
 title: Trial Winning Decklists
 published: 2018-09-15
 event_code: null

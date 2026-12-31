@@ -2,7 +2,6 @@
 id: 0ag8rbbn
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-11-standings
 title: Magic Online Championship Round 11 Standings
 published: '2013-02-23'
 column_slug: null

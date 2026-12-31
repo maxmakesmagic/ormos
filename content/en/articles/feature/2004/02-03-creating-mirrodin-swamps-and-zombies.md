@@ -2,7 +2,6 @@
 id: abjvhykp
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-03-creating-mirrodin-swamps-and-zombies
 title: 'Creating Mirrodin: Swamps and Zombies'
 published: '2004-02-03'
 column_slug: feature

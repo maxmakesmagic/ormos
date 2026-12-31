@@ -2,7 +2,6 @@
 id: ge4r8hya
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-10-10'
 column_slug: null

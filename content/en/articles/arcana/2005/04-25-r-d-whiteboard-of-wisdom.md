@@ -2,7 +2,6 @@
 id: 1ye6f3b9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-25-r-d-whiteboard-of-wisdom
 title: R&D Whiteboard of Wisdom
 published: '2005-04-25'
 column_slug: arcana

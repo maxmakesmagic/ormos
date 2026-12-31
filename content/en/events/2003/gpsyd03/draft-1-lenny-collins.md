@@ -2,7 +2,6 @@
 id: 9qs3jzdg
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/draft-1-lenny-collins
 title: 'Draft 1: Lenny Collins'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2ptcxrkv
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/round-4-willy-edel-vs-nicolas-morales
 title: 'Round 4: Willy Edel vs Nicolas Morales'
 published: '2015-08-29'
 column_slug: null

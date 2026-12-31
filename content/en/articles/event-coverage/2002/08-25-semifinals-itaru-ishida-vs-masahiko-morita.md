@@ -2,7 +2,6 @@
 id: 7aqgssk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-25-semifinals-itaru-ishida-vs-masahiko-morita
 title: 'Semifinals: Itaru Ishida vs. Masahiko Morita'
 published: '2002-08-25'
 column_slug: event-coverage

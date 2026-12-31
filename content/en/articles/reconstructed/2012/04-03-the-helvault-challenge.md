@@ -2,7 +2,6 @@
 id: j105dgy8
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/04-03-the-helvault-challenge
 title: The Helvault Challenge
 published: '2012-04-03'
 column_slug: reconstructed

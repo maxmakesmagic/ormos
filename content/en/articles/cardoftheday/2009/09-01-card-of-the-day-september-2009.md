@@ -2,7 +2,6 @@
 id: a42z4r0h
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/09-01-card-of-the-day-september-2009
 title: Card of the Day - September, 2009
 published: '2009-09-01'
 column_slug: cardoftheday

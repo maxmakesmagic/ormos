@@ -2,7 +2,6 @@
 id: 2px6je9j
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2019-04-27'
 column_slug: null

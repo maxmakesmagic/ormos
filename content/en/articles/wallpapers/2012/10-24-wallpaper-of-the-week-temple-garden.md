@@ -2,7 +2,6 @@
 id: 18an0rw2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-24-wallpaper-of-the-week-temple-garden
 title: 'Wallpaper of the Week: Temple Garden'
 published: '2012-10-24'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: pdhceq31
 kind: event
 lang: en
-path: /en/events/2002/euro02/draft-2-tom-van-de-logt
 title: 'Draft 2: Tom van de Logt'
 published: null
 column_slug: null

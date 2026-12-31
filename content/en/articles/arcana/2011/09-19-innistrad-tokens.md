@@ -2,7 +2,6 @@
 id: fpjbk7kp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-19-innistrad-tokens
 title: Innistrad Tokens
 published: '2011-09-19'
 column_slug: arcana

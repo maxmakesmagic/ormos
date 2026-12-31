@@ -2,7 +2,6 @@
 id: qp21etbm
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-2008-magic-world-championships-tournament-format
 title: 2008 Magic World Championships Tournament Format
 published: '2008-08-07'
 column_slug: feature

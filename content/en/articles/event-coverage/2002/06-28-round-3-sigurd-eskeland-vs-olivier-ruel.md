@@ -2,7 +2,6 @@
 id: fds2yp1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-3-sigurd-eskeland-vs-olivier-ruel
 title: 'Round 3: Sigurd Eskeland vs. Olivier Ruel'
 published: '2002-06-28'
 column_slug: event-coverage

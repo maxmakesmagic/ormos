@@ -2,7 +2,6 @@
 id: 4v287et9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-4v287et9
 title: Top 8 Decklists
 published: 2015-08-31
 event_code: null

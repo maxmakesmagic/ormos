@@ -2,7 +2,6 @@
 id: fracsbsj
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s72rctd0
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/04-24-league-ends-and-beginnings
 title: League Ends and Beginnings
 published: '2015-04-24'
 column_slug: viewing-guide

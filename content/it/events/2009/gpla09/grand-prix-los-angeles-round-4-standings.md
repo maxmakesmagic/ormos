@@ -2,7 +2,6 @@
 id: vkdybw6b
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-4-standings
 title: 'Grand-Prix Los Angeles: Round 4 Standings'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bj0cpb9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-1-john-taro-kageyama-vs-hiroki-yamazaki
 title: 'Feature Match Round 1: John Taro Kageyama vs. Hiroki Yamazaki'
 published: '2015-12-16'
 column_slug: event-coverage

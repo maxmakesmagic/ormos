@@ -2,7 +2,6 @@
 id: 20w23n7c
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-20-sketches-planar-guide
 title: 'Sketches: Planar Guide'
 published: '2003-03-20'
 column_slug: arcana

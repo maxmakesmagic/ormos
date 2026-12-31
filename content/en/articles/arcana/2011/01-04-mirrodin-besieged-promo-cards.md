@@ -2,7 +2,6 @@
 id: 749q7ysg
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-04-mirrodin-besieged-promo-cards
 title: Mirrodin Besieged Promo Cards
 published: '2011-01-04'
 column_slug: arcana

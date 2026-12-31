@@ -2,7 +2,6 @@
 id: jt3mtf8f
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-11-01'
 column_slug: null

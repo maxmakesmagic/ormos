@@ -2,7 +2,6 @@
 id: 7x0g1kxg
 kind: event
 lang: en
-path: /en/events/2019/standard-finals-2019-05-08/standard-finals
 title: Standard Finals
 published: '2019-05-08'
 column_slug: null

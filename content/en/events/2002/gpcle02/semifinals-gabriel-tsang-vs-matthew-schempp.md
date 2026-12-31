@@ -2,7 +2,6 @@
 id: td86d8qc
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/semifinals-gabriel-tsang-vs-matthew-schempp
 title: 'Semifinals: Gabriel Tsang vs. Matthew Schempp'
 published: null
 column_slug: null

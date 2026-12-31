@@ -2,7 +2,6 @@
 id: 8ww8yj4j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-12-standings
 title: Grand Prix Detroit 05 - Round 12 Standings
 published: '2005-04-24'
 column_slug: event-coverage

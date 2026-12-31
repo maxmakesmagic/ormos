@@ -2,7 +2,6 @@
 id: p0rnqs2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-12-standings
 title: Grand Prix Houston Round 12 Standings
 published: '2013-06-16'
 column_slug: event-coverage

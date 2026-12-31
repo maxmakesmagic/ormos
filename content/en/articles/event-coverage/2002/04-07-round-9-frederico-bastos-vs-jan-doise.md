@@ -2,7 +2,6 @@
 id: aw02aq37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-9-frederico-bastos-vs-jan-doise
 title: 'Round 9: Frederico Bastos vs. Jan Doise'
 published: '2002-04-07'
 column_slug: event-coverage

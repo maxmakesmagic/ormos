@@ -2,7 +2,6 @@
 id: 60pej7k0
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-1-standings
 title: Round 1 Standings
 published: '2010-09-11'
 column_slug: null

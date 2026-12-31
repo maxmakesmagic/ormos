@@ -2,7 +2,6 @@
 id: e02cmjz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-friday-5-p-m-standard-metagame-breakdown
 title: 'Friday, 5 p.m.: Standard Metagame Breakdown'
 published: '2011-08-19'
 column_slug: event-coverage

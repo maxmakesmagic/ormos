@@ -2,7 +2,6 @@
 id: qdhkd0fh
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-09-02'
 column_slug: null

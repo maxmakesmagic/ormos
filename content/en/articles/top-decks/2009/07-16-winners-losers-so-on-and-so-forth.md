@@ -2,7 +2,6 @@
 id: 5d002fwj
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/07-16-winners-losers-so-on-and-so-forth
 title: Winners, Losers, So On, and So Forth
 published: '2009-07-16'
 column_slug: top-decks

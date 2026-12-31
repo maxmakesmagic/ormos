@@ -2,7 +2,6 @@
 id: 6z4y3h4n
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/04-30-may-days
 title: May Days
 published: '2005-04-30'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: wckhv99n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-6-results
 title: Round 6 Results
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5t50ct88
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2ncw0ha5
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-6-eric-franz-vs-bob-maher
 title: 'Round 6: Eric Franz vs. Bob Maher'
 published: null
 column_slug: null

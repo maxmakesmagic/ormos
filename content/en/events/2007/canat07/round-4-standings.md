@@ -2,7 +2,6 @@
 id: 7dp6tbrz
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

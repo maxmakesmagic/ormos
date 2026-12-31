@@ -2,7 +2,6 @@
 id: fhanb5nh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-pairings-by-player-5
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

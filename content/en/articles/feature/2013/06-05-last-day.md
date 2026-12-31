@@ -2,7 +2,6 @@
 id: nnx8ctz3
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-05-last-day
 title: Last Day
 published: '2013-06-05'
 column_slug: feature

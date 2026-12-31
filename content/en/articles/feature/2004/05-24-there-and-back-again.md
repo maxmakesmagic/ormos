@@ -2,7 +2,6 @@
 id: 8japw8wr
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-24-there-and-back-again
 title: There and Back Again
 published: '2004-05-24'
 column_slug: feature

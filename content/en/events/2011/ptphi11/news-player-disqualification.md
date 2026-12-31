@@ -2,7 +2,6 @@
 id: n7renht8
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/news-player-disqualification
 title: 'News: Player Disqualification'
 published: '2011-09-03'
 column_slug: null

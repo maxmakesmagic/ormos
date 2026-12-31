@@ -2,7 +2,6 @@
 id: 1w6wqm9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-round-6-feature-match-lee-purslow-vs-daniel-royde
 title: 'Round 6: Feature Match - Lee Purslow vs. Daniel Royde'
 published: '2011-08-19'
 column_slug: event-coverage

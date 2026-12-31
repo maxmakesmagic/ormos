@@ -2,7 +2,6 @@
 id: 15281brf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/08-01-interlude-the-budget-saviors
 title: 'Interlude: The Budget Saviors'
 published: '2005-08-01'
 column_slug: buildingonabudget

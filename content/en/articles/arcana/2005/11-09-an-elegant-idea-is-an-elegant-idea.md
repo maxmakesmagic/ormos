@@ -2,7 +2,6 @@
 id: 131tj7bm
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-09-an-elegant-idea-is-an-elegant-idea
 title: An Elegant Idea is an Elegant Idea
 published: '2005-11-09'
 column_slug: arcana

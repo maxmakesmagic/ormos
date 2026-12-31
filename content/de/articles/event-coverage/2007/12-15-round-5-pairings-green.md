@@ -2,7 +2,6 @@
 id: 49xe85wc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: '2007-12-15'
 column_slug: event-coverage

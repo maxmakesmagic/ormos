@@ -2,7 +2,6 @@
 id: bnyymzas
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-15-goblin-warchief
 title: スカージカードプレヴュー：《ゴブリンの戦長/Goblin Warchief》
 published: '2003-05-15'
 column_slug: event-coverage

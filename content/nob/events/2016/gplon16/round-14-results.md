@@ -2,7 +2,6 @@
 id: kddq955h
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-10-08'
 column_slug: null

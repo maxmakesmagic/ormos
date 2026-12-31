@@ -2,7 +2,6 @@
 id: twbb9p4z
 kind: event
 lang: en
-path: /en/events/2006/gphama06/decklists-the-top-4-team-decks
 title: 'Decklists: The Top 4 Team Decks'
 published: null
 column_slug: null

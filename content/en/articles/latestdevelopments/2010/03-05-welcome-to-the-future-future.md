@@ -2,7 +2,6 @@
 id: dpbyvhg6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/03-05-welcome-to-the-future-future
 title: Welcome to the Future Future
 published: '2010-03-05'
 column_slug: latestdevelopments

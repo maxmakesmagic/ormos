@@ -2,7 +2,6 @@
 id: dvtwb18f
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-18-pro-tour-osaka
 title: Pro Tour - Osaka
 published: '2002-03-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0bxw5erd
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-02-round-1-pairings
 title: Round 1 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

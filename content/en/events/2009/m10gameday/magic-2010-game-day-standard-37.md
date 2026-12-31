@@ -2,7 +2,6 @@
 id: nw8mm9rw
 kind: event
 lang: en
-path: /en/events/2009/m10gameday/magic-2010-game-day-standard-37
 title: 'Magic 2010 Game Day: Standard'
 published: null
 column_slug: null

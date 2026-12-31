@@ -2,7 +2,6 @@
 id: 5g1nk9kj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/10-18-mechanical-color-pie-2021-changes
 title: Mechanical Color Pie 2021 Changes
 published: '2021-10-18'
 column_slug: makingmagic

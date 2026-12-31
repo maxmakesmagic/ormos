@@ -2,7 +2,6 @@
 id: s2nx27y1
 kind: story
 lang: en
-path: /story/planeswalkers/nahiri-lithomancer
 title: NAHIRI, THE LITHOMANCER
 published: null
 authors: []

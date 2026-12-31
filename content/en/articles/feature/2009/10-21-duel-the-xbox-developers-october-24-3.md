@@ -2,7 +2,6 @@
 id: cesa4rak
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-21-duel-the-xbox-developers-october-24-3
 title: 'Duel the Xbox Developers: October 24'
 published: '2009-10-21'
 column_slug: feature

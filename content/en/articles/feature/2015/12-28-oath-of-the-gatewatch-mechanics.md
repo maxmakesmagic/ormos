@@ -2,7 +2,6 @@
 id: 4b6vr7zz
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-28-oath-of-the-gatewatch-mechanics
 title: Oath of the Gatewatch Mechanics
 published: '2015-12-28'
 column_slug: feature

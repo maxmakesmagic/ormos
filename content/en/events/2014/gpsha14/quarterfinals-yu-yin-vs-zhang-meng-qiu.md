@@ -2,7 +2,6 @@
 id: qkzfv73n
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/quarterfinals-yu-yin-vs-zhang-meng-qiu
 title: 'QUARTERFINALS: YU YIN VS ZHANG MENG QIU'
 published: '2014-10-05'
 column_slug: null

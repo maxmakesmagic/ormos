@@ -2,7 +2,6 @@
 id: tkwd99vm
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-01-11'
 column_slug: null

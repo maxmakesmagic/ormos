@@ -2,7 +2,6 @@
 id: vmqmcejc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-grand-prix-taipei-coverage
 title: 2002 Grand Prix Taipei Coverage
 published: null
 column_slug: event-coverage

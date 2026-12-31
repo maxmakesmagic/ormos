@@ -2,7 +2,6 @@
 id: zdcptp1v
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-08-30/vintage-league
 title: Vintage League
 published: '2020-08-30'
 column_slug: null

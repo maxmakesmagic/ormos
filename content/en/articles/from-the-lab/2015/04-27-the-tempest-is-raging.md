@@ -2,7 +2,6 @@
 id: r28e4mnr
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/04-27-the-tempest-is-raging
 title: The Tempest is Raging
 published: '2015-04-27'
 column_slug: from-the-lab

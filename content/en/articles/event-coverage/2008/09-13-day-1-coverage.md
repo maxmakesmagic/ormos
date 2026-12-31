@@ -2,7 +2,6 @@
 id: 7m4w5knp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-13-day-1-coverage
 title: Day 1 Coverage
 published: '2008-09-13'
 column_slug: event-coverage

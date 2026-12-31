@@ -2,7 +2,6 @@
 id: 3yztn1cr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurround-9-feature-match
 title: Grand Prix-Kuala LumpurRound 9 Feature Match
 published: '2000-01-01'
 column_slug: feature

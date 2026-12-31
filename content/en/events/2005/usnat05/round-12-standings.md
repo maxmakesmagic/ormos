@@ -2,7 +2,6 @@
 id: a89475rb
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

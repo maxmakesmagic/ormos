@@ -2,7 +2,6 @@
 id: e2yf0s6h
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

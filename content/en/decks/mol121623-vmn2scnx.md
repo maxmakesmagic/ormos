@@ -2,7 +2,6 @@
 id: vmn2scnx
 kind: deck
 lang: en
-path: /en/decks/mol121623-vmn2scnx
 title: Magic Online Premier Event Top 8 Decklists (mol121623)
 published: null
 event_code: null

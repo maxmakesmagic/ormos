@@ -2,7 +2,6 @@
 id: t44p44td
 kind: event
 lang: cat
-path: /cat/events/2016/2016wc/final-standings
 title: Final Standings
 published: '2016-09-05'
 column_slug: null

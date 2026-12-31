@@ -2,7 +2,6 @@
 id: x820vrpq
 kind: event
 lang: en
-path: /en/events/2022/competitive-modern-constructed-league-2017-11-23/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-11-23'
 column_slug: null

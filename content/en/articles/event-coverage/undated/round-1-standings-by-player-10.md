@@ -2,7 +2,6 @@
 id: zgp9yca0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-standings-by-player-10
 title: Round 1 Standings (by Player)
 published: null
 column_slug: event-coverage

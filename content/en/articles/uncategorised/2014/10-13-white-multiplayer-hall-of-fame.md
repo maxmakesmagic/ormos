@@ -2,7 +2,6 @@
 id: ywwn1exp
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-13-white-multiplayer-hall-of-fame
 title: WHITE - MULTIPLAYER HALL OF FAME
 published: '2014-10-13'
 column_slug: uncategorised

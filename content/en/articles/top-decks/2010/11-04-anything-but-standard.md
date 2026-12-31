@@ -2,7 +2,6 @@
 id: 68r4abjh
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/11-04-anything-but-standard
 title: Anything but Standard
 published: '2010-11-04'
 column_slug: top-decks

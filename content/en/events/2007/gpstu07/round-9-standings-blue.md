@@ -2,7 +2,6 @@
 id: frfjg7zr
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/round-9-standings-blue
 title: Round 9 Standings (Blue)
 published: null
 column_slug: null

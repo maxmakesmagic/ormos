@@ -2,7 +2,6 @@
 id: t3zd0j5f
 kind: event
 lang: en
-path: /en/events/2011/philadelphia11-invitations/invitation-list-for-pro-tour-philadelphia-2011
 title: Invitation List for Pro Tour Philadelphia 2011
 published: null
 column_slug: null

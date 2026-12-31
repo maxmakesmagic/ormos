@@ -2,7 +2,6 @@
 id: hy6gfm03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-10-2008-grand-prixdenver-round-10-playerlist
 title: 2008 Grand Prix–Denver Round 10 Playerlist
 published: '2008-08-10'
 column_slug: event-coverage

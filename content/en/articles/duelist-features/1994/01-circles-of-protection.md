@@ -2,7 +2,6 @@
 id: '76130816'
 kind: article
 lang: en
-path: /en/articles/duelist-features/1994/01-circles-of-protection
 title: 'Circles of Protection: How to use them. How to beat them.'
 published: '1994'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: vbe0pqaa
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-06-03'
 column_slug: null

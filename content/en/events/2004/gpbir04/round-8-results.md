@@ -2,7 +2,6 @@
 id: adnj5pwy
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

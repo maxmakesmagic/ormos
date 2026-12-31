@@ -2,7 +2,6 @@
 id: gvht0der
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

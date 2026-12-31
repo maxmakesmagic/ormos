@@ -2,7 +2,6 @@
 id: yyyjf381
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/the-sheer-size-of-it
 title: THE SHEER SIZE OF IT
 published: '2014-11-15'
 column_slug: null

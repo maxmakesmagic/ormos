@@ -2,7 +2,6 @@
 id: adbhqrfj
 kind: event
 lang: de
-path: /de/events/2017/gpind17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yq3zpgjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-finals-luis-navas-rakdos-aggro-vs-matias-m-soler-gruul-monsters
 title: FINALS - LUIS NAVAS (RAKDOS AGGRO) VS. MATIAS M. SOLER (GRUUL MONSTERS)
 published: '2013-11-07'
 column_slug: event-coverage

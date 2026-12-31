@@ -2,7 +2,6 @@
 id: esm22d07
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

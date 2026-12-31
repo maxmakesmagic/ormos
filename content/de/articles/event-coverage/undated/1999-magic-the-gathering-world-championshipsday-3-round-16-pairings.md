@@ -2,7 +2,6 @@
 id: 5f2p36ts
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-3-round-16-pairings
 title: '1999 Magic: The Gathering World ChampionshipsDay 3 Round 16 Pairings'
 published: null
 column_slug: event-coverage

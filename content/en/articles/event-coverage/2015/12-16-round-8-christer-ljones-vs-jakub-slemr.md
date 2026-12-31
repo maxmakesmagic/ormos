@@ -2,7 +2,6 @@
 id: bcrnvw06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-christer-ljones-vs-jakub-slemr
 title: 'Round 8: Christer Ljones vs. Jakub Slemr'
 published: '2015-12-16'
 column_slug: event-coverage

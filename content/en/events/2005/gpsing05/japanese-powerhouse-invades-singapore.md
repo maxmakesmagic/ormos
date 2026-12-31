@@ -2,7 +2,6 @@
 id: vf2t0nvq
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/japanese-powerhouse-invades-singapore
 title: Japanese Powerhouse Invades Singapore!
 published: null
 column_slug: null

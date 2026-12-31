@@ -2,7 +2,6 @@
 id: wvk7cc6s
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-3-antoine-ruel-vs-gary-wise
 title: 'Round 3: Antoine Ruel vs. Gary Wise'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: znshrd11
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-the-2007-great-britain-national-championships
 title: Live Coverage of the 2007 Great Britain National Championships
 published: null
 column_slug: event-coverage

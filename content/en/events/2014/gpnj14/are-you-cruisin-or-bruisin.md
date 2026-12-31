@@ -2,7 +2,6 @@
 id: h49rrpgm
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/are-you-cruisin-or-bruisin
 title: ARE YOU CRUISIN' OR BRUISIN'?
 published: '2014-11-16'
 column_slug: null

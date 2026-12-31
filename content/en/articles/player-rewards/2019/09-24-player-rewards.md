@@ -2,7 +2,6 @@
 id: 89nspaaq
 kind: article
 lang: en
-path: /en/articles/player-rewards/2019/09-24-player-rewards
 title: 'Magic Online Player Rewards: September 24, 2019'
 column_slug: player-rewards
 column: Player Rewards

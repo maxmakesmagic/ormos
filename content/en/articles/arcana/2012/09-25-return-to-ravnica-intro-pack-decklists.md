@@ -2,7 +2,6 @@
 id: cdr46meg
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-25-return-to-ravnica-intro-pack-decklists
 title: Return to Ravnica Intro Pack Decklists
 published: '2012-09-25'
 column_slug: arcana

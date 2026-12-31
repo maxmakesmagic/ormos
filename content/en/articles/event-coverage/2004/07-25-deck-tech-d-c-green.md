@@ -2,7 +2,6 @@
 id: sa6tjer2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-deck-tech-d-c-green
 title: 'Deck Tech: D.C. Green'
 published: '2004-07-25'
 column_slug: event-coverage

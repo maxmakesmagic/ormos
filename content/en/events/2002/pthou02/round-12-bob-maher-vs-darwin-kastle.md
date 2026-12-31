@@ -2,7 +2,6 @@
 id: za62tbs8
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-12-bob-maher-vs-darwin-kastle
 title: 'Round 12: Bob Maher vs. Darwin Kastle'
 published: null
 column_slug: null

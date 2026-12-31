@@ -2,7 +2,6 @@
 id: 4zbphgpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-new-orleanscoverage
 title: 2000 Grand Prix New OrleansCoverage
 published: null
 column_slug: event-coverage

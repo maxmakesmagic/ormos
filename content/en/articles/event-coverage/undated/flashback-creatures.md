@@ -2,7 +2,6 @@
 id: eh213v96
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/flashback-creatures
 title: Flashback Creatures
 published: null
 column_slug: event-coverage

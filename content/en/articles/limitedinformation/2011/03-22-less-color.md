@@ -2,7 +2,6 @@
 id: 598wpfey
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/03-22-less-color
 title: Less Color
 published: '2011-03-22'
 column_slug: limitedinformation

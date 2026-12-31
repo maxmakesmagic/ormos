@@ -2,7 +2,6 @@
 id: 1p1zzvh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-round-13-tristan-gall-vs-sam-kissajukian
 title: 'Round 13: Tristan Gall vs. Sam Kissajukian'
 published: '2002-11-25'
 column_slug: event-coverage

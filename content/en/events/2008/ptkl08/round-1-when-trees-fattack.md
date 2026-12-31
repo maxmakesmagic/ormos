@@ -2,7 +2,6 @@
 id: zybhpjxa
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-1-when-trees-fattack
 title: 'Round 1: When Trees Fattack'
 published: null
 column_slug: null

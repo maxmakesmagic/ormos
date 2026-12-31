@@ -2,7 +2,6 @@
 id: 97dpbecq
 kind: event
 lang: en
-path: /en/events/2002/masters/2002-houston-masters-gateway-invitation-list
 title: 2002 Houston Masters Gateway Invitation List
 published: null
 column_slug: null

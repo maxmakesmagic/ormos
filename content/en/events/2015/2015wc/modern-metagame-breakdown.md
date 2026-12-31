@@ -2,7 +2,6 @@
 id: y232vnxp
 kind: event
 lang: en
-path: /en/events/2015/2015wc/modern-metagame-breakdown
 title: Modern Metagame Breakdown
 published: '2015-08-27'
 column_slug: null

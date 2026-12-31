@@ -2,7 +2,6 @@
 id: yfw50fgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-05-onslaught-limited-review-beasts
 title: 'Onslaught Limited Review: Beasts'
 published: '2003-03-05'
 column_slug: event-coverage

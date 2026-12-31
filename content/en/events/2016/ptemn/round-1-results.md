@@ -2,7 +2,6 @@
 id: 965drr3h
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-08-05'
 column_slug: null

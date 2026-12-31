@@ -2,7 +2,6 @@
 id: m00764ee
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-m00764ee
 title: TRIAL WINNING DECKLISTS
 published: 2014-12-13
 event_code: null

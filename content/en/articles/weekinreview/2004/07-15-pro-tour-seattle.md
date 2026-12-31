@@ -2,7 +2,6 @@
 id: 02ty8kys
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/07-15-pro-tour-seattle
 title: Pro Tour Seattle
 published: '2004-07-15'
 column_slug: weekinreview

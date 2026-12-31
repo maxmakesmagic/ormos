@@ -2,7 +2,6 @@
 id: nej32ywz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-7-pairings
 title: Round 7 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: at6gvz7m
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-06-grand-prix-kobe-event-information
 title: Grand Prix Kobe Event Information
 published: '2012-11-06'
 column_slug: feature

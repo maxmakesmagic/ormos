@@ -2,7 +2,6 @@
 id: jr166qys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-pro-tourberlin-day-1-decklists-i-m
 title: 'Pro Tour–Berlin Day 1 Decklists: I-M'
 published: '2008-11-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6t925sw6
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/11-02-getting-kitted-out-with-guilds-kits
 title: Getting Kitted Out with Guilds Kits
 published: '2018-11-02'
 column_slug: how-to-build

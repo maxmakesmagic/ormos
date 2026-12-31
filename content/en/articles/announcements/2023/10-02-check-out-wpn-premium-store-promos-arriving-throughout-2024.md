@@ -2,7 +2,6 @@
 id: je33wr25
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-02-check-out-wpn-premium-store-promos-arriving-throughout-2024
 title: Check Out WPN Premium Store Promos Arriving Throughout 2024
 published: '2023-10-02'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: wwc206p6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-12-fate-ful-stories-part-1
 title: Fate-ful Stories, Part 1
 published: '2014-01-12'
 column_slug: makingmagic

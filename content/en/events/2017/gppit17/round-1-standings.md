@@ -2,7 +2,6 @@
 id: 97v8aee6
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-02-11'
 column_slug: null

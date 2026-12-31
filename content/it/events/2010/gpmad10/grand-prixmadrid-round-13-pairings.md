@@ -2,7 +2,6 @@
 id: ex8g1g7b
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-13-pairings
 title: 'Grand Prix–Madrid: Round 13 Pairings'
 published: '2010-02-28'
 column_slug: null

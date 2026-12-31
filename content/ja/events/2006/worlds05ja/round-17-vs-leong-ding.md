@@ -2,7 +2,6 @@
 id: 8bqdkjj9
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-17-vs-leong-ding
 title: 'Round 17: 森 勝洋(東京) vs. Leong Ding(シンガポール)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2f4z9nr8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/08-19-some-kid
 title: Some Kid
 published: '2004-08-19'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: k6czwrdm
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-11-champions-of-kamigawa
 title: Champions of Kamigawa
 published: '2004-08-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ncmt8598
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/03-31-votre-premier-deck-combo
 title: Votre premier deck combo
 published: '2007-03-31'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: p1fghfzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-10-raul-perez-vs-antoine-ruel
 title: 'Round 10: Raul Perez vs. Antoine Ruel'
 published: '2003-02-23'
 column_slug: event-coverage

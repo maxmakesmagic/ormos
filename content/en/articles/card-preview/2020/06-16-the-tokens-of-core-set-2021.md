@@ -2,7 +2,6 @@
 id: p072ezex
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-16-the-tokens-of-core-set-2021
 title: The Tokens of Core Set 2021
 published: '2020-06-16'
 column_slug: card-preview

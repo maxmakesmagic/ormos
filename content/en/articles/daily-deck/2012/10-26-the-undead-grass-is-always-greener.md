@@ -2,7 +2,6 @@
 id: 6mk9y4rj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-26-the-undead-grass-is-always-greener
 title: The Undead Grass is Always Greener
 published: '2012-10-26'
 column_slug: daily-deck

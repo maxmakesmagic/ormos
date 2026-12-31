@@ -2,7 +2,6 @@
 id: pstjj956
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-11-results
 title: Grand Prix Vancouver Round 11 Results
 published: '2012-06-24'
 column_slug: null

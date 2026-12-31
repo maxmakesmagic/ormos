@@ -2,7 +2,6 @@
 id: mxbbex6e
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/08-11-commander-2017-edition
 title: Commander (2017 Edition)
 published: '2017-08-11'
 column_slug: card-image-gallery

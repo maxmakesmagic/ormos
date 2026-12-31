@@ -2,7 +2,6 @@
 id: kqft9kc1
 kind: article
 lang: en
-path: /en/articles/feature/2001/11-03-judge-points-odyssey
 title: 'JUDGE POINTS: Odyssey'
 published: '2001-11-03'
 column_slug: feature

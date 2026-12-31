@@ -2,7 +2,6 @@
 id: 6t7dzmgk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/10-24-hidden-information
 title: Hidden Information
 published: '2014-10-24'
 column_slug: latestdevelopments

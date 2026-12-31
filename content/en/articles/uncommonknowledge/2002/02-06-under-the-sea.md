@@ -2,7 +2,6 @@
 id: q4ppkqwq
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/02-06-under-the-sea
 title: Under the Sea
 published: '2002-02-06'
 column_slug: uncommonknowledge

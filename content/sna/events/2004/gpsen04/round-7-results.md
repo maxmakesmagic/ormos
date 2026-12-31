@@ -2,7 +2,6 @@
 id: js3dygfw
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

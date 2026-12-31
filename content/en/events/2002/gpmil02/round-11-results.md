@@ -2,7 +2,6 @@
 id: 8bnfzamd
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

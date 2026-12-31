@@ -2,7 +2,6 @@
 id: tg2eb80q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-final-standings
 title: Final Standings
 published: '2003-10-05'
 column_slug: event-coverage

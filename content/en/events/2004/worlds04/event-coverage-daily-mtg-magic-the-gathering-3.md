@@ -2,7 +2,6 @@
 id: 8c2draac
 kind: event
 lang: en
-path: /en/events/2004/worlds04/event-coverage-daily-mtg-magic-the-gathering-3
 title: 'Event Coverage : Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

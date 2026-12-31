@@ -2,7 +2,6 @@
 id: a9e704d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-11-top-8-draft-justin-schneider
 title: 'Top 8 Draft: Justin Schneider'
 published: '2001-03-11'
 column_slug: event-coverage

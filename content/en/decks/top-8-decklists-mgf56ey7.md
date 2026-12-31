@@ -2,7 +2,6 @@
 id: mgf56ey7
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-mgf56ey7
 title: TOP 8 DECKLISTS
 published: 2017-03-12
 event_code: null

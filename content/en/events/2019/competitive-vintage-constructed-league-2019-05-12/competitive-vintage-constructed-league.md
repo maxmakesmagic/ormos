@@ -2,7 +2,6 @@
 id: rjzm55rj
 kind: event
 lang: en
-path: /en/events/2019/competitive-vintage-constructed-league-2019-05-12/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2019-05-12'
 column_slug: null

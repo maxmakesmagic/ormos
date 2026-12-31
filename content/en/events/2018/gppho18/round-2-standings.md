@@ -2,7 +2,6 @@
 id: zb7grpy7
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-2-standings
 title: Round 2 Standings
 published: '2018-03-15'
 column_slug: null

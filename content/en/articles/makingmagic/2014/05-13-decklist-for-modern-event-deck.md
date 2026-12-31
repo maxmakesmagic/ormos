@@ -2,7 +2,6 @@
 id: kd21te0a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-13-decklist-for-modern-event-deck
 title: Decklist for Modern Event Deck
 published: '2014-05-13'
 column_slug: makingmagic

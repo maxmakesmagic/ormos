@@ -2,7 +2,6 @@
 id: cfvpj9z0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-3-pairings
 title: 'Round 3: Pairings'
 published: '2006-01-28'
 column_slug: event-coverage

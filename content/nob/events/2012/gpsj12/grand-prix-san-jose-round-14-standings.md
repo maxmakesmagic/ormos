@@ -2,7 +2,6 @@
 id: ge09admn
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-14-standings
 title: Grand Prix San Jose Round 14 Standings
 published: '2012-10-14'
 column_slug: null

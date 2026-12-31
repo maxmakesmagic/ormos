@@ -2,7 +2,6 @@
 id: 02gvjrvx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-11-draft-uz-uz-uz-boosters-champs-111415610
 title: 'Draft UZ UZ UZ Boosters Champs #111415610'
 published: '2010-04-11'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 3wtv52c1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-trey-van-cleave-vs-ryan-fuller
 title: 'Round 12 Feature Match: Trey van Cleave vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

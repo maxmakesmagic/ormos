@@ -2,7 +2,6 @@
 id: 58b19488
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-5-pairings
 title: Round 5 Pairings
 published: '2019-01-09'
 column_slug: null

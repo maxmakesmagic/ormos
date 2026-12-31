@@ -2,7 +2,6 @@
 id: qqpze1kt
 kind: deck
 lang: en
-path: /en/decks/stipulations-draft-decklists-qqpze1kt
 title: STIPULATIONS DRAFT DECKLISTS
 published: 2014-09-14
 event_code: null

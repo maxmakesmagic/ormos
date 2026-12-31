@@ -2,7 +2,6 @@
 id: tf0phb1r
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/results-round-12
 title: Results Round 12
 published: '2008-10-18'
 column_slug: null

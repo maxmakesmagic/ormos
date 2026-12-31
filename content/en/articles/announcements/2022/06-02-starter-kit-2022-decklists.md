@@ -2,7 +2,6 @@
 id: n10yw1jx
 kind: article
 lang: en
-path: /en/articles/announcements/2022/06-02-starter-kit-2022-decklists
 title: Starter Kit 2022 Decklists
 published: '2022-06-02'
 column_slug: announcements

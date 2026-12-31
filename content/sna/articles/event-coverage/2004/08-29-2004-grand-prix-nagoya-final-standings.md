@@ -2,7 +2,6 @@
 id: yte1tdy4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-final-standings
 title: 2004 Grand Prix Nagoya Final Standings
 published: '2004-08-29'
 column_slug: event-coverage

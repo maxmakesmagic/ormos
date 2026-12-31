@@ -2,7 +2,6 @@
 id: 0h28wr3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-news-update-on-disqualifications
 title: 'News: Update on Disqualifications'
 published: '2006-11-30'
 column_slug: event-coverage

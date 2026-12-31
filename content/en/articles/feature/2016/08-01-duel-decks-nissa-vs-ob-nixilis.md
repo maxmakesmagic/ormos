@@ -2,7 +2,6 @@
 id: rsbgr38s
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-01-duel-decks-nissa-vs-ob-nixilis
 title: 'Duel Decks: Nissa vs. Ob Nixilis'
 published: '2016-08-01'
 column_slug: feature

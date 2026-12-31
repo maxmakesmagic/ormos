@@ -2,7 +2,6 @@
 id: tzd3qa6c
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-2-results
 title: Round 2 Results
 published: '2010-07-02'
 column_slug: event-coverage

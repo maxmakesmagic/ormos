@@ -2,7 +2,6 @@
 id: k5nq9hkr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/05-27-building-on-a-budget-goblins
 title: Building On A Budget - Goblins
 published: '2003-05-27'
 column_slug: buildingonabudget

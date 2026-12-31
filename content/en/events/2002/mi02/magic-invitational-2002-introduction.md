@@ -2,7 +2,6 @@
 id: sakc3f9y
 kind: event
 lang: en
-path: /en/events/2002/mi02/magic-invitational-2002-introduction
 title: Magic Invitational 2002 Introduction
 published: null
 column_slug: null

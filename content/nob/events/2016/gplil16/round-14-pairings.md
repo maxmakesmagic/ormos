@@ -2,7 +2,6 @@
 id: 5a5b7fsp
 kind: event
 lang: nob
-path: /nob/events/2016/gplil16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-08-24'
 column_slug: null

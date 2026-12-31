@@ -2,7 +2,6 @@
 id: msc1s4ay
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-9-gabriel-nassif-vs-david-price
 title: 'Round 9: Gabriel Nassif vs. David Price'
 published: null
 column_slug: null

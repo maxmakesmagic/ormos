@@ -2,7 +2,6 @@
 id: 235jbqa4
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-04-twitch-chat-and-coveritlive-at-pro-tour-fate-reforged
 title: Twitch Chat and CoverItLive at Pro Tour Fate Reforged
 published: '2015-02-04'
 column_slug: feature

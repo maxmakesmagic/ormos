@@ -2,7 +2,6 @@
 id: x63ecg28
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-7-pairings
 title: Grand Prix Atlanta 2011 White Round 7 Pairings
 published: '2011-01-22'
 column_slug: event-coverage

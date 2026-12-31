@@ -2,7 +2,6 @@
 id: ceqznj76
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

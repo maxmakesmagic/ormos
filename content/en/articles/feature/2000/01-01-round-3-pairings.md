@@ -2,7 +2,6 @@
 id: rbtscp7e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-pairings
 title: Round 3 Pairings
 published: '2000-01-01'
 column_slug: feature

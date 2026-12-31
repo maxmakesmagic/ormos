@@ -2,7 +2,6 @@
 id: geg6q72b
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

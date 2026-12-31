@@ -2,7 +2,6 @@
 id: n6p05s0s
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-31-the-araba-kamigawas-crater-plains-2
 title: 'The Araba: Kamigawa''s Crater Plains'
 published: '2004-08-31'
 column_slug: arcana

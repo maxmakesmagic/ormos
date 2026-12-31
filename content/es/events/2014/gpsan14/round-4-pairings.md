@@ -2,7 +2,6 @@
 id: dk86t7bj
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kr6hg9as
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vy0tb2dk
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-6-pairings
 title: Grand Prix Singapore Round 6 Pairings
 published: '2011-06-04'
 column_slug: null

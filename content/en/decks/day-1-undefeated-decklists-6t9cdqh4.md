@@ -2,7 +2,6 @@
 id: 6t9cdqh4
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-6t9cdqh4
 title: Day 1 Undefeated Decklists
 published: 2015-02-15
 event_code: null

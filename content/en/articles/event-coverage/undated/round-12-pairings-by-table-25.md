@@ -2,7 +2,6 @@
 id: x9frfzzh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-pairings-by-table-25
 title: Round 12 Pairings (by Table)
 published: null
 column_slug: event-coverage

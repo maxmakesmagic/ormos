@@ -2,7 +2,6 @@
 id: 92803pz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-13-pairings
 title: Round 13 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

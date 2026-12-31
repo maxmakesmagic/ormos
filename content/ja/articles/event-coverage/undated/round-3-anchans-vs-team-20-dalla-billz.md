@@ -2,7 +2,6 @@
 id: 7mnwxhcf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-3-anchans-vs-team-20-dalla-billz
 title: 'Round 3: Anchans vs. Team $20 Dalla Billz'
 published: null
 column_slug: event-coverage

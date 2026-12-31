@@ -2,7 +2,6 @@
 id: m1490dfh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-31-lost-boys
 title: Lost Boys
 published: '2012-07-31'
 column_slug: daily-deck

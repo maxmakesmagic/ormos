@@ -2,7 +2,6 @@
 id: pfpsjd25
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-31-round-9-results
 title: Round 9 Results
 published: '2015-10-31'
 column_slug: event-coverage

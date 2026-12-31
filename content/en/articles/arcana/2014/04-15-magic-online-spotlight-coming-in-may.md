@@ -2,7 +2,6 @@
 id: 8gmkb95p
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-15-magic-online-spotlight-coming-in-may
 title: Magic Online Spotlight Coming in May
 published: '2014-04-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cdxy4apm
 kind: event
 lang: it
-path: /it/events/2007/07gameday/magic-the-gathering-worldwide-game-day
 title: 'Magic: The Gathering l’evento mondiale del Game Day parte'
 published: null
 column_slug: null

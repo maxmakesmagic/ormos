@@ -2,7 +2,6 @@
 id: gnmg4y8s
 kind: event
 lang: en
-path: /en/events/2016/gptok16/deck-tech-atarka-red
 title: 'Deck Tech: Atarka Red'
 published: '2016-05-08'
 column_slug: null

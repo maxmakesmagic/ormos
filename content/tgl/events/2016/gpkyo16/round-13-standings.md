@@ -2,7 +2,6 @@
 id: vv8nge7n
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-09-11'
 column_slug: null

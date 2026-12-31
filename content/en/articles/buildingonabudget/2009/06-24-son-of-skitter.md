@@ -2,7 +2,6 @@
 id: ezfk5r29
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/06-24-son-of-skitter
 title: Son of Skitter
 published: '2009-06-24'
 column_slug: buildingonabudget

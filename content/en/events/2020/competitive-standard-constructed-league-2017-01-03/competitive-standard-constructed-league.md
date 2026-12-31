@@ -2,7 +2,6 @@
 id: 2rkbfs6b
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2017-01-03/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-01-03'
 column_slug: null

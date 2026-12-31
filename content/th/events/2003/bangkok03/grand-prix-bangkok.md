@@ -2,7 +2,6 @@
 id: 97fyf44f
 kind: event
 lang: th
-path: /th/events/2003/bangkok03/grand-prix-bangkok
 title: การแข่งขัน Grand Prix-Bangkok
 published: null
 column_slug: null

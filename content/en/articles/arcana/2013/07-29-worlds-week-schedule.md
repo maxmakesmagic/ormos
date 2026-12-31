@@ -2,7 +2,6 @@
 id: rkpd1wgv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-29-worlds-week-schedule
 title: Worlds Week Schedule
 published: '2013-07-29'
 column_slug: arcana

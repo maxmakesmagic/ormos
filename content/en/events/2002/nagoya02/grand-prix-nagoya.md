@@ -2,7 +2,6 @@
 id: fpdypzam
 kind: event
 lang: en
-path: /en/events/2002/nagoya02/grand-prix-nagoya
 title: Grand Prix - Nagoya
 published: null
 column_slug: null

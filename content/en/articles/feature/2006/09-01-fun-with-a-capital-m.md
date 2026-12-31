@@ -2,7 +2,6 @@
 id: w1gr0b9n
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-01-fun-with-a-capital-m
 title: Fun With a Capital M
 published: '2006-09-01'
 column_slug: feature

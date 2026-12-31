@@ -2,7 +2,6 @@
 id: kx4aprna
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-15-round-14-pairings
 title: Round 14 Pairings
 published: '2005-05-15'
 column_slug: event-coverage

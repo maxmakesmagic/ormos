@@ -2,7 +2,6 @@
 id: kh4d7a7e
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/top-8-players
 title: Top 8 Players
 published: '2019-02-24'
 column_slug: null

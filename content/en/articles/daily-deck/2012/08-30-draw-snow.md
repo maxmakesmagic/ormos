@@ -2,7 +2,6 @@
 id: d7hh5zep
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-30-draw-snow
 title: Draw-Snow
 published: '2012-08-30'
 column_slug: daily-deck

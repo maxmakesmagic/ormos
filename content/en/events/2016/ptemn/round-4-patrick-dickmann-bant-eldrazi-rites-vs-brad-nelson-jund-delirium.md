@@ -2,7 +2,6 @@
 id: gtyfka4q
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-4-patrick-dickmann-bant-eldrazi-rites-vs-brad-nelson-jund-delirium
 title: 'Round 4: Patrick Dickmann (Bant Eldrazi Rites) vs. Brad Nelson (Jund Delirium)'
 published: '2016-08-05'
 column_slug: null

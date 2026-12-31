@@ -2,7 +2,6 @@
 id: 7nxkyy2s
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/08-16-developing-conspiracy-take-the-crown
 title: 'Developing Conspiracy: Take the Crown'
 published: '2016-08-16'
 column_slug: card-preview

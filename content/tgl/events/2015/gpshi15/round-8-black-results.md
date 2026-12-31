@@ -2,7 +2,6 @@
 id: 73sh996h
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-8-black-results
 title: ROUND 8 BLACK RESULTS
 published: '2015-01-10'
 column_slug: null

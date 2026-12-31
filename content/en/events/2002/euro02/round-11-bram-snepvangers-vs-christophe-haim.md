@@ -2,7 +2,6 @@
 id: 302pcvrd
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-11-bram-snepvangers-vs-christophe-haim
 title: 'Round 11: Bram Snepvangers vs. Christophe Haim'
 published: null
 column_slug: null

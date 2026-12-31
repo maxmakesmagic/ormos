@@ -2,7 +2,6 @@
 id: e7f2q7gb
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/11-13-look-ma-no-creatures
 title: Look Ma, No Creatures!
 published: '2012-11-13'
 column_slug: reconstructed

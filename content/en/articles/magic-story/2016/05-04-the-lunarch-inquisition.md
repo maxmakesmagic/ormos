@@ -2,7 +2,6 @@
 id: 2sphancv
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/05-04-the-lunarch-inquisition
 title: The Lunarch Inquisition
 published: '2016-05-04'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: mqygg2yz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/06-13-wallpaper-of-the-week-thoughtweft-gambit
 title: 'Wallpaper of the Week: Thoughtweft Gambit'
 published: '2008-06-13'
 column_slug: wallpapers

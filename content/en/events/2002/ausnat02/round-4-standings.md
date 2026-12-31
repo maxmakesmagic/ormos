@@ -2,7 +2,6 @@
 id: gvgs9c7n
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

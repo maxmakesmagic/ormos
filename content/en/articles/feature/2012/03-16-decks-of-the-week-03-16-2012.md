@@ -2,7 +2,6 @@
 id: p4kyd5m4
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-16-decks-of-the-week-03-16-2012
 title: 'Decks of the Week: 03/16/2012'
 published: '2012-03-16'
 column_slug: feature

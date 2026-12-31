@@ -2,7 +2,6 @@
 id: 8qqkk5yg
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/2002-grand-prix-philadelphia-final-standings
 title: 2002 Grand Prix Philadelphia Final Standings
 published: null
 column_slug: null

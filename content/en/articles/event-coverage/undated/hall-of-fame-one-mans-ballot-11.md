@@ -2,7 +2,6 @@
 id: jnqzp9kw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-one-mans-ballot-11
 title: 'Hall of Fame: One Man''s Ballot'
 published: null
 column_slug: event-coverage

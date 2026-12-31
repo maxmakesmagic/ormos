@@ -2,7 +2,6 @@
 id: 4294bdv0
 kind: event
 lang: en
-path: /en/events/2013/wc13/day-2-magic-2014-draft-decks
 title: Day 2 Magic 2014 Draft Decks
 published: '2013-08-01'
 column_slug: null

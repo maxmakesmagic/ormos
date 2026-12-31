@@ -2,7 +2,6 @@
 id: dwtbty2f
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-final-standings
 title: 'Grand Prix–Lyon: Final Standings'
 published: '2010-05-09'
 column_slug: null

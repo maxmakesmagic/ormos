@@ -2,7 +2,6 @@
 id: dzefqnga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-9-blue-results
 title: Round 9 Blue Results
 published: '2010-07-31'
 column_slug: event-coverage

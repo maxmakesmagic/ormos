@@ -2,7 +2,6 @@
 id: gm5j12yp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-draft-1-table-2-kai-budde-and-raphael-levy
 title: 'Draft 1: Table 2 (Kai Budde and Raphael Levy)'
 published: '2002-10-13'
 column_slug: event-coverage

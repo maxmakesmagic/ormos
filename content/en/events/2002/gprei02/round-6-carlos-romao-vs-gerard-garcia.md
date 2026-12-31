@@ -2,7 +2,6 @@
 id: 2cramfk4
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-6-carlos-romao-vs-gerard-garcia
 title: 'Round 6: Carlos Romão vs. Gérard Garcia'
 published: null
 column_slug: null

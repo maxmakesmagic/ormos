@@ -2,7 +2,6 @@
 id: xnaa2cfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-06-grand-prix-phoenix-day-2-coverage
 title: Grand Prix Phoenix Day 2 Coverage
 published: '2014-04-06'
 column_slug: event-coverage

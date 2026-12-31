@@ -2,7 +2,6 @@
 id: hxz32wqf
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-07-03/pauper-challenge
 title: Pauper Challenge
 published: '2022-07-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r0q5gz8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-auction-of-the-people-introduction
 title: 'Auction of the People: Introduction'
 published: '2015-09-02'
 column_slug: event-coverage

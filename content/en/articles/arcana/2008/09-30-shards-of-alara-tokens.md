@@ -2,7 +2,6 @@
 id: 50eznjxf
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-30-shards-of-alara-tokens
 title: Shards of Alara Tokens
 published: '2008-09-30'
 column_slug: arcana

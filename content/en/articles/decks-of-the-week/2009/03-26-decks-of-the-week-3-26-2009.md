@@ -2,7 +2,6 @@
 id: 428t47pe
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/03-26-decks-of-the-week-3-26-2009
 title: 'Decks of the Week: 3/26/2009'
 published: '2009-03-26'
 column_slug: decks-of-the-week

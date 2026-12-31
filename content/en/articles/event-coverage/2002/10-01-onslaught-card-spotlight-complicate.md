@@ -2,7 +2,6 @@
 id: 78j3c5j1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-01-onslaught-card-spotlight-complicate
 title: 'Onslaught Card Spotlight: Complicate'
 published: '2002-10-01'
 column_slug: event-coverage

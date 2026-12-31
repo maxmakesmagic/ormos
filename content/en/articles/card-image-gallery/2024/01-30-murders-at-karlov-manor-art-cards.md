@@ -2,7 +2,6 @@
 id: crdgt7kv
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2024/01-30-murders-at-karlov-manor-art-cards
 title: Murders at Karlov Manor Art Cards
 published: '2024-01-30'
 column_slug: card-image-gallery

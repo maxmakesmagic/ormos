@@ -2,7 +2,6 @@
 id: zebb4f19
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-the-cumulative-tiebreak
 title: The Cumulative Tiebreak
 published: '2013-08-01'
 column_slug: feature

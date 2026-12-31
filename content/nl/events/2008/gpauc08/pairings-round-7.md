@@ -2,7 +2,6 @@
 id: c0h6g6a6
 kind: event
 lang: nl
-path: /nl/events/2008/gpauc08/pairings-round-7
 title: Pairings Round 7
 published: '2008-11-21'
 column_slug: null

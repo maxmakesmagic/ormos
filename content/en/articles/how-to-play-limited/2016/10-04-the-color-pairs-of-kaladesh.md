@@ -2,7 +2,6 @@
 id: bk3aav77
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/10-04-the-color-pairs-of-kaladesh
 title: The Color Pairs of Kaladesh
 published: '2016-10-04'
 column_slug: how-to-play-limited

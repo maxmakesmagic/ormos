@@ -2,7 +2,6 @@
 id: btfnm2dq
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-10-results
 title: Round 10 Results
 published: '2018-07-18'
 column_slug: null

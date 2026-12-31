@@ -2,7 +2,6 @@
 id: sck2xcmg
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-5-feature-match-fabrizio-anteri-vs-nico-bohny
 title: 'Round 5 Feature Match: Fabrizio Anteri vs. Nico Bohny'
 published: '2015-03-07'
 column_slug: null

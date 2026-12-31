@@ -2,7 +2,6 @@
 id: rr6e00vz
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-02-16'
 column_slug: null

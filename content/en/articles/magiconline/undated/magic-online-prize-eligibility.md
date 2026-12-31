@@ -2,7 +2,6 @@
 id: d3s4gf9a
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-prize-eligibility
 title: Magic Online Prize Eligibility
 published: null
 column_slug: magiconline

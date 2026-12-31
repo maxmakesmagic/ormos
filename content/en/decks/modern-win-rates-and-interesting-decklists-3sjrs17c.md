@@ -2,7 +2,6 @@
 id: 3sjrs17c
 kind: deck
 lang: en
-path: /en/decks/modern-win-rates-and-interesting-decklists-3sjrs17c
 title: Modern Win Rates and Interesting Decklists
 published: 2019-04-28
 event_code: null

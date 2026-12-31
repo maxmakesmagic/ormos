@@ -2,7 +2,6 @@
 id: 309vewg6
 kind: article
 lang: en
-path: /en/articles/feature/2018/06-22-core-set-2019-release-notes
 title: Core Set 2019 Release Notes
 published: '2018-06-22'
 column_slug: feature

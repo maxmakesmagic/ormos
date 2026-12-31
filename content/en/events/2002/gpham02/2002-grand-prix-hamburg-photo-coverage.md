@@ -2,7 +2,6 @@
 id: 1dwteevb
 kind: event
 lang: en
-path: /en/events/2002/gpham02/2002-grand-prix-hamburg-photo-coverage
 title: 2002 Grand Prix Hamburg Photo Coverage
 published: null
 column_slug: null

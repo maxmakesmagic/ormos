@@ -2,7 +2,6 @@
 id: wtcqrqat
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/05-11-pro-tour-avacyn-restored-barcelonaround-8-results
 title: Pro Tour Avacyn Restored BarcelonaRound 8 Results
 published: '2012-05-11'
 column_slug: event-coverage

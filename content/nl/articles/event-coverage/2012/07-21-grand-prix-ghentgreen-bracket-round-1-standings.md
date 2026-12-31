@@ -2,7 +2,6 @@
 id: bm2x84t0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-1-standings
 title: Grand Prix GhentGreen Bracket Round 1 Standings
 published: '2012-07-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6j0fjfx2
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-5-pairings-blue
 title: ROUND 5 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: null

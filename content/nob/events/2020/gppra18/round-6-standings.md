@@ -2,7 +2,6 @@
 id: 40xme48s
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-6-standings
 title: Round 6 Standings
 published: '2018-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eqbtrd7k
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-round-8-feature-match-chester-swords-vs-james-fazzolari
 title: ROUND 8 FEATURE MATCH - CHESTER SWORDS VS. JAMES FAZZOLARI
 published: '2014-03-01'
 column_slug: feature

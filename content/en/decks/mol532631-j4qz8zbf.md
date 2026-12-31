@@ -2,7 +2,6 @@
 id: j4qz8zbf
 kind: deck
 lang: en
-path: /en/decks/mol532631-j4qz8zbf
 title: Magic Online Premier Event Top 8 Decklists (mol532631)
 published: null
 event_code: null

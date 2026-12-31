@@ -2,7 +2,6 @@
 id: 0c8pwq6s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-03-all-that-glitters
 title: All That Glitters
 published: '2013-09-03'
 column_slug: daily-deck

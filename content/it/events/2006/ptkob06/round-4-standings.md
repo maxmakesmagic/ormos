@@ -2,7 +2,6 @@
 id: 39nppew8
 kind: event
 lang: it
-path: /it/events/2006/ptkob06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

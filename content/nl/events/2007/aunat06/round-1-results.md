@@ -2,7 +2,6 @@
 id: wd4px1e0
 kind: event
 lang: nl
-path: /nl/events/2007/aunat06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

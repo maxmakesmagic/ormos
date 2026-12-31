@@ -2,7 +2,6 @@
 id: ftcyqmbc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-26-wallpaper-of-the-week-sword-of-fire-and-ice-sword-of-light-and-shadow
 title: 'Wallpaper of the Week: Sword of Fire and Ice & Sword of Light and Shadow'
 published: '2005-08-26'
 column_slug: arcana

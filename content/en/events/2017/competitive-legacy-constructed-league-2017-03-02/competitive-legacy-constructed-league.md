@@ -2,7 +2,6 @@
 id: 99am2ye7
 kind: event
 lang: en
-path: /en/events/2017/competitive-legacy-constructed-league-2017-03-02/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-03-02'
 column_slug: null

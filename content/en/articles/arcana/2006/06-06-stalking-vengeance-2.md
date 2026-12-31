@@ -2,7 +2,6 @@
 id: y9cybved
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-06-stalking-vengeance-2
 title: Stalking Vengeance
 published: '2006-06-06'
 column_slug: arcana

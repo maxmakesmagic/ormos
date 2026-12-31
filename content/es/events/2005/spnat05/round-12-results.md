@@ -2,7 +2,6 @@
 id: qx85m69m
 kind: event
 lang: es
-path: /es/events/2005/spnat05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

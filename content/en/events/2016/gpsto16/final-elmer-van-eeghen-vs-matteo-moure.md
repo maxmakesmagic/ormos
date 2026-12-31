@@ -2,7 +2,6 @@
 id: w9k6am0f
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/final-elmer-van-eeghen-vs-matteo-moure
 title: 'Final: Elmer Van Eeghen vs. Matteo Moure'
 published: '2016-07-31'
 column_slug: null

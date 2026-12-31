@@ -2,7 +2,6 @@
 id: j0t1qyxn
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/quarterfinals-that-harsh-mistress-mana
 title: 'Quarterfinals: That Harsh Mistress Mana'
 published: null
 column_slug: null

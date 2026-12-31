@@ -2,7 +2,6 @@
 id: msf7hghs
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/day-one-highlights-from-grand-prix-san-antonio
 title: Day One Highlights from Grand Prix San Antonio
 published: '2017-04-01'
 column_slug: null

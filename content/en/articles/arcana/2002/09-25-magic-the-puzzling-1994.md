@@ -2,7 +2,6 @@
 id: hzzc65jg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-25-magic-the-puzzling-1994
 title: 'Magic: The Puzzling 1994'
 published: '2002-09-25'
 column_slug: arcana

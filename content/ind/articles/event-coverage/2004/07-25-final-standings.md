@@ -2,7 +2,6 @@
 id: wvkhdwtq
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-25-final-standings
 title: Final Standings
 published: '2004-07-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v95c4k5f
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-14-wallpaper-of-the-week-razormane-masticore
 title: 'Wallpaper of the Week: Razormane Masticore'
 published: '2004-05-14'
 column_slug: feature

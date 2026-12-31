@@ -2,7 +2,6 @@
 id: w5jdra5v
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-17-pro-tour-geneva-in-review
 title: Pro Tour-Geneva in Review
 published: '2007-02-17'
 column_slug: feature

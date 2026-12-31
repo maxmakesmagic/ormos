@@ -2,7 +2,6 @@
 id: 0dbdy2dj
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-08-the-magic-story-podcast-doug-beyer
 title: 'The Magic Story Podcast: Doug Beyer'
 published: '2017-02-08'
 column_slug: feature

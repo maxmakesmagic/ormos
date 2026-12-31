@@ -2,7 +2,6 @@
 id: msp7jafd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-analyzing-a-rochester-draft-a-primer-for-the-newcomer
 title: 'Analyzing a Rochester Draft: A Primer for the Newcomer'
 published: '2000-01-01'
 column_slug: event-coverage

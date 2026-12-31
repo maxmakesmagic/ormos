@@ -2,7 +2,6 @@
 id: wb6j512x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-29-round-5-results
 title: Round 5 Results
 published: '2003-03-29'
 column_slug: event-coverage

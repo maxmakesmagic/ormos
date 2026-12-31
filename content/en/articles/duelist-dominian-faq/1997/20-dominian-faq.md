@@ -2,7 +2,6 @@
 id: 21b0b5a6
 kind: article
 lang: en
-path: /en/articles/duelist-dominian-faq/1997/20-dominian-faq
 title: Dominian FAQ
 published: '1997'
 column_slug: duelist-dominian-faq

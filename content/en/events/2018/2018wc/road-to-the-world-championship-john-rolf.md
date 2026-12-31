@@ -2,7 +2,6 @@
 id: fjt50fkb
 kind: event
 lang: en
-path: /en/events/2018/2018wc/road-to-the-world-championship-john-rolf
 title: 'Road to the World Championship: John Rolf'
 published: '2018-09-22'
 column_slug: null

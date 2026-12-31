@@ -2,7 +2,6 @@
 id: vtmh0tth
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-25-standard-daily-80935609
 title: 'Standard Daily #80935609'
 published: '2009-12-25'
 column_slug: magic-online-results

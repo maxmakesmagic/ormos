@@ -2,7 +2,6 @@
 id: 5e6nsyks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-2001-grand-prix-atlanta
 title: 2001 Grand Prix Atlanta
 published: '2015-12-18'
 column_slug: event-coverage

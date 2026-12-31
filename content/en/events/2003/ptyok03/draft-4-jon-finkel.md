@@ -2,7 +2,6 @@
 id: edzpkye6
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-4-jon-finkel
 title: 'Draft 4: Jon Finkel'
 published: null
 column_slug: null

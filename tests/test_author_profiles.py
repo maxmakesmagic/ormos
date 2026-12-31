@@ -16,12 +16,11 @@ def test_author_profiles(tmp_path: Path) -> None:
     data = tmp_path / "data"
     output = tmp_path / "site"
     write_new(
-        source / "content" / "story.md",
+        source / "content/en/articles/story.md",
         """---
 id: story
 kind: article
 lang: en
-path: /en/articles/story
 title: Story
 authors:
 - slug: writer

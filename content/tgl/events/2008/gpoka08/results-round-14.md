@@ -2,7 +2,6 @@
 id: jygb65d4
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/results-round-14
 title: Results Round 14
 published: '2008-11-21'
 column_slug: null

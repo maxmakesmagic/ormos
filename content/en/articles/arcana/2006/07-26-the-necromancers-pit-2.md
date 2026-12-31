@@ -2,7 +2,6 @@
 id: xvfek499
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-26-the-necromancers-pit-2
 title: The Necromancer’s Pit
 published: '2006-07-26'
 column_slug: arcana

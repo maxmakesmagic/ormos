@@ -2,7 +2,6 @@
 id: 11brw3p4
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-blue-round-7-results
 title: Grand Prix Charlotte Blue Round 7 Results
 published: '2013-02-23'
 column_slug: null

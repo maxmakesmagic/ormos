@@ -2,7 +2,6 @@
 id: 8t8n5w85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-17-finals-the-magic-is-back
 title: 'Finals: The Magic is Back!'
 published: '2008-02-17'
 column_slug: event-coverage

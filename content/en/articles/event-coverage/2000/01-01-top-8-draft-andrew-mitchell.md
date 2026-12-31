@@ -2,7 +2,6 @@
 id: 4bhbw2sa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-andrew-mitchell
 title: 'Top 8 Draft: Andrew Mitchell'
 published: '2000-01-01'
 column_slug: event-coverage

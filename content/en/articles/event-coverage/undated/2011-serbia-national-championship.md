@@ -2,7 +2,6 @@
 id: 1avd1kv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-serbia-national-championship
 title: 2011 Serbia National Championship
 published: null
 column_slug: event-coverage

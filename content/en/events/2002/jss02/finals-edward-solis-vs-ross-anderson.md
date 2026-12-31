@@ -2,7 +2,6 @@
 id: ydw8sn1j
 kind: event
 lang: en
-path: /en/events/2002/jss02/finals-edward-solis-vs-ross-anderson
 title: 'Finals: Edward Solis vs. Ross Anderson'
 published: null
 column_slug: null

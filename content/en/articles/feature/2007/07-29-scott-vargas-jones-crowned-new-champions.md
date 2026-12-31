@@ -2,7 +2,6 @@
 id: acf8v8z6
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-29-scott-vargas-jones-crowned-new-champions
 title: Scott-Vargas, Jones Crowned New Champions
 published: '2007-07-29'
 column_slug: feature

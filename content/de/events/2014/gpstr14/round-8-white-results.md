@@ -2,7 +2,6 @@
 id: q7btbe41
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-8-white-results
 title: ROUND 8 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

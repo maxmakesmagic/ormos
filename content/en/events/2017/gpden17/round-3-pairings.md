@@ -2,7 +2,6 @@
 id: cmgna2fk
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-08-19'
 column_slug: null

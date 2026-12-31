@@ -2,7 +2,6 @@
 id: 1cvr6ftt
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/06-14-standard-decks-that-are-so-almost-there
 title: Standard Decks That Are So! Almost! There!
 published: '2016-06-14'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: z1w0mqq9
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/finals-corey-baumeister-vs-daniel-cecchetti
 title: 'Finals: Corey Baumeister vs. Daniel Cecchetti'
 published: '2015-03-08'
 column_slug: null

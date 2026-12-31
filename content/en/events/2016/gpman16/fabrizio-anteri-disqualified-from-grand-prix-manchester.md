@@ -2,7 +2,6 @@
 id: p2tz3sts
 kind: event
 lang: en
-path: /en/events/2016/gpman16/fabrizio-anteri-disqualified-from-grand-prix-manchester
 title: Fabrizio Anteri Disqualified from Grand Prix Manchester
 published: '2016-05-28'
 column_slug: null

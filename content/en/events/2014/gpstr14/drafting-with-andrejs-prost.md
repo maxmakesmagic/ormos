@@ -2,7 +2,6 @@
 id: bmjyps7z
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/drafting-with-andrejs-prost
 title: DRAFTING WITH ANDREJS PROST
 published: '2014-11-30'
 column_slug: null

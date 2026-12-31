@@ -2,7 +2,6 @@
 id: c22grz2w
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-18-wallpaper-of-the-week-dross-ripper
 title: 'Wallpaper of the Week: Dross Ripper'
 published: '2011-03-18'
 column_slug: arcana

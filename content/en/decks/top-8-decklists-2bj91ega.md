@@ -2,7 +2,6 @@
 id: 2bj91ega
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-2bj91ega
 title: Top 8 Decklists
 published: 2017-10-29
 event_code: null

@@ -2,7 +2,6 @@
 id: mbs2bzdt
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-17-magic-online-announcements-august-16-2016
 title: Magic Online Announcements August 16, 2016
 published: '2016-08-17'
 column_slug: magiconline

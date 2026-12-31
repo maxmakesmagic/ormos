@@ -2,7 +2,6 @@
 id: n4g3bn75
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-round-2-standings-2
 title: Grand Prix Singapore 05 - Round 2 Standings
 published: null
 column_slug: null

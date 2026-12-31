@@ -2,7 +2,6 @@
 id: x842k9zs
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-13-wallpaper-of-the-week-exploding-borders
 title: 'Wallpaper of the Week: Exploding Borders'
 published: '2009-02-13'
 column_slug: arcana

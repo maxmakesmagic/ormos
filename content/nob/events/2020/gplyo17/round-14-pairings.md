@@ -2,7 +2,6 @@
 id: 6dmrwvnq
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-11-26'
 column_slug: null

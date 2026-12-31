@@ -2,7 +2,6 @@
 id: 5c7zyxdn
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-10-2008-grand-prixdenver-round-11-standings
 title: 2008 Grand Prix–Denver Round 11 Standings
 published: '2008-08-10'
 column_slug: event-coverage

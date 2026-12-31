@@ -2,7 +2,6 @@
 id: bhppzbeb
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-03-08'
 column_slug: null

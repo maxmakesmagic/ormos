@@ -2,7 +2,6 @@
 id: 9ywhc5xv
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-30-the-crux-of-things
 title: The Crux of Things
 published: '2008-09-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 52d2pv2a
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-8-results
 title: Grand Prix Toronto Round 8 Results
 published: '2012-12-08'
 column_slug: null

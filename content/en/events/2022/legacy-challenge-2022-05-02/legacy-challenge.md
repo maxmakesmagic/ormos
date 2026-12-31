@@ -2,7 +2,6 @@
 id: 0jx0xpcr
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-05-02/legacy-challenge
 title: Legacy Challenge
 published: '2022-05-02'
 column_slug: null

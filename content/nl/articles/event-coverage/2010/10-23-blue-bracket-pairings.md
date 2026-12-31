@@ -2,7 +2,6 @@
 id: pjbck1cb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/10-23-blue-bracket-pairings
 title: Blue Bracket - Pairings
 published: '2010-10-23'
 column_slug: event-coverage

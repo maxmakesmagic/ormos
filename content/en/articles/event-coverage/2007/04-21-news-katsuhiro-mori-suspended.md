@@ -2,7 +2,6 @@
 id: 329rkhgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-news-katsuhiro-mori-suspended
 title: 'News: Katsuhiro Mori Suspended'
 published: '2007-04-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b7bzmdye
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-8-standings-blue
 title: Grand Prix Leipzig 05 - Round 8 Standings (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b28rmkaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-world-championships-invitation-list
 title: 2008 World Championships Invitation List
 published: null
 column_slug: event-coverage

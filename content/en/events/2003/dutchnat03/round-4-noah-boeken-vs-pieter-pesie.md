@@ -2,7 +2,6 @@
 id: nvntf056
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-4-noah-boeken-vs-pieter-pesie
 title: 'Round 4: Noah Boeken vs Pieter Pesie'
 published: null
 column_slug: null

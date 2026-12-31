@@ -2,7 +2,6 @@
 id: gn8wyy8m
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2014-06-24/modern-premier
 title: Modern Premier
 published: '2014-06-24'
 column_slug: null

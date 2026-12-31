@@ -2,7 +2,6 @@
 id: fym05zzr
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/final-standings
 title: Final Standings
 published: '2017-12-18'
 column_slug: null

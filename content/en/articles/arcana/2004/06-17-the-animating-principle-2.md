@@ -2,7 +2,6 @@
 id: fncjd79x
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-17-the-animating-principle-2
 title: The animating principle
 published: '2004-06-17'
 column_slug: arcana

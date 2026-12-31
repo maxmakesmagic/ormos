@@ -2,7 +2,6 @@
 id: c3yz2n3c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-21-brilliant-ultimatum
 title: Brilliant Ultimatum
 published: '2010-06-21'
 column_slug: daily-deck

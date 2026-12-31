@@ -2,7 +2,6 @@
 id: gkk5127w
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-9-fold-spindle-turn-to-slag
 title: 'Round 9: Fold, Spindle & Turn to Slag'
 published: '2010-12-10'
 column_slug: null

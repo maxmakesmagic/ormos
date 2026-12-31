@@ -2,7 +2,6 @@
 id: 5h2hffp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-day-one-country-breakdown
 title: '2009 Pro Tour–Kyoto: Day One Country Breakdown'
 published: '2009-02-27'
 column_slug: event-coverage

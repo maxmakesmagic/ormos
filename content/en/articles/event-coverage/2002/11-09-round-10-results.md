@@ -2,7 +2,6 @@
 id: 23967cbn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-10-results
 title: Round 10 Results
 published: '2002-11-09'
 column_slug: event-coverage

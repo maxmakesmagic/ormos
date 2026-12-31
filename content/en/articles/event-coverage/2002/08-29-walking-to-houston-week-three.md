@@ -2,7 +2,6 @@
 id: 166q4exr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-29-walking-to-houston-week-three
 title: 'Walking to Houston: Week Three'
 published: '2002-08-29'
 column_slug: event-coverage

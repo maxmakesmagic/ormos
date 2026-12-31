@@ -2,7 +2,6 @@
 id: a7s5cw7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-22-scars-of-mirrodin-buy-a-box-promotion
 title: Scars of Mirrodin Buy a Box Promotion
 published: '2010-09-22'
 column_slug: event-coverage

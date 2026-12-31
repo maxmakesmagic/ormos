@@ -2,7 +2,6 @@
 id: 0j2w30na
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-21-in-ther-words
 title: In Æther Words…
 published: '2014-03-21'
 column_slug: arcana

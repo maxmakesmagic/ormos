@@ -2,7 +2,6 @@
 id: hbrdrv58
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-12-murders-at-karlov-manor-episode-6-explosions-of-genius
 title: 'Murders at Karlov Manor | Episode 6: Explosions of Genius'
 published: '2024-01-12'
 column_slug: magic-story

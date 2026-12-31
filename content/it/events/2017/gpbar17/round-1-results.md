@@ -2,7 +2,6 @@
 id: h5cs7bw5
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-03-11'
 column_slug: null

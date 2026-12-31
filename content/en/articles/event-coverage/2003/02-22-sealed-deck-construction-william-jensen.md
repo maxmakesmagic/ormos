@@ -2,7 +2,6 @@
 id: q18gt22f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-sealed-deck-construction-william-jensen
 title: Sealed Deck Construction - William Jensen
 published: '2003-02-22'
 column_slug: event-coverage

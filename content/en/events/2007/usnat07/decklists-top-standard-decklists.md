@@ -2,7 +2,6 @@
 id: vxp6hgw8
 kind: event
 lang: en
-path: /en/events/2007/usnat07/decklists-top-standard-decklists
 title: 'Decklists: Top Standard Decklists'
 published: null
 column_slug: null

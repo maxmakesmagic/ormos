@@ -2,7 +2,6 @@
 id: 3aytsfce
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-03-08'
 column_slug: null

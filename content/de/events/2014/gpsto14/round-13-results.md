@@ -2,7 +2,6 @@
 id: 8jcmft6m
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5c6tze0b
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quarterfinals-hu-jin-green-red-devotion-vs-xie-hao-chen-green-red-devotion
 title: 'Quarterfinals: Hu Jin (Green Red Devotion) vs Xie Hao Chen (Green Red Devotion)'
 published: '2015-05-17'
 column_slug: null

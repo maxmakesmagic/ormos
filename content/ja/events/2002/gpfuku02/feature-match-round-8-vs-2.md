@@ -2,7 +2,6 @@
 id: tf3rbgx8
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-8-vs-2
 title: 'Feature Match Round 8: 東野将幸 vs. 森勝洋'
 published: null
 column_slug: null

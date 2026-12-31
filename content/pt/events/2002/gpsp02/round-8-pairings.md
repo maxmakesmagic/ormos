@@ -2,7 +2,6 @@
 id: r9tygqqm
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

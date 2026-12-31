@@ -2,7 +2,6 @@
 id: wsnb0hf0
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-03-oath-of-the-gatewatch-rptq-vancouver
 title: Oath of the Gatewatch RPTQ Vancouver
 published: '2015-11-03'
 column_slug: rptq-top-8-decklists

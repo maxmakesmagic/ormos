@@ -2,7 +2,6 @@
 id: 0v9cftjk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-08-wallpaper-of-the-week-serra-avenger
 title: 'Wallpaper of the Week: Serra Avenger'
 published: '2006-09-08'
 column_slug: arcana

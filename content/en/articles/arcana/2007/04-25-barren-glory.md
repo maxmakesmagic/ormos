@@ -2,7 +2,6 @@
 id: 45e675wt
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-25-barren-glory
 title: Barren Glory
 published: '2007-04-25'
 column_slug: arcana

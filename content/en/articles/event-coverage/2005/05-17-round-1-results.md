@@ -2,7 +2,6 @@
 id: 9v6a2t0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-round-1-results
 title: Round 1 Results
 published: '2005-05-17'
 column_slug: event-coverage

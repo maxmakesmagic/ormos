@@ -2,7 +2,6 @@
 id: 8h0j757y
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/final-standings
 title: Final Standings
 published: '2018-08-20'
 column_slug: null

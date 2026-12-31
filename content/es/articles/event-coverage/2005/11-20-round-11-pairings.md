@@ -2,7 +2,6 @@
 id: qb1943w7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-20-round-11-pairings
 title: Round 11 Pairings
 published: '2005-11-20'
 column_slug: event-coverage

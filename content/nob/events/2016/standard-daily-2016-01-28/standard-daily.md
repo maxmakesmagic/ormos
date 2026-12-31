@@ -2,7 +2,6 @@
 id: 2p5xjmfx
 kind: event
 lang: nob
-path: /nob/events/2016/standard-daily-2016-01-28/standard-daily
 title: Standard Daily
 published: '2016-01-28'
 column_slug: null

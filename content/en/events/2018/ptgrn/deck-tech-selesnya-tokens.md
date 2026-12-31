@@ -2,7 +2,6 @@
 id: 6gfp4rbp
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/deck-tech-selesnya-tokens
 title: 'Deck Tech: Selesnya Tokens'
 published: '2018-11-10'
 column_slug: null

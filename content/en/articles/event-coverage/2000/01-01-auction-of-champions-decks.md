@@ -2,7 +2,6 @@
 id: rhx2cj4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-auction-of-champions-decks
 title: Auction of Champions Decks
 published: '2000-01-01'
 column_slug: event-coverage

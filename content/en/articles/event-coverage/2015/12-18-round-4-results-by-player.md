@@ -2,7 +2,6 @@
 id: 08ctcpr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-results-by-player
 title: Round 4 Results by Player
 published: '2015-12-18'
 column_slug: event-coverage

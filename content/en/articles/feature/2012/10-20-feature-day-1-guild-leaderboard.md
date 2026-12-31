@@ -2,7 +2,6 @@
 id: zgemryet
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-feature-day-1-guild-leaderboard
 title: 'Feature: Day 1 Guild Leaderboard'
 published: '2012-10-20'
 column_slug: feature

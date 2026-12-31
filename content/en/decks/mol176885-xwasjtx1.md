@@ -2,7 +2,6 @@
 id: xwasjtx1
 kind: deck
 lang: en
-path: /en/decks/mol176885-xwasjtx1
 title: Magic Online Premier Event Top 8 Decklists (mol176885)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: ycjdy7q5
 kind: event
 lang: en
-path: /en/events/2008/molbloprem/magic-online-block-premier-event-top-8-decklists
 title: Magic Online Block Premier Event Top 8 Decklists
 published: null
 column_slug: null

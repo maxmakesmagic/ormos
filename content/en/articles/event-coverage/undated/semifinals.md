@@ -2,7 +2,6 @@
 id: 021bsjre
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals
 title: Semifinals
 published: null
 column_slug: event-coverage

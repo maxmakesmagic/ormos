@@ -2,7 +2,6 @@
 id: 2tvrk0qx
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/2003-pro-tour-yokohama-final-standings
 title: 2003 Pro Tour Yokohama Final Standings
 published: null
 column_slug: null

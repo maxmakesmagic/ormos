@@ -2,7 +2,6 @@
 id: x9q8c11a
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-01-28'
 column_slug: null

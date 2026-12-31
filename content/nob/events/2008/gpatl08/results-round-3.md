@@ -2,7 +2,6 @@
 id: b2cq2avm
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/results-round-3
 title: Results Round 3
 published: '2008-10-18'
 column_slug: null

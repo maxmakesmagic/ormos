@@ -2,7 +2,6 @@
 id: dq42ff8h
 kind: event
 lang: de
-path: /de/events/2002/ausnat02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

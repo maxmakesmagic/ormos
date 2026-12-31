@@ -2,7 +2,6 @@
 id: n59arqar
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/05-06-round-5-pairings
 title: Round 5 Pairings
 published: '2005-05-06'
 column_slug: event-coverage

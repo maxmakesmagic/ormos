@@ -2,7 +2,6 @@
 id: h8v16f0t
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-12-talking-of-gods-and-monsters-a-prerelease-primer
 title: 'Talking of Gods and Monsters: A Prerelease Primer'
 published: '2010-04-12'
 column_slug: feature

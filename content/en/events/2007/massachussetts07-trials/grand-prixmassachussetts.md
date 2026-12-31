@@ -2,7 +2,6 @@
 id: fgfg78mw
 kind: event
 lang: en
-path: /en/events/2007/massachussetts07-trials/grand-prixmassachussetts
 title: Grand Prix–Massachussetts
 published: null
 column_slug: null

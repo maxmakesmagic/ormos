@@ -2,7 +2,6 @@
 id: 7e2w7cvk
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-2-feature-match-if-you-cant-beat-em-join-em
 title: 'Round 2 Feature Match: If You Can''t Beat ''em, Join ''em'
 published: '2012-02-10'
 column_slug: null

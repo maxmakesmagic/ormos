@@ -2,7 +2,6 @@
 id: v71fcyfb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/10-20-round-5-results
 title: Round 5 Results
 published: '2007-10-20'
 column_slug: event-coverage

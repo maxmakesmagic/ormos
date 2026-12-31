@@ -2,7 +2,6 @@
 id: pck5j4v1
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-20-team-standings
 title: Round 20 Team Standings
 published: null
 column_slug: null

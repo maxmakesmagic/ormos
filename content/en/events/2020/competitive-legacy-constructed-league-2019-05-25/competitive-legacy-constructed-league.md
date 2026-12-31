@@ -2,7 +2,6 @@
 id: w41af5xp
 kind: event
 lang: en
-path: /en/events/2020/competitive-legacy-constructed-league-2019-05-25/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2019-05-25'
 column_slug: null

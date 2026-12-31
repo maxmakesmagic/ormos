@@ -2,7 +2,6 @@
 id: bnhmtgw4
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-drafting-with-paul-cheon
 title: 'Feature: Drafting with Paul Cheon'
 published: null
 column_slug: null

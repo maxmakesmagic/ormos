@@ -2,7 +2,6 @@
 id: y7pgmgdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-6-feature-match-stefan-fries-vs-bernardo-da-costa-cabral
 title: 'Round 6 Feature Match: Stefan Fries vs. Bernardo da Costa Cabral'
 published: '2004-05-29'
 column_slug: event-coverage

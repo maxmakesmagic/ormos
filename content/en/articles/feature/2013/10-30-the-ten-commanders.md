@@ -2,7 +2,6 @@
 id: bxt44pzg
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-30-the-ten-commanders
 title: The Ten Commanders
 published: '2013-10-30'
 column_slug: feature

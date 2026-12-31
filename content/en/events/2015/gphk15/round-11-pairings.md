@@ -2,7 +2,6 @@
 id: 3170j9vz
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-10'
 column_slug: null

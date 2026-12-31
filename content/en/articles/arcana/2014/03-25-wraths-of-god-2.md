@@ -2,7 +2,6 @@
 id: jgfmcdw9
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-25-wraths-of-god-2
 title: Wraths of God
 published: '2014-03-25'
 column_slug: arcana

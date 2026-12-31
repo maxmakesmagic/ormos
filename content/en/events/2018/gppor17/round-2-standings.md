@@ -2,7 +2,6 @@
 id: 4cey84my
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-11-18'
 column_slug: null

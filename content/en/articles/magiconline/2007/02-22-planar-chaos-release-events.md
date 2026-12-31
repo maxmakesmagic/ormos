@@ -2,7 +2,6 @@
 id: r4pxxevr
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/02-22-planar-chaos-release-events
 title: Planar Chaos Release Events
 published: '2007-02-22'
 column_slug: magiconline

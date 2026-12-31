@@ -2,7 +2,6 @@
 id: mxd017cn
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-12-laurent-pagorek-vs-camille-fenet
 title: Round 12 - Laurent Pagorek vs. Camille Fenet
 published: '2000-01-01'
 column_slug: event-coverage

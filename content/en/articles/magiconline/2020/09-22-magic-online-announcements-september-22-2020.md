@@ -2,7 +2,6 @@
 id: yvrc15a1
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-22-magic-online-announcements-september-22-2020
 title: Magic Online Announcements, September 22, 2020
 published: '2020-09-22'
 column_slug: magiconline

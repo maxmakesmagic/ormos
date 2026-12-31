@@ -2,7 +2,6 @@
 id: 7ny2p7rx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-standings-2
 title: Round 1 Standings
 published: null
 column_slug: event-coverage

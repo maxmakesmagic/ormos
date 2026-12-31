@@ -2,7 +2,6 @@
 id: 62ejwhpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-mattias-jorstedt-vs-mike-pustilnik
 title: 'Round 5 Feature Match: Mattias Jorstedt vs. Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

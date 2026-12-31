@@ -2,7 +2,6 @@
 id: bwq965pd
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-2-i-got-the-magic-stick-vs-pattys-boys
 title: 'Round 2: I Got The Magic Stick vs. Patty’s Boys'
 published: null
 column_slug: null

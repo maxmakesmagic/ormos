@@ -2,7 +2,6 @@
 id: tdfwspde
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-day-2-metagame-breakdown
 title: GRAND PRIX VANCOUVER 2014 - DAY 2 METAGAME BREAKDOWN
 published: '2014-01-29'
 column_slug: feature

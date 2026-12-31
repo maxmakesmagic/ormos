@@ -2,7 +2,6 @@
 id: bcfz18cc
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-03-the-new-magic-online-legacy-cube
 title: The New Magic Online Legacy Cube
 published: '2014-11-03'
 column_slug: magiconline

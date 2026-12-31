@@ -2,7 +2,6 @@
 id: 08wb9n3k
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-12-standings
 title: Round 12 Standings
 published: '2018-03-15'
 column_slug: null

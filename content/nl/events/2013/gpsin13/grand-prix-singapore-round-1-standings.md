@@ -2,7 +2,6 @@
 id: 3wv332dz
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-1-standings
 title: Grand Prix Singapore Round 1 Standings
 published: '2013-01-12'
 column_slug: null

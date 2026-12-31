@@ -2,7 +2,6 @@
 id: jb9pmvtw
 kind: event
 lang: en
-path: /en/events/2017/gplv17/head-judge-statement-on-marco-cammilluzzi-dq
 title: Head Judge Statement on Marco Cammilluzzi DQ
 published: '2017-06-15'
 column_slug: null

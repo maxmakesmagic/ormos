@@ -2,7 +2,6 @@
 id: 2e938rqa
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-04-team-eureka-moments
 title: Team EUreka Moments
 published: '2016-02-04'
 column_slug: magic-lifestyle

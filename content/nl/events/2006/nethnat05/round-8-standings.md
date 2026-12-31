@@ -2,7 +2,6 @@
 id: bhr1des4
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

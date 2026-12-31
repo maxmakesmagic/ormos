@@ -2,7 +2,6 @@
 id: 965djgrk
 kind: deck
 lang: en
-path: /en/decks/undefeated-day-1-decklists-965djgrk
 title: Undefeated Day 1 Decklists
 published: 2015-11-01
 event_code: null

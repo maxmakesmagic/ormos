@@ -2,7 +2,6 @@
 id: aaae3wm6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-photo-coverage-of-grand-prix-pittsburgh-2000
 title: Photo Coverage of Grand Prix Pittsburgh 2000
 published: '2015-12-18'
 column_slug: event-coverage

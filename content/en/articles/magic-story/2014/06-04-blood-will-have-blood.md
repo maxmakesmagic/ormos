@@ -2,7 +2,6 @@
 id: b2yczfg5
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/06-04-blood-will-have-blood
 title: Blood Will Have Blood
 published: '2014-06-04'
 column_slug: magic-story

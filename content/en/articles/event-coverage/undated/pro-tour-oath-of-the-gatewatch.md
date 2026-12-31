@@ -2,7 +2,6 @@
 id: 7retv2gj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-oath-of-the-gatewatch
 title: PRO TOUR OATH OF THE GATEWATCH
 published: null
 column_slug: event-coverage

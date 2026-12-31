@@ -2,7 +2,6 @@
 id: zdszq0bd
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-20-grand-prix-brisbane-trials
 title: Grand Prix - Brisbane Trials
 published: '2004-08-20'
 column_slug: feature

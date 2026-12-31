@@ -2,7 +2,6 @@
 id: xbvcc27t
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-2
 title: Results Round 2
 published: '2008-11-27'
 column_slug: null

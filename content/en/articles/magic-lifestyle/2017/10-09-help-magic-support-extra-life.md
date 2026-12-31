@@ -2,7 +2,6 @@
 id: 3t5bb8jc
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2017/10-09-help-magic-support-extra-life
 title: Help Magic Support Extra Life
 published: '2017-10-09'
 column_slug: magic-lifestyle

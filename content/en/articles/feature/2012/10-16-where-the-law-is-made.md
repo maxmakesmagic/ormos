@@ -2,7 +2,6 @@
 id: d7pdfhkr
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-16-where-the-law-is-made
 title: Where the Law Is Made
 published: '2012-10-16'
 column_slug: feature

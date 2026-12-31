@@ -2,7 +2,6 @@
 id: 8ergjzsp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-4-results
 title: 'Australia Nationals: Round 4 Results'
 published: '2011-07-22'
 column_slug: event-coverage

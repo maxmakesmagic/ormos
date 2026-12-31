@@ -2,7 +2,6 @@
 id: k9kerh15
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-02-solar-flare-eldrazi-green
 title: Solar Flare & Eldrazi Green
 published: '2010-02-02'
 column_slug: feature

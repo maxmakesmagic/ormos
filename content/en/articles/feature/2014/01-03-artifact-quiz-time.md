@@ -2,7 +2,6 @@
 id: pb38n9n0
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-03-artifact-quiz-time
 title: Artifact Quiz Time!
 published: '2014-01-03'
 column_slug: feature

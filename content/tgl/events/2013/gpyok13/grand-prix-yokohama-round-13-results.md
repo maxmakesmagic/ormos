@@ -2,7 +2,6 @@
 id: 98g5ar0a
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-13-results
 title: Grand Prix Yokohama Round 13 Results
 published: '2013-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vnm8sj1j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/11-24-the-blank-page
 title: The Blank Page
 published: '2015-11-24'
 column_slug: makingmagic

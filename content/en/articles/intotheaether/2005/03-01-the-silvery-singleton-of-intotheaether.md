@@ -2,7 +2,6 @@
 id: 8ha4ntrh
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/03-01-the-silvery-singleton-of-intotheaether
 title: The Silvery Singleton of IntoTheAether
 published: '2005-03-01'
 column_slug: intotheaether

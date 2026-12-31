@@ -2,7 +2,6 @@
 id: qrmbgfn5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/03-15-beyond-quality
 title: Beyond Quality
 published: '2004-03-15'
 column_slug: limitedinformation

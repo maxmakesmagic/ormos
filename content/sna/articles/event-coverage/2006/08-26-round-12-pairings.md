@@ -2,7 +2,6 @@
 id: 819c338r
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-26-round-12-pairings
 title: Round 12 Pairings
 published: '2006-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0kz7e35j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-newfoundland
 title: '2004 Magic State/Province/ Territory/Island Champs: Newfoundland'
 published: '2004-10-24'
 column_slug: event-coverage

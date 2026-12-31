@@ -2,7 +2,6 @@
 id: x602hw6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-finals-kush-patel-vs-mike-emmert
 title: 'Finals: Kush Patel vs. Mike Emmert'
 published: '2002-06-12'
 column_slug: event-coverage

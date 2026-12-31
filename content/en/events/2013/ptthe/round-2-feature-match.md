@@ -2,7 +2,6 @@
 id: gs6rwstj
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-2-feature-match
 title: Round 2 Feature Match
 published: '2013-10-10'
 column_slug: null

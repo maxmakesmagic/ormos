@@ -2,7 +2,6 @@
 id: 6cy1cv57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-03-2006-champs-standard
 title: '2006 Champs: Standard'
 published: '2006-11-03'
 column_slug: event-coverage

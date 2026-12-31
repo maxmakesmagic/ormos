@@ -2,7 +2,6 @@
 id: mzdb9zwv
 kind: event
 lang: it
-path: /it/events/2004/itnat04/final-standings-3
 title: Final Standings
 published: null
 column_slug: null

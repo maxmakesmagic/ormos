@@ -2,7 +2,6 @@
 id: m9vj31jc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-12-pairings
 title: Round 12 Pairings
 published: '2003-08-22'
 column_slug: event-coverage

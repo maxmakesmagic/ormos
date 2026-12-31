@@ -2,7 +2,6 @@
 id: nf4c42qa
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/09-17-blue-gets-blatant
 title: Blue Gets Blatant
 published: '2002-09-17'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 075zbvn9
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-09-selkies-and-subtypes
 title: Selkies and Subtypes
 published: '2008-07-09'
 column_slug: feature

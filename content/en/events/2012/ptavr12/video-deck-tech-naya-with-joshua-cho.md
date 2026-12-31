@@ -2,7 +2,6 @@
 id: em51kzne
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-deck-tech-naya-with-joshua-cho
 title: 'Video Deck Tech: Naya with Joshua Cho'
 published: '2012-05-12'
 column_slug: null

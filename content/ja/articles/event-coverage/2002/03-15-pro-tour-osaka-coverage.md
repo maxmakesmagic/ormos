@@ -2,7 +2,6 @@
 id: hyzjyqyw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/03-15-pro-tour-osaka-coverage
 title: Pro Tour Osaka Coverage
 published: '2002-03-15'
 column_slug: event-coverage

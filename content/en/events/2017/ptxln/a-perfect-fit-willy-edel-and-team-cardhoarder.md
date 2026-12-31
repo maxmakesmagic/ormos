@@ -2,7 +2,6 @@
 id: ymvd71c2
 kind: event
 lang: en
-path: /en/events/2017/ptxln/a-perfect-fit-willy-edel-and-team-cardhoarder
 title: A Perfect Fit – Willy Edel and Team Cardhoarder
 published: '2017-11-03'
 column_slug: null

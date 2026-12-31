@@ -2,7 +2,6 @@
 id: 0m3w7r3q
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

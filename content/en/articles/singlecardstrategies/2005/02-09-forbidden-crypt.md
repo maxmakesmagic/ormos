@@ -2,7 +2,6 @@
 id: n5dgg8kh
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/02-09-forbidden-crypt
 title: Forbidden Crypt
 published: '2005-02-09'
 column_slug: singlecardstrategies

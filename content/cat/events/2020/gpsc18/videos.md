@@ -2,7 +2,6 @@
 id: 6qfeafh2
 kind: event
 lang: cat
-path: /cat/events/2020/gpsc18/videos
 title: Videos
 published: null
 column_slug: null

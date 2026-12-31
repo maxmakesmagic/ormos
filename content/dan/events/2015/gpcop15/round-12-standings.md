@@ -2,7 +2,6 @@
 id: 59pn928a
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-06-21'
 column_slug: null

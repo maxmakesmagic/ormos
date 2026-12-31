@@ -2,7 +2,6 @@
 id: f6sqm5ag
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-26-the-price-of-progress
 title: The Price of Progress
 published: '2016-05-26'
 column_slug: card-preview

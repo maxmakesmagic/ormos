@@ -2,7 +2,6 @@
 id: 747sxkve
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-02-21/vintage-daily
 title: Vintage Daily
 published: '2016-02-21'
 column_slug: null

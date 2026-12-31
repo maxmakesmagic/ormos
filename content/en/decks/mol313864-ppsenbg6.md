@@ -2,7 +2,6 @@
 id: ppsenbg6
 kind: deck
 lang: en
-path: /en/decks/mol313864-ppsenbg6
 title: Magic Online Premier Event Top 8 Decklists (mol313864)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 6f87yjn6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/02-03-pro-standings
 title: Pro Standings
 published: '2005-02-03'
 column_slug: theweekthatwas

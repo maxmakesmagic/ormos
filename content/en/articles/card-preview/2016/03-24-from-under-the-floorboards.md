@@ -2,7 +2,6 @@
 id: q21fje3b
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-24-from-under-the-floorboards
 title: From Under the Floorboards
 published: '2016-03-24'
 column_slug: card-preview

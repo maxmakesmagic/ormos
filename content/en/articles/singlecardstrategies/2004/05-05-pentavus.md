@@ -2,7 +2,6 @@
 id: bh6k6nh4
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/05-05-pentavus
 title: Pentavus
 published: '2004-05-05'
 column_slug: singlecardstrategies

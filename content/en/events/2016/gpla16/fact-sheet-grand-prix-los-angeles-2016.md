@@ -2,7 +2,6 @@
 id: s52j2prm
 kind: event
 lang: en
-path: /en/events/2016/gpla16/fact-sheet-grand-prix-los-angeles-2016
 title: FACT SHEET GRAND PRIX LOS ANGELES 2016
 published: null
 column_slug: null

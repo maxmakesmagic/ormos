@@ -2,7 +2,6 @@
 id: pxdzg9dj
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-statement-on-grand-prix-paris
 title: Statement on Grand Prix Paris
 published: '2014-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9nz4rjea
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-8-standings
 title: Round 8 Standings
 published: '2010-08-01'
 column_slug: null

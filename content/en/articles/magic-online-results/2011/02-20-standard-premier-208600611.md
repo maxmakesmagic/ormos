@@ -2,7 +2,6 @@
 id: gchq5936
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-20-standard-premier-208600611
 title: 'Standard Premier #208600611'
 published: '2011-02-20'
 column_slug: magic-online-results

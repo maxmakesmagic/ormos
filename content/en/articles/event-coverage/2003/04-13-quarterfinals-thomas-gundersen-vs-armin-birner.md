@@ -2,7 +2,6 @@
 id: mza1jtch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-quarterfinals-thomas-gundersen-vs-armin-birner
 title: 'Quarterfinals: Thomas Gundersen vs. Armin Birner'
 published: '2003-04-13'
 column_slug: event-coverage

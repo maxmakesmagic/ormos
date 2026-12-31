@@ -2,7 +2,6 @@
 id: whss6af0
 kind: article
 lang: en
-path: /en/articles/announcements/2023/01-18-phyrexia-all-will-be-one-commander-decklists
 title: 'Phyrexia: All Will Be One Commander Decklists'
 published: '2023-01-18'
 column_slug: announcements

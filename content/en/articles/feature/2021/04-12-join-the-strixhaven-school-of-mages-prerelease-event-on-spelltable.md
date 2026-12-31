@@ -2,7 +2,6 @@
 id: rzzervfy
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-12-join-the-strixhaven-school-of-mages-prerelease-event-on-spelltable
 title: 'Join the Strixhaven: School of Mages Prerelease Event on SpellTable'
 published: '2021-04-12'
 column_slug: feature

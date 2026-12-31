@@ -2,7 +2,6 @@
 id: 27q2hsyb
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/11-29-golgari-twist
 title: Golgari Twist
 published: '2012-11-29'
 column_slug: top-decks

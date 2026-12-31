@@ -2,7 +2,6 @@
 id: 2a59px23
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-25-mono-green-devotion-at-grand-prix-seville
 title: Mono-Green Devotion at Grand Prix Seville
 published: '2015-02-25'
 column_slug: daily-deck

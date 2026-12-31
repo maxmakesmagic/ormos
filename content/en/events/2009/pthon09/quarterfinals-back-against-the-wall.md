@@ -2,7 +2,6 @@
 id: wjhfmwmj
 kind: event
 lang: en
-path: /en/events/2009/pthon09/quarterfinals-back-against-the-wall
 title: 'Quarterfinals: Back Against the Wall'
 published: '2009-06-07'
 column_slug: null

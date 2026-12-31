@@ -2,7 +2,6 @@
 id: 88f08n13
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-5-pairings
 title: Grand Prix Gothenburg Round 5 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

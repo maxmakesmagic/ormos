@@ -2,7 +2,6 @@
 id: nza22wmv
 kind: deck
 lang: en
-path: /en/decks/modern-showdown-top-8-deck-lists-nza22wmv
 title: Modern Showdown Top 8 Deck Lists
 published: 2016-02-27
 event_code: null

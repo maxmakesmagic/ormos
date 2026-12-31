@@ -2,7 +2,6 @@
 id: ze62e0ev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-jon-finkel-usa-vs-mike-bregoli-usa
 title: 'Round 3 Feature Match: Jon Finkel (USA) vs. Mike Bregoli (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

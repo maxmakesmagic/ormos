@@ -2,7 +2,6 @@
 id: aj0hkbbv
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/05-04-mtg-arena-announcements-may-4-2022
 title: MTG Arena Announcements, May 4, 2022
 published: '2022-05-04'
 column_slug: mtg-arena

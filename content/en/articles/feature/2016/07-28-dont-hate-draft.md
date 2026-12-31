@@ -2,7 +2,6 @@
 id: fwzq3f8n
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-28-dont-hate-draft
 title: Don't Hate Draft!
 published: '2016-07-28'
 column_slug: feature

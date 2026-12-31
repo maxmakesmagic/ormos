@@ -2,7 +2,6 @@
 id: mvwnnpre
 kind: deck
 lang: en
-path: /en/decks/mol204015-mvwnnpre
 title: Magic Online Premier Event Top 8 Decklists (mol204015)
 published: null
 event_code: null

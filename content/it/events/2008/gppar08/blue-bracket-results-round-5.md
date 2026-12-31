@@ -2,7 +2,6 @@
 id: ca7qv7vx
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-results-round-5
 title: 'Blue Bracket: Results Round 5'
 published: '2008-10-18'
 column_slug: null

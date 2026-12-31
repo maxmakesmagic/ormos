@@ -2,7 +2,6 @@
 id: xmxs47y1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/10-13-pro-tour-valencia-player-list
 title: Pro Tour-Valencia Player List
 published: '2007-10-13'
 column_slug: event-coverage

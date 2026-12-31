@@ -2,7 +2,6 @@
 id: 966n7k0z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-justin-gary-usa-vs-tony-dobson-england
 title: 'Round 8 Feature Match: Justin Gary (USA) vs. Tony Dobson (England)'
 published: null
 column_slug: event-coverage

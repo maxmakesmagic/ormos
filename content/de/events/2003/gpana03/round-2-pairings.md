@@ -2,7 +2,6 @@
 id: yhbxpyp2
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

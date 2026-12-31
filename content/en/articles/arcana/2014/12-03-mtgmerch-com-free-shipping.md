@@ -2,7 +2,6 @@
 id: ev2638jw
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-03-mtgmerch-com-free-shipping
 title: MTGMerch.com Free Shipping!
 published: '2014-12-03'
 column_slug: arcana

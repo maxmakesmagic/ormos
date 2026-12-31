@@ -2,7 +2,6 @@
 id: k1t0rh92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-sunday-11-15-a-m-20-reasons-to-like-modern
 title: Sunday, 11:15 a.m. - 20 Reasons To Like Modern
 published: '2011-09-18'
 column_slug: event-coverage

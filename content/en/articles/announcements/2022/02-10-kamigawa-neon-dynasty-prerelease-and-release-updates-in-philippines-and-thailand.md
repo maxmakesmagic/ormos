@@ -2,7 +2,6 @@
 id: p1w5zvhs
 kind: article
 lang: en
-path: /en/articles/announcements/2022/02-10-kamigawa-neon-dynasty-prerelease-and-release-updates-in-philippines-and-thailand
 title: 'Kamigawa: Neon Dynasty Prerelease and Release Updates in Philippines and Thailand'
 published: '2022-02-10'
 column_slug: announcements

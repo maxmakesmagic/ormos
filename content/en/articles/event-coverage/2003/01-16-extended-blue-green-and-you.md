@@ -2,7 +2,6 @@
 id: r70pwn4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-16-extended-blue-green-and-you
 title: Extended Blue-Green and You
 published: '2003-01-16'
 column_slug: event-coverage

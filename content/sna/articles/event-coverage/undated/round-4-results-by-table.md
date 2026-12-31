@@ -2,7 +2,6 @@
 id: gj6jsjhd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-4-results-by-table
 title: Round 4 Results (by Table)
 published: null
 column_slug: event-coverage

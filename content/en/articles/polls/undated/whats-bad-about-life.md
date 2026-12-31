@@ -2,7 +2,6 @@
 id: ekn7gbjh
 kind: article
 lang: en
-path: /en/articles/polls/undated/whats-bad-about-life
 title: What's bad about life?
 published: null
 column_slug: polls

@@ -2,7 +2,6 @@
 id: dvq6e5jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-6-justin-gary-vs-gabriel-nassif
 title: 'Round 6: Justin Gary vs. Gabriel Nassif'
 published: '2002-11-08'
 column_slug: event-coverage

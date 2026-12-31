@@ -2,7 +2,6 @@
 id: fgyp5xsf
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-2-results-green-bracket
 title: 'Round 2: Results (Green Bracket)'
 published: null
 column_slug: null

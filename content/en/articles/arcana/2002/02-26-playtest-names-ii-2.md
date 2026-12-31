@@ -2,7 +2,6 @@
 id: kb1w0mrv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-26-playtest-names-ii-2
 title: Playtest names II
 published: '2002-02-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5v8r0wen
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999judge-list
 title: Pro Tour-Chicago 1999Judge List
 published: '2000-01-01'
 column_slug: feature

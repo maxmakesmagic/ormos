@@ -2,7 +2,6 @@
 id: qtrw6xdd
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-1-blue-results
 title: Round 1 Blue Results
 published: '2010-07-31'
 column_slug: null

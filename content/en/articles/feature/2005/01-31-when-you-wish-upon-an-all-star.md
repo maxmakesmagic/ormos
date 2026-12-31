@@ -2,7 +2,6 @@
 id: z8ecc91m
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-31-when-you-wish-upon-an-all-star
 title: When You Wish Upon an All-Star
 published: '2005-01-31'
 column_slug: feature

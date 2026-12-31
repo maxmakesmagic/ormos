@@ -2,7 +2,6 @@
 id: ybphm5nc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-11-standings-2
 title: Round 11 Standings
 published: '2018-11-28'
 column_slug: event-coverage

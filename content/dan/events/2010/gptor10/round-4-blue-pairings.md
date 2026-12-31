@@ -2,7 +2,6 @@
 id: a2yx50yh
 kind: event
 lang: dan
-path: /dan/events/2010/gptor10/round-4-blue-pairings
 title: Round 4 Blue Pairings
 published: '2010-10-23'
 column_slug: null

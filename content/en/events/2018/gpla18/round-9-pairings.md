@@ -2,7 +2,6 @@
 id: 9708hn7f
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-08-17'
 column_slug: null

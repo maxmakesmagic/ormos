@@ -2,7 +2,6 @@
 id: csrry7rx
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-07-murders-at-karlov-manor-arrives-february-9-2024
 title: Murders at Karlov Manor Arrives February 9, 2024
 published: '2023-11-07'
 column_slug: announcements

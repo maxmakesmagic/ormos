@@ -2,7 +2,6 @@
 id: c6gjbeee
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-03-mistform-ultimus-watch-ninth-edition-edition
 title: 'Mistform Ultimus Watch: Ninth Edition Edition'
 published: '2005-08-03'
 column_slug: arcana

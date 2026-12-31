@@ -2,7 +2,6 @@
 id: tarhqv51
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-9-vs-oliver-ruel
 title: 'ラウンド 9: 東野将幸 VS Oliver Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

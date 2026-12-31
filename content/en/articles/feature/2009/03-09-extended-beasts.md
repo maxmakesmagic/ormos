@@ -2,7 +2,6 @@
 id: 47d93fvh
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-09-extended-beasts
 title: Extended Beasts
 published: '2009-03-09'
 column_slug: feature

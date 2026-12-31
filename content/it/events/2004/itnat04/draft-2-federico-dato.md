@@ -2,7 +2,6 @@
 id: yfvs5yy7
 kind: event
 lang: it
-path: /it/events/2004/itnat04/draft-2-federico-dato
 title: 'Draft 2: Federico Dato'
 published: null
 column_slug: null

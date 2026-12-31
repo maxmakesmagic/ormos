@@ -2,7 +2,6 @@
 id: 68hjj0n3
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-14-grand-prixatlanta
 title: Grand Prix–Atlanta
 published: '2008-10-14'
 column_slug: feature

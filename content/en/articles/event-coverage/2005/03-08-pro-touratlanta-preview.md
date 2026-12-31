@@ -2,7 +2,6 @@
 id: p27261v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-08-pro-touratlanta-preview
 title: Pro Tour–Atlanta Preview
 published: '2005-03-08'
 column_slug: event-coverage

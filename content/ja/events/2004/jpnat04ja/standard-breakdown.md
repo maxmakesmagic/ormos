@@ -2,7 +2,6 @@
 id: 10q0h9re
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/standard-breakdown
 title: Standard Breakdown
 published: null
 column_slug: null

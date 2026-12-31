@@ -2,7 +2,6 @@
 id: 0fzt3b4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-world-magic-cup-2012quarterfinalsfeature-match
 title: 'World Magic Cup 2012QuarterfinalsFeature Match:'
 published: '2012-08-19'
 column_slug: event-coverage

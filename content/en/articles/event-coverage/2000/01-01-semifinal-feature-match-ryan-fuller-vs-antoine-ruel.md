@@ -2,7 +2,6 @@
 id: q8s27mjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-ryan-fuller-vs-antoine-ruel
 title: 'Semifinal Feature Match: Ryan Fuller vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

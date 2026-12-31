@@ -2,7 +2,6 @@
 id: t6pxssv5
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/born-of-the-gods-card-set-archive-products-game-info
 title: BORN OF THE GODS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

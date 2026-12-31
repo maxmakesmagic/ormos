@@ -2,7 +2,6 @@
 id: t5z2tfb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-steve-omahoney-schwartz-vs-brian-davis
 title: 'Gateway Round 5: Steve O''Mahoney-Schwartz vs. Brian Davis'
 published: '2000-01-01'
 column_slug: event-coverage

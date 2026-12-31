@@ -2,7 +2,6 @@
 id: v4kzjbgj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/11-25-emperor-imperatives
 title: Emperor Imperatives
 published: '2003-11-25'
 column_slug: seriousfun

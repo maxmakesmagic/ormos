@@ -2,7 +2,6 @@
 id: ye4jx8ga
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-day-1-blue-playerlist
 title: 'Grand Prix–Brussels: Day 1 Blue Playerlist'
 published: '2010-03-27'
 column_slug: null

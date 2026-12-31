@@ -2,7 +2,6 @@
 id: begmpx9s
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-28-metaphor-in-planar-chaos-spell-art
 title: Metaphor in Planar Chaos Spell Art
 published: '2007-02-28'
 column_slug: arcana

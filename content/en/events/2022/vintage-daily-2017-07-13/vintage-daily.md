@@ -2,7 +2,6 @@
 id: g79fpfnw
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-07-13/vintage-daily
 title: Vintage Daily
 published: '2017-07-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qtht0ayq
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/08-06-magic-online-announcements-august-6-2019
 title: Magic Online Announcements, August 6, 2019
 published: '2019-08-06'
 column_slug: magiconline

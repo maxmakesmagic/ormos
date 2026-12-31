@@ -2,7 +2,6 @@
 id: vsqnjsvm
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-04-30'
 column_slug: null

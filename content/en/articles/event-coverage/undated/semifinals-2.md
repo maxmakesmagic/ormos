@@ -2,7 +2,6 @@
 id: 5mrjgyww
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-2
 title: Semifinals
 published: null
 column_slug: event-coverage

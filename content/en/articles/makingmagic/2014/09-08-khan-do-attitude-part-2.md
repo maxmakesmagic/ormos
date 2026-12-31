@@ -2,7 +2,6 @@
 id: 5h7y736v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/09-08-khan-do-attitude-part-2
 title: Khan Do Attitude, Part 2
 published: '2014-09-08'
 column_slug: makingmagic

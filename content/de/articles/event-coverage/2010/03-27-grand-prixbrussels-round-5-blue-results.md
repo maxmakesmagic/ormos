@@ -2,7 +2,6 @@
 id: s63fhc36
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-blue-results
 title: 'Grand Prix–Brussels: Round 5 Blue Results'
 published: '2010-03-27'
 column_slug: event-coverage

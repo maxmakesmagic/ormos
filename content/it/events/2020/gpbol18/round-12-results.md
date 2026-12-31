@@ -2,7 +2,6 @@
 id: ekf1ahxb
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-12-results
 title: Round 12 Results
 published: '2018-04-24'
 column_slug: null

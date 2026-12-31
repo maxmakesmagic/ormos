@@ -2,7 +2,6 @@
 id: p6mwgmxh
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-a-magic-history-of-time
 title: A Magic History of Time
 published: '2009-06-01'
 column_slug: feature

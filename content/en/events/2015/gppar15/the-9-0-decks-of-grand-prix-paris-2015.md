@@ -2,7 +2,6 @@
 id: q5pwbqz2
 kind: event
 lang: en
-path: /en/events/2015/gppar15/the-9-0-decks-of-grand-prix-paris-2015
 title: The 9-0 Decks of Grand Prix Paris 2015
 published: '2015-05-10'
 column_slug: null

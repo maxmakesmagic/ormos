@@ -2,7 +2,6 @@
 id: m0nk01h4
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-22-world-magic-cup-qualifier-united-states
 title: World Magic Cup Qualifier United States
 published: '2014-08-22'
 column_slug: feature

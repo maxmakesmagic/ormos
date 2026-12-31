@@ -2,7 +2,6 @@
 id: b0d3k8g1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-four-shun-jiang-vs-chris-nadebaum
 title: 'Feature Match Round Four: Shun Jiang vs Chris Nadebaum'
 published: '2003-05-29'
 column_slug: event-coverage

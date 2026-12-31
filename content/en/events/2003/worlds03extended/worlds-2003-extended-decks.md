@@ -2,7 +2,6 @@
 id: gtq5eaj4
 kind: event
 lang: en
-path: /en/events/2003/worlds03extended/worlds-2003-extended-decks
 title: Worlds 2003 Extended Decks
 published: '2003-09-16'
 column_slug: null

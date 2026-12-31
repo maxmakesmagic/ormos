@@ -2,7 +2,6 @@
 id: kazcpz9q
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-9-team-standings
 title: '2008 World Championships: Round 9 Team Standings'
 published: null
 column_slug: null

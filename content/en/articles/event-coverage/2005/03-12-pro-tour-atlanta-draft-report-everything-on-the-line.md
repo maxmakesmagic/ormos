@@ -2,7 +2,6 @@
 id: 5vvz0vtq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-draft-report-everything-on-the-line
 title: 'Pro Tour Atlanta Draft Report: Everything on the Line'
 published: '2005-03-12'
 column_slug: event-coverage

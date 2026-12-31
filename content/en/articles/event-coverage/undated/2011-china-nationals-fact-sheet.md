@@ -2,7 +2,6 @@
 id: 05nhn3gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-china-nationals-fact-sheet
 title: 2011 China Nationals Fact Sheet
 published: null
 column_slug: event-coverage

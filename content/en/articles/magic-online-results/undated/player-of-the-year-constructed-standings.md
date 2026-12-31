@@ -2,7 +2,6 @@
 id: z1fz45xg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/player-of-the-year-constructed-standings
 title: Player of the Year Constructed Standings
 published: null
 column_slug: magic-online-results

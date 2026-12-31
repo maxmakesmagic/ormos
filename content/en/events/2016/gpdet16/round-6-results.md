@@ -2,7 +2,6 @@
 id: 6cyzv775
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-03-06'
 column_slug: null

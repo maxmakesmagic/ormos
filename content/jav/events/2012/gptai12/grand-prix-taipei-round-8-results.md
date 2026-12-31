@@ -2,7 +2,6 @@
 id: ga9cmp84
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-8-results
 title: Grand Prix Taipei Round 8 Results
 published: '2012-11-24'
 column_slug: null

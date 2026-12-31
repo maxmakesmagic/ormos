@@ -2,7 +2,6 @@
 id: t9gcvdhw
 kind: event
 lang: en
-path: /en/events/2022/pauper-event-2015-08-14/pauper-event
 title: Pauper Event
 published: '2015-08-14'
 column_slug: null

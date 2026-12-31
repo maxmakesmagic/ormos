@@ -2,7 +2,6 @@
 id: 071ywcde
 kind: event
 lang: de
-path: /de/events/2015/ptori/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-08-01'
 column_slug: null

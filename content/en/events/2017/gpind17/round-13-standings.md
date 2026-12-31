@@ -2,7 +2,6 @@
 id: 9rpkak9e
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-08-27'
 column_slug: null

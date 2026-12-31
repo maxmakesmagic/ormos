@@ -2,7 +2,6 @@
 id: 239aaa82
 kind: story
 lang: en
-path: /story/planes/tarkir
 title: Tarkir (Dragons of Tarkir)
 published: null
 authors: []

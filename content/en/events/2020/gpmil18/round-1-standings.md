@@ -2,7 +2,6 @@
 id: wbej5rz3
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-1-standings
 title: Round 1 Standings
 published: '2018-11-15'
 column_slug: null

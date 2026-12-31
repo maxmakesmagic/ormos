@@ -2,7 +2,6 @@
 id: 3az59gtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-round-12-milton-figueroa-vs-osyp-lebedowicz
 title: 'Round 12: Milton Figueroa vs. Osyp Lebedowicz'
 published: '2004-07-25'
 column_slug: event-coverage

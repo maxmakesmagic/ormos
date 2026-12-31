@@ -2,7 +2,6 @@
 id: 6mqcysvp
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v732qr5q
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-15-the-education-of-ulf
 title: The Education of Ulf
 published: '2022-08-15'
 column_slug: magic-story

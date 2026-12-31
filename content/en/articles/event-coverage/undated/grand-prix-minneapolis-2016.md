@@ -2,7 +2,6 @@
 id: 1qakdfc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-minneapolis-2016
 title: GRAND PRIX MINNEAPOLIS 2016
 published: null
 column_slug: event-coverage

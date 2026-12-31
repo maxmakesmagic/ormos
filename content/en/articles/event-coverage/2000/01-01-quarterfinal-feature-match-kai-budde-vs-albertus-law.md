@@ -2,7 +2,6 @@
 id: 8dpk5z8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-kai-budde-vs-albertus-law
 title: 'Quarterfinal Feature Match: Kai Budde vs. Albertus Law'
 published: '2000-01-01'
 column_slug: event-coverage

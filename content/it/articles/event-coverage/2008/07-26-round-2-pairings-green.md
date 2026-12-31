@@ -2,7 +2,6 @@
 id: s6gzzn7q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

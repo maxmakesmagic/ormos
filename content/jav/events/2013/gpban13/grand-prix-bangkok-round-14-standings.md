@@ -2,7 +2,6 @@
 id: s7x0r22k
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-14-standings
 title: Grand Prix Bangkok Round 14 Standings
 published: '2013-06-23'
 column_slug: null

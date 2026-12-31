@@ -2,7 +2,6 @@
 id: 2e44fhex
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-4-standings-green-bracket
 title: Round 4 Standings (Green Bracket)
 published: null
 column_slug: null

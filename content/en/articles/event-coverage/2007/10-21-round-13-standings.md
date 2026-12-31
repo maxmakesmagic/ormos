@@ -2,7 +2,6 @@
 id: c1fvy86d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-21-round-13-standings
 title: Round 13 Standings
 published: '2007-10-21'
 column_slug: event-coverage

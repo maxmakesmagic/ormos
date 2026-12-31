@@ -2,7 +2,6 @@
 id: pb6bzahr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-country-breakdown-day-1
 title: 'Pro Tour–Honolulu Country Breakdown: Day 1'
 published: '2009-06-05'
 column_slug: event-coverage

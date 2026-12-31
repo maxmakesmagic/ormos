@@ -2,7 +2,6 @@
 id: h6a2t1se
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-13-results
 title: Round 13 Results
 published: '2018-02-07'
 column_slug: null

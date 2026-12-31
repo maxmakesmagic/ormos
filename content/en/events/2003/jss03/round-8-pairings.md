@@ -2,7 +2,6 @@
 id: epj0mfm9
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

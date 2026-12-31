@@ -2,7 +2,6 @@
 id: cnjges78
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-06-09/vintage-challenge
 title: Vintage Challenge
 published: '2019-06-09'
 column_slug: null

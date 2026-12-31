@@ -2,7 +2,6 @@
 id: 9gkr6b3j
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/finals-hironobu-sugaya-vs-xu-su
 title: 'Finals: Hironobu Sugaya vs Xu Su'
 published: '2016-04-17'
 column_slug: null

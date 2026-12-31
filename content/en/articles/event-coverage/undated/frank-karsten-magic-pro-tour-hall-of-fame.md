@@ -2,7 +2,6 @@
 id: a13e41b2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/frank-karsten-magic-pro-tour-hall-of-fame
 title: 'Frank Karsten : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

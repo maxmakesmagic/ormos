@@ -2,7 +2,6 @@
 id: nxcrrrbr
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/04-10-nicol-bolas-planeswalker
 title: Nicol Bolas, Planeswalker
 published: '2009-04-10'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: ne01kn21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-six-feature-match-raphael-gennari-che-vs-reinhard-blech-ger
 title: 'Round Six Feature Match: Raphael Gennari (CHE) vs. Reinhard Blech (GER)'
 published: '2003-09-13'
 column_slug: event-coverage

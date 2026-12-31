@@ -2,7 +2,6 @@
 id: ptm2c0dq
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

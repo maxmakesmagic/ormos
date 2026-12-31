@@ -2,7 +2,6 @@
 id: dsvd8q3x
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-08-punny-djinns
 title: Punny Djinns
 published: '2005-08-08'
 column_slug: arcana

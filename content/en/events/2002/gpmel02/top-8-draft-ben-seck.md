@@ -2,7 +2,6 @@
 id: ngvx5arb
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/top-8-draft-ben-seck
 title: 'Top 8 Draft: Ben Seck'
 published: null
 column_slug: null

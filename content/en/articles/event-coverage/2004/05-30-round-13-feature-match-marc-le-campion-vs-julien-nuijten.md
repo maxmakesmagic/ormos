@@ -2,7 +2,6 @@
 id: yh1j2wbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-13-feature-match-marc-le-campion-vs-julien-nuijten
 title: 'Round 13 Feature Match: Marc Le Campion vs. Julien Nuijten'
 published: '2004-05-30'
 column_slug: event-coverage

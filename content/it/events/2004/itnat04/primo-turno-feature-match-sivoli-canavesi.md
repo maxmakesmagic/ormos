@@ -2,7 +2,6 @@
 id: jgzx775j
 kind: event
 lang: it
-path: /it/events/2004/itnat04/primo-turno-feature-match-sivoli-canavesi
 title: 'Primo Turno: Feature Match Sivoli - Canavesi'
 published: null
 column_slug: null

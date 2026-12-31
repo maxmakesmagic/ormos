@@ -2,7 +2,6 @@
 id: 58d83g5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/05-06-grand-prix-tokyo
 title: Grand Prix Tokyo
 published: '2016-05-06'
 column_slug: event-coverage

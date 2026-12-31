@@ -2,7 +2,6 @@
 id: m32e7e06
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-10-pairings
 title: Grand Prix Minneapolis Round 10 Pairings
 published: '2012-05-20'
 column_slug: null

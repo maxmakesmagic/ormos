@@ -2,7 +2,6 @@
 id: 6mdkhykz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-news-two-players-disqualified-in-one-match
 title: 'News: Two Players Disqualified in One Match'
 published: '2006-11-30'
 column_slug: event-coverage

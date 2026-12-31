@@ -2,7 +2,6 @@
 id: cfx1pqr3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-11-necro-control
 title: Necro Control
 published: '2011-04-11'
 column_slug: daily-deck

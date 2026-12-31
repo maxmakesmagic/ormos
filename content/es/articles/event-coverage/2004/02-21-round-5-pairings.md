@@ -2,7 +2,6 @@
 id: kac5tamb
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-5-pairings
 title: Round 5 Pairings
 published: '2004-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dspvy0pf
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-06-14'
 column_slug: null

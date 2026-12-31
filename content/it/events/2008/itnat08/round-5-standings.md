@@ -2,7 +2,6 @@
 id: hps6bnve
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

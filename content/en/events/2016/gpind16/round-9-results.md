@@ -2,7 +2,6 @@
 id: 7nyhtdj4
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 34873zxt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/09-19-kaladesh-ingredients-part-2
 title: Kaladesh Ingredients, Part 2
 published: '2016-09-19'
 column_slug: makingmagic

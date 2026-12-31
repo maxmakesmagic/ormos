@@ -2,7 +2,6 @@
 id: cg3p2ww0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-7-farid-meraghni-vs-florent-jeudon
 title: 'Round 7: Farid Meraghni vs. Florent Jeudon'
 published: '2003-05-04'
 column_slug: event-coverage

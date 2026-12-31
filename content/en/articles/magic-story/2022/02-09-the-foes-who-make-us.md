@@ -2,7 +2,6 @@
 id: 7330p2ts
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/02-09-the-foes-who-make-us
 title: The Foes Who Make Us
 published: '2022-02-09'
 column_slug: magic-story

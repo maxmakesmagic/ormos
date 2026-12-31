@@ -2,7 +2,6 @@
 id: 7f92xt5h
 kind: event
 lang: nob
-path: /nob/events/2009/gpsea09/grand-prix-seatle-tacoma-day-1-player-list
 title: 'Grand-Prix Seatle-Tacoma: Day 1 Player List'
 published: '2009-05-30'
 column_slug: null

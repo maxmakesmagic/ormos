@@ -2,7 +2,6 @@
 id: 20nxxy1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-13-japan-national-team-profile
 title: Japan National Team Profile
 published: '2004-06-13'
 column_slug: event-coverage

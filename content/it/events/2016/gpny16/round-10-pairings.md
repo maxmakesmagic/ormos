@@ -2,7 +2,6 @@
 id: zckvmc2v
 kind: event
 lang: it
-path: /it/events/2016/gpny16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-05-08'
 column_slug: null

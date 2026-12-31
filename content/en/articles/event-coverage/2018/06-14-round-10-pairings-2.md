@@ -2,7 +2,6 @@
 id: 7tah9xr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-10-pairings-2
 title: Round 10 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

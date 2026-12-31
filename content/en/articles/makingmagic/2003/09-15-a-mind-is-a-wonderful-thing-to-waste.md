@@ -2,7 +2,6 @@
 id: 4v156bnk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/09-15-a-mind-is-a-wonderful-thing-to-waste
 title: A Mind Is A Wonderful Thing To Waste
 published: '2003-09-15'
 column_slug: makingmagic

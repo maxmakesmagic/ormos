@@ -2,7 +2,6 @@
 id: rq55nrkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/usa-crumbles-canadians-claim-crown-in-jersey
 title: USA Crumbles, Canadians Claim Crown in Jersey!
 published: null
 column_slug: event-coverage

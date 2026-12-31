@@ -2,7 +2,6 @@
 id: 7czv0qzf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-01-werewolves-in-legacy
 title: Werewolves in Legacy
 published: '2012-01-01'
 column_slug: daily-deck

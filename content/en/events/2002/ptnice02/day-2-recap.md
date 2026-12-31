@@ -2,7 +2,6 @@
 id: 60rx0pee
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/day-2-recap
 title: Day 2 Recap
 published: null
 column_slug: null

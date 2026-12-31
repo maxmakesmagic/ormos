@@ -2,7 +2,6 @@
 id: sgext3k7
 kind: event
 lang: dan
-path: /dan/events/2020/standard-league-2019-06-17/standard-league
 title: Standard League
 published: '2019-06-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8qwfrq9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-round-3-smashing-the-opponents
 title: 'Pro Tour–Honolulu Round 3: Smashing the Opponents'
 published: '2009-06-05'
 column_slug: event-coverage

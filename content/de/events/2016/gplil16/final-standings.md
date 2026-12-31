@@ -2,7 +2,6 @@
 id: 58k94v2k
 kind: event
 lang: de
-path: /de/events/2016/gplil16/final-standings
 title: Final Standings
 published: '2016-08-29'
 column_slug: null

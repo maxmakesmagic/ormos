@@ -2,7 +2,6 @@
 id: 8p3k5kxp
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-14-tips-for-judges
 title: Tips for Judges
 published: '2005-12-14'
 column_slug: feature

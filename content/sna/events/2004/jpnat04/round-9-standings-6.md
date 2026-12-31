@@ -2,7 +2,6 @@
 id: dyp372b2
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-9-standings-6
 title: Round 9 Standings
 published: null
 column_slug: null

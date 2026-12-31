@@ -2,7 +2,6 @@
 id: 5swtfs3b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-14-emeria-enchantress
 title: Emeria Enchantress
 published: '2009-12-14'
 column_slug: daily-deck

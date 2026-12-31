@@ -2,7 +2,6 @@
 id: qw2heq65
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-9-pairings-4
 title: Grand Prix Singapore 05 - Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 61cbnvp1
 kind: event
 lang: it
-path: /it/events/2007/worlds07/individual-standings-by-format
 title: Individual Standings by Format
 published: null
 column_slug: null

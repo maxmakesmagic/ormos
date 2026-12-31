@@ -2,7 +2,6 @@
 id: tkbqe50d
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-25-2014-world-championship-competitors-raymond-perez-jr
 title: '2014 World Championship Competitors: Raymond Perez. Jr'
 published: '2014-11-25'
 column_slug: feature

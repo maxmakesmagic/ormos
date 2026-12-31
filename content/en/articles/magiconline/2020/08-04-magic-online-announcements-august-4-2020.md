@@ -2,7 +2,6 @@
 id: kjkt0v5p
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/08-04-magic-online-announcements-august-4-2020
 title: Magic Online Announcements, August 4, 2020
 published: '2020-08-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: rt0d19dy
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-05-modern-multiverse-quiz
 title: Modern Multiverse Quiz
 published: '2015-05-05'
 column_slug: arcana

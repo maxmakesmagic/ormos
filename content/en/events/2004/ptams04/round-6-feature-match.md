@@ -2,7 +2,6 @@
 id: 52wyy0sv
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-6-feature-match
 title: 'Round 6 Feature Match:'
 published: null
 column_slug: null

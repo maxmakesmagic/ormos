@@ -2,7 +2,6 @@
 id: zwmn281p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-alex-shvartsman-vs-rob-nadebaum
 title: 'Round 4: Alex Shvartsman vs. Rob Nadebaum'
 published: '2000-01-01'
 column_slug: event-coverage

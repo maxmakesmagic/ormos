@@ -2,7 +2,6 @@
 id: gegz4s2g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-21-brazil-national-champ
 title: Brazil National Champ
 published: '2011-09-21'
 column_slug: daily-deck

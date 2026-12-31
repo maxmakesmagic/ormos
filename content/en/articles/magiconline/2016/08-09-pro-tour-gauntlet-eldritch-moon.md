@@ -2,7 +2,6 @@
 id: 7wqrne6g
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-09-pro-tour-gauntlet-eldritch-moon
 title: 'Pro Tour Gauntlet: Eldritch Moon'
 published: '2016-08-09'
 column_slug: magiconline

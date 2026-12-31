@@ -2,7 +2,6 @@
 id: r9d1ktty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-02-2003-grand-prix-new-orleans-photo-coverage
 title: 2003 Grand Prix New Orleans Photo Coverage
 published: '2003-01-02'
 column_slug: event-coverage

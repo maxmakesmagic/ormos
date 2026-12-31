@@ -2,7 +2,6 @@
 id: 78jaf3d7
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/semifinals-report
 title: Semifinals Report
 published: '2016-10-30'
 column_slug: null

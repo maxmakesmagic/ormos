@@ -2,7 +2,6 @@
 id: ah9awq6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nass-steamrolls-oakland-in-dynamic-debut
 title: Nass Steamrolls Oakland in Dynamic Debut
 published: null
 column_slug: event-coverage

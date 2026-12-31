@@ -2,7 +2,6 @@
 id: 71hzn5wt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-23-2005-champs-decklists-illinois
 title: '2005 Champs Decklists: Illinois'
 published: '2005-11-23'
 column_slug: event-coverage

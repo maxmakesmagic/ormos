@@ -2,7 +2,6 @@
 id: d3gjc2d5
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-17-standings
 title: 2011 World Championships Round 17 Standings
 published: '2011-11-19'
 column_slug: null

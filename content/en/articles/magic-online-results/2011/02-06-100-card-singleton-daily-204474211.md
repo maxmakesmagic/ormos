@@ -2,7 +2,6 @@
 id: 8x0262g0
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-06-100-card-singleton-daily-204474211
 title: '100 Card Singleton Daily #204474211'
 published: '2011-02-06'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: ywv12yjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-02-round-7-results
 title: Round 7 Results
 published: '2006-09-02'
 column_slug: event-coverage

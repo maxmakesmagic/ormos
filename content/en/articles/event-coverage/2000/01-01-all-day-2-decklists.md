@@ -2,7 +2,6 @@
 id: nrh30nrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-all-day-2-decklists
 title: All Day 2 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

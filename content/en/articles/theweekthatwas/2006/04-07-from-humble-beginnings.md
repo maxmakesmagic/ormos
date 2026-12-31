@@ -2,7 +2,6 @@
 id: ga65s0ee
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/04-07-from-humble-beginnings
 title: From Humble Beginnings…
 published: '2006-04-07'
 column_slug: theweekthatwas

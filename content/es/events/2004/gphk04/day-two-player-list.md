@@ -2,7 +2,6 @@
 id: 6ytkjesg
 kind: event
 lang: es
-path: /es/events/2004/gphk04/day-two-player-list
 title: Day Two Player List
 published: null
 column_slug: null

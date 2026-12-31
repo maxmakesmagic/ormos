@@ -2,7 +2,6 @@
 id: x82nzqa6
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-10-28'
 column_slug: null

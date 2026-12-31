@@ -2,7 +2,6 @@
 id: dd3f08x6
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-hong-kong-regional-and-national-qualifier-championships-2009
 title: Hong Kong Regional and National Qualifier Championships 2009
 published: '2009-04-27'
 column_slug: feature

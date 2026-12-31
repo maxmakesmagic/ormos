@@ -2,7 +2,6 @@
 id: 52tvzd9c
 kind: event
 lang: en
-path: /en/events/2022/legacy-super-qualifier-2020-03-27/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2020-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yx0wzgcp
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-5-pairings
 title: Grand Prix Anaheim Round 5 Pairings
 published: '2012-05-26'
 column_slug: null

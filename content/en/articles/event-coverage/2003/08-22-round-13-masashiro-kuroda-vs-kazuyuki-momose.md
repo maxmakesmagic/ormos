@@ -2,7 +2,6 @@
 id: 1t67kd8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-13-masashiro-kuroda-vs-kazuyuki-momose
 title: 'Round 13: Masashiro Kuroda vs. Kazuyuki Momose'
 published: '2003-08-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 15w9gjew
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/draft-1-20-kentaro-yamamoto
 title: 'DRAFT 1: (20) KENTARO YAMAMOTO'
 published: '2015-01-11'
 column_slug: null

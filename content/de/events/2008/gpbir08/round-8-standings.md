@@ -2,7 +2,6 @@
 id: fv4cvyvp
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

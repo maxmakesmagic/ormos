@@ -2,7 +2,6 @@
 id: nvp3swx4
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-03-announcing-mirrodin-besieged
 title: Announcing Mirrodin Besieged
 published: '2010-08-03'
 column_slug: arcana

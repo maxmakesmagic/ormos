@@ -2,7 +2,6 @@
 id: 1nth9c21
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-04-24'
 column_slug: null

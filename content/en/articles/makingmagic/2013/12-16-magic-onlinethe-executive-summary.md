@@ -2,7 +2,6 @@
 id: kkybhd9z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-16-magic-onlinethe-executive-summary
 title: Magic Online—The Executive Summary
 published: '2013-12-16'
 column_slug: makingmagic

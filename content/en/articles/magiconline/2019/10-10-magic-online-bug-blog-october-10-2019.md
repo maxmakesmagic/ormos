@@ -2,7 +2,6 @@
 id: b59f6mcd
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/10-10-magic-online-bug-blog-october-10-2019
 title: Magic Online Bug Blog October 10, 2019
 published: '2019-10-10'
 column_slug: magiconline

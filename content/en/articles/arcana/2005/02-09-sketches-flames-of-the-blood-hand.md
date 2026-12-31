@@ -2,7 +2,6 @@
 id: 6c2ftcgz
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-09-sketches-flames-of-the-blood-hand
 title: 'Sketches: Flames of the Blood Hand'
 published: '2005-02-09'
 column_slug: arcana

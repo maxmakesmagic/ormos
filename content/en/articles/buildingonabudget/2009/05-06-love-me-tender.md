@@ -2,7 +2,6 @@
 id: 2stprj6a
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/05-06-love-me-tender
 title: Love Me Tender
 published: '2009-05-06'
 column_slug: buildingonabudget

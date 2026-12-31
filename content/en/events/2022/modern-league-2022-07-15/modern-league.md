@@ -2,7 +2,6 @@
 id: 84sqzgd8
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-07-15/modern-league
 title: Modern League
 published: '2022-07-15'
 column_slug: null

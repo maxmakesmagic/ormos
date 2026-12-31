@@ -2,7 +2,6 @@
 id: 4sh53974
 kind: event
 lang: de
-path: /de/events/2009/gernat09/round-6-pairings-2009-germany-national-championship
 title: Round 6 Pairings -- 2009 Germany National Championship
 published: '2009-08-14'
 column_slug: null

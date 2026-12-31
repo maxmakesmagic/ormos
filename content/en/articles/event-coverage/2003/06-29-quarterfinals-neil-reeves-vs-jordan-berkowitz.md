@@ -2,7 +2,6 @@
 id: vc096hz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-quarterfinals-neil-reeves-vs-jordan-berkowitz
 title: 'Quarterfinals: Neil Reeves vs. Jordan Berkowitz'
 published: '2003-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m1m86ht4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-12-results
 title: Round 12 Results
 published: '2003-08-22'
 column_slug: event-coverage

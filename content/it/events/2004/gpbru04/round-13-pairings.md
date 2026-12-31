@@ -2,7 +2,6 @@
 id: e9cy43bk
 kind: event
 lang: it
-path: /it/events/2004/gpbru04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

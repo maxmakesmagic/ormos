@@ -2,7 +2,6 @@
 id: xy3jeds4
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-25-tenth-edition-vampire-bats-art-process
 title: Tenth Edition Vampire Bats Art Process
 published: '2007-06-25'
 column_slug: arcana

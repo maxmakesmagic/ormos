@@ -2,7 +2,6 @@
 id: axd6zw12
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-1-standings
 title: Grand Prix Toronto Round 1 Standings
 published: '2012-12-08'
 column_slug: null

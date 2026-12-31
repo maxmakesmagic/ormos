@@ -2,7 +2,6 @@
 id: v4k3tvqm
 kind: deck
 lang: en
-path: /en/decks/mol160684-v4k3tvqm
 title: Magic Online Premier Event Top 8 Decklists (mol160684)
 published: null
 event_code: null

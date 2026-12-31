@@ -2,7 +2,6 @@
 id: zqjbrjtb
 kind: event
 lang: en
-path: /en/events/2011/nagoya11-public/magic-weekend-nagoya-2011-public-event-information
 title: Magic Weekend Nagoya 2011 Public Event Information
 published: '2011-05-11'
 column_slug: null

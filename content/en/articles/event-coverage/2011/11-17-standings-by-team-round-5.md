@@ -2,7 +2,6 @@
 id: 9wgmy84b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-by-team-round-5
 title: 'Standings by Team: Round 5'
 published: '2011-11-17'
 column_slug: event-coverage

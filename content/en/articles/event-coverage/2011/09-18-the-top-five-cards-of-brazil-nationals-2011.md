@@ -2,7 +2,6 @@
 id: hezarff4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-the-top-five-cards-of-brazil-nationals-2011
 title: The Top Five Cards of Brazil Nationals 2011
 published: '2011-09-18'
 column_slug: event-coverage

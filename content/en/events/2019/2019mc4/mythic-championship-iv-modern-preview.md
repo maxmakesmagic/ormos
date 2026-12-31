@@ -2,7 +2,6 @@
 id: zfr9q3gf
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/mythic-championship-iv-modern-preview
 title: Mythic Championship IV Modern Preview
 published: '2019-07-24'
 column_slug: null

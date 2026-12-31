@@ -2,7 +2,6 @@
 id: daeckhgw
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-30-the-2016-magic-world-championshipin-graphics
 title: The 2016 Magic World Championship—In Graphics
 published: '2016-08-30'
 column_slug: feature

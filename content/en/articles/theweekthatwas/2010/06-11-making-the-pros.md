@@ -2,7 +2,6 @@
 id: 1ftsxejk
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/06-11-making-the-pros
 title: Making the Pros
 published: '2010-06-11'
 column_slug: theweekthatwas

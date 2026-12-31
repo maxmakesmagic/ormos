@@ -2,7 +2,6 @@
 id: r5fyzrvt
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-11-results
 title: Round 11 Results
 published: '2010-08-29'
 column_slug: null

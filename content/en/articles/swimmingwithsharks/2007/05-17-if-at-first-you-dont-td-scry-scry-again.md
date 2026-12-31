@@ -2,7 +2,6 @@
 id: v8yf17j1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/05-17-if-at-first-you-dont-td-scry-scry-again
 title: If at First You Don't TD, Scry, Scry Again
 published: '2007-05-17'
 column_slug: swimmingwithsharks

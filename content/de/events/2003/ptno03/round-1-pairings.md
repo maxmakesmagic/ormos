@@ -2,7 +2,6 @@
 id: gr06s124
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

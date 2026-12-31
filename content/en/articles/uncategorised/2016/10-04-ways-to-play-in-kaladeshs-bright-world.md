@@ -2,7 +2,6 @@
 id: thp9f1xx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/10-04-ways-to-play-in-kaladeshs-bright-world
 title: Ways to Play in Kaladesh's Bright World
 published: '2016-10-04'
 column_slug: uncategorised

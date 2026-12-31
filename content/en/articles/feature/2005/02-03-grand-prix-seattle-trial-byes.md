@@ -2,7 +2,6 @@
 id: gwjgf6bt
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-03-grand-prix-seattle-trial-byes
 title: Grand Prix Seattle Trial Byes
 published: '2005-02-03'
 column_slug: feature

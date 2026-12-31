@@ -2,7 +2,6 @@
 id: 0sghzamf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sao-paulo
 title: Grand Prix-São Paulo
 published: null
 column_slug: event-coverage

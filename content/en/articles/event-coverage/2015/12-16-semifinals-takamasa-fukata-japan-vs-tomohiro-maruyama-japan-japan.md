@@ -2,7 +2,6 @@
 id: gswws38g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinals-takamasa-fukata-japan-vs-tomohiro-maruyama-japan-japan
 title: 'Semifinals: Takamasa Fukata (Japan) vs. Tomohiro Maruyama (Japan) (Japan)'
 published: '2015-12-16'
 column_slug: event-coverage

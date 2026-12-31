@@ -2,7 +2,6 @@
 id: 7b5cbgw3
 kind: event
 lang: en
-path: /en/events/2019/standard-league-2019-10-17/standard-league
 title: Standard League
 published: '2019-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7c0txa9h
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/the-undefeated-of-grand-prix-milwaukee
 title: The Undefeated of Grand Prix Milwaukee
 published: '2016-12-10'
 column_slug: null

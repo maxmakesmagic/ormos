@@ -2,7 +2,6 @@
 id: 5rzbr02a
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

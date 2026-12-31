@@ -2,7 +2,6 @@
 id: 2pve482k
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-10-15/pioneer-league
 title: Pioneer League
 published: '2020-10-15'
 column_slug: null

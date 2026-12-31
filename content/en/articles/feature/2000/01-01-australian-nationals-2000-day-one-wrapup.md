@@ -2,7 +2,6 @@
 id: cafetqk9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-2000-day-one-wrapup
 title: Australian Nationals 2000 Day One Wrapup
 published: '2000-01-01'
 column_slug: feature

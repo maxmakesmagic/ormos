@@ -2,7 +2,6 @@
 id: a5z808fb
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-11-04'
 column_slug: null

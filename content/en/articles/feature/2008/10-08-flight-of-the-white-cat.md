@@ -2,7 +2,6 @@
 id: sdq649ap
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-08-flight-of-the-white-cat
 title: Flight of the White Cat
 published: '2008-10-08'
 column_slug: feature

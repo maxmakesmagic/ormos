@@ -2,7 +2,6 @@
 id: 1t5ym5mp
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

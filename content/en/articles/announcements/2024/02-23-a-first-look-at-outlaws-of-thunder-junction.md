@@ -2,7 +2,6 @@
 id: gee0k89x
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-23-a-first-look-at-outlaws-of-thunder-junction
 title: A First Look at Outlaws of Thunder Junction
 published: '2024-02-23'
 column_slug: announcements

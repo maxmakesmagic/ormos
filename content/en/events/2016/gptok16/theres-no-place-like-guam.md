@@ -2,7 +2,6 @@
 id: m3vtv1tc
 kind: event
 lang: en
-path: /en/events/2016/gptok16/theres-no-place-like-guam
 title: There's No Place Like Guam
 published: '2016-05-08'
 column_slug: null

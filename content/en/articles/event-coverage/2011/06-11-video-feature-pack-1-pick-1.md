@@ -2,7 +2,6 @@
 id: 9rjef14f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-feature-pack-1-pick-1
 title: 'Video Feature: Pack 1, Pick 1'
 published: '2011-06-11'
 column_slug: event-coverage

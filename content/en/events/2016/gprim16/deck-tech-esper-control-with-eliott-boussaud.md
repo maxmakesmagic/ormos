@@ -2,7 +2,6 @@
 id: styw0zvq
 kind: event
 lang: en
-path: /en/events/2016/gprim16/deck-tech-esper-control-with-eliott-boussaud
 title: 'Deck Tech: Esper Control with Eliott Boussaud'
 published: '2016-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pspcrdsf
 kind: event
 lang: en
-path: /en/events/2020/competitive-commander-constructed-league-2018-10-14/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2018-10-14'
 column_slug: null

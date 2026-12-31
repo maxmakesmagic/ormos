@@ -2,7 +2,6 @@
 id: f11hj163
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-28-double-boon
 title: Double Boon
 published: '2007-03-28'
 column_slug: arcana

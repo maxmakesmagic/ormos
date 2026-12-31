@@ -2,7 +2,6 @@
 id: 1gnardz3
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/10-09-wallpaper-of-the-week-purphoros-god-of-the-forge
 title: 'Wallpaper of the Week: Purphoros, God of the Forge'
 published: '2013-10-09'
 column_slug: wallpapers

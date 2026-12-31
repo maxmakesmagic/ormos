@@ -2,7 +2,6 @@
 id: yt0dnvy2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-2-pairings-by-table
 title: Round 2 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

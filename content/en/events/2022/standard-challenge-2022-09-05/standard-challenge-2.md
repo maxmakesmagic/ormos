@@ -2,7 +2,6 @@
 id: pqrprqn2
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-09-05/standard-challenge-2
 title: Standard Challenge
 published: '2022-09-05'
 column_slug: null

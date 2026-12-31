@@ -2,7 +2,6 @@
 id: m0h6cz4j
 kind: article
 lang: en
-path: /en/articles/feature/2020/12-16-updating-the-list-for-kaldheim
 title: Updating The List for Kaldheim
 published: '2020-12-16'
 column_slug: feature

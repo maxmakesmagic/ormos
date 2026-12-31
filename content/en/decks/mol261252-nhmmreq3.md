@@ -2,7 +2,6 @@
 id: nhmmreq3
 kind: deck
 lang: en
-path: /en/decks/mol261252-nhmmreq3
 title: Magic Online Premier Event Top 8 Decklists (mol261252)
 published: null
 event_code: null

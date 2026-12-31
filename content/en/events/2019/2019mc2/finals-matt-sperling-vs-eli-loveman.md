@@ -2,7 +2,6 @@
 id: b07awvys
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/finals-matt-sperling-vs-eli-loveman
 title: 'Finals: Matt Sperling vs. Eli Loveman'
 published: '2019-04-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4t8881v3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-10-feature-match-illusions-of-defeat
 title: 'Round 10 Feature Match: Illusions of Defeat'
 published: '2006-07-29'
 column_slug: event-coverage

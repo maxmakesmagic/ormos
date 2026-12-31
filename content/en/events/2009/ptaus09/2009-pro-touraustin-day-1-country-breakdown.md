@@ -2,7 +2,6 @@
 id: 6n2jg9x7
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/2009-pro-touraustin-day-1-country-breakdown
 title: '2009 Pro Tour–Austin: Day 1 Country Breakdown'
 published: '2009-10-16'
 column_slug: null

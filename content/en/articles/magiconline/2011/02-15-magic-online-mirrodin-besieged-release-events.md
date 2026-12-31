@@ -2,7 +2,6 @@
 id: ed6tsa09
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/02-15-magic-online-mirrodin-besieged-release-events
 title: Magic Online Mirrodin Besieged Release Events!
 published: '2011-02-15'
 column_slug: magiconline

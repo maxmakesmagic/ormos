@@ -2,7 +2,6 @@
 id: s6nsfgyj
 kind: event
 lang: en
-path: /en/events/2022/legacy-constructed-league-2016-03-24/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-24'
 column_slug: null

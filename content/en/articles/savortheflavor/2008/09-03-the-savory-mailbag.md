@@ -2,7 +2,6 @@
 id: nr3404hw
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/09-03-the-savory-mailbag
 title: The Savory Mailbag
 published: '2008-09-03'
 column_slug: savortheflavor

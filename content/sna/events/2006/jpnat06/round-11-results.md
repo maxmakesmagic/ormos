@@ -2,7 +2,6 @@
 id: p8wdtnx6
 kind: event
 lang: sna
-path: /sna/events/2006/jpnat06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

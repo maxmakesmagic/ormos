@@ -2,7 +2,6 @@
 id: maegacjj
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/03-23-grand-prix-barcelona-player-list
 title: Grand Prix Barcelona Player List
 published: '2002-03-23'
 column_slug: event-coverage

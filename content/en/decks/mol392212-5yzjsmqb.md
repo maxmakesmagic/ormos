@@ -2,7 +2,6 @@
 id: 5yzjsmqb
 kind: deck
 lang: en
-path: /en/decks/mol392212-5yzjsmqb
 title: Magic Online Premier Event Top 8 Decklists (mol392212)
 published: null
 event_code: null

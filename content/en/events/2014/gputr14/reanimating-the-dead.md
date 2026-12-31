@@ -2,7 +2,6 @@
 id: 1tj732pf
 kind: event
 lang: en
-path: /en/events/2014/gputr14/reanimating-the-dead
 title: REANIMATING THE DEAD
 published: '2014-08-10'
 column_slug: null

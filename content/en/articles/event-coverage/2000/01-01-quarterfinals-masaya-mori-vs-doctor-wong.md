@@ -2,7 +2,6 @@
 id: rgh83hfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-masaya-mori-vs-doctor-wong
 title: 'Quarterfinals: Masaya Mori vs. Doctor Wong'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 31sesk6n
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/09-04-decks-of-the-week-9-4-2008
 title: 'Decks of the Week: 9/4/2008'
 published: '2008-09-04'
 column_slug: decks-of-the-week

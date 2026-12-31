@@ -2,7 +2,6 @@
 id: g9batm03
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-07-march-7-2022-banned-and-restricted-announcement
 title: March 7, 2022 Banned and Restricted Announcement
 published: '2022-03-07'
 column_slug: feature

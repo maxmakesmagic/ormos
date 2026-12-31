@@ -2,7 +2,6 @@
 id: hjxvhyxk
 kind: event
 lang: en
-path: /en/events/2018/2018wc/team-series-preparation-with-guilds-of-ravnica
 title: Team Series Preparation with Guilds of Ravnica
 published: '2018-09-23'
 column_slug: null

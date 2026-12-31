@@ -2,7 +2,6 @@
 id: fms55g1n
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

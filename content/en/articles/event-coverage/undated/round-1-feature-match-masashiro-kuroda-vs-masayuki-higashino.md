@@ -2,7 +2,6 @@
 id: 5rkv29e6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-masashiro-kuroda-vs-masayuki-higashino
 title: 'Round 1 Feature Match: Masashiro Kuroda vs. Masayuki Higashino'
 published: null
 column_slug: event-coverage

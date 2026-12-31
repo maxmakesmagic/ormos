@@ -2,7 +2,6 @@
 id: knxq56c2
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/07-01-card-of-the-day-july-2007
 title: Card of the Day - July, 2007
 published: '2007-07-01'
 column_slug: cardoftheday

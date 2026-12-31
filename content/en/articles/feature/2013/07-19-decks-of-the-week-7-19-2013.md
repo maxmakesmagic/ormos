@@ -2,7 +2,6 @@
 id: gagbrfnf
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-19-decks-of-the-week-7-19-2013
 title: 'Decks of the Week: 7/19/2013'
 published: '2013-07-19'
 column_slug: feature

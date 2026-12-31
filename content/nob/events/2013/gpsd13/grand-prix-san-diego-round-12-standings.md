@@ -2,7 +2,6 @@
 id: p672myva
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-round-12-standings
 title: Grand Prix San Diego Round 12 Standings
 published: '2013-03-17'
 column_slug: null

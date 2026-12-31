@@ -2,7 +2,6 @@
 id: c1tqjq8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-six-pairings-bring-your-own-block
 title: Round Six Pairings (Bring Your Own Block)
 published: '2000-01-01'
 column_slug: event-coverage

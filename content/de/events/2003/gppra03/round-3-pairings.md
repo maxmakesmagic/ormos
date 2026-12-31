@@ -2,7 +2,6 @@
 id: t6581n96
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

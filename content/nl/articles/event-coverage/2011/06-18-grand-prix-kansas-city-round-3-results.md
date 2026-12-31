@@ -2,7 +2,6 @@
 id: gt4qefc1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/06-18-grand-prix-kansas-city-round-3-results
 title: Grand Prix Kansas City Round 3 Results
 published: '2011-06-18'
 column_slug: event-coverage

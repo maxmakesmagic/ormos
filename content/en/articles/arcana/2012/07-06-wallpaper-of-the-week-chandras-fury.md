@@ -2,7 +2,6 @@
 id: x51za1ps
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-06-wallpaper-of-the-week-chandras-fury
 title: 'Wallpaper of the Week: Chandra''s Fury'
 published: '2012-07-06'
 column_slug: arcana

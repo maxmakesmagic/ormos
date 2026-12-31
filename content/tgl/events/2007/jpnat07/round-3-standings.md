@@ -2,7 +2,6 @@
 id: zz4f5tm3
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

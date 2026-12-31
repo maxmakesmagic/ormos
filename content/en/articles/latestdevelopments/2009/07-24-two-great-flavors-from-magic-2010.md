@@ -2,7 +2,6 @@
 id: qfxhnc1b
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/07-24-two-great-flavors-from-magic-2010
 title: Two Great Flavors From Magic 2010
 published: '2009-07-24'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: kg85ny0p
 kind: event
 lang: en
-path: /en/events/2016/gpny16/semifinals-scott-lipp-4c-cryptolith-rite-vs-1-seth-manfield-white-black-control
 title: 'Semifinals: Scott Lipp (4C Cryptolith Rite) vs. (1) Seth Manfield (White-Black
   Control)'
 published: '2016-05-09'

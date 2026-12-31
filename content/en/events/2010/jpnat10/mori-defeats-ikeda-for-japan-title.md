@@ -2,7 +2,6 @@
 id: 1j2apxkr
 kind: event
 lang: en
-path: /en/events/2010/jpnat10/mori-defeats-ikeda-for-japan-title
 title: Mori Defeats Ikeda for Japan Title
 published: '2010-07-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x90ywe1f
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/10-27-card-list
 title: 'Magic Online Treasure Chests: October 27, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

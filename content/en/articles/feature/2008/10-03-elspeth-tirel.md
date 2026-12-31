@@ -2,7 +2,6 @@
 id: xjtz3vp7
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-elspeth-tirel
 title: Elspeth Tirel
 published: '2008-10-03'
 column_slug: feature

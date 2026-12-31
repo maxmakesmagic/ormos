@@ -2,7 +2,6 @@
 id: f36f1nac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-pro-tour-kyoto-video-deck-tech-kithkin-with-charles-gindy
 title: 'Pro Tour-Kyoto Video Deck Tech: Kithkin with Charles Gindy'
 published: '2009-02-27'
 column_slug: event-coverage

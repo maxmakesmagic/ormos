@@ -2,7 +2,6 @@
 id: nxcnfk5m
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/10-12-not-his-last-gasp
 title: Not His Last Gasp
 published: '2005-10-12'
 column_slug: theplaysthething

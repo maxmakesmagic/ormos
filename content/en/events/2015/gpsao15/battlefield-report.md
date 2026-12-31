@@ -2,7 +2,6 @@
 id: mp2q19r8
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/battlefield-report
 title: Battlefield Report
 published: '2015-05-02'
 column_slug: null

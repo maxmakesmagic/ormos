@@ -2,7 +2,6 @@
 id: rz200hkm
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-10-pod-superion
 title: Pod Superion
 published: '2011-05-10'
 column_slug: feature

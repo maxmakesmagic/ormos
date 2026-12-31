@@ -2,7 +2,6 @@
 id: mz3jx45b
 kind: event
 lang: en
-path: /en/events/2017/competitive-legacy-constructed-league-2016-11-19/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-11-19'
 column_slug: null

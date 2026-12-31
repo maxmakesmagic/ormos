@@ -2,7 +2,6 @@
 id: pyenk6ry
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rtv113cs
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/12-22-the-great-designer-search-episode-7-and-the-winner-is
 title: 'The Great Designer Search Episode #7 “And The Winner Is…”'
 published: '2006-12-22'
 column_slug: greatdesignersearch

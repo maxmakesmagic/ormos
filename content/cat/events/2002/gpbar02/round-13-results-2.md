@@ -2,7 +2,6 @@
 id: etpb9sey
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-13-results-2
 title: Round 13 Results
 published: null
 column_slug: null

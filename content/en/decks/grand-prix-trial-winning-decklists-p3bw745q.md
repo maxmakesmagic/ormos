@@ -2,7 +2,6 @@
 id: p3bw745q
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-p3bw745q
 title: Grand Prix Trial Winning Decklists
 published: 2017-02-19
 event_code: null

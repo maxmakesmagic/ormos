@@ -2,7 +2,6 @@
 id: 9068dypr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/10-30-green-bracket-standings
 title: Green Bracket - Standings
 published: '2010-10-30'
 column_slug: event-coverage

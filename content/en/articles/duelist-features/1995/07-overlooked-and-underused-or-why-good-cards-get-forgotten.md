@@ -2,7 +2,6 @@
 id: 03b1687e
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/07-overlooked-and-underused-or-why-good-cards-get-forgotten
 title: Overlooked and Underused, or Why Good Cards Get Forgotten
 published: '1995'
 column_slug: duelist-features

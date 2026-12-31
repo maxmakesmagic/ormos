@@ -2,7 +2,6 @@
 id: 4qm09r3z
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-17-rakdos-cameos-on-white-cards
 title: Rakdos Cameos on White Cards
 published: '2006-08-17'
 column_slug: arcana

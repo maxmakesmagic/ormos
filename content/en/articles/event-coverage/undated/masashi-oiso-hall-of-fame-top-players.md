@@ -2,7 +2,6 @@
 id: f11x3p74
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/masashi-oiso-hall-of-fame-top-players
 title: MASASHI OISO - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vpa1z842
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-final-standings
 title: FINAL STANDINGS
 published: '2013-08-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bs74de8a
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-12-grand-prix-philadelphia-byes
 title: Grand Prix Philadelphia Byes
 published: '2005-09-12'
 column_slug: feature

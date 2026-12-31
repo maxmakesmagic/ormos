@@ -2,7 +2,6 @@
 id: 3v3adnvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-gerardo-godinez-estrada-vs-masayuki-higashino
 title: 'Round 4 Feature Match: Gerardo Godinez-Estrada vs. Masayuki Higashino'
 published: null
 column_slug: event-coverage

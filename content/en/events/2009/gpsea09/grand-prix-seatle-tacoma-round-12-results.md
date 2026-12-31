@@ -2,7 +2,6 @@
 id: d4ydsaes
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seatle-tacoma-round-12-results
 title: 'Grand-Prix Seatle-Tacoma: Round 12 Results'
 published: '2009-05-31'
 column_slug: null

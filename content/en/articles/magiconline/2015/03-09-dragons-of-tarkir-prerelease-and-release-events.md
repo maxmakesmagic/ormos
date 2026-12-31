@@ -2,7 +2,6 @@
 id: r5csgqbs
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-09-dragons-of-tarkir-prerelease-and-release-events
 title: Dragons of Tarkir Prerelease and Release Events
 published: '2015-03-09'
 column_slug: magiconline

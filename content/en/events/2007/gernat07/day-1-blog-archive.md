@@ -2,7 +2,6 @@
 id: wkw6wczn
 kind: event
 lang: en
-path: /en/events/2007/gernat07/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

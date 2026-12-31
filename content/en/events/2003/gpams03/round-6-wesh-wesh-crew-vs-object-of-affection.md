@@ -2,7 +2,6 @@
 id: msxhnk7r
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-6-wesh-wesh-crew-vs-object-of-affection
 title: 'Round 6: Wesh Wesh Crew vs. Object of Affection'
 published: null
 column_slug: null

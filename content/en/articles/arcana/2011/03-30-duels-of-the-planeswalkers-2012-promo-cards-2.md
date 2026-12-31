@@ -2,7 +2,6 @@
 id: 7bd6tnpb
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-30-duels-of-the-planeswalkers-2012-promo-cards-2
 title: Duels of the Planeswalkers 2012 Promo Cards
 published: '2011-03-30'
 column_slug: arcana

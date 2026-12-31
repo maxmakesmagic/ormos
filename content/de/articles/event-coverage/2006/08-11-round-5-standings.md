@@ -2,7 +2,6 @@
 id: p1t9p84n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-5-standings
 title: Round 5 Standings
 published: '2006-08-11'
 column_slug: event-coverage

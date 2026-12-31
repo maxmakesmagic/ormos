@@ -2,7 +2,6 @@
 id: t0ay18ww
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-1-pairings-blue
 title: Round 1 Pairings (Blue)
 published: null
 column_slug: null

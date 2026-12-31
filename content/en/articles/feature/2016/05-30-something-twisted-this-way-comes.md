@@ -2,7 +2,6 @@
 id: 4c6a6295
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-30-something-twisted-this-way-comes
 title: Something Twisted This Way Comes
 published: '2016-05-30'
 column_slug: feature

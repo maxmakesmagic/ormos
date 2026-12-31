@@ -2,7 +2,6 @@
 id: tjbehtp4
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-09-30'
 column_slug: null

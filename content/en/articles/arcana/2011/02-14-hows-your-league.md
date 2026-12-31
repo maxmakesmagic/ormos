@@ -2,7 +2,6 @@
 id: pz7qkj17
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-14-hows-your-league
 title: How's Your League?
 published: '2011-02-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 368wzzz2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-18-wallpaper-of-the-week-rakdos-guildmage
 title: 'Wallpaper of the Week: Rakdos Guildmage'
 published: '2006-08-18'
 column_slug: arcana

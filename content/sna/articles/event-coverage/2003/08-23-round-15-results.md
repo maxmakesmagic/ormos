@@ -2,7 +2,6 @@
 id: ndee77a0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-23-round-15-results
 title: Round 15 Results
 published: '2003-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wpn6p5ym
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-05-20'
 column_slug: null

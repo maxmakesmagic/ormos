@@ -2,7 +2,6 @@
 id: hhjbgbqy
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-07-08'
 column_slug: null

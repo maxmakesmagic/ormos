@@ -2,7 +2,6 @@
 id: kch4zzvm
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-5-standings
 title: Grand Prix Baltimore Round 5 Standings
 published: '2012-02-25'
 column_slug: null

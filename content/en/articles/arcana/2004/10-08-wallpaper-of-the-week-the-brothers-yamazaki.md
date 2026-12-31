@@ -2,7 +2,6 @@
 id: s855kf6x
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-08-wallpaper-of-the-week-the-brothers-yamazaki
 title: 'Wallpaper of the Week: The Brothers Yamazaki'
 published: '2004-10-08'
 column_slug: arcana

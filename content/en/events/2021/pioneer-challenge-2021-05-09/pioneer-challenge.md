@@ -2,7 +2,6 @@
 id: e0y7s0pw
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-05-09/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-05-09'
 column_slug: null

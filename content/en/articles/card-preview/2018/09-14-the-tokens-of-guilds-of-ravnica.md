@@ -2,7 +2,6 @@
 id: g656sy9r
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-14-the-tokens-of-guilds-of-ravnica
 title: The Tokens of Guilds of Ravnica
 published: '2018-09-14'
 column_slug: card-preview

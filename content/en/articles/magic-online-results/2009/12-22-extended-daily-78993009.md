@@ -2,7 +2,6 @@
 id: ee31nhre
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-22-extended-daily-78993009
 title: 'Extended Daily #78993009'
 published: '2009-12-22'
 column_slug: magic-online-results

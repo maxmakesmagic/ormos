@@ -2,7 +2,6 @@
 id: vbewgbdm
 kind: event
 lang: nl
-path: /nl/events/2003/gpgen03/2003-grand-prix-genova-day-2-archetype-breakdown
 title: 2003 Grand Prix Genova Day 2 Archetype Breakdown
 published: null
 column_slug: null

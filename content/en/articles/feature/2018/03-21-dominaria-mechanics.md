@@ -2,7 +2,6 @@
 id: sre5f3qd
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-21-dominaria-mechanics
 title: Dominaria Mechanics
 published: '2018-03-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e0q7vhcw
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-24-almost-there-mono-blue-tempo
 title: 'Almost There: Mono-Blue Tempo'
 published: '2018-08-24'
 column_slug: how-to-build

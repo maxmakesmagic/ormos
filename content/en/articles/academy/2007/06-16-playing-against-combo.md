@@ -2,7 +2,6 @@
 id: kpdhprdm
 kind: article
 lang: en
-path: /en/articles/academy/2007/06-16-playing-against-combo
 title: Playing Against Combo
 published: '2007-06-16'
 column_slug: academy

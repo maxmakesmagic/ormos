@@ -2,7 +2,6 @@
 id: b97q13rs
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/09-09-hammer-time
 title: Hammer Time!
 published: '2010-09-09'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 1bv0v2e8
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/two-underappreciated-cards
 title: Two Underappreciated Cards
 published: null
 column_slug: null

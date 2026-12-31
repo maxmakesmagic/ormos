@@ -2,7 +2,6 @@
 id: 9tva8zvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-katsuhiro-mori-vs-osamu-fujita
 title: 'Round 13: Katsuhiro Mori vs. Osamu Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

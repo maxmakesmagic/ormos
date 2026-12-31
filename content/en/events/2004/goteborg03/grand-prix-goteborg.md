@@ -2,7 +2,6 @@
 id: wd0x3ccz
 kind: event
 lang: en
-path: /en/events/2004/goteborg03/grand-prix-goteborg
 title: Grand Prix - Göteborg
 published: '2003-11-22'
 column_slug: null

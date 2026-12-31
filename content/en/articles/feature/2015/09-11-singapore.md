@@ -2,7 +2,6 @@
 id: q89eenmw
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-singapore
 title: Singapore
 published: '2015-09-11'
 column_slug: feature

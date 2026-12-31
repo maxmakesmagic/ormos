@@ -2,7 +2,6 @@
 id: 666e6qr6
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/feature-2
 title: 'Feature: 人間マジック'
 published: null
 column_slug: null

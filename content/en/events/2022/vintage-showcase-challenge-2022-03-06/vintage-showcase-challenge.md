@@ -2,7 +2,6 @@
 id: 91sb6g71
 kind: event
 lang: en
-path: /en/events/2022/vintage-showcase-challenge-2022-03-06/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2022-03-06'
 column_slug: null

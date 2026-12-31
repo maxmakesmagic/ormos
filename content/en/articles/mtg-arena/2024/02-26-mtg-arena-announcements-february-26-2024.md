@@ -2,7 +2,6 @@
 id: 2qwfmybz
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/02-26-mtg-arena-announcements-february-26-2024
 title: MTG Arena Announcements – February 26, 2024
 published: '2024-02-26'
 column_slug: mtg-arena

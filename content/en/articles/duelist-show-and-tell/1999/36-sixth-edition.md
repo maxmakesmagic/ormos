@@ -2,7 +2,6 @@
 id: 923ae93a
 kind: article
 lang: en
-path: /en/articles/duelist-show-and-tell/1999/36-sixth-edition
 title: 'Sixth Edition: One Stack Fits All'
 published: '1999'
 column_slug: duelist-show-and-tell

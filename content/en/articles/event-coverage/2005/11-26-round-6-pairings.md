@@ -2,7 +2,6 @@
 id: t2021cxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-26-round-6-pairings
 title: Round 6 Pairings
 published: '2005-11-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hqwa8p15
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-16-pairings-by-table
 title: Round 16 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

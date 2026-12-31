@@ -2,7 +2,6 @@
 id: 49sz5ss5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-19-final-standings
 title: Final Standings
 published: '2003-10-19'
 column_slug: event-coverage

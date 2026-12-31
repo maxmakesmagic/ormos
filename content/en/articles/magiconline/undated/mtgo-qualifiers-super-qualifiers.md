@@ -2,7 +2,6 @@
 id: n1sxmace
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers
 title: MTGO Qualifiers & Super Qualifiers
 published: null
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: fqq56hwm
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-30-planeswalker-points-grand-prix-byes-2
 title: Planeswalker Points Grand Prix Byes
 published: '2012-05-30'
 column_slug: feature

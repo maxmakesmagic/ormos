@@ -2,7 +2,6 @@
 id: wxar42df
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-17-results
 title: Round 17 Results
 published: null
 column_slug: null

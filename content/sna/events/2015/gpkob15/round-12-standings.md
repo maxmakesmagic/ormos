@@ -2,7 +2,6 @@
 id: d9e518z9
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-11-23'
 column_slug: null

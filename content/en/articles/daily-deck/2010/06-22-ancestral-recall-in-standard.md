@@ -2,7 +2,6 @@
 id: 2znx3408
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-22-ancestral-recall-in-standard
 title: Ancestral Recall in Standard
 published: '2010-06-22'
 column_slug: daily-deck

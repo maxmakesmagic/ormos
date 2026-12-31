@@ -2,7 +2,6 @@
 id: azv66tze
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/dark-horses-roam-manila
 title: Dark Horses Roam Manila!
 published: null
 column_slug: null

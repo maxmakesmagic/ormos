@@ -2,7 +2,6 @@
 id: y5fq055s
 kind: article
 lang: en
-path: /en/articles/feature/2000/02-29-deck-check-procedures
 title: Deck Check Procedures
 published: '2000-02-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qq13084y
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-15-ewww-licids
 title: Ewww... licids
 published: '2002-04-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 19c08cc8
 kind: story
 lang: en
-path: /story/planes/ixalan
 title: Ixalan
 published: null
 authors: []

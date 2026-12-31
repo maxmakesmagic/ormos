@@ -2,7 +2,6 @@
 id: 5qqygppp
 kind: event
 lang: en
-path: /en/events/2004/mi04/finals-online-extended
 title: 'Finals: Online Extended'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pew0d9mj
 kind: event
 lang: en
-path: /en/events/2004/gpkl04/morita-captures-grand-prix-kuala-lumpur-title
 title: Morita captures Grand Prix Kuala Lumpur title
 published: null
 column_slug: null

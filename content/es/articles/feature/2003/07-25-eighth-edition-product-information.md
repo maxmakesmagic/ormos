@@ -2,7 +2,6 @@
 id: 3eztnek4
 kind: article
 lang: es
-path: /es/articles/feature/2003/07-25-eighth-edition-product-information
 title: Información de Producto - Octava Edición
 published: '2003-09-04'
 column_slug: feature

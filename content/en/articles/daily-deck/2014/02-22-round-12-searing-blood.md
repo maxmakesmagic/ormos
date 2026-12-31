@@ -2,7 +2,6 @@
 id: emzwywsd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-round-12-searing-blood
 title: 'Round 12: Searing Blood'
 published: '2014-02-22'
 column_slug: daily-deck

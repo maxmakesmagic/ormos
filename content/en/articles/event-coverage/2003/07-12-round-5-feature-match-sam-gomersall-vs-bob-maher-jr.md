@@ -2,7 +2,6 @@
 id: h9dp5kmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-5-feature-match-sam-gomersall-vs-bob-maher-jr
 title: 'Round 5 Feature Match: Sam Gomersall vs. Bob Maher, Jr.'
 published: '2003-07-12'
 column_slug: event-coverage

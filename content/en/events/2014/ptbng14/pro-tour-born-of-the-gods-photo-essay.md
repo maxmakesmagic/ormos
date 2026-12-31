@@ -2,7 +2,6 @@
 id: b27be11c
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/pro-tour-born-of-the-gods-photo-essay
 title: Pro Tour Born of the Gods Photo Essay
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vj2pgptf
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/06-30-resilient-at-regionals
 title: Resilient at Regionals
 published: '2005-06-30'
 column_slug: swimmingwithsharks

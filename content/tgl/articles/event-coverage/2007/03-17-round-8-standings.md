@@ -2,7 +2,6 @@
 id: q236c1pt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-8-standings
 title: Round 8 Standings
 published: '2007-03-17'
 column_slug: event-coverage

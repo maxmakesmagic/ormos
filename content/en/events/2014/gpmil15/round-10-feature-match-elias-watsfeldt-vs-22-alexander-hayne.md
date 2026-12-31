@@ -2,7 +2,6 @@
 id: mj9s8z9k
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-10-feature-match-elias-watsfeldt-vs-22-alexander-hayne
 title: 'ROUND 10 FEATURE MATCH: ELIAS WATSFELDT VS. (22) ALEXANDER HAYNE'
 published: '2014-12-14'
 column_slug: null

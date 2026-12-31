@@ -2,7 +2,6 @@
 id: fz5g8a4p
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-8-standings
 title: Round 8 Standings
 published: '2018-02-07'
 column_slug: null

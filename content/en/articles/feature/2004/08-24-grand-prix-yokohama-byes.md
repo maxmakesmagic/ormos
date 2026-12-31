@@ -2,7 +2,6 @@
 id: q65yh087
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-24-grand-prix-yokohama-byes
 title: Grand Prix Yokohama Byes
 published: '2004-08-24'
 column_slug: feature

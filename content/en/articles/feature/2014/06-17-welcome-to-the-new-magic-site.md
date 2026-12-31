@@ -2,7 +2,6 @@
 id: angwvajc
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-17-welcome-to-the-new-magic-site
 title: Welcome to the New Magic Site!
 published: '2014-06-17'
 column_slug: feature

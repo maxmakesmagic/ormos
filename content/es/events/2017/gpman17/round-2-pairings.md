@@ -2,7 +2,6 @@
 id: 0v0nq7wd
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-06-03'
 column_slug: null

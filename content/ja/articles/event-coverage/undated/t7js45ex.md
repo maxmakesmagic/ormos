@@ -2,7 +2,6 @@
 id: t7js45ex
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/t7js45ex
 title: オンスロート･リミテッドレヴュー:兵士
 published: null
 column_slug: event-coverage

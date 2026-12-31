@@ -2,7 +2,6 @@
 id: n19yt457
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-4-standings
 title: Grand Prix Detroit Round 4 Standings
 published: '2013-09-14'
 column_slug: null

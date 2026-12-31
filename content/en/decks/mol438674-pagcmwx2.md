@@ -2,7 +2,6 @@
 id: pagcmwx2
 kind: deck
 lang: en
-path: /en/decks/mol438674-pagcmwx2
 title: Magic Online Premier Event Top 8 Decklists (mol438674)
 published: null
 event_code: null

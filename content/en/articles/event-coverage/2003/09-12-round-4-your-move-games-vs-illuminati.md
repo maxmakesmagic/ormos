@@ -2,7 +2,6 @@
 id: g7a66ten
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-4-your-move-games-vs-illuminati
 title: 'Round 4: Your Move Games vs. Illuminati'
 published: '2003-09-12'
 column_slug: event-coverage

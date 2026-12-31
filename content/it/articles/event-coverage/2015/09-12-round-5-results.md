@@ -2,7 +2,6 @@
 id: 5byaye43
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-5-results
 title: ROUND 5 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

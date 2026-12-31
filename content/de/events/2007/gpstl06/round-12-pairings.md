@@ -2,7 +2,6 @@
 id: 4qng0e3c
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

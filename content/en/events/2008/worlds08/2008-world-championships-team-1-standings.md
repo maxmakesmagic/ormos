@@ -2,7 +2,6 @@
 id: 9btp8zyn
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-world-championships-team-1-standings
 title: '2008 World Championships: Team 1 Standings'
 published: null
 column_slug: null

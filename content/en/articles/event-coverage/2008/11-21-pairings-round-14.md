@@ -2,7 +2,6 @@
 id: 6ya5wz3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-21-pairings-round-14
 title: Pairings Round 14
 published: '2008-11-21'
 column_slug: event-coverage

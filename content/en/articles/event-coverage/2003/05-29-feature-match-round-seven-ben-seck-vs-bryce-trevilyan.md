@@ -2,7 +2,6 @@
 id: mpmvbedn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-seven-ben-seck-vs-bryce-trevilyan
 title: 'Feature Match Round Seven: Ben Seck vs Bryce Trevilyan'
 published: '2003-05-29'
 column_slug: event-coverage

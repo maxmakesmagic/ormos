@@ -2,7 +2,6 @@
 id: 55t0cn4r
 kind: article
 lang: en
-path: /en/articles/feature/undated/pod-two-draft-coverage-round-4-feature-match-dane-coltman-vs-stephen-campbell
 title: Pod Two Draft Coverage & Round 4 Feature Match - Dane Coltman vs. Stephen Campbell
 published: null
 column_slug: feature

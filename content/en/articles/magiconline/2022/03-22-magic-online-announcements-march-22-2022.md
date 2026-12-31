@@ -2,7 +2,6 @@
 id: 00q29ekb
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/03-22-magic-online-announcements-march-22-2022
 title: Magic Online Announcements, March 22, 2022
 published: '2022-03-22'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: z2hf929a
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-14-standings
 title: 'France Nationals: Round 14 Standings'
 published: '2011-07-23'
 column_slug: null

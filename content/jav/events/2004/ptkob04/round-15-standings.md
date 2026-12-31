@@ -2,7 +2,6 @@
 id: fv35d3rc
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

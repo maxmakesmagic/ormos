@@ -2,7 +2,6 @@
 id: z4ef4m00
 kind: event
 lang: en
-path: /en/events/2002/gptam02/top-8-draft-brian-kibler
 title: 'Top 8 Draft: Brian Kibler'
 published: null
 column_slug: null

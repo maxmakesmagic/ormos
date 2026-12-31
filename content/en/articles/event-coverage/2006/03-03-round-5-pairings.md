@@ -2,7 +2,6 @@
 id: 9z5qkqwb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-5-pairings
 title: 'Round 5: Pairings'
 published: '2006-03-03'
 column_slug: event-coverage

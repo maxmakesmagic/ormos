@@ -2,7 +2,6 @@
 id: 1z8z36nr
 kind: event
 lang: en
-path: /en/events/2003/prague03/grand-prix-prague-byes
 title: Grand Prix Prague Byes
 published: null
 column_slug: null

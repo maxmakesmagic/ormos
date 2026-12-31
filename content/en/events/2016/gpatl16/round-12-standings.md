@@ -2,7 +2,6 @@
 id: 2jc2kzq2
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-10-09'
 column_slug: null

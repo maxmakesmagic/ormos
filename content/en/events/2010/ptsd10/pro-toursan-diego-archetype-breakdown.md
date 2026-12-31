@@ -2,7 +2,6 @@
 id: 9f5qx69r
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-archetype-breakdown
 title: Pro Tour–San Diego Archetype Breakdown
 published: '2010-02-19'
 column_slug: null

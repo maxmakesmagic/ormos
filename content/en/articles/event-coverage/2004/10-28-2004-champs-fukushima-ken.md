@@ -2,7 +2,6 @@
 id: 4ctkv0x4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-fukushima-ken
 title: '2004 Champs: Fukushima-ken'
 published: '2004-10-28'
 column_slug: event-coverage

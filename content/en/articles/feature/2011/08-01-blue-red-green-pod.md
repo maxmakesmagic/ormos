@@ -2,7 +2,6 @@
 id: gteszqe2
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-01-blue-red-green-pod
 title: Blue-Red-Green Pod
 published: '2011-08-01'
 column_slug: feature

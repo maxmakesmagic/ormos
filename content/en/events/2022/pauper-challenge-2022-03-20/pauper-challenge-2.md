@@ -2,7 +2,6 @@
 id: wdme8ka3
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-03-20/pauper-challenge-2
 title: Pauper Challenge
 published: '2022-03-20'
 column_slug: null

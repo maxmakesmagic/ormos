@@ -2,7 +2,6 @@
 id: 6fr52pqz
 kind: event
 lang: sna
-path: /sna/events/2004/gpoka04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

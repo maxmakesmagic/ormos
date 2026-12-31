@@ -2,7 +2,6 @@
 id: r3n96e90
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-23-borborygmoss-orders
 title: Borborygmos's Orders
 published: '2006-01-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vgkrzmbc
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/finals-john-chavarria-vs-jonathan-melamed
 title: 'Finals: John Chavarria vs. Jonathan Melamed'
 published: '2016-10-30'
 column_slug: null

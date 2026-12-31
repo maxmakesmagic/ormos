@@ -2,7 +2,6 @@
 id: 9c95619n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-feature-day-two-standard-metagame-breakdown
 title: 'Feature: Day Two Standard Metagame Breakdown'
 published: '2011-02-11'
 column_slug: event-coverage

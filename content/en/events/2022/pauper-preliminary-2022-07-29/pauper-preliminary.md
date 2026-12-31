@@ -2,7 +2,6 @@
 id: 6rmva9ej
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2022-07-29/pauper-preliminary
 title: Pauper Preliminary
 published: '2022-07-29'
 column_slug: null

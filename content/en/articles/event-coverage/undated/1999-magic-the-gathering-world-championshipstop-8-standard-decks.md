@@ -2,7 +2,6 @@
 id: yjcbwp9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipstop-8-standard-decks
 title: '1999 Magic: The Gathering World ChampionshipsTop 8 Standard Decks'
 published: null
 column_slug: event-coverage

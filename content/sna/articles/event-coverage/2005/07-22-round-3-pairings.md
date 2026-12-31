@@ -2,7 +2,6 @@
 id: f8pd3wvy
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/07-22-round-3-pairings
 title: Round 3 Pairings
 published: '2005-07-22'
 column_slug: event-coverage

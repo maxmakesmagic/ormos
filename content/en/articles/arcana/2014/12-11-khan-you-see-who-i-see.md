@@ -2,7 +2,6 @@
 id: sv3125en
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-11-khan-you-see-who-i-see
 title: Khan You See Who I See?
 published: '2014-12-11'
 column_slug: arcana

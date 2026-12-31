@@ -2,7 +2,6 @@
 id: nn6vbrwz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/04-02-final-standings
 title: Final Standings
 published: '2007-04-02'
 column_slug: event-coverage

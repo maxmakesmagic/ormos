@@ -2,7 +2,6 @@
 id: ytyd8f38
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

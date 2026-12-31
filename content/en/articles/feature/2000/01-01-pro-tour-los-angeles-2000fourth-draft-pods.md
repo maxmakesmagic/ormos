@@ -2,7 +2,6 @@
 id: xe682mp9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000fourth-draft-pods
 title: Pro Tour-Los Angeles 2000Fourth Draft Pods
 published: '2000-01-01'
 column_slug: feature

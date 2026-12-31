@@ -2,7 +2,6 @@
 id: cam99mwa
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-playoff-denmark-vs-united-states
 title: 'Team Playoff: Denmark vs. United States'
 published: null
 column_slug: null

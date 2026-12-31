@@ -2,7 +2,6 @@
 id: 953tbv1h
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-24-2008-japan-nationals-standard-decklists-lcq
 title: 2008 Japan Nationals Standard Decklists LCQ
 published: '2008-09-24'
 column_slug: feature

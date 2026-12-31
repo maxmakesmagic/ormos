@@ -2,7 +2,6 @@
 id: f38w1eqt
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-04-red-route
 title: Red Route
 published: '2020-09-04'
 column_slug: magic-story

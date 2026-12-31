@@ -2,7 +2,6 @@
 id: axbr0rne
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-11-countdown-to-tenth-edition
 title: Countdown to Tenth Edition
 published: '2007-06-11'
 column_slug: feature

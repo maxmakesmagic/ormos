@@ -2,7 +2,6 @@
 id: 59jhm2sz
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/07-13-fist-of-suns
 title: Fist of Suns
 published: '2005-07-13'
 column_slug: singlecardstrategies

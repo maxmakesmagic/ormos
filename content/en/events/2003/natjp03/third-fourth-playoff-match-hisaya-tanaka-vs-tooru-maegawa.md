@@ -2,7 +2,6 @@
 id: tsrx6zyd
 kind: event
 lang: en
-path: /en/events/2003/natjp03/third-fourth-playoff-match-hisaya-tanaka-vs-tooru-maegawa
 title: 'Third/Fourth Playoff Match: Hisaya Tanaka vs. Tooru Maegawa'
 published: null
 column_slug: null

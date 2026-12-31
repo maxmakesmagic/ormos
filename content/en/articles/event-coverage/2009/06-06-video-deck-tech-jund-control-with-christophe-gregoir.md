@@ -2,7 +2,6 @@
 id: sznd6t69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-video-deck-tech-jund-control-with-christophe-gregoir
 title: 'Video Deck Tech: Jund Control with Christophe Gregoir'
 published: '2009-06-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: whgzf496
 kind: event
 lang: en
-path: /en/events/2002/gpla02/the-undefeated-day-one-decks
 title: The Undefeated Day One Decks
 published: null
 column_slug: null

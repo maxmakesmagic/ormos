@@ -2,7 +2,6 @@
 id: hv7ewa89
 kind: event
 lang: en
-path: /en/events/2014/gputr14/lessons-learned-after-the-pro-tour
 title: LESSONS LEARNED AFTER THE PRO TOUR
 published: '2014-08-09'
 column_slug: null

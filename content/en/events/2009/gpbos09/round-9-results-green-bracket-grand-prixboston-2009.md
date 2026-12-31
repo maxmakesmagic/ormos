@@ -2,7 +2,6 @@
 id: 83k9qx4x
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-9-results-green-bracket-grand-prixboston-2009
 title: Round 9 Results - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z1e4ksty
 kind: event
 lang: en
-path: /en/events/2006/gpcard06/the-british-are-coming
 title: The British are Coming!
 published: null
 column_slug: null

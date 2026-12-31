@@ -2,7 +2,6 @@
 id: gktf6wd3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-4-standings
 title: Round 4 Standings
 published: '2002-10-12'
 column_slug: event-coverage

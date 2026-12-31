@@ -2,7 +2,6 @@
 id: ec05a2d5
 kind: article
 lang: en
-path: /en/articles/duelist-dominian-chronicles/1998/21-stepping-into-the-darkness
 title: Stepping into the Darkness
 published: '1998'
 column_slug: duelist-dominian-chronicles

@@ -2,7 +2,6 @@
 id: e3vn1gkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-interview-kenichi-fujita-part-2
 title: 'Interview: Ken''ichi Fujita, Part 2'
 published: '2003-07-18'
 column_slug: event-coverage

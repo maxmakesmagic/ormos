@@ -2,7 +2,6 @@
 id: my1ahk20
 kind: event
 lang: en
-path: /en/events/2017/pauper-constructed-league-2017-04-03-0/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-04-03'
 column_slug: null

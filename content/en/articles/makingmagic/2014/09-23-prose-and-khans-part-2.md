@@ -2,7 +2,6 @@
 id: qnfch69n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/09-23-prose-and-khans-part-2
 title: Prose and Khans, Part 2
 published: '2014-09-23'
 column_slug: makingmagic

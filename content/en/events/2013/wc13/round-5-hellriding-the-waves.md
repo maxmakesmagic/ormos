@@ -2,7 +2,6 @@
 id: gc5ec8hn
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-5-hellriding-the-waves
 title: 'Round 5: Hellriding the Waves'
 published: '2013-07-31'
 column_slug: null

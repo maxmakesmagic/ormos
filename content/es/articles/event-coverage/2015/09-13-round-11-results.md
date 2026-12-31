@@ -2,7 +2,6 @@
 id: yvv5qkcq
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/09-13-round-11-results
 title: ROUND 11 RESULTS
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ea8tjnmq
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-24-scourge-decrees-and-karonas-shadow
 title: Scourge Decrees and Karona's shadow
 published: '2004-03-24'
 column_slug: arcana

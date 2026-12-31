@@ -2,7 +2,6 @@
 id: q7474xak
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/01-04-disney-magic
 title: Disney Magic
 published: '2010-01-04'
 column_slug: makingmagic

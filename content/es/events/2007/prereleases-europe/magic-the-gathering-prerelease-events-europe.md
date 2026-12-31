@@ -2,7 +2,6 @@
 id: jsms0evt
 kind: event
 lang: es
-path: /es/events/2007/prereleases-europe/magic-the-gathering-prerelease-events-europe
 title: 'Magic: The Gathering Prerelease Events Europe'
 published: null
 column_slug: null

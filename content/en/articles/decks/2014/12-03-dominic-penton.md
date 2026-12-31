@@ -2,7 +2,6 @@
 id: 5hyad92v
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-03-dominic-penton
 title: Dominic Penton
 published: '2014-12-03'
 column_slug: decks

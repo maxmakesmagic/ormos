@@ -2,7 +2,6 @@
 id: pgyaqa59
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3m3bjexr
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-8-a-look-at-the-top-tables
 title: 'Round 8: A Look at the Top Tables'
 published: '2016-04-30'
 column_slug: null

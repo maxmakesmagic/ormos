@@ -2,7 +2,6 @@
 id: 8dacw0qq
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

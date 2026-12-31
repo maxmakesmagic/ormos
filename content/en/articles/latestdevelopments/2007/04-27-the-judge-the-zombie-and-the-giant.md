@@ -2,7 +2,6 @@
 id: wqwzqsyw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/04-27-the-judge-the-zombie-and-the-giant
 title: The Judge, the Zombie, and the Giant
 published: '2007-04-27'
 column_slug: latestdevelopments

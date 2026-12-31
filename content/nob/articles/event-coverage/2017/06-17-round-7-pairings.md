@@ -2,7 +2,6 @@
 id: 421wcjdx
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-17-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yxa9endj
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-9-stick-to-your-sideboard
 title: 'Round 9: Stick to Your Sideboard'
 published: null
 column_slug: null

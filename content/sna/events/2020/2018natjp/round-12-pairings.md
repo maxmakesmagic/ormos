@@ -2,7 +2,6 @@
 id: ztgsmdmq
 kind: event
 lang: sna
-path: /sna/events/2020/2018natjp/round-12-pairings
 title: Round 12 Pairings
 published: '2018-09-07'
 column_slug: null

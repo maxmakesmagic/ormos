@@ -2,7 +2,6 @@
 id: 8scxjmej
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-31-round-13-standings
 title: Round 13 Standings
 published: '2002-03-31'
 column_slug: event-coverage

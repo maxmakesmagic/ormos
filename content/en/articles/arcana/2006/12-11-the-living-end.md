@@ -2,7 +2,6 @@
 id: 1mq6mkxe
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-11-the-living-end
 title: The Living End
 published: '2006-12-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vecnhgwg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-2-results-blue-bracket
 title: Round 2 Results (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

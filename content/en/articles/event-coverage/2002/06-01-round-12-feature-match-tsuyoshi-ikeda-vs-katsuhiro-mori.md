@@ -2,7 +2,6 @@
 id: hc65xmgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-12-feature-match-tsuyoshi-ikeda-vs-katsuhiro-mori
 title: 'Round 12 Feature Match: Tsuyoshi Ikeda vs. Katsuhiro Mori'
 published: '2002-06-01'
 column_slug: event-coverage

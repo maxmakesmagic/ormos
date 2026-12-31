@@ -2,7 +2,6 @@
 id: e7x20sev
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-10-14'
 column_slug: null

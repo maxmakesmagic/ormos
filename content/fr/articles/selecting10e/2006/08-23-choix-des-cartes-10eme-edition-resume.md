@@ -2,7 +2,6 @@
 id: vhj2ark8
 kind: article
 lang: fr
-path: /fr/articles/selecting10e/2006/08-23-choix-des-cartes-10eme-edition-resume
 title: 'Choix des cartes 10ème édition : Résumé'
 published: '2006-08-23'
 column_slug: selecting10e

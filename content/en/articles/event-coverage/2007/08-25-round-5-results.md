@@ -2,7 +2,6 @@
 id: 8zc7j8en
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-25-round-5-results
 title: Round 5 Results
 published: '2007-08-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rr8wpfw3
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/01-05-magic-online-announcements-january-5-2021
 title: Magic Online Announcements, January 5, 2021
 published: '2021-01-05'
 column_slug: magiconline

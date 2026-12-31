@@ -2,7 +2,6 @@
 id: 47ejfphx
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

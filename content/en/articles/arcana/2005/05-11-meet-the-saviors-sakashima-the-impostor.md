@@ -2,7 +2,6 @@
 id: 6k5y30qp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-11-meet-the-saviors-sakashima-the-impostor
 title: 'Meet the Saviors: Sakashima the Impostor'
 published: '2005-05-11'
 column_slug: arcana

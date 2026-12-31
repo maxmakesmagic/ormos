@@ -2,7 +2,6 @@
 id: ndc51bwv
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-4-gab-tsang-vs-dave-humpherys
 title: 'Round 4: Gab Tsang vs. Dave Humpherys'
 published: null
 column_slug: null

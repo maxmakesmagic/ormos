@@ -2,7 +2,6 @@
 id: 48zv3qdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-14-pairings
 title: Round 14 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

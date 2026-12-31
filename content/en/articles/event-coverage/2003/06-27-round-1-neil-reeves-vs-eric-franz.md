@@ -2,7 +2,6 @@
 id: 5pfbt2z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-1-neil-reeves-vs-eric-franz
 title: 'Round 1: Neil Reeves vs. Eric Franz'
 published: '2003-06-27'
 column_slug: event-coverage

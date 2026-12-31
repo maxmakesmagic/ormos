@@ -2,7 +2,6 @@
 id: wa1q5rmq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/09-20-seven-innistrad-commons-i-cant-wait-to-play-with
 title: Seven Innistrad Commons I Can't Wait to Play With
 published: '2011-09-20'
 column_slug: limitedinformation

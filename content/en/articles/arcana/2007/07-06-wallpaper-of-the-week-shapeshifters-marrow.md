@@ -2,7 +2,6 @@
 id: brmxkhfg
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-06-wallpaper-of-the-week-shapeshifters-marrow
 title: 'Wallpaper of the Week: Shapeshifter''s Marrow'
 published: '2007-07-06'
 column_slug: arcana

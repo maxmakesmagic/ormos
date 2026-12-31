@@ -2,7 +2,6 @@
 id: e5zbmncv
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-14-magic-prereleases
 title: Magic Prereleases
 published: '2004-09-14'
 column_slug: feature

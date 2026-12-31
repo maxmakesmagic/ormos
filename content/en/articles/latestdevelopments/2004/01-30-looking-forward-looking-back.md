@@ -2,7 +2,6 @@
 id: 8bkwh0re
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/01-30-looking-forward-looking-back
 title: Looking Forward, Looking Back
 published: '2004-01-30'
 column_slug: latestdevelopments

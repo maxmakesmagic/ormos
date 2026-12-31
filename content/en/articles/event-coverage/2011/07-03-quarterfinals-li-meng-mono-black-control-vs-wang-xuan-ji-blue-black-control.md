@@ -2,7 +2,6 @@
 id: xd5rmhmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-03-quarterfinals-li-meng-mono-black-control-vs-wang-xuan-ji-blue-black-control
 title: Quarterfinals – Li Meng (Mono Black Control) vs. Wang Xuan Ji (Blue Black Control)
 published: '2011-07-03'
 column_slug: event-coverage

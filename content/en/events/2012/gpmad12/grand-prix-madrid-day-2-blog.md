@@ -2,7 +2,6 @@
 id: t3pxvshw
 kind: event
 lang: en
-path: /en/events/2012/gpmad12/grand-prix-madrid-day-2-blog
 title: Grand Prix Madrid Day 2 Blog
 published: '2012-02-26'
 column_slug: null

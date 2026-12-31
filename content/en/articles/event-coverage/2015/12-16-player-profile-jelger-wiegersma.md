@@ -2,7 +2,6 @@
 id: 9s82chrz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-jelger-wiegersma
 title: 'Player Profile: Jelger Wiegersma'
 published: '2015-12-16'
 column_slug: event-coverage

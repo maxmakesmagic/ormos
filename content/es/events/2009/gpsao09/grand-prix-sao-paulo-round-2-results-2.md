@@ -2,7 +2,6 @@
 id: jyjcgpcv
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-2-results-2
 title: 'Grand-Prix Sao Paulo: Round 2 Results'
 published: '2009-06-13'
 column_slug: null

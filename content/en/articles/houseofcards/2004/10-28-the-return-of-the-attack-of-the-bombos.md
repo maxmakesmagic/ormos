@@ -2,7 +2,6 @@
 id: d9dcxvdy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/10-28-the-return-of-the-attack-of-the-bombos
 title: The Return of the Attack of the Bombos
 published: '2004-10-28'
 column_slug: houseofcards

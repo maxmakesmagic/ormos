@@ -2,7 +2,6 @@
 id: 8s2ps75c
 kind: event
 lang: sna
-path: /sna/events/2002/gptai02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

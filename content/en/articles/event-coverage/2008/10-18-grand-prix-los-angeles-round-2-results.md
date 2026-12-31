@@ -2,7 +2,6 @@
 id: q2zj7kgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-2-results
 title: 'Grand-Prix Los Angeles: Round 2 Results'
 published: '2008-10-18'
 column_slug: event-coverage

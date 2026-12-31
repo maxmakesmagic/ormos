@@ -2,7 +2,6 @@
 id: 54a67f18
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/01-03-thats-going-to-leave-scars-part-3
 title: That's Going to Leave Scars, Part 3
 published: '2011-01-03'
 column_slug: makingmagic

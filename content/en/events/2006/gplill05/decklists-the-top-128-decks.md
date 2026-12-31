@@ -2,7 +2,6 @@
 id: mqa6zpbq
 kind: event
 lang: en
-path: /en/events/2006/gplill05/decklists-the-top-128-decks
 title: 'Decklists: The Top 128 Decks'
 published: null
 column_slug: null

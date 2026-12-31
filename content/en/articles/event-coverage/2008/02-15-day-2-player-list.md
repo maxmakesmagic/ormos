@@ -2,7 +2,6 @@
 id: 3jywht7k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-day-2-player-list
 title: Day 2 Player List
 published: '2008-02-15'
 column_slug: event-coverage

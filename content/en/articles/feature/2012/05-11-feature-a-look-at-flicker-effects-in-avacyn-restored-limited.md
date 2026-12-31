@@ -2,7 +2,6 @@
 id: 6n3z2vzj
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-feature-a-look-at-flicker-effects-in-avacyn-restored-limited
 title: 'Feature: A Look at Flicker Effects in Avacyn Restored Limited'
 published: '2012-05-11'
 column_slug: feature

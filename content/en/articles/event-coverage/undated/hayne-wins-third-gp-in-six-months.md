@@ -2,7 +2,6 @@
 id: 19ses1e4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hayne-wins-third-gp-in-six-months
 title: Hayne Wins Third GP in Six Months!
 published: null
 column_slug: event-coverage

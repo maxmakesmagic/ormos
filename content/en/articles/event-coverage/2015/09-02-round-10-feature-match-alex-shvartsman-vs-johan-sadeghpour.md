@@ -2,7 +2,6 @@
 id: 1793f0vd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-feature-match-alex-shvartsman-vs-johan-sadeghpour
 title: 'Round 10 Feature Match: Alex Shvartsman vs. Johan Sadeghpour'
 published: '2015-09-02'
 column_slug: event-coverage

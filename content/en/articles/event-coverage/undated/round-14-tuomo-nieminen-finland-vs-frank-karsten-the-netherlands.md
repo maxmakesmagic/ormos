@@ -2,7 +2,6 @@
 id: 56njb0q9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-tuomo-nieminen-finland-vs-frank-karsten-the-netherlands
 title: 'Round 14: Tuomo Nieminen (Finland) vs. Frank Karsten (The Netherlands)'
 published: null
 column_slug: event-coverage

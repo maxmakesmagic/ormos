@@ -2,7 +2,6 @@
 id: dyt7pytc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-4-team-standings
 title: Round 4 Team Standings
 published: '2005-11-30'
 column_slug: event-coverage

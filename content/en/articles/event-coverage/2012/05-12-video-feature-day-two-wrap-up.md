@@ -2,7 +2,6 @@
 id: fpq4h3pv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2012-05-12'
 column_slug: event-coverage

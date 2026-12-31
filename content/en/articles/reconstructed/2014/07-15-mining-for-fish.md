@@ -2,7 +2,6 @@
 id: 5gr1adhy
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/07-15-mining-for-fish
 title: Mining for Fish
 published: '2014-07-15'
 column_slug: reconstructed

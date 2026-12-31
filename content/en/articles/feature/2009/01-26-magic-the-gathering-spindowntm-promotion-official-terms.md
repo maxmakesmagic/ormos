@@ -2,7 +2,6 @@
 id: b53jkqrn
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-26-magic-the-gathering-spindowntm-promotion-official-terms
 title: 'Magic: The Gathering® Spindown™ Promotion – Official Terms'
 published: '2009-01-26'
 column_slug: feature

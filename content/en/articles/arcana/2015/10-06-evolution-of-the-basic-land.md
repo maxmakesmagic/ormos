@@ -2,7 +2,6 @@
 id: thjbfdr6
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-06-evolution-of-the-basic-land
 title: Evolution of the Basic Land
 published: '2015-10-06'
 column_slug: arcana

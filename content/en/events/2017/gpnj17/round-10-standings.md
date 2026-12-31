@@ -2,7 +2,6 @@
 id: tpdm584f
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-03-12'
 column_slug: null

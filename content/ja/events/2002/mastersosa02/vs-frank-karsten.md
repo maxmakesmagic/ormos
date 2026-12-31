@@ -2,7 +2,6 @@
 id: a0asr7vw
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-frank-karsten
 title: '準決勝: 百瀬和之 vs. Frank Karsten'
 published: null
 column_slug: null

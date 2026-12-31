@@ -2,7 +2,6 @@
 id: z067fb09
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/03-30-one-step-forward-2
 title: One Step Forward
 published: '2004-03-30'
 column_slug: inside-magic-online

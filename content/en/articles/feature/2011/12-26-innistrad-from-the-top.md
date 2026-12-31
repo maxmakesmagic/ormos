@@ -2,7 +2,6 @@
 id: w2j573c1
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-26-innistrad-from-the-top
 title: Innistrad From the Top
 published: '2011-12-26'
 column_slug: feature

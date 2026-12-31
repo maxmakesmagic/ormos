@@ -2,7 +2,6 @@
 id: bryw52v3
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-08-29'
 column_slug: null

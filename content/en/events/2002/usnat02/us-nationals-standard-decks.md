@@ -2,7 +2,6 @@
 id: 4vmdcewx
 kind: event
 lang: en
-path: /en/events/2002/usnat02/us-nationals-standard-decks
 title: US Nationals Standard Decks
 published: null
 column_slug: null

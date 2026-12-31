@@ -2,7 +2,6 @@
 id: pkyf79p9
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-18-yes-that-is-what-you-saw
 title: Yes, that is what you saw
 published: '2015-06-18'
 column_slug: arcana

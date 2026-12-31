@@ -2,7 +2,6 @@
 id: 4bkgtp78
 kind: event
 lang: en
-path: /en/events/2017/2017wc/semifinals-17-javier-dominguez-ramunap-red-vs-blue-black-control-josh-utter
 title: 'Semifinals: (17) Javier Dominguez (Ramunap Red) vs. Blue-Black Control (Josh
   Utter-Leyton)'
 published: '2017-10-08'

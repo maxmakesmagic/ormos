@@ -2,7 +2,6 @@
 id: rhr6sd1j
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/09-12-results-for-grand-prix-portland-2010
 title: Results for Grand Prix Portland 2010
 published: '2010-09-12'
 column_slug: event-coverage

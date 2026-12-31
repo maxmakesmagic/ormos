@@ -2,7 +2,6 @@
 id: 1ndxetmp
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/01-10-wash-rinse-retether
 title: Wash, Rinse, Retether
 published: '2007-01-10'
 column_slug: houseofcards

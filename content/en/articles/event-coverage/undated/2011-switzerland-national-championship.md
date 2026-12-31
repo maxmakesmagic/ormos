@@ -2,7 +2,6 @@
 id: 2g09ts81
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-switzerland-national-championship
 title: 2011 Switzerland National Championship
 published: null
 column_slug: event-coverage

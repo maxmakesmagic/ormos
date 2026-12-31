@@ -2,7 +2,6 @@
 id: 8hy5e7e9
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-2-results
 title: Round 2 Results
 published: '2009-07-17'
 column_slug: null

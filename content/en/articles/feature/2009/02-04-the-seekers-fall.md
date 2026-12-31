@@ -2,7 +2,6 @@
 id: fmqxhrsb
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-04-the-seekers-fall
 title: The Seeker's Fall
 published: '2009-02-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6vdxn75y
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-10-dancing-the-two-step
 title: 'Round 10: Dancing the Two-Step'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hyrf6bw0
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2009/03-04-draft-viewer-3-4-2009
 title: 'Draft Viewer: 3/4/2009'
 published: '2009-03-04'
 column_slug: draft-viewer

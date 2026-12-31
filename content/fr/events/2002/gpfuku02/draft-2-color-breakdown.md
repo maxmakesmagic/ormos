@@ -2,7 +2,6 @@
 id: 356qjsta
 kind: event
 lang: fr
-path: /fr/events/2002/gpfuku02/draft-2-color-breakdown
 title: Draft 2 Color Breakdown
 published: null
 column_slug: null

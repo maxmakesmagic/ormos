@@ -2,7 +2,6 @@
 id: n7rpm9xy
 kind: event
 lang: nl
-path: /nl/events/2005/ptphi05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

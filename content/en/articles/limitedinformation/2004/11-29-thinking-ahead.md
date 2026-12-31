@@ -2,7 +2,6 @@
 id: qf8z02gb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/11-29-thinking-ahead
 title: Thinking Ahead
 published: '2004-11-29'
 column_slug: limitedinformation

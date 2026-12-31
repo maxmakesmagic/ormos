@@ -2,7 +2,6 @@
 id: 9g6fgyvh
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-10-pairings
 title: Grand Prix Costa Rica Round 10 Pairings
 published: '2012-09-16'
 column_slug: null

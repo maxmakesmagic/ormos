@@ -2,7 +2,6 @@
 id: 01awms9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-live-coverage-of-2003-grand-prix-sevilla
 title: Live Coverage of 2003 Grand Prix Sevilla
 published: '2003-02-22'
 column_slug: event-coverage

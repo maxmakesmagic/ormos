@@ -2,7 +2,6 @@
 id: pse1d5ss
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-16-standings
 title: Grand Prix Paris Round 16 Standings
 published: '2011-02-13'
 column_slug: null

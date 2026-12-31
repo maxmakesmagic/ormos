@@ -2,7 +2,6 @@
 id: 1mhwvp8e
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-1-dan-emmons-vs-kelly-smith
 title: 'Round 1: Dan Emmons vs. Kelly Smith'
 published: null
 column_slug: null

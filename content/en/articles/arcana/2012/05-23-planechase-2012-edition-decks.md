@@ -2,7 +2,6 @@
 id: ryeng6tf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-23-planechase-2012-edition-decks
 title: Planechase (2012 Edition) Decks
 published: '2012-05-23'
 column_slug: arcana

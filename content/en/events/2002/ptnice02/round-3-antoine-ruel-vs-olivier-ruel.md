@@ -2,7 +2,6 @@
 id: vrxv5j4y
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-3-antoine-ruel-vs-olivier-ruel
 title: 'Round 3: Antoine Ruel vs. Olivier Ruel'
 published: null
 column_slug: null

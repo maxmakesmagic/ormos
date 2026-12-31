@@ -2,7 +2,6 @@
 id: dryphed8
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-27-pro-tour-players-club-gold-level-magic-online-pro-tour-qualifiers-theros-in
 title: 'Pro Tour Players Club – Gold Level Magic Online Pro Tour Qualifiers: Theros
   in Dublin'
 published: '2013-03-27'

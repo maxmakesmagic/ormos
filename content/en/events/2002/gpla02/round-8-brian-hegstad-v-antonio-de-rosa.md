@@ -2,7 +2,6 @@
 id: qf25q6pq
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-8-brian-hegstad-v-antonio-de-rosa
 title: 'Round 8: Brian Hegstad v. Antonio De Rosa'
 published: null
 column_slug: null

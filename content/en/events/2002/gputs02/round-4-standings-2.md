@@ -2,7 +2,6 @@
 id: jv08kyez
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-4-standings-2
 title: Round 4 Standings
 published: null
 column_slug: null

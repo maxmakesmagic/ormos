@@ -2,7 +2,6 @@
 id: qrr6hpjs
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/07-29-unkindness-of-ravens
 title: Unkindness of Ravens
 published: '2015-07-29'
 column_slug: magic-story

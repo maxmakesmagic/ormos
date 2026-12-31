@@ -2,7 +2,6 @@
 id: hdh2m9zh
 kind: event
 lang: en
-path: /en/events/2021/pauper-premier-2021-11-28/pauper-premier
 title: Pauper Premier
 published: '2021-11-28'
 column_slug: null

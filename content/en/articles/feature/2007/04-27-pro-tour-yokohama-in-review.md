@@ -2,7 +2,6 @@
 id: y4ft1x5t
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-27-pro-tour-yokohama-in-review
 title: Pro Tour-Yokohama in Review
 published: '2007-04-27'
 column_slug: feature

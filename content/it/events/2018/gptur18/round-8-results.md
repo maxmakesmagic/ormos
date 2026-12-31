@@ -2,7 +2,6 @@
 id: mw25r8q9
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-8-results
 title: Round 8 Results
 published: '2018-07-26'
 column_slug: null

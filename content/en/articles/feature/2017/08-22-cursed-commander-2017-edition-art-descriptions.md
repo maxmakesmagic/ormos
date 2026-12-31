@@ -2,7 +2,6 @@
 id: 8bynmc1q
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-22-cursed-commander-2017-edition-art-descriptions
 title: Cursed Commander (2017 Edition) Art Descriptions
 published: '2017-08-22'
 column_slug: feature

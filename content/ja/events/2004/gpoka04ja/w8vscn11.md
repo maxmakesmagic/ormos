@@ -2,7 +2,6 @@
 id: w8vscn11
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/w8vscn11
 title: '決勝:'
 published: null
 column_slug: null

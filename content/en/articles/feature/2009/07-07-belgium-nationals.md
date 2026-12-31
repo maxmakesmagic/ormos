@@ -2,7 +2,6 @@
 id: c99rxg11
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-07-belgium-nationals
 title: Belgium Nationals
 published: '2009-07-07'
 column_slug: feature

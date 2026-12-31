@@ -2,7 +2,6 @@
 id: xkqzgtzd
 kind: event
 lang: en
-path: /en/events/2004/nagoya04/grand-prix-nagoya-artist-daniel-gelon
 title: Grand Prix Nagoya Artist - Daniel Gelon
 published: null
 column_slug: null

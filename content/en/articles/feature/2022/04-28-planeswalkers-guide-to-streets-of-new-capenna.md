@@ -2,7 +2,6 @@
 id: 3djz6zap
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-28-planeswalkers-guide-to-streets-of-new-capenna
 title: Planeswalker's Guide to Streets of New Capenna
 published: '2022-04-28'
 column_slug: feature

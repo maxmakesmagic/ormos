@@ -2,7 +2,6 @@
 id: 68ywpeag
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/02-23-rptqs-plus-dreamhack-austin
 title: RPTQs, Plus Dreamhack Austin
 published: '2017-02-23'
 column_slug: organized-play

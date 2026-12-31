@@ -2,7 +2,6 @@
 id: 6gpt6h73
 kind: event
 lang: en
-path: /en/events/2007/gpban07/day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: null
 column_slug: null

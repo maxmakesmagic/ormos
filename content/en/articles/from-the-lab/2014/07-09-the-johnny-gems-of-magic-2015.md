@@ -2,7 +2,6 @@
 id: w8jhz3k4
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/07-09-the-johnny-gems-of-magic-2015
 title: The Johnny Gems of Magic 2015
 published: '2014-07-09'
 column_slug: from-the-lab

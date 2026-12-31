@@ -2,7 +2,6 @@
 id: pjry98yg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-9-feature-match-vasilis-fatouros-vs-wenzel-krautmann
 title: 'Round 9 Feature Match: Vasilis Fatouros vs. Wenzel Krautmann'
 published: '2004-05-30'
 column_slug: event-coverage

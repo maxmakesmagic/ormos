@@ -2,7 +2,6 @@
 id: rgsx53ec
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/2009ballot-magic-pro-tour-hall-of-fame
 title: '2009ballot : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

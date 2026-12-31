@@ -2,7 +2,6 @@
 id: jw239n49
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-11-29/standard-ptq
 title: Standard PTQ
 published: '2015-11-29'
 column_slug: null

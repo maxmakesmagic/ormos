@@ -2,7 +2,6 @@
 id: cjq2m3kt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-sydney-2016-schedule
 title: PRELIMINARY PTQS FOR PRO TOUR SYDNEY 2016 SCHEDULE
 published: null
 column_slug: event-coverage

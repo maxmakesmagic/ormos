@@ -2,7 +2,6 @@
 id: 6jzf9wsa
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-deck-tech-mono-black-infect-with-gaudenis-vidugiris
 title: 'Video Deck Tech: Mono-Black Infect with Gaudenis Vidugiris'
 published: '2011-06-11'
 column_slug: null

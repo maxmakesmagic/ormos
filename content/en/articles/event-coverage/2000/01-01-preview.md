@@ -2,7 +2,6 @@
 id: cvmcsy9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-preview
 title: Preview
 published: '2000-01-01'
 column_slug: event-coverage

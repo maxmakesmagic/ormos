@@ -2,7 +2,6 @@
 id: 71v9jjne
 kind: deck
 lang: en
-path: /en/decks/top-8-standard-decklists-of-grand-prix-richmond-2018-71v9jjne
 title: Top 8 Standard Decklists of Grand Prix Richmond 2018
 published: 2018-09-02
 event_code: null

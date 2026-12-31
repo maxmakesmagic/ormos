@@ -2,7 +2,6 @@
 id: 9g6pss29
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/02-07-sweet-science-of-stomping-ground
 title: Sweet Science of Stomping Ground
 published: '2013-02-07'
 column_slug: top-decks

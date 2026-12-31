@@ -2,7 +2,6 @@
 id: fvs3ed4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-antoine-ruel-vs-trey-van-cleave
 title: 'Round 13 Feature Match: Antoine Ruel vs. Trey Van Cleave'
 published: '2000-01-01'
 column_slug: event-coverage

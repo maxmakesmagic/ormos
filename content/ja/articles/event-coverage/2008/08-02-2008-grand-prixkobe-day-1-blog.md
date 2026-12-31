@@ -2,7 +2,6 @@
 id: 3p1xa54v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/08-02-2008-grand-prixkobe-day-1-blog
 title: 2008 Grand Prix–Kobe Day 1 Blog
 published: '2008-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vnpg8945
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/finals-david-heineman-vs-scott-markeson
 title: 'Finals: David Heineman vs. Scott Markeson'
 published: '2015-05-31'
 column_slug: null

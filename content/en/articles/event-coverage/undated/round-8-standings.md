@@ -2,7 +2,6 @@
 id: 11k866zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: event-coverage

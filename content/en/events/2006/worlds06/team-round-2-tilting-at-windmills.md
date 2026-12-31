@@ -2,7 +2,6 @@
 id: fhfysj1w
 kind: event
 lang: en
-path: /en/events/2006/worlds06/team-round-2-tilting-at-windmills
 title: 'Team Round 2: Tilting at Windmills'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ym69rapa
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/05-30-eldritch-moon-rptq-decklists-vina-del-mar
 title: Eldritch Moon RPTQ Decklists Vina del Mar
 published: '2016-05-30'
 column_slug: rptq-top-8-decklists

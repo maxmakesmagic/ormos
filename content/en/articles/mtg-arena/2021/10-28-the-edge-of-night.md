@@ -2,7 +2,6 @@
 id: 6cp318jw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/10-28-the-edge-of-night
 title: The Edge of Night
 published: '2021-10-28'
 column_slug: mtg-arena

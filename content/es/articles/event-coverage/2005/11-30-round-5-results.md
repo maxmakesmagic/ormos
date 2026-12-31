@@ -2,7 +2,6 @@
 id: 7g758r44
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-30-round-5-results
 title: Round 5 Results
 published: '2005-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 587asjgy
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-12-standings
 title: Grand Prix Ghent Round 12 Standings
 published: '2012-07-22'
 column_slug: null

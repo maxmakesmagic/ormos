@@ -2,7 +2,6 @@
 id: a46xyf4q
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-06-25'
 column_slug: null

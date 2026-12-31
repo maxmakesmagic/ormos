@@ -2,7 +2,6 @@
 id: n3rbtrpx
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-1-standings
 title: Round 1 Standings
 published: '2005-09-03'
 column_slug: event-coverage

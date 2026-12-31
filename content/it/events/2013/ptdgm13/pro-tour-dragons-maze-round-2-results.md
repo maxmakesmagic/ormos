@@ -2,7 +2,6 @@
 id: 04fh2c49
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-2-results
 title: Pro Tour Dragon's Maze Round 2 Results
 published: '2013-05-17'
 column_slug: null

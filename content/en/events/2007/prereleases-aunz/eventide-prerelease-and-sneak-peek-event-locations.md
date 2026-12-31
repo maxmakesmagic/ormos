@@ -2,7 +2,6 @@
 id: ec2gyftq
 kind: event
 lang: en
-path: /en/events/2007/prereleases-aunz/eventide-prerelease-and-sneak-peek-event-locations
 title: Eventide Prerelease and Sneak Peek Event Locations
 published: null
 column_slug: null

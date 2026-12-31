@@ -2,7 +2,6 @@
 id: teq0ash3
 kind: event
 lang: en
-path: /en/events/2016/gppor16/flavors-of-blue-red-fevered-burn
 title: Flavors of Blue-Red Fevered Burn
 published: '2016-08-13'
 column_slug: null

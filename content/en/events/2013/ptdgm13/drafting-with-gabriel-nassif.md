@@ -2,7 +2,6 @@
 id: 03ezqm5x
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/drafting-with-gabriel-nassif
 title: Drafting with Gabriel Nassif
 published: '2013-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pk4tz0kr
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/12-15-sullivan-library
 title: Sullivan Library
 published: '2004-12-15'
 column_slug: singlecardstrategies

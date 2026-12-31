@@ -2,7 +2,6 @@
 id: nk36fhjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-event-recap-pro-tour-barcelona
 title: 'Event Recap: Pro Tour Barcelona'
 published: '2000-01-01'
 column_slug: event-coverage

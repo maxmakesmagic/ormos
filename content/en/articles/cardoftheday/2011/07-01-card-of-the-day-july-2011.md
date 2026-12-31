@@ -2,7 +2,6 @@
 id: fg1yzvmy
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/07-01-card-of-the-day-july-2011
 title: Card of the Day - July, 2011
 published: '2011-07-01'
 column_slug: cardoftheday

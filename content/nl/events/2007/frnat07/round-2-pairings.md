@@ -2,7 +2,6 @@
 id: 0wyhwya1
 kind: event
 lang: nl
-path: /nl/events/2007/frnat07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h4yzsc27
 kind: event
 lang: en
-path: /en/events/2015/gphou16/friendship-and-trust-in-team-east-west-bowl
 title: Friendship and Trust in Team East-West Bowl
 published: '2016-02-28'
 column_slug: null

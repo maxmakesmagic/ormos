@@ -2,7 +2,6 @@
 id: 6b3s32tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-5-feature-match-all-bottled-up
 title: 'Round 5 Feature Match: All Bottled Up'
 published: '2006-07-28'
 column_slug: event-coverage

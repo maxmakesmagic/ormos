@@ -2,7 +2,6 @@
 id: ka9xnh2x
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-23-storyboarding-the-planes
 title: Storyboarding the Planes
 published: '2013-09-23'
 column_slug: arcana

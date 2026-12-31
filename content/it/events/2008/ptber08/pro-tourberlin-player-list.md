@@ -2,7 +2,6 @@
 id: td7spf4k
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-player-list
 title: Pro Tour–Berlin Player List
 published: null
 column_slug: null

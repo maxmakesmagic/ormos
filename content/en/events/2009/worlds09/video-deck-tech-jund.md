@@ -2,7 +2,6 @@
 id: 8ps5h236
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-jund
 title: 'Video Deck Tech: Jund'
 published: '2009-11-19'
 column_slug: null

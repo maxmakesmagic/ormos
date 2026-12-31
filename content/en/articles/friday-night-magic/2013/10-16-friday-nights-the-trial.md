@@ -2,7 +2,6 @@
 id: vcydvvdz
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/10-16-friday-nights-the-trial
 title: 'Friday Nights: "The Trial"'
 published: '2013-10-16'
 column_slug: friday-night-magic

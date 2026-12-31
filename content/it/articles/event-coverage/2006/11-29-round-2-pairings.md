@@ -2,7 +2,6 @@
 id: 7yds0d2y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-29-round-2-pairings
 title: Round 2 Pairings
 published: '2006-11-29'
 column_slug: event-coverage

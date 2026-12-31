@@ -2,7 +2,6 @@
 id: hrbtj041
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-09-magic-online-bug-blog-february-9-2017
 title: Magic Online Bug Blog February 9, 2017
 published: '2017-02-09'
 column_slug: magiconline

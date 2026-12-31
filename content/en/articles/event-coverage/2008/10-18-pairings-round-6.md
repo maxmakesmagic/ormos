@@ -2,7 +2,6 @@
 id: gr3afd6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-6
 title: Pairings Round 6
 published: '2008-10-18'
 column_slug: event-coverage

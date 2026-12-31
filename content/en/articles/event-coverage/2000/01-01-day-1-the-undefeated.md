@@ -2,7 +2,6 @@
 id: nsebvw59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-1-the-undefeated
 title: 'Day 1: The Undefeated'
 published: '2000-01-01'
 column_slug: event-coverage

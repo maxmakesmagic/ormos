@@ -2,7 +2,6 @@
 id: y67210hk
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-14
 title: Pairings Round 14
 published: '2008-09-13'
 column_slug: null

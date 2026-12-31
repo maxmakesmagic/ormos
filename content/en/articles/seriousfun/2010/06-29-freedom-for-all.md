@@ -2,7 +2,6 @@
 id: 57zs1s2j
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/06-29-freedom-for-all
 title: Freedom for All
 published: '2010-06-29'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 02f0y47f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-finals-justin-gary-vs-eric-james
 title: 'Finals: Justin Gary vs. Eric James'
 published: '2002-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: frzfhrsh
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

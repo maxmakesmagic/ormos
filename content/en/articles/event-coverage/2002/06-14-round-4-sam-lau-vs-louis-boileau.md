@@ -2,7 +2,6 @@
 id: vx7qdb0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-4-sam-lau-vs-louis-boileau
 title: 'Round 4: Sam Lau vs. Louis Boileau'
 published: '2002-06-14'
 column_slug: event-coverage

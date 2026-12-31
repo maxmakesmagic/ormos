@@ -2,7 +2,6 @@
 id: 2dyfmjg3
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-13-thomas-gundersen-vs-eric-froehlich
 title: 'Round 13: Thomas Gundersen vs. Eric Froehlich'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gbj720tz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-magic-the-gathering-invitational-schedule
 title: '2000 Magic: the Gathering Invitational Schedule'
 published: '2000-01-01'
 column_slug: event-coverage

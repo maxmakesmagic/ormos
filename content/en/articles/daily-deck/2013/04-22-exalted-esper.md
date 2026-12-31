@@ -2,7 +2,6 @@
 id: m3q3tmz5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-22-exalted-esper
 title: Exalted Esper
 published: '2013-04-22'
 column_slug: daily-deck

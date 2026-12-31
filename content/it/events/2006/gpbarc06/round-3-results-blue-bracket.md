@@ -2,7 +2,6 @@
 id: c539yme6
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-3-results-blue-bracket
 title: Round 3 Results (Blue Bracket)
 published: null
 column_slug: null

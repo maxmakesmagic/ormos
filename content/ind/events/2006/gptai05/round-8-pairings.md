@@ -2,7 +2,6 @@
 id: vdc7bqbp
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

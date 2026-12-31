@@ -2,7 +2,6 @@
 id: 6qwygt3m
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/battle-for-zendikar-cards
 title: Battle For Zendikar Cards
 published: null
 column_slug: uncategorised

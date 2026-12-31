@@ -2,7 +2,6 @@
 id: 9fpp2k2d
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 95t9g50c
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-round-9-blue-results
 title: Grand Prix Philadelphia Round 9 Blue Results
 published: '2012-10-27'
 column_slug: null

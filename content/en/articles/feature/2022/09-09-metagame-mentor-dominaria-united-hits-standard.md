@@ -2,7 +2,6 @@
 id: ahc1zvv7
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-09-metagame-mentor-dominaria-united-hits-standard
 title: 'Metagame Mentor: Dominaria United Hits Standard'
 published: '2022-09-09'
 column_slug: feature

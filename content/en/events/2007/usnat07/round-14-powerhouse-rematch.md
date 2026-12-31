@@ -2,7 +2,6 @@
 id: gvn4635s
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-14-powerhouse-rematch
 title: 'Round 14: Powerhouse Rematch'
 published: null
 column_slug: null

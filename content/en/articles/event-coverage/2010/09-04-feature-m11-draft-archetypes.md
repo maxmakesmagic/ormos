@@ -2,7 +2,6 @@
 id: v5v5700q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-feature-m11-draft-archetypes
 title: 'Feature: M11 Draft Archetypes'
 published: '2010-09-04'
 column_slug: event-coverage

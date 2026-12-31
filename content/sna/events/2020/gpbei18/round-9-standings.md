@@ -2,7 +2,6 @@
 id: xndjsds3
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-9-standings
 title: Round 9 Standings
 published: '2018-05-04'
 column_slug: null

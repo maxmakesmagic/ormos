@@ -2,7 +2,6 @@
 id: 2wtxajje
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-9-pairings
 title: Grand Prix Las Vegas Round 9 Pairings
 published: '2013-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vax9dven
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2020-06-23/modern-league
 title: Modern League
 published: '2020-06-23'
 column_slug: null

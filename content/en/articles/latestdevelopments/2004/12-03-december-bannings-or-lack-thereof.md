@@ -2,7 +2,6 @@
 id: 6gm82p87
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/12-03-december-bannings-or-lack-thereof
 title: December Bannings, or Lack Thereof
 published: '2004-12-03'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: w31j8bz0
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-4-jens-thoren-vs-anton-jonsson
 title: 'Round 4: Jens Thoren vs. Anton Jonsson'
 published: null
 column_slug: null

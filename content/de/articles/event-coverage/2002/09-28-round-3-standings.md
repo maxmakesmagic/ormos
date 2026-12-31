@@ -2,7 +2,6 @@
 id: jynfyt2a
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-3-standings
 title: Round 3 Standings
 published: '2002-09-28'
 column_slug: event-coverage

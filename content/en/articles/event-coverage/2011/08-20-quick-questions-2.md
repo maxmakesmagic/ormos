@@ -2,7 +2,6 @@
 id: jwhf81cn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-quick-questions-2
 title: Quick Questions
 published: '2011-08-20'
 column_slug: event-coverage

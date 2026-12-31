@@ -2,7 +2,6 @@
 id: ppa1gvtd
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-13-results
 title: Round 13 Results
 published: '2018-11-07'
 column_slug: null

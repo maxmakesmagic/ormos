@@ -2,7 +2,6 @@
 id: d7636wkm
 kind: event
 lang: en
-path: /en/events/2017/ptakh/semifinals-gerry-thompson-vs-ken-yukuhiro
 title: 'Semifinals: Gerry Thompson vs. Ken Yukuhiro'
 published: '2017-05-14'
 column_slug: null

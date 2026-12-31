@@ -2,7 +2,6 @@
 id: 9bveq6zk
 kind: event
 lang: en
-path: /en/events/2007/worlds07/teams-round-5-copycats
 title: 'Teams Round 5: Copycats'
 published: null
 column_slug: null

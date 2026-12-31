@@ -2,7 +2,6 @@
 id: ga0w4296
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-9-results
 title: Grand Prix Detroit 05 - Round 9 Results
 published: '2005-04-24'
 column_slug: event-coverage

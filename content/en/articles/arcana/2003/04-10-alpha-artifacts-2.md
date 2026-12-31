@@ -2,7 +2,6 @@
 id: tfwtnpnj
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-10-alpha-artifacts-2
 title: Alpha artifacts
 published: '2003-04-10'
 column_slug: arcana

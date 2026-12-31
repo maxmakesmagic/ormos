@@ -2,7 +2,6 @@
 id: zfx4ax1s
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/11-11-morbid-thoughts
 title: Morbid Thoughts
 published: '2011-11-11'
 column_slug: latestdevelopments

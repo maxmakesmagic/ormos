@@ -2,7 +2,6 @@
 id: nq9q9vae
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-2-gary-wise-vs-noah-boeken
 title: 'Round 2: Gary Wise vs. Noah Boeken'
 published: '2002-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kc1zjgnp
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-28-grand-prix-vancouver-2014-top-5-cards
 title: GRAND PRIX VANCOUVER 2014 - TOP 5 CARDS
 published: '2014-01-28'
 column_slug: feature

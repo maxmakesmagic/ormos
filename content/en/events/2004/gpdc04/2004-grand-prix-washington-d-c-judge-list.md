@@ -2,7 +2,6 @@
 id: 2vcp2knm
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/2004-grand-prix-washington-d-c-judge-list
 title: 2004 Grand Prix Washington D.C. Judge List
 published: null
 column_slug: null

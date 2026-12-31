@@ -2,7 +2,6 @@
 id: g7j0z7h1
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-26-trial-winning-decklists
 title: TRIAL WINNING DECKLISTS
 published: '2014-07-26'
 column_slug: feature

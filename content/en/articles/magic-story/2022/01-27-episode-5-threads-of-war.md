@@ -2,7 +2,6 @@
 id: 1esmpnz9
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/01-27-episode-5-threads-of-war
 title: 'Episode 5: Threads of War'
 published: '2022-01-27'
 column_slug: magic-story

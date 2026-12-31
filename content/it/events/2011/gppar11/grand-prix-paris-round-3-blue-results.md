@@ -2,7 +2,6 @@
 id: xg9ds9bd
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-3-blue-results
 title: Grand Prix Paris Round 3 Blue Results
 published: '2011-02-12'
 column_slug: null

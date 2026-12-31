@@ -2,7 +2,6 @@
 id: 0j2ywtkd
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-13-heavenly-children
 title: Heavenly Children
 published: '2014-02-13'
 column_slug: top-decks

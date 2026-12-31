@@ -2,7 +2,6 @@
 id: zj2mh30v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/makihito-mihara-hall-of-fame-top-players
 title: MAKIHITO MIHARA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

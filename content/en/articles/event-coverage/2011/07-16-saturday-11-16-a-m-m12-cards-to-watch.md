@@ -2,7 +2,6 @@
 id: 516ww5kt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-saturday-11-16-a-m-m12-cards-to-watch
 title: Saturday, 11:16 a.m. – M12 Cards to Watch
 published: '2011-07-16'
 column_slug: event-coverage

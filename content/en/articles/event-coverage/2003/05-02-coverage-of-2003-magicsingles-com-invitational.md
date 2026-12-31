@@ -2,7 +2,6 @@
 id: 5qhz0dkt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-coverage-of-2003-magicsingles-com-invitational
 title: Coverage of 2003 MagicSingles.com Invitational
 published: '2003-05-02'
 column_slug: event-coverage

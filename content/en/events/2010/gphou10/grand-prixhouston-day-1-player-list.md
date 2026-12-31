@@ -2,7 +2,6 @@
 id: 06zq2kb2
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-day-1-player-list
 title: 'Grand Prix–Houston: Day 1 Player List'
 published: '2010-04-03'
 column_slug: null

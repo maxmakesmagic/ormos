@@ -2,7 +2,6 @@
 id: nhf9kr2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-round-4-ready-and-willing
 title: 'Round 4: Ready and Willing'
 published: '2014-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xkcnq8vx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-pro-tour-journey-into-nyx-photo-essay
 title: 'Feature: Pro Tour Journey into Nyx Photo Essay'
 published: '2014-05-17'
 column_slug: event-coverage

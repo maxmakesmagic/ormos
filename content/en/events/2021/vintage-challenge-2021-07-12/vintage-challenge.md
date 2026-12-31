@@ -2,7 +2,6 @@
 id: m623y25n
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-07-12/vintage-challenge
 title: Vintage Challenge
 published: '2021-07-12'
 column_slug: null

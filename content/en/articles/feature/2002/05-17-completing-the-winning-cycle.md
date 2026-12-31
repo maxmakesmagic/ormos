@@ -2,7 +2,6 @@
 id: nfatfsfg
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-17-completing-the-winning-cycle
 title: Completing the Winning Cycle
 published: '2002-05-17'
 column_slug: feature

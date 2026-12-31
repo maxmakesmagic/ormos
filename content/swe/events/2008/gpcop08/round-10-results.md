@@ -2,7 +2,6 @@
 id: yrsaqa5q
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

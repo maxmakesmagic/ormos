@@ -2,7 +2,6 @@
 id: m5jdsp1n
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-25-round-5-standings
 title: Round 5 Standings
 published: '2006-08-25'
 column_slug: event-coverage

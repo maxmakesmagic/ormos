@@ -2,7 +2,6 @@
 id: j4ecm0n5
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-round-12-feature-match-doomed
 title: 'Round 12 Feature Match: Doomed'
 published: '2012-02-11'
 column_slug: organized-play

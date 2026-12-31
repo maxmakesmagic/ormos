@@ -2,7 +2,6 @@
 id: bjr8036c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-semifinals-pairings
 title: Grand Prix-Nagoya 2000 Semifinals Pairings
 published: '2000-01-01'
 column_slug: feature

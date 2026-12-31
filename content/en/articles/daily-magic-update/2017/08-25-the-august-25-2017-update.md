@@ -2,7 +2,6 @@
 id: 768vcrnb
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-25-the-august-25-2017-update
 title: The August 25, 2017 Update
 published: '2017-08-25'
 column_slug: daily-magic-update

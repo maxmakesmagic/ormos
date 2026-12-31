@@ -2,7 +2,6 @@
 id: p7hh3fjr
 kind: event
 lang: en
-path: /en/events/2005/gpdetr05/grand-prix-detroit-05-day-2-blog-archive
 title: Grand Prix Detroit 05 - Day 2 Blog Archive
 published: null
 column_slug: null

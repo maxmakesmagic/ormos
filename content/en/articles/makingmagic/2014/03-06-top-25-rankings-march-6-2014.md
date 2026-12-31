@@ -2,7 +2,6 @@
 id: frke63d4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-06-top-25-rankings-march-6-2014
 title: 'Top 25 Rankings: March 6, 2014'
 published: '2014-03-06'
 column_slug: makingmagic

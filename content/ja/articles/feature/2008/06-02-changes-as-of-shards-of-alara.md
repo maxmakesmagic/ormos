@@ -2,7 +2,6 @@
 id: 2xj0cv3f
 kind: article
 lang: ja
-path: /ja/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: アラーラの断片からの変更
 published: '2008-06-02'
 column_slug: feature

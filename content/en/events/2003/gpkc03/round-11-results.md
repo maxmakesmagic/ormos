@@ -2,7 +2,6 @@
 id: 2t162jnr
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

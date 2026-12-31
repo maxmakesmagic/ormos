@@ -2,7 +2,6 @@
 id: 1qzprn2w
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-01-27/legacy-daily
 title: Legacy Daily
 published: '2015-01-27'
 column_slug: null

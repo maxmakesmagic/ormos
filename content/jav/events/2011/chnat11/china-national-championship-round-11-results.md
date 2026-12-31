@@ -2,7 +2,6 @@
 id: jepwz26a
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-11-results
 title: China National Championship Round 11 Results
 published: '2011-07-01'
 column_slug: null

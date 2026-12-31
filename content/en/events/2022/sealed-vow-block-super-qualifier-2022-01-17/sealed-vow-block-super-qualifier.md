@@ -2,7 +2,6 @@
 id: mykpm232
 kind: event
 lang: en
-path: /en/events/2022/sealed-vow-block-super-qualifier-2022-01-17/sealed-vow-block-super-qualifier
 title: Sealed VOW Block Super Qualifier
 published: '2022-01-17'
 column_slug: null

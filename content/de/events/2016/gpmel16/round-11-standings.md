@@ -2,7 +2,6 @@
 id: r4rpjk00
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-03-07'
 column_slug: null

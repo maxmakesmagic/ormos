@@ -2,7 +2,6 @@
 id: e9zfr19r
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

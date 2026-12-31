@@ -2,7 +2,6 @@
 id: tsfmdp6q
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/03-13-wallpaper-of-the-week-angelic-skirmisher
 title: 'Wallpaper of the Week: Angelic Skirmisher'
 published: '2013-03-13'
 column_slug: wallpapers

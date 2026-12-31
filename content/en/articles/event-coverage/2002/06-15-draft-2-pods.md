@@ -2,7 +2,6 @@
 id: m1pk8r3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-draft-2-pods
 title: Draft 2 Pods
 published: '2002-06-15'
 column_slug: event-coverage

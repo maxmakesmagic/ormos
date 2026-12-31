@@ -2,7 +2,6 @@
 id: h7ygewss
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-02-26/modern-league
 title: Modern League
 published: '2021-02-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jg51ep4s
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-10-26'
 column_slug: null

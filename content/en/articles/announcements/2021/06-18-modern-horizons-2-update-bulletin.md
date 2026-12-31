@@ -2,7 +2,6 @@
 id: daq7y43m
 kind: article
 lang: en
-path: /en/articles/announcements/2021/06-18-modern-horizons-2-update-bulletin
 title: Modern Horizons 2 Update Bulletin
 published: '2021-06-18'
 column_slug: announcements

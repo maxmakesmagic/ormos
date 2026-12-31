@@ -2,7 +2,6 @@
 id: nnb3vze8
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/finals-japser-de-jong-vs-magnus-lantto
 title: 'Finals: Japser De Jong vs. Magnus Lantto'
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1p2xdhpn
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/01-12-mtg-arena-announcements-january-12-2024
 title: MTG Arena Announcements – January 12, 2024
 published: '2024-01-12'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 4ertn7th
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-13-results
 title: Grand Prix San Antonio Round 13 Results
 published: '2012-11-25'
 column_slug: null

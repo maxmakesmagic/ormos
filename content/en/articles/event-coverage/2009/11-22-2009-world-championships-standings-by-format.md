@@ -2,7 +2,6 @@
 id: rx6dd5nh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-2009-world-championships-standings-by-format
 title: '2009 World Championships: Standings by Format'
 published: '2009-11-22'
 column_slug: event-coverage

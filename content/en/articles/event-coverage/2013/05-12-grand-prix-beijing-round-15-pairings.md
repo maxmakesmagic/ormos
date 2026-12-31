@@ -2,7 +2,6 @@
 id: 00qvz5jj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-15-pairings
 title: Grand Prix Beijing Round 15 Pairings
 published: '2013-05-12'
 column_slug: event-coverage

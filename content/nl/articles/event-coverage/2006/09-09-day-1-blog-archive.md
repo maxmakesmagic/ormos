@@ -2,7 +2,6 @@
 id: vm2gb0h0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-09-09'
 column_slug: event-coverage

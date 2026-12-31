@@ -2,7 +2,6 @@
 id: tbh2cbsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shenhar-punishes-his-enemies-in-houston
 title: Shenhar Punishes his Enemies in Houston!
 published: null
 column_slug: event-coverage

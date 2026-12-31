@@ -2,7 +2,6 @@
 id: dw7pkx75
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-5-standings
 title: Grand Prix Sydney Round 5 Standings
 published: '2013-01-19'
 column_slug: null

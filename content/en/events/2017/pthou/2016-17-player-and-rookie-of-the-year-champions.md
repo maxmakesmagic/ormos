@@ -2,7 +2,6 @@
 id: pdyfekxv
 kind: event
 lang: en
-path: /en/events/2017/pthou/2016-17-player-and-rookie-of-the-year-champions
 title: 2016-17 Player and Rookie of the Year, Champions
 published: '2017-07-31'
 column_slug: null

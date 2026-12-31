@@ -2,7 +2,6 @@
 id: cj3nye2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-rodrigo-sanchez-vs-jose-echeverria
 title: 'Quarterfinals: Rodrigo Sanchez vs. Jose Echeverria'
 published: '2000-01-01'
 column_slug: event-coverage

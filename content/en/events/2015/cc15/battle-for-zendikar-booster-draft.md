@@ -2,7 +2,6 @@
 id: 1v1j8fz0
 kind: event
 lang: en
-path: /en/events/2015/cc15/battle-for-zendikar-booster-draft
 title: Battle for Zendikar Booster Draft
 published: '2015-09-21'
 column_slug: null

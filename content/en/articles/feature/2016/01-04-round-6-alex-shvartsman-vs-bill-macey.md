@@ -2,7 +2,6 @@
 id: sv9vv2wn
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-6-alex-shvartsman-vs-bill-macey
 title: 'Round 6: Alex Shvartsman vs. Bill Macey'
 published: '2016-01-04'
 column_slug: feature

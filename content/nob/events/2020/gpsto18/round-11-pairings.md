@@ -2,7 +2,6 @@
 id: r4hpd84a
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-09-11'
 column_slug: null

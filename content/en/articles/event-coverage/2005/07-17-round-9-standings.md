@@ -2,7 +2,6 @@
 id: ce11s77r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-9-standings
 title: Round 9 Standings
 published: '2005-07-17'
 column_slug: event-coverage

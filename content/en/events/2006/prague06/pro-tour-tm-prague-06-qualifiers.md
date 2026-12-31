@@ -2,7 +2,6 @@
 id: z4cmm9q0
 kind: event
 lang: en
-path: /en/events/2006/prague06/pro-tour-tm-prague-06-qualifiers
 title: Pro Tour TM –Prague 06 Qualifiers
 published: null
 column_slug: null

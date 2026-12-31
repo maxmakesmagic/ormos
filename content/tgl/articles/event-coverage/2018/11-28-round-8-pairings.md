@@ -2,7 +2,6 @@
 id: 18s93f1z
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-8-pairings
 title: Round 8 Pairings
 published: '2018-11-28'
 column_slug: event-coverage

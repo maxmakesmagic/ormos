@@ -2,7 +2,6 @@
 id: x6js107h
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/03-01-card-of-the-day-march-2005-2
 title: Card of the Day - March, 2005
 published: '2005-03-01'
 column_slug: cardoftheday

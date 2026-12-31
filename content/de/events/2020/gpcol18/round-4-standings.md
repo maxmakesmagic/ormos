@@ -2,7 +2,6 @@
 id: tk07f5mb
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-4-standings
 title: Round 4 Standings
 published: '2018-04-24'
 column_slug: null

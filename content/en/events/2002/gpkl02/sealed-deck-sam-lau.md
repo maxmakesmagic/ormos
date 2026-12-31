@@ -2,7 +2,6 @@
 id: jc3nwjb1
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/sealed-deck-sam-lau
 title: 'Sealed Deck: Sam Lau'
 published: null
 column_slug: null

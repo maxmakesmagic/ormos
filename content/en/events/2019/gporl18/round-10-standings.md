@@ -2,7 +2,6 @@
 id: bgsa758k
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-10-standings
 title: Round 10 Standings
 published: '2018-08-10'
 column_slug: null

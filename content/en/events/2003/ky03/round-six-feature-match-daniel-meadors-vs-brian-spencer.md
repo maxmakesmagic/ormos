@@ -2,7 +2,6 @@
 id: kmas1t1v
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-six-feature-match-daniel-meadors-vs-brian-spencer
 title: 'Round Six Feature Match: Daniel Meadors vs. Brian Spencer'
 published: null
 column_slug: null

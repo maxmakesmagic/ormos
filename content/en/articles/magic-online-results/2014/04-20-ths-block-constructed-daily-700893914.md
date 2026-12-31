@@ -2,7 +2,6 @@
 id: hbena19t
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-20-ths-block-constructed-daily-700893914
 title: 'THS Block Constructed Daily #700893914'
 published: '2014-04-20'
 column_slug: magic-online-results

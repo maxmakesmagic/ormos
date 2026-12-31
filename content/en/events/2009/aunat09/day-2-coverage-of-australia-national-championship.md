@@ -2,7 +2,6 @@
 id: 4qtq38w9
 kind: event
 lang: en
-path: /en/events/2009/aunat09/day-2-coverage-of-australia-national-championship
 title: Day 2 Coverage of Australia National Championship
 published: '2009-07-17'
 column_slug: null

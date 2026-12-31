@@ -2,7 +2,6 @@
 id: knazvyzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-10-matthew-schempp-vs-gerard-fabiano
 title: 'Round 10: Matthew Schempp vs. Gerard Fabiano'
 published: '2002-09-08'
 column_slug: event-coverage

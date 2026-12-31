@@ -2,7 +2,6 @@
 id: hrpzqq0h
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-24-qualify-for-pro-tour-eldritch-moon-on-magic-online
 title: Qualify for Pro Tour Eldritch Moon On Magic Online
 published: '2016-02-24'
 column_slug: magiconline

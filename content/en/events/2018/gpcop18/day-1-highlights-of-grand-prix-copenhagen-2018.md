@@ -2,7 +2,6 @@
 id: zd1r7f6q
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/day-1-highlights-of-grand-prix-copenhagen-2018
 title: Day 1 Highlights of Grand Prix Copenhagen 2018
 published: '2018-06-09'
 column_slug: null

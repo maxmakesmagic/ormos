@@ -2,7 +2,6 @@
 id: cr1bjzdw
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/12-01-round-13-results
 title: Round 13 Results
 published: '2005-12-01'
 column_slug: event-coverage

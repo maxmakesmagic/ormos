@@ -2,7 +2,6 @@
 id: kg78gbza
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-kg78gbza
 title: TOP 8 DECKS
 published: 2015-01-04
 event_code: null

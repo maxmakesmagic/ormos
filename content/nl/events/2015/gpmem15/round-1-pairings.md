@@ -2,7 +2,6 @@
 id: 1vgbmbx7
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-02-21'
 column_slug: null

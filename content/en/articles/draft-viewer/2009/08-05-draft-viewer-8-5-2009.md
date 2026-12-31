@@ -2,7 +2,6 @@
 id: pdn141yw
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2009/08-05-draft-viewer-8-5-2009
 title: 'Draft Viewer: 8/5/2009'
 published: '2009-08-05'
 column_slug: draft-viewer

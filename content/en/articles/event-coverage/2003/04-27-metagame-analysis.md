@@ -2,7 +2,6 @@
 id: tm9khazp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-metagame-analysis
 title: Metagame Analysis
 published: '2003-04-27'
 column_slug: event-coverage

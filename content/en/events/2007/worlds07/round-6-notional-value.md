@@ -2,7 +2,6 @@
 id: 5by20e1e
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-6-notional-value
 title: 'Round 6: Notional Value'
 published: null
 column_slug: null

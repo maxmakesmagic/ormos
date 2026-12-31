@@ -2,7 +2,6 @@
 id: hm02nqv1
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/top-8-profiles
 title: Top 8 Profiles
 published: '2017-09-17'
 column_slug: null

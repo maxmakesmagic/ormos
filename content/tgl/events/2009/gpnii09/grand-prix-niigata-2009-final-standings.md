@@ -2,7 +2,6 @@
 id: xjmbqgrx
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpnii09/grand-prix-niigata-2009-final-standings
 title: 'Grand Prix Niigata 2009: Final Standings'
 published: '2009-05-23'
 column_slug: null

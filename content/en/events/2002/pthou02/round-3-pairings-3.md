@@ -2,7 +2,6 @@
 id: ssdnf2w6
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-3-pairings-3
 title: Round 3 Pairings
 published: null
 column_slug: null

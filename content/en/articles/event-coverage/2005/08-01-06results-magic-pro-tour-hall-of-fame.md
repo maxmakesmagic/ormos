@@ -2,7 +2,6 @@
 id: ren3tqk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-01-06results-magic-pro-tour-hall-of-fame
 title: '06results : Magic Pro Tour Hall of Fame'
 published: '2005-08-01'
 column_slug: event-coverage

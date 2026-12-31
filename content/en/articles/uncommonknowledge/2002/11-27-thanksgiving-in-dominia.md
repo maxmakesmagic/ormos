@@ -2,7 +2,6 @@
 id: cvf279tb
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/11-27-thanksgiving-in-dominia
 title: Thanksgiving in Dominia
 published: '2002-11-27'
 column_slug: uncommonknowledge

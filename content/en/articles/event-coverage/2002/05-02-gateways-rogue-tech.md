@@ -2,7 +2,6 @@
 id: am6cfpvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-gateways-rogue-tech
 title: Gateway's Rogue Tech
 published: '2002-05-02'
 column_slug: event-coverage

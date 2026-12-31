@@ -2,7 +2,6 @@
 id: 7spctcny
 kind: event
 lang: nob
-path: /nob/events/2021/gpwashingtondc19/grand-prix-washington-dc-2019
 title: Grand Prix Washington DC 2019
 published: '2019-06-17'
 column_slug: null

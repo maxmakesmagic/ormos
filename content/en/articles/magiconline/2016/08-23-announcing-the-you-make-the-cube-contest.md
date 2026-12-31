@@ -2,7 +2,6 @@
 id: g15hq72j
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-23-announcing-the-you-make-the-cube-contest
 title: Announcing the "You Make the Cube" Contest
 published: '2016-08-23'
 column_slug: magiconline

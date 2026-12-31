@@ -2,7 +2,6 @@
 id: 6vb2qjf8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/02-26-five-requests-i-often-have-to-ignore
 title: Five Requests I Often Have to Ignore
 published: '2019-02-26'
 column_slug: makingmagic

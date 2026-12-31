@@ -2,7 +2,6 @@
 id: 8r2emc34
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-robert-dougherty
 title: '準々決勝: 百瀬和之 vs. Robert Dougherty'
 published: null
 column_slug: null

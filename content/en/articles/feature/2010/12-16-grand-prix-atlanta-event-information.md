@@ -2,7 +2,6 @@
 id: s5k96xry
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-16-grand-prix-atlanta-event-information
 title: Grand Prix Atlanta Event Information
 published: '2010-12-16'
 column_slug: feature

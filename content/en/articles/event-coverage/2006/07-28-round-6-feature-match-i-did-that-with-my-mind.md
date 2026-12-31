@@ -2,7 +2,6 @@
 id: tw4rbsyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-6-feature-match-i-did-that-with-my-mind
 title: 'Round 6 Feature Match: I Did That With My Mind'
 published: '2006-07-28'
 column_slug: event-coverage

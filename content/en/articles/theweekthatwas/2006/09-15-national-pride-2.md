@@ -2,7 +2,6 @@
 id: 3xprssxq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/09-15-national-pride-2
 title: National Pride
 published: '2006-09-15'
 column_slug: theweekthatwas

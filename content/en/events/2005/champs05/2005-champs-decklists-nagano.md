@@ -2,7 +2,6 @@
 id: 9ent23q7
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-nagano
 title: '2005 Champs Decklists: Nagano'
 published: null
 column_slug: null

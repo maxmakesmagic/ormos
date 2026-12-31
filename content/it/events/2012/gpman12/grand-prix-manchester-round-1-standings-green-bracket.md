@@ -2,7 +2,6 @@
 id: a58wkqs8
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-1-standings-green-bracket
 title: Grand Prix Manchester Round 1 Standings Green Bracket
 published: '2012-04-21'
 column_slug: null

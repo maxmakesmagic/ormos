@@ -2,7 +2,6 @@
 id: kkc4dr7y
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-9-standings-4
 title: Round 9 Standings
 published: null
 column_slug: event-coverage

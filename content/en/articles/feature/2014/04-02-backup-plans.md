@@ -2,7 +2,6 @@
 id: ahqdjpc5
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-02-backup-plans
 title: Backup Plans
 published: '2014-04-02'
 column_slug: feature

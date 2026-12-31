@@ -2,7 +2,6 @@
 id: jnh1c54h
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-11-pairings
 title: Round 11 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

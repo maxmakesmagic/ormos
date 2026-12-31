@@ -2,7 +2,6 @@
 id: q32v3664
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-recap-7
 title: Event Recap
 published: null
 column_slug: event-coverage

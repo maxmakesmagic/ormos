@@ -2,7 +2,6 @@
 id: am38hd27
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-3-results-2
 title: Round 3 Results
 published: null
 column_slug: null

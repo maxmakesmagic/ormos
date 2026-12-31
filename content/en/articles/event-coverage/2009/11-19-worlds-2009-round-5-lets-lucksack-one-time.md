@@ -2,7 +2,6 @@
 id: c9f9sxca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-worlds-2009-round-5-lets-lucksack-one-time
 title: 'Worlds 2009 Round 5: “Let’s Lucksack One Time”'
 published: '2009-11-19'
 column_slug: event-coverage

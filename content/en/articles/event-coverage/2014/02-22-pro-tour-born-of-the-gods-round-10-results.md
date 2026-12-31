@@ -2,7 +2,6 @@
 id: jhwwzjj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-22-pro-tour-born-of-the-gods-round-10-results
 title: Pro Tour Born of the Gods Round 10 Results
 published: '2014-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xdrgxf6a
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/11-15-monster-mash
 title: Monster Mash
 published: '2017-11-15'
 column_slug: the-inkwell

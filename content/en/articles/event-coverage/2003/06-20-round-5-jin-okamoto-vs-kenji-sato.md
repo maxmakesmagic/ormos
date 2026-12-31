@@ -2,7 +2,6 @@
 id: annj4h0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-5-jin-okamoto-vs-kenji-sato
 title: 'Round 5: Jin Okamoto vs. Kenji Sato'
 published: '2003-06-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: msy90h5d
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-8-pairings
 title: Round 8 Pairings
 published: '2005-09-02'
 column_slug: event-coverage

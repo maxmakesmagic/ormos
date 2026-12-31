@@ -2,7 +2,6 @@
 id: 5tawnxdb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/09-30-standard-premier-439260812
 title: 'Standard Premier #439260812'
 published: '2012-09-30'
 column_slug: magic-online-results

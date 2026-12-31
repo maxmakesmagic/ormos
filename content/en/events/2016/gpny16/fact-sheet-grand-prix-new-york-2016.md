@@ -2,7 +2,6 @@
 id: 7ckd4rqj
 kind: event
 lang: en
-path: /en/events/2016/gpny16/fact-sheet-grand-prix-new-york-2016
 title: FACT SHEET GRAND PRIX NEW YORK 2016
 published: null
 column_slug: null

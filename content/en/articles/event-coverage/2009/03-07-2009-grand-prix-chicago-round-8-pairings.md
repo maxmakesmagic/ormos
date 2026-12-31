@@ -2,7 +2,6 @@
 id: qzayhvha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-round-8-pairings
 title: '2009 Grand Prix Chicago: Round 8 Pairings'
 published: '2009-03-07'
 column_slug: event-coverage

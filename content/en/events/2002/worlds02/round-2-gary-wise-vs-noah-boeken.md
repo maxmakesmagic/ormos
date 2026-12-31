@@ -2,7 +2,6 @@
 id: 2bar36b1
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-2-gary-wise-vs-noah-boeken
 title: 'Round 2: Gary Wise vs. Noah Boeken'
 published: null
 column_slug: null

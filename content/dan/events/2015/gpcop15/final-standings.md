@@ -2,7 +2,6 @@
 id: zazt23a4
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/final-standings
 title: Final Standings
 published: '2015-06-23'
 column_slug: null

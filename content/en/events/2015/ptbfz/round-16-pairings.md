@@ -2,7 +2,6 @@
 id: 5z1e3109
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2015-10-17'
 column_slug: null

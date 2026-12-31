@@ -2,7 +2,6 @@
 id: jtw6y39v
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-07-magic-magnets
 title: Magic Magnets
 published: '2009-10-07'
 column_slug: arcana

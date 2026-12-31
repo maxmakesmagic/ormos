@@ -2,7 +2,6 @@
 id: bvbknjaa
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/05-27-welcome-to-the-machine
 title: Welcome to the Machine
 published: '2004-05-27'
 column_slug: houseofcards

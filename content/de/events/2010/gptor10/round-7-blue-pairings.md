@@ -2,7 +2,6 @@
 id: 9zk1d4xa
 kind: event
 lang: de
-path: /de/events/2010/gptor10/round-7-blue-pairings
 title: Round 7 Blue Pairings
 published: '2010-10-23'
 column_slug: null

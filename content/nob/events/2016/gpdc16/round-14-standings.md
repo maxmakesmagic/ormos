@@ -2,7 +2,6 @@
 id: 92kejf7g
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-03-13'
 column_slug: null

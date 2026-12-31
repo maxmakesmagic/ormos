@@ -2,7 +2,6 @@
 id: k8369g7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-prague-2019
 title: Grand Prix Prague 2019
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7hbnnhex
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-31-witches-in-magic
 title: Witches in Magic
 published: '2006-10-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: w7hq7ht5
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-3-kameel-john-and-erik-vs-watch-out-for-timberwatch
 title: 'Round 3: Kameel, John, and Erik vs. Watch Out for Timberwatch'
 published: null
 column_slug: null

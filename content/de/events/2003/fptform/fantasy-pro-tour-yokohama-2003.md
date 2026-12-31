@@ -2,7 +2,6 @@
 id: gt9jjpfa
 kind: event
 lang: de
-path: /de/events/2003/fptform/fantasy-pro-tour-yokohama-2003
 title: Fantasy Pro Tour Yokohama 2003
 published: null
 column_slug: null

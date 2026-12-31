@@ -2,7 +2,6 @@
 id: 8zzhd8tj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-video-deck-tech-treehouse-with-brian-kibler
 title: 'Video Deck Tech: Treehouse with Brian Kibler'
 published: '2010-09-04'
 column_slug: event-coverage

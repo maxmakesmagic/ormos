@@ -2,7 +2,6 @@
 id: szjhp550
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-12-pairings-by-table
 title: Round 12 Pairings (by Table)
 published: null
 column_slug: event-coverage

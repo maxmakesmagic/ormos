@@ -2,7 +2,6 @@
 id: 4svqgdbm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/06-12-invigorating-boon
 title: Invigorating Boon
 published: '2015-06-12'
 column_slug: theweekthatwas

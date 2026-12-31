@@ -2,7 +2,6 @@
 id: 1vs6zvt9
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

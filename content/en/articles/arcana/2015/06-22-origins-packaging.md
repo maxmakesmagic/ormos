@@ -2,7 +2,6 @@
 id: v6p967v4
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-22-origins-packaging
 title: Origins Packaging
 published: '2015-06-22'
 column_slug: arcana

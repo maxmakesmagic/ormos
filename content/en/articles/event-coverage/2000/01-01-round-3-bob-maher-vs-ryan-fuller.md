@@ -2,7 +2,6 @@
 id: k32d1gat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-bob-maher-vs-ryan-fuller
 title: 'Round 3: Bob Maher vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

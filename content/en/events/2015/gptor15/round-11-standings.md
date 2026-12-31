@@ -2,7 +2,6 @@
 id: wxe8r11b
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-05-03'
 column_slug: null

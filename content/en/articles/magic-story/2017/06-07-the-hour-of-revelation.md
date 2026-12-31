@@ -2,7 +2,6 @@
 id: xa2pxne9
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/06-07-the-hour-of-revelation
 title: The Hour of Revelation
 published: '2017-06-07'
 column_slug: magic-story

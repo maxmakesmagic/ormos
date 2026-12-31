@@ -2,7 +2,6 @@
 id: mkdm3ypy
 kind: event
 lang: en
-path: /en/events/2002/gptam02/finals-jeff-cunningham-vs-sol-malka
 title: 'Finals: Jeff Cunningham vs. Sol Malka'
 published: null
 column_slug: null

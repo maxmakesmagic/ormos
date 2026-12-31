@@ -2,7 +2,6 @@
 id: e6tffb70
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/07-11-something-old-something-cool
 title: Something Old, Something Cool...
 published: '2003-07-11'
 column_slug: latestdevelopments

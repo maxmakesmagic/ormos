@@ -2,7 +2,6 @@
 id: 9mhej5cy
 kind: event
 lang: fr
-path: /fr/events/2003/gplyo03/autour-de-4-allumette-decrite
 title: 'Autour de 4: Allumette Décrite'
 published: null
 column_slug: null

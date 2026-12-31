@@ -2,7 +2,6 @@
 id: e6svysdd
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-10-25'
 column_slug: null

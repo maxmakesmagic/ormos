@@ -2,7 +2,6 @@
 id: 3c1fndqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-paris-2015
 title: GRAND PRIX PARIS 2015
 published: null
 column_slug: event-coverage

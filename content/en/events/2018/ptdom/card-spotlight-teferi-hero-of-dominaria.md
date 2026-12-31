@@ -2,7 +2,6 @@
 id: 7k1d1afm
 kind: event
 lang: en
-path: /en/events/2018/ptdom/card-spotlight-teferi-hero-of-dominaria
 title: 'Card Spotlight: Teferi, Hero of Dominaria'
 published: '2018-06-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f3n0v5xz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-mike-pustilnik-vs-chris-pikula
 title: 'Round 4: Mike Pustilnik vs. Chris Pikula'
 published: '2015-09-02'
 column_slug: event-coverage

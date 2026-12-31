@@ -2,7 +2,6 @@
 id: bt2ajz48
 kind: event
 lang: en
-path: /en/events/2010/tweetmtg2010rules/tweetmtg-game-rules
 title: TweetMTG Game Rules
 published: null
 column_slug: null

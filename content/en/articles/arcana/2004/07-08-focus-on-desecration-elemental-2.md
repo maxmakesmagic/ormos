@@ -2,7 +2,6 @@
 id: smcy4bfc
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-08-focus-on-desecration-elemental-2
 title: 'Focus on: Desecration Elemental'
 published: '2004-07-08'
 column_slug: arcana

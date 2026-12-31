@@ -2,7 +2,6 @@
 id: hxkmpn90
 kind: event
 lang: en
-path: /en/events/2009/release-us-pw/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

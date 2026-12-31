@@ -2,7 +2,6 @@
 id: c6zyxqmp
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/obc-metagame-analysis
 title: OBC Metagame Analysis
 published: null
 column_slug: null

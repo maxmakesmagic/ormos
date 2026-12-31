@@ -2,7 +2,6 @@
 id: mqex7pjp
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-01-14/modern-league
 title: Modern League
 published: '2022-01-14'
 column_slug: null

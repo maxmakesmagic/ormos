@@ -2,7 +2,6 @@
 id: 1k2v450y
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-21-karametra
 title: Karametra
 published: '2014-01-21'
 column_slug: arcana

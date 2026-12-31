@@ -2,7 +2,6 @@
 id: fnxadn0m
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-08-decks-of-the-week-06-08-2012
 title: 'Decks of the Week: 06/08/2012'
 published: '2012-06-08'
 column_slug: feature

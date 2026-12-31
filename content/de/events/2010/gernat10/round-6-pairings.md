@@ -2,7 +2,6 @@
 id: 54w91x3h
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-08-20'
 column_slug: null

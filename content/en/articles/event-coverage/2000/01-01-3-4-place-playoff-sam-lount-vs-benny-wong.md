@@ -2,7 +2,6 @@
 id: fv7whe7p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-3-4-place-playoff-sam-lount-vs-benny-wong
 title: '3/4-place Playoff: Sam Lount vs. Benny Wong'
 published: '2000-01-01'
 column_slug: event-coverage

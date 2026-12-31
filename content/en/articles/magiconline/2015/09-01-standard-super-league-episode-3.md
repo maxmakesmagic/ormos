@@ -2,7 +2,6 @@
 id: se1cgcf8
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-01-standard-super-league-episode-3
 title: Standard Super League Episode 3
 published: '2015-09-01'
 column_slug: magiconline

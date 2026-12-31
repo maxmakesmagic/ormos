@@ -2,7 +2,6 @@
 id: mccgw90b
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-1-pairings
 title: Round 1 Pairings
 published: '2015-10-24'
 column_slug: null

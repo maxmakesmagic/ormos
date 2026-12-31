@@ -2,7 +2,6 @@
 id: 2akj0rwh
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

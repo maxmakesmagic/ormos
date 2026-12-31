@@ -2,7 +2,6 @@
 id: 1yp0ntwf
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/01-09-anything-but-standard
 title: Anything But Standard
 published: '2015-01-09'
 column_slug: viewing-guide

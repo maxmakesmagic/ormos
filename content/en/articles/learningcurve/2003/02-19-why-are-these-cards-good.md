@@ -2,7 +2,6 @@
 id: 7sdb9bvm
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/02-19-why-are-these-cards-good
 title: Why Are These Cards Good?
 published: '2003-02-19'
 column_slug: learningcurve

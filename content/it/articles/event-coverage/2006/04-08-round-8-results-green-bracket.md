@@ -2,7 +2,6 @@
 id: 82kz8n5w
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-8-results-green-bracket
 title: Round 8 Results (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

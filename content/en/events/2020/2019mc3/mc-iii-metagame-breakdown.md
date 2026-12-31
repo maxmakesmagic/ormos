@@ -2,7 +2,6 @@
 id: a8vvq5tj
 kind: event
 lang: en
-path: /en/events/2020/2019mc3/mc-iii-metagame-breakdown
 title: MC III Metagame Breakdown
 published: '2019-06-19'
 column_slug: null

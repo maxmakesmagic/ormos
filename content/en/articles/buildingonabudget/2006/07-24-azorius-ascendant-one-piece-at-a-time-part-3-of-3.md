@@ -2,7 +2,6 @@
 id: k0e5fydj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/07-24-azorius-ascendant-one-piece-at-a-time-part-3-of-3
 title: 'Azorius Ascendant: One Piece At A Time (Part 3 of 3)'
 published: '2006-07-24'
 column_slug: buildingonabudget

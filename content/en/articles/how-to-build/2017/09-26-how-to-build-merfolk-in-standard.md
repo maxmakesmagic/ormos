@@ -2,7 +2,6 @@
 id: zfm0c1zd
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/09-26-how-to-build-merfolk-in-standard
 title: How to Build Merfolk in Standard
 published: '2017-09-26'
 column_slug: how-to-build

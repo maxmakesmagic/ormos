@@ -2,7 +2,6 @@
 id: gzf4ewc6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/11-04-go-big-or-go-home
 title: Go Big or Go Home
 published: '2008-11-04'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: czffadxw
 kind: article
 lang: de
-path: /de/articles/uncategorised/2002/09-06-morph-onslaught-s-new-ability
 title: 'Morph: Die neue Fähigkeit in Aufmarsch'
 published: '2002-09-06'
 column_slug: uncategorised

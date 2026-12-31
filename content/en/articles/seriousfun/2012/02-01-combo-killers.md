@@ -2,7 +2,6 @@
 id: c4m3x4q4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-01-combo-killers
 title: Combo Killers
 published: '2012-02-01'
 column_slug: seriousfun

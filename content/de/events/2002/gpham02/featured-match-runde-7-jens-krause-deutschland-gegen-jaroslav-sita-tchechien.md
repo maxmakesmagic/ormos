@@ -2,7 +2,6 @@
 id: z2ecsg5p
 kind: event
 lang: de
-path: /de/events/2002/gpham02/featured-match-runde-7-jens-krause-deutschland-gegen-jaroslav-sita-tchechien
 title: 'Featured Match Runde 7: Jens Krause (Deutschland) gegen Jaroslav Sita (Tchechien)'
 published: null
 column_slug: null

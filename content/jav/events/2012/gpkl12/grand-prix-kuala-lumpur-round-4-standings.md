@@ -2,7 +2,6 @@
 id: 78xwsze0
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-4-standings
 title: Grand Prix Kuala Lumpur Round 4 Standings
 published: '2012-03-24'
 column_slug: null

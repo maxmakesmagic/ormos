@@ -2,7 +2,6 @@
 id: 8rwjc2t0
 kind: event
 lang: jav
-path: /jav/events/2008/releases-asia/eventide-launch-party-locations
 title: Eventide Launch Party Locations
 published: null
 column_slug: null

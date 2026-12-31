@@ -2,7 +2,6 @@
 id: knctq9dj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-egidio-de-gois-vs-roger-miller
 title: 'Semifinal: Egidio De Gois vs. Roger Miller'
 published: '2000-01-01'
 column_slug: event-coverage

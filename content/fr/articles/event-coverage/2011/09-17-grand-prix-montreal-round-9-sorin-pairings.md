@@ -2,7 +2,6 @@
 id: bf7ny8tg
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2011/09-17-grand-prix-montreal-round-9-sorin-pairings
 title: Grand Prix Montreal Round 9 "Sorin" Pairings
 published: '2011-09-17'
 column_slug: event-coverage

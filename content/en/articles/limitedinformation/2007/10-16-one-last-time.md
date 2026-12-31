@@ -2,7 +2,6 @@
 id: z86gw033
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/10-16-one-last-time
 title: One Last Time
 published: '2007-10-16'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: xxhbk9b2
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-public/pro-touramsterdam-public-event-information
 title: Pro Tour–Amsterdam Public Event Information
 published: '2010-07-27'
 column_slug: null

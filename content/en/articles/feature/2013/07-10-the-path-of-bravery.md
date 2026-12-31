@@ -2,7 +2,6 @@
 id: 0v434sfm
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-10-the-path-of-bravery
 title: The Path of Bravery
 published: '2013-07-10'
 column_slug: feature

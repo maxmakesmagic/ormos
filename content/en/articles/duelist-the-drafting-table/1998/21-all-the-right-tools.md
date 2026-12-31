@@ -2,7 +2,6 @@
 id: 4fd66e68
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1998/21-all-the-right-tools
 title: All the Right Tools
 published: '1998'
 column_slug: duelist-the-drafting-table

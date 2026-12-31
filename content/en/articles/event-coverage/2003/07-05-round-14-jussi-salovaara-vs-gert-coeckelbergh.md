@@ -2,7 +2,6 @@
 id: f9nqcs35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-14-jussi-salovaara-vs-gert-coeckelbergh
 title: 'Round 14: Jussi Salovaara vs. Gert Coeckelbergh'
 published: '2003-07-05'
 column_slug: event-coverage

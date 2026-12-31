@@ -2,7 +2,6 @@
 id: b15hd0jr
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-10-03/standard-daily
 title: Standard Daily
 published: '2014-10-03'
 column_slug: null

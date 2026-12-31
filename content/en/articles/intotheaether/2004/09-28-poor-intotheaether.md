@@ -2,7 +2,6 @@
 id: psp75vdg
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/09-28-poor-intotheaether
 title: Poor IntoTheAether
 published: '2004-09-28'
 column_slug: intotheaether

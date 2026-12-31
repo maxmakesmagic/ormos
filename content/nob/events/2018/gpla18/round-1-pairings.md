@@ -2,7 +2,6 @@
 id: x3t820vz
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-08-17'
 column_slug: null

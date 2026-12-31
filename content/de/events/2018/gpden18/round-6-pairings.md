@@ -2,7 +2,6 @@
 id: gm9wfjxg
 kind: event
 lang: de
-path: /de/events/2018/gpden18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-10-11'
 column_slug: null

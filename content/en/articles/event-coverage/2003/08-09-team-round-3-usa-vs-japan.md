@@ -2,7 +2,6 @@
 id: adyqvaq4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-team-round-3-usa-vs-japan
 title: 'Team Round 3: USA vs. Japan'
 published: '2003-08-09'
 column_slug: event-coverage

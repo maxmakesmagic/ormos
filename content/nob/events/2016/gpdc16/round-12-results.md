@@ -2,7 +2,6 @@
 id: zm3aqbp9
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-03-14'
 column_slug: null

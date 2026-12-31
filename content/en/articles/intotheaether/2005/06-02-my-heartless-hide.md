@@ -2,7 +2,6 @@
 id: 47cn2150
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/06-02-my-heartless-hide
 title: My Heartless Hide
 published: '2005-06-02'
 column_slug: intotheaether

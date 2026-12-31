@@ -2,7 +2,6 @@
 id: tdjfaq0s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/12-26-masashis-ultimatum
 title: Masashi's Ultimatum
 published: '2008-12-26'
 column_slug: theweekthatwas

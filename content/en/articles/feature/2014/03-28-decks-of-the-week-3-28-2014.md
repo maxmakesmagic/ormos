@@ -2,7 +2,6 @@
 id: c3f7nepm
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-decks-of-the-week-3-28-2014
 title: 'Decks of the Week: 3/28/2014'
 published: '2014-03-28'
 column_slug: feature

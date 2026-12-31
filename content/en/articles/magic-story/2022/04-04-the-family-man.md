@@ -2,7 +2,6 @@
 id: t82fk1bd
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/04-04-the-family-man
 title: The Family Man
 published: '2022-04-04'
 column_slug: magic-story

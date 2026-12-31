@@ -2,7 +2,6 @@
 id: adczz53q
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

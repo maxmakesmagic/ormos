@@ -2,7 +2,6 @@
 id: d6zfvqd2
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/quarterfinals-rogier-maaten-vs-frank-karsten
 title: 'Quarterfinals: Rogier Maaten vs Frank Karsten'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rxfxxzta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-feature-kai-budde-in-black-and-white
 title: 'Feature: Kai Budde in Black and White'
 published: '2005-05-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tqve4hvv
 kind: event
 lang: en
-path: /en/events/2002/worlds02/block-constructed-land-count
 title: Block Constructed Land Count
 published: null
 column_slug: null

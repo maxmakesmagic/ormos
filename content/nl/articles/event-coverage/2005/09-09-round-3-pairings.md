@@ -2,7 +2,6 @@
 id: e7v49vgh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-09-round-3-pairings
 title: Round 3 Pairings
 published: '2005-09-09'
 column_slug: event-coverage

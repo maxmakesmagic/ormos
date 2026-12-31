@@ -2,7 +2,6 @@
 id: 8351k221
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-23-maintaining-a-great-environment-at-events
 title: Maintaining a great environment at events
 published: '2012-03-23'
 column_slug: feature

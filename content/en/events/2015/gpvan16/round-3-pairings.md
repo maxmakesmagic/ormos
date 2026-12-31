@@ -2,7 +2,6 @@
 id: spfcwefw
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-01-30'
 column_slug: null

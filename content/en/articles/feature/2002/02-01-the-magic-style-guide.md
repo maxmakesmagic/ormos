@@ -2,7 +2,6 @@
 id: wyf5yjr2
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-01-the-magic-style-guide
 title: The Magic Style Guide
 published: '2002-02-01'
 column_slug: feature

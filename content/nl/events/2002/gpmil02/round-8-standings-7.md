@@ -2,7 +2,6 @@
 id: y75c19v5
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-8-standings-7
 title: Round 8 Standings
 published: null
 column_slug: null

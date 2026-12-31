@@ -2,7 +2,6 @@
 id: gjg17zeg
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-18-public-speaking-for-judges-part-two
 title: Public Speaking for Judges (Part Two)
 published: '2004-05-18'
 column_slug: feature

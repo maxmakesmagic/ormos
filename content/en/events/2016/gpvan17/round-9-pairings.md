@@ -2,7 +2,6 @@
 id: grbxp4kt
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-02-18'
 column_slug: null

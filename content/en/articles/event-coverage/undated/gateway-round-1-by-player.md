@@ -2,7 +2,6 @@
 id: hh7kts6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-1-by-player
 title: Gateway Round 1 (By Player)
 published: null
 column_slug: event-coverage

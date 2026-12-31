@@ -2,7 +2,6 @@
 id: 7hx0zxc4
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/draft-report-2
 title: 'Draft Report:'
 published: null
 column_slug: null

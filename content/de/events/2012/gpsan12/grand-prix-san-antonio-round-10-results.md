@@ -2,7 +2,6 @@
 id: y7w6z7kx
 kind: event
 lang: de
-path: /de/events/2012/gpsan12/grand-prix-san-antonio-round-10-results
 title: Grand Prix San Antonio Round 10 Results
 published: '2012-11-25'
 column_slug: null

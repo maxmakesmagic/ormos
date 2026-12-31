@@ -2,7 +2,6 @@
 id: txzkb8fz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-coveritlive-feature-quick-hits-favorite-ravnica-guild
 title: 'CoverItLive Feature Quick Hits: Favorite Ravnica guild'
 published: '2012-08-29'
 column_slug: event-coverage

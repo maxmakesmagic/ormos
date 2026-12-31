@@ -2,7 +2,6 @@
 id: hrnxn2wq
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-08-27'
 column_slug: null

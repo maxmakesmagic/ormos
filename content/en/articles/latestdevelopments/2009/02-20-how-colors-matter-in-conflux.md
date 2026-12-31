@@ -2,7 +2,6 @@
 id: 1hshw40s
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/02-20-how-colors-matter-in-conflux
 title: How Colors Matter in Conflux
 published: '2009-02-20'
 column_slug: latestdevelopments

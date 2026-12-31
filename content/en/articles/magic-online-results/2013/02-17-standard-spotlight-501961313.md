@@ -2,7 +2,6 @@
 id: y00nvtvb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/02-17-standard-spotlight-501961313
 title: 'Standard Spotlight #501961313'
 published: '2013-02-17'
 column_slug: magic-online-results

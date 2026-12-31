@@ -2,7 +2,6 @@
 id: t9rt7jag
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-10-23'
 column_slug: null

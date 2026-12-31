@@ -2,7 +2,6 @@
 id: k5cyf80w
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-04-09/modern-preliminary
 title: Modern Preliminary
 published: '2021-04-09'
 column_slug: null

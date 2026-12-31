@@ -2,7 +2,6 @@
 id: f144wb0w
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-stockholm-2018-f144wb0w
 title: Trial Winning Decklists of Grand Prix Stockholm 2018
 published: 2018-09-15
 event_code: null

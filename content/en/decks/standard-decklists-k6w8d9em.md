@@ -2,7 +2,6 @@
 id: k6w8d9em
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-k6w8d9em
 title: Standard Decklists
 published: 2016-05-11
 event_code: null

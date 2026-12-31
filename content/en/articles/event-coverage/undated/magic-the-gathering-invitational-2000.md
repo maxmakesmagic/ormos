@@ -2,7 +2,6 @@
 id: cn4y0qta
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-invitational-2000
 title: 'Magic: The Gathering Invitational 2000'
 published: null
 column_slug: event-coverage

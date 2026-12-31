@@ -2,7 +2,6 @@
 id: ad15j17c
 kind: article
 lang: en
-path: /en/articles/play-design/2019/06-07-from-playing-the-designs-to-designing-play
 title: From Playing the Designs to Designing Play
 published: '2019-06-07'
 column_slug: play-design

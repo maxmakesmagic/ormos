@@ -2,7 +2,6 @@
 id: sz9kmhjt
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-02-23'
 column_slug: feature

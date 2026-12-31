@@ -2,7 +2,6 @@
 id: h56ch3te
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-12-09'
 column_slug: null

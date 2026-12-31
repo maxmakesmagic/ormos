@@ -2,7 +2,6 @@
 id: a67q8nzj
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-10-standings
 title: Round 10 Standings
 published: '2018-06-21'
 column_slug: null

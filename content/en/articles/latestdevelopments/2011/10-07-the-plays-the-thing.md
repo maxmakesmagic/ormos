@@ -2,7 +2,6 @@
 id: jb7vha1z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/10-07-the-plays-the-thing
 title: The Play's the Thing
 published: '2011-10-07'
 column_slug: latestdevelopments

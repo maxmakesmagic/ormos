@@ -2,7 +2,6 @@
 id: xzb725f1
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/3rd-draft-analysis
 title: 3rd Draft Analysis：大礒正嗣
 published: null
 column_slug: null

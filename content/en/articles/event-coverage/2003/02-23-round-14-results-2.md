@@ -2,7 +2,6 @@
 id: a2dr753a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-14-results-2
 title: Round 14 Results
 published: '2003-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wzrqd7pr
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-04-lee-shi-tian-grand-prix-manila-top-8
 title: LEE SHI TIAN - GRAND PRIX MANILA TOP 8
 published: '2015-01-04'
 column_slug: decks

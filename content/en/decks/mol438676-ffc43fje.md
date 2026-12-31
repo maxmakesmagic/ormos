@@ -2,7 +2,6 @@
 id: ffc43fje
 kind: deck
 lang: en
-path: /en/decks/mol438676-ffc43fje
 title: Magic Online Premier Event Top 8 Decklists (mol438676)
 published: null
 event_code: null

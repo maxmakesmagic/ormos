@@ -2,7 +2,6 @@
 id: 2d766b25
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/07-24-hunt-the-wumpus
 title: Hunt the Wumpus
 published: '2003-07-24'
 column_slug: houseofcards

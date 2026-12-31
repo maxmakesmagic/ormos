@@ -2,7 +2,6 @@
 id: 6dq1tjmd
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-6-sylvain-lauriol-vs-jordan-berkowitz
 title: 'Round 6: Sylvain Lauriol vs. Jordan Berkowitz'
 published: null
 column_slug: null

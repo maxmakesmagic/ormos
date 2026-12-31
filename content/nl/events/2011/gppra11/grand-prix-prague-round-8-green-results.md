@@ -2,7 +2,6 @@
 id: t5f6ymyc
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-8-green-results
 title: Grand Prix Prague Round 8 Green Results
 published: '2011-05-21'
 column_slug: null

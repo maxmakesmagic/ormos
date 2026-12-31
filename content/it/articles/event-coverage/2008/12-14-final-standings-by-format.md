@@ -2,7 +2,6 @@
 id: m2pjy0d7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-14-final-standings-by-format
 title: FINAL STANDINGS BY FORMAT
 published: '2008-12-14'
 column_slug: event-coverage

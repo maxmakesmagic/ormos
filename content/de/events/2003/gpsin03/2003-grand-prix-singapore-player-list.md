@@ -2,7 +2,6 @@
 id: 47chsje3
 kind: event
 lang: de
-path: /de/events/2003/gpsin03/2003-grand-prix-singapore-player-list
 title: 2003 Grand Prix Singapore Player List
 published: null
 column_slug: null

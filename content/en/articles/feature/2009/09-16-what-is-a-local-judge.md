@@ -2,7 +2,6 @@
 id: 5v1m51vs
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-16-what-is-a-local-judge
 title: What Is a Local Judge?
 published: '2009-09-16'
 column_slug: feature

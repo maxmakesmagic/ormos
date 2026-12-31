@@ -2,7 +2,6 @@
 id: wdz1bk0a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-21-2009-world-championships-round-16-team-standings
 title: '2009 World Championships: Round 16 Team Standings'
 published: '2009-11-21'
 column_slug: event-coverage

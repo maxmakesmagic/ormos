@@ -2,7 +2,6 @@
 id: hzjtp60m
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-20-wallpaper-of-the-week-destructive-force
 title: 'Wallpaper of the Week: Destructive Force'
 published: '2010-08-20'
 column_slug: arcana

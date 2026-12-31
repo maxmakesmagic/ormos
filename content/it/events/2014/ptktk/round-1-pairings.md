@@ -2,7 +2,6 @@
 id: a6sr6ws5
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2014-10-10'
 column_slug: null

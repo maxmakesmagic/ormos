@@ -2,7 +2,6 @@
 id: nq99wpk1
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-8-results-green-bracket
 title: Round 8 Results (Green Bracket)
 published: null
 column_slug: null

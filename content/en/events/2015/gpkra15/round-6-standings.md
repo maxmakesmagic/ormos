@@ -2,7 +2,6 @@
 id: jhjyc4rw
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6bbb2bfk
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/2011-germany-national-championship
 title: 2011 Germany National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g22b58tw
 kind: event
 lang: en
-path: /en/events/2004/birmingham04/grand-prix-birmingham-byes
 title: Grand Prix Birmingham Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9tr5daym
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/videos
 title: Videos
 published: null
 column_slug: event-coverage

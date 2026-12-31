@@ -2,7 +2,6 @@
 id: y2t5kcdt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-2-standings-3
 title: Round 2 Standings
 published: null
 column_slug: event-coverage

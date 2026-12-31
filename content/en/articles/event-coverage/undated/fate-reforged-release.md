@@ -2,7 +2,6 @@
 id: 0dw830j4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fate-reforged-release
 title: Fate Reforged Release
 published: null
 column_slug: event-coverage

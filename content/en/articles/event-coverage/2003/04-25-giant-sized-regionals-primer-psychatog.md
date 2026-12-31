@@ -2,7 +2,6 @@
 id: psvdhzew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-25-giant-sized-regionals-primer-psychatog
 title: 'Giant-Sized Regionals Primer: Psychatog'
 published: '2003-04-25'
 column_slug: event-coverage

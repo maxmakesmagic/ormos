@@ -2,7 +2,6 @@
 id: q29pbrba
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-exploring-extended
 title: 'Feature: Exploring Extended'
 published: null
 column_slug: null

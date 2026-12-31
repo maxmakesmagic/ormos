@@ -2,7 +2,6 @@
 id: y5avprsd
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

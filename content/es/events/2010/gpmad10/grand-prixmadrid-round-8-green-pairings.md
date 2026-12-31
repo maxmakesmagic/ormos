@@ -2,7 +2,6 @@
 id: xnmj2x94
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-8-green-pairings
 title: 'Grand Prix–Madrid: Round 8 Green Pairings'
 published: '2010-02-27'
 column_slug: null

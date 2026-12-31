@@ -2,7 +2,6 @@
 id: mpqhg5th
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-2-pete-leiher-vs-david-price
 title: 'Round 2: Pete Leiher vs. David Price'
 published: '2002-05-31'
 column_slug: event-coverage

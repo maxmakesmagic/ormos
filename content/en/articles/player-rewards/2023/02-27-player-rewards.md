@@ -2,7 +2,6 @@
 id: 5a8c53fb
 kind: article
 lang: en
-path: /en/articles/player-rewards/2023/02-27-player-rewards
 title: 'Magic Online Player Rewards: February 27, 2023'
 column_slug: player-rewards
 column: Player Rewards

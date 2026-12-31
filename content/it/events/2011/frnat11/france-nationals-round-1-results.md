@@ -2,7 +2,6 @@
 id: 7p7gzfxf
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-1-results
 title: 'France Nationals: Round 1 Results'
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f2c0nnrj
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/phoenix-foundation-vs-the-brockafellers
 title: '準決勝: Phoenix Foundation vs. The Brockafellers'
 published: null
 column_slug: null

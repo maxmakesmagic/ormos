@@ -2,7 +2,6 @@
 id: bwkfty9w
 kind: deck
 lang: en
-path: /en/decks/mol98996-bwkfty9w
 title: Magic Online Premiere Event Top 8 Decklists (mol98996)
 published: null
 event_code: null

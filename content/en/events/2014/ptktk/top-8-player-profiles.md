@@ -2,7 +2,6 @@
 id: jj8hx14w
 kind: event
 lang: en
-path: /en/events/2014/ptktk/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2014-10-12'
 column_slug: null

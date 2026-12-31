@@ -2,7 +2,6 @@
 id: dk29w2b2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-military-support-program
 title: Magic Military Support Program
 published: null
 column_slug: event-coverage

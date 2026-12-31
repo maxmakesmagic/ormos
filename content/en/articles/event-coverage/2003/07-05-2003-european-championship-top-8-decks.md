@@ -2,7 +2,6 @@
 id: qb51dywx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-2003-european-championship-top-8-decks
 title: 2003 European Championship Top 8 Decks
 published: '2003-07-05'
 column_slug: event-coverage

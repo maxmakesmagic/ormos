@@ -2,7 +2,6 @@
 id: mfv4d344
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/01-02-card-of-the-day-january-2006
 title: Card of the Day - January, 2006
 published: '2006-01-02'
 column_slug: cardoftheday

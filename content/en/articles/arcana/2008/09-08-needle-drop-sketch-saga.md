@@ -2,7 +2,6 @@
 id: b00tkwxt
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-08-needle-drop-sketch-saga
 title: Needle Drop Sketch Saga
 published: '2008-09-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: q598km6r
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/interesting-decks-from-day-2
 title: Interesting Decks from Day 2
 published: null
 column_slug: null

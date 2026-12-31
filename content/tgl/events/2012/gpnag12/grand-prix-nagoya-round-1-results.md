@@ -2,7 +2,6 @@
 id: zq7bzjfk
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-1-results
 title: Grand Prix Nagoya Round 1 Results
 published: '2012-12-08'
 column_slug: null

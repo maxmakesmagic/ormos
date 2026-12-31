@@ -2,7 +2,6 @@
 id: vh621v00
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-19-a-commitment-to-each-other-building-a-community-together
 title: 'A Commitment to Each Other: Building a Community Together'
 published: '2017-12-19'
 column_slug: feature

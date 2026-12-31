@@ -2,7 +2,6 @@
 id: 0ysykeve
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/12-11-the-crucible
 title: The Crucible
 published: '2008-12-11'
 column_slug: buildingonabudget

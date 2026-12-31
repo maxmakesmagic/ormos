@@ -2,7 +2,6 @@
 id: zdytjrja
 kind: deck
 lang: en
-path: /en/decks/mol508933-zdytjrja
 title: Magic Online Premier Event Top 8 Decklists (mol508933)
 published: null
 event_code: null

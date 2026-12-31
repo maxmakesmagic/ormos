@@ -2,7 +2,6 @@
 id: ajwyjngj
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a35kywf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-quebec
 title: '2004 Champs: Quebec'
 published: '2004-10-25'
 column_slug: event-coverage

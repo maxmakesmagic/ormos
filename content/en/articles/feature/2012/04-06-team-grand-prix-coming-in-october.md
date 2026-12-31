@@ -2,7 +2,6 @@
 id: str321zj
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-06-team-grand-prix-coming-in-october
 title: Team Grand Prix Coming in October
 published: '2012-04-06'
 column_slug: feature

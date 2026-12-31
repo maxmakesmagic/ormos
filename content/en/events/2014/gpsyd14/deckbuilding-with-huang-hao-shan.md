@@ -2,7 +2,6 @@
 id: e2bqmsm2
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/deckbuilding-with-huang-hao-shan
 title: DECKBUILDING WITH HUANG HAO-SHAN
 published: '2014-08-22'
 column_slug: null

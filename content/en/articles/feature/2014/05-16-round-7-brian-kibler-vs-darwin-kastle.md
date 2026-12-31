@@ -2,7 +2,6 @@
 id: xgp0xwv0
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-round-7-brian-kibler-vs-darwin-kastle
 title: 'ROUND 7: BRIAN KIBLER VS. DARWIN KASTLE'
 published: '2014-05-16'
 column_slug: feature

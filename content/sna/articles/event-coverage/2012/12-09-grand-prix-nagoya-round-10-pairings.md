@@ -2,7 +2,6 @@
 id: jtn5xyk9
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/12-09-grand-prix-nagoya-round-10-pairings
 title: Grand Prix Nagoya Round 10 Pairings
 published: '2012-12-09'
 column_slug: event-coverage

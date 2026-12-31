@@ -2,7 +2,6 @@
 id: 11h3fxz6
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/hrons-victory-years-in-the-making
 title: Hron’s Victory Years in the Making
 published: '2007-02-09'
 column_slug: null

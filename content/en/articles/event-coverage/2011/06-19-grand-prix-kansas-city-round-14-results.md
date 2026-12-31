@@ -2,7 +2,6 @@
 id: nmaftzy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-14-results
 title: Grand Prix Kansas City Round 14 Results
 published: '2011-06-19'
 column_slug: event-coverage

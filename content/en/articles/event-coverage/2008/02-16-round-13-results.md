@@ -2,7 +2,6 @@
 id: d1h4j83d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-13-results
 title: Round 13 Results
 published: '2008-02-16'
 column_slug: event-coverage

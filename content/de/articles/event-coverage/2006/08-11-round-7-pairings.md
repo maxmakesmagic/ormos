@@ -2,7 +2,6 @@
 id: r0c3gq38
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-7-pairings
 title: Round 7 Pairings
 published: '2006-08-11'
 column_slug: event-coverage

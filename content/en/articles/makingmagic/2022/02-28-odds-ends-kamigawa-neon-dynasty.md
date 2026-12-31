@@ -2,7 +2,6 @@
 id: h4n6mv4e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/02-28-odds-ends-kamigawa-neon-dynasty
 title: 'Odds & Ends – Kamigawa: Neon Dynasty'
 published: '2022-02-28'
 column_slug: makingmagic

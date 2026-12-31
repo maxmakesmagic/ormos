@@ -2,7 +2,6 @@
 id: 1vvwta09
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-28-the-language-of-myth
 title: The Language of Myth
 published: '2008-07-28'
 column_slug: feature

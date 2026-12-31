@@ -2,7 +2,6 @@
 id: 3dkwyx2s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/07-29-when-bad-things-happen-to-good-cards
 title: When Bad Things Happen to Good Cards
 published: '2002-07-29'
 column_slug: makingmagic

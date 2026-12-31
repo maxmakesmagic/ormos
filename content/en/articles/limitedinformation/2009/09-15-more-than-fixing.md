@@ -2,7 +2,6 @@
 id: hsbh7t53
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/09-15-more-than-fixing
 title: More than Fixing
 published: '2009-09-15'
 column_slug: limitedinformation

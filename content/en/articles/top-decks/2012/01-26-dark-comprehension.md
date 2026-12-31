@@ -2,7 +2,6 @@
 id: 25n844b8
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/01-26-dark-comprehension
 title: Dark Comprehension
 published: '2012-01-26'
 column_slug: top-decks

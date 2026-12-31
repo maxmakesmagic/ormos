@@ -2,7 +2,6 @@
 id: 0n85h6a3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/06-15-your-puny-minds-cannot-fathom
 title: Your Puny Minds Cannot Fathom
 published: '2010-06-15'
 column_slug: seriousfun

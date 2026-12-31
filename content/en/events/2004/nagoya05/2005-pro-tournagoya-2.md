@@ -2,7 +2,6 @@
 id: ndw733tm
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/2005-pro-tournagoya-2
 title: 2005 Pro Tour–Nagoya
 published: null
 column_slug: null

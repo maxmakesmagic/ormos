@@ -2,7 +2,6 @@
 id: kdva6rat
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/semifinals-daniel-bertelsen-vs-tommi-hovi
 title: 'Semifinals: Daniel Bertelsen vs. Tommi Hovi'
 published: null
 column_slug: null

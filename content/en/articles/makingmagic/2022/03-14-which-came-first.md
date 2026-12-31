@@ -2,7 +2,6 @@
 id: nwcyhwmn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/03-14-which-came-first
 title: Which Came First?
 published: '2022-03-14'
 column_slug: makingmagic

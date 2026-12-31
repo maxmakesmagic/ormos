@@ -2,7 +2,6 @@
 id: f3v4g3yd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-kai-budde-germany-vs-albertus-law-singapore
 title: 'Round 13 Feature Match: Kai Budde (Germany) vs. Albertus Law (Singapore)'
 published: null
 column_slug: event-coverage

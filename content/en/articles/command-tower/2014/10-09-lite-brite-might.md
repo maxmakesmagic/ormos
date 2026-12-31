@@ -2,7 +2,6 @@
 id: bqaweh6r
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/10-09-lite-brite-might
 title: Lite-Brite Might
 published: '2014-10-09'
 column_slug: command-tower

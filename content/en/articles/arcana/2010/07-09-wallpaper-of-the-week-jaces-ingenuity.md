@@ -2,7 +2,6 @@
 id: wm70estk
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-09-wallpaper-of-the-week-jaces-ingenuity
 title: 'Wallpaper of the Week: Jace''s Ingenuity'
 published: '2010-07-09'
 column_slug: arcana

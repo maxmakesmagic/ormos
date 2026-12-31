@@ -2,7 +2,6 @@
 id: wnajftkd
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-15-city-in-a-bottle
 title: City in a Bottle
 published: '2014-04-15'
 column_slug: feature

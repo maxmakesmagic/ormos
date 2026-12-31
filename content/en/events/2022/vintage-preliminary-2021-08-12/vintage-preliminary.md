@@ -2,7 +2,6 @@
 id: bksxgg08
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-08-12/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-08-12'
 column_slug: null

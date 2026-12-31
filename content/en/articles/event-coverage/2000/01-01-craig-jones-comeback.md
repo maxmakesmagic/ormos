@@ -2,7 +2,6 @@
 id: 9devc2f1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-craig-jones-comeback
 title: 'Craig Jones: Comeback'
 published: '2000-01-01'
 column_slug: event-coverage

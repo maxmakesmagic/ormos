@@ -2,7 +2,6 @@
 id: px97gpkt
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-2-christoph-lippert-vs-alexander-witt
 title: 'Round 2: Christoph Lippert vs. Alexander Witt'
 published: null
 column_slug: null

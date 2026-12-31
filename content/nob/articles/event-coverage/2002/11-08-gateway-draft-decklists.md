@@ -2,7 +2,6 @@
 id: ahar6mj2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-08-gateway-draft-decklists
 title: Gateway Draft Decklists
 published: '2002-11-08'
 column_slug: event-coverage

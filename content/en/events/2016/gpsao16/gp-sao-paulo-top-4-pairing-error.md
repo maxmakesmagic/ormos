@@ -2,7 +2,6 @@
 id: rk3a8w84
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/gp-sao-paulo-top-4-pairing-error
 title: GP Sao Paulo Top 4 Pairing Error
 published: '2016-07-03'
 column_slug: null

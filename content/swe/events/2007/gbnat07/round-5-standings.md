@@ -2,7 +2,6 @@
 id: txf8vbyt
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

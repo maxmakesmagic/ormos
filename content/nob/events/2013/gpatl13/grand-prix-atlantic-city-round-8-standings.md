@@ -2,7 +2,6 @@
 id: bazmd5eh
 kind: event
 lang: nob
-path: /nob/events/2013/gpatl13/grand-prix-atlantic-city-round-8-standings
 title: Grand Prix Atlantic City Round 8 Standings
 published: '2013-01-12'
 column_slug: null

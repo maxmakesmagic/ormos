@@ -2,7 +2,6 @@
 id: yxxpjrkv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2002/10-05-resurrecting-flying-men
 title: Resurrecting Flying Men
 published: '2002-10-05'
 column_slug: uncategorised

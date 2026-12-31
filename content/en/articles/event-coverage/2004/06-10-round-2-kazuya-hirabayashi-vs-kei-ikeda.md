@@ -2,7 +2,6 @@
 id: vvc1m3nz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-round-2-kazuya-hirabayashi-vs-kei-ikeda
 title: 'Round 2: Kazuya Hirabayashi vs. Kei Ikeda'
 published: '2004-06-10'
 column_slug: event-coverage

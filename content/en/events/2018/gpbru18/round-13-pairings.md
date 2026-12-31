@@ -2,7 +2,6 @@
 id: w5f580fg
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-08-10'
 column_slug: null

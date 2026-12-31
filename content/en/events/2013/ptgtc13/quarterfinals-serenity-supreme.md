@@ -2,7 +2,6 @@
 id: dp845nd3
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/quarterfinals-serenity-supreme
 title: 'Quarterfinals: Serenity Supreme'
 published: '2013-02-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ksdaw478
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-28-draft-m13-m13-m13-boosters-mocs-535235213
 title: 'Draft M13 M13 M13 Boosters MOCS #535235213'
 published: '2013-04-28'
 column_slug: magic-online-results

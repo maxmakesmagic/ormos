@@ -2,7 +2,6 @@
 id: xzzszsr6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-17-round-12-results
 title: ROUND 12 RESULTS
 published: '2014-05-17'
 column_slug: uncategorised

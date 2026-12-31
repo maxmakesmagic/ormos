@@ -2,7 +2,6 @@
 id: y62bj13x
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-7-richard-hoaen-vs-tsuyoshi-ikeda
 title: 'Round 7: Richard Hoaen vs. Tsuyoshi Ikeda'
 published: null
 column_slug: null

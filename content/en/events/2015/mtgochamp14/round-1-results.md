@@ -2,7 +2,6 @@
 id: mbb7etzg
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-05-15'
 column_slug: null

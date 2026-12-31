@@ -2,7 +2,6 @@
 id: dabsmg9s
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-15-conflux-prerelease-card
 title: Conflux Prerelease Card
 published: '2009-01-15'
 column_slug: arcana

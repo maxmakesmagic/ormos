@@ -2,7 +2,6 @@
 id: x5w0cgn7
 kind: event
 lang: en
-path: /en/events/2010/sandiego10-public/pro-toursan-diego-public-event-information
 title: Pro Tour–San Diego Public Event Information
 published: '2010-01-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: khpsn72x
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-12-20/modern-challenge-2
 title: Modern Challenge
 published: '2021-12-20'
 column_slug: null

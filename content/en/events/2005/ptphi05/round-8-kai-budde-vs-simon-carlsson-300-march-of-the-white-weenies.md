@@ -2,7 +2,6 @@
 id: pbnadck9
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-8-kai-budde-vs-simon-carlsson-300-march-of-the-white-weenies
 title: 'Round 8: Kai Budde vs. Simon Carlsson ($300): March of the White Weenies'
 published: null
 column_slug: null

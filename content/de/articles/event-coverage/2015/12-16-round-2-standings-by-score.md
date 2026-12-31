@@ -2,7 +2,6 @@
 id: wt377hsp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

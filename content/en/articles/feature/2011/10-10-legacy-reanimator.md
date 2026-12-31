@@ -2,7 +2,6 @@
 id: 7xbknrkh
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-10-legacy-reanimator
 title: Legacy Reanimator
 published: '2011-10-10'
 column_slug: feature

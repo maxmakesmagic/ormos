@@ -2,7 +2,6 @@
 id: p5gyygan
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/03-10-funny-farm
 title: Funny Farm
 published: '2005-03-10'
 column_slug: houseofcards

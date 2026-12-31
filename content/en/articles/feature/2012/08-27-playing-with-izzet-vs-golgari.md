@@ -2,7 +2,6 @@
 id: 8x88ayby
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-27-playing-with-izzet-vs-golgari
 title: Playing with Izzet vs Golgari
 published: '2012-08-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dqx351w6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/recap
 title: Recap
 published: null
 column_slug: event-coverage

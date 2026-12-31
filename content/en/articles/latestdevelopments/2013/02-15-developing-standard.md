@@ -2,7 +2,6 @@
 id: ct63z9cc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/02-15-developing-standard
 title: Developing Standard
 published: '2013-02-15'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 7nqsg28s
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-statistics-lifetime-by-format
 title: 'Pro Tour Theros Statistics: Lifetime by Format'
 published: null
 column_slug: null

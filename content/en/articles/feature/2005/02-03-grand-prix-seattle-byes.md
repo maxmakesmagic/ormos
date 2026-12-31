@@ -2,7 +2,6 @@
 id: gycbdqkq
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-03-grand-prix-seattle-byes
 title: Grand Prix Seattle Byes
 published: '2005-02-03'
 column_slug: feature

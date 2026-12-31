@@ -2,7 +2,6 @@
 id: t240w3f1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-11-standings
 title: Round 11 Standings
 published: '2006-07-23'
 column_slug: event-coverage

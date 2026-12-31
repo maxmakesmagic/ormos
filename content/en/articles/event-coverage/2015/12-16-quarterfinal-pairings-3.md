@@ -2,7 +2,6 @@
 id: 8veztkve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-pairings-3
 title: Quarterfinal Pairings
 published: '2015-12-16'
 column_slug: event-coverage

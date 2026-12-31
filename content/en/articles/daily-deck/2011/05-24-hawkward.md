@@ -2,7 +2,6 @@
 id: d72apdme
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-24-hawkward
 title: Hawkward
 published: '2011-05-24'
 column_slug: daily-deck

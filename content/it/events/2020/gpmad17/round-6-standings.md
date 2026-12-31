@@ -2,7 +2,6 @@
 id: nvbv6z8d
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-12-09'
 column_slug: null

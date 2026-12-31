@@ -2,7 +2,6 @@
 id: 18zb7xfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-finals-jeff-cunningham-vs-shaun-doran
 title: 'Finals: Jeff Cunningham vs. Shaun Doran'
 published: '2002-10-27'
 column_slug: event-coverage

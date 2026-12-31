@@ -2,7 +2,6 @@
 id: 8tfrpptv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/12-19-draft-extravagance-part-1
 title: 'Draft Extravagance: Part 1'
 published: '2006-12-19'
 column_slug: limitedinformation

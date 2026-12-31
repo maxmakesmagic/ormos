@@ -2,7 +2,6 @@
 id: w0ajpmfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-pro-tour-san-diego-coverage
 title: 2002 Pro Tour San Diego Coverage
 published: null
 column_slug: event-coverage

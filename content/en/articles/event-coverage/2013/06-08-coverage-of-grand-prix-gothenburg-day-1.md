@@ -2,7 +2,6 @@
 id: 64m6qsmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-08-coverage-of-grand-prix-gothenburg-day-1
 title: Coverage of Grand Prix Gothenburg Day 1
 published: '2013-06-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0rqwg9j7
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

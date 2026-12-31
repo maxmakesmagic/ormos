@@ -2,7 +2,6 @@
 id: qmg4sy13
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/player-of-the-year-match-the-full-nelson
 title: 'Player of the Year Match: The Full Nelson'
 published: '2011-02-12'
 column_slug: null

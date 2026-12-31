@@ -2,7 +2,6 @@
 id: en1283s0
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-1-kyle-reid-vs-jurgen-hahn
 title: 'Round 1: Kyle Reid vs. Jurgen Hahn'
 published: null
 column_slug: null

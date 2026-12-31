@@ -2,7 +2,6 @@
 id: 05acs4wp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-10-draft-mbs-som-som-boosters-ptq-225581211
 title: 'Draft MBS SOM SOM Boosters PTQ #225581211'
 published: '2011-04-10'
 column_slug: magic-online-results

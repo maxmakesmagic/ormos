@@ -2,7 +2,6 @@
 id: h78zq1dc
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

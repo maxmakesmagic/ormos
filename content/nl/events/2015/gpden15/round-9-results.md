@@ -2,7 +2,6 @@
 id: ar4yr17f
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-01-03'
 column_slug: null

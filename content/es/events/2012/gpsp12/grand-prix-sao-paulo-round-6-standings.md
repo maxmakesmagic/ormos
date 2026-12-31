@@ -2,7 +2,6 @@
 id: 45g4adef
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-6-standings
 title: Grand Prix São Paulo Round 6 Standings
 published: '2012-07-21'
 column_slug: null

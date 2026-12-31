@@ -2,7 +2,6 @@
 id: qzz8m8aa
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-deck-tech-combo-gifts-with-lucas-siow
 title: 'Video Deck Tech: Combo Gifts with Lucas Siow'
 published: '2009-10-16'
 column_slug: null

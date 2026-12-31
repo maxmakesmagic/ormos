@@ -2,7 +2,6 @@
 id: 48ygrgkc
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-21-magic-2013-sketch-quickies
 title: Magic 2013 Sketch Quickies
 published: '2012-08-21'
 column_slug: arcana

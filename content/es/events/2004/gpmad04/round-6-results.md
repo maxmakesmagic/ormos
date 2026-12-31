@@ -2,7 +2,6 @@
 id: ejn2crfs
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

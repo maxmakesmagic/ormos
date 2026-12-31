@@ -2,7 +2,6 @@
 id: nh92f25f
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/12-15-almost-there-green-blue-pummeler
 title: 'Almost There: Green-Blue Pummeler'
 published: '2017-12-15'
 column_slug: how-to-build

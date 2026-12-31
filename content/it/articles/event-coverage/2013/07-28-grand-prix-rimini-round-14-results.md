@@ -2,7 +2,6 @@
 id: kjaes5ph
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-14-results
 title: Grand Prix Rimini Round 14 Results
 published: '2013-07-28'
 column_slug: event-coverage

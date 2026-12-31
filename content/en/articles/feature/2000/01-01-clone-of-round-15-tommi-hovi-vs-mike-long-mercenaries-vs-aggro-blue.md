@@ -2,7 +2,6 @@
 id: 6xws6t66
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-clone-of-round-15-tommi-hovi-vs-mike-long-mercenaries-vs-aggro-blue
 title: 'Clone of Round 15: Tommi Hovi vs. Mike Long Mercenaries vs. Aggro Blue'
 published: '2000-01-01'
 column_slug: feature

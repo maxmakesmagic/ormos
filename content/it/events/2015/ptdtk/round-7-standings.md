@@ -2,7 +2,6 @@
 id: c76c7w56
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-04-10'
 column_slug: null

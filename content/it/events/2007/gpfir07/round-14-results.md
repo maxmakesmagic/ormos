@@ -2,7 +2,6 @@
 id: nbwp5j2n
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

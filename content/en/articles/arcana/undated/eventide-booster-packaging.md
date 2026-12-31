@@ -2,7 +2,6 @@
 id: ca5xenpn
 kind: article
 lang: en
-path: /en/articles/arcana/undated/eventide-booster-packaging
 title: Eventide Booster Packaging
 published: null
 column_slug: arcana

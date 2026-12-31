@@ -2,7 +2,6 @@
 id: 0ks42ytq
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-1-standings
 title: PINK ROUND 1 STANDINGS
 published: '2014-03-09'
 column_slug: feature

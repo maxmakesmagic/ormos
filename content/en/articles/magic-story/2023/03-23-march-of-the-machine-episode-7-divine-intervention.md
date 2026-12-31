@@ -2,7 +2,6 @@
 id: wxnjfn8w
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-23-march-of-the-machine-episode-7-divine-intervention
 title: 'March of the Machine | Episode 7: Divine Intervention'
 published: '2023-03-23'
 column_slug: magic-story

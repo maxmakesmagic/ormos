@@ -2,7 +2,6 @@
 id: a8381vjm
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-12-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fmcgn5t4
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/03-18-above-and-beyond-the-call-of-deck-building
 title: Above and Beyond the Call of Deck-Building
 published: '2009-03-18'
 column_slug: from-the-lab

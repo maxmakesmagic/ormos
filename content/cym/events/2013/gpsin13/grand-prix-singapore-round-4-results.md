@@ -2,7 +2,6 @@
 id: xfe5sjyd
 kind: event
 lang: cym
-path: /cym/events/2013/gpsin13/grand-prix-singapore-round-4-results
 title: Grand Prix Singapore Round 4 Results
 published: '2013-01-12'
 column_slug: null

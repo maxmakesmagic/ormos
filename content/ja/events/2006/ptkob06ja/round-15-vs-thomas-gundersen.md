@@ -2,7 +2,6 @@
 id: t0xe5w2h
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-15-vs-thomas-gundersen
 title: 'Round 15: 津村 健志(広島) vs. Thomas Gundersen(ノルウェー)'
 published: null
 column_slug: null

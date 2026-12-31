@@ -2,7 +2,6 @@
 id: vncwjwhq
 kind: event
 lang: en
-path: /en/events/2019/modern-league-2019-06-12/modern-league
 title: Modern League
 published: '2019-06-12'
 column_slug: null

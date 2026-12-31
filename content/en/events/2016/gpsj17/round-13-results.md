@@ -2,7 +2,6 @@
 id: 183r5f2c
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-01-29'
 column_slug: null

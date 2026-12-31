@@ -2,7 +2,6 @@
 id: 3jmg7der
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/09-01-old-new-old-new-old-new
 title: Old, New, Old, New, Old, New
 published: '2005-09-01'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: zv5jefh8
 kind: article
 lang: fr
-path: /fr/articles/feature/2002/08-05-la-naissance-darabian-nights
 title: La naissance d’Arabian Nights
 published: '2002-08-05'
 column_slug: feature

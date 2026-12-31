@@ -2,7 +2,6 @@
 id: v69805gw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-3-results
 title: Magic Online Championship Round 3 Results
 published: '2013-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ma0ahmn6
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-1-standings
 title: Round 1 Standings
 published: '2018-02-02'
 column_slug: null

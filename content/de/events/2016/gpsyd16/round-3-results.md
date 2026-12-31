@@ -2,7 +2,6 @@
 id: 8w5dv6wp
 kind: event
 lang: de
-path: /de/events/2016/gpsyd16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-07-30'
 column_slug: null

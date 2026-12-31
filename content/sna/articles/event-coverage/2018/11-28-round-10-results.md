@@ -2,7 +2,6 @@
 id: 51dq5zy0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-10-results
 title: Round 10 Results
 published: '2018-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3jp1kjcb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/02-10-2012-pro-tour-dark-ascensionround-8-results
 title: 2012 Pro Tour Dark AscensionRound 8 Results
 published: '2012-02-10'
 column_slug: event-coverage

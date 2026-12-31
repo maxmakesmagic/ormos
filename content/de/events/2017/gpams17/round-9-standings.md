@@ -2,7 +2,6 @@
 id: b33c2vjy
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-06-03'
 column_slug: null

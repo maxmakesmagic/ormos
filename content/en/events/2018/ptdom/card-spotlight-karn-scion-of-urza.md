@@ -2,7 +2,6 @@
 id: q7sgxjt6
 kind: event
 lang: en
-path: /en/events/2018/ptdom/card-spotlight-karn-scion-of-urza
 title: 'Card Spotlight: Karn, Scion of Urza'
 published: '2018-06-01'
 column_slug: null

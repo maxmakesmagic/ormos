@@ -2,7 +2,6 @@
 id: 6kzvvvbx
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-results-by-table
 title: Round 1 Results (by Table)
 published: null
 column_slug: feature

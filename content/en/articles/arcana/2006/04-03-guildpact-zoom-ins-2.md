@@ -2,7 +2,6 @@
 id: rkydz425
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-03-guildpact-zoom-ins-2
 title: Guildpact Zoom-Ins
 published: '2006-04-03'
 column_slug: arcana

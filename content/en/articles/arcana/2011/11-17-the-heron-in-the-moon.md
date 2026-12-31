@@ -2,7 +2,6 @@
 id: 7830t9ys
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-17-the-heron-in-the-moon
 title: The Heron in the Moon
 published: '2011-11-17'
 column_slug: arcana

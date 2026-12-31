@@ -2,7 +2,6 @@
 id: tr552264
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-14-draconic-mardu-midrange
 title: Draconic Mardu Midrange
 published: '2015-05-14'
 column_slug: daily-deck

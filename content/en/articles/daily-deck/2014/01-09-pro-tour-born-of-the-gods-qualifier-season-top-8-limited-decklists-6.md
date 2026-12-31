@@ -2,7 +2,6 @@
 id: g0mx1fk3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-09-pro-tour-born-of-the-gods-qualifier-season-top-8-limited-decklists-6
 title: 'Pro Tour Born of the Gods Qualifier Season: Top 8 Limited Decklists'
 published: '2014-01-09'
 column_slug: daily-deck

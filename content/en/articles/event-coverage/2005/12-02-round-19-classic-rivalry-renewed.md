@@ -2,7 +2,6 @@
 id: 91rb95cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-19-classic-rivalry-renewed
 title: 'Round 19: Classic Rivalry Renewed'
 published: '2005-12-02'
 column_slug: event-coverage

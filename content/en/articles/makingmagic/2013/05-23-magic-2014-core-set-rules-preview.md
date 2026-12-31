@@ -2,7 +2,6 @@
 id: 16byvzs2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-23-magic-2014-core-set-rules-preview
 title: Magic 2014 Core Set Rules Preview
 published: '2013-05-23'
 column_slug: makingmagic

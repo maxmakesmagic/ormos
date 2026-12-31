@@ -2,7 +2,6 @@
 id: 277f2zj4
 kind: event
 lang: en
-path: /en/events/2022/pauper-super-qualifier-2022-01-29/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2022-01-29'
 column_slug: null

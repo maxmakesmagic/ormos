@@ -2,7 +2,6 @@
 id: 7hrvbsch
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/11-10-make-no-mistake
 title: Make No Mistake
 published: '2003-11-10'
 column_slug: makingmagic

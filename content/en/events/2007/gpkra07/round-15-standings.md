@@ -2,7 +2,6 @@
 id: g8vxthtk
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

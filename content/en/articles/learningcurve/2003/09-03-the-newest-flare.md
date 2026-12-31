@@ -2,7 +2,6 @@
 id: 40t4agcx
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/09-03-the-newest-flare
 title: The Newest Flare
 published: '2003-09-03'
 column_slug: learningcurve

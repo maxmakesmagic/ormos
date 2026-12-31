@@ -2,7 +2,6 @@
 id: cjmrcwv5
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-11-pairings
 title: Round 11 Pairings
 published: '2002-07-14'
 column_slug: event-coverage

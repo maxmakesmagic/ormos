@@ -2,7 +2,6 @@
 id: 46z98by6
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-2-results-4
 title: Round 2 Results
 published: null
 column_slug: null

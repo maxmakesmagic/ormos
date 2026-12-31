@@ -2,7 +2,6 @@
 id: xyy4rwgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-10-william-jensen-vs-carlos-romao
 title: 'Round 10: William Jensen vs. Carlos Romao'
 published: '2002-08-15'
 column_slug: event-coverage

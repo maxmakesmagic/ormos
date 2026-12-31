@@ -2,7 +2,6 @@
 id: zwzrspg2
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-05-17'
 column_slug: null

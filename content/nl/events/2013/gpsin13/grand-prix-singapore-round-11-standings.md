@@ -2,7 +2,6 @@
 id: ex87bzwz
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-11-standings
 title: Grand Prix Singapore Round 11 Standings
 published: '2013-01-13'
 column_slug: null

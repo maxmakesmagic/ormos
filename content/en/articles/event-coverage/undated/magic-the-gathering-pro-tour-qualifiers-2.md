@@ -2,7 +2,6 @@
 id: 4qxdcgbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers-2
 title: 'Magic: The Gathering Pro Tour Qualifiers'
 published: null
 column_slug: event-coverage

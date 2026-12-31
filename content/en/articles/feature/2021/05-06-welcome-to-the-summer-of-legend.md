@@ -2,7 +2,6 @@
 id: 5akg9b38
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-06-welcome-to-the-summer-of-legend
 title: Welcome to the Summer of Legend
 published: '2021-05-06'
 column_slug: feature

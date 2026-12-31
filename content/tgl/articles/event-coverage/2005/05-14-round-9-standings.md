@@ -2,7 +2,6 @@
 id: n19dptgd
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-14-round-9-standings
 title: Round 9 Standings
 published: '2005-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vnbcfrzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-london-2019-pptq-locations
 title: Pro Tour London 2019 PPTQ Locations
 published: null
 column_slug: event-coverage

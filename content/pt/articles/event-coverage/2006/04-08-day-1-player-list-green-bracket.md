@@ -2,7 +2,6 @@
 id: xcxt6qn1
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2006/04-08-day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

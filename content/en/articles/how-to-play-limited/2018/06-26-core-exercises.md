@@ -2,7 +2,6 @@
 id: qhkj65p8
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/06-26-core-exercises
 title: Core Exercises
 published: '2018-06-26'
 column_slug: how-to-play-limited

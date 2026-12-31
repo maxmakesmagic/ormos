@@ -2,7 +2,6 @@
 id: ym6z1rxn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-13-jund-at-eternal-festival
 title: Jund at Eternal Festival
 published: '2014-11-13'
 column_slug: daily-deck

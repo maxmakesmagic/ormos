@@ -2,7 +2,6 @@
 id: 78g0kmy7
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-12-pairings
 title: Round 12 Pairings
 published: '2011-07-23'
 column_slug: null

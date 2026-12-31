@@ -2,7 +2,6 @@
 id: tzkechw1
 kind: event
 lang: en
-path: /en/events/2016/gppro16/deck-tech-four-color-aggro-with-julian-wildes
 title: 'Deck Tech: Four-Color Aggro with Julian Wildes'
 published: '2016-10-23'
 column_slug: null

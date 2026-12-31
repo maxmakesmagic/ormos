@@ -2,7 +2,6 @@
 id: ygchv2mc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-top-8-profiles
 title: Top 8 Profiles
 published: '2008-05-24'
 column_slug: event-coverage

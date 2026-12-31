@@ -2,7 +2,6 @@
 id: dw0ezaff
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-8-results-green-bracket
 title: Round 8 Results (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

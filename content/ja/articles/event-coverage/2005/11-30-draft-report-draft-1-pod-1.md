@@ -2,7 +2,6 @@
 id: f3fft8ka
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-draft-report-draft-1-pod-1
 title: 'Draft Report: Draft 1- Pod 1 森 勝洋'
 published: '2005-11-30'
 column_slug: event-coverage

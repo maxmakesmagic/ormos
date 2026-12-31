@@ -2,7 +2,6 @@
 id: trfknww1
 kind: event
 lang: en
-path: /en/events/2015/gptor15/finals-lucas-siow-abzan-midrange-vs-edgar-magalhaes-mardu-dragons
 title: Finals - Lucas Siow (Abzan Midrange) vs Edgar Magalhaes (Mardu Dragons)
 published: '2015-05-03'
 column_slug: null

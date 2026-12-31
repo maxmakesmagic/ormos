@@ -2,7 +2,6 @@
 id: agas77ty
 kind: event
 lang: en
-path: /en/events/2021/standard-mocs-2017-10-22-0/standard-mocs
 title: Standard MOCS
 published: '2017-10-22'
 column_slug: null

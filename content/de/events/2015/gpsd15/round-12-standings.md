@@ -2,7 +2,6 @@
 id: rev8a61y
 kind: event
 lang: de
-path: /de/events/2015/gpsd15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-08-09'
 column_slug: null

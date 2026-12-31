@@ -2,7 +2,6 @@
 id: 6xjc6g0v
 kind: event
 lang: en
-path: /en/events/2015/gpman15/finals-tzu-ching-kuo-vs-joseph-sclauzero
 title: 'FINALS: TZU CHING KUO VS. JOSEPH SCLAUZERO'
 published: '2015-01-04'
 column_slug: null

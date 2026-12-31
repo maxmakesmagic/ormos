@@ -2,7 +2,6 @@
 id: gwqzmmjm
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-gwqzmmjm
 title: Grand Prix Trial Winning Decklists
 published: 2017-12-16
 event_code: null

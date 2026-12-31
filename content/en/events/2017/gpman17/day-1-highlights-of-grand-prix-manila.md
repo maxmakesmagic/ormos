@@ -2,7 +2,6 @@
 id: vcqzhhsj
 kind: event
 lang: en
-path: /en/events/2017/gpman17/day-1-highlights-of-grand-prix-manila
 title: Day 1 Highlights of Grand Prix Manila
 published: '2017-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sqzn3yt5
 kind: event
 lang: cat
-path: /cat/events/2003/canadaregionals2003decks/2003-canada-regionals-decklists-2
 title: 2003 Canada Regionals Decklists
 published: '2003-05-12'
 column_slug: null

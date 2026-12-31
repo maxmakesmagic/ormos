@@ -2,7 +2,6 @@
 id: w60vec35
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-14-pairings
 title: Grand Prix Ghent Round 14 Pairings
 published: '2012-07-22'
 column_slug: null

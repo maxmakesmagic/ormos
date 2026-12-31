@@ -2,7 +2,6 @@
 id: h1cms0cg
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

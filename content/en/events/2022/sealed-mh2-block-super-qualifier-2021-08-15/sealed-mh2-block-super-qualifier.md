@@ -2,7 +2,6 @@
 id: 8fcn6ww0
 kind: event
 lang: en
-path: /en/events/2022/sealed-mh2-block-super-qualifier-2021-08-15/sealed-mh2-block-super-qualifier
 title: Sealed MH2 Block Super Qualifier
 published: '2021-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p2e6t59a
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-9-standings-jeskai
 title: ROUND 9 STANDINGS - JESKAI
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5j1y0z7v
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-28-enchantments-everywhere
 title: Enchantments Everywhere
 published: '2014-05-28'
 column_slug: feature

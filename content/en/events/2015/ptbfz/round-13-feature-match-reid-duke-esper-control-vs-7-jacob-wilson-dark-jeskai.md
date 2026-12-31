@@ -2,7 +2,6 @@
 id: 4kdjeh75
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-13-feature-match-reid-duke-esper-control-vs-7-jacob-wilson-dark-jeskai
 title: 'Round 13 Feature Match: Reid Duke (Esper Control) vs. (7) Jacob Wilson (Dark
   Jeskai)'
 published: '2015-10-17'

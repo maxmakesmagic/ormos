@@ -2,7 +2,6 @@
 id: nq52zxvn
 kind: event
 lang: en
-path: /en/events/2002/mi02/2002-magic-invitational-online-extended-decks
 title: 2002 Magic Invitational Online Extended Decks
 published: null
 column_slug: null

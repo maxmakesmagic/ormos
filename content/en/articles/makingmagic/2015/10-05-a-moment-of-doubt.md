@@ -2,7 +2,6 @@
 id: kx39kkp4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/10-05-a-moment-of-doubt
 title: A Moment of Doubt
 published: '2015-10-05'
 column_slug: makingmagic

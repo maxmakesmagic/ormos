@@ -2,7 +2,6 @@
 id: v3ftrhy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-reiji-ando-vs-chris-benafel
 title: 'Finals: Reiji Ando vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

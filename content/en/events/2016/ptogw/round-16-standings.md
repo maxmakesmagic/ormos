@@ -2,7 +2,6 @@
 id: jt0a9r3e
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2016-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a9k5kb4a
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

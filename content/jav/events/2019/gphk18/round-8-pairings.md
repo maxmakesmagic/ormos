@@ -2,7 +2,6 @@
 id: 25r8afjg
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-09-11'
 column_slug: null

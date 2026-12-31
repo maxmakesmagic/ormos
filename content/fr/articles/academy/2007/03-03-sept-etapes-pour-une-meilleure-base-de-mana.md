@@ -2,7 +2,6 @@
 id: yajjsnep
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/03-03-sept-etapes-pour-une-meilleure-base-de-mana
 title: Sept étapes pour une meilleure base de mana
 published: '2007-03-03'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: cg1mreqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-7-pairings
 title: Round 7 Pairings
 published: '2006-07-29'
 column_slug: event-coverage

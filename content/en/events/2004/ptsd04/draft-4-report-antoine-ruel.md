@@ -2,7 +2,6 @@
 id: hh5cqfvp
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-4-report-antoine-ruel
 title: 'Draft 4 Report: Antoine Ruel'
 published: null
 column_slug: null

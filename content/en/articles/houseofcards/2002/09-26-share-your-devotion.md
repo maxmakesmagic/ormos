@@ -2,7 +2,6 @@
 id: ghkhqmnd
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/09-26-share-your-devotion
 title: Share Your Devotion
 published: '2002-09-26'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: kwbqazx4
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-day-2-complete-coverage
 title: Grand Prix-Nashville Day 2 Complete Coverage
 published: '2010-11-21'
 column_slug: null

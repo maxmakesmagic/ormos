@@ -2,7 +2,6 @@
 id: fnhzavsd
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/06-26-whos-the-lifegain
 title: Who's the Lifegain?
 published: '2002-06-26'
 column_slug: uncommonknowledge

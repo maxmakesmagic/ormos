@@ -2,7 +2,6 @@
 id: zswqm296
 kind: event
 lang: en
-path: /en/events/2010/gplyon10/koch-wins-grand-prixlyon-2010
 title: Koch Wins Grand Prix–Lyon 2010
 published: '2010-05-08'
 column_slug: null

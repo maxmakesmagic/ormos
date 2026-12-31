@@ -2,7 +2,6 @@
 id: v93yje4z
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/10-02-card-of-the-day-october-2006
 title: Card of the Day - October, 2006
 published: '2006-10-02'
 column_slug: cardoftheday

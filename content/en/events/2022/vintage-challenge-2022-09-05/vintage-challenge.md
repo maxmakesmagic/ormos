@@ -2,7 +2,6 @@
 id: nn82c2gx
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-09-05/vintage-challenge
 title: Vintage Challenge
 published: '2022-09-05'
 column_slug: null

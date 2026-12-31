@@ -2,7 +2,6 @@
 id: y54aaj1t
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

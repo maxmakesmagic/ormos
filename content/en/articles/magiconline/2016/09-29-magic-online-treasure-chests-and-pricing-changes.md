@@ -2,7 +2,6 @@
 id: mfrg03ge
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-29-magic-online-treasure-chests-and-pricing-changes
 title: Magic Online Treasure Chests and Pricing Changes
 published: '2016-09-29'
 column_slug: magiconline

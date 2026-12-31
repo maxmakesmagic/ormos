@@ -2,7 +2,6 @@
 id: b6rsv8de
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

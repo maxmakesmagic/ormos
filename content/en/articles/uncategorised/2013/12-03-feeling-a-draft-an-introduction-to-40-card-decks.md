@@ -2,7 +2,6 @@
 id: 9ngftngk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/12-03-feeling-a-draft-an-introduction-to-40-card-decks
 title: 'Feeling a Draft: An Introduction to 40-Card Decks'
 published: '2013-12-03'
 column_slug: uncategorised

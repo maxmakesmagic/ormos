@@ -2,7 +2,6 @@
 id: me9knvn3
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/10-23-nature-and-nurture
 title: Nature and Nurture
 published: '2002-10-23'
 column_slug: uncommonknowledge

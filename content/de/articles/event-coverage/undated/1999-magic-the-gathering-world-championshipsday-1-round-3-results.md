@@ -2,7 +2,6 @@
 id: fvmw6bqp
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-1-round-3-results
 title: '1999 Magic: The Gathering World ChampionshipsDay 1 Round 3 Results'
 published: null
 column_slug: event-coverage

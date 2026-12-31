@@ -2,7 +2,6 @@
 id: ar3ezqth
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/11-08-deaths-precious-moments
 title: Death's Precious Moments
 published: '2018-11-08'
 column_slug: magic-story

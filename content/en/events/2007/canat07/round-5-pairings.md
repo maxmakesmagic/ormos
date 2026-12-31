@@ -2,7 +2,6 @@
 id: pntckv1b
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

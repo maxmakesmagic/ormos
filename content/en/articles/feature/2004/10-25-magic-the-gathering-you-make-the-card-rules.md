@@ -2,7 +2,6 @@
 id: apd4tcpt
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-25-magic-the-gathering-you-make-the-card-rules
 title: 'Magic: The Gathering You Make The Card Rules'
 published: '2004-10-25'
 column_slug: feature

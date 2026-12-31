@@ -2,7 +2,6 @@
 id: 2rs2kr5d
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-03-sketches-petravark
 title: 'Sketches: Petravark'
 published: '2002-04-03'
 column_slug: arcana

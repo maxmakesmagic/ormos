@@ -2,7 +2,6 @@
 id: ny6xw0dd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-28-round-8-pairings
 title: Round 8 Pairings
 published: '2005-08-28'
 column_slug: event-coverage

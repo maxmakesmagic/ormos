@@ -2,7 +2,6 @@
 id: 4kbrk8r4
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-11-01'
 column_slug: null

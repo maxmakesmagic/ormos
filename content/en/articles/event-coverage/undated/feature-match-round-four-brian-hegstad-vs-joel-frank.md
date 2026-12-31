@@ -2,7 +2,6 @@
 id: 072rnma1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-four-brian-hegstad-vs-joel-frank
 title: Feature Match Round Four - Brian Hegstad vs Joel Frank
 published: null
 column_slug: event-coverage

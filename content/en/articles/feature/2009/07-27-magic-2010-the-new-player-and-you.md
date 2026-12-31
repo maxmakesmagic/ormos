@@ -2,7 +2,6 @@
 id: kwa3w38q
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-27-magic-2010-the-new-player-and-you
 title: Magic 2010, the New Player, and You
 published: '2009-07-27'
 column_slug: feature

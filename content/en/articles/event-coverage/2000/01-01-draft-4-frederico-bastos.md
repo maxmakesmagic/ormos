@@ -2,7 +2,6 @@
 id: te6kpt8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-frederico-bastos
 title: 'Draft 4: Frederico Bastos'
 published: '2000-01-01'
 column_slug: event-coverage

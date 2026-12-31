@@ -2,7 +2,6 @@
 id: 3q3nkwk7
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/round-10-results
 title: Round 10 Results
 published: '2018-02-14'
 column_slug: null

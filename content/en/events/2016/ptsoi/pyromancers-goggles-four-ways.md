@@ -2,7 +2,6 @@
 id: z7kfxpqx
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/pyromancers-goggles-four-ways
 title: Pyromancer's Goggles, Four Ways
 published: '2016-04-22'
 column_slug: null

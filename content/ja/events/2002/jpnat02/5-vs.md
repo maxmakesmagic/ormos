@@ -2,7 +2,6 @@
 id: 0q09v8jp
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/5-vs
 title: ラウンド 5 百瀬和之 vs. 木元健児
 published: '2002-05-31'
 column_slug: null

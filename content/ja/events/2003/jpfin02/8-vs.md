@@ -2,7 +2,6 @@
 id: 6pybhdew
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/8-vs
 title: 'ラウンド 8: 宝輪修 vs. 小栗文明'
 published: null
 column_slug: null

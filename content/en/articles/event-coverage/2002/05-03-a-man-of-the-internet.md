@@ -2,7 +2,6 @@
 id: q2ngqb8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-a-man-of-the-internet
 title: A Man of the Internet
 published: '2002-05-03'
 column_slug: event-coverage

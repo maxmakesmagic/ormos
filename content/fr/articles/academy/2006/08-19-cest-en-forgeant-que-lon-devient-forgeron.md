@@ -2,7 +2,6 @@
 id: h7edxwb1
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/08-19-cest-en-forgeant-que-lon-devient-forgeron
 title: C’est en forgeant que l’on devient forgeron
 published: '2006-08-19'
 column_slug: academy

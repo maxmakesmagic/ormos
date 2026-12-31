@@ -2,7 +2,6 @@
 id: 766bh3zq
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

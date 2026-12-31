@@ -2,7 +2,6 @@
 id: px5026x7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-12-results-2
 title: Round 12 Results
 published: '2018-11-28'
 column_slug: event-coverage

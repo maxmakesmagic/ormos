@@ -2,7 +2,6 @@
 id: d1vtz9h4
 kind: event
 lang: it
-path: /it/events/2016/gpden16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-12-04'
 column_slug: null

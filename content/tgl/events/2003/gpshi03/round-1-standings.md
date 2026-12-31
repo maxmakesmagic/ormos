@@ -2,7 +2,6 @@
 id: 17exswq7
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

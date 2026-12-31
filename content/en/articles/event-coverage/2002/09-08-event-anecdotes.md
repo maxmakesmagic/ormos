@@ -2,7 +2,6 @@
 id: hcphtcpn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-event-anecdotes
 title: Event Anecdotes
 published: '2002-09-08'
 column_slug: event-coverage

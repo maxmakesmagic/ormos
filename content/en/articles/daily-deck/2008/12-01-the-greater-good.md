@@ -2,7 +2,6 @@
 id: sveyte77
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-01-the-greater-good
 title: The Greater Good
 published: '2008-12-01'
 column_slug: daily-deck

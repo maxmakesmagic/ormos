@@ -2,7 +2,6 @@
 id: q967x7d7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4
 title: Timmy, Johnny, and Spike Revisited
 published: '2006-03-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: wcnd3nsx
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/02-12-no-end-and-no-beginning
 title: No End and No Beginning
 published: '2015-02-12'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: g5b01hyt
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-03-on-the-mirrodin-site-roxith-thane-of-rot
 title: 'On the Mirrodin Site: Roxith, Thane of Rot'
 published: '2011-06-03'
 column_slug: feature

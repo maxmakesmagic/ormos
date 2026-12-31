@@ -2,7 +2,6 @@
 id: kcsqan2c
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-13-standings
 title: Grand Prix Kitakyushu Round 13 Standings
 published: '2013-08-25'
 column_slug: null

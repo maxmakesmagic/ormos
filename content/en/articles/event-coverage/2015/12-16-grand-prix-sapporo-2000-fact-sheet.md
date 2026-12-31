@@ -2,7 +2,6 @@
 id: 0fk306xq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-sapporo-2000-fact-sheet
 title: Grand Prix Sapporo 2000 Fact Sheet
 published: '2015-12-16'
 column_slug: event-coverage

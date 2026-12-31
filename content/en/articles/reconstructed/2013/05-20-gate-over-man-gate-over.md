@@ -2,7 +2,6 @@
 id: vgce5fcs
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/05-20-gate-over-man-gate-over
 title: Gate Over Man, Gate Over!
 published: '2013-05-20'
 column_slug: reconstructed

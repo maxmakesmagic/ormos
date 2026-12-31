@@ -2,7 +2,6 @@
 id: 4f2h9exx
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-12-paul-reitzl-vs-brian-kibler
 title: 'Round 12: Paul Reitzl vs. Brian Kibler'
 published: null
 column_slug: null

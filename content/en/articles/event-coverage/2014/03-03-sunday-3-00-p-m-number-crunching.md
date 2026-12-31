@@ -2,7 +2,6 @@
 id: jqynn0sg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-03-sunday-3-00-p-m-number-crunching
 title: Sunday, 3:00 p.m. - Number Crunching
 published: '2014-03-03'
 column_slug: event-coverage

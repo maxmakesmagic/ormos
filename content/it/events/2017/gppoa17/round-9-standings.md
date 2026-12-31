@@ -2,7 +2,6 @@
 id: x2a3mw71
 kind: event
 lang: it
-path: /it/events/2017/gppoa17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-03-18'
 column_slug: null

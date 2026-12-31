@@ -2,7 +2,6 @@
 id: bexjg8bj
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/spains-joel-calafell-on-the-pro-tour
 title: Spain's Joel Calafell on the Pro Tour
 published: '2014-02-21'
 column_slug: null

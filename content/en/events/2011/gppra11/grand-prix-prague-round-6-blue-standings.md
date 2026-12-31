@@ -2,7 +2,6 @@
 id: ns9z51hn
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-6-blue-standings
 title: Grand Prix Prague Round 6 Blue Standings
 published: '2011-05-21'
 column_slug: null

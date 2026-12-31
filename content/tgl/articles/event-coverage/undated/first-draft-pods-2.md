@@ -2,7 +2,6 @@
 id: yn73cpeb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/first-draft-pods-2
 title: First Draft Pods
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ajfe34z7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-17-team-standings
 title: Round 17 Team Standings
 published: '2002-08-16'
 column_slug: event-coverage

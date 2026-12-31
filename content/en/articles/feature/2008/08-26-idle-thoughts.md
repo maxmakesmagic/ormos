@@ -2,7 +2,6 @@
 id: 5wdzjz0b
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-26-idle-thoughts
 title: Idle Thoughts
 published: '2008-08-26'
 column_slug: feature

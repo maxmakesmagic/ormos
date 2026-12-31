@@ -2,7 +2,6 @@
 id: 3f6kj1qt
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-24-dances-with-gnomes
 title: Dances with Gnomes
 published: '2008-11-24'
 column_slug: feature

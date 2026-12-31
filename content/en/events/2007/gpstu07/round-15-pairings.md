@@ -2,7 +2,6 @@
 id: 1mpg3vtn
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

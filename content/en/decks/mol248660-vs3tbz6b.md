@@ -2,7 +2,6 @@
 id: vs3tbz6b
 kind: deck
 lang: en
-path: /en/decks/mol248660-vs3tbz6b
 title: Magic Online Premier Event Top 8 Decklists (mol248660)
 published: null
 event_code: null

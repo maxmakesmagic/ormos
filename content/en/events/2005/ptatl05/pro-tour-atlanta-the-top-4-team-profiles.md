@@ -2,7 +2,6 @@
 id: j52b9zzn
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-the-top-4-team-profiles
 title: 'Pro Tour Atlanta: The Top 4 Team Profiles'
 published: null
 column_slug: null

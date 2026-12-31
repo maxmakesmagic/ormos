@@ -2,7 +2,6 @@
 id: fx2c984b
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/deck-tech-uw-heroic-with-jan-van-der-vegt
 title: 'DECK TECH: UW HEROIC WITH JAN VAN DER VEGT'
 published: '2014-10-26'
 column_slug: null

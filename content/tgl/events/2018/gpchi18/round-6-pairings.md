@@ -2,7 +2,6 @@
 id: c7b9863c
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-07-18'
 column_slug: null

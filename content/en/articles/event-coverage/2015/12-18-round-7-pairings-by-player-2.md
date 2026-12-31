@@ -2,7 +2,6 @@
 id: fwa63acd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-pairings-by-player-2
 title: Round 7 Pairings by Player
 published: '2015-12-18'
 column_slug: event-coverage

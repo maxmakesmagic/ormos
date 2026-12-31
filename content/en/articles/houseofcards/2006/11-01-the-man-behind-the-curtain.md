@@ -2,7 +2,6 @@
 id: 35kvs5ys
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/11-01-the-man-behind-the-curtain
 title: The Man Behind the Curtain
 published: '2006-11-01'
 column_slug: houseofcards

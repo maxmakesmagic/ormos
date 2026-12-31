@@ -2,7 +2,6 @@
 id: kyf0rs6p
 kind: event
 lang: en
-path: /en/events/2012/gpcr12/grand-prix-costa-rica-day-1-blog
 title: Grand Prix Costa Rica Day 1 Blog
 published: '2012-09-16'
 column_slug: null

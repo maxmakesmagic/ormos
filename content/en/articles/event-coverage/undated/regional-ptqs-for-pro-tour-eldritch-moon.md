@@ -2,7 +2,6 @@
 id: 6wkwcqk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-eldritch-moon
 title: Regional PTQs for Pro Tour Eldritch Moon
 published: null
 column_slug: event-coverage

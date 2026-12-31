@@ -2,7 +2,6 @@
 id: 6bmas1dv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-10-eighteen-minutes-of-fury
 title: 'Round 10: Eighteen Minutes of Fury'
 published: '2005-07-09'
 column_slug: event-coverage

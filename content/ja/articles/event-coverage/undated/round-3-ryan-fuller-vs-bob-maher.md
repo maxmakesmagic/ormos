@@ -2,7 +2,6 @@
 id: sjxxe9ya
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-3-ryan-fuller-vs-bob-maher
 title: 'Round 3: Ryan Fuller vs Bob Maher'
 published: null
 column_slug: event-coverage

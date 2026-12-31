@@ -2,7 +2,6 @@
 id: mgw45q3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-round-7
 title: Standings Round 7
 published: '2011-11-18'
 column_slug: event-coverage

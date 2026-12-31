@@ -2,7 +2,6 @@
 id: g5f94q8s
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-03-vintage-super-league-episode-5
 title: Vintage Super League Episode 5
 published: '2015-03-03'
 column_slug: magiconline

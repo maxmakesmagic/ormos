@@ -2,7 +2,6 @@
 id: hpzw6ej8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/04-23-sorcerer
 title: Sorcerer
 published: '2004-04-23'
 column_slug: buildingonabudget

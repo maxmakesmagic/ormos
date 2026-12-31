@@ -2,7 +2,6 @@
 id: 1p5yns62
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-planes-of-existence-alara
 title: 'Planes of Existence: Alara'
 published: '2008-07-25'
 column_slug: feature

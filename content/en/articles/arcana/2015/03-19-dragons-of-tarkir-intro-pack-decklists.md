@@ -2,7 +2,6 @@
 id: r1s1g2sd
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-19-dragons-of-tarkir-intro-pack-decklists
 title: Dragons of Tarkir Intro Pack Decklists
 published: '2015-03-19'
 column_slug: arcana

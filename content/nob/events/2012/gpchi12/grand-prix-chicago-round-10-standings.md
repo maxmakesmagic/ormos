@@ -2,7 +2,6 @@
 id: zsncryj3
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-round-10-standings
 title: Grand Prix Chicago Round 10 Standings
 published: '2012-11-11'
 column_slug: null

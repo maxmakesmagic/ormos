@@ -2,7 +2,6 @@
 id: pxpy40gc
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-1-pairings
 title: Grand Prix Kobe Round 1 Pairings
 published: '2011-04-23'
 column_slug: null

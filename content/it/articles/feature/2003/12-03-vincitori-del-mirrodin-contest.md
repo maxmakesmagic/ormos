@@ -2,7 +2,6 @@
 id: mq7rezzr
 kind: article
 lang: it
-path: /it/articles/feature/2003/12-03-vincitori-del-mirrodin-contest
 title: Vincitori del Mirrodin contest
 published: '2003-12-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: r9enfkd5
 kind: event
 lang: de
-path: /de/events/2016/gprot16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-11-13'
 column_slug: null

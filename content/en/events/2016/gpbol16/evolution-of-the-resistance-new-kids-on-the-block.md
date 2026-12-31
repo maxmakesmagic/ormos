@@ -2,7 +2,6 @@
 id: 3s4wvswp
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/evolution-of-the-resistance-new-kids-on-the-block
 title: 'Evolution of the Resistance: New Kids on the Block'
 published: '2016-03-06'
 column_slug: null

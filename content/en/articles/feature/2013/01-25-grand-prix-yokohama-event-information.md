@@ -2,7 +2,6 @@
 id: n0kgk0d9
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-25-grand-prix-yokohama-event-information
 title: Grand Prix Yokohama Event Information
 published: '2013-01-25'
 column_slug: feature

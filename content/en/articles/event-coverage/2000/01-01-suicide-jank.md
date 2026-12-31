@@ -2,7 +2,6 @@
 id: e8fsm6zt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-suicide-jank
 title: Suicide Jank
 published: '2000-01-01'
 column_slug: event-coverage

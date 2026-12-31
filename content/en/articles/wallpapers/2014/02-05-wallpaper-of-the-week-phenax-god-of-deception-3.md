@@ -2,7 +2,6 @@
 id: zgw57e6e
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/02-05-wallpaper-of-the-week-phenax-god-of-deception-3
 title: 'Wallpaper of the Week: Phenax, God of Deception'
 published: '2014-02-05'
 column_slug: wallpapers

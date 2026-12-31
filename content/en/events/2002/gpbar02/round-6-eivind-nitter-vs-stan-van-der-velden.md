@@ -2,7 +2,6 @@
 id: vm3cmf77
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-6-eivind-nitter-vs-stan-van-der-velden
 title: 'Round 6: Eivind Nitter vs. Stan van der Velden'
 published: null
 column_slug: null

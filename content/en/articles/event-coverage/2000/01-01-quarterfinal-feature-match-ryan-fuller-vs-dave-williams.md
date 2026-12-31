@@ -2,7 +2,6 @@
 id: 955kekn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-ryan-fuller-vs-dave-williams
 title: 'Quarterfinal Feature Match: Ryan Fuller vs. Dave Williams'
 published: '2000-01-01'
 column_slug: event-coverage

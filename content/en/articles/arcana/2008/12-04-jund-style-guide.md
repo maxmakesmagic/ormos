@@ -2,7 +2,6 @@
 id: awa8qt0k
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-04-jund-style-guide
 title: Jund Style Guide
 published: '2008-12-04'
 column_slug: arcana

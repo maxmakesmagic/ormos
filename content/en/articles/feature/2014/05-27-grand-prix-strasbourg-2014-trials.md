@@ -2,7 +2,6 @@
 id: 5f3xhh7j
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-27-grand-prix-strasbourg-2014-trials
 title: Grand Prix Strasbourg 2014 Trials
 published: '2014-05-27'
 column_slug: feature

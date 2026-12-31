@@ -2,7 +2,6 @@
 id: 194pxmya
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-round-13-pods
 title: Grand Prix Lisbon 05 - Round 13 Pods
 published: '2005-04-24'
 column_slug: event-coverage

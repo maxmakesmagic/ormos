@@ -2,7 +2,6 @@
 id: jzeh31tp
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/4th-draft-pod-3
 title: '4th Draft – Pod 3:'
 published: null
 column_slug: null

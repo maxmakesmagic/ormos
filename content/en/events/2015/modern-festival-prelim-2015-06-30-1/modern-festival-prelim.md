@@ -2,7 +2,6 @@
 id: 3cr19gw5
 kind: event
 lang: en
-path: /en/events/2015/modern-festival-prelim-2015-06-30-1/modern-festival-prelim
 title: Modern Festival Prelim
 published: '2015-06-30'
 column_slug: null

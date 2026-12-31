@@ -2,7 +2,6 @@
 id: hxwfac7a
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-5-jeff-cunningham-vs-ed-fear
 title: 'Round 5: Jeff Cunningham vs. Ed Fear'
 published: null
 column_slug: null

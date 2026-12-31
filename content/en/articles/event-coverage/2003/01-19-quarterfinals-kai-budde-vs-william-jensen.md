@@ -2,7 +2,6 @@
 id: t4q1f99x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-quarterfinals-kai-budde-vs-william-jensen
 title: 'Quarterfinals: Kai Budde vs. William Jensen'
 published: '2003-01-19'
 column_slug: event-coverage

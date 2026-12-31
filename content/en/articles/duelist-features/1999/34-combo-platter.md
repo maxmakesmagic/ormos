@@ -2,7 +2,6 @@
 id: 298accc4
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/34-combo-platter
 title: Combo Platter
 published: '1999'
 column_slug: duelist-features

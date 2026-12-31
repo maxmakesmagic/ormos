@@ -2,7 +2,6 @@
 id: fv9pyfaa
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kb2eae1m
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mw209zx4
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2021-07-25/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-07-25'
 column_slug: null

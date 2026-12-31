@@ -2,7 +2,6 @@
 id: nyccfcmx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-30-zen-block-constructed-daily-106450610
 title: 'ZEN Block Constructed Daily #106450610'
 published: '2010-03-30'
 column_slug: magic-online-results

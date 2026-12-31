@@ -2,7 +2,6 @@
 id: qz3ttjtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-draft-2-dirk-baberowski-and-luis-sousa
 title: 'Draft 2: Dirk Baberowski and Luis Sousa'
 published: '2003-02-23'
 column_slug: event-coverage

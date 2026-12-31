@@ -2,7 +2,6 @@
 id: n7md110j
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer
 title: 'Advice and Dissension: A Prerelease Primer'
 published: '2006-04-17'
 column_slug: feature

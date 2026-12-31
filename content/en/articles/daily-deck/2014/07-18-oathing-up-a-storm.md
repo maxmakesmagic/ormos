@@ -2,7 +2,6 @@
 id: q3sb6pdy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-18-oathing-up-a-storm
 title: Oathing up a Storm
 published: '2014-07-18'
 column_slug: daily-deck

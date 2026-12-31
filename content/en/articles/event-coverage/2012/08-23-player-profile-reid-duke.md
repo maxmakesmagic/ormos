@@ -2,7 +2,6 @@
 id: 03350sjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-23-player-profile-reid-duke
 title: 'Player Profile: Reid Duke'
 published: '2012-08-23'
 column_slug: event-coverage

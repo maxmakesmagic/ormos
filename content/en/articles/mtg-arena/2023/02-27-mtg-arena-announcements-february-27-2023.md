@@ -2,7 +2,6 @@
 id: a9v34gpv
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-27-mtg-arena-announcements-february-27-2023
 title: MTG Arena Announcements – February 27, 2023
 published: '2023-02-27'
 column_slug: mtg-arena

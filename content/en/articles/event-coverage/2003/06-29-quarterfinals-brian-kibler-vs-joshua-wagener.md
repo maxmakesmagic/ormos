@@ -2,7 +2,6 @@
 id: ayw305ep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-quarterfinals-brian-kibler-vs-joshua-wagener
 title: 'Quarterfinals: Brian Kibler vs. Joshua Wagener'
 published: '2003-06-29'
 column_slug: event-coverage

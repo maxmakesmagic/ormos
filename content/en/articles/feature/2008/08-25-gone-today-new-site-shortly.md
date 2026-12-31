@@ -2,7 +2,6 @@
 id: 8r7c0zvy
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-25-gone-today-new-site-shortly
 title: Gone Today, New Site Shortly
 published: '2008-08-25'
 column_slug: feature

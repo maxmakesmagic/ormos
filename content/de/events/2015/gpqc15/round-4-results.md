@@ -2,7 +2,6 @@
 id: pe2tdzb9
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-4-results
 title: Round 4 Results
 published: '2015-10-24'
 column_slug: null

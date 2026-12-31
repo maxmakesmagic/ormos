@@ -2,7 +2,6 @@
 id: k09p9xx3
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/06-20-overexertion
 title: Overexertion
 published: '2017-06-20'
 column_slug: card-preview

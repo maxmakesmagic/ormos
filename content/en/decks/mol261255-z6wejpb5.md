@@ -2,7 +2,6 @@
 id: z6wejpb5
 kind: deck
 lang: en
-path: /en/decks/mol261255-z6wejpb5
 title: Magic Online Premier Event Top 8 Decklists (mol261255)
 published: null
 event_code: null

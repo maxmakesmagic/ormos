@@ -2,7 +2,6 @@
 id: 42cbxpec
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-12-standings
 title: Round 12 Standings
 published: '2018-06-14'
 column_slug: event-coverage

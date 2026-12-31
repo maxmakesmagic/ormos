@@ -2,7 +2,6 @@
 id: 5tmnx2m3
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-1-standings
 title: Round 1 Standings
 published: '2018-03-08'
 column_slug: null

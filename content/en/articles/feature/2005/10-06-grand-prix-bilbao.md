@@ -2,7 +2,6 @@
 id: dcb6mem5
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-06-grand-prix-bilbao
 title: Grand Prix - Bilbao
 published: '2005-10-06'
 column_slug: feature

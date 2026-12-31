@@ -2,7 +2,6 @@
 id: 36r4j6xg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/02-15-nuts-amp-bolts-design-skeleton
 title: 'Nuts &amp; Bolts: Design Skeleton'
 published: '2010-02-15'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 3rn7a6xm
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-p/plains-regionals
 title: Plains Regionals
 published: null
 column_slug: null

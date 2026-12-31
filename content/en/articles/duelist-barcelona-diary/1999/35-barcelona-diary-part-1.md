@@ -2,7 +2,6 @@
 id: 6efbaa41
 kind: article
 lang: en
-path: /en/articles/duelist-barcelona-diary/1999/35-barcelona-diary-part-1
 title: 'Barcelona Diary, Part 1: Behind the scenes at the Duelist Invitational'
 published: '1999'
 column_slug: duelist-barcelona-diary

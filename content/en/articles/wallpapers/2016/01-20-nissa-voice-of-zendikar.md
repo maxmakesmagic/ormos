@@ -2,7 +2,6 @@
 id: 3y5qx2eq
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/01-20-nissa-voice-of-zendikar
 title: Nissa, Voice of Zendikar
 published: '2016-01-20'
 column_slug: wallpapers

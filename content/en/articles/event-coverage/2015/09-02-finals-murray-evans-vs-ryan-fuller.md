@@ -2,7 +2,6 @@
 id: 56vvreqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-murray-evans-vs-ryan-fuller
 title: 'Finals: Murray Evans vs. Ryan Fuller'
 published: '2015-09-02'
 column_slug: event-coverage

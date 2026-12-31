@@ -2,7 +2,6 @@
 id: vn79mjz0
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/quarterfinals-ben-fleming-vs-daniel-clifton
 title: 'Quarterfinals: Ben Fleming vs. Daniel Clifton'
 published: null
 column_slug: null

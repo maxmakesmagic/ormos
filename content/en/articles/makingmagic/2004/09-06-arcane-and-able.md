@@ -2,7 +2,6 @@
 id: dbg5xxny
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/09-06-arcane-and-able
 title: Arcane and Able
 published: '2004-09-06'
 column_slug: makingmagic

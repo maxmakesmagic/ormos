@@ -2,7 +2,6 @@
 id: 6vzmw7w5
 kind: event
 lang: de
-path: /de/events/2007/gprich06/round-9-pairings
 title: 'Round 9: Pairings'
 published: null
 column_slug: null

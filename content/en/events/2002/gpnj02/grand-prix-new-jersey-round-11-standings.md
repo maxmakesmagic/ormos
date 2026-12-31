@@ -2,7 +2,6 @@
 id: 905s2xcw
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-11-standings
 title: Grand Prix New Jersey Round 11 Standings
 published: null
 column_slug: null

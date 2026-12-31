@@ -2,7 +2,6 @@
 id: dssen4gc
 kind: event
 lang: it
-path: /it/events/2008/gppar08/standings-round-15
 title: Standings Round 15
 published: '2008-10-18'
 column_slug: null

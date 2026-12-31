@@ -2,7 +2,6 @@
 id: td4j6q45
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-17-lair-of-the-rakdos
 title: Lair of the Rakdos
 published: '2006-05-17'
 column_slug: arcana

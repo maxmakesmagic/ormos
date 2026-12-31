@@ -2,7 +2,6 @@
 id: ae7kx3rq
 kind: deck
 lang: en
-path: /en/decks/mol79778-ae7kx3rq
 title: Magic Online Premiere Event Top 8 Decklists (mol79778)
 published: null
 event_code: null

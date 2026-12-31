@@ -2,7 +2,6 @@
 id: 4pbbq82m
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-15-block-esper
 title: Block Esper
 published: '2009-07-15'
 column_slug: feature

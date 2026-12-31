@@ -2,7 +2,6 @@
 id: asp4bpn0
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-31-extended-deck-construction
 title: Extended Deck Construction
 published: '2003-01-31'
 column_slug: feature

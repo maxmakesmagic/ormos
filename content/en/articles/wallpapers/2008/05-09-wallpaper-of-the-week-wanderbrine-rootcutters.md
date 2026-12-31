@@ -2,7 +2,6 @@
 id: k4q8bdhy
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/05-09-wallpaper-of-the-week-wanderbrine-rootcutters
 title: 'Wallpaper of the Week: Wanderbrine Rootcutters'
 published: '2008-05-09'
 column_slug: wallpapers

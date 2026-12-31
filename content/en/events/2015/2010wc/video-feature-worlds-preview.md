@@ -2,7 +2,6 @@
 id: wsfgg90v
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-worlds-preview
 title: 'Video Feature: Worlds Preview'
 published: '2010-12-09'
 column_slug: null

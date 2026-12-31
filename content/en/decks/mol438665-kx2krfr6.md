@@ -2,7 +2,6 @@
 id: kx2krfr6
 kind: deck
 lang: en
-path: /en/decks/mol438665-kx2krfr6
 title: Magic Online Premier Event Top 8 Decklists (mol438665)
 published: null
 event_code: null

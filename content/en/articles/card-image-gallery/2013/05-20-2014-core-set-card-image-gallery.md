@@ -2,7 +2,6 @@
 id: 4fggqg7d
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2013/05-20-2014-core-set-card-image-gallery
 title: 2014 Core Set Card Image Gallery
 published: '2013-05-20'
 column_slug: card-image-gallery

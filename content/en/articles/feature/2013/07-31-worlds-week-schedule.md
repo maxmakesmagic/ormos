@@ -2,7 +2,6 @@
 id: 5dwxyctk
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-worlds-week-schedule
 title: Worlds Week Schedule
 published: '2013-07-31'
 column_slug: feature

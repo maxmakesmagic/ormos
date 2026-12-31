@@ -2,7 +2,6 @@
 id: vsz42572
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/grand-prixmadrid-blue-country-breakdown
 title: 'Grand Prix–Madrid: Blue Country Breakdown'
 published: '2010-02-28'
 column_slug: null

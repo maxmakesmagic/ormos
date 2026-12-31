@@ -2,7 +2,6 @@
 id: fek45wa5
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-13-standings
 title: Grand Prix Manchester Round 13 Standings
 published: '2012-04-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ptk08ppy
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-13-nicolai-herzog-vs-anton-jonsson
 title: 'Round 13: Nicolai Herzog vs. Anton Jonsson'
 published: null
 column_slug: null

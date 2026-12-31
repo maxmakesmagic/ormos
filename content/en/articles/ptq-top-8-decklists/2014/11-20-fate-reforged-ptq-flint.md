@@ -2,7 +2,6 @@
 id: 1vqx0agf
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2014/11-20-fate-reforged-ptq-flint
 title: Fate Reforged PTQ Flint
 published: '2014-11-20'
 column_slug: ptq-top-8-decklists

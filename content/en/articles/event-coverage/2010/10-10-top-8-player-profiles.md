@@ -2,7 +2,6 @@
 id: 0xrgna57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2010-10-10'
 column_slug: event-coverage

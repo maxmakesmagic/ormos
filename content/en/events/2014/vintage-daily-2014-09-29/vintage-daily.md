@@ -2,7 +2,6 @@
 id: fmj18n0x
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-09-29/vintage-daily
 title: Vintage Daily
 published: '2014-09-29'
 column_slug: null

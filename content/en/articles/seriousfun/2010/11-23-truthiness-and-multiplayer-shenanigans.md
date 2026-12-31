@@ -2,7 +2,6 @@
 id: pj8nvemk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-23-truthiness-and-multiplayer-shenanigans
 title: Truthiness and Multiplayer Shenanigans
 published: '2010-11-23'
 column_slug: seriousfun

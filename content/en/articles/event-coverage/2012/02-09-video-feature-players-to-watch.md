@@ -2,7 +2,6 @@
 id: thvve5f8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-09-video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2012-02-09'
 column_slug: event-coverage

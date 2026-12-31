@@ -2,7 +2,6 @@
 id: mdwq85ba
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

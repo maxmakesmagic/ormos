@@ -2,7 +2,6 @@
 id: dfewtczt
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-08-31/pauper-league
 title: Pauper League
 published: '2022-08-31'
 column_slug: null

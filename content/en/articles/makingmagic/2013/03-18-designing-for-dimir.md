@@ -2,7 +2,6 @@
 id: bq2gddxj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-18-designing-for-dimir
 title: Designing for Dimir
 published: '2013-03-18'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 5jyagsan
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-18-countdown-to-tenth-edition-2
 title: Countdown to Tenth Edition 2
 published: '2007-06-18'
 column_slug: feature

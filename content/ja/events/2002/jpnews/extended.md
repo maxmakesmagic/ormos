@@ -2,7 +2,6 @@
 id: 8vthmfmd
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/extended
 title: Extendedフォーマットの変更について
 published: null
 column_slug: null

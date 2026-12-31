@@ -2,7 +2,6 @@
 id: 0fjr9r8h
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/07-31-story-time
 title: Story Time
 published: '2003-07-31'
 column_slug: houseofcards

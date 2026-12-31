@@ -2,7 +2,6 @@
 id: nhnv86s8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-12-mono-green-poison
 title: Mono-Green Poison
 published: '2010-11-12'
 column_slug: daily-deck

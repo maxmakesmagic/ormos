@@ -2,7 +2,6 @@
 id: gsg462ng
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-18-elvish-clancaller
 title: Elvish Clancaller
 published: '2018-06-18'
 column_slug: card-preview

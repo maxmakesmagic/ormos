@@ -2,7 +2,6 @@
 id: apxvwe4d
 kind: event
 lang: en
-path: /en/events/2007/ennat06/2007-uk-nationals-announcement
 title: 2007 UK Nationals Announcement
 published: null
 column_slug: null

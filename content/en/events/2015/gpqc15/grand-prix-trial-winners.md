@@ -2,7 +2,6 @@
 id: tq906xb1
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/grand-prix-trial-winners
 title: Grand Prix Trial Winners
 published: '2015-10-24'
 column_slug: null

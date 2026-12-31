@@ -2,7 +2,6 @@
 id: 7cepxjqg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-29-twisted-reflections
 title: Twisted Reflections
 published: '2008-05-29'
 column_slug: arcana

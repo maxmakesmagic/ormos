@@ -2,7 +2,6 @@
 id: 2axp43h2
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-04-ninth-edition-theme-deck-5
 title: 'Ninth Edition Theme Deck #5'
 published: '2005-04-04'
 column_slug: arcana

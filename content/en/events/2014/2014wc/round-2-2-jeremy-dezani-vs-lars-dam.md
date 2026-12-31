@@ -2,7 +2,6 @@
 id: 9vxmwrzg
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-2-2-jeremy-dezani-vs-lars-dam
 title: 'ROUND 2: (2) JÉRÉMY DEZANI VS. LARS DAM'
 published: '2014-12-02'
 column_slug: null

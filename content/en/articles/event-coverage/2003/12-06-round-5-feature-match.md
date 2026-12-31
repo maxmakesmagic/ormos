@@ -2,7 +2,6 @@
 id: 43321wmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-06-round-5-feature-match
 title: 'Round 5 Feature Match:'
 published: '2003-12-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3ycvqa43
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/7-vs
 title: 'ラウンド 7: 平林 和哉 vs. 彌永 淳也'
 published: null
 column_slug: null

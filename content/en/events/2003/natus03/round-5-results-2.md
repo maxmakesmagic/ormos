@@ -2,7 +2,6 @@
 id: rb1n5hzg
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-5-results-2
 title: Round 5 Results
 published: null
 column_slug: null

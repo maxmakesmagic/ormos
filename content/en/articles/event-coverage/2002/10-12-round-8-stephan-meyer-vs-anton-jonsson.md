@@ -2,7 +2,6 @@
 id: 12g3thjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-8-stephan-meyer-vs-anton-jonsson
 title: 'Round 8: Stephan Meyer vs. Anton Jonsson'
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y1ac6awr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-quarterfinals-serenity-supreme
 title: 'Quarterfinals: Serenity Supreme'
 published: '2013-02-17'
 column_slug: event-coverage

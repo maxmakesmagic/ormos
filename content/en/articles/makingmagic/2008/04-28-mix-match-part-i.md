@@ -2,7 +2,6 @@
 id: hht20q1j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/04-28-mix-match-part-i
 title: Mix & Match, Part I
 published: '2008-04-28'
 column_slug: makingmagic

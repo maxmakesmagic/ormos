@@ -2,7 +2,6 @@
 id: zw3dkjda
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-13-where-to-find-theros-beyond-death-previews
 title: Where to Find Theros Beyond Death Previews
 published: '2019-12-13'
 column_slug: feature

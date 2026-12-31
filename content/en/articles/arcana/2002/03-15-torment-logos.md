@@ -2,7 +2,6 @@
 id: 1tvn4z00
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-15-torment-logos
 title: Torment logos
 published: '2002-03-15'
 column_slug: arcana

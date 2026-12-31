@@ -2,7 +2,6 @@
 id: 4zs67dtc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-western-australia
 title: '2004 Champs: Western Australia'
 published: '2004-10-28'
 column_slug: event-coverage

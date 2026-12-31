@@ -2,7 +2,6 @@
 id: npp72466
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-8-satoshi-nakamura-vs-tsuyoshi-fujita
 title: 'Round 8: Satoshi Nakamura vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

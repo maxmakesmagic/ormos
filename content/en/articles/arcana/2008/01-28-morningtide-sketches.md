@@ -2,7 +2,6 @@
 id: k4jc64xy
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-28-morningtide-sketches
 title: Morningtide Sketches
 published: '2008-01-28'
 column_slug: arcana

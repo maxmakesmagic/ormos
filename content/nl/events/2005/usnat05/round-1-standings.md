@@ -2,7 +2,6 @@
 id: 43vt7780
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

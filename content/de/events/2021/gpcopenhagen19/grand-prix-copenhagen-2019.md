@@ -2,7 +2,6 @@
 id: mckrdvhg
 kind: event
 lang: de
-path: /de/events/2021/gpcopenhagen19/grand-prix-copenhagen-2019
 title: Grand Prix Copenhagen 2019
 published: '2019-06-17'
 column_slug: null

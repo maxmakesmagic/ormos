@@ -2,7 +2,6 @@
 id: s592zw36
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-06-spell-queller
 title: Spell Queller
 published: '2016-07-06'
 column_slug: feature

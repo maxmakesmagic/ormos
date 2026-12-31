@@ -2,7 +2,6 @@
 id: j3s8jn5w
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/top-8-profiles
 title: Top 8 Profiles
 published: '2016-10-30'
 column_slug: null

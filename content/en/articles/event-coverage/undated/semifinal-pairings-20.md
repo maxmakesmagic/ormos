@@ -2,7 +2,6 @@
 id: krg2kj32
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-20
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

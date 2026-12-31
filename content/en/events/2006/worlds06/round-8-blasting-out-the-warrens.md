@@ -2,7 +2,6 @@
 id: qbjes49t
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-8-blasting-out-the-warrens
 title: 'Round 8: Blasting Out The Warrens'
 published: null
 column_slug: null

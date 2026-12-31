@@ -2,7 +2,6 @@
 id: fv1y7c2e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-26-a-curious-kind-of-devotion
 title: A Curious Kind of Devotion
 published: '2013-11-26'
 column_slug: daily-deck

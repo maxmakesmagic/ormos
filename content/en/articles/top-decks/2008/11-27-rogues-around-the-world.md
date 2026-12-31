@@ -2,7 +2,6 @@
 id: 5q6dcze3
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/11-27-rogues-around-the-world
 title: Rogues around the World
 published: '2008-11-27'
 column_slug: top-decks

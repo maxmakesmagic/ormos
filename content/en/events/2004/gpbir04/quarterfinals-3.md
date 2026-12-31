@@ -2,7 +2,6 @@
 id: mt7a5pph
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/quarterfinals-3
 title: 'Quarterfinals:'
 published: null
 column_slug: null

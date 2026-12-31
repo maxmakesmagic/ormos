@@ -2,7 +2,6 @@
 id: 2b89djj8
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-14-spot-the-scan
 title: Spot the Scan!
 published: '2008-07-14'
 column_slug: arcana

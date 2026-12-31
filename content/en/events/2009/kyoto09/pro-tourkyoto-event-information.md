@@ -2,7 +2,6 @@
 id: t8v57tbe
 kind: event
 lang: en
-path: /en/events/2009/kyoto09/pro-tourkyoto-event-information
 title: Pro Tour–Kyoto Event Information
 published: '2009-01-06'
 column_slug: null

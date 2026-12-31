@@ -2,7 +2,6 @@
 id: 25svgevc
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-06-05'
 column_slug: null

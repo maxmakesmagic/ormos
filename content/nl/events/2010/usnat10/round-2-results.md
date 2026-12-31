@@ -2,7 +2,6 @@
 id: bg5jbdj9
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-2-results
 title: Round 2 Results
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7y5r0a6n
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-03-12'
 column_slug: null

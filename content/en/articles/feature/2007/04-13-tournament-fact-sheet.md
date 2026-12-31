@@ -2,7 +2,6 @@
 id: gb3rnkfx
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-13-tournament-fact-sheet
 title: Tournament Fact Sheet
 published: '2007-04-13'
 column_slug: feature

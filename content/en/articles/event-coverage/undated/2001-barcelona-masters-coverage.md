@@ -2,7 +2,6 @@
 id: wz424ew3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-barcelona-masters-coverage
 title: 2001 Barcelona Masters Coverage
 published: null
 column_slug: event-coverage

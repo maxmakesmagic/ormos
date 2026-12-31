@@ -2,7 +2,6 @@
 id: 1byzer7j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-04-round-9-results
 title: Round 9 Results
 published: '2010-09-04'
 column_slug: event-coverage

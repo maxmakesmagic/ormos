@@ -2,7 +2,6 @@
 id: 9d0kdfey
 kind: event
 lang: en
-path: /en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle
 title: Qualifiers for Pro Tour Return to Ravnica in Seattle
 published: null
 column_slug: null

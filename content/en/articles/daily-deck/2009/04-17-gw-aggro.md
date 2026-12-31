@@ -2,7 +2,6 @@
 id: sjjrg5nq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-17-gw-aggro
 title: GW Aggro
 published: '2009-04-17'
 column_slug: daily-deck

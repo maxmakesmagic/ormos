@@ -2,7 +2,6 @@
 id: wdhbak32
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-23-avacyn-restored-chat-with-mark-rosewater-and-david-humpherys
 title: Avacyn Restored Chat with Mark Rosewater and David Humpherys
 published: '2012-04-23'
 column_slug: feature

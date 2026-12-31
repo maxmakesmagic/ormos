@@ -2,7 +2,6 @@
 id: xp0yv5c0
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/4-jelger-wiegersma-vs-tom-van-de-logt
 title: 'ラウンド 4: Jelger Wiegersma vs. Tom Van de Logt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qvfvwh36
 kind: event
 lang: en
-path: /en/events/2013/ptths13/pro-tour-theros-round-12-results
 title: Pro Tour Theros Round 12 Results
 published: '2013-10-12'
 column_slug: null

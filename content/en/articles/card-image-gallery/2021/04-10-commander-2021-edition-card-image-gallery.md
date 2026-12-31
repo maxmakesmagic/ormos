@@ -2,7 +2,6 @@
 id: 1f9s771t
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/04-10-commander-2021-edition-card-image-gallery
 title: Commander (2021 Edition) Card Image Gallery
 published: '2021-04-10'
 column_slug: card-image-gallery

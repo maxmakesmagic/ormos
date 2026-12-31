@@ -2,7 +2,6 @@
 id: pv1ryvde
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-variations-on-standard-b-x-devotion-midrange
 title: 'VARIATIONS ON STANDARD: B/X DEVOTION/MIDRANGE'
 published: '2014-03-22'
 column_slug: feature

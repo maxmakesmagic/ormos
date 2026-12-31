@@ -2,7 +2,6 @@
 id: fqgdv4xx
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-24-pro-tour-qualifier-list
 title: Pro Tour Qualifier List
 published: '2012-02-24'
 column_slug: feature

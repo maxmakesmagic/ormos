@@ -2,7 +2,6 @@
 id: xjbwzmxv
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-24-2009-vintage-championship-top-8-deck-lists-2
 title: 2009 Vintage Championship Top 8 Deck Lists
 published: '2009-08-24'
 column_slug: feature

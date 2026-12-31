@@ -2,7 +2,6 @@
 id: hxpn53z6
 kind: event
 lang: en
-path: /en/events/2008/okayama08/grand-prixokayama
 title: Grand Prix–Okayama
 published: null
 column_slug: null

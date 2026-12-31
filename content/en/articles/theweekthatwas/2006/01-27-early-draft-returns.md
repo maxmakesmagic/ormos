@@ -2,7 +2,6 @@
 id: 275fc65v
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/01-27-early-draft-returns
 title: Early Draft Returns
 published: '2006-01-27'
 column_slug: theweekthatwas

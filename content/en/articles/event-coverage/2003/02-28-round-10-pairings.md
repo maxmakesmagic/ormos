@@ -2,7 +2,6 @@
 id: ffzgqmws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-10-pairings
 title: Round 10 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 47dt0whr
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-05-magic-online-announcements-april-5-2016
 title: Magic Online Announcements April 5, 2016
 published: '2016-04-05'
 column_slug: magiconline

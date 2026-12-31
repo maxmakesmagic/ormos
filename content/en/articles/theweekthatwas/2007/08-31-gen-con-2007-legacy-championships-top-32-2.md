@@ -2,7 +2,6 @@
 id: g25prg8b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/08-31-gen-con-2007-legacy-championships-top-32-2
 title: Gen Con 2007 Legacy Championships Top 32
 published: '2007-08-31'
 column_slug: theweekthatwas

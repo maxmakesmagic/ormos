@@ -2,7 +2,6 @@
 id: 2k0kbqdh
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/07-09-decks-of-the-week-7-9-2009
 title: 'Decks of the Week: 7/9/2009'
 published: '2009-07-09'
 column_slug: decks-of-the-week

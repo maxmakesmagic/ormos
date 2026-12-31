@@ -2,7 +2,6 @@
 id: 8ascyn1n
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/08-25-2016-magic-world-championship-next-week
 title: 2016 Magic World Championship Next Week!
 published: '2016-08-25'
 column_slug: organized-play

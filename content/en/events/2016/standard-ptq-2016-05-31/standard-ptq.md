@@ -2,7 +2,6 @@
 id: 475vtqv2
 kind: event
 lang: en
-path: /en/events/2016/standard-ptq-2016-05-31/standard-ptq
 title: Standard PTQ
 published: '2016-05-30'
 column_slug: null

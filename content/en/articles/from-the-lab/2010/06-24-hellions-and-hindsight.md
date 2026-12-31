@@ -2,7 +2,6 @@
 id: avs5gfpy
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/06-24-hellions-and-hindsight
 title: Hellions and Hindsight
 published: '2010-06-24'
 column_slug: from-the-lab

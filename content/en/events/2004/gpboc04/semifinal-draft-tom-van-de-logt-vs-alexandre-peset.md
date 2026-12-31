@@ -2,7 +2,6 @@
 id: cs4veqsa
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/semifinal-draft-tom-van-de-logt-vs-alexandre-peset
 title: 'Semifinal Draft: Tom van de Logt vs. Alexandre Peset'
 published: null
 column_slug: null

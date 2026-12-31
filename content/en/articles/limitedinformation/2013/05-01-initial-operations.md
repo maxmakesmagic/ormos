@@ -2,7 +2,6 @@
 id: n059asdb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-01-initial-operations
 title: Initial Operations
 published: '2013-05-01'
 column_slug: limitedinformation

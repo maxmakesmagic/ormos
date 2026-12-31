@@ -2,7 +2,6 @@
 id: ceq7419s
 kind: event
 lang: en
-path: /en/events/2016/gpabq16/fact-sheet-grand-prix-albuquerque-2016
 title: FACT SHEET GRAND PRIX ALBUQUERQUE 2016
 published: null
 column_slug: null

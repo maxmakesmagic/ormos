@@ -2,7 +2,6 @@
 id: vexpam61
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-4-pods-3
 title: Round 4 Pods
 published: null
 column_slug: null

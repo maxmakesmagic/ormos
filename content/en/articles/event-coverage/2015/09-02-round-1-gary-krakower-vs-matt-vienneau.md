@@ -2,7 +2,6 @@
 id: y4gtr82e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-gary-krakower-vs-matt-vienneau
 title: 'Round 1: Gary Krakower vs. Matt Vienneau'
 published: '2015-09-02'
 column_slug: event-coverage

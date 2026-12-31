@@ -2,7 +2,6 @@
 id: jtth1j4y
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-3-blue-results
 title: Grand Prix-Florence Round 3 Blue Results
 published: '2010-11-27'
 column_slug: null

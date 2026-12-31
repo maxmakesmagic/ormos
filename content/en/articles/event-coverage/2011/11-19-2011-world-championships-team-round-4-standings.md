@@ -2,7 +2,6 @@
 id: azm2bspj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-2011-world-championships-team-round-4-standings
 title: 2011 World Championships Team Round 4 Standings
 published: '2011-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hn3eecdb
 kind: article
 lang: ja
-path: /ja/articles/arcana/2004/12-09-hn3eecdb
 title: 神河謀叛スニークプレビュー
 published: '2004-12-09'
 column_slug: arcana

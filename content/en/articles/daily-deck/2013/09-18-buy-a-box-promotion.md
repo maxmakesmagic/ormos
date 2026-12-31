@@ -2,7 +2,6 @@
 id: 9ncy1a6m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-18-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2013-09-18'
 column_slug: daily-deck

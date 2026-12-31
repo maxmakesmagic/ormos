@@ -2,7 +2,6 @@
 id: a6d72n0c
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-25-d14-black-friday
 title: D14 Black Friday
 published: '2013-11-25'
 column_slug: arcana

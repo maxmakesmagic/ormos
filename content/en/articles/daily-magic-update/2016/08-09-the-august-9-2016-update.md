@@ -2,7 +2,6 @@
 id: kfpcms4x
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/08-09-the-august-9-2016-update
 title: The August 9, 2016 Update
 published: '2016-08-09'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: 3pnhfby0
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-22-homelands-the-making-of-a-magic-expansion
 title: 'Homelands: The Making of a Magic Expansion'
 published: '2011-08-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nzc4vx9a
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-5-standings-4
 title: Round 5 Standings
 published: null
 column_slug: null

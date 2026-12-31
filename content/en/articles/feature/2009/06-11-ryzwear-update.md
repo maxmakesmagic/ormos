@@ -2,7 +2,6 @@
 id: 6tshmf54
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-11-ryzwear-update
 title: RYZWear Update!
 published: '2009-06-11'
 column_slug: feature

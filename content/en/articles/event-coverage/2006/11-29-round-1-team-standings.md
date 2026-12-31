@@ -2,7 +2,6 @@
 id: vpbgx613
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-1-team-standings
 title: Round 1 Team Standings
 published: '2006-11-29'
 column_slug: event-coverage

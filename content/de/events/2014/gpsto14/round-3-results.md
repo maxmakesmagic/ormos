@@ -2,7 +2,6 @@
 id: becs06y6
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-10-25'
 column_slug: null

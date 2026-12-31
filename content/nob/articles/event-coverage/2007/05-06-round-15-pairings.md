@@ -2,7 +2,6 @@
 id: p6dwq3ms
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/05-06-round-15-pairings
 title: Round 15 Pairings
 published: '2007-05-06'
 column_slug: event-coverage

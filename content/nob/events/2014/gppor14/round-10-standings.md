@@ -2,7 +2,6 @@
 id: gzsxnjmv
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-08-10'
 column_slug: null

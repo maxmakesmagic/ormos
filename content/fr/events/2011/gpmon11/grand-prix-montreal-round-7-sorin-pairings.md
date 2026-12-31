@@ -2,7 +2,6 @@
 id: 17dzmhf2
 kind: event
 lang: fr
-path: /fr/events/2011/gpmon11/grand-prix-montreal-round-7-sorin-pairings
 title: Grand Prix Montreal Round 7 "Sorin" Pairings
 published: '2011-09-17'
 column_slug: null

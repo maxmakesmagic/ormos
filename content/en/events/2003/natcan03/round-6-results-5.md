@@ -2,7 +2,6 @@
 id: cjpxkdm6
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-6-results-5
 title: Round 6 Results
 published: null
 column_slug: null

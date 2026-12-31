@@ -2,7 +2,6 @@
 id: ve846f4v
 kind: event
 lang: nl
-path: /nl/events/2009/ptaus09/2009-pro-touraustin-round-10-results
 title: '2009 Pro Tour–Austin: Round 10 Results'
 published: '2009-10-16'
 column_slug: null

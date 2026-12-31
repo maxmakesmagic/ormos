@@ -2,7 +2,6 @@
 id: xnrcw4wf
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-7-standings
 title: Grand Prix Kansas City Round 7 Standings
 published: '2013-07-06'
 column_slug: null

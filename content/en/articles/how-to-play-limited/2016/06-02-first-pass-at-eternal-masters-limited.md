@@ -2,7 +2,6 @@
 id: 21qn3p07
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/06-02-first-pass-at-eternal-masters-limited
 title: First Pass at Eternal Masters Limited
 published: '2016-06-02'
 column_slug: how-to-play-limited

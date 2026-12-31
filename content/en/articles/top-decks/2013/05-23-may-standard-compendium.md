@@ -2,7 +2,6 @@
 id: v5ryb80j
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-23-may-standard-compendium
 title: May Standard Compendium
 published: '2013-05-23'
 column_slug: top-decks

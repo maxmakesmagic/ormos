@@ -2,7 +2,6 @@
 id: bfpj7m3r
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/07-16-the-level-1-magic-player
 title: The Level 1 Magic Player
 published: '2008-07-16'
 column_slug: buildingonabudget

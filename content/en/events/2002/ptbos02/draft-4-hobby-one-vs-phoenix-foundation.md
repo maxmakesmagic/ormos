@@ -2,7 +2,6 @@
 id: 1p4d0nqf
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-4-hobby-one-vs-phoenix-foundation
 title: 'Draft 4: Hobby One vs. Phoenix Foundation'
 published: null
 column_slug: null

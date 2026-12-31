@@ -2,7 +2,6 @@
 id: jdc1gc31
 kind: event
 lang: en
-path: /en/events/2006/worlds06/semifinals-hard-knock-life
 title: 'Semifinals: Hard-Knock Life'
 published: null
 column_slug: null

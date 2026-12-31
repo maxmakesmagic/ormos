@@ -2,7 +2,6 @@
 id: 692mgzzk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-24-round-9-standings
 title: Round 9 Standings
 published: '2008-02-24'
 column_slug: event-coverage

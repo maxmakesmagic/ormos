@@ -2,7 +2,6 @@
 id: vxd0h12e
 kind: event
 lang: en
-path: /en/events/2015/gputr15/king-of-the-hill-summary
 title: King of the Hill Summary
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jbxv35gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-9-tom-guevin-vs-noah-boeken
 title: 'Round 9: Tom Guevin vs. Noah Boeken'
 published: '2002-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c16k571g
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-01-31'
 column_slug: null

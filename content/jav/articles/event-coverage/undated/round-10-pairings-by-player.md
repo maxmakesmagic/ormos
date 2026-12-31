@@ -2,7 +2,6 @@
 id: qjry8618
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-10-pairings-by-player
 title: Round 10 Pairings by Player
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 93hwr10m
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-16-the-robot-rumble
 title: 'Round 16: The Robot Rumble'
 published: '2012-10-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6yp37sve
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-08-14'
 column_slug: null

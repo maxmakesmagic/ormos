@@ -2,7 +2,6 @@
 id: kehx81w0
 kind: event
 lang: en
-path: /en/events/2005/mi05/ruel-aten-capture-final-fan-votes
 title: Ruel, Aten Capture Final Fan Votes
 published: null
 column_slug: null

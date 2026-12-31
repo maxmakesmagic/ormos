@@ -2,7 +2,6 @@
 id: mmpnjzq8
 kind: event
 lang: de
-path: /de/events/2011/frnat11/france-nationals-round-13-results
 title: 'France Nationals: Round 13 Results'
 published: '2011-07-23'
 column_slug: null

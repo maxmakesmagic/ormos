@@ -2,7 +2,6 @@
 id: fxgsmht7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-29-coverage-of-2003-australia-nationals
 title: Coverage of 2003 Australia Nationals
 published: '2003-04-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4a9ez011
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-31-mtg-digital-main-quicklinks
 title: mtg_digital_main_quicklinks
 published: '2008-07-31'
 column_slug: feature

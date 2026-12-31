@@ -2,7 +2,6 @@
 id: zpxbht0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-feature-teams-legacy-metagame-breakdown
 title: 'Feature: Teams Legacy Metagame Breakdown'
 published: '2010-12-10'
 column_slug: event-coverage

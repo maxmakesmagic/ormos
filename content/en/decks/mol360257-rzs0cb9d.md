@@ -2,7 +2,6 @@
 id: rzs0cb9d
 kind: deck
 lang: en
-path: /en/decks/mol360257-rzs0cb9d
 title: Magic Online Premier Event Top 8 Decklists (mol360257)
 published: null
 event_code: null

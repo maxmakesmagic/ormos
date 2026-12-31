@@ -2,7 +2,6 @@
 id: s2sxgmnc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-1-standings
 title: Round 1 Standings
 published: '2006-07-22'
 column_slug: event-coverage

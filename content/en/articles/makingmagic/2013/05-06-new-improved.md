@@ -2,7 +2,6 @@
 id: 6bf25heq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-06-new-improved
 title: New & Improved
 published: '2013-05-06'
 column_slug: makingmagic

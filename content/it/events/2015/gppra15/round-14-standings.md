@@ -2,7 +2,6 @@
 id: d1f4nq14
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-08-30'
 column_slug: null

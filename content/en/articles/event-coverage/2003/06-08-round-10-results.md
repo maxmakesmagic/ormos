@@ -2,7 +2,6 @@
 id: wn6brbwv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-10-results
 title: Round 10 Results
 published: '2003-06-08'
 column_slug: event-coverage

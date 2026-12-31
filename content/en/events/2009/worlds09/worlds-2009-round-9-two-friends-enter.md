@@ -2,7 +2,6 @@
 id: 9qxyczjg
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-9-two-friends-enter
 title: 'Worlds 2009 Round 9: Two Friends Enter'
 published: '2009-11-20'
 column_slug: null

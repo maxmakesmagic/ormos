@@ -2,7 +2,6 @@
 id: c4pmwz5m
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

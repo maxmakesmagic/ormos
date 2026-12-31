@@ -2,7 +2,6 @@
 id: e72kp9h9
 kind: event
 lang: de
-path: /de/events/2014/gpmel14/grand-prix-melbourne-coverage-round-8-results
 title: Grand Prix Melbourne Coverage Round 8 Results
 published: '2014-03-01'
 column_slug: null

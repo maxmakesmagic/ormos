@@ -2,7 +2,6 @@
 id: j6g9ttv3
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/vs
 title: '準々決勝: 中村修平 vs. 小栗文明'
 published: null
 column_slug: null

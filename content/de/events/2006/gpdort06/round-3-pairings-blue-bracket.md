@@ -2,7 +2,6 @@
 id: 4173t8ns
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-3-pairings-blue-bracket
 title: 'Round 3: Pairings (Blue Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nx5168a8
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

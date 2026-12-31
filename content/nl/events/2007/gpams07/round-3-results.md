@@ -2,7 +2,6 @@
 id: b6a9t53w
 kind: event
 lang: nl
-path: /nl/events/2007/gpams07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

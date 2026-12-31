@@ -2,7 +2,6 @@
 id: tg9v3d1h
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-8
 title: Magic Online Championship Series - 2010 Season 8
 published: null
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: y53dxq3r
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-27-tournament-information
 title: Tournament Information
 published: '2007-06-27'
 column_slug: feature

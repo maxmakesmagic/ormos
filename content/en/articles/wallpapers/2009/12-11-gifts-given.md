@@ -2,7 +2,6 @@
 id: tdb430ry
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/12-11-gifts-given
 title: Gifts Given
 published: '2009-12-11'
 column_slug: wallpapers

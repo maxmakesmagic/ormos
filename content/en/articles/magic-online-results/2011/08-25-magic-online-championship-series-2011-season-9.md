@@ -2,7 +2,6 @@
 id: pexnzzbw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/08-25-magic-online-championship-series-2011-season-9
 title: Magic Online Championship Series - 2011 Season 9
 published: '2011-08-25'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: majmd2gz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-draft-1-pods
 title: Draft 1 Pods
 published: '2003-05-08'
 column_slug: event-coverage

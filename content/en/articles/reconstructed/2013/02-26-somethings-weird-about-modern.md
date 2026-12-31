@@ -2,7 +2,6 @@
 id: kpn1qb5b
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/02-26-somethings-weird-about-modern
 title: Something's Weird About Modern
 published: '2013-02-26'
 column_slug: reconstructed

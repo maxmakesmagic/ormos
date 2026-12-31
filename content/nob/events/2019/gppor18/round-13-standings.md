@@ -2,7 +2,6 @@
 id: 3q3k7247
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-13-standings
 title: Round 13 Standings
 published: '2018-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q0hzm9h0
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/final-standings
 title: Final Standings
 published: null
 column_slug: null

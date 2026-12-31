@@ -2,7 +2,6 @@
 id: vnwdf899
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-02-innistrad-midnight-hunt-mechanics
 title: 'Innistrad: Midnight Hunt Mechanics'
 published: '2021-09-02'
 column_slug: feature

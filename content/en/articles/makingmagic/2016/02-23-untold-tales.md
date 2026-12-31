@@ -2,7 +2,6 @@
 id: rx7hc3en
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/02-23-untold-tales
 title: Untold Tales
 published: '2016-02-23'
 column_slug: makingmagic

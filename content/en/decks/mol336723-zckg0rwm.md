@@ -2,7 +2,6 @@
 id: zckg0rwm
 kind: deck
 lang: en
-path: /en/decks/mol336723-zckg0rwm
 title: Magic Online Premier Event Top 8 Decklists (mol336723)
 published: null
 event_code: null

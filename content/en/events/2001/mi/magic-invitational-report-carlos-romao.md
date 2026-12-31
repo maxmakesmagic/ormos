@@ -2,7 +2,6 @@
 id: xgg22s6y
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-carlos-romao
 title: 'Magic Invitational Report: Carlos Romao'
 published: '2002-12-17'
 column_slug: null

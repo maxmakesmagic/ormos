@@ -2,7 +2,6 @@
 id: 0kekgyd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-tourney-recap
 title: Tourney Recap
 published: '2000-01-01'
 column_slug: event-coverage

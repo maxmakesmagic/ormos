@@ -2,7 +2,6 @@
 id: h15g6ck7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-pro-tour-new-york-1999day-1-scenes
 title: Pro Tour-New York 1999Day 1 Scenes
 published: '2015-12-16'
 column_slug: event-coverage

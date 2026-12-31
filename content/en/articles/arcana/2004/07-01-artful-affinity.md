@@ -2,7 +2,6 @@
 id: c5kx3kyz
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-01-artful-affinity
 title: Artful affinity
 published: '2004-07-01'
 column_slug: arcana

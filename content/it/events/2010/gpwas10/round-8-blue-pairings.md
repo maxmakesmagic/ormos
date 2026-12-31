@@ -2,7 +2,6 @@
 id: wp70bht5
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-8-blue-pairings
 title: Round 8 Blue Pairings
 published: '2010-05-22'
 column_slug: null

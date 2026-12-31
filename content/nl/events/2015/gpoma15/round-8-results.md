@@ -2,7 +2,6 @@
 id: v4f70887
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-01-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7mywxyht
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-drafting-simic
 title: Drafting Simic
 published: '2013-02-16'
 column_slug: feature

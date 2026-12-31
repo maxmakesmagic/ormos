@@ -2,7 +2,6 @@
 id: e87wkwe8
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-07-27'
 column_slug: null

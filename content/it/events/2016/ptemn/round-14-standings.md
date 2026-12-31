@@ -2,7 +2,6 @@
 id: sn71j2ne
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-08-06'
 column_slug: null

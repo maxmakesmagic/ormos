@@ -2,7 +2,6 @@
 id: 0vsp0dg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-11-amiel-tenenbaum-vs-antonio-fernandez
 title: 'Round 11: Amiel Tenenbaum vs. Antonio Fernandez'
 published: '2003-02-23'
 column_slug: event-coverage

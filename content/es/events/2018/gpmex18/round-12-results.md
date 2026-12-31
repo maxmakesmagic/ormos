@@ -2,7 +2,6 @@
 id: g2h1ebca
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-12-results
 title: Round 12 Results
 published: '2018-10-04'
 column_slug: null

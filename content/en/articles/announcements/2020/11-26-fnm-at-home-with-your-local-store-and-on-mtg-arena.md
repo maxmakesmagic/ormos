@@ -2,7 +2,6 @@
 id: bb75czte
 kind: article
 lang: en
-path: /en/articles/announcements/2020/11-26-fnm-at-home-with-your-local-store-and-on-mtg-arena
 title: FNM at Home, With Your Local Store, And on MTG Arena
 published: '2020-11-26'
 column_slug: announcements

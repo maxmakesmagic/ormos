@@ -2,7 +2,6 @@
 id: d1ara2zx
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/12-11-magic-online-announcements-december-11-2018
 title: Magic Online Announcements, December 11, 2018
 published: '2018-12-11'
 column_slug: magiconline

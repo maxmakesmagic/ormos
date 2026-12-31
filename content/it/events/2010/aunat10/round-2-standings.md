@@ -2,7 +2,6 @@
 id: 31b4v8ey
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-2-standings
 title: Round 2 Standings
 published: '2010-07-23'
 column_slug: null

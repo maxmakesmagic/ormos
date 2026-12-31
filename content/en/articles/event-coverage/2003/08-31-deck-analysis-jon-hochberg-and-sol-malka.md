@@ -2,7 +2,6 @@
 id: 62apc7rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-deck-analysis-jon-hochberg-and-sol-malka
 title: 'Deck Analysis: Jon Hochberg and Sol Malka'
 published: '2003-08-31'
 column_slug: event-coverage

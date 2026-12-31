@@ -2,7 +2,6 @@
 id: ehb3njv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-9-feature-match-masayuki-higashino-v-ken-kiyota
 title: 'Round 9 Feature Match: Masayuki Higashino v. Ken Kiyota'
 published: '2002-10-12'
 column_slug: event-coverage

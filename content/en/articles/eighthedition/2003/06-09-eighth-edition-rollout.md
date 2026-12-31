@@ -2,7 +2,6 @@
 id: 6yf20rrz
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-09-eighth-edition-rollout
 title: Eighth Edition Rollout
 published: '2003-06-09'
 column_slug: eighthedition

@@ -2,7 +2,6 @@
 id: tbr7p56k
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-6-stephane-manaranche-vs-xavier-petit
 title: Round 6 - Stephane Manaranche vs. Xavier Petit
 published: '2000-01-01'
 column_slug: event-coverage

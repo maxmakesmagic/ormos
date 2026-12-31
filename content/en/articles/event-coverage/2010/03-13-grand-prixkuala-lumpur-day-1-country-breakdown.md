@@ -2,7 +2,6 @@
 id: n0nkwtdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-day-1-country-breakdown
 title: 'Grand Prix–Kuala Lumpur: Day 1 Country Breakdown'
 published: '2010-03-13'
 column_slug: event-coverage

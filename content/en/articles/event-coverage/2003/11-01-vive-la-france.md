@@ -2,7 +2,6 @@
 id: 0hfgwsqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-vive-la-france
 title: Vive La France
 published: '2003-11-01'
 column_slug: event-coverage

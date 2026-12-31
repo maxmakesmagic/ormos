@@ -2,7 +2,6 @@
 id: djxnwnwe
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-djxnwnwe
 title: Top 8 Decklists
 published: 2017-05-14
 event_code: null

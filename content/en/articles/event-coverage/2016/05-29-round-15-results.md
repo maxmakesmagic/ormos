@@ -2,7 +2,6 @@
 id: 3h0x9fqv
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-29-round-15-results
 title: ROUND 15 RESULTS
 published: '2016-05-29'
 column_slug: event-coverage

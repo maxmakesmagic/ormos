@@ -2,7 +2,6 @@
 id: 8f0ghcsy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-vs
 title: 'Round 4: 岡本 尋 VS. 黒田 正城'
 published: '2000-01-01'
 column_slug: event-coverage

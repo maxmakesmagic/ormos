@@ -2,7 +2,6 @@
 id: vssknc7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sealed-deck-1-team-deadguy
 title: 'Sealed Deck #1: Team Deadguy'
 published: null
 column_slug: event-coverage

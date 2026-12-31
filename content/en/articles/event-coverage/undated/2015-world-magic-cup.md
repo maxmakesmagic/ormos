@@ -2,7 +2,6 @@
 id: 42cfmj97
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-world-magic-cup
 title: 2015 WORLD MAGIC CUP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cj10598a
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-21-magic-online-announcements-august-21-2018
 title: Magic Online Announcements, August 21, 2018
 published: '2018-08-21'
 column_slug: magiconline

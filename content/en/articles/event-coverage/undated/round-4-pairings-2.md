@@ -2,7 +2,6 @@
 id: 7004bwb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-pairings-2
 title: Round 4 Pairings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: prmk03bk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-15-grand-prix-montreal-2014-round-9-pairings
 title: GRAND PRIX MONTREAL 2014 ROUND 9 PAIRINGS
 published: '2014-03-15'
 column_slug: uncategorised

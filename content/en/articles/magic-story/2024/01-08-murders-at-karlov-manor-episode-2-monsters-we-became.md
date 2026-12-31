@@ -2,7 +2,6 @@
 id: zcz96qp1
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-08-murders-at-karlov-manor-episode-2-monsters-we-became
 title: 'Murders at Karlov Manor | Episode 2: Monsters We Became'
 published: '2024-01-08'
 column_slug: magic-story

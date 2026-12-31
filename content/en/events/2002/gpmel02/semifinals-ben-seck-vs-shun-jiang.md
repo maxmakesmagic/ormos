@@ -2,7 +2,6 @@
 id: pfr9p8ms
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/semifinals-ben-seck-vs-shun-jiang
 title: 'Semifinals: Ben Seck vs. Shun Jiang'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y06gd4ka
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/04-13-grand-prix-nagoya-2014-coverage-round-11-results
 title: Grand Prix Nagoya 2014 Coverage Round 11 Results
 published: '2014-04-13'
 column_slug: event-coverage

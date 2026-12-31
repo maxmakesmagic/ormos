@@ -2,7 +2,6 @@
 id: php5b19b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-24-a-la-mode
 title: À La Mode
 published: '2014-02-24'
 column_slug: makingmagic

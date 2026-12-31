@@ -2,7 +2,6 @@
 id: mfpp5afz
 kind: event
 lang: en
-path: /en/events/2014/ptm15/because-it-matters
 title: BECAUSE IT MATTERS
 published: '2014-08-04'
 column_slug: null

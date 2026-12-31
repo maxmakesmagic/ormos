@@ -2,7 +2,6 @@
 id: vx11757e
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: null
 column_slug: null

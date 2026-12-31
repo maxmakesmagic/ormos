@@ -2,7 +2,6 @@
 id: 1njhbqct
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/07-06-summer-blockbusters-and-sleeper-hits
 title: Summer Blockbusters (and Sleeper Hits)
 published: '2012-07-06'
 column_slug: theweekthatwas

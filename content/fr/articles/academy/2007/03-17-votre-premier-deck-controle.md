@@ -2,7 +2,6 @@
 id: p3nhxzcy
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/03-17-votre-premier-deck-controle
 title: Votre premier deck Contrôle
 published: '2007-03-17'
 column_slug: academy

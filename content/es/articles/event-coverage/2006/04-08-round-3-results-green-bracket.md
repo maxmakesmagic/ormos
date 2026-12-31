@@ -2,7 +2,6 @@
 id: c4ag285k
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/04-08-round-3-results-green-bracket
 title: Round 3 Results (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

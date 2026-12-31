@@ -2,7 +2,6 @@
 id: 3ez5dkk4
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/2002-grand-prix-sapporo-day-2-decks
 title: 2002 Grand Prix Sapporo Day 2 Decks
 published: null
 column_slug: null

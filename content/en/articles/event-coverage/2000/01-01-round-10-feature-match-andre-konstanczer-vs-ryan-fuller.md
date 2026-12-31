@@ -2,7 +2,6 @@
 id: wwvczyx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-andre-konstanczer-vs-ryan-fuller
 title: 'Round 10 Feature Match: André Konstanczer vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

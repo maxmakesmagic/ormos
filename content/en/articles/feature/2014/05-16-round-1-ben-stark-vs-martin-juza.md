@@ -2,7 +2,6 @@
 id: 3bz3ss1g
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-round-1-ben-stark-vs-martin-juza
 title: 'ROUND 1: BEN STARK VS. MARTIN JUZA'
 published: '2014-05-16'
 column_slug: feature

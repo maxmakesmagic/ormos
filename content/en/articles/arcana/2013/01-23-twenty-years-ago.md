@@ -2,7 +2,6 @@
 id: 13jt4byf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-23-twenty-years-ago
 title: Twenty Years Ago
 published: '2013-01-23'
 column_slug: arcana

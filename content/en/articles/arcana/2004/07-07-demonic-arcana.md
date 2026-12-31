@@ -2,7 +2,6 @@
 id: hnjrt6t4
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-07-demonic-arcana
 title: Demonic Arcana
 published: '2004-07-07'
 column_slug: arcana

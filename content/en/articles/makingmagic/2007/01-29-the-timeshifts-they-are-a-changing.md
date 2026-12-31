@@ -2,7 +2,6 @@
 id: 7qxfvdd1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/01-29-the-timeshifts-they-are-a-changing
 title: The Timeshifts They Are a Changing
 published: '2007-01-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: cw36yhjb
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-14-standings
 title: Grand Prix Prague Round 14 Standings
 published: '2011-05-21'
 column_slug: null

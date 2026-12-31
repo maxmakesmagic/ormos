@@ -2,7 +2,6 @@
 id: 7mbacr4m
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-13-tenth-edition-token-art
 title: Tenth Edition Token Art
 published: '2007-09-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: z52vz8c5
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-02-11'
 column_slug: null

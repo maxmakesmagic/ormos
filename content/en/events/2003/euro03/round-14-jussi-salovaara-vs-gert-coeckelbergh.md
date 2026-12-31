@@ -2,7 +2,6 @@
 id: mfgkaaec
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-14-jussi-salovaara-vs-gert-coeckelbergh
 title: 'Round 14: Jussi Salovaara vs. Gert Coeckelbergh'
 published: null
 column_slug: null

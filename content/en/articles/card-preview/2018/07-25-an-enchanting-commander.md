@@ -2,7 +2,6 @@
 id: s0wcrcmb
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-25-an-enchanting-commander
 title: An Enchanting Commander
 published: '2018-07-25'
 column_slug: card-preview

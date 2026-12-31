@@ -2,7 +2,6 @@
 id: 1ctrfdav
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/11-08-boxing-day
 title: Boxing Day
 published: '2011-11-08'
 column_slug: seriousfun

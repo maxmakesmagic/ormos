@@ -2,7 +2,6 @@
 id: mkt1de9e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-2-ancient-kavus-vs-team-outland-2002
 title: 'Round 2: Ancient Kavus vs. Team Outland 2002'
 published: '2002-09-27'
 column_slug: event-coverage

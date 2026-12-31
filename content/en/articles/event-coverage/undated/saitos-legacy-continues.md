@@ -2,7 +2,6 @@
 id: ye84hw62
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/saitos-legacy-continues
 title: Saito's Legacy Continues!
 published: null
 column_slug: event-coverage

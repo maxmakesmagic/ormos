@@ -2,7 +2,6 @@
 id: jsmmjvpd
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-01-bane-of-the-living
 title: Bane of the Living
 published: '2003-04-01'
 column_slug: arcana

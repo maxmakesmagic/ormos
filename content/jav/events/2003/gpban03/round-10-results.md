@@ -2,7 +2,6 @@
 id: kfpjy3sx
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

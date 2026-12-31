@@ -2,7 +2,6 @@
 id: 66dnrh7b
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-3-results-green-bracket
 title: Round 3 Results (Green Bracket)
 published: null
 column_slug: null

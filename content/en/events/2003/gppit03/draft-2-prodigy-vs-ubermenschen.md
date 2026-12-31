@@ -2,7 +2,6 @@
 id: p9xbqdts
 kind: event
 lang: en
-path: /en/events/2003/gppit03/draft-2-prodigy-vs-ubermenschen
 title: 'Draft 2: Prodigy vs. Ubermenschen'
 published: null
 column_slug: null

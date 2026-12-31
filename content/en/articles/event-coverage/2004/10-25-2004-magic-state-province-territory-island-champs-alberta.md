@@ -2,7 +2,6 @@
 id: kkr018cb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-magic-state-province-territory-island-champs-alberta
 title: '2004 Magic State/Province/ Territory/Island Champs: Alberta'
 published: '2004-10-25'
 column_slug: event-coverage

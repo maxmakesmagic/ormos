@@ -2,7 +2,6 @@
 id: xr462kc7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-draft-1-phoenix-foundation-vs-outland
 title: 'Draft 1: Phoenix Foundation vs. Outland'
 published: '2002-03-14'
 column_slug: event-coverage

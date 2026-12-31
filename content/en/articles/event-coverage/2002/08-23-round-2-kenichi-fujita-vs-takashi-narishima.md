@@ -2,7 +2,6 @@
 id: wg3fgnwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-round-2-kenichi-fujita-vs-takashi-narishima
 title: 'Round 2: Ken''ichi Fujita vs. Takashi Narishima'
 published: '2002-08-23'
 column_slug: event-coverage

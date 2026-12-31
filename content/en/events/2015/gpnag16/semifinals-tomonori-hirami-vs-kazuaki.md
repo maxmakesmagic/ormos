@@ -2,7 +2,6 @@
 id: mbp7wwf1
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/semifinals-tomonori-hirami-vs-kazuaki
 title: 'Semifinals: Tomonori Hirami vs. Kazuaki'
 published: '2016-01-31'
 column_slug: null

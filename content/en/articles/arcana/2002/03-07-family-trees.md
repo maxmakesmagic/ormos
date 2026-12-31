@@ -2,7 +2,6 @@
 id: j4f6bsvy
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-07-family-trees
 title: Family trees
 published: '2002-03-07'
 column_slug: arcana

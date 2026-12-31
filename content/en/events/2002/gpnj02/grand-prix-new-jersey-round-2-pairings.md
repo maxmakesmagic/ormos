@@ -2,7 +2,6 @@
 id: wxexe50z
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-2-pairings
 title: Grand Prix New Jersey Round 2 Pairings
 published: null
 column_slug: null

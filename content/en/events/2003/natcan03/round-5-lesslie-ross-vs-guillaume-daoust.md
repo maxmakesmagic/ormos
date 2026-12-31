@@ -2,7 +2,6 @@
 id: h30nhprh
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-5-lesslie-ross-vs-guillaume-daoust
 title: 'Round 5: Lesslie Ross vs. Guillaume Daoust'
 published: null
 column_slug: null

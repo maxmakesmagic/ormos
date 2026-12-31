@@ -2,7 +2,6 @@
 id: p7r1zw3h
 kind: event
 lang: nl
-path: /nl/events/2015/gpatc15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-05-09'
 column_slug: null

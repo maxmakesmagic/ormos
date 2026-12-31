@@ -2,7 +2,6 @@
 id: xpm14s2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2005-10-28'
 column_slug: event-coverage

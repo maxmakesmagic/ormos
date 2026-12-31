@@ -2,7 +2,6 @@
 id: cgznw7w1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/04-01-round-8-standings
 title: Round 8 Standings
 published: '2007-04-01'
 column_slug: event-coverage

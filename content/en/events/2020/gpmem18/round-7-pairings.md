@@ -2,7 +2,6 @@
 id: xhxc47h3
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-02-21'
 column_slug: null

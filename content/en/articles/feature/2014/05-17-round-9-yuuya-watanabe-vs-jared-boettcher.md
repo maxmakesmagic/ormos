@@ -2,7 +2,6 @@
 id: 96ypyrvy
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-9-yuuya-watanabe-vs-jared-boettcher
 title: 'ROUND 9: YUUYA WATANABE VS. JARED BOETTCHER'
 published: '2014-05-17'
 column_slug: feature

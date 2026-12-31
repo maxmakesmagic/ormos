@@ -2,7 +2,6 @@
 id: 4wq5r0w6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/11-04-daxos-the-returned
 title: Daxos, the Returned
 published: '2015-11-04'
 column_slug: wallpapers

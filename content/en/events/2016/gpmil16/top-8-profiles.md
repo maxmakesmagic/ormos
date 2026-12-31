@@ -2,7 +2,6 @@
 id: f1ywbnkg
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-12-11'
 column_slug: null

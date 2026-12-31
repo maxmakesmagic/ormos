@@ -2,7 +2,6 @@
 id: zxyd97pc
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

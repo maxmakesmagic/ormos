@@ -2,7 +2,6 @@
 id: qvwatcy5
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-1-jace-to-the-face
 title: 'Round 1: Jace to the Face'
 published: '2009-02-27'
 column_slug: null

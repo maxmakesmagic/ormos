@@ -2,7 +2,6 @@
 id: 1yd1ddcr
 kind: event
 lang: en
-path: /en/events/2020/pauper-format-playoff-2019-07-01/pauper-format-playoff
 title: Pauper Format Playoff
 published: '2019-07-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0gh9xq0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-feature-quarterfinals-bitter-enemies
 title: '2008 Worlds Feature - Quarterfinals: Bitter Enemies'
 published: '2008-12-14'
 column_slug: event-coverage

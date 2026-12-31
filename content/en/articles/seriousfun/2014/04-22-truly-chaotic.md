@@ -2,7 +2,6 @@
 id: m0220w4d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/04-22-truly-chaotic
 title: Truly Chaotic
 published: '2014-04-22'
 column_slug: seriousfun

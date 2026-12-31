@@ -2,7 +2,6 @@
 id: 81nvfnd3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/06-19-duels-and-the-planeswalkers-2013-official-terms
 title: Duels and the Planeswalkers 2013 Official Terms
 published: '2012-06-19'
 column_slug: latestdevelopments

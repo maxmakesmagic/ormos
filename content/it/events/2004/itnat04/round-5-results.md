@@ -2,7 +2,6 @@
 id: ck3vs7a9
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

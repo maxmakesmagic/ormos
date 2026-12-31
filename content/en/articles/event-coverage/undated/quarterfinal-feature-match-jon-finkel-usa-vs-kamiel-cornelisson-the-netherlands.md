@@ -2,7 +2,6 @@
 id: g5wt584s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-jon-finkel-usa-vs-kamiel-cornelisson-the-netherlands
 title: 'Quarterfinal Feature Match: Jon Finkel (USA) vs. Kamiel Cornelisson (The Netherlands)'
 published: null
 column_slug: event-coverage

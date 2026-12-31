@@ -2,7 +2,6 @@
 id: ehgn02xc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-championships-2008
 title: Regional Championships 2008
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e5ds9y0t
 kind: event
 lang: en
-path: /en/events/2003/neworleans03/2003-pro-tournew-orleans-invitation-list
 title: 2003 Pro Tour–New Orleans Invitation List
 published: null
 column_slug: null

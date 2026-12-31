@@ -2,7 +2,6 @@
 id: 5rhmrp65
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/08-09-limited-pointing-conclusion
 title: 'Limited Pointing: Conclusion'
 published: '2004-08-09'
 column_slug: limitedinformation

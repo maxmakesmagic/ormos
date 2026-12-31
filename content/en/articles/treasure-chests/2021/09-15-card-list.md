@@ -2,7 +2,6 @@
 id: hgk12f2e
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2021/09-15-card-list
 title: 'Magic Online Treasure Chests: September 15, 2021'
 column_slug: treasure-chests
 column: Treasure Chests

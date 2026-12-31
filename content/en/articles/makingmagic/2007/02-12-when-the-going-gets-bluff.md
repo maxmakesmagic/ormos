@@ -2,7 +2,6 @@
 id: hdq78gk0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/02-12-when-the-going-gets-bluff
 title: When the Going Gets Bluff
 published: '2007-02-12'
 column_slug: makingmagic

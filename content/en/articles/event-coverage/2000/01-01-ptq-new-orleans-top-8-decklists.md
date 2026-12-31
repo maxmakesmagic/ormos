@@ -2,7 +2,6 @@
 id: hcy49w4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-ptq-new-orleans-top-8-decklists
 title: PTQ New Orleans Top 8 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

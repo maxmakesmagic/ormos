@@ -2,7 +2,6 @@
 id: tpz3aa4z
 kind: event
 lang: en
-path: /en/events/2009/regionals09/2009-regionals-37
 title: 2009 Regionals
 published: null
 column_slug: null

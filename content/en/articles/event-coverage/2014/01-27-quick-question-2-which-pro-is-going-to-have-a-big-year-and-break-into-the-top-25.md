@@ -2,7 +2,6 @@
 id: c8ft4j6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-27-quick-question-2-which-pro-is-going-to-have-a-big-year-and-break-into-the-top-25
 title: 'Quick Question #2: Which Pro is going to have a big year, and break into the
   Top 25 Rankings'
 published: '2014-01-27'

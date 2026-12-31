@@ -2,7 +2,6 @@
 id: h4xj82tg
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/12-vs-jordan-berkowitz
 title: 'ラウンド 12: 鹿島彰浩 vs. Jordan Berkowitz'
 published: null
 column_slug: null

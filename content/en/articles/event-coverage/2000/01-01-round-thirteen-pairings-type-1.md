@@ -2,7 +2,6 @@
 id: yg40ajb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-thirteen-pairings-type-1
 title: Round Thirteen Pairings (Type 1)
 published: '2000-01-01'
 column_slug: event-coverage

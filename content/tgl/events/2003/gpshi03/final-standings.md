@@ -2,7 +2,6 @@
 id: d9qnjq2k
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/final-standings
 title: Final Standings
 published: null
 column_slug: null

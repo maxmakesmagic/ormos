@@ -2,7 +2,6 @@
 id: kzh1jkfa
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/02-28-halfway-marks
 title: Halfway Marks
 published: '2014-02-28'
 column_slug: theweekthatwas

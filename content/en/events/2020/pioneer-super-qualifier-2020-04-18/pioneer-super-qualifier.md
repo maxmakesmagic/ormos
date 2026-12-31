@@ -2,7 +2,6 @@
 id: eehdndjv
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-04-18/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-04-18'
 column_slug: null

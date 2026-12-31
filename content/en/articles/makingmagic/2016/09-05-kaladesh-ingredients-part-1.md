@@ -2,7 +2,6 @@
 id: jx154fyr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/09-05-kaladesh-ingredients-part-1
 title: Kaladesh Ingredients, Part 1
 published: '2016-09-05'
 column_slug: makingmagic

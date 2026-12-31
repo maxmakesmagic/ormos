@@ -2,7 +2,6 @@
 id: 1nf4d6xs
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-2-victor-van-den-broek-vs-jens-thoren
 title: 'Round 2: Victor van den Broek vs. Jens Thoren'
 published: null
 column_slug: null

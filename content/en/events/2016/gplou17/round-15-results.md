@@ -2,7 +2,6 @@
 id: 18b8r2pe
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-01-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8j9zbvj6
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-13-assault-on-new-phyrexia-episode-2-unstable-foundations
 title: 'Assault on New Phyrexia | Episode 2: Unstable Foundations'
 published: '2023-01-13'
 column_slug: magic-story

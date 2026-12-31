@@ -2,7 +2,6 @@
 id: cdsy2twp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/chandra-nalaar
 title: Chandra Nalaar
 published: null
 column_slug: uncategorised

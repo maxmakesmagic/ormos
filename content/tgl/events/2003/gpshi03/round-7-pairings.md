@@ -2,7 +2,6 @@
 id: 1absbtxg
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

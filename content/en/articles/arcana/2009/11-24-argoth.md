@@ -2,7 +2,6 @@
 id: csxx7enw
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-24-argoth
 title: Argoth
 published: '2009-11-24'
 column_slug: arcana

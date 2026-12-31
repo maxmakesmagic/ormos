@@ -2,7 +2,6 @@
 id: 4kcxhxrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-3-alex-shvartsman-vs-zvi-mowshowitz
 title: 'Round 3: Alex Shvartsman vs Zvi Mowshowitz'
 published: '2003-05-02'
 column_slug: event-coverage

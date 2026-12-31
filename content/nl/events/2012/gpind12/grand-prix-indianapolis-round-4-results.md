@@ -2,7 +2,6 @@
 id: n4c1mhta
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-4-results
 title: Grand Prix Indianapolis Round 4 Results
 published: '2012-03-10'
 column_slug: null

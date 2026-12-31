@@ -2,7 +2,6 @@
 id: m40vk9qz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-1-results
 title: Grand Prix Atlanta Round 1 Results
 published: '2012-06-30'
 column_slug: event-coverage

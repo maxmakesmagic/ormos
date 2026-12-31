@@ -2,7 +2,6 @@
 id: df4sajmm
 kind: event
 lang: nob
-path: /nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-8-standings
 title: Grand Prix Salt Lake City Round 8 Standings
 published: '2012-03-31'
 column_slug: null

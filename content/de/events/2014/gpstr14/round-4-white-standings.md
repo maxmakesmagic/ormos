@@ -2,7 +2,6 @@
 id: xzqjspx8
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-4-white-standings
 title: ROUND 4 WHITE STANDINGS
 published: '2014-11-29'
 column_slug: null

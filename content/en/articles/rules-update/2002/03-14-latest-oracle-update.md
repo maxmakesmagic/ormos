@@ -2,7 +2,6 @@
 id: 5x02fykr
 kind: article
 lang: en
-path: /en/articles/rules-update/2002/03-14-latest-oracle-update
 title: Latest Oracle Update
 published: '2002-03-14'
 column_slug: rules-update

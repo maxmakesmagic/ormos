@@ -2,7 +2,6 @@
 id: 4a1pzq25
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-26-prisoner-of-the-skep-or-how-i-encountered-the-sliversand-lived-to-tell-the-tale
 title: Prisoner of the Skep; or, How I Encountered the Slivers—and Lived to Tell the
   Tale!
 published: '2013-06-26'

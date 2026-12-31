@@ -2,7 +2,6 @@
 id: 87ap67ga
 kind: event
 lang: sna
-path: /sna/events/2003/gpshi03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

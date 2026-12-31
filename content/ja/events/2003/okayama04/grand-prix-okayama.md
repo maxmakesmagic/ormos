@@ -2,7 +2,6 @@
 id: g1xtfkdn
 kind: event
 lang: ja
-path: /ja/events/2003/okayama04/grand-prix-okayama
 title: グランプリ岡山
 published: null
 column_slug: null

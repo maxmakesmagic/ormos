@@ -2,7 +2,6 @@
 id: fw5x67ft
 kind: event
 lang: es
-path: /es/events/2018/gpbar18/round-14-results
 title: Round 14 Results
 published: '2018-06-29'
 column_slug: null

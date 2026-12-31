@@ -2,7 +2,6 @@
 id: 8g0j94cr
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-5-feature-match-anton-jonsson-vs-osyp-lebedowicz
 title: 'Round 5 Feature Match: Anton Jonsson vs. Osyp Lebedowicz'
 published: null
 column_slug: null

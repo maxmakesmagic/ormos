@@ -2,7 +2,6 @@
 id: 7xnqp20h
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-23-wallpaper-of-the-week-near-death-experience
 title: 'Wallpaper of the Week: Near-Death Experience'
 published: '2010-04-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0gy3xgzj
 kind: event
 lang: en
-path: /en/events/2017/2017wc/standings-by-format
 title: Standings by Format
 published: '2017-10-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8d47dejs
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2018-03-19/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-03-19'
 column_slug: null

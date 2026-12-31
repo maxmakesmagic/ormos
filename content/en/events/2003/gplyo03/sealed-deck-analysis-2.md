@@ -2,7 +2,6 @@
 id: sfav1d61
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/sealed-deck-analysis-2
 title: Sealed Deck Analysis
 published: null
 column_slug: null

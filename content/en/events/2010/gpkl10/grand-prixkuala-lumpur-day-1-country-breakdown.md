@@ -2,7 +2,6 @@
 id: dr9gsqz5
 kind: event
 lang: en
-path: /en/events/2010/gpkl10/grand-prixkuala-lumpur-day-1-country-breakdown
 title: 'Grand Prix–Kuala Lumpur: Day 1 Country Breakdown'
 published: '2010-03-13'
 column_slug: null

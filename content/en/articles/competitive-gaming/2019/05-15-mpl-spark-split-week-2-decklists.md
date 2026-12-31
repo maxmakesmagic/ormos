@@ -2,7 +2,6 @@
 id: yme47y7t
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-15-mpl-spark-split-week-2-decklists
 title: MPL Spark Split Week 2 Decklists
 published: '2019-05-15'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: zt885wyb
 kind: deck
 lang: en
-path: /en/decks/21-23-match-point-decklists-zt885wyb
 title: 21-23 Match Point Decklists
 published: 2018-11-11
 event_code: null

@@ -2,7 +2,6 @@
 id: 87zft9t8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/12-05-do-the-twist
 title: Do the Twist
 published: '2002-12-05'
 column_slug: houseofcards

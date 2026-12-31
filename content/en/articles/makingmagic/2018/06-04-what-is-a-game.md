@@ -2,7 +2,6 @@
 id: 5zgr7gk0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/06-04-what-is-a-game
 title: What Is a Game?
 published: '2018-06-04'
 column_slug: makingmagic

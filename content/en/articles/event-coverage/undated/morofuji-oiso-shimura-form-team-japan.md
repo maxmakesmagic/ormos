@@ -2,7 +2,6 @@
 id: dj0vg550
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/morofuji-oiso-shimura-form-team-japan
 title: Morofuji, Oiso, Shimura Form Team Japan
 published: null
 column_slug: event-coverage

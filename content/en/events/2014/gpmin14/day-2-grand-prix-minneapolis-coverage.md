@@ -2,7 +2,6 @@
 id: ewbm11vz
 kind: event
 lang: en
-path: /en/events/2014/gpmin14/day-2-grand-prix-minneapolis-coverage
 title: Day 2 Grand Prix Minneapolis Coverage
 published: '2014-05-11'
 column_slug: null

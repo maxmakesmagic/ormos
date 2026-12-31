@@ -2,7 +2,6 @@
 id: d8408wgx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/02-14-the-m-files-born-of-the-gods
 title: 'The M Files: Born of the Gods'
 published: '2014-02-14'
 column_slug: latestdevelopments

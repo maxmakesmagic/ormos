@@ -2,7 +2,6 @@
 id: 6e25tk4a
 kind: event
 lang: en
-path: /en/events/2003/ky03/semifinals-adam-yang-vs-brett-reliford
 title: 'Semifinals: Adam Yang vs. Brett Reliford'
 published: null
 column_slug: null

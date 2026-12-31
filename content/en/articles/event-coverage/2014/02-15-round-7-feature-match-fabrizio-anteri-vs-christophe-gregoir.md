@@ -2,7 +2,6 @@
 id: 0bg503wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-7-feature-match-fabrizio-anteri-vs-christophe-gregoir
 title: Round 7 Feature Match – Fabrizio Anteri vs. Christophe Gregoir
 published: '2014-02-15'
 column_slug: event-coverage

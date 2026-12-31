@@ -2,7 +2,6 @@
 id: fjkxhsve
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-04-04/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-04-04'
 column_slug: null

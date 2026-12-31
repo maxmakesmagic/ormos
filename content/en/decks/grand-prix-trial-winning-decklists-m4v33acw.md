@@ -2,7 +2,6 @@
 id: m4v33acw
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-m4v33acw
 title: Grand Prix Trial Winning Decklists
 published: 2015-10-10
 event_code: null

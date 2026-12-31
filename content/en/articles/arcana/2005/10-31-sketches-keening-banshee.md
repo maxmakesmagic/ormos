@@ -2,7 +2,6 @@
 id: 8k410bqb
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-31-sketches-keening-banshee
 title: 'Sketches: Keening Banshee'
 published: '2005-10-31'
 column_slug: arcana

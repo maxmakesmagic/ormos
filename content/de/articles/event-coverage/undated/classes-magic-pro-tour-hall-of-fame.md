@@ -2,7 +2,6 @@
 id: 1f9tjdv5
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/classes-magic-pro-tour-hall-of-fame
 title: 'Classes : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2cdkxd4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-14-grand-prix-san-jose-round-14-pairings
 title: Grand Prix San Jose Round 14 Pairings
 published: '2012-10-14'
 column_slug: event-coverage

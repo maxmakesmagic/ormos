@@ -2,7 +2,6 @@
 id: m18msbmj
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-6-green-pairings
 title: Grand Prix Barcelona Round 6 Green Pairings
 published: '2011-03-26'
 column_slug: null

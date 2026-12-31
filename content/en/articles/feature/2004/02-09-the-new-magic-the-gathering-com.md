@@ -2,7 +2,6 @@
 id: 6bgzpncj
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-09-the-new-magic-the-gathering-com
 title: The New Magic The Gathering.com
 published: '2004-02-09'
 column_slug: feature

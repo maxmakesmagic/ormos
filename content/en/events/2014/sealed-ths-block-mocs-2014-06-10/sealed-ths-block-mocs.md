@@ -2,7 +2,6 @@
 id: 7hc28hw0
 kind: event
 lang: en
-path: /en/events/2014/sealed-ths-block-mocs-2014-06-10/sealed-ths-block-mocs
 title: Sealed THS Block MOCS
 published: '2014-06-10'
 column_slug: null

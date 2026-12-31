@@ -2,7 +2,6 @@
 id: m1767ajb
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-9-standings
 title: WHITE ROUND 9 STANDINGS
 published: '2014-03-09'
 column_slug: feature

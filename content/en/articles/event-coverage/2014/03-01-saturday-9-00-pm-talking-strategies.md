@@ -2,7 +2,6 @@
 id: t5d4vrd4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-9-00-pm-talking-strategies
 title: Saturday, 9:00 pm - Talking Strategies
 published: '2014-03-01'
 column_slug: event-coverage

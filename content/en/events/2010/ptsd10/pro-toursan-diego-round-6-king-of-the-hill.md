@@ -2,7 +2,6 @@
 id: jdtx429n
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-6-king-of-the-hill
 title: 'Pro Tour–San Diego Round 6: King of the Hill'
 published: '2010-02-19'
 column_slug: null

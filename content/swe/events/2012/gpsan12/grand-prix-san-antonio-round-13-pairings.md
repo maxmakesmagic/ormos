@@ -2,7 +2,6 @@
 id: ekpxd93x
 kind: event
 lang: swe
-path: /swe/events/2012/gpsan12/grand-prix-san-antonio-round-13-pairings
 title: Grand Prix San Antonio Round 13 Pairings
 published: '2012-11-25'
 column_slug: null

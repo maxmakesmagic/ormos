@@ -2,7 +2,6 @@
 id: qfaxkagm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/01-23-drafting-golgari-staring-at-insects
 title: 'Drafting Golgari: Staring At Insects'
 published: '2006-01-23'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: twx2pb16
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-1-standings
 title: Round 1 Standings
 published: '2004-06-10'
 column_slug: event-coverage

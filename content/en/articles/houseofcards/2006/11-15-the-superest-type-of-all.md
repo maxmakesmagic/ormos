@@ -2,7 +2,6 @@
 id: gr7spcxk
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/11-15-the-superest-type-of-all
 title: The Superest Type of All
 published: '2006-11-15'
 column_slug: houseofcards

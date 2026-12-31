@@ -2,7 +2,6 @@
 id: 593gbnes
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-11-standard-champs-659226114
 title: 'Standard Champs #659226114'
 published: '2014-01-11'
 column_slug: magic-online-results

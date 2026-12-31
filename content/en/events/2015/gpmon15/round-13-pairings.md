@@ -2,7 +2,6 @@
 id: y7y2p0a9
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-07-05'
 column_slug: null

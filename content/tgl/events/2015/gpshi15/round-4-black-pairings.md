@@ -2,7 +2,6 @@
 id: czybgxp2
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-4-black-pairings
 title: ROUND 4 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

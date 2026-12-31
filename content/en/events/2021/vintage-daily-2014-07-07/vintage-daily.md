@@ -2,7 +2,6 @@
 id: rtfk5974
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2014-07-07/vintage-daily
 title: Vintage Daily
 published: '2014-07-07'
 column_slug: null

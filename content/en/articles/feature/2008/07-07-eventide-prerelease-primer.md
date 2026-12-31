@@ -2,7 +2,6 @@
 id: 1mapmpg1
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-07-eventide-prerelease-primer
 title: Eventide Prerelease Primer
 published: '2008-07-07'
 column_slug: feature

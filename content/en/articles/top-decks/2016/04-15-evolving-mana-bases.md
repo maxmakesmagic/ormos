@@ -2,7 +2,6 @@
 id: a63c2q3g
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/04-15-evolving-mana-bases
 title: Evolving Mana Bases
 published: '2016-04-15'
 column_slug: top-decks

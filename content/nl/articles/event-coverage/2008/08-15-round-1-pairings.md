@@ -2,7 +2,6 @@
 id: g8yp66nq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-15-round-1-pairings
 title: Round 1 Pairings
 published: '2008-08-15'
 column_slug: event-coverage

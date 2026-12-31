@@ -2,7 +2,6 @@
 id: h7tk25nb
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-goings-on
 title: 'Wise Words: Goings On'
 published: '2003-03-21'
 column_slug: null

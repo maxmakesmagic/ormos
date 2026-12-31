@@ -2,7 +2,6 @@
 id: 4pkh9kgf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/07-15-constraints-and-defaults
 title: Constraints and Defaults
 published: '2019-07-15'
 column_slug: makingmagic

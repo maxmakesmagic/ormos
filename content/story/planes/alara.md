@@ -2,7 +2,6 @@
 id: 5sa2s8g2
 kind: story
 lang: en
-path: /story/planes/alara
 title: ALARA
 published: null
 authors: []

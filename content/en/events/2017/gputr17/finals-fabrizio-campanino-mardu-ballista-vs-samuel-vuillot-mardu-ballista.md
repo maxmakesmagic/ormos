@@ -2,7 +2,6 @@
 id: a425sqs2
 kind: event
 lang: en
-path: /en/events/2017/gputr17/finals-fabrizio-campanino-mardu-ballista-vs-samuel-vuillot-mardu-ballista
 title: 'Finals: Fabrizio Campanino (Mardu Ballista) vs. Samuel Vuillot (Mardu Ballista)'
 published: '2017-02-26'
 column_slug: null

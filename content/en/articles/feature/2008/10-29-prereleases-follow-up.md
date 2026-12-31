@@ -2,7 +2,6 @@
 id: 98145b50
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-29-prereleases-follow-up
 title: Prereleases Follow-Up
 published: '2008-10-29'
 column_slug: feature

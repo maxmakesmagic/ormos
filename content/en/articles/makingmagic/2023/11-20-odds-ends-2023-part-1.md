@@ -2,7 +2,6 @@
 id: swja9hj8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/11-20-odds-ends-2023-part-1
 title: 'Odds & Ends: 2023, Part 1'
 published: '2023-11-20'
 column_slug: makingmagic

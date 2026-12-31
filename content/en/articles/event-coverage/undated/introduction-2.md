@@ -2,7 +2,6 @@
 id: rhxf8zbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/introduction-2
 title: Introduction
 published: null
 column_slug: event-coverage

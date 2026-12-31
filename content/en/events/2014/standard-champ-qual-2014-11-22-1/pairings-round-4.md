@@ -2,7 +2,6 @@
 id: qy6fheq2
 kind: event
 lang: en
-path: /en/events/2014/standard-champ-qual-2014-11-22-1/pairings-round-4
 title: Pairings Round 4
 published: '2011-11-17'
 column_slug: null

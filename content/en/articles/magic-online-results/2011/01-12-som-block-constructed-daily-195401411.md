@@ -2,7 +2,6 @@
 id: 1kcpdwa2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-12-som-block-constructed-daily-195401411
 title: 'SOM Block Constructed Daily #195401411'
 published: '2011-01-12'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 0vchfnpc
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-10-magic-online-announcements-february-10-2015
 title: Magic Online Announcements February 10, 2015
 published: '2015-02-10'
 column_slug: magiconline

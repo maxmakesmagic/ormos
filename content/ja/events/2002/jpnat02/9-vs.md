@@ -2,7 +2,6 @@
 id: 51qcsqmc
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/9-vs
 title: ラウンド 9 森勝洋 vs. 鷲見和彦
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 806p6w8d
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-one-round-1-pairings
 title: Stage One Round 1 Pairings
 published: '2017-12-02'
 column_slug: null

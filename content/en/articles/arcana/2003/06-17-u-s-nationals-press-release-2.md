@@ -2,7 +2,6 @@
 id: vs8a1fe3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-17-u-s-nationals-press-release-2
 title: U.S. Nationals Press Release
 published: '2003-06-17'
 column_slug: arcana

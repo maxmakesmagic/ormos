@@ -2,7 +2,6 @@
 id: q71hh30n
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/09-26-secretly-sultai
 title: Secretly Sultai
 published: '2014-09-26'
 column_slug: theweekthatwas

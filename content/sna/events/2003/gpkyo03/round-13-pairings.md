@@ -2,7 +2,6 @@
 id: 1skh1jf2
 kind: event
 lang: sna
-path: /sna/events/2003/gpkyo03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

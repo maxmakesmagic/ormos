@@ -2,7 +2,6 @@
 id: xawgxsty
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-3-results-temur
 title: ROUND 3 RESULTS - TEMUR
 published: '2014-10-04'
 column_slug: null

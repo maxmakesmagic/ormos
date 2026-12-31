@@ -2,7 +2,6 @@
 id: hgqmbp2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-kai-budde-vs-brian-davis
 title: 'Round 9: Kai Budde vs. Brian Davis'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hrxrx21r
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/08-23-the-ballpark-at-otaria
 title: The Ballpark at Otaria
 published: '2007-08-23'
 column_slug: savortheflavor

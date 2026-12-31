@@ -2,7 +2,6 @@
 id: kxdervkx
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-round-13-hall-of-fame-showdown
 title: 'Round 13: Hall of Fame Showdown'
 published: '2012-10-20'
 column_slug: feature

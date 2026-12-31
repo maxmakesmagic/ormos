@@ -2,7 +2,6 @@
 id: 5kp7cwgz
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-04-08'
 column_slug: null

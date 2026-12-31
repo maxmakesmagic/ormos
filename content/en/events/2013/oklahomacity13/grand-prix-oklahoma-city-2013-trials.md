@@ -2,7 +2,6 @@
 id: fdftqnam
 kind: event
 lang: en
-path: /en/events/2013/oklahomacity13/grand-prix-oklahoma-city-2013-trials
 title: Grand Prix Oklahoma City 2013 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j020cd1m
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-13-pairings
 title: Grand Prix Verona Round 13 Pairings
 published: '2013-03-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nd41vb0e
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-23-varchild-betrayer-of-kjeldor
 title: Varchild, Betrayer of Kjeldor
 published: '2018-07-23'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: ac3w1h9t
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-7-standings
 title: Round 7 Standings
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mev3ghy9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/02-11-wizards-of-the-moon
 title: Wizards of the Moon
 published: '2005-02-11'
 column_slug: buildingonabudget

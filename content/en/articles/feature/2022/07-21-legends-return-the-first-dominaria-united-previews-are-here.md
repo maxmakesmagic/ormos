@@ -2,7 +2,6 @@
 id: fntny5jz
 kind: article
 lang: en
-path: /en/articles/feature/2022/07-21-legends-return-the-first-dominaria-united-previews-are-here
 title: 'Legends Return: The First Dominaria United Previews Are Here'
 published: '2022-07-21'
 column_slug: feature

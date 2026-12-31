@@ -2,7 +2,6 @@
 id: rdy7rxad
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-16-wallpaper-of-the-week-nyxathid
 title: 'Wallpaper of the Week: Nyxathid'
 published: '2009-01-16'
 column_slug: arcana

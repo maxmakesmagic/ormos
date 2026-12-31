@@ -2,7 +2,6 @@
 id: nqnw3ssz
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-17-tijuana-nights-2
 title: Tijuana Nights
 published: '2004-11-17'
 column_slug: arcana

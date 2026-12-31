@@ -2,7 +2,6 @@
 id: 2rnp7b5h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/05-23-grand-prix-barcelona-round-4-results-green-bracket
 title: 'Grand-Prix Barcelona: Round 4 Results (Green Bracket)'
 published: '2009-05-23'
 column_slug: event-coverage

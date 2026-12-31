@@ -2,7 +2,6 @@
 id: 9c1vacmv
 kind: event
 lang: en
-path: /en/events/2011/league-facts/avacyn-restored-league
 title: Avacyn Restored League
 published: null
 column_slug: null

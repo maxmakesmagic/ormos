@@ -2,7 +2,6 @@
 id: 0xybn346
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-alex-shvartsman-vs-richard-johnston
 title: 'Semifinal: Alex Shvartsman vs. Richard Johnston'
 published: '2000-01-01'
 column_slug: event-coverage

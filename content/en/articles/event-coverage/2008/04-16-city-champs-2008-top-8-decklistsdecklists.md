@@ -2,7 +2,6 @@
 id: gh6994n1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/04-16-city-champs-2008-top-8-decklistsdecklists
 title: 'City Champs 2008: Top 8 DecklistsDecklists'
 published: '2008-04-16'
 column_slug: event-coverage

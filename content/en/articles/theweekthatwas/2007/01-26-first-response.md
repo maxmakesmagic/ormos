@@ -2,7 +2,6 @@
 id: 5e22xvf1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/01-26-first-response
 title: First Response
 published: '2007-01-26'
 column_slug: theweekthatwas

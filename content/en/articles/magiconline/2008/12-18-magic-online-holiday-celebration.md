@@ -2,7 +2,6 @@
 id: 8fvzacdd
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/12-18-magic-online-holiday-celebration
 title: Magic Online Holiday Celebration
 published: '2008-12-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: q7kvh3vq
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/mexican-magic-the-sleeping-giant
 title: 'MEXICAN MAGIC: THE SLEEPING GIANT'
 published: '2015-01-31'
 column_slug: null

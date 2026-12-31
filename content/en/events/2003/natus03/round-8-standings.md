@@ -2,7 +2,6 @@
 id: 7k1sdjxm
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

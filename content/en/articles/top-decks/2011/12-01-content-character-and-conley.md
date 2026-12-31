@@ -2,7 +2,6 @@
 id: 5ft405an
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/12-01-content-character-and-conley
 title: Content, Character, and Conley
 published: '2011-12-01'
 column_slug: top-decks

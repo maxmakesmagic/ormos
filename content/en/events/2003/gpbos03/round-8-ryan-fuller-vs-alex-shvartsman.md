@@ -2,7 +2,6 @@
 id: an74t08g
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-8-ryan-fuller-vs-alex-shvartsman
 title: 'Round 8: Ryan Fuller vs. Alex Shvartsman'
 published: null
 column_slug: null

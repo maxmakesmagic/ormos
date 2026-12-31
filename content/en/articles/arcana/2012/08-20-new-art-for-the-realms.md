@@ -2,7 +2,6 @@
 id: 14jmx9n4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-20-new-art-for-the-realms
 title: New Art for the Realms
 published: '2012-08-20'
 column_slug: arcana

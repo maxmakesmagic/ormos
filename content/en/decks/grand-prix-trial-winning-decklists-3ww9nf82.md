@@ -2,7 +2,6 @@
 id: 3ww9nf82
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-3ww9nf82
 title: Grand Prix Trial Winning Decklists
 published: 2015-07-04
 event_code: null

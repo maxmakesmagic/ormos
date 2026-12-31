@@ -2,7 +2,6 @@
 id: t4gygd5w
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-05-wallpapers-of-wonder
 title: Wallpapers of Wonder
 published: '2004-04-05'
 column_slug: arcana

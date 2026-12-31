@@ -2,7 +2,6 @@
 id: dryabhf2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/11-23-pairings-results-standings
 title: Pairings, Results & Standings
 published: '2013-11-23'
 column_slug: event-coverage

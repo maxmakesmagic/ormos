@@ -2,7 +2,6 @@
 id: has5gdmk
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y9hfsfcz
 kind: event
 lang: en
-path: /en/events/2018/2018wc/road-to-the-world-championship-seth-manfield
 title: 'Road to the World Championship: Seth Manfield'
 published: '2018-09-23'
 column_slug: null

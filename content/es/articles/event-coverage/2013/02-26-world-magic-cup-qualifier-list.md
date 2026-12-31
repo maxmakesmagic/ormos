@@ -2,7 +2,6 @@
 id: g5dexwjt
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/02-26-world-magic-cup-qualifier-list
 title: World Magic Cup Qualifier List
 published: '2013-02-26'
 column_slug: event-coverage

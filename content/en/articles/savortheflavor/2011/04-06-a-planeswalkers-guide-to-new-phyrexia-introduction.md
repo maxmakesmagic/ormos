@@ -2,7 +2,6 @@
 id: m0zk7q2q
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/04-06-a-planeswalkers-guide-to-new-phyrexia-introduction
 title: 'A Planeswalker''s Guide to New Phyrexia: Introduction'
 published: '2011-04-06'
 column_slug: savortheflavor

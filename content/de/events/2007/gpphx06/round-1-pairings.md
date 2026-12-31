@@ -2,7 +2,6 @@
 id: 9jqbrbpw
 kind: event
 lang: de
-path: /de/events/2007/gpphx06/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

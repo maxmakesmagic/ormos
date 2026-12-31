@@ -2,7 +2,6 @@
 id: s4ama2ng
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qpbgeth3
 kind: event
 lang: dan
-path: /dan/events/2016/pauper-constructed-league-2016-11-05/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-11-05'
 column_slug: null

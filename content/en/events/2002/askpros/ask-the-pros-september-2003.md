@@ -2,7 +2,6 @@
 id: qaq978mp
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-september-2003
 title: Ask the Pros - September, 2003
 published: null
 column_slug: null

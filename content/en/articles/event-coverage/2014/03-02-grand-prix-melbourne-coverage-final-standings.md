@@ -2,7 +2,6 @@
 id: zsem4edd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-grand-prix-melbourne-coverage-final-standings
 title: Grand Prix Melbourne Coverage Final Standings
 published: '2014-03-02'
 column_slug: event-coverage

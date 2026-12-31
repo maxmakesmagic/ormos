@@ -2,7 +2,6 @@
 id: ra2t4gf1
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-28-new-standard-rdw
 title: New Standard RDW
 published: '2011-06-28'
 column_slug: feature

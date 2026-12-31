@@ -2,7 +2,6 @@
 id: yf9snk6k
 kind: event
 lang: nl
-path: /nl/events/2014/gpsyd14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-08-23'
 column_slug: null

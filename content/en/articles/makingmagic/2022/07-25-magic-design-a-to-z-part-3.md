@@ -2,7 +2,6 @@
 id: 13f15pzz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/07-25-magic-design-a-to-z-part-3
 title: Magic Design A to Z, Part 3
 published: '2022-07-25'
 column_slug: makingmagic

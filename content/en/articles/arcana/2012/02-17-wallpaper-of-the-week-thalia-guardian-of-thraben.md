@@ -2,7 +2,6 @@
 id: r184s9xk
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-17-wallpaper-of-the-week-thalia-guardian-of-thraben
 title: 'Wallpaper of the Week: Thalia, Guardian of Thraben'
 published: '2012-02-17'
 column_slug: arcana

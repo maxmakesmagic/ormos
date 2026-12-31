@@ -2,7 +2,6 @@
 id: pdxzhfb4
 kind: event
 lang: en
-path: /en/events/2015/sealed-dtk-block-champs-2015-06-21/sealed-dtk-block-champs
 title: Sealed DTK Block Champs
 published: '2015-06-21'
 column_slug: null

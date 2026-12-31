@@ -2,7 +2,6 @@
 id: d196mqq3
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-day-2-blog
 title: Grand Prix Salt Lake City Day 2 Blog
 published: '2012-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x61gvmj1
 kind: event
 lang: nl
-path: /nl/events/2020/pioneer-challenge-2020-09-21/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-09-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j4gskspd
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-13-culture-corner-shimenawa
 title: 'Culture Corner: Shimenawa'
 published: '2005-06-13'
 column_slug: arcana

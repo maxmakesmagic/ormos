@@ -2,7 +2,6 @@
 id: 461wxb5f
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-04-11'
 column_slug: null

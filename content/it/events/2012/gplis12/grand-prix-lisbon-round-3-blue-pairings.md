@@ -2,7 +2,6 @@
 id: 9se1h2d8
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-3-blue-pairings
 title: Grand Prix Lisbon Round 3 Blue Pairings
 published: '2012-12-01'
 column_slug: null

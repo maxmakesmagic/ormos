@@ -2,7 +2,6 @@
 id: fvs7bdrn
 kind: event
 lang: ja
-path: /ja/events/2005/ptnag05ja/komuro-finishes-the-rochester-2
 title: Komuro Finishes the Rochester
 published: null
 column_slug: null

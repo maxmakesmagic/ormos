@@ -2,7 +2,6 @@
 id: www4ncba
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

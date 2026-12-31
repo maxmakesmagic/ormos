@@ -2,7 +2,6 @@
 id: 7tnf4dm7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-31-round-12-results
 title: Round 12 Results
 published: '2005-07-31'
 column_slug: event-coverage

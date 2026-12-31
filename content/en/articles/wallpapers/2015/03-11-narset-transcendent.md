@@ -2,7 +2,6 @@
 id: 01epsqw9
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/03-11-narset-transcendent
 title: Narset Transcendent
 published: '2015-03-11'
 column_slug: wallpapers

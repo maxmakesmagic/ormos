@@ -2,7 +2,6 @@
 id: ccbynh67
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/08-11-wilds-of-eldraine-episode-4-ruby-and-the-frozen-heart
 title: 'Wilds of Eldraine | Episode 4: Ruby and the Frozen Heart'
 published: '2023-08-11'
 column_slug: magic-story

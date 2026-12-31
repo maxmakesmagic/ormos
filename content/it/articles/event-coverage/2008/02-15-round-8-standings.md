@@ -2,7 +2,6 @@
 id: a7vss2mx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-8-standings
 title: Round 8 Standings
 published: '2008-02-15'
 column_slug: event-coverage

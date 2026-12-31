@@ -2,7 +2,6 @@
 id: shbz5zk6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/09-21-style-guide-part-2
 title: Style Guide Part 2
 published: '2005-09-21'
 column_slug: savortheflavor

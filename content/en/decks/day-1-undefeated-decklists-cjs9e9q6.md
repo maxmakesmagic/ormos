@@ -2,7 +2,6 @@
 id: cjs9e9q6
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-cjs9e9q6
 title: Day 1 Undefeated Decklists
 published: 2015-11-01
 event_code: null

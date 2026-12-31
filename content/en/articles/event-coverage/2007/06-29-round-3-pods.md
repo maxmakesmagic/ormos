@@ -2,7 +2,6 @@
 id: btb5s6j5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-round-3-pods
 title: Round 3 Pods
 published: '2007-06-29'
 column_slug: event-coverage

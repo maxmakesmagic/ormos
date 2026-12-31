@@ -2,7 +2,6 @@
 id: gbsm8qzc
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/10-21-decks-of-the-week-10-21-2010
 title: 'Decks of the Week: 10/21/2010'
 published: '2010-10-21'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: zqngpq88
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-05-round-11-standings
 title: Round 11 Standings
 published: '2003-07-05'
 column_slug: event-coverage

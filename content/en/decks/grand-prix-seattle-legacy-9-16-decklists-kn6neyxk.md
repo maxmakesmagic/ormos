@@ -2,7 +2,6 @@
 id: kn6neyxk
 kind: deck
 lang: en
-path: /en/decks/grand-prix-seattle-legacy-9-16-decklists-kn6neyxk
 title: Grand Prix Seattle Legacy 9-16 Decklists
 published: 2018-04-08
 event_code: null

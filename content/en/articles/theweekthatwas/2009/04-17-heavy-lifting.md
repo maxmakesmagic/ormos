@@ -2,7 +2,6 @@
 id: c4exras7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/04-17-heavy-lifting
 title: Heavy Lifting
 published: '2009-04-17'
 column_slug: theweekthatwas

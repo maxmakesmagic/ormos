@@ -2,7 +2,6 @@
 id: q6f0zezv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-2002-grand-prix-cleveland-final-standings
 title: 2002 Grand Prix Cleveland Final Standings
 published: '2002-09-08'
 column_slug: event-coverage

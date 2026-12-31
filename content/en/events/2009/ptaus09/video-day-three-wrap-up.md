@@ -2,7 +2,6 @@
 id: 7p4fqr7p
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-day-three-wrap-up
 title: 'Video: Day Three Wrap-up'
 published: '2009-10-18'
 column_slug: null

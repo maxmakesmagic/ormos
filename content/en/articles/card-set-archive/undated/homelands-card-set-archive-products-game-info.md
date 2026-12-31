@@ -2,7 +2,6 @@
 id: pwn5gaj2
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/homelands-card-set-archive-products-game-info
 title: HOMELANDS - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

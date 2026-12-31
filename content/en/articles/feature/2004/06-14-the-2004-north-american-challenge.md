@@ -2,7 +2,6 @@
 id: k8qfykvd
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-14-the-2004-north-american-challenge
 title: The 2004 North American Challenge
 published: '2004-06-14'
 column_slug: feature

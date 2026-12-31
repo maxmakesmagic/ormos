@@ -2,7 +2,6 @@
 id: s5dp01qd
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-9-pairings
 title: 2011 Great Britain National Championship - Round 9 Pairings
 published: '2011-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0cqrfvd7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/01-06-grand-prix-denver-round-14-pairings
 title: Grand Prix Denver Round 14 Pairings
 published: '2013-01-06'
 column_slug: event-coverage

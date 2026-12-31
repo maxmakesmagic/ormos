@@ -2,7 +2,6 @@
 id: b5p28115
 kind: event
 lang: dan
-path: /dan/events/2020/brawl-league-2018-06-03/brawl-league
 title: Brawl League
 published: '2018-06-03'
 column_slug: null

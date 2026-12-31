@@ -2,7 +2,6 @@
 id: 4c7z7hgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-decks
 title: 'Decks:'
 published: '2004-03-27'
 column_slug: event-coverage

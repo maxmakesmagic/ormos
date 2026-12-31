@@ -2,7 +2,6 @@
 id: bvamzz20
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/06-01-my-favorite-things
 title: My Favorite Things
 published: '2020-06-01'
 column_slug: makingmagic

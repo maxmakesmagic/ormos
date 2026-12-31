@@ -2,7 +2,6 @@
 id: 0fj5q9ne
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-07-28'
 column_slug: null

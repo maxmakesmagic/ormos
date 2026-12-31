@@ -2,7 +2,6 @@
 id: th8xdqqy
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-01-30'
 column_slug: null

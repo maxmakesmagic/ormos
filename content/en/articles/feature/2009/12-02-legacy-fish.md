@@ -2,7 +2,6 @@
 id: 8sh3n4hc
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-02-legacy-fish
 title: Legacy Fish
 published: '2009-12-02'
 column_slug: feature

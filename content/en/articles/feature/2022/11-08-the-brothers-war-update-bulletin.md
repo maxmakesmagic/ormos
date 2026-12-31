@@ -2,7 +2,6 @@
 id: kmgdw6mm
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-08-the-brothers-war-update-bulletin
 title: The Brothers' War Update Bulletin
 published: '2022-11-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 16dxp9n2
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-01-konda-commander
 title: Konda Commander
 published: '2011-12-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c6tzm47r
 kind: event
 lang: nl
-path: /nl/events/2009/aunat09/round-10-results
 title: Round 10 Results
 published: '2009-07-18'
 column_slug: null

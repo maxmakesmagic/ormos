@@ -2,7 +2,6 @@
 id: 9et06trb
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/quick-questions-dragons-of-tarkir
 title: QUICK QUESTIONS - DRAGONS OF TARKIR
 published: '2015-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bp6kwyv6
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-07-grand-prix-oakland-event-information
 title: Grand Prix Oakland Event Information
 published: '2013-06-07'
 column_slug: feature

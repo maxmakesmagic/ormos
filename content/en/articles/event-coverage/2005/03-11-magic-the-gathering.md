@@ -2,7 +2,6 @@
 id: wn6s9m3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2005-03-11'
 column_slug: event-coverage

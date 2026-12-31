@@ -2,7 +2,6 @@
 id: 27pay60p
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/semifinal-piotr-gogowski-vs-magnus-lantto
 title: 'SEMIFINAL: PIOTR GŁOGOWSKI VS. MAGNUS LANTTO'
 published: '2014-12-14'
 column_slug: null

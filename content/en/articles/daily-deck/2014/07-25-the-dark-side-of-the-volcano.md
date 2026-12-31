@@ -2,7 +2,6 @@
 id: 9eacgabs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-25-the-dark-side-of-the-volcano
 title: The Dark Side of the Volcano
 published: '2014-07-25'
 column_slug: daily-deck

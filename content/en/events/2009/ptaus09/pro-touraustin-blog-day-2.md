@@ -2,7 +2,6 @@
 id: 9e6nmsdy
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-blog-day-2
 title: 'Pro Tour–Austin Blog: Day 2'
 published: '2009-10-17'
 column_slug: null

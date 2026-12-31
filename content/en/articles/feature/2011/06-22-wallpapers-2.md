@@ -2,7 +2,6 @@
 id: p26trjn3
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-wallpapers-2
 title: Wallpapers
 published: '2011-06-22'
 column_slug: feature

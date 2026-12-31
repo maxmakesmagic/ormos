@@ -2,7 +2,6 @@
 id: egwv8g8x
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/pro-tour-nice-masters-bracket
 title: Pro Tour Nice Masters Bracket
 published: null
 column_slug: null

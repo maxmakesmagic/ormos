@@ -2,7 +2,6 @@
 id: jt8bpfyj
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-01-29'
 column_slug: null

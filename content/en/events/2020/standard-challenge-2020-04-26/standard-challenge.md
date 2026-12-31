@@ -2,7 +2,6 @@
 id: 7mv84kxz
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-04-26/standard-challenge
 title: Standard Challenge
 published: '2020-04-26'
 column_slug: null

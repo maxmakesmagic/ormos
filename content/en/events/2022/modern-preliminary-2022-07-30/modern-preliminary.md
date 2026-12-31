@@ -2,7 +2,6 @@
 id: 3ffp4twp
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-07-30/modern-preliminary
 title: Modern Preliminary
 published: '2022-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tdzs0be2
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

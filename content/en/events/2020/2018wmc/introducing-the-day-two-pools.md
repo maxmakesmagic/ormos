@@ -2,7 +2,6 @@
 id: yxjzjn8y
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/introducing-the-day-two-pools
 title: Introducing the Day Two Pools
 published: '2018-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2refdm5t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-17-time-vault
 title: Time Vault
 published: '2010-08-17'
 column_slug: daily-deck

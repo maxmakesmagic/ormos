@@ -2,7 +2,6 @@
 id: xcj3m37s
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-05-28'
 column_slug: null

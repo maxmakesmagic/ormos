@@ -2,7 +2,6 @@
 id: 5x7ce4k6
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/2002-grand-prix-melbourne-photo-coverage
 title: 2002 Grand Prix Melbourne Photo Coverage
 published: null
 column_slug: null

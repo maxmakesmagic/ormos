@@ -2,7 +2,6 @@
 id: f8q82p1s
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/oath-of-the-gatewatch-story
 title: Oath of the Gatewatch Story
 published: null
 column_slug: uncategorised

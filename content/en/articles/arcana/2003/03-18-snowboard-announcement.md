@@ -2,7 +2,6 @@
 id: nk4dy2rt
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-18-snowboard-announcement
 title: Snowboard announcement
 published: '2003-03-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pdmh5wgn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-9
 title: Standings Round 9
 published: '2008-10-18'
 column_slug: event-coverage

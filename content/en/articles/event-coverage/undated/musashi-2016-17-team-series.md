@@ -2,7 +2,6 @@
 id: 31rrnrj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/musashi-2016-17-team-series
 title: Musashi | 2016-17 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kb8ck1fw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-13-draft-ths-ths-ths-mocs-607251613
 title: 'Draft THS THS THS MOCS #607251613'
 published: '2013-10-13'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: n6g2v9rg
 kind: event
 lang: en
-path: /en/events/2020/gpkyo18/top-4-teams-of-grand-prix-kyoto-2018
 title: Top 4 Teams of Grand Prix Kyoto 2018
 published: '2018-03-25'
 column_slug: null

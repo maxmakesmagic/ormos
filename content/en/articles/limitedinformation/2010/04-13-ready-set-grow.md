@@ -2,7 +2,6 @@
 id: q50gqqk4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/04-13-ready-set-grow
 title: Ready, Set, Grow
 published: '2010-04-13'
 column_slug: limitedinformation

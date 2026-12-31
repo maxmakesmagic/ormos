@@ -2,7 +2,6 @@
 id: ja0m8wf1
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-1/iona-round-2-results
 title: IONA ROUND 2 RESULTS
 published: '2015-05-31'
 column_slug: null

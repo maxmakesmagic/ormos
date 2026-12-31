@@ -2,7 +2,6 @@
 id: yk5rzyv1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-8-results
 title: Round 8 Results
 published: '2003-06-20'
 column_slug: event-coverage

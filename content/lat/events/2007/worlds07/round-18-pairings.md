@@ -2,7 +2,6 @@
 id: 7p6n6h52
 kind: event
 lang: lat
-path: /lat/events/2007/worlds07/round-18-pairings
 title: Round 18 Pairings
 published: null
 column_slug: null

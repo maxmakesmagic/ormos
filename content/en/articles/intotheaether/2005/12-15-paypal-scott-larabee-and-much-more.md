@@ -2,7 +2,6 @@
 id: bfqb73ar
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/12-15-paypal-scott-larabee-and-much-more
 title: PayPal, Scott Larabee, and much more
 published: '2005-12-15'
 column_slug: intotheaether

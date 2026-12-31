@@ -2,7 +2,6 @@
 id: 7cewfb9d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/06-08-tweet-talk
 title: Tweet Talk
 published: '2009-06-08'
 column_slug: makingmagic

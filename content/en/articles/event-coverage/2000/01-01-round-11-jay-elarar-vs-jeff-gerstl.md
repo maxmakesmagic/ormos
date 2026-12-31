@@ -2,7 +2,6 @@
 id: 4segtk2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-jay-elarar-vs-jeff-gerstl
 title: 'Round 11: Jay Elarar vs. Jeff Gerstl'
 published: '2000-01-01'
 column_slug: event-coverage

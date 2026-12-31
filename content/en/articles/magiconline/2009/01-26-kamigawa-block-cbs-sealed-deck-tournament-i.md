@@ -2,7 +2,6 @@
 id: t9jqds56
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/01-26-kamigawa-block-cbs-sealed-deck-tournament-i
 title: Kamigawa Block (CBS) Sealed Deck Tournament I
 published: '2009-01-26'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ntan897m
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-27-final-standings
 title: Final Standings
 published: '2004-06-27'
 column_slug: event-coverage

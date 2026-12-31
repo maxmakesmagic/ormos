@@ -2,7 +2,6 @@
 id: v3m999ww
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-24-round-1-standings
 title: Round 1 Standings
 published: '2006-06-24'
 column_slug: event-coverage

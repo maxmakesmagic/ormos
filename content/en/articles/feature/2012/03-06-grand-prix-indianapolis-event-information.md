@@ -2,7 +2,6 @@
 id: 02te0x94
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-06-grand-prix-indianapolis-event-information
 title: Grand Prix Indianapolis Event Information
 published: '2012-03-06'
 column_slug: feature

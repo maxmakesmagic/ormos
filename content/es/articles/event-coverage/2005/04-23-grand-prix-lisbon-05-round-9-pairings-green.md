@@ -2,7 +2,6 @@
 id: d4nkbe2k
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-9-pairings-green
 title: Grand Prix Lisbon 05 - Round 9 Pairings (Green)
 published: '2005-04-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e9sctxfp
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/first-draft-masahiko-morita
 title: 'First Draft: Masahiko Morita'
 published: '2002-06-01'
 column_slug: null

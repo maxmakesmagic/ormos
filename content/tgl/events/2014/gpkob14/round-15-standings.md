@@ -2,7 +2,6 @@
 id: qp2698p4
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-08-24'
 column_slug: null

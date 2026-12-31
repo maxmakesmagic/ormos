@@ -2,7 +2,6 @@
 id: b52bjzsm
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/final-standings
 title: Final Standings
 published: null
 column_slug: null

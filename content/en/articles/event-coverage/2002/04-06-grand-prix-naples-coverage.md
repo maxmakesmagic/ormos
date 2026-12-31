@@ -2,7 +2,6 @@
 id: 2pn5efzx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-grand-prix-naples-coverage
 title: Grand Prix Naples Coverage
 published: '2002-04-06'
 column_slug: event-coverage

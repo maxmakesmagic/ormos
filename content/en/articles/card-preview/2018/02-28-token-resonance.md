@@ -2,7 +2,6 @@
 id: xaxx9d11
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/02-28-token-resonance
 title: Token Resonance
 published: '2018-02-28'
 column_slug: card-preview

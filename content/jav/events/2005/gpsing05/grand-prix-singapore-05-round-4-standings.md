@@ -2,7 +2,6 @@
 id: 3h6j9mf7
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-4-standings
 title: Grand Prix Singapore 05 - Round 4 Standings
 published: null
 column_slug: null

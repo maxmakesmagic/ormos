@@ -2,7 +2,6 @@
 id: 8e20qbws
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-02-15/standard-daily
 title: Standard Daily
 published: '2015-02-15'
 column_slug: null

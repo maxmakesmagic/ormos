@@ -2,7 +2,6 @@
 id: 67zjw4xa
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/04-03-guild-guide-orzhov
 title: 'Guild Guide: Orzhov'
 published: '2013-04-03'
 column_slug: limitedinformation

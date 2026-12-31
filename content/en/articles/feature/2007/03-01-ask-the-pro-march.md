@@ -2,7 +2,6 @@
 id: 65ncerha
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-01-ask-the-pro-march
 title: 'Ask the Pro: March'
 published: '2007-03-01'
 column_slug: feature

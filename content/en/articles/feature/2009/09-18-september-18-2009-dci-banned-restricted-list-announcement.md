@@ -2,7 +2,6 @@
 id: 23ays7yt
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-18-september-18-2009-dci-banned-restricted-list-announcement
 title: September 18 2009 DCI Banned & Restricted List Announcement
 published: '2009-09-18'
 column_slug: feature

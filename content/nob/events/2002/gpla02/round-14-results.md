@@ -2,7 +2,6 @@
 id: mta3cbx4
 kind: event
 lang: nob
-path: /nob/events/2002/gpla02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

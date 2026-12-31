@@ -2,7 +2,6 @@
 id: vr4m1ece
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-09-secret-lair-stranger-things-on-geeked-week
 title: 'Secret Lair: Stranger Things on Geeked Week'
 published: '2021-06-09'
 column_slug: feature

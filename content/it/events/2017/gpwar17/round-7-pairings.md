@@ -2,7 +2,6 @@
 id: tr6ddnmr
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-11-11'
 column_slug: null

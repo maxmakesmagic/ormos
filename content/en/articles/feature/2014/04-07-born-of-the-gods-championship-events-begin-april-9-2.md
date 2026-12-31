@@ -2,7 +2,6 @@
 id: zg8p1kk2
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-born-of-the-gods-championship-events-begin-april-9-2
 title: Born of the Gods Championship Events Begin April 9!
 published: '2014-04-07'
 column_slug: feature

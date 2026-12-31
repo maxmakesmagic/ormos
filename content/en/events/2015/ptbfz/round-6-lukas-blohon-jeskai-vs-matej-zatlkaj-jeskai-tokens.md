@@ -2,7 +2,6 @@
 id: 8t27sxwx
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-6-lukas-blohon-jeskai-vs-matej-zatlkaj-jeskai-tokens
 title: 'Round 6: Lukas Blohon (Jeskai) vs. Matej Zatlkaj (Jeskai Tokens)'
 published: '2015-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2dv3xhge
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/09-21-a-beautiful-creation
 title: A Beautiful Creation
 published: '2010-09-21'
 column_slug: seriousfun

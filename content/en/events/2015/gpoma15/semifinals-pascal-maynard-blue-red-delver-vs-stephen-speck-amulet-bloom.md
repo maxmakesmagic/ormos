@@ -2,7 +2,6 @@
 id: rfkah25n
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/semifinals-pascal-maynard-blue-red-delver-vs-stephen-speck-amulet-bloom
 title: Semifinals Pascal Maynard (Blue-Red Delver) vs. Stephen Speck (Amulet Bloom)
 published: '2015-01-11'
 column_slug: null

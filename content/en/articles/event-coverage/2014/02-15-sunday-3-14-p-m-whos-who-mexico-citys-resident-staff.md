@@ -2,7 +2,6 @@
 id: ndkdsyjg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-sunday-3-14-p-m-whos-who-mexico-citys-resident-staff
 title: 'Sunday, 3:14 p.m. – Who''s Who: Mexico City''s Resident Staff'
 published: '2014-02-15'
 column_slug: event-coverage

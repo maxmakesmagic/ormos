@@ -2,7 +2,6 @@
 id: 61mtabvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-national-team-round-1-drawing-a-crowd
 title: '2008 Worlds National Team Round 1: Drawing a Crowd'
 published: '2008-12-11'
 column_slug: event-coverage

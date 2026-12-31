@@ -2,7 +2,6 @@
 id: nnrqhhqv
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/04-06-the-mirror-gallery-challenge
 title: The Mirror Gallery Challenge
 published: '2005-04-06'
 column_slug: singlecardstrategies

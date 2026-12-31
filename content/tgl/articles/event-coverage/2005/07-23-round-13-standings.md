@@ -2,7 +2,6 @@
 id: t03873w1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-23-round-13-standings
 title: Round 13 Standings
 published: '2005-07-23'
 column_slug: event-coverage

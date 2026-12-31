@@ -2,7 +2,6 @@
 id: ac8bnadw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-round-5-electrical-storms
 title: 'Round 5: Electrical Storms'
 published: '2012-10-19'
 column_slug: event-coverage

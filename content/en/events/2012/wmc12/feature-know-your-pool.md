@@ -2,7 +2,6 @@
 id: wqzsjm02
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-know-your-pool
 title: 'Feature: Know Your Pool'
 published: '2012-08-17'
 column_slug: null

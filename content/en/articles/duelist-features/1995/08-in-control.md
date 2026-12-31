@@ -2,7 +2,6 @@
 id: 3c82bce9
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/08-in-control
 title: 'In Control: Key Strategies for Ice Age'
 published: '1995'
 column_slug: duelist-features

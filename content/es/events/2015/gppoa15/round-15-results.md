@@ -2,7 +2,6 @@
 id: csrg3z0v
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-15-results
 title: Round 15 Results
 published: '2015-11-02'
 column_slug: null

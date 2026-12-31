@@ -2,7 +2,6 @@
 id: ty75sypr
 kind: event
 lang: cat
-path: /cat/events/2021/vintage-league-2021-09-12/vintage-league
 title: Vintage League
 published: '2021-09-12'
 column_slug: null

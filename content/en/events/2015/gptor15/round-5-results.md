@@ -2,7 +2,6 @@
 id: th2s8maw
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5secrzqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-8-standings-2
 title: Round 8 Standings
 published: '2018-08-30'
 column_slug: event-coverage

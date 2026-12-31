@@ -2,7 +2,6 @@
 id: kpaavv0d
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-07-going-rogue-with-innistrad
 title: Going Rogue with Innistrad
 published: '2011-11-07'
 column_slug: feature

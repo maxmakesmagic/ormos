@@ -2,7 +2,6 @@
 id: 3wk6xf2t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/07-22-ways-to-play
 title: Ways to Play
 published: '2008-07-22'
 column_slug: seriousfun

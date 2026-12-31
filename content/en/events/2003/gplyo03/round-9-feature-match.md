@@ -2,7 +2,6 @@
 id: n4sx0rxq
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: null
 column_slug: null

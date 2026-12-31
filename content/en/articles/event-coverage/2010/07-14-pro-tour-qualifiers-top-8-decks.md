@@ -2,7 +2,6 @@
 id: vj7p5xp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-pro-tour-qualifiers-top-8-decks
 title: Pro Tour Qualifiers Top 8 Decks
 published: '2010-07-14'
 column_slug: event-coverage

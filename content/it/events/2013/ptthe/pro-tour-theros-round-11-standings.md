@@ -2,7 +2,6 @@
 id: sqxdmx52
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-11-standings
 title: Pro Tour Theros Round 11 Standings
 published: '2013-10-12'
 column_slug: null

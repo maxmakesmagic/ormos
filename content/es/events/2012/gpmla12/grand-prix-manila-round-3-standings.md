@@ -2,7 +2,6 @@
 id: m33wb6yh
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-3-standings
 title: Grand Prix Manila Round 3 Standings
 published: '2012-06-16'
 column_slug: null

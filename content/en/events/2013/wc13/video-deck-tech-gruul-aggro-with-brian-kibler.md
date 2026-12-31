@@ -2,7 +2,6 @@
 id: q8hj16vz
 kind: event
 lang: en
-path: /en/events/2013/wc13/video-deck-tech-gruul-aggro-with-brian-kibler
 title: 'Video Deck Tech: Gruul Aggro with Brian Kibler'
 published: '2013-07-31'
 column_slug: null

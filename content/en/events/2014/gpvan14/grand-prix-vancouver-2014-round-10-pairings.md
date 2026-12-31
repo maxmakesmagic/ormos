@@ -2,7 +2,6 @@
 id: y210tadz
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/grand-prix-vancouver-2014-round-10-pairings
 title: Grand Prix Vancouver 2014 Round 10 Pairings
 published: '2014-01-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wyj7pq62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-jon-finkel-vs-brian-hegstad
 title: 'Round 2: Jon Finkel vs. Brian Hegstad'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8xmw8n4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-7-brazil-nuts
 title: 'Round 7: Brazil Nuts'
 published: '2006-11-30'
 column_slug: event-coverage

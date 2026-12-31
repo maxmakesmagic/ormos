@@ -2,7 +2,6 @@
 id: d7sd9f2j
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/photo-gallery
 title: Photo Gallery
 published: null
 column_slug: null

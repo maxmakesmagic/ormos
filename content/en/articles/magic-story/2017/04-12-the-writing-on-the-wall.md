@@ -2,7 +2,6 @@
 id: rcykee3c
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/04-12-the-writing-on-the-wall
 title: The Writing on the Wall
 published: '2017-04-12'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: sqcgfdzg
 kind: event
 lang: en
-path: /en/events/2002/canat02/top-8-predictions
 title: Top 8 Predictions
 published: null
 column_slug: null

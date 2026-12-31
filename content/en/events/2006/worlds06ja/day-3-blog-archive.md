@@ -2,7 +2,6 @@
 id: 4k6ps8h5
 kind: event
 lang: en
-path: /en/events/2006/worlds06ja/day-3-blog-archive
 title: Day 3 Blog Archive
 published: null
 column_slug: null

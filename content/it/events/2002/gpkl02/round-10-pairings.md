@@ -2,7 +2,6 @@
 id: md8ejtwg
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

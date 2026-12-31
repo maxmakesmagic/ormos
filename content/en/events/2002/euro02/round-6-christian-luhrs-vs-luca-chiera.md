@@ -2,7 +2,6 @@
 id: ph6rq95q
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-6-christian-luhrs-vs-luca-chiera
 title: 'Round 6: Christian Lührs vs. Luca Chiera'
 published: null
 column_slug: null

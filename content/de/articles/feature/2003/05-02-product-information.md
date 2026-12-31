@@ -2,7 +2,6 @@
 id: f8gfbb37
 kind: article
 lang: de
-path: /de/articles/feature/2003/05-02-product-information
 title: Produkt Informationen
 published: '2003-05-02'
 column_slug: feature

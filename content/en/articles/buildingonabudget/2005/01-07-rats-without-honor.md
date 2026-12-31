@@ -2,7 +2,6 @@
 id: 57b2gnny
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/01-07-rats-without-honor
 title: Rats Without Honor
 published: '2005-01-07'
 column_slug: buildingonabudget

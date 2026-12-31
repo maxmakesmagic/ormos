@@ -2,7 +2,6 @@
 id: 9jhq70r4
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/11-05-commander-legends-variants
 title: Commander Legends Variants
 published: '2020-11-05'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 6jv05whf
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-09-18'
 column_slug: null

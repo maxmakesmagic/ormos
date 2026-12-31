@@ -2,7 +2,6 @@
 id: z5nmveyf
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/seventeen-hours-and-three-airports-lukas-blohon-didnt-want-to-miss-this-gp
 title: 'Seventeen hours and three airports: Lukas Blohon didn’t want to miss this
   GP'
 published: '2015-02-14'

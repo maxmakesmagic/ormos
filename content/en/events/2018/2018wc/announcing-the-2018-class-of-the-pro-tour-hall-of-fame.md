@@ -2,7 +2,6 @@
 id: y7ejk57f
 kind: event
 lang: en
-path: /en/events/2018/2018wc/announcing-the-2018-class-of-the-pro-tour-hall-of-fame
 title: Announcing the 2018 Class of the Pro Tour Hall of Fame
 published: '2018-09-21'
 column_slug: null

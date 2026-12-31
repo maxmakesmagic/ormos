@@ -2,7 +2,6 @@
 id: h6pkq1tw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/01-02-political-beat
 title: Political Beat
 published: '2007-01-02'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: gf5qr70s
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/03-24-mtg-arena-announcements-march-24-2021
 title: MTG Arena Announcements, March 24, 2021
 published: '2021-03-24'
 column_slug: mtg-arena

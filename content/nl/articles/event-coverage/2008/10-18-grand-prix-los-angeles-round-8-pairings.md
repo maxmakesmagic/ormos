@@ -2,7 +2,6 @@
 id: m3hhegp1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-8-pairings
 title: 'Grand-Prix Los Angeles: Round 8 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

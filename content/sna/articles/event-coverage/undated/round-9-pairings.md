@@ -2,7 +2,6 @@
 id: 0yrx50pv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zw0vt3we
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-back-to-beach-house-battling
 title: Back to Beach House Battling
 published: '2012-02-10'
 column_slug: organized-play

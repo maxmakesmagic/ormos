@@ -2,7 +2,6 @@
 id: qa77x5xp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-kyle-rose-vs-matt-vienneau
 title: 'Round 3 Feature Match: Kyle Rose vs. Matt Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nbjmhagv
 kind: event
 lang: en
-path: /en/events/2014/mocs13/magic-online-championship-2013-modern-decklists
 title: Magic Online Championship 2013 Modern Decklists
 published: '2014-03-28'
 column_slug: null

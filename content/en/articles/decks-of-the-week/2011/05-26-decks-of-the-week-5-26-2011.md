@@ -2,7 +2,6 @@
 id: dxq1dhzz
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/05-26-decks-of-the-week-5-26-2011
 title: 'Decks of the Week: 5/26/2011'
 published: '2011-05-26'
 column_slug: decks-of-the-week

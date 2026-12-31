@@ -2,7 +2,6 @@
 id: k84r7chg
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-18-white-blue-kithkin
 title: White-Blue Kithkin
 published: '2011-03-18'
 column_slug: feature

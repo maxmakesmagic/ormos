@@ -2,7 +2,6 @@
 id: v2scgh8c
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-feature-match-damico-rossi
 title: 'Round 9: Feature Match D''Amico - Rossi'
 published: null
 column_slug: null

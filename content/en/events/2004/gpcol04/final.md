@@ -2,7 +2,6 @@
 id: 4bywt9kv
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/final
 title: 'Final:'
 published: null
 column_slug: null

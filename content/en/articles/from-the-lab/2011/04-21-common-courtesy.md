@@ -2,7 +2,6 @@
 id: dk972rzr
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/04-21-common-courtesy
 title: Common Courtesy
 published: '2011-04-21'
 column_slug: from-the-lab

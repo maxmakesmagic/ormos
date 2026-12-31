@@ -2,7 +2,6 @@
 id: r1t2h3r0
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-7-black-standings
 title: ROUND 7 BLACK STANDINGS
 published: '2015-04-18'
 column_slug: null

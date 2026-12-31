@@ -2,7 +2,6 @@
 id: 9erk9e0n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii
 title: Cosmic Encounter, Part II
 published: '2008-10-26'
 column_slug: makingmagic

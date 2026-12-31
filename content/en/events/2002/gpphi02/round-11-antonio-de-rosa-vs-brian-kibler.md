@@ -2,7 +2,6 @@
 id: hnhge531
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-11-antonio-de-rosa-vs-brian-kibler
 title: 'Round 11: Antonio De Rosa vs. Brian Kibler'
 published: null
 column_slug: null

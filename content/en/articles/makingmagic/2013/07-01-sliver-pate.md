@@ -2,7 +2,6 @@
 id: f8nn1n1f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-01-sliver-pate
 title: Sliver Pâté
 published: '2013-07-01'
 column_slug: makingmagic

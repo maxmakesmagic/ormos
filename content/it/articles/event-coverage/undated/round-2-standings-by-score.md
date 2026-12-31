@@ -2,7 +2,6 @@
 id: 4j182w3x
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: null
 column_slug: event-coverage

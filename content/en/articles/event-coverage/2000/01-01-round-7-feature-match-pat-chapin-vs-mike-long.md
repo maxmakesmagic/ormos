@@ -2,7 +2,6 @@
 id: pe2bhwev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-pat-chapin-vs-mike-long
 title: 'Round 7 Feature Match: Pat Chapin vs. Mike Long'
 published: '2000-01-01'
 column_slug: event-coverage

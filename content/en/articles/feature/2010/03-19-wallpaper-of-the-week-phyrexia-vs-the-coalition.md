@@ -2,7 +2,6 @@
 id: 3xqc25md
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-19-wallpaper-of-the-week-phyrexia-vs-the-coalition
 title: 'Wallpaper of the Week: Phyrexia vs. the Coalition'
 published: '2010-03-19'
 column_slug: feature

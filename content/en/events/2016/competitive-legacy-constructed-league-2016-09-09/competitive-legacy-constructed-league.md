@@ -2,7 +2,6 @@
 id: sctwdhs8
 kind: event
 lang: en
-path: /en/events/2016/competitive-legacy-constructed-league-2016-09-09/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-09-09'
 column_slug: null

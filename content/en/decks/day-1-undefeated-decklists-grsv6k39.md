@@ -2,7 +2,6 @@
 id: grsv6k39
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-grsv6k39
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2015-01-11
 event_code: null

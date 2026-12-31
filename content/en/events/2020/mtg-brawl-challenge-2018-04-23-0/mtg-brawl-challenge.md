@@ -2,7 +2,6 @@
 id: tv9te07t
 kind: event
 lang: en
-path: /en/events/2020/mtg-brawl-challenge-2018-04-23-0/mtg-brawl-challenge
 title: MTG Brawl Challenge
 published: '2018-04-23'
 column_slug: null

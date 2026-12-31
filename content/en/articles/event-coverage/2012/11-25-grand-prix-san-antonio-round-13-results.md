@@ -2,7 +2,6 @@
 id: vw8htne4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-san-antonio-round-13-results
 title: Grand Prix San Antonio Round 13 Results
 published: '2012-11-25'
 column_slug: event-coverage

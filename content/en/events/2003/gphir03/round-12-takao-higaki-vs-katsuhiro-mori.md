@@ -2,7 +2,6 @@
 id: nan6c8fq
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-12-takao-higaki-vs-katsuhiro-mori
 title: 'Round 12: Takao Higaki vs. Katsuhiro Mori'
 published: null
 column_slug: null

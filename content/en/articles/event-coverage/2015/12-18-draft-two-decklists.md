@@ -2,7 +2,6 @@
 id: pme782ev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-two-decklists
 title: Draft Two Decklists
 published: '2015-12-18'
 column_slug: event-coverage

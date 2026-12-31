@@ -2,7 +2,6 @@
 id: rnavqp6m
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-1-results
 title: Round 1 Results
 published: '2010-08-20'
 column_slug: null

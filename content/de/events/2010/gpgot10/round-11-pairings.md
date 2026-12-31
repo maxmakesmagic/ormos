@@ -2,7 +2,6 @@
 id: 7vcf2ns8
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-29'
 column_slug: null

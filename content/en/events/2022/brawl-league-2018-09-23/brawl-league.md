@@ -2,7 +2,6 @@
 id: ty1ccwqm
 kind: event
 lang: en
-path: /en/events/2022/brawl-league-2018-09-23/brawl-league
 title: Brawl League
 published: '2018-09-23'
 column_slug: null

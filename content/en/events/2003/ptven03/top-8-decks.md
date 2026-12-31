@@ -2,7 +2,6 @@
 id: vjamnz4b
 kind: event
 lang: en
-path: /en/events/2003/ptven03/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

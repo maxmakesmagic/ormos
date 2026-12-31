@@ -2,7 +2,6 @@
 id: 692cz9td
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/01-06-2004-the-year-that-was-part-ii
 title: '2004: The Year That Was, Part II'
 published: '2005-01-06'
 column_slug: theweekthatwas

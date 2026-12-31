@@ -2,7 +2,6 @@
 id: nydjmy5t
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/gateway-finals-peter-szigeti-vs-david-brucker
 title: 'Gateway Finals: Peter Szigeti vs. David Brucker'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: te7sgz75
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-07-05'
 column_slug: null

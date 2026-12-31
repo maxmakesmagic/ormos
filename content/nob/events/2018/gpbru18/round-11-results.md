@@ -2,7 +2,6 @@
 id: 85gkjge5
 kind: event
 lang: nob
-path: /nob/events/2018/gpbru18/round-11-results
 title: Round 11 Results
 published: '2018-08-10'
 column_slug: null

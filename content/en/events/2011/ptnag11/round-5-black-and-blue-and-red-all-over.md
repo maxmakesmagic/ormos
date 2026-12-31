@@ -2,7 +2,6 @@
 id: g1r4fydr
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-5-black-and-blue-and-red-all-over
 title: 'Round 5: Black and Blue and Red All Over'
 published: '2011-06-10'
 column_slug: null

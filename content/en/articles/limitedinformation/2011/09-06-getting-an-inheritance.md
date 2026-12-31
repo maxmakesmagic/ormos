@@ -2,7 +2,6 @@
 id: j504jvr9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/09-06-getting-an-inheritance
 title: Getting an Inheritance
 published: '2011-09-06'
 column_slug: limitedinformation

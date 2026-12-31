@@ -2,7 +2,6 @@
 id: vr59t16k
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-4-pairings
 title: Grand Prix Rio De Janeiro Round 4 Pairings
 published: '2013-03-09'
 column_slug: null

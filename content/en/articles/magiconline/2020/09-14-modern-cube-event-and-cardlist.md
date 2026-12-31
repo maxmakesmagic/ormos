@@ -2,7 +2,6 @@
 id: etvxehmn
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-14-modern-cube-event-and-cardlist
 title: Modern Cube Event and Cardlist
 published: '2020-09-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 381j5m6w
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-4-mike-pustilnik-vs-jeff-fung
 title: 'Round 4: Mike Pustilnik vs. Jeff Fung'
 published: null
 column_slug: null

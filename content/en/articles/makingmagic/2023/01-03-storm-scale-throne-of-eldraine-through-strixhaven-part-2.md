@@ -2,7 +2,6 @@
 id: f99vmddt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/01-03-storm-scale-throne-of-eldraine-through-strixhaven-part-2
 title: 'Storm Scale: Throne of Eldraine through Strixhaven, Part 2'
 published: '2023-01-03'
 column_slug: makingmagic

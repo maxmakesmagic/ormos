@@ -2,7 +2,6 @@
 id: e0571feg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-15-pairings-by-table
 title: Round 15 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

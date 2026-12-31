@@ -2,7 +2,6 @@
 id: c573szd8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-feature-matches
 title: US Nationals Feature Matches
 published: '2000-01-01'
 column_slug: feature

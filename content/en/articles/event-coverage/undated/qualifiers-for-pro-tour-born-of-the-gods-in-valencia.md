@@ -2,7 +2,6 @@
 id: 6kmbwz3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/qualifiers-for-pro-tour-born-of-the-gods-in-valencia
 title: Qualifiers for Pro Tour Born of the Gods in Valencia
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qpdt13fj
 kind: event
 lang: en
-path: /en/events/2021/pauper-super-qualifier-2020-04-09/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2020-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sk5rcm8n
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-10-12/legacy-challenge
 title: Legacy Challenge
 published: '2020-10-12'
 column_slug: null

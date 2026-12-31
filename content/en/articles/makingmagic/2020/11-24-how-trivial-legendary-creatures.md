@@ -2,7 +2,6 @@
 id: k845qn31
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/11-24-how-trivial-legendary-creatures
 title: How Trivial – Legendary Creatures
 published: '2020-11-24'
 column_slug: makingmagic

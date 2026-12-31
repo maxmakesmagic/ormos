@@ -2,7 +2,6 @@
 id: betptf7y
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

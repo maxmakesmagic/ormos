@@ -2,7 +2,6 @@
 id: ekmzqg73
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-19-exploding-loxodons
 title: Exploding Loxodons
 published: '2004-07-19'
 column_slug: arcana

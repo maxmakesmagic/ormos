@@ -2,7 +2,6 @@
 id: m10qvp38
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/quarterfinals-phillip-braverman-vs-philipp-schonegger
 title: 'QUARTERFINALS: PHILLIP BRAVERMAN VS. PHILIPP SCHONEGGER'
 published: '2014-11-16'
 column_slug: null

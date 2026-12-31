@@ -2,7 +2,6 @@
 id: k5a0fx7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-player-list
 title: Player List
 published: '2003-08-23'
 column_slug: event-coverage

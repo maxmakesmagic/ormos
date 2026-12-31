@@ -2,7 +2,6 @@
 id: hswm454h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-17-r-d-google-hangout-2
 title: R&D Google+ Hangout
 published: '2013-01-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ffbjpjvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-11-gabriel-nassif-vs-gary-talim
 title: 'Round 11: Gabriel Nassif vs. Gary Talim'
 published: '2002-05-04'
 column_slug: event-coverage

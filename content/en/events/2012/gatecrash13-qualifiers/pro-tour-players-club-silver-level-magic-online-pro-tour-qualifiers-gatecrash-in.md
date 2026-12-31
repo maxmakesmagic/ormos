@@ -2,7 +2,6 @@
 id: kg9hykyk
 kind: event
 lang: en
-path: /en/events/2012/gatecrash13-qualifiers/pro-tour-players-club-silver-level-magic-online-pro-tour-qualifiers-gatecrash-in
 title: 'Pro Tour Players Club – Silver Level Magic Online Pro Tour Qualifiers: Gatecrash
   in Montreal'
 published: null

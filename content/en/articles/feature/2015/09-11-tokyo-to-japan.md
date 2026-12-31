@@ -2,7 +2,6 @@
 id: pj8f6vhh
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-tokyo-to-japan
 title: Tokyo-to, Japan
 published: '2015-09-11'
 column_slug: feature

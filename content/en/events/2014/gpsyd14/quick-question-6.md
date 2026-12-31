@@ -2,7 +2,6 @@
 id: bshb03k2
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quick-question-6
 title: 'QUICK QUESTION #6'
 published: '2014-08-23'
 column_slug: null

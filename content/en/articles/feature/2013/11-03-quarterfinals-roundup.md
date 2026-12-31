@@ -2,7 +2,6 @@
 id: g9v4h0vg
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2013-11-03'
 column_slug: feature

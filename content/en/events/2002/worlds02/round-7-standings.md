@@ -2,7 +2,6 @@
 id: 218fa3kz
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rn2dbq8c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/11-05-round-10-results
 title: Round 10 Results
 published: '2005-11-05'
 column_slug: event-coverage

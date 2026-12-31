@@ -2,7 +2,6 @@
 id: 7mvskpr6
 kind: event
 lang: en
-path: /en/events/2003/gpams03/2003-grand-prix-amsterdam-final-standings
 title: 2003 Grand Prix Amsterdam Final Standings
 published: null
 column_slug: null

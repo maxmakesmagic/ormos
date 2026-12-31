@@ -2,7 +2,6 @@
 id: cfjh9xps
 kind: deck
 lang: en
-path: /en/decks/mol261276-cfjh9xps
 title: Magic Online Premier Event Top 8 Decklists (mol261276)
 published: null
 event_code: null

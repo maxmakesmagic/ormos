@@ -2,7 +2,6 @@
 id: s10wmjwx
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-01-ask-wizards-september-2004
 title: Ask Wizards - September, 2004
 published: '2004-09-01'
 column_slug: feature

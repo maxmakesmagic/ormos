@@ -2,7 +2,6 @@
 id: 862vnqh8
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/10-22-colorful-colorless
 title: Colorful Colorless
 published: '2015-10-22'
 column_slug: command-tower

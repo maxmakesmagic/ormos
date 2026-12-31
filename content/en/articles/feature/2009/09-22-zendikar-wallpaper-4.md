@@ -2,7 +2,6 @@
 id: n8r5w513
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-22-zendikar-wallpaper-4
 title: Zendikar Wallpaper 4
 published: '2009-09-22'
 column_slug: feature

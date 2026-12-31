@@ -2,7 +2,6 @@
 id: 3qx0w790
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-11-22'
 column_slug: null

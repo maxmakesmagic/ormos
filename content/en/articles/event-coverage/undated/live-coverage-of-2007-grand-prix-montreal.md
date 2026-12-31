@@ -2,7 +2,6 @@
 id: wyhp43s6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2007-grand-prix-montreal
 title: Live Coverage of 2007 Grand Prix Montreal!
 published: null
 column_slug: event-coverage

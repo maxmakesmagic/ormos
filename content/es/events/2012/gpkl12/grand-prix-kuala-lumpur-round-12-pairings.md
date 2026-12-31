@@ -2,7 +2,6 @@
 id: vcw974qm
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-12-pairings
 title: Grand Prix Kuala Lumpur Round 12 Pairings
 published: '2012-03-25'
 column_slug: null

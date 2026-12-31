@@ -2,7 +2,6 @@
 id: yc1dhkx5
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/05-23-a-full-plate
 title: A Full Plate
 published: '2007-05-23'
 column_slug: onlinetech

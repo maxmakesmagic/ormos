@@ -2,7 +2,6 @@
 id: 1x34ahv7
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-cube-draft-signposts
 title: 'Feature: Cube Draft Signposts'
 published: '2012-08-29'
 column_slug: null

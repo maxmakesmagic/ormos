@@ -2,7 +2,6 @@
 id: r46q0f16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-decklists-the-top-4-decks
 title: 'Decklists: The Top 4 Decks'
 published: '2007-07-01'
 column_slug: event-coverage

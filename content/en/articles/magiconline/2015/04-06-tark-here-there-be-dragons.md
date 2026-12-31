@@ -2,7 +2,6 @@
 id: nkfrbzsq
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-06-tark-here-there-be-dragons
 title: Tark-Here There Be Dragons
 published: '2015-04-06'
 column_slug: magiconline

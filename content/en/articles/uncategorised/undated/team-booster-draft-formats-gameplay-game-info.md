@@ -2,7 +2,6 @@
 id: yq66svx2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/team-booster-draft-formats-gameplay-game-info
 title: TEAM BOOSTER DRAFT - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

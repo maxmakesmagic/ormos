@@ -2,7 +2,6 @@
 id: jhh8y761
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-02-how-to-build-aggro
 title: How to Build Aggro
 published: '2017-02-02'
 column_slug: feature

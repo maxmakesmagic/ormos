@@ -2,7 +2,6 @@
 id: r5eme0sb
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-10-14'
 column_slug: null

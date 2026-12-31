@@ -2,7 +2,6 @@
 id: 8j1adw1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-5-feature-match-kai-budde-vs-justin-gary
 title: 'Round 5 Feature Match: Kai Budde vs. Justin Gary'
 published: '2004-05-11'
 column_slug: event-coverage

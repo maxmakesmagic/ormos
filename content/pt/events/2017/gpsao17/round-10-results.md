@@ -2,7 +2,6 @@
 id: 03mrh24v
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-08-13'
 column_slug: null

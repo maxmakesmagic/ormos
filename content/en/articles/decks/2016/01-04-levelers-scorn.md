@@ -2,7 +2,6 @@
 id: peqvd9xy
 kind: article
 lang: en
-path: /en/articles/decks/2016/01-04-levelers-scorn
 title: Levelers Scorn
 published: '2016-01-04'
 column_slug: decks

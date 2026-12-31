@@ -2,7 +2,6 @@
 id: 6j1pdrhg
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-06-embracing-the-inner-timmy
 title: Embracing the Inner Timmy
 published: '2006-03-06'
 column_slug: feature

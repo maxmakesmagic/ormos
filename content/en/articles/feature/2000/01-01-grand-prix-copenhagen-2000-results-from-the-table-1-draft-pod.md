@@ -2,7 +2,6 @@
 id: zk5sq6aa
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-results-from-the-table-1-draft-pod
 title: Grand Prix Copenhagen 2000 - Results from the table 1 draft pod.
 published: '2000-01-01'
 column_slug: feature

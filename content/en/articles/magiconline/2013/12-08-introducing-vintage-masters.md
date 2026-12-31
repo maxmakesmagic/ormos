@@ -2,7 +2,6 @@
 id: r3vzrzjx
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-08-introducing-vintage-masters
 title: Introducing Vintage Masters!
 published: '2013-12-08'
 column_slug: magiconline

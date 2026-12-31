@@ -2,7 +2,6 @@
 id: jd8hb98y
 kind: event
 lang: en
-path: /en/events/2016/ptkld/video-deck-tech-with-chris-botelho-jeskai-control
 title: 'Video Deck Tech with Chris Botelho: Jeskai Control'
 published: '2016-10-14'
 column_slug: null

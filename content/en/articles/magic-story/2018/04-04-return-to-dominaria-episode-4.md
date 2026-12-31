@@ -2,7 +2,6 @@
 id: kec9qdyv
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/04-04-return-to-dominaria-episode-4
 title: 'Return to Dominaria: Episode 4'
 published: '2018-04-04'
 column_slug: magic-story

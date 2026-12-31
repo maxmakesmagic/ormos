@@ -2,7 +2,6 @@
 id: zhh54nj8
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-17-identify-the-burn-2
 title: Identify the Burn
 published: '2010-11-17'
 column_slug: arcana

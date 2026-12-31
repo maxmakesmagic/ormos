@@ -2,7 +2,6 @@
 id: 0ehj5ctf
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-29-grand-prixmanila-event-information
 title: Grand Prix–Manila Event Information
 published: '2010-03-29'
 column_slug: feature

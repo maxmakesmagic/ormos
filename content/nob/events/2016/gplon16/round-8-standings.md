@@ -2,7 +2,6 @@
 id: f0v3b5sw
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-10-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z63twnnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-maioli-vs-alvarenga
 title: Round 10 Feature Match - Maioli vs. Alvarenga
 published: '2000-01-01'
 column_slug: event-coverage

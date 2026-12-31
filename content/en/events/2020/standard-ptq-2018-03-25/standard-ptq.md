@@ -2,7 +2,6 @@
 id: fxqyfefy
 kind: event
 lang: en
-path: /en/events/2020/standard-ptq-2018-03-25/standard-ptq
 title: Standard PTQ
 published: '2018-03-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aa46t0d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/veteran-stages-triumphant-return-2
 title: Veteran Stages Triumphant Return!
 published: null
 column_slug: event-coverage

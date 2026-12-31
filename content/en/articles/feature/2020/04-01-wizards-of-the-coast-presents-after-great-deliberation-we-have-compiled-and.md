@@ -2,7 +2,6 @@
 id: z700zkpg
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-01-wizards-of-the-coast-presents-after-great-deliberation-we-have-compiled-and
 title: 'Wizards of the Coast Presents: After Great Deliberation, We Have Compiled
   and Remastered the Greatest Magic: The Gathering Cards of All Time, Ever'
 published: '2020-04-01'

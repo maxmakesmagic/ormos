@@ -2,7 +2,6 @@
 id: s6mbbrne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-semifinals-kai-budde-vs-alexander-witt
 title: 'Semifinals: Kai Budde vs. Alexander Witt'
 published: '2002-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4h9gwnaj
 kind: event
 lang: en
-path: /en/events/2009/regionals09/2009-regionals-6
 title: 2009 Regionals
 published: null
 column_slug: null

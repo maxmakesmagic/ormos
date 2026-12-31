@@ -2,7 +2,6 @@
 id: jgnsg9rv
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-seven-feature-match-gary-ritchie-vs-peter-maginnis
 title: 'Round Seven Feature Match: Gary Ritchie vs. Peter Maginnis'
 published: null
 column_slug: null

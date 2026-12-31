@@ -2,7 +2,6 @@
 id: 2hem9wj2
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-04-02'
 column_slug: null

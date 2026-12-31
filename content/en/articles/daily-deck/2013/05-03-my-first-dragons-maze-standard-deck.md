@@ -2,7 +2,6 @@
 id: qe41sr9f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-03-my-first-dragons-maze-standard-deck
 title: My First Dragon's Maze Standard Deck
 published: '2013-05-03'
 column_slug: daily-deck

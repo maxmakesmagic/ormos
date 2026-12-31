@@ -2,7 +2,6 @@
 id: a2jmarv3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-2-standings
 title: Round 2 Standings
 published: '2010-07-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: npf2mmzk
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-1-team-results
 title: ROUND 1 TEAM RESULTS
 published: '2008-12-12'
 column_slug: null

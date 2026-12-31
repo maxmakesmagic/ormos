@@ -2,7 +2,6 @@
 id: vj1nhp25
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-06-25'
 column_slug: null

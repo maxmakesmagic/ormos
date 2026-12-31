@@ -2,7 +2,6 @@
 id: fkwgx3yc
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/the-key-moments-of-the-finals-israel-vs-france
 title: 'The Key Moments of the Finals: Israel vs. France'
 published: '2018-12-16'
 column_slug: null

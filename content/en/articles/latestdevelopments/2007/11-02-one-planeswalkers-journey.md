@@ -2,7 +2,6 @@
 id: 8qft1xx4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/11-02-one-planeswalkers-journey
 title: One Planeswalker’s Journey
 published: '2007-11-02'
 column_slug: latestdevelopments

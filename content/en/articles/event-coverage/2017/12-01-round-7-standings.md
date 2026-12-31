@@ -2,7 +2,6 @@
 id: 4e2dzhf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-12-01'
 column_slug: event-coverage

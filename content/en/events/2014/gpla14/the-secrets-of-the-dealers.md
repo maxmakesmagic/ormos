@@ -2,7 +2,6 @@
 id: g1vcr5ee
 kind: event
 lang: en
-path: /en/events/2014/gpla14/the-secrets-of-the-dealers
 title: THE SECRETS OF THE DEALERS
 published: '2014-10-18'
 column_slug: null

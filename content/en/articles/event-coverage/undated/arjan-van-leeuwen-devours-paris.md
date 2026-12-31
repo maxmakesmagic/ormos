@@ -2,7 +2,6 @@
 id: am4pzrh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/arjan-van-leeuwen-devours-paris
 title: Arjan van Leeuwen Devours Paris!
 published: null
 column_slug: event-coverage

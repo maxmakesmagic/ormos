@@ -2,7 +2,6 @@
 id: xphzah0t
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/07-31-round-1-green-pairings
 title: Round 1 Green Pairings
 published: '2010-07-31'
 column_slug: event-coverage

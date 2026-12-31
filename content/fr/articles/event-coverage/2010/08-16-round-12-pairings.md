@@ -2,7 +2,6 @@
 id: p9pz31rg
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/08-16-round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-16'
 column_slug: event-coverage

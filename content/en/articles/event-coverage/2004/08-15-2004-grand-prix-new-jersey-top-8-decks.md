@@ -2,7 +2,6 @@
 id: w3hsn4vx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-2004-grand-prix-new-jersey-top-8-decks
 title: 2004 Grand Prix New Jersey Top 8 Decks
 published: '2004-08-15'
 column_slug: event-coverage

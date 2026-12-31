@@ -2,7 +2,6 @@
 id: 9m1x6n7f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/09-08-killer-angels
 title: Killer Angels
 published: '2009-09-08'
 column_slug: seriousfun

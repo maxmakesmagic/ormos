@@ -2,7 +2,6 @@
 id: mmcbr2ck
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-4-pairings
 title: Grand Prix Seattle Round 4 Pairings
 published: '2012-03-03'
 column_slug: null

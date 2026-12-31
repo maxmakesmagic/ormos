@@ -2,7 +2,6 @@
 id: esk0fhr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-auction-of-the-people-log
 title: Auction of the People Log
 published: '2002-10-19'
 column_slug: event-coverage

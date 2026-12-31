@@ -2,7 +2,6 @@
 id: 81w9vk3y
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yykzmdzb
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/12-04-the-fateful-five
 title: The Fateful Five
 published: '2014-12-04'
 column_slug: command-tower

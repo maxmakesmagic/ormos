@@ -2,7 +2,6 @@
 id: mdwsbgre
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2013/03-07-sealed-deck-builder-3-7-2013
 title: 'Sealed Deck Builder: 3/7/2013'
 published: '2013-03-07'
 column_slug: sealed-deck-builder

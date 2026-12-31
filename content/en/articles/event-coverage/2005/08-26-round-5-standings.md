@@ -2,7 +2,6 @@
 id: 5wv37wcd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-26-round-5-standings
 title: Round 5 Standings
 published: '2005-08-26'
 column_slug: event-coverage

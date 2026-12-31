@@ -2,7 +2,6 @@
 id: 8y9ft64w
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-08-deck-tech-2
 title: 【戦略記事】 Deck Tech:永井 守のナヤ
 published: '2012-12-08'
 column_slug: event-coverage

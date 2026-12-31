@@ -2,7 +2,6 @@
 id: kh2p86sx
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/11-06-the-other-side-of-pro-tourberlin
 title: The Other Side of Pro Tour–Berlin
 published: '2008-11-06'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: pvc8x224
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-10-results
 title: Round 10 Results
 published: '2018-02-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mq6tv4kb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/02-04-countdown-to-the-showdown
 title: Countdown to the Showdown
 published: '2011-02-04'
 column_slug: theweekthatwas

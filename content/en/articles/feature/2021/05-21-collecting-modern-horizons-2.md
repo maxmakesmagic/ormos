@@ -2,7 +2,6 @@
 id: 3yf2d7w5
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-21-collecting-modern-horizons-2
 title: Collecting Modern Horizons 2
 published: '2021-05-21'
 column_slug: feature

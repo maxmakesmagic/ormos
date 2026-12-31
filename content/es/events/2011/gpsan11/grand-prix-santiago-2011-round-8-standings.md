@@ -2,7 +2,6 @@
 id: mv9m16ac
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-8-standings
 title: Grand Prix Santiago 2011 Round 8 Standings
 published: '2011-10-22'
 column_slug: null

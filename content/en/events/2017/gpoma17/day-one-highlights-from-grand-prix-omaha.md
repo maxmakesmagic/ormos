@@ -2,7 +2,6 @@
 id: gae3vmqv
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/day-one-highlights-from-grand-prix-omaha
 title: Day One Highlights from Grand Prix Omaha
 published: '2017-06-04'
 column_slug: null

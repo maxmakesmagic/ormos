@@ -2,7 +2,6 @@
 id: kgaa8js8
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/01-25-digging-deeper-into-team-ultra-pro
 title: Digging Deeper into Team Ultra PRO
 published: '2016-01-25'
 column_slug: magic-lifestyle

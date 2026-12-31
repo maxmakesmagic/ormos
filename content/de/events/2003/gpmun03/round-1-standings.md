@@ -2,7 +2,6 @@
 id: tz8swshs
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

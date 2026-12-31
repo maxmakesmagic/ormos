@@ -2,7 +2,6 @@
 id: 292ra6xr
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-1
 title: Standings Round 1
 published: '2008-09-13'
 column_slug: null

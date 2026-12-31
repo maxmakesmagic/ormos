@@ -2,7 +2,6 @@
 id: 9geyyk15
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/10-26-the-top-ten-top-ten
 title: The Top Ten Top Ten
 published: '2004-10-26'
 column_slug: seriousfun

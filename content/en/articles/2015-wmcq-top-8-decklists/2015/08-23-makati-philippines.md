@@ -2,7 +2,6 @@
 id: s5qyt6rt
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-makati-philippines
 title: Makati, Philippines
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

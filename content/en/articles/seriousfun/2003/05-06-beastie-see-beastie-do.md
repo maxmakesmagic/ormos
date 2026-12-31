@@ -2,7 +2,6 @@
 id: vzf8a3c5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/05-06-beastie-see-beastie-do
 title: Beastie See, Beastie Do
 published: '2003-05-06'
 column_slug: seriousfun

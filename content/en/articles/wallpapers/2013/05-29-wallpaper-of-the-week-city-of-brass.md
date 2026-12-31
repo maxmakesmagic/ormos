@@ -2,7 +2,6 @@
 id: 3xcvm43b
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/05-29-wallpaper-of-the-week-city-of-brass
 title: 'Wallpaper of the Week: City of Brass'
 published: '2013-05-29'
 column_slug: wallpapers

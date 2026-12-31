@@ -2,7 +2,6 @@
 id: vskp3ebc
 kind: event
 lang: en
-path: /en/events/2006/torino06/grand-prix-torino-3
 title: Grand Prix - Torino
 published: null
 column_slug: null

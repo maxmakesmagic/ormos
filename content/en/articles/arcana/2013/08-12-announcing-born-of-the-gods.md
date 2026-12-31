@@ -2,7 +2,6 @@
 id: gy1w8kyp
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-12-announcing-born-of-the-gods
 title: Announcing Born of the Gods
 published: '2013-08-12'
 column_slug: arcana

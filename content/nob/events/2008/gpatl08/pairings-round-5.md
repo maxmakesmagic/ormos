@@ -2,7 +2,6 @@
 id: r443f55v
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/pairings-round-5
 title: Pairings Round 5
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qapvs20q
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-12-searing-blood
 title: 'Round 12: Searing Blood'
 published: '2014-02-22'
 column_slug: null

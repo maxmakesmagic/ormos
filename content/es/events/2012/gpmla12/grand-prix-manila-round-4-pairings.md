@@ -2,7 +2,6 @@
 id: r96jqcpw
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-4-pairings
 title: Grand Prix Manila Round 4 Pairings
 published: '2012-06-16'
 column_slug: null

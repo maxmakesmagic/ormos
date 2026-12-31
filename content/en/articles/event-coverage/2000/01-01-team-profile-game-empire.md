@@ -2,7 +2,6 @@
 id: xvzmw6f3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-game-empire
 title: Team Profile - Game Empire
 published: '2000-01-01'
 column_slug: event-coverage

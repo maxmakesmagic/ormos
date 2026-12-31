@@ -2,7 +2,6 @@
 id: yky33sx1
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-playing-for-platinum-going-for-gold
 title: Playing for Platinum, Going for Gold
 published: '2014-06-28'
 column_slug: feature

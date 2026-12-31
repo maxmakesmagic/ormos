@@ -2,7 +2,6 @@
 id: z7sczr38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-11-results-2
 title: Round 11 Results
 published: '2003-02-23'
 column_slug: event-coverage

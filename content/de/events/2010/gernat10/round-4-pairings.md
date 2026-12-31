@@ -2,7 +2,6 @@
 id: m6pegp9f
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-08-20'
 column_slug: null

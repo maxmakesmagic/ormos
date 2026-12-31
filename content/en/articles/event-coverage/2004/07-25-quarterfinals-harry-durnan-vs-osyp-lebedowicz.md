@@ -2,7 +2,6 @@
 id: 9spz2zbf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-quarterfinals-harry-durnan-vs-osyp-lebedowicz
 title: 'Quarterfinals: Harry Durnan vs. Osyp Lebedowicz'
 published: '2004-07-25'
 column_slug: event-coverage

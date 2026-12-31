@@ -2,7 +2,6 @@
 id: sdzveh8v
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-15-results
 title: Grand Prix Paris Round 15 Results
 published: '2011-02-13'
 column_slug: null

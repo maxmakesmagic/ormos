@@ -2,7 +2,6 @@
 id: tt97p9gy
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/pairings-round-9
 title: Pairings Round 9
 published: '2008-09-13'
 column_slug: null

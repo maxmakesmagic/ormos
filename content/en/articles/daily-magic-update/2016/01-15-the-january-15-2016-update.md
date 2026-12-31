@@ -2,7 +2,6 @@
 id: 0hm65t7e
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/01-15-the-january-15-2016-update
 title: The January 15, 2016 Update
 published: '2016-01-15'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: kcrxgyhr
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-11-grand-prixsan-francisco
 title: Grand Prix–San Francisco
 published: '2007-06-11'
 column_slug: feature

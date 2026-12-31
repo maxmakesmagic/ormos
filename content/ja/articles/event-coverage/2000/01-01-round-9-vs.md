@@ -2,7 +2,6 @@
 id: 3q6zz1th
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-9-vs
 title: 'Round 9: 東野将幸 vs. 藤田修'
 published: '2000-01-01'
 column_slug: event-coverage

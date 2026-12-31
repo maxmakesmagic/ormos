@@ -2,7 +2,6 @@
 id: zr1v80q6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-draft-4-brian-kibler
 title: 'Draft 4: Brian Kibler'
 published: '2003-01-18'
 column_slug: event-coverage

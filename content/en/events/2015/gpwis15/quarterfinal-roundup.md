@@ -2,7 +2,6 @@
 id: 258drdea
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/quarterfinal-roundup
 title: Quarterfinal Roundup
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w8g9xse5
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-3-pairings-5
 title: Round 3 Pairings
 published: null
 column_slug: null

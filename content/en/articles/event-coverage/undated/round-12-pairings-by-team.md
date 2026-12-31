@@ -2,7 +2,6 @@
 id: g6sqgs61
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-pairings-by-team
 title: Round 12 Pairings (by Team)
 published: null
 column_slug: event-coverage

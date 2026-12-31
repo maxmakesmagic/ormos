@@ -2,7 +2,6 @@
 id: pshchc62
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-12-sideboard-48
 title: 'Sideboard #48'
 published: '2003-08-12'
 column_slug: arcana

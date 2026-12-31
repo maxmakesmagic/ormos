@@ -2,7 +2,6 @@
 id: bcdj5cbe
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/06-03-a-different-kind-of-origin-story
 title: A Different Kind of Origin Story
 published: '2009-06-03'
 column_slug: savortheflavor

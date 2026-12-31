@@ -2,7 +2,6 @@
 id: sb4xkzsm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/12-08-chainge-will-do-you-good
 title: Chainge Will Do You Good
 published: '2015-12-08'
 column_slug: seriousfun

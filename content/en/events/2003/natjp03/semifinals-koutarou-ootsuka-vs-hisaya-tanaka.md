@@ -2,7 +2,6 @@
 id: mgmwvyya
 kind: event
 lang: en
-path: /en/events/2003/natjp03/semifinals-koutarou-ootsuka-vs-hisaya-tanaka
 title: 'Semifinals: Koutarou Ootsuka vs. Hisaya Tanaka'
 published: null
 column_slug: null

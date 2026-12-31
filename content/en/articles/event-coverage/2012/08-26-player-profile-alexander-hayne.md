@@ -2,7 +2,6 @@
 id: y5a3fa9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-alexander-hayne
 title: 'Player Profile: Alexander Hayne'
 published: '2012-08-26'
 column_slug: event-coverage

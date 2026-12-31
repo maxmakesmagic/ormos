@@ -2,7 +2,6 @@
 id: b43k78gz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/06-05-down-by-the-river
 title: Down By the River
 published: '2008-06-05'
 column_slug: houseofcards

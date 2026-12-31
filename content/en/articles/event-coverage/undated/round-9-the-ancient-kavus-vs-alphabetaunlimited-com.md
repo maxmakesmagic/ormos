@@ -2,7 +2,6 @@
 id: xhkq5c71
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-the-ancient-kavus-vs-alphabetaunlimited-com
 title: 'Round 9: The Ancient Kavus vs. AlphaBetaUnlimited.com'
 published: null
 column_slug: event-coverage

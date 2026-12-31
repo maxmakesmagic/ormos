@@ -2,7 +2,6 @@
 id: 53chdetm
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/02-13-heavenly-children
 title: Heavenly Children
 published: '2014-02-13'
 column_slug: command-tower

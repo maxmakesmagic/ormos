@@ -2,7 +2,6 @@
 id: f79t4mrt
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-1-feature-match-michihisa-onoda-vs-jin-okamoto
 title: 'Round 1 Feature Match: Michihisa Onoda vs. Jin Okamoto'
 published: '2002-05-31'
 column_slug: null

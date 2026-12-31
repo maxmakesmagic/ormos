@@ -2,7 +2,6 @@
 id: 9eymyf24
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2018-01-22/legacy-challenge
 title: Legacy Challenge
 published: '2018-01-22'
 column_slug: null

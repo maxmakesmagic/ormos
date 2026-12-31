@@ -2,7 +2,6 @@
 id: kvdwfwhf
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-12-jacob-wilson-black-green-delirium-vs-5-luis-scott-vargas-bant-company
 title: 'Round 12: Jacob Wilson (Black-Green Delirium) vs. (5) Luis Scott-Vargas (Bant
   Company)'
 published: '2016-08-06'

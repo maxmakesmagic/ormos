@@ -2,7 +2,6 @@
 id: 4nd13dmr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2010/06-04-final-standings
 title: Final Standings
 published: '2010-06-04'
 column_slug: event-coverage

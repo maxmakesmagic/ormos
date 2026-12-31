@@ -2,7 +2,6 @@
 id: f1z6206g
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

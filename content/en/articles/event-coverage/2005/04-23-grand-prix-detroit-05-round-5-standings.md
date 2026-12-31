@@ -2,7 +2,6 @@
 id: 17mnynjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-5-standings
 title: Grand Prix Detroit 05 - Round 5 Standings
 published: '2005-04-23'
 column_slug: event-coverage

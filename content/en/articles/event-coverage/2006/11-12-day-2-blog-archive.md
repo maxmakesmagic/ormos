@@ -2,7 +2,6 @@
 id: 7cgyc98s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-11-12'
 column_slug: event-coverage

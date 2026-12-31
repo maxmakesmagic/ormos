@@ -2,7 +2,6 @@
 id: rqpqct34
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/06-12-a-blood-moon-rises
 title: A Blood Moon Rises
 published: '2015-06-12'
 column_slug: top-decks

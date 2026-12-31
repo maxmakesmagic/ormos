@@ -2,7 +2,6 @@
 id: jzm9h7t4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-semifinal-2-tamas-glied-vs-cory-lack
 title: 'SEMIFINAL 2: TAMAS GLIED VS. CORY LACK'
 published: '2014-03-30'
 column_slug: feature

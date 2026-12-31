@@ -2,7 +2,6 @@
 id: 4qejw7ea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-11-standings
 title: China National Championship Round 11 Standings
 published: '2011-07-01'
 column_slug: event-coverage

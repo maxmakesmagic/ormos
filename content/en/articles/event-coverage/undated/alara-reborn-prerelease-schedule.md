@@ -2,7 +2,6 @@
 id: 7q66a77t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/alara-reborn-prerelease-schedule
 title: Alara Reborn Prerelease Schedule
 published: null
 column_slug: event-coverage

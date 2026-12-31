@@ -2,7 +2,6 @@
 id: ynxmwygv
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-15-pairings
 title: Round 15 Pairings
 published: '2010-08-29'
 column_slug: null

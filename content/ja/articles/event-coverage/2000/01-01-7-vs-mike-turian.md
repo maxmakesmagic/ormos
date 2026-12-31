@@ -2,7 +2,6 @@
 id: 5rwq2dz1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-7-vs-mike-turian
 title: 'ラウンド 7: 森雅也 VS Mike Turian'
 published: '2000-01-01'
 column_slug: event-coverage

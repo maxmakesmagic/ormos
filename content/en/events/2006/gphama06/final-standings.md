@@ -2,7 +2,6 @@
 id: rc9evek1
 kind: event
 lang: en
-path: /en/events/2006/gphama06/final-standings
 title: Final Standings
 published: null
 column_slug: null

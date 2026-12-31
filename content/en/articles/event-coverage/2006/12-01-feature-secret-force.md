@@ -2,7 +2,6 @@
 id: h9x6wzzr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-feature-secret-force
 title: 'Feature: Secret Force'
 published: '2006-12-01'
 column_slug: event-coverage

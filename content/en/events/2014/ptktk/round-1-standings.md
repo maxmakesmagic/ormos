@@ -2,7 +2,6 @@
 id: y1vq7j3m
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-10-10'
 column_slug: null

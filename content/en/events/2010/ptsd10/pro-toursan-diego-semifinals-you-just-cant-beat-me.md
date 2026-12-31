@@ -2,7 +2,6 @@
 id: wks7ayby
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-semifinals-you-just-cant-beat-me
 title: 'Pro Tour–San Diego Semifinals: “You Just Can’t Beat Me”'
 published: '2010-02-21'
 column_slug: null

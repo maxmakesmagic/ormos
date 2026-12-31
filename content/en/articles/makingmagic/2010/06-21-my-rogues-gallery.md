@@ -2,7 +2,6 @@
 id: 5s2qgvzm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/06-21-my-rogues-gallery
 title: My Rogues' Gallery
 published: '2010-06-21'
 column_slug: makingmagic

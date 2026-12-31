@@ -2,7 +2,6 @@
 id: enmrx3wx
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-wpnchampionship/wpn-championshipamsterdam
 title: WPN Championship–Amsterdam
 published: null
 column_slug: null

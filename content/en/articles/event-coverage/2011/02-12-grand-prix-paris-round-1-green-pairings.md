@@ -2,7 +2,6 @@
 id: fwkcz7y5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-1-green-pairings
 title: Grand Prix Paris Round 1 Green Pairings
 published: '2011-02-12'
 column_slug: event-coverage

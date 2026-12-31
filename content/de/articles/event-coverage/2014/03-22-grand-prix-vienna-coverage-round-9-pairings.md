@@ -2,7 +2,6 @@
 id: t5we0qrj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-9-pairings
 title: Grand Prix Vienna Coverage Round 9 Pairings
 published: '2014-03-22'
 column_slug: event-coverage

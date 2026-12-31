@@ -2,7 +2,6 @@
 id: ha0kshhz
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-11-15'
 column_slug: null

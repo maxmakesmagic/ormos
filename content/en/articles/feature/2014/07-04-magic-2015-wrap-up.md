@@ -2,7 +2,6 @@
 id: vphd72jr
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-04-magic-2015-wrap-up
 title: Magic 2015 Wrap-Up
 published: '2014-07-04'
 column_slug: feature

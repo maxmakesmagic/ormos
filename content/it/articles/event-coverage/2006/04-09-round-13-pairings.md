@@ -2,7 +2,6 @@
 id: at5sw37s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-13-pairings
 title: Round 13 Pairings
 published: '2006-04-09'
 column_slug: event-coverage

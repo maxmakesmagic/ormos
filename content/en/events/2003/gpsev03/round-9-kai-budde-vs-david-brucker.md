@@ -2,7 +2,6 @@
 id: se3phhmf
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-9-kai-budde-vs-david-brucker
 title: 'Round 9: Kai Budde vs. David Brucker'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6stcdm27
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-19-european-war-of-the-spark-test
 title: European War of the Spark Test
 published: '2019-02-19'
 column_slug: feature

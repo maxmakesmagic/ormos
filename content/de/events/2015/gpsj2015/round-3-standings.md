@@ -2,7 +2,6 @@
 id: a6mr67m6
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-01-31'
 column_slug: null

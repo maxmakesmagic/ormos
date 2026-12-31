@@ -2,7 +2,6 @@
 id: za0fkjzz
 kind: event
 lang: en
-path: /en/events/2006/pthon06/decklists-complete-decklists-t-z
 title: 'Decklists: Complete Decklists T-Z'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pp1szqwt
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-18-stay-safe-and-throw-lava
 title: Stay Safe and Throw Lava
 published: '2020-06-18'
 column_slug: card-preview

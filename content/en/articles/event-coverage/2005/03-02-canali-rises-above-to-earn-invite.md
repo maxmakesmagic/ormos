@@ -2,7 +2,6 @@
 id: s3sk9xn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-02-canali-rises-above-to-earn-invite
 title: Canali Rises Above to Earn Invite
 published: '2005-03-02'
 column_slug: event-coverage

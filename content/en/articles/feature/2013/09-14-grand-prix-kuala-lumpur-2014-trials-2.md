@@ -2,7 +2,6 @@
 id: x4ktcyec
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-14-grand-prix-kuala-lumpur-2014-trials-2
 title: Grand Prix Kuala Lumpur 2014 Trials
 published: '2013-09-14'
 column_slug: feature

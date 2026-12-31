@@ -2,7 +2,6 @@
 id: byqggyeg
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-21-magic-online-12th-anniversary-event-champion
 title: Magic Online 12th Anniversary Event Champion
 published: '2014-07-21'
 column_slug: magiconline

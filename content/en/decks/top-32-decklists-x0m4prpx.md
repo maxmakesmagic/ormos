@@ -2,7 +2,6 @@
 id: x0m4prpx
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-x0m4prpx
 title: Top 32 Decklists
 published: 2015-08-10
 event_code: null

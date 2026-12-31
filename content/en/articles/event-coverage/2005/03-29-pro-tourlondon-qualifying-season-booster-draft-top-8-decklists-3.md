@@ -2,7 +2,6 @@
 id: s9yv0xne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-29-pro-tourlondon-qualifying-season-booster-draft-top-8-decklists-3
 title: 'Pro Tour–London Qualifying Season: Booster Draft Top 8 Decklists'
 published: '2005-03-29'
 column_slug: event-coverage

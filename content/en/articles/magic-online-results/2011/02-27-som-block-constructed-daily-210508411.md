@@ -2,7 +2,6 @@
 id: wdcpa1mf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-27-som-block-constructed-daily-210508411
 title: 'SOM Block Constructed Daily #210508411'
 published: '2011-02-27'
 column_slug: magic-online-results

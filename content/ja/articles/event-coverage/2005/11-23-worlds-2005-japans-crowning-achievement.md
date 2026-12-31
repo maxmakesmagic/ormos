@@ -2,7 +2,6 @@
 id: c4w7p0zv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-23-worlds-2005-japans-crowning-achievement
 title: 'Worlds 2005: Japan''s Crowning Achievement'
 published: '2005-11-23'
 column_slug: event-coverage

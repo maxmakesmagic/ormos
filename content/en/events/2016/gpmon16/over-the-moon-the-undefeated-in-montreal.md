@@ -2,7 +2,6 @@
 id: 35y1jvth
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/over-the-moon-the-undefeated-in-montreal
 title: Over the Moon – The Undefeated in Montreal
 published: '2016-07-31'
 column_slug: null

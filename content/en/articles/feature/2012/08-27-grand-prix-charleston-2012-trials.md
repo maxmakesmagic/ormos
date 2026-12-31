@@ -2,7 +2,6 @@
 id: 4srdkgdd
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-27-grand-prix-charleston-2012-trials
 title: Grand Prix Charleston 2012 Trials
 published: '2012-08-27'
 column_slug: feature

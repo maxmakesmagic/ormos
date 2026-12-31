@@ -2,7 +2,6 @@
 id: 0486mmb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-7-john-larkin-vs-mattias-jorstedt
 title: 'Round 7: John Larkin vs. Mattias Jorstedt'
 published: '2003-03-21'
 column_slug: event-coverage

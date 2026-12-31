@@ -2,7 +2,6 @@
 id: 1fepqx8s
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-match-the-littlest-necromancer
 title: 'Feature Match: The Littlest Necromancer'
 published: null
 column_slug: null

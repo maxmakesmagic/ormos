@@ -2,7 +2,6 @@
 id: xx5cn96k
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/04-21-magic-online-journey-into-nyx-prerelease-and-release-events
 title: Magic Online Journey into Nyx Prerelease and Release Events
 published: '2014-04-21'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: r6ph9dhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-pairings-by-player
 title: Round 3 Pairings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

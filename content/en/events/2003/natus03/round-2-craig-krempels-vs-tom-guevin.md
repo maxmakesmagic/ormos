@@ -2,7 +2,6 @@
 id: qwsgwhan
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-2-craig-krempels-vs-tom-guevin
 title: 'Round 2: Craig Krempels vs. Tom Guevin'
 published: null
 column_slug: null

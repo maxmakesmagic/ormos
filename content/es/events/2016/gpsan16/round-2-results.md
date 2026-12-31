@@ -2,7 +2,6 @@
 id: eb07b3pe
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-10-26'
 column_slug: null

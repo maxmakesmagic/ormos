@@ -2,7 +2,6 @@
 id: gzm7n4w9
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-12-21/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-12-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pfkk8307
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-top-8-profile-anton-jonsson
 title: 'Top 8 Profile: Anton Jonsson'
 published: '2002-06-29'
 column_slug: event-coverage

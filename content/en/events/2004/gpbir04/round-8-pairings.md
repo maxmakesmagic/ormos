@@ -2,7 +2,6 @@
 id: 5xsf4bfh
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

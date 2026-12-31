@@ -2,7 +2,6 @@
 id: c3k4adyf
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-round-11-results
 title: Grand Prix Amsterdam 2011 Round 11 Results
 published: '2011-10-22'
 column_slug: null

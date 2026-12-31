@@ -2,7 +2,6 @@
 id: w72r8zhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-quarterfinals-mentors-and-monsters
 title: 'Quarterfinals: Mentors and Monsters'
 published: '2014-05-18'
 column_slug: event-coverage

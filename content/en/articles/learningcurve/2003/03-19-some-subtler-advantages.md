@@ -2,7 +2,6 @@
 id: 6pe08zsh
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/03-19-some-subtler-advantages
 title: Some Subtler Advantages
 published: '2003-03-19'
 column_slug: learningcurve

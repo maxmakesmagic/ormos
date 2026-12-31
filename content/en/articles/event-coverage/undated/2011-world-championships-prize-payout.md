@@ -2,7 +2,6 @@
 id: n65sbkqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-world-championships-prize-payout
 title: 2011 World Championships Prize Payout
 published: null
 column_slug: event-coverage

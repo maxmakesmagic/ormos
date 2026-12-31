@@ -2,7 +2,6 @@
 id: bsr3m3z8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/05-25-modern-horizons-2
 title: Modern Horizons 2
 published: '2021-05-25'
 column_slug: card-image-gallery

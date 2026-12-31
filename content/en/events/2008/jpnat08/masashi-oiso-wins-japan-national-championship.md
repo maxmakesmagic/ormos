@@ -2,7 +2,6 @@
 id: a320cybd
 kind: event
 lang: en
-path: /en/events/2008/jpnat08/masashi-oiso-wins-japan-national-championship
 title: Masashi Oiso wins Japan National Championship!
 published: '2008-09-18'
 column_slug: null

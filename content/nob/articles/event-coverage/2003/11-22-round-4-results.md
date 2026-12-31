@@ -2,7 +2,6 @@
 id: 6t6amvah
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-22-round-4-results
 title: Round 4 Results
 published: '2003-11-22'
 column_slug: event-coverage

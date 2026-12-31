@@ -2,7 +2,6 @@
 id: dgmaq5ws
 kind: article
 lang: en
-path: /en/articles/mirrodin/2003/12-03-magic-online-status-update
 title: Magic Online Status Update
 published: '2003-12-03'
 column_slug: mirrodin

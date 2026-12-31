@@ -2,7 +2,6 @@
 id: 9wnbt9my
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-lille-day-1-blog
 title: Grand Prix Lille Day 1 Blog
 published: '2012-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3msy38by
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-16-tezzeret
 title: Tezzeret
 published: '2011-02-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nsppp6kb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/05-21-changing-planes
 title: Changing Planes
 published: '2012-05-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: hd8z3w5c
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-domri-rade
 title: DOMRI RADE
 published: '2013-09-18'
 column_slug: feature

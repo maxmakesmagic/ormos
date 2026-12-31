@@ -2,7 +2,6 @@
 id: ggvhnf85
 kind: event
 lang: es
-path: /es/events/2007/gpmon07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

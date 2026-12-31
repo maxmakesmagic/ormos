@@ -2,7 +2,6 @@
 id: nrwdphym
 kind: article
 lang: en
-path: /en/articles/arcana/2015/11-25-the-giving-of-thanks
 title: The Giving of Thanks
 published: '2015-11-25'
 column_slug: arcana

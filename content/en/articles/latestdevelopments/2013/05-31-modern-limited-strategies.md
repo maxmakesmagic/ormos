@@ -2,7 +2,6 @@
 id: mac96kfz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/05-31-modern-limited-strategies
 title: Modern Limited Strategies
 published: '2013-05-31'
 column_slug: latestdevelopments

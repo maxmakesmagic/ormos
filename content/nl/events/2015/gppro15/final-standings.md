@@ -2,7 +2,6 @@
 id: hjtqt6x3
 kind: event
 lang: nl
-path: /nl/events/2015/gppro15/final-standings
 title: Final Standings
 published: '2015-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: deddvq28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-6-gab-tsang-vs-sam-lau
 title: 'Round 6: Gab Tsang vs. Sam Lau'
 published: '2003-06-20'
 column_slug: event-coverage

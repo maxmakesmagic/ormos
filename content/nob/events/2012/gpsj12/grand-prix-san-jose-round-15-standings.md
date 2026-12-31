@@ -2,7 +2,6 @@
 id: wp1ax676
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-15-standings
 title: Grand Prix San Jose Round 15 Standings
 published: '2012-10-14'
 column_slug: null

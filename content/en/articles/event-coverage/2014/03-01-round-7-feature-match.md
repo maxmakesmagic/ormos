@@ -2,7 +2,6 @@
 id: nbz52c5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-round-7-feature-match
 title: Round 7 Feature Match
 published: '2014-03-01'
 column_slug: event-coverage

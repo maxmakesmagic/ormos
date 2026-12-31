@@ -2,7 +2,6 @@
 id: 1jde48bj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-10-svend-geertsen-vs-kai-budde
 title: 'Round 10: Svend Geertsen vs. Kai Budde'
 published: '2002-05-04'
 column_slug: event-coverage

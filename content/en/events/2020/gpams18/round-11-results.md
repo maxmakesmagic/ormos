@@ -2,7 +2,6 @@
 id: mk311sa5
 kind: event
 lang: en
-path: /en/events/2020/gpams18/round-11-results
 title: Round 11 Results
 published: '2018-03-30'
 column_slug: null

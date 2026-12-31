@@ -2,7 +2,6 @@
 id: ccsnrqvq
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/12-26-one-isnt-the-loneliest-number
 title: One isn't the Loneliest Number
 published: '2013-12-26'
 column_slug: command-tower

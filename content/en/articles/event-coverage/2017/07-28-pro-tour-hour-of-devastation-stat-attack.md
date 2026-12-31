@@ -2,7 +2,6 @@
 id: vnxn3xnr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/07-28-pro-tour-hour-of-devastation-stat-attack
 title: 'Pro Tour Hour of Devastation: Stat Attack!'
 published: '2017-07-28'
 column_slug: event-coverage

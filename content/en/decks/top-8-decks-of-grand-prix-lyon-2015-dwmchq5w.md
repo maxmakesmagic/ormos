@@ -2,7 +2,6 @@
 id: dwmchq5w
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-of-grand-prix-lyon-2015-dwmchq5w
 title: Top 8 Decks of Grand Prix Lyon 2015
 published: 2015-11-01
 event_code: null

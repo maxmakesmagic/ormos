@@ -2,7 +2,6 @@
 id: 9javve27
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/02-08-any-time-of-day-is-a-good-time-for-pie
 title: Any Time of Day Is a Good Time for Pie
 published: '2007-02-08'
 column_slug: savortheflavor

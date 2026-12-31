@@ -2,7 +2,6 @@
 id: fbvaazxg
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-deck-tech-red-green-land-destruction-with-travis-woo
 title: 'Video Deck Tech: Red-green Land Destruction with Travis Woo'
 published: '2010-05-28'
 column_slug: null

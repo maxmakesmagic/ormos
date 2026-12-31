@@ -2,7 +2,6 @@
 id: pq8tnjwx
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-9-pulling-the-poy-back-to-the-pack
 title: 'Round 9: Pulling the POY Back to the Pack'
 published: '2013-05-18'
 column_slug: null

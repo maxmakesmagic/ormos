@@ -2,7 +2,6 @@
 id: fdcbhc40
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-24-the-great-concourse
 title: The Great Concourse
 published: '2012-10-24'
 column_slug: feature

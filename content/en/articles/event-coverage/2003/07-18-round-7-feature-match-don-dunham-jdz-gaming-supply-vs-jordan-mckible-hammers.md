@@ -2,7 +2,6 @@
 id: 9014xqkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-7-feature-match-don-dunham-jdz-gaming-supply-vs-jordan-mckible-hammers
 title: 'Round 7 Feature Match: Don Dunham (JD’Z Gaming Supply) vs. Jordan McKible
   (Hammer’s Comics, Manchester, NH)'
 published: '2003-07-18'

@@ -2,7 +2,6 @@
 id: hvws5jfh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/12-04-zendikar-multiverse-outtakes
 title: Zendikar Multiverse Outtakes
 published: '2009-12-04'
 column_slug: latestdevelopments

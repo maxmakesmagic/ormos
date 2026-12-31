@@ -2,7 +2,6 @@
 id: bfh4ktxt
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-30-grand-prix-detroit-byes
 title: Grand Prix Detroit Byes
 published: '2003-04-30'
 column_slug: feature

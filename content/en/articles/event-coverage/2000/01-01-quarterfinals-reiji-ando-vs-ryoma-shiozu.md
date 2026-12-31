@@ -2,7 +2,6 @@
 id: vbs7s72p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-reiji-ando-vs-ryoma-shiozu
 title: 'Quarterfinals: Reiji Ando vs. Ryoma Shiozu'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5q6g50wn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/07-13-connect-the-dots
 title: Connect the Dots
 published: '2020-07-13'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: hp1n9ta2
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

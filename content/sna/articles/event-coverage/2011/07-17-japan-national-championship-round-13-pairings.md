@@ -2,7 +2,6 @@
 id: qv2n0rzx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/07-17-japan-national-championship-round-13-pairings
 title: Japan National Championship Round 13 Pairings
 published: '2011-07-17'
 column_slug: event-coverage

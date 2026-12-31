@@ -2,7 +2,6 @@
 id: b0s9nzq4
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-5-standings
 title: Grand Prix Denver Round 5 Standings
 published: '2013-01-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2xn0a4hz
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-10-17/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-10-17'
 column_slug: null

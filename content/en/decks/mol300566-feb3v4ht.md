@@ -2,7 +2,6 @@
 id: feb3v4ht
 kind: deck
 lang: en
-path: /en/decks/mol300566-feb3v4ht
 title: Magic Online Premier Event Top 8 Decklists (mol300566)
 published: null
 event_code: null

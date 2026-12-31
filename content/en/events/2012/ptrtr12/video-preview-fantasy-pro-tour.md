@@ -2,7 +2,6 @@
 id: r294jxxm
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-preview-fantasy-pro-tour
 title: 'Video Preview: Fantasy Pro Tour'
 published: '2012-10-19'
 column_slug: null

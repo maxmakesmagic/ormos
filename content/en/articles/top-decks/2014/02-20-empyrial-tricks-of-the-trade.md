@@ -2,7 +2,6 @@
 id: gtw3dbhk
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-20-empyrial-tricks-of-the-trade
 title: Empyrial Tricks of the Trade
 published: '2014-02-20'
 column_slug: top-decks

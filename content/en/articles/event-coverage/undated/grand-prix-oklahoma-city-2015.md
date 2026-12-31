@@ -2,7 +2,6 @@
 id: eswcs5td
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-oklahoma-city-2015
 title: GRAND PRIX OKLAHOMA CITY 2015
 published: null
 column_slug: event-coverage

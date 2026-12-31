@@ -2,7 +2,6 @@
 id: v9v2z7e7
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/07-13-grand-prix-london-1997
 title: Grand Prix London 1997
 published: '1997-07-13'
 column_slug: event-coverage

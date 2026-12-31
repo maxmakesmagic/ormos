@@ -2,7 +2,6 @@
 id: 64xbb4a5
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-27-oath-of-the-gatewatch-story-events
 title: Oath of the Gatewatch Story Events
 published: '2016-01-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gawybp57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-skyfox-games-oshawa-ontario
 title: 'Zendikar Game Day: Skyfox Games, Oshawa, Ontario'
 published: '2009-11-03'
 column_slug: event-coverage

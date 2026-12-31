@@ -2,7 +2,6 @@
 id: j7heb9wz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-november-30-december-5
 title: 'Week in Review: November 30 - December 5'
 published: null
 column_slug: event-coverage

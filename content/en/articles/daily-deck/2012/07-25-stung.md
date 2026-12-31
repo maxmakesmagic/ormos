@@ -2,7 +2,6 @@
 id: chhkrw7n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-25-stung
 title: Stung
 published: '2012-07-25'
 column_slug: daily-deck

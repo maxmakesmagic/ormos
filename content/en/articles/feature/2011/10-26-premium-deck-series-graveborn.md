@@ -2,7 +2,6 @@
 id: zfep5g14
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-26-premium-deck-series-graveborn
 title: 'Premium Deck Series: Graveborn'
 published: '2011-10-26'
 column_slug: feature

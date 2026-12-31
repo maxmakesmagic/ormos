@@ -2,7 +2,6 @@
 id: vbxacfpt
 kind: event
 lang: en
-path: /en/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-10-pairings
 title: Grand Prix Washington D.C. 2013 Round 10 Pairings
 published: '2013-11-17'
 column_slug: null

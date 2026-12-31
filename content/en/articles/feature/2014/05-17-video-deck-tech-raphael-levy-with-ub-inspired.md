@@ -2,7 +2,6 @@
 id: gxnecvf9
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-video-deck-tech-raphael-levy-with-ub-inspired
 title: 'VIDEO DECK TECH: RAPHAEL LEVY WITH UB INSPIRED'
 published: '2014-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q807e2dn
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-1-standings
 title: Grand Prix Melbourne Coverage Round 1 Standings
 published: '2014-03-01'
 column_slug: null

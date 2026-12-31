@@ -2,7 +2,6 @@
 id: f9k5s4gs
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-top-standard-decks
 title: Pro Tour–San Diego Top Standard Decks
 published: '2010-02-20'
 column_slug: null

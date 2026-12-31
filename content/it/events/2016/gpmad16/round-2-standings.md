@@ -2,7 +2,6 @@
 id: 0a8aaaxy
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-12-03'
 column_slug: null

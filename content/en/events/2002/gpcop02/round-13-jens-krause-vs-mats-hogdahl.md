@@ -2,7 +2,6 @@
 id: ypcfy7jt
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-13-jens-krause-vs-mats-hogdahl
 title: 'Round 13: Jens Krause vs Mats Högdahl'
 published: null
 column_slug: null

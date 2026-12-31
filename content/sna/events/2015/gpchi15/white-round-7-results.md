@@ -2,7 +2,6 @@
 id: 2e8tmr7j
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/white-round-7-results
 title: WHITE ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

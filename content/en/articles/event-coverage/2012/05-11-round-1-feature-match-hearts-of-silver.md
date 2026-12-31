@@ -2,7 +2,6 @@
 id: e5fq3gnj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-1-feature-match-hearts-of-silver
 title: 'Round 1 Feature Match: Hearts of Silver'
 published: '2012-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9bp5byfa
 kind: deck
 lang: en
-path: /en/decks/grand-prix-utrechts-9-0-decklists-9bp5byfa
 title: Grand Prix Utrecht's 9-0 Decklists
 published: 2015-05-30
 event_code: null

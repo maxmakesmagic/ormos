@@ -2,7 +2,6 @@
 id: me3xnxhg
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-22-final-standings
 title: Final Standings
 published: '2004-02-22'
 column_slug: event-coverage

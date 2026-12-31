@@ -2,7 +2,6 @@
 id: jz68yprm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-15-flickerwisp
 title: Flickerwisp
 published: '2011-03-15'
 column_slug: daily-deck

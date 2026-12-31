@@ -2,7 +2,6 @@
 id: ddr7r2xx
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-5-results-green-bracket
 title: Round 5 Results (Green Bracket)
 published: null
 column_slug: null

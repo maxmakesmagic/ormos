@@ -2,7 +2,6 @@
 id: nye1qcy4
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

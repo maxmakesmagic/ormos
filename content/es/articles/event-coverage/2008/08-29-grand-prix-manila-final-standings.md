@@ -2,7 +2,6 @@
 id: 0jjpzf0p
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/08-29-grand-prix-manila-final-standings
 title: Grand Prix-Manila Final Standings
 published: '2008-08-29'
 column_slug: event-coverage

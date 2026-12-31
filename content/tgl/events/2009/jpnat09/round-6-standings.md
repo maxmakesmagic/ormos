@@ -2,7 +2,6 @@
 id: d31mwfg9
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-6-standings
 title: Round 6 Standings
 published: '2009-07-18'
 column_slug: null

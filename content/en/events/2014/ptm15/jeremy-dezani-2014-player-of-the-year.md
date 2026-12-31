@@ -2,7 +2,6 @@
 id: d07x24wy
 kind: event
 lang: en
-path: /en/events/2014/ptm15/jeremy-dezani-2014-player-of-the-year
 title: JEREMY DEZANI, 2014 PLAYER OF THE YEAR
 published: '2014-08-04'
 column_slug: null

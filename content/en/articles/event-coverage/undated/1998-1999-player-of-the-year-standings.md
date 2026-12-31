@@ -2,7 +2,6 @@
 id: m4h2ggat
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1998-1999-player-of-the-year-standings
 title: 1998-1999 Player of the Year Standings
 published: null
 column_slug: event-coverage

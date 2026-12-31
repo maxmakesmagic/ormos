@@ -2,7 +2,6 @@
 id: g5yrs4wx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-03-week-in-review-may-17-31-2002
 title: 'Week in Review: May 17 - 31, 2002'
 published: '2002-06-03'
 column_slug: event-coverage

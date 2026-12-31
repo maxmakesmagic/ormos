@@ -2,7 +2,6 @@
 id: n41ypgsg
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-10-standings
 title: Grand Prix Oakland Round 10 Standings
 published: '2013-08-24'
 column_slug: null

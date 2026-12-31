@@ -2,7 +2,6 @@
 id: w18zc0mc
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/day-1-top-16-decks
 title: Day 1 Top 16 Decks
 published: '2002-05-31'
 column_slug: null

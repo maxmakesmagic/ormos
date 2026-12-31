@@ -2,7 +2,6 @@
 id: dvfmrh8p
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-8-feature-match-yusuke-tabata-vs-yuuya-watanabe
 title: 'ROUND 8 FEATURE MATCH: YUSUKE TABATA VS. YUUYA WATANABE'
 published: '2015-01-10'
 column_slug: null

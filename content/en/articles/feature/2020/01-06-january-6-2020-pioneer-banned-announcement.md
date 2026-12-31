@@ -2,7 +2,6 @@
 id: vtf31531
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-06-january-6-2020-pioneer-banned-announcement
 title: January 6, 2020 Pioneer Banned Announcement
 published: '2020-01-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nwcg0fsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-02-round-7-standings
 title: Round 7 Standings
 published: '2006-09-02'
 column_slug: event-coverage

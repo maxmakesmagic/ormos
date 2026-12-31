@@ -2,7 +2,6 @@
 id: 4at5xwr3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-01-guildpact-style-guide-izzet
 title: 'Guildpact Style Guide: Izzet'
 published: '2006-03-01'
 column_slug: arcana

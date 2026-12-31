@@ -2,7 +2,6 @@
 id: w4rr8q4n
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-8-standings
 title: Round 8 Standings
 published: '2018-07-26'
 column_slug: null

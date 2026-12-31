@@ -2,7 +2,6 @@
 id: xx3z2xpz
 kind: event
 lang: en
-path: /en/events/2005/ptla05/a-starring-role-for-antoine-ruel
 title: A Starring Role for Antoine Ruel
 published: null
 column_slug: null

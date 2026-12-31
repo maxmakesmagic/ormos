@@ -2,7 +2,6 @@
 id: sjp98s7t
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aw4j1bxh
 kind: event
 lang: en
-path: /en/events/2018/gpind18/top-4-teams-of-grand-prix-indianapolis-2018
 title: Top 4 Teams of Grand Prix Indianapolis 2018
 published: '2018-01-21'
 column_slug: null

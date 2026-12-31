@@ -2,7 +2,6 @@
 id: hffhfevd
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/02-05-jump-in-packets-update-for-murders-at-karlov-manor
 title: Jump In! Packets Update for Murders at Karlov Manor
 published: '2024-02-05'
 column_slug: mtg-arena

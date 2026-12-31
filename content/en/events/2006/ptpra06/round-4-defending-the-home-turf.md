@@ -2,7 +2,6 @@
 id: ahbc24mp
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-4-defending-the-home-turf
 title: 'Round 4: Defending the Home Turf'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vhs9yws2
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-14-multiversal-destruction
 title: Multiversal Destruction
 published: '2014-08-14'
 column_slug: arcana

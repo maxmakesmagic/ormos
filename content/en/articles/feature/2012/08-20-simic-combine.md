@@ -2,7 +2,6 @@
 id: pjjh77kg
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-20-simic-combine
 title: Simic Combine
 published: '2012-08-20'
 column_slug: feature

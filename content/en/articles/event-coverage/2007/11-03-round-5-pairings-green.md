@@ -2,7 +2,6 @@
 id: mmjkjc6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a322vkht
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-05-06'
 column_slug: null

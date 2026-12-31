@@ -2,7 +2,6 @@
 id: s3x1dvzs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/09-10-a-lorwyn-lorwyn-situation
 title: A Lorwyn / Lorwyn Situation
 published: '2007-09-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: xejt2t2h
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/4-vs
 title: 'ラウンド 4: 藤田修 vs. 森勝洋'
 published: null
 column_slug: null

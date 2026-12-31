@@ -2,7 +2,6 @@
 id: ca4gjajh
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-06-25'
 column_slug: null

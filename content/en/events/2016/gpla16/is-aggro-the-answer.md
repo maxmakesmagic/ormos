@@ -2,7 +2,6 @@
 id: 6t69ehj6
 kind: event
 lang: en
-path: /en/events/2016/gpla16/is-aggro-the-answer
 title: Is Aggro the Answer?
 published: '2016-05-22'
 column_slug: null

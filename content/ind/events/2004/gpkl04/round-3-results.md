@@ -2,7 +2,6 @@
 id: rfjcz58m
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

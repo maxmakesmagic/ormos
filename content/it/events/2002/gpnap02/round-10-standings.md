@@ -2,7 +2,6 @@
 id: 2ztms7rh
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

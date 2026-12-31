@@ -2,7 +2,6 @@
 id: t66avpmb
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/05-18-draft-simulator-5-18-2009
 title: 'Draft Simulator: 5/18/2009'
 published: '2009-05-18'
 column_slug: draft-simulator

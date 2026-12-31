@@ -2,7 +2,6 @@
 id: sf7fywft
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-15-a-cutthroats-blade
 title: A Cutthroat's Blade
 published: '2010-04-15'
 column_slug: feature

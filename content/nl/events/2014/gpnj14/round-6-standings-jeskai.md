@@ -2,7 +2,6 @@
 id: hjpef8nm
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-6-standings-jeskai
 title: ROUND 6 STANDINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2jt3aq0y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/04-11-taking-dictation-or-a-flare-for-dictation
 title: Taking Dictation; or, A Flare for Dictation
 published: '2014-04-11'
 column_slug: theweekthatwas

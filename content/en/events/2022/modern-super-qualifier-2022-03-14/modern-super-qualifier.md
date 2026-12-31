@@ -2,7 +2,6 @@
 id: f8vmz5ph
 kind: event
 lang: en
-path: /en/events/2022/modern-super-qualifier-2022-03-14/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2022-03-14'
 column_slug: null

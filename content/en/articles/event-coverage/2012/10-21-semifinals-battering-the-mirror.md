@@ -2,7 +2,6 @@
 id: s9xh16zk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-21-semifinals-battering-the-mirror
 title: 'Semifinals: Battering the Mirror'
 published: '2012-10-21'
 column_slug: event-coverage

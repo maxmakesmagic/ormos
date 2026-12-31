@@ -2,7 +2,6 @@
 id: kys7nds1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-3-standings-by-table
 title: Round 3 Standings by Table
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k3a6phak
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-05-13/standard-preliminary
 title: Standard Preliminary
 published: '2021-05-13'
 column_slug: null

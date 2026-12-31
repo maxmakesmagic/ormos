@@ -2,7 +2,6 @@
 id: gj99qsfb
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-01-04'
 column_slug: null

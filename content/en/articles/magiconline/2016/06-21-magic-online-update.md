@@ -2,7 +2,6 @@
 id: 5jebdtq2
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-21-magic-online-update
 title: Magic Online Update
 published: '2016-06-21'
 column_slug: magiconline

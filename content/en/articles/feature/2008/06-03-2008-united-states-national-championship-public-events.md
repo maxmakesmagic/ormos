@@ -2,7 +2,6 @@
 id: fzb0h86j
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-03-2008-united-states-national-championship-public-events
 title: 2008 United States National Championship Public Events
 published: '2008-06-03'
 column_slug: feature

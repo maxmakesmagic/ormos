@@ -2,7 +2,6 @@
 id: 3g032p8j
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-07-04'
 column_slug: null

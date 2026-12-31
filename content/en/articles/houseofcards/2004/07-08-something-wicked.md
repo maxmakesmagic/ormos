@@ -2,7 +2,6 @@
 id: bdvbabtp
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/07-08-something-wicked
 title: Something Wicked
 published: '2004-07-08'
 column_slug: houseofcards

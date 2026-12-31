@@ -2,7 +2,6 @@
 id: jwg55ac7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-results-round-4
 title: Results Round 4
 published: '2008-10-18'
 column_slug: event-coverage

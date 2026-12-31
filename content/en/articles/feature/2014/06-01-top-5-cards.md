@@ -2,7 +2,6 @@
 id: 4v662yh3
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-top-5-cards
 title: TOP 5 CARDS
 published: '2014-06-01'
 column_slug: feature

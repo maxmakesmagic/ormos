@@ -2,7 +2,6 @@
 id: bbygkjcj
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-13-japan-national-championship-invitation-list
 title: Japan National Championship Invitation List
 published: '2003-03-13'
 column_slug: feature

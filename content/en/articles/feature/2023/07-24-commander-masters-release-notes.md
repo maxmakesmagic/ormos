@@ -2,7 +2,6 @@
 id: p6amp3h4
 kind: article
 lang: en
-path: /en/articles/feature/2023/07-24-commander-masters-release-notes
 title: Commander Masters Release Notes
 published: '2023-07-24'
 column_slug: feature

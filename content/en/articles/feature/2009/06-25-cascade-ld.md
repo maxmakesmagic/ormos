@@ -2,7 +2,6 @@
 id: qrfm9nb0
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-25-cascade-ld
 title: Cascade LD
 published: '2009-06-25'
 column_slug: feature

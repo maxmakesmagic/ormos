@@ -2,7 +2,6 @@
 id: wzdfh901
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-live-action-magic
 title: Live-Action Magic
 published: '2003-06-29'
 column_slug: event-coverage

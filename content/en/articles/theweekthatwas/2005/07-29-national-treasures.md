@@ -2,7 +2,6 @@
 id: ky9qa4r5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/07-29-national-treasures
 title: National Treasures
 published: '2005-07-29'
 column_slug: theweekthatwas

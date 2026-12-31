@@ -2,7 +2,6 @@
 id: e0mmy51k
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/06-11-los-senores-gigantes-part-1-of-2
 title: Los Señores Gigantes! (Part 1 of 2)
 published: '2008-06-11'
 column_slug: buildingonabudget

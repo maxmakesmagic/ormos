@@ -2,7 +2,6 @@
 id: 0x1dh2pk
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-08-24'
 column_slug: null

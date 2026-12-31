@@ -2,7 +2,6 @@
 id: fxdppxgy
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hwz00fhk
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/team-rochester-debate-kick-or-receive
 title: 'Team Rochester Debate: Kick or Receive?'
 published: null
 column_slug: null

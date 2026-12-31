@@ -2,7 +2,6 @@
 id: 8b45kvba
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-02-15/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-02-15'
 column_slug: null

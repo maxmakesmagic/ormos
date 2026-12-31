@@ -2,7 +2,6 @@
 id: s4j39djz
 kind: event
 lang: en
-path: /en/events/2013/portland13/grand-prix-portland-event-information
 title: Grand Prix Portland Event Information
 published: null
 column_slug: null

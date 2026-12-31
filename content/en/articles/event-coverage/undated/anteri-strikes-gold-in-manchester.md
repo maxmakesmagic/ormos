@@ -2,7 +2,6 @@
 id: 1e638x96
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/anteri-strikes-gold-in-manchester
 title: Anteri Strikes Gold in Manchester
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cz07fmen
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-19-the-magic-the-gathering-companion-open-beta-starts-today
 title: 'The Magic: The Gathering Companion Open Beta Starts Today'
 published: '2019-08-19'
 column_slug: feature

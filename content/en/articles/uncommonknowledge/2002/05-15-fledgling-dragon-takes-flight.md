@@ -2,7 +2,6 @@
 id: 97fkvv42
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/05-15-fledgling-dragon-takes-flight
 title: Fledgling Dragon Takes Flight
 published: '2002-05-15'
 column_slug: uncommonknowledge

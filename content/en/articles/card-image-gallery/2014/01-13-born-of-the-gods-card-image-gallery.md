@@ -2,7 +2,6 @@
 id: 67wp9zkk
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2014/01-13-born-of-the-gods-card-image-gallery
 title: Born of the Gods Card Image Gallery
 published: '2014-01-13'
 column_slug: card-image-gallery

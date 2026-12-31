@@ -2,7 +2,6 @@
 id: 943tw1pq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-7-results
 title: Pro Tour Nagoya Round 7 Results
 published: '2011-06-10'
 column_slug: event-coverage

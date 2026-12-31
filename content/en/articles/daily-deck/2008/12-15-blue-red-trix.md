@@ -2,7 +2,6 @@
 id: 7z6276xd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-15-blue-red-trix
 title: Blue-Red Trix
 published: '2008-12-15'
 column_slug: daily-deck

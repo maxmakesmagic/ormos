@@ -2,7 +2,6 @@
 id: 2y5d8qhx
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/10-23-round-5-blue-results
 title: Round 5 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

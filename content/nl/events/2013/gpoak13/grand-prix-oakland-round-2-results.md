@@ -2,7 +2,6 @@
 id: qs41mk8w
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-2-results
 title: Grand Prix Oakland Round 2 Results
 published: '2013-08-24'
 column_slug: null

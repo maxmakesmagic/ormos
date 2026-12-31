@@ -2,7 +2,6 @@
 id: g9gphy0n
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/10-01-not-so-situational
 title: Not So Situational
 published: '2002-10-01'
 column_slug: seriousfun

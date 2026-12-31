@@ -2,7 +2,6 @@
 id: xthxxtgp
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-03-legendary-cube-event-schedule
 title: Legendary Cube Event Schedule
 published: '2015-11-03'
 column_slug: magiconline

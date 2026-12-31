@@ -2,7 +2,6 @@
 id: vg0nbnmh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-18-just-a-little-short
 title: Just a Little Short
 published: '2014-12-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: m2etap5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-30-odyssey-block-constructed-battle-of-wits
 title: 'Odyssey Block Constructed: Battle of Wits'
 published: '2002-01-30'
 column_slug: event-coverage

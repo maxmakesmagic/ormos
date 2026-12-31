@@ -2,7 +2,6 @@
 id: s9vfgv20
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-round-15-results
 title: Round 15 Results
 published: '2007-09-09'
 column_slug: event-coverage

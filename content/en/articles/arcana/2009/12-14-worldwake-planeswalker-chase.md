@@ -2,7 +2,6 @@
 id: 08sx1ax5
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-14-worldwake-planeswalker-chase
 title: Worldwake Planeswalker Chase
 published: '2009-12-14'
 column_slug: arcana

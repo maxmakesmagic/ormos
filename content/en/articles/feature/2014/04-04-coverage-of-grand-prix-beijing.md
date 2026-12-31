@@ -2,7 +2,6 @@
 id: rckxadck
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-coverage-of-grand-prix-beijing
 title: Coverage of Grand Prix Beijing
 published: '2014-04-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s0y6s8as
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-9-pairings
 title: Round 9 Pairings
 published: '2011-07-23'
 column_slug: null

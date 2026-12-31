@@ -2,7 +2,6 @@
 id: h2wxpb1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-rob-dougherty
 title: 'Top 8: Rob Dougherty'
 published: '2000-01-01'
 column_slug: event-coverage

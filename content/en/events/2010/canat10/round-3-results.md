@@ -2,7 +2,6 @@
 id: dsppmmyf
 kind: event
 lang: en
-path: /en/events/2010/canat10/round-3-results
 title: Round 3 Results
 published: '2010-07-24'
 column_slug: null

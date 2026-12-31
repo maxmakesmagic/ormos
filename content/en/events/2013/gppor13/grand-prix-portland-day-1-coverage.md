@@ -2,7 +2,6 @@
 id: pktkshby
 kind: event
 lang: en
-path: /en/events/2013/gppor13/grand-prix-portland-day-1-coverage
 title: Grand Prix Portland Day 1 Coverage
 published: '2013-05-11'
 column_slug: null

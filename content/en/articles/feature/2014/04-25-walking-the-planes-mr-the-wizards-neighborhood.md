@@ -2,7 +2,6 @@
 id: 67d2yrdn
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-25-walking-the-planes-mr-the-wizards-neighborhood
 title: 'Walking the Planes: Mr. The Wizard''s Neighborhood'
 published: '2014-04-25'
 column_slug: feature

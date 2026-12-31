@@ -2,7 +2,6 @@
 id: tdvdcjt9
 kind: event
 lang: de
-path: /de/events/2009/gprot09/grand-prix-rotterdam-round-7-results-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 7 Results (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

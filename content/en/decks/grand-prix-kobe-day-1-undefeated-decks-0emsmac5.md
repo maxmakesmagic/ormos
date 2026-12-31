@@ -2,7 +2,6 @@
 id: 0emsmac5
 kind: deck
 lang: en
-path: /en/decks/grand-prix-kobe-day-1-undefeated-decks-0emsmac5
 title: Grand Prix Kobe Day 1 Undefeated Decks
 published: 2015-11-22
 event_code: null

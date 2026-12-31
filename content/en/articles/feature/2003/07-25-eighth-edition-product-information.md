@@ -2,7 +2,6 @@
 id: st9gg6qn
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-25-eighth-edition-product-information
 title: Eighth Edition Product Information
 published: '2003-07-25'
 column_slug: feature

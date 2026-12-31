@@ -2,7 +2,6 @@
 id: 206m7a45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-feature-match-jos-schreurs-the-netherlands-vs-scott-wills-england
 title: 'Semifinal Feature Match: Jos Schreurs (The Netherlands) vs. Scott Wills (England)'
 published: '2015-09-02'
 column_slug: event-coverage

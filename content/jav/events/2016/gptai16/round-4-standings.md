@@ -2,7 +2,6 @@
 id: wxszq1ev
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-06-25'
 column_slug: null

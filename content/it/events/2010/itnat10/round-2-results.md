@@ -2,7 +2,6 @@
 id: q1t0mvy9
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-2-results
 title: Round 2 Results
 published: '2010-07-31'
 column_slug: null

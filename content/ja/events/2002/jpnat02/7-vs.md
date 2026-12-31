@@ -2,7 +2,6 @@
 id: eft7exyt
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/7-vs
 title: ラウンド 7 石田格 vs. 東野将幸
 published: '2002-06-01'
 column_slug: null

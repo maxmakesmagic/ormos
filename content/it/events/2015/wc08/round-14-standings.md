@@ -2,7 +2,6 @@
 id: 8xdx81mk
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2008-12-12'
 column_slug: null

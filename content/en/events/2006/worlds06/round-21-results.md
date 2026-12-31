@@ -2,7 +2,6 @@
 id: 2ch7crkp
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-21-results
 title: Round 21 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mn5w0dcs
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-10-trials-coming-to-world-magic-cup-qualifiers
 title: Trials Coming to World Magic Cup Qualifiers
 published: '2014-06-10'
 column_slug: uncategorised

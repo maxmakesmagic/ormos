@@ -2,7 +2,6 @@
 id: 3anb64x9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/05-24-plane-escapades
 title: Plane Escapades
 published: '2012-05-24'
 column_slug: from-the-lab

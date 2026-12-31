@@ -2,7 +2,6 @@
 id: prs7c649
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-4-feature-match-green-monsters-vs-lovespell
 title: 'Round 4 Feature Match: Green Monsters vs. Lovespell'
 published: null
 column_slug: null

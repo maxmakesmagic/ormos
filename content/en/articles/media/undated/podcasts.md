@@ -2,7 +2,6 @@
 id: 8fssv249
 kind: article
 lang: en
-path: /en/articles/media/undated/podcasts
 title: PODCASTS
 published: null
 column_slug: media

@@ -2,7 +2,6 @@
 id: a3gt0trv
 kind: deck
 lang: en
-path: /en/decks/mol348103-a3gt0trv
 title: Magic Online Premier Event Top 8 Decklists (mol348103)
 published: null
 event_code: null

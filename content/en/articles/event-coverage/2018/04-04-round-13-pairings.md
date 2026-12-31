@@ -2,7 +2,6 @@
 id: 1qh213j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-13-pairings
 title: Round 13 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

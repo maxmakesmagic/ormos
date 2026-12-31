@@ -2,7 +2,6 @@
 id: xc6r75b7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pro-tour-chicago-kai-budde
 title: Pro Tour-Chicago レポート－Kai Budde
 published: null
 column_slug: event-coverage

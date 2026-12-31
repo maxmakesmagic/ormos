@@ -2,7 +2,6 @@
 id: f5mss10p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-25-round-thirteen-feature-match
 title: 'Round Thirteen Feature Match:'
 published: '2004-01-25'
 column_slug: event-coverage

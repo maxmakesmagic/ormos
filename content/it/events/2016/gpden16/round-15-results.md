@@ -2,7 +2,6 @@
 id: taky8htd
 kind: event
 lang: it
-path: /it/events/2016/gpden16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-12-04'
 column_slug: null

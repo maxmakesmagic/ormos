@@ -2,7 +2,6 @@
 id: 3yyp9ps6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-21-grand-prix-columbusround-3-standings
 title: Grand Prix ColumbusRound 3 Standings
 published: '2012-07-21'
 column_slug: event-coverage

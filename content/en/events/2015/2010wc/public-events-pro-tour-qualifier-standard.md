@@ -2,7 +2,6 @@
 id: 132c7sv9
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-pro-tour-qualifier-standard
 title: 'Public Events: Pro Tour Qualifier (Standard)'
 published: '2010-12-13'
 column_slug: null

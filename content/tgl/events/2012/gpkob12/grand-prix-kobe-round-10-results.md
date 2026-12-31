@@ -2,7 +2,6 @@
 id: 4k20asaq
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-10-results
 title: Grand Prix Kobe Round 10 Results
 published: '2012-02-19'
 column_slug: null

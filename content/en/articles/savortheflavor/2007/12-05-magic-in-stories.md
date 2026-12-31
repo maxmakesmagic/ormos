@@ -2,7 +2,6 @@
 id: d79stwfg
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/12-05-magic-in-stories
 title: Magic in Stories
 published: '2007-12-05'
 column_slug: savortheflavor

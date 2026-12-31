@@ -2,7 +2,6 @@
 id: h9mwm9hs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-31-grand-prix-salt-lake-city-round-5-pairings
 title: Grand Prix Salt Lake City Round 5 Pairings
 published: '2012-03-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0nfb1mxp
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-10-feature-match-frank-karsten-vs-thomas-enevoldsen
 title: 'Round 10 Feature Match: Frank Karsten vs. Thomas Enevoldsen'
 published: '2015-03-08'
 column_slug: null

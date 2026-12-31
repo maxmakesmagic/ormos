@@ -2,7 +2,6 @@
 id: 6xahc7hw
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-02-14'
 column_slug: null

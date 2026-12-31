@@ -2,7 +2,6 @@
 id: f6rd8tvf
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

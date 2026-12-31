@@ -2,7 +2,6 @@
 id: ry8ckm10
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/ry8ckm10
 title: Untitled document
 published: null
 column_slug: null

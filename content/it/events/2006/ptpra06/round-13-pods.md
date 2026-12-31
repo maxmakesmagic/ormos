@@ -2,7 +2,6 @@
 id: j64fjqtg
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-13-pods
 title: Round 13 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tvp4cr6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-shizuoka-junior-tournament
 title: Shizuoka Junior Tournament
 published: '2003-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2ne05a4d
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-08-09'
 column_slug: null

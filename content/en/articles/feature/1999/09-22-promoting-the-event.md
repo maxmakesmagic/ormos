@@ -2,7 +2,6 @@
 id: yh04azbk
 kind: article
 lang: en
-path: /en/articles/feature/1999/09-22-promoting-the-event
 title: Promoting the Event
 published: '1999-09-22'
 column_slug: feature

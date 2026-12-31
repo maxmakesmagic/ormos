@@ -2,7 +2,6 @@
 id: 3xddh61s
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-04-magic-2015-core-set-championships
 title: Magic 2015 Core Set Championships
 published: '2014-08-04'
 column_slug: magiconline

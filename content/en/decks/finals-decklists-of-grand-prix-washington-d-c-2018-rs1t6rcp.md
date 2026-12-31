@@ -2,7 +2,6 @@
 id: rs1t6rcp
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-washington-d-c-2018-rs1t6rcp
 title: Finals Decklists of Grand Prix Washington D.C. 2018
 published: 2018-05-28
 event_code: null

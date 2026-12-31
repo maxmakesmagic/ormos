@@ -2,7 +2,6 @@
 id: qj9ba1d5
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/quarterfinals-washing-the-world-away
 title: 'Quarterfinals: Washing the World Away'
 published: '2012-10-21'
 column_slug: null

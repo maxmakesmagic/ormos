@@ -2,7 +2,6 @@
 id: pe2f4vve
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-11-how-to-play-on-the-pro-tour
 title: How to Play on the Pro Tour
 published: '2017-05-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b5a3j36j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-09-12'
 column_slug: event-coverage

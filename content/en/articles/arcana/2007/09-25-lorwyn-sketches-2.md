@@ -2,7 +2,6 @@
 id: y4ce73jw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-25-lorwyn-sketches-2
 title: 'Lorwyn Sketches #2'
 published: '2007-09-25'
 column_slug: arcana

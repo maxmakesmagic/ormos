@@ -2,7 +2,6 @@
 id: bnzck8zr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-08-flavor-rescued
 title: Flavor Rescued
 published: '2005-09-08'
 column_slug: arcana

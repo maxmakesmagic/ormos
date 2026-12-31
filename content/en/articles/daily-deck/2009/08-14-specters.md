@@ -2,7 +2,6 @@
 id: ekcnkzft
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-14-specters
 title: Specters
 published: '2009-08-14'
 column_slug: daily-deck

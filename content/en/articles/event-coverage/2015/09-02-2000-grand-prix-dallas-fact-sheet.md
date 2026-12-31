@@ -2,7 +2,6 @@
 id: k42ba2wg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-2000-grand-prix-dallas-fact-sheet
 title: 2000 Grand Prix Dallas Fact Sheet
 published: '2015-09-02'
 column_slug: event-coverage

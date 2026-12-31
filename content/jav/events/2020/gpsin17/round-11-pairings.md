@@ -2,7 +2,6 @@
 id: sfnh4yr0
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-12-17'
 column_slug: null

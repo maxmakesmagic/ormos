@@ -2,7 +2,6 @@
 id: fjrcv7w1
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/full-box-sealed-i-repeat-full-box-sealed
 title: Full-Box Sealed – I repeat, Full-Box Sealed
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f30xe7ye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-constructed-qualifiers
 title: Constructed Qualifiers
 published: '2010-07-23'
 column_slug: event-coverage

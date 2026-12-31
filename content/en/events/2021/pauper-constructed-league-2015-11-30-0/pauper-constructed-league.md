@@ -2,7 +2,6 @@
 id: txb2bgcm
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2015-11-30-0/pauper-constructed-league
 title: Pauper Constructed League
 published: '2015-11-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y89eypx0
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

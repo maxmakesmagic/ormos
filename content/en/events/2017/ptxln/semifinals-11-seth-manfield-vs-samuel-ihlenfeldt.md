@@ -2,7 +2,6 @@
 id: vvg67c8p
 kind: event
 lang: en
-path: /en/events/2017/ptxln/semifinals-11-seth-manfield-vs-samuel-ihlenfeldt
 title: 'Semifinals: (11) Seth Manfield vs. Samuel Ihlenfeldt'
 published: '2017-11-05'
 column_slug: null

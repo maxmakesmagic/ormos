@@ -2,7 +2,6 @@
 id: xgry8a70
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-6-vs-frank-karsten
 title: 'Round 6: 志村 一郎(茨城) vs. Frank Karsten(オランダ)'
 published: '2005-11-30'
 column_slug: event-coverage

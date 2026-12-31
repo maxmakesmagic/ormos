@@ -2,7 +2,6 @@
 id: c7k48g8n
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-07-the-book-of-kith-and-kin
 title: The Book of Kith and Kin
 published: '2007-11-07'
 column_slug: feature

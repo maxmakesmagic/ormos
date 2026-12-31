@@ -2,7 +2,6 @@
 id: ggcb4mjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-top-8-players-of-grand-prix-bochum-2010
 title: Top 8 Players of Grand Prix Bochum 2010
 published: '2010-10-30'
 column_slug: event-coverage

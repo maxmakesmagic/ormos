@@ -2,7 +2,6 @@
 id: g0h902wn
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-10-magic-dossier-zac-hill
 title: 'Magic Dossier: Zac Hill'
 published: '2009-09-10'
 column_slug: arcana

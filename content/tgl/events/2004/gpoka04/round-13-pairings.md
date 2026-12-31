@@ -2,7 +2,6 @@
 id: zt8ysk8p
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

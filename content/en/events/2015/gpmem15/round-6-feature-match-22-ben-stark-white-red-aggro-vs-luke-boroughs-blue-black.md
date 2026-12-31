@@ -2,7 +2,6 @@
 id: p72abzvt
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-6-feature-match-22-ben-stark-white-red-aggro-vs-luke-boroughs-blue-black
 title: 'Round 6 Feature Match: (22) Ben Stark (White-Red Aggro) vs. Luke Boroughs
   (Blue-Black Control)'
 published: '2015-02-21'

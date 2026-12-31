@@ -2,7 +2,6 @@
 id: 04edqstv
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-6-results-jeskai
 title: ROUND 6 RESULTS - JESKAI
 published: '2014-11-16'
 column_slug: null

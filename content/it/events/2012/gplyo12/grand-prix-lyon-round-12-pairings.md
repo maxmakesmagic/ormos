@@ -2,7 +2,6 @@
 id: 5yc0qs9w
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-12-pairings
 title: Grand Prix Lyon Round 12 Pairings
 published: '2012-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f8vde051
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/06-02-the-clock-of-omens-challenge
 title: The Clock of Omens Challenge
 published: '2004-06-02'
 column_slug: singlecardstrategies

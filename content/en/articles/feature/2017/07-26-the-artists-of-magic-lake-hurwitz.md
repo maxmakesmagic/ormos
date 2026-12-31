@@ -2,7 +2,6 @@
 id: eb1erst6
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-26-the-artists-of-magic-lake-hurwitz
 title: 'The Artists of Magic: Lake Hurwitz'
 published: '2017-07-26'
 column_slug: feature

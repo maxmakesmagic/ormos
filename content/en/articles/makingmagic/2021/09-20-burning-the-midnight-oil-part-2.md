@@ -2,7 +2,6 @@
 id: tfkrccdm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/09-20-burning-the-midnight-oil-part-2
 title: Burning the Midnight Oil, Part 2
 published: '2021-09-20'
 column_slug: makingmagic

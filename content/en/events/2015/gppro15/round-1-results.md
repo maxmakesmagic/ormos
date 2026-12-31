@@ -2,7 +2,6 @@
 id: 87gzg34c
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-06-20'
 column_slug: null

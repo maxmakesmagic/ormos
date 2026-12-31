@@ -2,7 +2,6 @@
 id: c0ym91zp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-rob-dougherty-usa-vs-zvi-mowshowitz-usa
 title: 'Round 13 Feature Match: Rob Dougherty (USA) vs. Zvi Mowshowitz (USA)'
 published: null
 column_slug: event-coverage

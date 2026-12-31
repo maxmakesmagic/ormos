@@ -2,7 +2,6 @@
 id: 2zkdjb9m
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/modern-deck-lists-s-z
 title: Modern Deck Lists, S-Z
 published: '2011-09-04'
 column_slug: null

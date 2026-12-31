@@ -2,7 +2,6 @@
 id: m3cy8tgb
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/05-08-wallpaper-of-the-week-protect-serve
 title: 'Wallpaper of the Week: Protect & Serve'
 published: '2013-05-08'
 column_slug: wallpapers

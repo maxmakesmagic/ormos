@@ -2,7 +2,6 @@
 id: chffcrjq
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2020-12-11/modern-league
 title: Modern League
 published: '2020-12-11'
 column_slug: null

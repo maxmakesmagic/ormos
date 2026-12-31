@@ -2,7 +2,6 @@
 id: 6s4m5e24
 kind: event
 lang: en
-path: /en/events/2002/canat02/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

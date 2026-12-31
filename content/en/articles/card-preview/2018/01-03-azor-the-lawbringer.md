@@ -2,7 +2,6 @@
 id: 9pfvvjcm
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/01-03-azor-the-lawbringer
 title: Azor, the Lawbringer
 published: '2018-01-03'
 column_slug: card-preview

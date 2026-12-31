@@ -2,7 +2,6 @@
 id: azsk4bbz
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-pairings-2
 title: Round 7 Pairings
 published: null
 column_slug: null

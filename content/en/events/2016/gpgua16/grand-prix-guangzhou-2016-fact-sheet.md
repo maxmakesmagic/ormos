@@ -2,7 +2,6 @@
 id: s45bysg4
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/grand-prix-guangzhou-2016-fact-sheet
 title: GRAND PRIX GUANGZHOU 2016 FACT SHEET
 published: null
 column_slug: null

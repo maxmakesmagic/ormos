@@ -2,7 +2,6 @@
 id: fdy5jwxx
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-06-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k9stfbpc
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-30-melek-commander-paragon
 title: Melek, Commander Paragon
 published: '2013-05-30'
 column_slug: top-decks

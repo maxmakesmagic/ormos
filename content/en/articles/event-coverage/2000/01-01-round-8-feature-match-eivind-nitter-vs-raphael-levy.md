@@ -2,7 +2,6 @@
 id: 8qke24mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-eivind-nitter-vs-raphael-levy
 title: 'Round 8 Feature Match: Eivind Nitter vs. Raphaël Lévy'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s4g9w78r
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-8-standings-by-team
 title: Round 8 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

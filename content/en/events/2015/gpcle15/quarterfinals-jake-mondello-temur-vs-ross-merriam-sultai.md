@@ -2,7 +2,6 @@
 id: 5r6cm7y1
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/quarterfinals-jake-mondello-temur-vs-ross-merriam-sultai
 title: QUARTERFINALS - JAKE MONDELLO (TEMUR) VS. ROSS MERRIAM (SULTAI)
 published: '2015-03-15'
 column_slug: null

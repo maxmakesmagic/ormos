@@ -2,7 +2,6 @@
 id: b63rtvyq
 kind: event
 lang: en
-path: /en/events/2008/pthol08/photo-essay-seeing-the-sights-pro-tour-style
 title: 'Photo Essay: Seeing the Sights, Pro Tour Style'
 published: null
 column_slug: null

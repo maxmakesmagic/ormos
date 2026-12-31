@@ -2,7 +2,6 @@
 id: 6zyaerqs
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-18-the-path-is-clear
 title: 'Round 18: The Path is Clear'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 230c39cp
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/championnats-regionaux-2009
 title: Championnats Régionaux 2009
 published: null
 column_slug: event-coverage

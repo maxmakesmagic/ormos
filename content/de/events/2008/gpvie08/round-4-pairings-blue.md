@@ -2,7 +2,6 @@
 id: 7ht8yxt7
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-4-pairings-blue
 title: Round 4 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7m0kpzrx
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

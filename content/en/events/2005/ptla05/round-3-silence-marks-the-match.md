@@ -2,7 +2,6 @@
 id: zpskz977
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-3-silence-marks-the-match
 title: 'Round 3: Silence Marks The Match'
 published: null
 column_slug: null

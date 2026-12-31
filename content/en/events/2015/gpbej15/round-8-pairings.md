@@ -2,7 +2,6 @@
 id: 2qcy289p
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-8-pairings
 title: Round 8 Pairings
 published: '2015-10-24'
 column_slug: null

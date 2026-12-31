@@ -2,7 +2,6 @@
 id: 5sq1j1dr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-23-starting-over
 title: Starting Over
 published: '2004-02-23'
 column_slug: makingmagic

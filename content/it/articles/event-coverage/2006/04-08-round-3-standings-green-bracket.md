@@ -2,7 +2,6 @@
 id: hn0m9347
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-3-standings-green-bracket
 title: Round 3 Standings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

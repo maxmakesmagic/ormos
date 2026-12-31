@@ -2,7 +2,6 @@
 id: 9rqaprs8
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/06-26-regionals-gps-what-to-watch-and-more
 title: Regionals, GPs, What to Watch, and More
 published: '2015-06-26'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: zz3ngpeg
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-thursday-at-worlds
 title: 'Video: Thursday at Worlds'
 published: '2009-11-20'
 column_slug: null

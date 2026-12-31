@@ -2,7 +2,6 @@
 id: ze942ykd
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xm7ct1ff
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-10-oh-the-insanity
 title: Oh the inSanity!
 published: '2008-11-10'
 column_slug: daily-deck

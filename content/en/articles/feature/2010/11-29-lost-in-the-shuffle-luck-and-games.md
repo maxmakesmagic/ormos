@@ -2,7 +2,6 @@
 id: hzzsss4d
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-29-lost-in-the-shuffle-luck-and-games
 title: 'Lost in the Shuffle: Luck and Games'
 published: '2010-11-29'
 column_slug: feature

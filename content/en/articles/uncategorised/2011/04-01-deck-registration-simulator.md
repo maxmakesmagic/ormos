@@ -2,7 +2,6 @@
 id: c4scda8d
 kind: article
 lang: en
-path: /en/articles/uncategorised/2011/04-01-deck-registration-simulator
 title: Deck Registration Simulator
 published: '2011-04-01'
 column_slug: uncategorised

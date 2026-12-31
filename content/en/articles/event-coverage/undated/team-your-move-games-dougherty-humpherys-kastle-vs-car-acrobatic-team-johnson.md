@@ -2,7 +2,6 @@
 id: c5rmp3rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-your-move-games-dougherty-humpherys-kastle-vs-car-acrobatic-team-johnson
 title: Team Your Move Games (Dougherty/Humpherys/Kastle) vs. Car Acrobatic Team (Johnson/Cuneo/Forsythe)
 published: null
 column_slug: event-coverage

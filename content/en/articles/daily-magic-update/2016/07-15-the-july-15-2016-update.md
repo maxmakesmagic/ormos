@@ -2,7 +2,6 @@
 id: jhbbtn1t
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/07-15-the-july-15-2016-update
 title: The July 15, 2016 Update
 published: '2016-07-15'
 column_slug: daily-magic-update

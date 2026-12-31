@@ -2,7 +2,6 @@
 id: 7mv90q6q
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-10-19'
 column_slug: null

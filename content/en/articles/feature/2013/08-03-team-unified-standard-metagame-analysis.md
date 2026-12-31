@@ -2,7 +2,6 @@
 id: chjgjchy
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-team-unified-standard-metagame-analysis
 title: Team Unified Standard Metagame Analysis
 published: '2013-08-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bh9x2avj
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/vs-5
 title: '準々決勝: 浅原 晃 vs. 塩津龍馬'
 published: null
 column_slug: null

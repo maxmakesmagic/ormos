@@ -2,7 +2,6 @@
 id: eb8rdkj1
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-06-26/legacy-league
 title: Legacy League
 published: '2021-06-26'
 column_slug: null

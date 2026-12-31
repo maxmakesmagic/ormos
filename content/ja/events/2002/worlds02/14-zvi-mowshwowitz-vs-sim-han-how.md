@@ -2,7 +2,6 @@
 id: a20xzbdn
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/14-zvi-mowshwowitz-vs-sim-han-how
 title: 'ラウンド 14: Zvi Mowshwowitz vs Sim Han How'
 published: null
 column_slug: null

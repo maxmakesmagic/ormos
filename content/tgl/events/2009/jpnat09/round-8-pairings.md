@@ -2,7 +2,6 @@
 id: sr7h43hx
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-8-pairings
 title: Round 8 Pairings
 published: '2009-07-18'
 column_slug: null

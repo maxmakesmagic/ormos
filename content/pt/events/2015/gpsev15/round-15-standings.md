@@ -2,7 +2,6 @@
 id: a717cft5
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-02-15'
 column_slug: null

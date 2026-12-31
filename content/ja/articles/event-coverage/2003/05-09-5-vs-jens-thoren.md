@@ -2,7 +2,6 @@
 id: fmzgjcn7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-5-vs-jens-thoren
 title: 'ラウンド 5: 岡本 尋 vs. Jens Thoren'
 published: '2003-05-09'
 column_slug: event-coverage

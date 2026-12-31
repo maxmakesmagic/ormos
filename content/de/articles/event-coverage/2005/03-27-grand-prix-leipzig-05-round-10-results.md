@@ -2,7 +2,6 @@
 id: r9qd8j66
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-round-10-results
 title: Grand Prix Leipzig 05 - Round 10 Results
 published: '2005-03-27'
 column_slug: event-coverage

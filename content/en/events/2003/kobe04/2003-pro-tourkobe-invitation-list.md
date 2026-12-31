@@ -2,7 +2,6 @@
 id: h0nqytnk
 kind: event
 lang: en
-path: /en/events/2003/kobe04/2003-pro-tourkobe-invitation-list
 title: 2003 Pro Tour–Kobe Invitation List
 published: null
 column_slug: null

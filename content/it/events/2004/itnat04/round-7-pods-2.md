@@ -2,7 +2,6 @@
 id: acr9mya5
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-pods-2
 title: Round 7 Pods
 published: null
 column_slug: null

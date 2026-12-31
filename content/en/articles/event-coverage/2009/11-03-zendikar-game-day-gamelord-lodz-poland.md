@@ -2,7 +2,6 @@
 id: 6s3vgyw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-gamelord-lodz-poland
 title: 'Zendikar Game Day: GameLord, Lodz, Poland'
 published: '2009-11-03'
 column_slug: event-coverage

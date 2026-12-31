@@ -2,7 +2,6 @@
 id: ng46z1x1
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-05-16'
 column_slug: null

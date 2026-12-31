@@ -2,7 +2,6 @@
 id: 4k3tnvjd
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-16-countertop
 title: CounterTop
 published: '2009-03-16'
 column_slug: feature

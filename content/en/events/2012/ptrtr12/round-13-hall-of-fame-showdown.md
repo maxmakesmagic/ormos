@@ -2,7 +2,6 @@
 id: 83swjafp
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-13-hall-of-fame-showdown
 title: 'Round 13: Hall of Fame Showdown'
 published: '2012-10-20'
 column_slug: null

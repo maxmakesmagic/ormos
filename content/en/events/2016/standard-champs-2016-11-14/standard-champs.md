@@ -2,7 +2,6 @@
 id: v2tjrdpg
 kind: event
 lang: en
-path: /en/events/2016/standard-champs-2016-11-14/standard-champs
 title: Standard Champs
 published: '2016-11-14'
 column_slug: null

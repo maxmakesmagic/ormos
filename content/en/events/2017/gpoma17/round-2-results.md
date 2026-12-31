@@ -2,7 +2,6 @@
 id: kyv3q286
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-06-03'
 column_slug: null

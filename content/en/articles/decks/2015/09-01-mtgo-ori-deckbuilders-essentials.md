@@ -2,7 +2,6 @@
 id: gajw5yc3
 kind: article
 lang: en
-path: /en/articles/decks/2015/09-01-mtgo-ori-deckbuilders-essentials
 title: MTGO ORI Deckbuilder's Essentials
 published: '2015-09-01'
 column_slug: decks

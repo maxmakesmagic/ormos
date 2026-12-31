@@ -2,7 +2,6 @@
 id: s0nr32a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-8-richard-hoaen-vs-emanuele-canavesi
 title: 'Round 8: Richard Hoaen vs. Emanuele Canavesi'
 published: '2003-10-31'
 column_slug: event-coverage

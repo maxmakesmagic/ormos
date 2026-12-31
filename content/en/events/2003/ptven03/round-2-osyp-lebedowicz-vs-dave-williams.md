@@ -2,7 +2,6 @@
 id: 2bt3bqh1
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-2-osyp-lebedowicz-vs-dave-williams
 title: 'Round 2: Osyp Lebedowicz vs. Dave Williams'
 published: null
 column_slug: null

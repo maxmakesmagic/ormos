@@ -2,7 +2,6 @@
 id: an6hs55a
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-12-17'
 column_slug: null

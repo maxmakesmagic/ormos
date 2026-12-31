@@ -2,7 +2,6 @@
 id: syak188r
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-02-18/modern-league
 title: Modern League
 published: '2022-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wvh5ys86
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-30-born-of-the-gods-intro-packs
 title: Born of the Gods Intro Packs
 published: '2014-01-30'
 column_slug: feature

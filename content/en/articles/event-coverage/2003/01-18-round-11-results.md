@@ -2,7 +2,6 @@
 id: dq8s22aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-11-results
 title: Round 11 Results
 published: '2003-01-18'
 column_slug: event-coverage

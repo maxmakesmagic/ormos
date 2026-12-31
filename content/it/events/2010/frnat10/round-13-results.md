@@ -2,7 +2,6 @@
 id: 9d3kz21g
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-13-results
 title: Round 13 Results
 published: '2010-07-23'
 column_slug: null

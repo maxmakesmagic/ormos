@@ -2,7 +2,6 @@
 id: m1q0t5m5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-top-8-player-profiles
 title: Top 8 - Player Profiles
 published: '2010-11-20'
 column_slug: event-coverage

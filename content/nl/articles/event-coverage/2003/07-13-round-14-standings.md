@@ -2,7 +2,6 @@
 id: vah5w3dk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-13-round-14-standings
 title: Round 14 Standings
 published: '2003-07-13'
 column_slug: event-coverage

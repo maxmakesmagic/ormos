@@ -2,7 +2,6 @@
 id: vq86xyt4
 kind: event
 lang: en
-path: /en/events/2007/mi07/guillaume-wafo-tapa-is-the-2007-resident-genius
 title: Guillaume Wafo-Tapa is the 2007 Resident Genius!
 published: '2007-06-14'
 column_slug: null

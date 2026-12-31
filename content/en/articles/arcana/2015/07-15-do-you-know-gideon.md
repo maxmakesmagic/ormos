@@ -2,7 +2,6 @@
 id: 8xnm2gff
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-15-do-you-know-gideon
 title: Do You Know Gideon?
 published: '2015-07-15'
 column_slug: arcana

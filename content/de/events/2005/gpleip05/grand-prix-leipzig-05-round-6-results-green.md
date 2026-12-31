@@ -2,7 +2,6 @@
 id: 6pytbzhk
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-6-results-green
 title: Grand Prix Leipzig 05 - Round 6 Results (Green)
 published: null
 column_slug: null

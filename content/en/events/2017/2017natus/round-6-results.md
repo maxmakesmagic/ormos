@@ -2,7 +2,6 @@
 id: j95j2523
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-10-14'
 column_slug: null

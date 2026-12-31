@@ -2,7 +2,6 @@
 id: sbcxje58
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/03-29-fill-your-world-magic-cup
 title: Fill Your World Magic Cup
 published: '2013-03-29'
 column_slug: theweekthatwas

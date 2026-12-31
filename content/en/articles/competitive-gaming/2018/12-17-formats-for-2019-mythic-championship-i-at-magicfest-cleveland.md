@@ -2,7 +2,6 @@
 id: yh9n3px7
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/12-17-formats-for-2019-mythic-championship-i-at-magicfest-cleveland
 title: Formats for 2019 Mythic Championship I at MagicFest Cleveland
 published: '2018-12-17'
 column_slug: competitive-gaming

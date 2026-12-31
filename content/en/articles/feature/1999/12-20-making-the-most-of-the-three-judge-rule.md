@@ -2,7 +2,6 @@
 id: bwa88yda
 kind: article
 lang: en
-path: /en/articles/feature/1999/12-20-making-the-most-of-the-three-judge-rule
 title: Making the Most of the Three-Judge Rule
 published: '1999-12-20'
 column_slug: feature

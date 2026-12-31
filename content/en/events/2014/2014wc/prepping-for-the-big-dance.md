@@ -2,7 +2,6 @@
 id: t99qjvnf
 kind: event
 lang: en
-path: /en/events/2014/2014wc/prepping-for-the-big-dance
 title: PREPPING FOR THE BIG DANCE
 published: '2014-12-02'
 column_slug: null

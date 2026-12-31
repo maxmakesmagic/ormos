@@ -2,7 +2,6 @@
 id: fpygvjn5
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/draft-1-pods-2
 title: Draft 1 Pods
 published: null
 column_slug: null

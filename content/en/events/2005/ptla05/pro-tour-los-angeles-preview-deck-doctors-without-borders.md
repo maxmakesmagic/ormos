@@ -2,7 +2,6 @@
 id: t96wfdzy
 kind: event
 lang: en
-path: /en/events/2005/ptla05/pro-tour-los-angeles-preview-deck-doctors-without-borders
 title: 'Pro Tour-Los Angeles Preview: Deck Doctors Without Borders'
 published: null
 column_slug: null

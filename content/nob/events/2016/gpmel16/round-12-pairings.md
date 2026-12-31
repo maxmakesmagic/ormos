@@ -2,7 +2,6 @@
 id: xw7v93pj
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-03-07'
 column_slug: null

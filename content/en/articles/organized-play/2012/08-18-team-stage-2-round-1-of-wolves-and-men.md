@@ -2,7 +2,6 @@
 id: jdmn2ycv
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-team-stage-2-round-1-of-wolves-and-men
 title: 'Team Stage 2 Round 1: Of Wolves and Men'
 published: '2012-08-18'
 column_slug: organized-play

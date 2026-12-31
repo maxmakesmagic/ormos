@@ -2,7 +2,6 @@
 id: jpr59wpe
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-01-the-secrets-of-the-eye
 title: The Secrets of the Eye
 published: '2010-03-01'
 column_slug: arcana

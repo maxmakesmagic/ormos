@@ -2,7 +2,6 @@
 id: v4pngbez
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-24-draft-som-som-som-boosters-mocs-168934610
 title: 'Draft SOM SOM SOM Boosters MOCS #168934610'
 published: '2010-10-24'
 column_slug: magic-online-results

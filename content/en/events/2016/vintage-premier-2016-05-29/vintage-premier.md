@@ -2,7 +2,6 @@
 id: ewtw189t
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-05-29/vintage-premier
 title: Vintage Premier
 published: '2016-05-29'
 column_slug: null

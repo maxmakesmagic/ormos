@@ -2,7 +2,6 @@
 id: trk0jtf6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-1-pairings
 title: Round 1 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

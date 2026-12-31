@@ -2,7 +2,6 @@
 id: 0jn9gq84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-hong-kong-open-finals-tobey-tamber-vs-soon-lye-ng
 title: 'Hong Kong Open Finals: Tobey Tamber vs. Soon Lye Ng'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aggrned0
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-13-inside-the-booster-battle-pack
 title: Inside the Booster Battle Pack
 published: '2011-09-13'
 column_slug: arcana

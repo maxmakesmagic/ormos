@@ -2,7 +2,6 @@
 id: g6cpvqv5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/05-15-round-10-pods
 title: Round 10 Pods
 published: '2004-05-15'
 column_slug: event-coverage

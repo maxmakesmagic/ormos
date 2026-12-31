@@ -2,7 +2,6 @@
 id: 62mtnr7c
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-07-23'
 column_slug: null

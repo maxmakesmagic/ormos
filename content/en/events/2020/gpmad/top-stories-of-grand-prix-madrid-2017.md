@@ -2,7 +2,6 @@
 id: by9pp310
 kind: event
 lang: en
-path: /en/events/2020/gpmad/top-stories-of-grand-prix-madrid-2017
 title: Top Stories of Grand Prix Madrid 2017
 published: '2017-12-10'
 column_slug: null

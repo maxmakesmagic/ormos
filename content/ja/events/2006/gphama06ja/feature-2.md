@@ -2,7 +2,6 @@
 id: ydy3xwcz
 kind: event
 lang: ja
-path: /ja/events/2006/gphama06ja/feature-2
 title: 'Feature: 変形サイドボードの美学'
 published: null
 column_slug: null

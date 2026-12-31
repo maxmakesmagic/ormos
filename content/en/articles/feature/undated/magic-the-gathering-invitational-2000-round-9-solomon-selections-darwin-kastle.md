@@ -2,7 +2,6 @@
 id: 6cjvjath
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000-round-9-solomon-selections-darwin-kastle
 title: 'Magic: The Gathering Invitational 2000 Round 9 Solomon Selections Darwin Kastle
   vs. Nicolai Herzog'
 published: null

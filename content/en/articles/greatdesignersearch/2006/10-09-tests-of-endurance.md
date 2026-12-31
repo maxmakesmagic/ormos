@@ -2,7 +2,6 @@
 id: gekvr2j5
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/10-09-tests-of-endurance
 title: Tests of Endurance
 published: '2006-10-09'
 column_slug: greatdesignersearch

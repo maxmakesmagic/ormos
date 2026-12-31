@@ -2,7 +2,6 @@
 id: hfbz0dvs
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-4-cole-swannack-vs-andrew-gordon
 title: 'Round 4: Cole Swannack vs. Andrew Gordon'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jgbegkh0
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-15-pairings
 title: Grand Prix Verona Round 15 Pairings
 published: '2013-03-10'
 column_slug: null

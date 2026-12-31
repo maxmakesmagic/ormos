@@ -2,7 +2,6 @@
 id: b1a2avqk
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-01-30'
 column_slug: null

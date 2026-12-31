@@ -2,7 +2,6 @@
 id: 18vh6sxt
 kind: event
 lang: en
-path: /en/events/2014/ptm15/so-what-now
 title: SO WHAT NOW?
 published: '2014-08-02'
 column_slug: null

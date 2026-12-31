@@ -2,7 +2,6 @@
 id: v9fda6tp
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-12-14'
 column_slug: null

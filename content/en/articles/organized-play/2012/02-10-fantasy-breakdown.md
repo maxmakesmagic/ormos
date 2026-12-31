@@ -2,7 +2,6 @@
 id: t3tzg0j7
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-fantasy-breakdown
 title: Fantasy Breakdown
 published: '2012-02-10'
 column_slug: organized-play

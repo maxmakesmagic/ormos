@@ -2,7 +2,6 @@
 id: 45m5m5f7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/03-26-inside-the-wizards-stronghold
 title: Inside the Wizards' Stronghold
 published: '2015-03-26'
 column_slug: uncategorised

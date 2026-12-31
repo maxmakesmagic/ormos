@@ -2,7 +2,6 @@
 id: mg773cr0
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-2-standings-blue
 title: Round 2 Standings (Blue)
 published: null
 column_slug: null

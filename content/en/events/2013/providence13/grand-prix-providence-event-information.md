@@ -2,7 +2,6 @@
 id: fk6jmm00
 kind: event
 lang: en
-path: /en/events/2013/providence13/grand-prix-providence-event-information
 title: Grand Prix Providence Event Information
 published: null
 column_slug: null

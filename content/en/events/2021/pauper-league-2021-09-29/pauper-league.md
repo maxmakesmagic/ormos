@@ -2,7 +2,6 @@
 id: 60qt3yks
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-09-29/pauper-league
 title: Pauper League
 published: '2021-09-29'
 column_slug: null

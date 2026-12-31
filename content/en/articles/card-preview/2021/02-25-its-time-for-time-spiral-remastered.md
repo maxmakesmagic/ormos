@@ -2,7 +2,6 @@
 id: 81re97zm
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/02-25-its-time-for-time-spiral-remastered
 title: It's Time for Time Spiral Remastered
 published: '2021-02-25'
 column_slug: card-preview

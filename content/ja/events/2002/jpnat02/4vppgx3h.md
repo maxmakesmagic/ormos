@@ -2,7 +2,6 @@
 id: 4vppgx3h
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/4vppgx3h
 title: 日本選手権デッキ分布
 published: '2002-05-31'
 column_slug: null

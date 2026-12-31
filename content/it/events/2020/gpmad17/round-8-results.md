@@ -2,7 +2,6 @@
 id: bf0q9n3z
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-12-09'
 column_slug: null

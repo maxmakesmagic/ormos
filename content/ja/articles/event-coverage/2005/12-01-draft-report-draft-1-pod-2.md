@@ -2,7 +2,6 @@
 id: e9w6604n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-draft-report-draft-1-pod-2
 title: 'Draft Report: Draft 1- Pod 2 浅原 晃&志村 一郎&中村 修平'
 published: '2005-12-01'
 column_slug: event-coverage

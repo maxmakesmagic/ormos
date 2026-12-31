@@ -2,7 +2,6 @@
 id: g20bx8rv
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-16-magic-online-announces-new-ipa-qualifier-series
 title: Magic Online Announces New IPA Qualifier Series
 published: '2007-03-16'
 column_slug: feature

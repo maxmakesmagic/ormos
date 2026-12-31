@@ -2,7 +2,6 @@
 id: b6cccbcr
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-grand-prix-montreal-2014-round-15-results
 title: GRAND PRIX MONTREAL 2014 ROUND 15 RESULTS
 published: '2014-03-16'
 column_slug: feature

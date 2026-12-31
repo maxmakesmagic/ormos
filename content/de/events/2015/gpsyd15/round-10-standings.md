@@ -2,7 +2,6 @@
 id: m8temxy1
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-10-11'
 column_slug: null

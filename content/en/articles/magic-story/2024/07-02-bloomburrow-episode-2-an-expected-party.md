@@ -2,7 +2,6 @@
 id: 7ek13ngc
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/07-02-bloomburrow-episode-2-an-expected-party
 title: 'Bloomburrow | Episode 2: An Expected Party'
 published: '2024-07-02'
 column_slug: magic-story

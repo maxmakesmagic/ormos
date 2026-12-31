@@ -2,7 +2,6 @@
 id: deq42paj
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-03-community-team-player-profiles-part-2
 title: 'Community Team Player Profiles: Part 2'
 published: '2014-09-03'
 column_slug: magiconline

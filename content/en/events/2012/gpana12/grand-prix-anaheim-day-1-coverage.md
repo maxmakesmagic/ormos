@@ -2,7 +2,6 @@
 id: es6x9y77
 kind: event
 lang: en
-path: /en/events/2012/gpana12/grand-prix-anaheim-day-1-coverage
 title: Grand Prix Anaheim Day 1 Coverage
 published: '2012-05-26'
 column_slug: null

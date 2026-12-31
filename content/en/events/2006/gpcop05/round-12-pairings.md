@@ -2,7 +2,6 @@
 id: v4r86epe
 kind: event
 lang: en
-path: /en/events/2006/gpcop05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

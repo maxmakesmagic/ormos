@@ -2,7 +2,6 @@
 id: ag94b70e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-feature-podcasting-the-pro-tour
 title: 'Feature: Podcasting the Pro Tour'
 published: '2005-07-08'
 column_slug: event-coverage

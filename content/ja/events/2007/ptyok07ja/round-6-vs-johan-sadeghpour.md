@@ -2,7 +2,6 @@
 id: ypf9qnx0
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-6-vs-johan-sadeghpour
 title: 'Round 6 : 森 勝洋（東京） vs. Johan Sadeghpour（スウェーデン）'
 published: null
 column_slug: null

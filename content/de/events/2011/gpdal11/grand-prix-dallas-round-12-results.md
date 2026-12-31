@@ -2,7 +2,6 @@
 id: 41b0qq8x
 kind: event
 lang: de
-path: /de/events/2011/gpdal11/grand-prix-dallas-round-12-results
 title: Grand Prix Dallas Round 12 Results
 published: '2011-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jha2d5ty
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-31-mtg-arena-state-of-the-game-dominaria-united
 title: 'MTG Arena: State of the Game – Dominaria United'
 published: '2022-08-31'
 column_slug: mtg-arena

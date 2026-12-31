@@ -2,7 +2,6 @@
 id: frgpbtxn
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-unlikely-uses-for-cards-in-modern
 title: 'Feature: Unlikely Uses for Cards in Modern'
 published: '2011-09-03'
 column_slug: feature

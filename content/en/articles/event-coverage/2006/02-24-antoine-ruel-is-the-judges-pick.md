@@ -2,7 +2,6 @@
 id: 4d53wewh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-24-antoine-ruel-is-the-judges-pick
 title: Antoine Ruel is the Judges' Pick!
 published: '2006-02-24'
 column_slug: event-coverage

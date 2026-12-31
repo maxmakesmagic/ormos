@@ -2,7 +2,6 @@
 id: pkd2q59d
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-4
 title: Standings Round 4
 published: '2008-08-29'
 column_slug: null

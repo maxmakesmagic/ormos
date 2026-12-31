@@ -2,7 +2,6 @@
 id: nwvy926d
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-13-sights-from-worlds
 title: Sights From Worlds
 published: '2010-12-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 45t38d7y
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

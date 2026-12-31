@@ -2,7 +2,6 @@
 id: vj91dkwd
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-oklahoma
 title: '2004 Champs: Oklahoma'
 published: null
 column_slug: null

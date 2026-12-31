@@ -2,7 +2,6 @@
 id: js6vsxfz
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/lifetime-pro-tour-top-8s
 title: Lifetime Pro Tour Top 8s
 published: null
 column_slug: event-coverage

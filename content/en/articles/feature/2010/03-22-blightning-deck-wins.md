@@ -2,7 +2,6 @@
 id: asx5mc1n
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-blightning-deck-wins
 title: Blightning Deck Wins
 published: '2010-03-22'
 column_slug: feature

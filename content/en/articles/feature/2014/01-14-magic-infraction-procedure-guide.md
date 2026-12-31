@@ -2,7 +2,6 @@
 id: f8fpgkdj
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-14-magic-infraction-procedure-guide
 title: MAGIC INFRACTION PROCEDURE GUIDE
 published: '2014-01-14'
 column_slug: feature

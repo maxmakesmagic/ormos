@@ -2,7 +2,6 @@
 id: 499xc8wg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-finals-mitch-towner-vs-sam-stein
 title: 'Finals: Mitch Towner vs. Sam Stein'
 published: '2003-06-29'
 column_slug: event-coverage

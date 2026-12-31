@@ -2,7 +2,6 @@
 id: r4cvtwmf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-09-old-cards-new-words
 title: Old cards, new words
 published: '2002-08-09'
 column_slug: arcana

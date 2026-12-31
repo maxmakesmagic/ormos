@@ -2,7 +2,6 @@
 id: 1qyxngb7
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-18-pro-tour-return-to-ravnica-event-information
 title: Pro Tour Return to Ravnica Event Information
 published: '2012-09-18'
 column_slug: feature

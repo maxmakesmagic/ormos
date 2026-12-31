@@ -2,7 +2,6 @@
 id: y8efqqqb
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/draft-1-ben-seck
 title: 'Draft 1: Ben Seck'
 published: null
 column_slug: null

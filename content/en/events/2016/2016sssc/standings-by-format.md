@@ -2,7 +2,6 @@
 id: bq8d2jrk
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2016-01-24'
 column_slug: null

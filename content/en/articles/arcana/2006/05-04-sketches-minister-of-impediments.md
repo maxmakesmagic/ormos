@@ -2,7 +2,6 @@
 id: v744racb
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-04-sketches-minister-of-impediments
 title: 'Sketches: Minister of Impediments'
 published: '2006-05-04'
 column_slug: arcana

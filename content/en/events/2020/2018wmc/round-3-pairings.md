@@ -2,7 +2,6 @@
 id: 0pq6ajym
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-3-pairings
 title: Round 3 Pairings
 published: '2018-12-12'
 column_slug: null

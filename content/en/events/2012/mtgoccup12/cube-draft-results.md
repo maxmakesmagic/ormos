@@ -2,7 +2,6 @@
 id: 2se31z12
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/cube-draft-results
 title: Cube Draft Results
 published: '2012-10-24'
 column_slug: null

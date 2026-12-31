@@ -2,7 +2,6 @@
 id: t5hvfssr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-cmus-mike-turian-on-metagame-shifts
 title: CMU's Mike Turian on Metagame Shifts
 published: '2000-01-01'
 column_slug: event-coverage

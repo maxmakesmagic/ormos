@@ -2,7 +2,6 @@
 id: t1k3kxef
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-12-round-1-results
 title: Round 1 Results
 published: '2002-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: betkv8qf
 kind: event
 lang: en
-path: /en/events/2003/gpban03/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

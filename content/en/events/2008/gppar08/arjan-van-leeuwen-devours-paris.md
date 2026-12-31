@@ -2,7 +2,6 @@
 id: 8n2ddnyf
 kind: event
 lang: en
-path: /en/events/2008/gppar08/arjan-van-leeuwen-devours-paris
 title: Arjan van Leeuwen Devours Paris!
 published: '2008-10-18'
 column_slug: null

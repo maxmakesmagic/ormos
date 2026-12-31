@@ -2,7 +2,6 @@
 id: a8w8zsrn
 kind: event
 lang: en
-path: /en/events/2020/gpsyd19/round-13-results
 title: Round 13 Results
 published: '2019-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8mr5n1x2
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-15-standings-grand-prixboston
 title: Round 15 Standings - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

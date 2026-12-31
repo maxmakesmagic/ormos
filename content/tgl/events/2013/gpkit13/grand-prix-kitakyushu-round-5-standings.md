@@ -2,7 +2,6 @@
 id: g5e8d91g
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-5-standings
 title: Grand Prix Kitakyushu Round 5 Standings
 published: '2013-08-24'
 column_slug: null

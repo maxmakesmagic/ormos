@@ -2,7 +2,6 @@
 id: 1nd8etbb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/12-10-shrines-that-work
 title: Shrines that Work
 published: '2004-12-10'
 column_slug: buildingonabudget

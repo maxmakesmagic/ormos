@@ -2,7 +2,6 @@
 id: r0a21zwq
 kind: event
 lang: sna
-path: /sna/events/2005/gpmats05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1sr5z44c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-chris-pikula-usa-vs-ben-rubin-usa
 title: 'Round 1 Feature Match: Chris Pikula (USA) vs. Ben Rubin (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

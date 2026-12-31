@@ -2,7 +2,6 @@
 id: 6d5g17q3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-5-results
 title: Grand Prix YokohamaRound 5 Results
 published: '2012-06-23'
 column_slug: event-coverage

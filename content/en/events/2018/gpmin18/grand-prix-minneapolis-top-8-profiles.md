@@ -2,7 +2,6 @@
 id: 5w4b5a5r
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/grand-prix-minneapolis-top-8-profiles
 title: Grand Prix Minneapolis Top 8 Profiles
 published: '2018-07-29'
 column_slug: null

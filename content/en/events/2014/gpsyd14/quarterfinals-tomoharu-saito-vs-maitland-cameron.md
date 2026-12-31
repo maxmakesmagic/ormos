@@ -2,7 +2,6 @@
 id: qr74z4kp
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quarterfinals-tomoharu-saito-vs-maitland-cameron
 title: 'QUARTERFINALS: TOMOHARU SAITO VS. MAITLAND CAMERON'
 published: '2014-08-24'
 column_slug: null

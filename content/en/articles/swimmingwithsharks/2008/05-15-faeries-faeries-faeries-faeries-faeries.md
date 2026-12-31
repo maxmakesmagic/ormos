@@ -2,7 +2,6 @@
 id: syaht7hx
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/05-15-faeries-faeries-faeries-faeries-faeries
 title: Faeries Faeries Faeries Faeries Faeries
 published: '2008-05-15'
 column_slug: swimmingwithsharks

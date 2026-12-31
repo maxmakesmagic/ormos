@@ -2,7 +2,6 @@
 id: dw268shn
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-08-magic-2011-sortable-spoiler
 title: Magic 2011 Sortable Spoiler
 published: '2010-07-08'
 column_slug: feature

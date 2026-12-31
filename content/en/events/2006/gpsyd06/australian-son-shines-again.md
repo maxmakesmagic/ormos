@@ -2,7 +2,6 @@
 id: 97bapxm0
 kind: event
 lang: en
-path: /en/events/2006/gpsyd06/australian-son-shines-again
 title: Australian Son Shines Again!
 published: null
 column_slug: null

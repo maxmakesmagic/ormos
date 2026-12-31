@@ -2,7 +2,6 @@
 id: jx1s8d7r
 kind: event
 lang: en
-path: /en/events/2020/gppra18/round-9-results
 title: Round 9 Results
 published: '2018-08-24'
 column_slug: null

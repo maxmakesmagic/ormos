@@ -2,7 +2,6 @@
 id: yzaqewny
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/02-26-gary-wise-part1
 title: インタビュー：Gary Wise - Part1
 published: '2002-02-26'
 column_slug: event-coverage

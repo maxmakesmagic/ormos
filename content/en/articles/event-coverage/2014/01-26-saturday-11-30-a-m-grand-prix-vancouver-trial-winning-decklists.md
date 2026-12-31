@@ -2,7 +2,6 @@
 id: htgty0tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-saturday-11-30-a-m-grand-prix-vancouver-trial-winning-decklists
 title: Saturday, 11:30 a.m. – Grand Prix Vancouver Trial Winning Decklists
 published: '2014-01-26'
 column_slug: event-coverage

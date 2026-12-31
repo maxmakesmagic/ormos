@@ -2,7 +2,6 @@
 id: a967n1g1
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-13-standings
 title: 2011 World Championships Round 13 Standings
 published: '2011-11-19'
 column_slug: null

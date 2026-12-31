@@ -2,7 +2,6 @@
 id: ap6zntyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-quarterfinals-eric-taylor-vs-steve-cassell
 title: Quarterfinals - Eric Taylor vs. Steve Cassell
 published: '2002-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jrzrhwyz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-18-round-8-standings-by-score
 title: Round 8 Standings by Score
 published: '2015-12-18'
 column_slug: event-coverage

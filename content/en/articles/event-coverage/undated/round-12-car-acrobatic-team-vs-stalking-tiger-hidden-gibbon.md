@@ -2,7 +2,6 @@
 id: 0q9m1g3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-car-acrobatic-team-vs-stalking-tiger-hidden-gibbon
 title: 'Round 12: Car Acrobatic Team vs. Stalking Tiger Hidden Gibbon'
 published: null
 column_slug: event-coverage

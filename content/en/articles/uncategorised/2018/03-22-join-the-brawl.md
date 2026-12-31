@@ -2,7 +2,6 @@
 id: 8d53bhcq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2018/03-22-join-the-brawl
 title: Join the Brawl
 published: '2018-03-22'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: y0b9ws0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/coverage-of-2003-english-nationals
 title: Coverage of 2003 English Nationals
 published: null
 column_slug: event-coverage

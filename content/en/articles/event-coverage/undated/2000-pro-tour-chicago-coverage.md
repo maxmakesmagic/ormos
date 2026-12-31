@@ -2,7 +2,6 @@
 id: 04fnk7yp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-pro-tour-chicago-coverage
 title: 2000 Pro Tour Chicago Coverage
 published: null
 column_slug: event-coverage

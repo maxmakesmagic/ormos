@@ -2,7 +2,6 @@
 id: pecjgfn8
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-pecjgfn8
 title: Top 32 Decklists
 published: 2015-01-12
 event_code: null

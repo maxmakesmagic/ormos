@@ -2,7 +2,6 @@
 id: k4z14z25
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-5-pairings
 title: Round 5 Pairings
 published: '2004-02-07'
 column_slug: event-coverage

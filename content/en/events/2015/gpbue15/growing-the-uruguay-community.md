@@ -2,7 +2,6 @@
 id: fyrhqrh3
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/growing-the-uruguay-community
 title: Growing the Uruguay Community
 published: '2015-06-28'
 column_slug: null

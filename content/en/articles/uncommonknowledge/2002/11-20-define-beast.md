@@ -2,7 +2,6 @@
 id: 05zyxwaq
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/11-20-define-beast
 title: Define "Beast"
 published: '2002-11-20'
 column_slug: uncommonknowledge

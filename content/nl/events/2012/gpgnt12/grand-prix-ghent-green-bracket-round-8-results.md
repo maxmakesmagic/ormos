@@ -2,7 +2,6 @@
 id: eqenvap2
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-8-results
 title: Grand Prix Ghent Green Bracket Round 8 Results
 published: '2012-07-21'
 column_slug: null

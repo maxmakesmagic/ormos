@@ -2,7 +2,6 @@
 id: snmvfa31
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-02-round-5-results
 title: Round 5 Results
 published: '2006-09-02'
 column_slug: event-coverage

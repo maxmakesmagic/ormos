@@ -2,7 +2,6 @@
 id: s02sc7h9
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-world-championships-team-2-standings
 title: '2008 World Championships: Team 2 Standings'
 published: null
 column_slug: null

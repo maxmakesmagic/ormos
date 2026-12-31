@@ -2,7 +2,6 @@
 id: dkfqc4kb
 kind: event
 lang: en
-path: /en/events/2013/gppra14/grand-prix-prague-2014-round-13-pairings
 title: Grand Prix Prague 2014 Round 13 Pairings
 published: '2014-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mcen4d0e
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-27-alpha-playtest-cards-flavorless-edition
 title: 'Alpha Playtest Cards: Flavorless Edition'
 published: '2011-09-27'
 column_slug: arcana

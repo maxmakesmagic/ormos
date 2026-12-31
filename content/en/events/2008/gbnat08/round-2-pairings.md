@@ -2,7 +2,6 @@
 id: gg3rbfcp
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

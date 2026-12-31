@@ -2,7 +2,6 @@
 id: zabkwc1j
 kind: event
 lang: en
-path: /en/events/2020/standard-champ-qual-2016-03-01-0/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-03-01'
 column_slug: null

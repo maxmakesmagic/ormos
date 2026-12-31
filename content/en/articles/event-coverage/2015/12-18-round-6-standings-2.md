@@ -2,7 +2,6 @@
 id: c0s5rxst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-standings-2
 title: Round 6 Standings
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 69bket8v
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/12-13-teaming-up
 title: Teaming Up
 published: '2004-12-13'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ernvbnz6
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-22-february-through-april-fnm-promo-update
 title: February through April FNM Promo Update
 published: '2015-01-22'
 column_slug: arcana

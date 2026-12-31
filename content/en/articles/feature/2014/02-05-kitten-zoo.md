@@ -2,7 +2,6 @@
 id: 8p0dkdc3
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-05-kitten-zoo
 title: Kitten Zoo
 published: '2014-02-05'
 column_slug: feature

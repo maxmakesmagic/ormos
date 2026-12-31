@@ -2,7 +2,6 @@
 id: hsgajmks
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-05-12'
 column_slug: null

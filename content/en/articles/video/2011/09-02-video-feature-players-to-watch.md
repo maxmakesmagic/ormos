@@ -2,7 +2,6 @@
 id: 1tzs1639
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2011-09-02'
 column_slug: video

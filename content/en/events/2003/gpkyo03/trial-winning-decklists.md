@@ -2,7 +2,6 @@
 id: 8adffaxq
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/trial-winning-decklists
 title: Trial-Winning Decklists
 published: null
 column_slug: null

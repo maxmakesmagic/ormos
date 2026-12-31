@@ -2,7 +2,6 @@
 id: ngkxepmm
 kind: deck
 lang: en
-path: /en/decks/mol348086-ngkxepmm
 title: Magic Online Premier Event Top 8 Decklists (mol348086)
 published: null
 event_code: null

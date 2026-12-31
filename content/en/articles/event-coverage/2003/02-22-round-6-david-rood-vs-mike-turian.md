@@ -2,7 +2,6 @@
 id: cjkaq1me
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-6-david-rood-vs-mike-turian
 title: 'Round 6: David Rood vs. Mike Turian'
 published: '2003-02-22'
 column_slug: event-coverage

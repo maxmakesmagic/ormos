@@ -2,7 +2,6 @@
 id: 8w9zkhpz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/02-25-rare-but-well-done
 title: Rare, but Well Done
 published: '2002-02-25'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 007p2jn1
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-17-player-profile-reid-duke
 title: 'Player Profile: Reid Duke'
 published: '2012-12-17'
 column_slug: feature

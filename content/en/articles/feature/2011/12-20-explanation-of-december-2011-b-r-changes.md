@@ -2,7 +2,6 @@
 id: d31ef4zz
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-20-explanation-of-december-2011-b-r-changes
 title: Explanation of December 2011 B&R Changes
 published: '2011-12-20'
 column_slug: feature

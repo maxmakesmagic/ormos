@@ -2,7 +2,6 @@
 id: zm2xzpa7
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/01-16-rivals-of-ixalan-early-picks
 title: Rivals of Ixalan Early Picks
 published: '2018-01-16'
 column_slug: how-to-play-limited

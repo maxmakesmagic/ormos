@@ -2,7 +2,6 @@
 id: zsd7r6yp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-seattle-2018-legacy-2
 title: Grand Prix Seattle 2018 (Legacy)
 published: null
 column_slug: event-coverage

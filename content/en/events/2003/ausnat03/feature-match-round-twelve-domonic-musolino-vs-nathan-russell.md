@@ -2,7 +2,6 @@
 id: 2gpcxvc4
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-twelve-domonic-musolino-vs-nathan-russell
 title: 'Feature Match Round Twelve: Domonic Musolino vs Nathan Russell'
 published: null
 column_slug: null

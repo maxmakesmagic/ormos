@@ -2,7 +2,6 @@
 id: ksqnmqrv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-12-carlos-barrado-vs-nicholas-labarre
 title: 'Round 12: Carlos Barrado vs. Nicholas Labarre'
 published: '2002-06-30'
 column_slug: event-coverage

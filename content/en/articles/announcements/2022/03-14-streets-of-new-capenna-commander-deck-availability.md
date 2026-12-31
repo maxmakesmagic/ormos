@@ -2,7 +2,6 @@
 id: g03svw5c
 kind: article
 lang: en
-path: /en/articles/announcements/2022/03-14-streets-of-new-capenna-commander-deck-availability
 title: Streets of New Capenna Commander Deck Availability
 published: '2022-03-14'
 column_slug: announcements

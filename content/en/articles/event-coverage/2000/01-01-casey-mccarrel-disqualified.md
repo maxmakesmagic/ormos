@@ -2,7 +2,6 @@
 id: 8vb3mkct
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-casey-mccarrel-disqualified
 title: Casey McCarrel Disqualified
 published: '2000-01-01'
 column_slug: event-coverage

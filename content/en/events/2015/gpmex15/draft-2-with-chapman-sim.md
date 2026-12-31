@@ -2,7 +2,6 @@
 id: 4ntk21d0
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/draft-2-with-chapman-sim
 title: Draft 2 with Chapman Sim
 published: '2015-02-01'
 column_slug: null

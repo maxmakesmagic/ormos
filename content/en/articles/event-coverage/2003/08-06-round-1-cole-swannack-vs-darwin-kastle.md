@@ -2,7 +2,6 @@
 id: acnmsmjv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-1-cole-swannack-vs-darwin-kastle
 title: 'Round 1: Cole Swannack vs. Darwin Kastle'
 published: '2003-08-06'
 column_slug: event-coverage

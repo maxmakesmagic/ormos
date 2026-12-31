@@ -2,7 +2,6 @@
 id: zx93skbs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-14-standings
 title: Pro Tour–Berlin Round 14 Standings
 published: '2008-11-01'
 column_slug: event-coverage

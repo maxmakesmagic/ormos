@@ -2,7 +2,6 @@
 id: 1t14tn0d
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-05-sideboard-deck-box
 title: Sideboard deck box
 published: '2002-09-05'
 column_slug: arcana

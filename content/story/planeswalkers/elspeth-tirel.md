@@ -2,7 +2,6 @@
 id: whrgckds
 kind: story
 lang: en
-path: /story/planeswalkers/elspeth-tirel
 title: ELSPETH TIREL
 published: null
 authors: []

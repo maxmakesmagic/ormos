@@ -2,7 +2,6 @@
 id: k1tdqyer
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-2004-pro-tour-kobe-top-8-decklists
 title: 2004 Pro Tour Kobe Top 8 Decklists
 published: '2004-02-28'
 column_slug: event-coverage

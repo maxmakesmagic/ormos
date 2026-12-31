@@ -2,7 +2,6 @@
 id: gb3krcbq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-22-final-standings
 title: Final Standings
 published: '2006-10-22'
 column_slug: event-coverage

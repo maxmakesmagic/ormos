@@ -2,7 +2,6 @@
 id: spnm8y19
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-06-round-6-standings
 title: Round 6 Standings
 published: '2004-03-06'
 column_slug: event-coverage

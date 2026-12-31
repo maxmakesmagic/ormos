@@ -2,7 +2,6 @@
 id: fy34xva8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-feature-an-extended-roundtable
 title: 'Video Feature: An Extended Roundtable'
 published: '2010-09-03'
 column_slug: event-coverage

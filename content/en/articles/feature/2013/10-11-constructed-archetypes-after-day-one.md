@@ -2,7 +2,6 @@
 id: z4vqr1ts
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-11-constructed-archetypes-after-day-one
 title: Constructed Archetypes After Day One
 published: '2013-10-11'
 column_slug: feature

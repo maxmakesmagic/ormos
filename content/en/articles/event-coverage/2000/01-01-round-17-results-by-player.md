@@ -2,7 +2,6 @@
 id: 9z9zfz6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-17-results-by-player
 title: Round 17 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

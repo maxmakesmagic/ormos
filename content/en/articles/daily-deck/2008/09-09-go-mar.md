@@ -2,7 +2,6 @@
 id: q2mj8prx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-09-go-mar
 title: Go Mar
 published: '2008-09-09'
 column_slug: daily-deck

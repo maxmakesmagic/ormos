@@ -2,7 +2,6 @@
 id: 89t07581
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-01-zendikar-rising-mechanics
 title: Zendikar Rising Mechanics
 published: '2020-09-01'
 column_slug: feature

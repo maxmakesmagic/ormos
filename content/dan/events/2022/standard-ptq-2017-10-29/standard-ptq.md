@@ -2,7 +2,6 @@
 id: fgrn00c8
 kind: event
 lang: dan
-path: /dan/events/2022/standard-ptq-2017-10-29/standard-ptq
 title: Standard PTQ
 published: '2017-10-29'
 column_slug: null

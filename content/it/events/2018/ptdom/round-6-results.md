@@ -2,7 +2,6 @@
 id: pr34j6pg
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-6-results
 title: Round 6 Results
 published: '2018-05-30'
 column_slug: null

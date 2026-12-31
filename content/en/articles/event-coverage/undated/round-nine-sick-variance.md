@@ -2,7 +2,6 @@
 id: x8d1kjek
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-nine-sick-variance
 title: 'Round Nine: Sick Variance'
 published: null
 column_slug: event-coverage

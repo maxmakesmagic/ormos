@@ -2,7 +2,6 @@
 id: 53errtjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-6-itaru-ishida-vs-alexander-witt
 title: 'Gateway Round 6: Itaru Ishida vs. Alexander Witt'
 published: '2000-01-01'
 column_slug: event-coverage

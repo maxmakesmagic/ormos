@@ -2,7 +2,6 @@
 id: 3q3ky0zx
 kind: event
 lang: de
-path: /de/events/2002/gpham02/finale-simon-hockwin-gegen-arndt-meier
 title: 'Finale: Simon Hockwin gegen Arndt Meier'
 published: null
 column_slug: null

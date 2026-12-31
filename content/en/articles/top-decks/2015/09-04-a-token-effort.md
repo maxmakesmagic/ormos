@@ -2,7 +2,6 @@
 id: 0td7dvyv
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/09-04-a-token-effort
 title: A Token Effort
 published: '2015-09-04'
 column_slug: top-decks

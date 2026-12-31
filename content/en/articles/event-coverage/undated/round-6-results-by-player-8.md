@@ -2,7 +2,6 @@
 id: svbavjmq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-by-player-8
 title: Round 6 Results (by Player)
 published: null
 column_slug: event-coverage

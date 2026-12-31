@@ -2,7 +2,6 @@
 id: 69cvtbqv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-7-pairings
 title: Round 7 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

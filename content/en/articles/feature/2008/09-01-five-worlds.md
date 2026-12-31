@@ -2,7 +2,6 @@
 id: m712hqzb
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-five-worlds
 title: Five Worlds
 published: '2008-09-01'
 column_slug: feature

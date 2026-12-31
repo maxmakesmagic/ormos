@@ -2,7 +2,6 @@
 id: xncw1xhv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-21-single-forest-double-island
 title: Single Forest, Double Island
 published: '2003-02-21'
 column_slug: event-coverage

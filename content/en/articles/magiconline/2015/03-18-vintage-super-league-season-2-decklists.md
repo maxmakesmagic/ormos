@@ -2,7 +2,6 @@
 id: hy84zc7a
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-18-vintage-super-league-season-2-decklists
 title: Vintage Super League Season 2 Decklists
 published: '2015-03-18'
 column_slug: magiconline

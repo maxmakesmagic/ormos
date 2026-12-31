@@ -2,7 +2,6 @@
 id: 7th2vr0a
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-11-mental-magic-the-beginning
 title: 'Mental Magic: The Beginning'
 published: '2003-02-11'
 column_slug: feature

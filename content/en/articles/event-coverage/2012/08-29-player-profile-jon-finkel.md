@@ -2,7 +2,6 @@
 id: k0c4b1z9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-player-profile-jon-finkel
 title: 'Player Profile: Jon Finkel'
 published: '2012-08-29'
 column_slug: event-coverage

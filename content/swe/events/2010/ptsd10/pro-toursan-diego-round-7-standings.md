@@ -2,7 +2,6 @@
 id: 1ynem315
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-7-standings
 title: Pro Tour–San Diego Round 7 Standings
 published: '2010-02-19'
 column_slug: null

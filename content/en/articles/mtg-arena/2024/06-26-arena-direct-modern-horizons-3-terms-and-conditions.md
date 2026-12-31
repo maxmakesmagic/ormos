@@ -2,7 +2,6 @@
 id: aas15d55
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/06-26-arena-direct-modern-horizons-3-terms-and-conditions
 title: Arena Direct Modern Horizons 3 Terms and Conditions
 published: '2024-06-26'
 column_slug: mtg-arena

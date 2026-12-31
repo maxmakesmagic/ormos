@@ -2,7 +2,6 @@
 id: dvf9zb77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-10-results
 title: Round 10 Results
 published: '2005-07-17'
 column_slug: event-coverage

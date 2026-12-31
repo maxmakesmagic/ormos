@@ -2,7 +2,6 @@
 id: f6a1cnev
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-draft-nicolai-herzog
 title: 'Gateway Draft: Nicolai Herzog'
 published: null
 column_slug: event-coverage

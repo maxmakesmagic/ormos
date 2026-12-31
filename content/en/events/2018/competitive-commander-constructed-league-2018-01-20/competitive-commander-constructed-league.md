@@ -2,7 +2,6 @@
 id: kkgxdfvc
 kind: event
 lang: en
-path: /en/events/2018/competitive-commander-constructed-league-2018-01-20/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2018-01-20'
 column_slug: null

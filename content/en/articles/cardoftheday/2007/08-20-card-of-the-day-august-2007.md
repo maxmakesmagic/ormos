@@ -2,7 +2,6 @@
 id: 1xaa060g
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/08-20-card-of-the-day-august-2007
 title: Card of the Day - August, 2007
 published: '2007-08-20'
 column_slug: cardoftheday

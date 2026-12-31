@@ -2,7 +2,6 @@
 id: xd78hytd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-deck-lists-top-8-booster-draft-2
 title: 'Deck Lists: Top 8 Booster Draft'
 published: '2011-06-11'
 column_slug: event-coverage

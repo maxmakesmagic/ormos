@@ -2,7 +2,6 @@
 id: 7ptdmtyr
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-01-slider-multiverse
 title: Slider Multiverse
 published: '2008-07-01'
 column_slug: feature

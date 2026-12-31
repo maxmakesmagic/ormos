@@ -2,7 +2,6 @@
 id: bpzewf6x
 kind: event
 lang: en
-path: /en/events/2021/gpindianapolis19/grand-prix-indianapolis-2019-final-standings
 title: Grand Prix Indianapolis 2019 Final Standings
 published: '2019-09-13'
 column_slug: null

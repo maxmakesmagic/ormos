@@ -2,7 +2,6 @@
 id: 2pmrmfbn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-round-13-calling-down-the-lightning
 title: 'Round 13: Calling Down The Lightning'
 published: '2011-11-18'
 column_slug: event-coverage

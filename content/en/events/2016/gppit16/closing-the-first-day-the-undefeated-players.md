@@ -2,7 +2,6 @@
 id: y1enqq90
 kind: event
 lang: en
-path: /en/events/2016/gppit16/closing-the-first-day-the-undefeated-players
 title: Closing the First Day — The Undefeated Players
 published: '2016-06-26'
 column_slug: null

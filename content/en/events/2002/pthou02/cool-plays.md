@@ -2,7 +2,6 @@
 id: n0m7gs00
 kind: event
 lang: en
-path: /en/events/2002/pthou02/cool-plays
 title: Cool Plays
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gybhmfbp
 kind: event
 lang: en
-path: /en/events/2010/atlanta11/grand-prixatlanta-2011-trials
 title: Grand Prix–Atlanta 2011 Trials
 published: null
 column_slug: null

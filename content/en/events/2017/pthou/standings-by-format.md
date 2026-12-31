@@ -2,7 +2,6 @@
 id: hc6y2e4n
 kind: event
 lang: en
-path: /en/events/2017/pthou/standings-by-format
 title: Standings By Format
 published: '2017-08-09'
 column_slug: null

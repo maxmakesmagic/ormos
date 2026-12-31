@@ -2,7 +2,6 @@
 id: cnv5jksp
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-1-darwin-kastle-vs-bob-maher
 title: 'Round 1: Darwin Kastle vs. Bob Maher'
 published: null
 column_slug: null

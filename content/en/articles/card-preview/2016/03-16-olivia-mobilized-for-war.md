@@ -2,7 +2,6 @@
 id: a25ep809
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-16-olivia-mobilized-for-war
 title: Olivia, Mobilized for War
 published: '2016-03-16'
 column_slug: card-preview

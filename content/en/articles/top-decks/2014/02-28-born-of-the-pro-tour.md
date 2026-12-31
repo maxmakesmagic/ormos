@@ -2,7 +2,6 @@
 id: nj7wh0cs
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-28-born-of-the-pro-tour
 title: Born of the Pro Tour
 published: '2014-02-28'
 column_slug: top-decks

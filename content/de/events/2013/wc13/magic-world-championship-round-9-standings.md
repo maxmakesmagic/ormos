@@ -2,7 +2,6 @@
 id: ezeh25db
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-9-standings
 title: Magic World Championship Round 9 Standings
 published: '2013-08-01'
 column_slug: null

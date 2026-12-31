@@ -2,7 +2,6 @@
 id: jfpwc0ye
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-26-ask-wizards
 title: Ask Wizards
 published: '2015-05-26'
 column_slug: arcana

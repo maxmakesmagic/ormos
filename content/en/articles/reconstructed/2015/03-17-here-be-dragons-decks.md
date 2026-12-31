@@ -2,7 +2,6 @@
 id: 64fmzbwa
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/03-17-here-be-dragons-decks
 title: Here Be Dragons (Decks)
 published: '2015-03-17'
 column_slug: reconstructed

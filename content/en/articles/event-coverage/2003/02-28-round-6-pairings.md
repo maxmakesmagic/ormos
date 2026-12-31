@@ -2,7 +2,6 @@
 id: x9h4vg4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-6-pairings
 title: Round 6 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

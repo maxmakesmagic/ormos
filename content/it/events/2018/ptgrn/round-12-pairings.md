@@ -2,7 +2,6 @@
 id: gkg3ja3j
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-12-pairings
 title: Round 12 Pairings
 published: '2018-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6byg5b5f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-05-modern-hexproof
 title: Modern Hexproof
 published: '2015-02-05'
 column_slug: daily-deck

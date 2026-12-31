@@ -2,7 +2,6 @@
 id: vsk5eajv
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-04-2005-pro-tourcolumbus
 title: 2005 Pro Tour–Columbus
 published: '2004-08-04'
 column_slug: feature

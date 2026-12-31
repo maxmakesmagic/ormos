@@ -2,7 +2,6 @@
 id: tr3t9tfz
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-09-brazil-prereleases-to-run-as-scheduled-2
 title: Brazil Prereleases to Run as Scheduled
 published: '2010-04-09'
 column_slug: feature

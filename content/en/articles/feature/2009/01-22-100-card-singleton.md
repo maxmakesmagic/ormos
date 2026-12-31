@@ -2,7 +2,6 @@
 id: te4xc02f
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-22-100-card-singleton
 title: 100 Card Singleton
 published: '2009-01-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0k1gy4zj
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-03-07'
 column_slug: null

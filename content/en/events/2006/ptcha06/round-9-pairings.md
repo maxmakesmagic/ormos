@@ -2,7 +2,6 @@
 id: 7hkt72yh
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

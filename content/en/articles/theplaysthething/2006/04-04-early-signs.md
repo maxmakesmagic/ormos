@@ -2,7 +2,6 @@
 id: yfz4qcmr
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/04-04-early-signs
 title: Early Signs
 published: '2006-04-04'
 column_slug: theplaysthething

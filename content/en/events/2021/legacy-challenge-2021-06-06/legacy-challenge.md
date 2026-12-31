@@ -2,7 +2,6 @@
 id: vpdmvh34
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-06-06/legacy-challenge
 title: Legacy Challenge
 published: '2021-06-06'
 column_slug: null

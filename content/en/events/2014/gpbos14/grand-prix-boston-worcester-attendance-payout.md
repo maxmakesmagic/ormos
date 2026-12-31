@@ -2,7 +2,6 @@
 id: t6g9f402
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/grand-prix-boston-worcester-attendance-payout
 title: GRAND PRIX BOSTON-WORCESTER ATTENDANCE PAYOUT
 published: '2014-07-28'
 column_slug: null

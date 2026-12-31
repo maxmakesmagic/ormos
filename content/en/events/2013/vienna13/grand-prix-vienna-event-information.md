@@ -2,7 +2,6 @@
 id: qwneearr
 kind: event
 lang: en
-path: /en/events/2013/vienna13/grand-prix-vienna-event-information
 title: Grand Prix Vienna Event Information
 published: null
 column_slug: null

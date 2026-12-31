@@ -2,7 +2,6 @@
 id: 6092z6jy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-29-mile-high-midrange
 title: Mile-High Midrange
 published: '2012-08-29'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 5dr4rza8
 kind: event
 lang: en
-path: /en/events/2013/gprio13/grand-prix-rio-de-janeiro-2013-day-2-coverage
 title: Grand Prix Rio de Janeiro 2013 Day 2 Coverage
 published: '2013-03-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vytd4xwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-finals-decks
 title: Team Finals Decks
 published: '2000-01-01'
 column_slug: event-coverage

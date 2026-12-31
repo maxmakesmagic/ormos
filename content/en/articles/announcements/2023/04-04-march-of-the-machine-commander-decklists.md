@@ -2,7 +2,6 @@
 id: nst0b7v8
 kind: article
 lang: en
-path: /en/articles/announcements/2023/04-04-march-of-the-machine-commander-decklists
 title: March of the Machine Commander Decklists
 published: '2023-04-04'
 column_slug: announcements

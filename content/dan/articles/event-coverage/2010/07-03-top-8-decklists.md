@@ -2,7 +2,6 @@
 id: hymtbppy
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/07-03-top-8-decklists
 title: Top 8 Decklists
 published: '2010-07-03'
 column_slug: event-coverage

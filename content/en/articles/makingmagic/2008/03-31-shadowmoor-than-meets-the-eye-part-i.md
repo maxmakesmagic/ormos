@@ -2,7 +2,6 @@
 id: 7tfmyrvj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/03-31-shadowmoor-than-meets-the-eye-part-i
 title: Shadowmoor than Meets The Eye, Part I
 published: '2008-03-31'
 column_slug: makingmagic

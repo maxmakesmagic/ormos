@@ -2,7 +2,6 @@
 id: cekqjchw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-07-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2005-06-07'
 column_slug: event-coverage

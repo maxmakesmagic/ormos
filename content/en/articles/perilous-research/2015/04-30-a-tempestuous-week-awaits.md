@@ -2,7 +2,6 @@
 id: vr1j9yes
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/04-30-a-tempestuous-week-awaits
 title: A Tempestuous Week Awaits
 published: '2015-04-30'
 column_slug: perilous-research

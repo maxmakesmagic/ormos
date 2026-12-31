@@ -2,7 +2,6 @@
 id: 5483hf5k
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/02-26-another-deck-on-the-wall
 title: Another Deck On The Wall
 published: '2015-02-26'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: hy4cre7z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/10-18-grand-prix-kobe-round-5-pairings
 title: 'Grand-Prix Kobe: Round 5 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

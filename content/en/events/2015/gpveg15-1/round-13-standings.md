@@ -2,7 +2,6 @@
 id: jt1s2mtb
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-31'
 column_slug: null

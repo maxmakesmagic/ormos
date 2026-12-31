@@ -2,7 +2,6 @@
 id: 28mb50t4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/01-19-the-rebirth-of-cool
 title: The Rebirth of Cool
 published: '2007-01-19'
 column_slug: latestdevelopments

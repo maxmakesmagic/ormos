@@ -2,7 +2,6 @@
 id: wkjsp7jw
 kind: event
 lang: jav
-path: /jav/events/2013/gpsin13/grand-prix-singapore-round-6-pairings
 title: Grand Prix Singapore Round 6 Pairings
 published: '2013-01-12'
 column_slug: null

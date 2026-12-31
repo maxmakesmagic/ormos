@@ -2,7 +2,6 @@
 id: 0nf6rzqm
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-15-sketches-rakdos-1-2-3s
 title: 'Sketches: Rakdos 1-2-3s'
 published: '2006-08-15'
 column_slug: arcana

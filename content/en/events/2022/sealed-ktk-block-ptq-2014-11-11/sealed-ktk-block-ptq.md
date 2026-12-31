@@ -2,7 +2,6 @@
 id: 7hcbmmzb
 kind: event
 lang: en
-path: /en/events/2022/sealed-ktk-block-ptq-2014-11-11/sealed-ktk-block-ptq
 title: Sealed KTK Block PTQ
 published: '2014-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k1y0v4c2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-15-pairings
 title: 'Grand Prix–Brussels: Round 15 Pairings'
 published: '2010-03-28'
 column_slug: event-coverage

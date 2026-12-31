@@ -2,7 +2,6 @@
 id: 0xk6cwbx
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-12-mtg-arena-release-notes-alchemy-the-brothers-war
 title: 'MTG Arena: Release Notes – Alchemy: The Brothers'' War'
 published: '2022-12-12'
 column_slug: mtg-arena

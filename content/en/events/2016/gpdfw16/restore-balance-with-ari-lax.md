@@ -2,7 +2,6 @@
 id: arx1wpkc
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/restore-balance-with-ari-lax
 title: Restore Balance with Ari Lax
 published: '2016-11-05'
 column_slug: null

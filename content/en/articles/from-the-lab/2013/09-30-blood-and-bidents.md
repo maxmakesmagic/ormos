@@ -2,7 +2,6 @@
 id: eze0r624
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/09-30-blood-and-bidents
 title: Blood and Bidents
 published: '2013-09-30'
 column_slug: from-the-lab

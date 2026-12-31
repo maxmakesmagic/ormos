@@ -2,7 +2,6 @@
 id: 04ate616
 kind: event
 lang: es
-path: /es/events/2010/gpoak10/grand-prixoakland-round-14-results
 title: 'Grand Prix–Oakland: Round 14 Results'
 published: '2010-02-14'
 column_slug: null

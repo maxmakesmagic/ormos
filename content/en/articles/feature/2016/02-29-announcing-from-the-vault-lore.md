@@ -2,7 +2,6 @@
 id: m7c94m7g
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-29-announcing-from-the-vault-lore
 title: 'Announcing From the Vault: Lore'
 published: '2016-02-29'
 column_slug: feature

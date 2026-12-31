@@ -2,7 +2,6 @@
 id: j2ky0w4p
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-10-26/legacy-daily
 title: Legacy Daily
 published: '2015-10-26'
 column_slug: null

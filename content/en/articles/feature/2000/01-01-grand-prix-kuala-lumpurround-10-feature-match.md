@@ -2,7 +2,6 @@
 id: sfv8729a
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurround-10-feature-match
 title: Grand Prix-Kuala LumpurRound 10 Feature Match
 published: '2000-01-01'
 column_slug: feature

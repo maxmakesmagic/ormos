@@ -2,7 +2,6 @@
 id: 2f16taf1
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17-2/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-09-30'
 column_slug: null

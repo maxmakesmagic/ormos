@@ -2,7 +2,6 @@
 id: qgg9jcgg
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-14-standings-5
 title: Round 14 Standings
 published: null
 column_slug: null

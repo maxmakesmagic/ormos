@@ -2,7 +2,6 @@
 id: d9ff633s
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-09'
 column_slug: null

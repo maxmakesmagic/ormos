@@ -2,7 +2,6 @@
 id: xqrp2qkv
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/07-13-magic-online-announcements-july-13-2021
 title: Magic Online Announcements, July 13, 2021
 published: '2021-07-13'
 column_slug: magiconline

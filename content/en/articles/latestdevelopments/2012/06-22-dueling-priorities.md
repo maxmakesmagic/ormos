@@ -2,7 +2,6 @@
 id: 1q38zada
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/06-22-dueling-priorities
 title: Dueling Priorities
 published: '2012-06-22'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 6bd3gcdd
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-02-22'
 column_slug: null

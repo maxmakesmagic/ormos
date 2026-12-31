@@ -2,7 +2,6 @@
 id: 9v0e5tmv
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-11-05/standard-daily
 title: Standard Daily
 published: '2014-11-05'
 column_slug: null

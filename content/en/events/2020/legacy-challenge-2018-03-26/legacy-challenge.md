@@ -2,7 +2,6 @@
 id: n91sh898
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-03-26/legacy-challenge
 title: Legacy Challenge
 published: '2018-03-26'
 column_slug: null

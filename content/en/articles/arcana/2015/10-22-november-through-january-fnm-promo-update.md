@@ -2,7 +2,6 @@
 id: hv0crq6f
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-22-november-through-january-fnm-promo-update
 title: November Through January FNM Promo Update
 published: '2015-10-22'
 column_slug: arcana

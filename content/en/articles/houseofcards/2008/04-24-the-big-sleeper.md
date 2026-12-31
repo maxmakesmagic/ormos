@@ -2,7 +2,6 @@
 id: n331cwdf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/04-24-the-big-sleeper
 title: The Big Sleeper
 published: '2008-04-24'
 column_slug: houseofcards

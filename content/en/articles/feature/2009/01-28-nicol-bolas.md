@@ -2,7 +2,6 @@
 id: 0avff7jv
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-28-nicol-bolas
 title: Nicol Bolas
 published: '2009-01-28'
 column_slug: feature

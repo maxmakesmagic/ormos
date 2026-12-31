@@ -2,7 +2,6 @@
 id: wka0kfpa
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-7-results
 title: Round 7 Results
 published: '2018-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 28chv9zw
 kind: event
 lang: it
-path: /it/events/2012/tpc12/magic-players-championship-2012-round-1-standings
 title: Magic Players Championship 2012 Round 1 Standings
 published: '2012-08-29'
 column_slug: null

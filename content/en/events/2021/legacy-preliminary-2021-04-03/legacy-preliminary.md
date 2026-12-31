@@ -2,7 +2,6 @@
 id: gxdgv933
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-04-03/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-04-03'
 column_slug: null

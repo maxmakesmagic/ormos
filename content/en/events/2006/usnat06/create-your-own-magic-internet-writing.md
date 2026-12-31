@@ -2,7 +2,6 @@
 id: tdht1skw
 kind: event
 lang: en
-path: /en/events/2006/usnat06/create-your-own-magic-internet-writing
 title: 'Create Your Own Magic: Internet Writing'
 published: null
 column_slug: null

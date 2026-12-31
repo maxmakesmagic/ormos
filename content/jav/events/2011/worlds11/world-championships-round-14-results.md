@@ -2,7 +2,6 @@
 id: de42dczp
 kind: event
 lang: jav
-path: /jav/events/2011/worlds11/world-championships-round-14-results
 title: World Championships Round 14 Results
 published: '2011-11-19'
 column_slug: null

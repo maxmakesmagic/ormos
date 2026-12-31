@@ -2,7 +2,6 @@
 id: nx99xqvc
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-5-dont-blink
 title: 'Round 5: Don''t Blink'
 published: null
 column_slug: null

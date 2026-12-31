@@ -2,7 +2,6 @@
 id: v6g1bxjd
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-06-27'
 column_slug: null

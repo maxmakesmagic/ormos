@@ -2,7 +2,6 @@
 id: bj2mhshr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-3-recap-2
 title: Day 3 Recap
 published: null
 column_slug: event-coverage

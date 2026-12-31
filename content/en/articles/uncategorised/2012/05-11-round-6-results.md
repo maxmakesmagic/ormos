@@ -2,7 +2,6 @@
 id: 99gw3dq9
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/05-11-round-6-results
 title: Round 6 Results
 published: '2012-05-11'
 column_slug: uncategorised

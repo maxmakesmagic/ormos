@@ -2,7 +2,6 @@
 id: st4prxkp
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/blue-round-1-pairings
 title: Blue Round 1 Pairings
 published: '2010-05-22'
 column_slug: null

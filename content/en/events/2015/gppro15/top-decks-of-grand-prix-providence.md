@@ -2,7 +2,6 @@
 id: da7kenv0
 kind: event
 lang: en
-path: /en/events/2015/gppro15/top-decks-of-grand-prix-providence
 title: Top Decks of Grand Prix Providence
 published: '2015-06-21'
 column_slug: null

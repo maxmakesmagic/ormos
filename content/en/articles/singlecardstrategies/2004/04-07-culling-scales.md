@@ -2,7 +2,6 @@
 id: dba35wbt
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/04-07-culling-scales
 title: Culling Scales
 published: '2004-04-07'
 column_slug: singlecardstrategies

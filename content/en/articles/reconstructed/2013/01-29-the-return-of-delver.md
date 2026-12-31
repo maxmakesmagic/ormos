@@ -2,7 +2,6 @@
 id: eg2x94qm
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/01-29-the-return-of-delver
 title: The Return of Delver?
 published: '2013-01-29'
 column_slug: reconstructed

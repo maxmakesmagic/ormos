@@ -2,7 +2,6 @@
 id: rt4thje8
 kind: event
 lang: en
-path: /en/events/2016/gppra17/the-9-0-decks
 title: The 9-0 Decks
 published: '2017-01-29'
 column_slug: null

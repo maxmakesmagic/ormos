@@ -2,7 +2,6 @@
 id: pz7t0kp8
 kind: deck
 lang: en
-path: /en/decks/standard-grand-prix-trial-winning-decklists-pz7t0kp8
 title: Standard Grand Prix Trial Winning Decklists
 published: 2017-06-03
 event_code: null

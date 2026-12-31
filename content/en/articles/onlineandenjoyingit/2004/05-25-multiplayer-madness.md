@@ -2,7 +2,6 @@
 id: eb65vwka
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/05-25-multiplayer-madness
 title: Multiplayer Madness
 published: '2004-05-25'
 column_slug: onlineandenjoyingit

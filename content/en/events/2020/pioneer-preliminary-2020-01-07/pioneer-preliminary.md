@@ -2,7 +2,6 @@
 id: zcnbahsc
 kind: event
 lang: en
-path: /en/events/2020/pioneer-preliminary-2020-01-07/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-01-07'
 column_slug: null

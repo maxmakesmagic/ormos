@@ -2,7 +2,6 @@
 id: 80wbd51p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-day-1-schedule
 title: Day 1 Schedule
 published: '2004-05-11'
 column_slug: event-coverage

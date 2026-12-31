@@ -2,7 +2,6 @@
 id: h2zprrsn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-23-punishing-loam
 title: Punishing Loam
 published: '2013-10-23'
 column_slug: daily-deck

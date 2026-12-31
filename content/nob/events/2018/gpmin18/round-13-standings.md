@@ -2,7 +2,6 @@
 id: 0b6qvmj9
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-13-standings
 title: Round 13 Standings
 published: '2018-07-26'
 column_slug: null

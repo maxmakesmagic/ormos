@@ -2,7 +2,6 @@
 id: mnx5d3c1
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-12-03'
 column_slug: null

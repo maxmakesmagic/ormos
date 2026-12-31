@@ -2,7 +2,6 @@
 id: et05eqz8
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-7-standings-2
 title: Round 7 Standings
 published: null
 column_slug: null

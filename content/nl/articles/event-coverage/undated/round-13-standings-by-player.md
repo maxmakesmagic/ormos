@@ -2,7 +2,6 @@
 id: 5karthv5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-13-standings-by-player
 title: Round 13 Standings (by Player)
 published: null
 column_slug: event-coverage

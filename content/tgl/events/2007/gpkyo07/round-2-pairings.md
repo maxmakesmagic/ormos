@@ -2,7 +2,6 @@
 id: h2y43bra
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

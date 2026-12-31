@@ -2,7 +2,6 @@
 id: 0z89hmnp
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs
 title: '準決勝: 森 勝洋(東京) vs. 鍛冶 友浩(埼玉)'
 published: null
 column_slug: null

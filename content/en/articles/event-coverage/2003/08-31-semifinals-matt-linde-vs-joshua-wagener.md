@@ -2,7 +2,6 @@
 id: 30stmz2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-semifinals-matt-linde-vs-joshua-wagener
 title: 'Semifinals: Matt Linde vs. Joshua Wagener'
 published: '2003-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9g3818a5
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-10-pairings
 title: Grand Prix Chicago Round 10 Pairings
 published: '2012-11-11'
 column_slug: null

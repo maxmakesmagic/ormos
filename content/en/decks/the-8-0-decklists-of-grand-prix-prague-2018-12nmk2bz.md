@@ -2,7 +2,6 @@
 id: 12nmk2bz
 kind: deck
 lang: en
-path: /en/decks/the-8-0-decklists-of-grand-prix-prague-2018-12nmk2bz
 title: The 8-0 Decklists of Grand Prix Prague 2018
 published: 2018-08-26
 event_code: null

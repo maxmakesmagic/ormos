@@ -2,7 +2,6 @@
 id: jexkkhkm
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-26-you-make-the-comic-9-26-2008
 title: 'You Make the Comic: 9/26/2008'
 published: '2008-09-26'
 column_slug: feature

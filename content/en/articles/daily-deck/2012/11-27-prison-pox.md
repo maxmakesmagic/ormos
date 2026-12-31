@@ -2,7 +2,6 @@
 id: my3eygze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-27-prison-pox
 title: Prison Pox
 published: '2012-11-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: sb5y7qdc
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-14-standings
 title: 'Grand Prix–Brussels: Round 14 Standings'
 published: '2010-03-28'
 column_slug: null

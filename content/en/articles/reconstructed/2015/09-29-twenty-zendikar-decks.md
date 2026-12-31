@@ -2,7 +2,6 @@
 id: ktz9smzz
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/09-29-twenty-zendikar-decks
 title: Twenty Zendikar Decks
 published: '2015-09-29'
 column_slug: reconstructed

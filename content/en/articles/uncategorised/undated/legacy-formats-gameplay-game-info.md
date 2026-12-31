@@ -2,7 +2,6 @@
 id: 2n315zt4
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/legacy-formats-gameplay-game-info
 title: LEGACY - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

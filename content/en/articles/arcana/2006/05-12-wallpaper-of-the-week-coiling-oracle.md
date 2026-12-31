@@ -2,7 +2,6 @@
 id: 6n3t1npa
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-12-wallpaper-of-the-week-coiling-oracle
 title: 'Wallpaper of the Week: Coiling Oracle'
 published: '2006-05-12'
 column_slug: arcana

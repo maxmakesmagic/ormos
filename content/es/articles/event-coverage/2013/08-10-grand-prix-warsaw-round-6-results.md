@@ -2,7 +2,6 @@
 id: q924xxp4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-6-results
 title: Grand Prix Warsaw Round 6 Results
 published: '2013-08-10'
 column_slug: event-coverage

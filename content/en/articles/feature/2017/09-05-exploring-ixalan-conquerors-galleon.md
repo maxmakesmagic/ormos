@@ -2,7 +2,6 @@
 id: 2jqw6457
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-05-exploring-ixalan-conquerors-galleon
 title: Exploring Ixalan – Conqueror's Galleon
 published: '2017-09-05'
 column_slug: feature

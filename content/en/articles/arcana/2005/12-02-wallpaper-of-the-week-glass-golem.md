@@ -2,7 +2,6 @@
 id: g44v5441
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-02-wallpaper-of-the-week-glass-golem
 title: 'Wallpaper of the Week: Glass Golem'
 published: '2005-12-02'
 column_slug: arcana

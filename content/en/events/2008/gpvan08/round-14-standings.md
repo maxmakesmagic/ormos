@@ -2,7 +2,6 @@
 id: 7zz9rrbh
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

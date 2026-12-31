@@ -2,7 +2,6 @@
 id: gak3m4yv
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

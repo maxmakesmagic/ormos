@@ -2,7 +2,6 @@
 id: 2r4mb3qg
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-3-frederic-courtois-vs-pierre-malherbaud
 title: 'Round 3: Frederic Courtois vs. Pierre Malherbaud'
 published: null
 column_slug: null

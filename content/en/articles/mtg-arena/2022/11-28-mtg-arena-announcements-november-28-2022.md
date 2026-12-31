@@ -2,7 +2,6 @@
 id: 7mytjerj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-28-mtg-arena-announcements-november-28-2022
 title: MTG Arena Announcements, November 28, 2022
 published: '2022-11-28'
 column_slug: mtg-arena

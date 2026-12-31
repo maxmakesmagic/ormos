@@ -2,7 +2,6 @@
 id: gze2k6zx
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-07-magic-2015-core-set-release-notes
 title: MAGIC 2015 CORE SET RELEASE NOTES
 published: '2014-07-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xapnpdss
 kind: event
 lang: nob
-path: /nob/events/2003/gpkyo03/day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: null
 column_slug: null

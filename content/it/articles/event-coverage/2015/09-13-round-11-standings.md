@@ -2,7 +2,6 @@
 id: daj4r9mx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

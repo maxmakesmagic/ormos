@@ -2,7 +2,6 @@
 id: gmqgtp65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-11-kenichi-fujita-vs-satoshi-nakamura
 title: 'Round 11: Ken''ichi Fujita vs. Satoshi Nakamura'
 published: '2002-08-24'
 column_slug: event-coverage

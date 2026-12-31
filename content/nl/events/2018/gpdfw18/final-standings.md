@@ -2,7 +2,6 @@
 id: 7ckvte1m
 kind: event
 lang: nl
-path: /nl/events/2018/gpdfw18/final-standings
 title: Final Standings
 published: '2018-05-07'
 column_slug: null

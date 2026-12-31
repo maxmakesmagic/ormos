@@ -2,7 +2,6 @@
 id: y047d41y
 kind: event
 lang: en
-path: /en/events/2010/canat10/round-9-results
 title: Round 9 Results
 published: '2010-07-24'
 column_slug: null

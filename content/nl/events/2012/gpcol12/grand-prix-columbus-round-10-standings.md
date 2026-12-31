@@ -2,7 +2,6 @@
 id: aenzvskw
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-10-standings
 title: Grand Prix Columbus Round 10 Standings
 published: '2012-07-22'
 column_slug: null

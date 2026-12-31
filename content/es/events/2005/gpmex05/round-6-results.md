@@ -2,7 +2,6 @@
 id: vwf56r69
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

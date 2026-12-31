@@ -2,7 +2,6 @@
 id: 28bg5x09
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-24-when-name-creature-type
 title: When name = creature type
 published: '2003-11-24'
 column_slug: arcana

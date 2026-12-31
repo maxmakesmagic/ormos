@@ -2,7 +2,6 @@
 id: 6yqphvrw
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-14-results
 title: Grand Prix-Florence Round 14 Results
 published: '2010-11-28'
 column_slug: null

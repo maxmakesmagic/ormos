@@ -2,7 +2,6 @@
 id: p54apxna
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-29-we-put-battles-on-mtg-arena-what-was-that-like
 title: 'We Put Battles on MTG Arena: What Was That Like?'
 published: '2023-05-29'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 59hkjw0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-mattias-jorstedt-vs-peer-kroeger
 title: 'Round 9: Mattias Jorstedt vs. Peer Kroeger'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 31yx6mdf
 kind: event
 lang: en
-path: /en/events/2012/tpc12/decklists-cube-draft-pod-1
 title: 'Decklists: Cube Draft, Pod 1'
 published: '2012-08-29'
 column_slug: null

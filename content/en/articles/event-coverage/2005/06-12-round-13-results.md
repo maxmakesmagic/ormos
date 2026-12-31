@@ -2,7 +2,6 @@
 id: 0skacqg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-12-round-13-results
 title: Round 13 Results
 published: '2005-06-12'
 column_slug: event-coverage

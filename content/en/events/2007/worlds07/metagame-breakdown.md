@@ -2,7 +2,6 @@
 id: 9pvcfn38
 kind: event
 lang: en
-path: /en/events/2007/worlds07/metagame-breakdown
 title: Metagame Breakdown
 published: null
 column_slug: null

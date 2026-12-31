@@ -2,7 +2,6 @@
 id: heje7pha
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/04-14-shadowmoor-than-meets-the-eye-part-iii
 title: Shadowmoor than Meets The Eye, Part III
 published: '2008-04-14'
 column_slug: makingmagic

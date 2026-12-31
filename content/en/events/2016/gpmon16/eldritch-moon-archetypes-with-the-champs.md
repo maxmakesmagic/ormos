@@ -2,7 +2,6 @@
 id: tyba9aja
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/eldritch-moon-archetypes-with-the-champs
 title: Eldritch Moon Archetypes with the Champs
 published: '2016-07-31'
 column_slug: null

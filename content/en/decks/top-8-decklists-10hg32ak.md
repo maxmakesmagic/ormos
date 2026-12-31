@@ -2,7 +2,6 @@
 id: 10hg32ak
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-10hg32ak
 title: TOP 8 DECKLISTS
 published: 2014-08-24
 event_code: null

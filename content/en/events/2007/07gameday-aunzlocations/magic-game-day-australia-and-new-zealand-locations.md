@@ -2,7 +2,6 @@
 id: zaxzznz9
 kind: event
 lang: en
-path: /en/events/2007/07gameday-aunzlocations/magic-game-day-australia-and-new-zealand-locations
 title: 'Magic Game Day: Australia and New Zealand Locations'
 published: null
 column_slug: null

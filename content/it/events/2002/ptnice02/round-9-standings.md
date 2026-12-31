@@ -2,7 +2,6 @@
 id: zqp952gc
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d6mevf9k
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-13-team-standings
 title: Round 13 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jaamnpzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-03-grand-prix-boston-report-champion-day-2
 title: Grand Prix-Boston Report – Champion, Day 2
 published: '2003-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c672hxb4
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-07-23'
 column_slug: null

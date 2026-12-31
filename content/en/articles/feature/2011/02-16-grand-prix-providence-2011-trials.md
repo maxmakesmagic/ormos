@@ -2,7 +2,6 @@
 id: 4kdbfn5q
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-16-grand-prix-providence-2011-trials
 title: Grand Prix Providence 2011 Trials
 published: '2011-02-16'
 column_slug: feature

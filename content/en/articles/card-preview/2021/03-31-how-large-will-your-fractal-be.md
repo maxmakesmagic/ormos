@@ -2,7 +2,6 @@
 id: f9bk2c8q
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/03-31-how-large-will-your-fractal-be
 title: How Large Will Your Fractal Be?
 published: '2021-03-31'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: rxg4c63q
 kind: event
 lang: en
-path: /en/events/2018/gppit18/grand-prix-pittsburgh-2018-day-one-highlights
 title: Grand Prix Pittsburgh 2018 Day One Highlights
 published: '2018-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6nh0ca1b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-11-meadowlark
 title: MeadowLark
 published: '2009-03-11'
 column_slug: daily-deck

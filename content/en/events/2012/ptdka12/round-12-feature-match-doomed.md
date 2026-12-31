@@ -2,7 +2,6 @@
 id: 8ha3kwms
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-12-feature-match-doomed
 title: 'Round 12 Feature Match: Doomed'
 published: '2012-02-11'
 column_slug: null

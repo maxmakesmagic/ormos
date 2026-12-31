@@ -2,7 +2,6 @@
 id: v5jfv3ns
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/05-04-down-the-stretch-of-pro-tour-shadows-over-innistrad
 title: Down the Stretch of Pro Tour Shadows over Innistrad
 published: '2016-05-04'
 column_slug: organized-play

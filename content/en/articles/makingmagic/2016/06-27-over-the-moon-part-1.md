@@ -2,7 +2,6 @@
 id: hg4474db
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/06-27-over-the-moon-part-1
 title: Over the Moon, Part 1
 published: '2016-06-27'
 column_slug: makingmagic

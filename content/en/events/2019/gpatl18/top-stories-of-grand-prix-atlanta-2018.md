@@ -2,7 +2,6 @@
 id: va2y04s2
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/top-stories-of-grand-prix-atlanta-2018
 title: Top Stories of Grand Prix Atlanta 2018
 published: '2018-11-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: trce2mka
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/11-16-grand-prix-washington-d-c-2013-round-1-pairings
 title: Grand Prix Washington D.C. 2013 Round 1 Pairings
 published: '2013-11-16'
 column_slug: event-coverage

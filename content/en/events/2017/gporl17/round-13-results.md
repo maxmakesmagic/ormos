@@ -2,7 +2,6 @@
 id: t5f4eh4g
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-03-26'
 column_slug: null

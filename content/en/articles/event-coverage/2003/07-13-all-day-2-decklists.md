@@ -2,7 +2,6 @@
 id: erp4f1xj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-all-day-2-decklists
 title: All Day 2 Decklists
 published: '2003-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zj6cpa00
 kind: event
 lang: en
-path: /en/events/2016/sealed-bfz-block-champ-qual-2016-02-20/sealed-bfz-block-champ-qual
 title: Sealed BFZ Block Champ Qual
 published: '2016-02-20'
 column_slug: null

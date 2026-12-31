@@ -2,7 +2,6 @@
 id: vqaq3txv
 kind: event
 lang: en
-path: /en/events/2002/mi02/2002-magic-invitational-photo-coverage
 title: 2002 Magic Invitational Photo Coverage
 published: null
 column_slug: null

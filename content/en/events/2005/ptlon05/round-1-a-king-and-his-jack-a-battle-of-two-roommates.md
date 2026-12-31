@@ -2,7 +2,6 @@
 id: 0a934rwb
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-1-a-king-and-his-jack-a-battle-of-two-roommates
 title: 'Round 1: A King and His Jack (A Battle of Two Roommates)'
 published: null
 column_slug: null

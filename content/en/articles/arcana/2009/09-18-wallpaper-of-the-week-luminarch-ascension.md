@@ -2,7 +2,6 @@
 id: j951y52d
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-18-wallpaper-of-the-week-luminarch-ascension
 title: 'Wallpaper of the Week: Luminarch Ascension'
 published: '2009-09-18'
 column_slug: arcana

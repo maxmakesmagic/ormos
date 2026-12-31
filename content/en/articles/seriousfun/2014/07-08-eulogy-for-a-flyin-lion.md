@@ -2,7 +2,6 @@
 id: 42yyek11
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/07-08-eulogy-for-a-flyin-lion
 title: Eulogy for a Flyin' Lion
 published: '2014-07-08'
 column_slug: seriousfun

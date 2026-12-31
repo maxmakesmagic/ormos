@@ -2,7 +2,6 @@
 id: dwfxb1jk
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-16-pairings
 title: Grand Prix Boston Round 16 Pairings
 published: '2012-08-26'
 column_slug: null

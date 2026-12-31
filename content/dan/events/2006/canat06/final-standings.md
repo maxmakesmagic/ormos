@@ -2,7 +2,6 @@
 id: bkg9m27w
 kind: event
 lang: dan
-path: /dan/events/2006/canat06/final-standings
 title: Final Standings
 published: null
 column_slug: null

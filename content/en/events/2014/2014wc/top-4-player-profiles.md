@@ -2,7 +2,6 @@
 id: 2ssapyh5
 kind: event
 lang: en
-path: /en/events/2014/2014wc/top-4-player-profiles
 title: TOP 4 PLAYER PROFILES
 published: '2014-12-03'
 column_slug: null

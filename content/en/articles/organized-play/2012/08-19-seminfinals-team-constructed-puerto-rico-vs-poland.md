@@ -2,7 +2,6 @@
 id: t0p03s7n
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-seminfinals-team-constructed-puerto-rico-vs-poland
 title: 'Seminfinals Team Constructed: Puerto Rico vs Poland'
 published: '2012-08-19'
 column_slug: organized-play

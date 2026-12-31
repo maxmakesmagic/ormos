@@ -2,7 +2,6 @@
 id: f203fjxn
 kind: event
 lang: it
-path: /it/events/2015/gpsyd15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-10-10'
 column_slug: null

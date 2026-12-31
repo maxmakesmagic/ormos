@@ -2,7 +2,6 @@
 id: ctd5a0yc
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-18-from-the-vault-relics
 title: 'From the Vault: Relics'
 published: '2010-05-18'
 column_slug: feature

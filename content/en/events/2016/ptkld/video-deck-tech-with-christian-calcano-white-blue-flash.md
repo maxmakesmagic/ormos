@@ -2,7 +2,6 @@
 id: ctyayejq
 kind: event
 lang: en
-path: /en/events/2016/ptkld/video-deck-tech-with-christian-calcano-white-blue-flash
 title: 'Video Deck Tech with Christian Calcano: White-Blue Flash'
 published: '2016-10-14'
 column_slug: null

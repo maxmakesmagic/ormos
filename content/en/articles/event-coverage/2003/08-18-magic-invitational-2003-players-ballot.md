@@ -2,7 +2,6 @@
 id: ewdn0byr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-18-magic-invitational-2003-players-ballot
 title: Magic Invitational 2003 Player’s Ballot
 published: '2003-08-18'
 column_slug: event-coverage

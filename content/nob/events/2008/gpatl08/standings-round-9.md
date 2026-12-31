@@ -2,7 +2,6 @@
 id: nxvmq0aw
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-9
 title: Standings Round 9
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5eds5455
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-feature-match-alex-shvartsman-vs-bob-maher-jr
 title: Round 5 Feature Match - Alex Shvartsman vs. Bob Maher, Jr.
 published: '2000-01-01'
 column_slug: feature

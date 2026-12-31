@@ -2,7 +2,6 @@
 id: 5hcjpykp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-29-phoenix-foundation-vs-slay-pillage-gerard
 title: '準決勝: Phoenix Foundation vs. Slay Pillage Gerard'
 published: '2002-09-29'
 column_slug: event-coverage

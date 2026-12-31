@@ -2,7 +2,6 @@
 id: qsb4j48d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-quarterfinal-anton-jonsson-vs-markku-rikola
 title: Quarterfinal - Anton Jonsson vs. Markku Rikola
 published: '2010-08-29'
 column_slug: event-coverage

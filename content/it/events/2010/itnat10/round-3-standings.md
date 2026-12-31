@@ -2,7 +2,6 @@
 id: wf9errnv
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-3-standings
 title: Round 3 Standings
 published: '2010-07-31'
 column_slug: null

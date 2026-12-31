@@ -2,7 +2,6 @@
 id: 21fh0z2w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-18-standard-green-white-megamorph
 title: Standard Green-White Megamorph
 published: '2015-08-18'
 column_slug: daily-deck

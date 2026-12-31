@@ -2,7 +2,6 @@
 id: y4b8zm0s
 kind: event
 lang: en
-path: /en/events/2003/natus03/draft-2-table-1-picks
 title: 'Draft 2: Table 1 Picks'
 published: null
 column_slug: null

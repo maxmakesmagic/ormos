@@ -2,7 +2,6 @@
 id: v0fhv4e8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/05-06-six-challenges
 title: Six Challenges
 published: '2008-05-06'
 column_slug: seriousfun

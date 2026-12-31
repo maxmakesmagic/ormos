@@ -2,7 +2,6 @@
 id: pgvc4p1y
 kind: event
 lang: en
-path: /en/events/2012/atlanta12/grand-prix-atlanta-event-information
 title: Grand Prix Atlanta Event Information
 published: null
 column_slug: null

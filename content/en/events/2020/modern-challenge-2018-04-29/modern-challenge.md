@@ -2,7 +2,6 @@
 id: bxyeakfa
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2018-04-29/modern-challenge
 title: Modern Challenge
 published: '2018-04-29'
 column_slug: null

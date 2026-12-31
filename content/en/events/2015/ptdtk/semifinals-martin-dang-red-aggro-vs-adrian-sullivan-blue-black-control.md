@@ -2,7 +2,6 @@
 id: 204fyacs
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/semifinals-martin-dang-red-aggro-vs-adrian-sullivan-blue-black-control
 title: 'Semifinals: Martin Dang (Red Aggro) vs. Adrian Sullivan (Blue-Black Control)'
 published: '2015-04-12'
 column_slug: null

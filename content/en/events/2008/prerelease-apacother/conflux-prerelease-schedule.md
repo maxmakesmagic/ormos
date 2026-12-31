@@ -2,7 +2,6 @@
 id: ja3n6yns
 kind: event
 lang: en
-path: /en/events/2008/prerelease-apacother/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

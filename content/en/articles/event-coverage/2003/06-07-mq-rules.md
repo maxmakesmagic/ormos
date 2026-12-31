@@ -2,7 +2,6 @@
 id: gt8kzx0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-mq-rules
 title: MQ Rules
 published: '2003-06-07'
 column_slug: event-coverage

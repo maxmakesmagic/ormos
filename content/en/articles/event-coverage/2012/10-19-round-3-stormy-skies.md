@@ -2,7 +2,6 @@
 id: r5rk8s71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-round-3-stormy-skies
 title: 'Round 3: Stormy Skies'
 published: '2012-10-19'
 column_slug: event-coverage

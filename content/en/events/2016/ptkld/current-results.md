@@ -2,7 +2,6 @@
 id: bv2vmj6h
 kind: event
 lang: en
-path: /en/events/2016/ptkld/current-results
 title: CURRENT RESULTS
 published: '2016-10-14'
 column_slug: null

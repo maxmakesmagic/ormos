@@ -2,7 +2,6 @@
 id: wb6r9pjj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/08-01-playing-it-cool-part-1
 title: 'Playing It Cool: Part 1'
 published: '2006-08-01'
 column_slug: limitedinformation

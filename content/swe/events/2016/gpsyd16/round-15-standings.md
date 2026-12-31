@@ -2,7 +2,6 @@
 id: enmqayc4
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-07-31'
 column_slug: null

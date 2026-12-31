@@ -2,7 +2,6 @@
 id: 143d4b4e
 kind: article
 lang: en
-path: /en/articles/duelist-mark-my-words/1999/35-foiled-again
 title: Foiled Again
 published: '1999'
 column_slug: duelist-mark-my-words

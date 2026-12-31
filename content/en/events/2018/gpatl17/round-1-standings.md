@@ -2,7 +2,6 @@
 id: m5n52qm8
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-11-11'
 column_slug: null

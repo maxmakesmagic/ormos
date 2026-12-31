@@ -2,7 +2,6 @@
 id: zpt0kz4p
 kind: deck
 lang: en
-path: /en/decks/mol154390-zpt0kz4p
 title: Magic Online Premier Event Top 8 Decklists (mol154390)
 published: null
 event_code: null

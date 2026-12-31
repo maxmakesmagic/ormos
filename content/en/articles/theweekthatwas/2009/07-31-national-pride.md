@@ -2,7 +2,6 @@
 id: 9739jxgy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/07-31-national-pride
 title: National Pride
 published: '2009-07-31'
 column_slug: theweekthatwas

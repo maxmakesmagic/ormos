@@ -2,7 +2,6 @@
 id: 8afj4v5d
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-30-the-mysteries-of-eventide
 title: The Mysteries of Eventide
 published: '2008-06-30'
 column_slug: feature

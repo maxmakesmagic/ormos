@@ -2,7 +2,6 @@
 id: n8rz89y9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-live-coverage-of-2008-grand-prixvancouver
 title: Live Coverage of 2008 Grand Prix–Vancouver!
 published: '2008-02-24'
 column_slug: event-coverage

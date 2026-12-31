@@ -2,7 +2,6 @@
 id: pb4y2tk5
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-10-gabriel-nassif-vs-christoph-lippert
 title: 'Round 10: Gabriel Nassif vs. Christoph Lippert'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mv9gdrce
 kind: event
 lang: en
-path: /en/events/2016/gppar16/metagame-of-the-three-bye-players
 title: Metagame of the Three-Bye Players
 published: '2016-03-19'
 column_slug: null

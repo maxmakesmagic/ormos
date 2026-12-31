@@ -2,7 +2,6 @@
 id: aq5t52pd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/metagame-breakdown
 title: Metagame Breakdown
 published: null
 column_slug: event-coverage

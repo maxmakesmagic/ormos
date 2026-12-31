@@ -2,7 +2,6 @@
 id: ran5mqjf
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-10-a-modern-teaser
 title: A Modern Teaser
 published: '2014-12-10'
 column_slug: arcana

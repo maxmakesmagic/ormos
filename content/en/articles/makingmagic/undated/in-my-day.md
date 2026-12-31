@@ -2,7 +2,6 @@
 id: 8w535rp3
 kind: article
 lang: en
-path: /en/articles/makingmagic/undated/in-my-day
 title: In My Day…
 published: null
 column_slug: makingmagic

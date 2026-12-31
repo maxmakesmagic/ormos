@@ -2,7 +2,6 @@
 id: e6yy5w0w
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

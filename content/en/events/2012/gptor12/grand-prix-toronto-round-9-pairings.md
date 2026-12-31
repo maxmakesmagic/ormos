@@ -2,7 +2,6 @@
 id: 49hzz0f3
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-9-pairings
 title: Grand Prix Toronto Round 9 Pairings
 published: '2012-12-08'
 column_slug: null

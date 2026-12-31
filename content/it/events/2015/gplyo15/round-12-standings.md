@@ -2,7 +2,6 @@
 id: 4e2svjvb
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-12-standings
 title: Round 12 Standings
 published: '2015-11-01'
 column_slug: null

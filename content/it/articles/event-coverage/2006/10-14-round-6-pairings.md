@@ -2,7 +2,6 @@
 id: dkbryv0s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-6-pairings
 title: Round 6 Pairings
 published: '2006-10-14'
 column_slug: event-coverage

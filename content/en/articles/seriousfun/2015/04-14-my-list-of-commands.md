@@ -2,7 +2,6 @@
 id: 910k910k
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/04-14-my-list-of-commands
 title: '"My List of…Commands"'
 published: '2015-04-14'
 column_slug: seriousfun

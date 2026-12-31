@@ -2,7 +2,6 @@
 id: 150zvw3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-3-feature-match-geordie-tait-vs-gabe-walls
 title: 'Round 3 Feature Match: Geordie Tait vs. Gabe Walls'
 published: '2003-07-12'
 column_slug: event-coverage

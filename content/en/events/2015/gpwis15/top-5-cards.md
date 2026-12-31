@@ -2,7 +2,6 @@
 id: 4dzkk1kt
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/top-5-cards
 title: Top 5 Cards
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wh2wbmfq
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-22-march-of-the-machine-eldraine-the-adventures-of-rankle-master-of-love
 title: 'March of the Machine | Eldraine: The Adventures of Rankle, Master of Love'
 published: '2023-03-22'
 column_slug: magic-story

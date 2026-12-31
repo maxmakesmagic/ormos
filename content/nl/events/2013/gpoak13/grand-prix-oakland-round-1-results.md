@@ -2,7 +2,6 @@
 id: 7e9ea1kj
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-1-results
 title: Grand Prix Oakland Round 1 Results
 published: '2013-08-24'
 column_slug: null

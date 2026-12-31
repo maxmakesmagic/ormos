@@ -2,7 +2,6 @@
 id: exa9erxs
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-round-3-pairings
 title: Grand Prix Detroit Round 3 Pairings
 published: '2013-09-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 837pyhej
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/03-31-round-7-pairings
 title: Round 7 Pairings
 published: '2007-03-31'
 column_slug: event-coverage

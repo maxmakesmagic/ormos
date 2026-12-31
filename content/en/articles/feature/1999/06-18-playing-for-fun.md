@@ -2,7 +2,6 @@
 id: 3d80pa1p
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-18-playing-for-fun
 title: Playing for Fun
 published: '1999-06-18'
 column_slug: feature

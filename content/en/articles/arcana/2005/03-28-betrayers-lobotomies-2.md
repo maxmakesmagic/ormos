@@ -2,7 +2,6 @@
 id: sqvx5m9c
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-28-betrayers-lobotomies-2
 title: Betrayers' Lobotomies
 published: '2005-03-28'
 column_slug: arcana

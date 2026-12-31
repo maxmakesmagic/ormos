@@ -2,7 +2,6 @@
 id: sdzgvc2j
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-4-feature-match-kelvin-chew-vs-raymond-tan
 title: 'Round 4 Feature Match: Kelvin Chew vs. Raymond Tan'
 published: '2015-05-16'
 column_slug: null

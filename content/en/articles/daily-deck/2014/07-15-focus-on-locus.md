@@ -2,7 +2,6 @@
 id: en5wtdat
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-15-focus-on-locus
 title: Focus on Locus
 published: '2014-07-15'
 column_slug: daily-deck

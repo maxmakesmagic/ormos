@@ -2,7 +2,6 @@
 id: wngq453p
 kind: event
 lang: en
-path: /en/events/2015/cc15/battle-for-zendikar-sealed-deck-dont-call-it-a-comeback
 title: Battle for Zendikar Sealed Deck – Don’t Call it a Comeback
 published: '2015-09-19'
 column_slug: null

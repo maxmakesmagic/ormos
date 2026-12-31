@@ -2,7 +2,6 @@
 id: hssn0s6c
 kind: event
 lang: en
-path: /en/events/2015/ptori/magic-origins-3-0-drafters
 title: Magic Origins 3-0 Drafters
 published: '2015-07-31'
 column_slug: null

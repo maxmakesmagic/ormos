@@ -2,7 +2,6 @@
 id: 8zfe6vm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-20-grand-prix-louisville-2013-round-10-results
 title: Grand Prix Louisville 2013 Round 10 Results
 published: '2013-10-20'
 column_slug: event-coverage

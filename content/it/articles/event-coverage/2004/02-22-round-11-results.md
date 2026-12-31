@@ -2,7 +2,6 @@
 id: 792dftqs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-22-round-11-results
 title: Round 11 Results
 published: '2004-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cg9zxkss
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/06-29-montreal-depths
 title: Montreal Depths
 published: '2007-06-29'
 column_slug: theweekthatwas

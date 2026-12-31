@@ -2,7 +2,6 @@
 id: drft89bq
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-21-blue-black-vampires
 title: Blue-Black Vampires
 published: '2011-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vvahkxh5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-18-mono-green
 title: Mono-Green
 published: '2010-08-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: x5d7181f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-quarterfinals-sam-black-vs-neal-oliver
 title: 'QUARTERFINALS: SAM BLACK VS. NEAL OLIVER'
 published: '2014-11-24'
 column_slug: event-coverage

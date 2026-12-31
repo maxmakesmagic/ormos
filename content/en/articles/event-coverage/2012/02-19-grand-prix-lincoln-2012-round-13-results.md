@@ -2,7 +2,6 @@
 id: 8q0swzsw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-19-grand-prix-lincoln-2012-round-13-results
 title: Grand Prix Lincoln 2012 - Round 13 Results
 published: '2012-02-19'
 column_slug: event-coverage

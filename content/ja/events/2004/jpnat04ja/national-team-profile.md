@@ -2,7 +2,6 @@
 id: bpa379gk
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/national-team-profile
 title: National Team Profile
 published: null
 column_slug: null

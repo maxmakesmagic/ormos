@@ -2,7 +2,6 @@
 id: f7cvd4mm
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/07-17-building-with-blue
 title: Building with Blue
 published: '2015-07-17'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: pk452702
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-world-magic-cup-2012semifinals-2
 title: World Magic Cup 2012Semifinals
 published: '2012-08-19'
 column_slug: event-coverage

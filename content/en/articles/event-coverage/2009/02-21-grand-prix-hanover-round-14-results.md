@@ -2,7 +2,6 @@
 id: 2d7k64gk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-14-results
 title: 'Grand-Prix Hanover: Round 14 Results'
 published: '2009-02-21'
 column_slug: event-coverage

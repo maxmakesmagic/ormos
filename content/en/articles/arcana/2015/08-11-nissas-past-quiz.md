@@ -2,7 +2,6 @@
 id: qt9yhwvn
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-11-nissas-past-quiz
 title: Nissa's Past Quiz
 published: '2015-08-11'
 column_slug: arcana

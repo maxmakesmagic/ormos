@@ -2,7 +2,6 @@
 id: ecr417ye
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-the-dream-of-judging-at-a-pro-tour
 title: The Dream of Judging at a Pro-Tour
 published: '2015-12-07'
 column_slug: feature

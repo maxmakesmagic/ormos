@@ -2,7 +2,6 @@
 id: kydk7byp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-25-announcing-dark-ascension
 title: Announcing Dark Ascension
 published: '2011-07-25'
 column_slug: arcana

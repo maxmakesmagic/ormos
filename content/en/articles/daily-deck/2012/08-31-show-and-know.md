@@ -2,7 +2,6 @@
 id: t7de2azb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-31-show-and-know
 title: Show and Know
 published: '2012-08-31'
 column_slug: daily-deck

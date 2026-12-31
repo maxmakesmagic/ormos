@@ -2,7 +2,6 @@
 id: sk8yn5sy
 kind: event
 lang: en
-path: /en/events/2011/gpsin11/grand-prix-singapore-day-2-coverage
 title: Grand Prix Singapore Day 2 Coverage
 published: '2011-06-05'
 column_slug: null

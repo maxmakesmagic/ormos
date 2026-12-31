@@ -2,7 +2,6 @@
 id: vmpf666e
 kind: event
 lang: en
-path: /en/events/2016/ptemn/quarterfinals-15-reid-duke-red-green-delirium-ramp-vs-5-luis-scott-vargas-bant
 title: 'Quarterfinals: (15) Reid Duke (Red-Green Delirium Ramp) Vs. (5) Luis Scott-Vargas
   (Bant Company)'
 published: '2016-08-07'

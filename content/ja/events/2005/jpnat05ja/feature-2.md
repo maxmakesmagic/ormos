@@ -2,7 +2,6 @@
 id: fz9parx1
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature-2
 title: 'Feature: 現在のスタンダード・フォーマットについて'
 published: '2005-09-02'
 column_slug: null

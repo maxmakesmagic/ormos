@@ -2,7 +2,6 @@
 id: 45mn3497
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-18-all-five-commander-decklists
 title: All Five Commander Decklists
 published: '2013-10-18'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: m3zca3zw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-day-one-wrap-up
 title: Day One Wrap-Up
 published: '2003-12-14'
 column_slug: event-coverage

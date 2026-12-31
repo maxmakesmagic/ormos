@@ -2,7 +2,6 @@
 id: 6k1etv3r
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-03-grand-prix-las-vegas-event-information
 title: Grand Prix Las Vegas Event Information
 published: '2013-06-03'
 column_slug: feature

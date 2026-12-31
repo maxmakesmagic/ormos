@@ -2,7 +2,6 @@
 id: jwckw6kn
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-10-snepvangers-joins-2010-hall-of-fame-class
 title: Snepvangers Joins 2010 Hall of Fame Class
 published: '2010-09-10'
 column_slug: feature

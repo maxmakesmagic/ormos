@@ -2,7 +2,6 @@
 id: mt71kav6
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-13-standings
 title: 'Round 13: Standings'
 published: null
 column_slug: null

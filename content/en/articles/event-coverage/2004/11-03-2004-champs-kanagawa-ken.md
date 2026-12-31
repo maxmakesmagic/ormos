@@ -2,7 +2,6 @@
 id: 03q6b7y2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-kanagawa-ken
 title: '2004 Champs: Kanagawa-ken'
 published: '2004-11-03'
 column_slug: event-coverage

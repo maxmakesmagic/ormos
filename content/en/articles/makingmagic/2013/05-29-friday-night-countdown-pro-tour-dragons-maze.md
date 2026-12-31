@@ -2,7 +2,6 @@
 id: hbvy3bke
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-29-friday-night-countdown-pro-tour-dragons-maze
 title: 'Friday Night Countdown: Pro Tour Dragon''s Maze'
 published: '2013-05-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 53h974xf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-10-pairings
 title: Round 10 Pairings
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b3tdaftd
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-1-blue-standings
 title: ROUND 1 BLUE STANDINGS
 published: '2015-01-10'
 column_slug: null

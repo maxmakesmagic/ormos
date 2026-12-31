@@ -2,7 +2,6 @@
 id: r9d9efeb
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

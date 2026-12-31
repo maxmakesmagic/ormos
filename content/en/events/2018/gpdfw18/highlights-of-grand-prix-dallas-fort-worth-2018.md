@@ -2,7 +2,6 @@
 id: m0b1zmt6
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/highlights-of-grand-prix-dallas-fort-worth-2018
 title: Highlights of Grand Prix Dallas-Fort Worth 2018
 published: '2018-05-07'
 column_slug: null

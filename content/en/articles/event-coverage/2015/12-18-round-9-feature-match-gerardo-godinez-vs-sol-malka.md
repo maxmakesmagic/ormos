@@ -2,7 +2,6 @@
 id: dngpvhwt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-feature-match-gerardo-godinez-vs-sol-malka
 title: 'Round 9 Feature Match: Gerardo Godinez vs. Sol Malka'
 published: '2015-12-18'
 column_slug: event-coverage

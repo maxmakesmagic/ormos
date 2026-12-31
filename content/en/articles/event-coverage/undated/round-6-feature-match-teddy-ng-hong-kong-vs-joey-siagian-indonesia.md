@@ -2,7 +2,6 @@
 id: 1tvney6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-teddy-ng-hong-kong-vs-joey-siagian-indonesia
 title: 'Round 6 Feature Match: Teddy Ng (Hong Kong) vs. Joey Siagian (Indonesia)'
 published: null
 column_slug: event-coverage

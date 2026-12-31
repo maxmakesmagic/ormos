@@ -2,7 +2,6 @@
 id: 47qkr3tm
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2020-03-11/pauper-league
 title: Pauper League
 published: '2020-03-11'
 column_slug: null

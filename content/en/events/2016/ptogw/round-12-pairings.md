@@ -2,7 +2,6 @@
 id: kf0a2q90
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-02-07'
 column_slug: null

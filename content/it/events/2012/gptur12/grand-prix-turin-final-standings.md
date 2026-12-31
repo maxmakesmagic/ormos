@@ -2,7 +2,6 @@
 id: ntwfm240
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-final-standings
 title: Grand Prix Turin Final Standings
 published: '2012-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xycdnjnd
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/land-ahoy-yeah-but-is-it-an-expedition
 title: '"Land Ahoy! ...yeah, but is it an Expedition?"'
 published: '2015-10-10'
 column_slug: null

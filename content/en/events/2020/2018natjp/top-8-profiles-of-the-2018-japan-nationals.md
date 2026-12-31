@@ -2,7 +2,6 @@
 id: 353k9wp5
 kind: event
 lang: en
-path: /en/events/2020/2018natjp/top-8-profiles-of-the-2018-japan-nationals
 title: Top 8 Profiles of the 2018 Japan Nationals
 published: '2018-09-10'
 column_slug: null

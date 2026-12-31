@@ -2,7 +2,6 @@
 id: ay1g7rc4
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-infect-combo-with-martin-juza
 title: 'Video Deck Tech: Infect Combo with Martin Juza'
 published: '2011-09-03'
 column_slug: null

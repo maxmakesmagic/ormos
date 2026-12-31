@@ -2,7 +2,6 @@
 id: nyezpkk4
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-04-alara-reborn-but-is-it-art
 title: Alara Reborn – But Is It Art?
 published: '2009-05-04'
 column_slug: feature

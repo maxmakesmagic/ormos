@@ -2,7 +2,6 @@
 id: xyc0da8w
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-10'
 column_slug: null

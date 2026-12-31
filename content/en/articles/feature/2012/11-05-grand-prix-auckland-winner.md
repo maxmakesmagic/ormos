@@ -2,7 +2,6 @@
 id: 3t5km0m9
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-05-grand-prix-auckland-winner
 title: Grand Prix Auckland Winner
 published: '2012-11-05'
 column_slug: feature

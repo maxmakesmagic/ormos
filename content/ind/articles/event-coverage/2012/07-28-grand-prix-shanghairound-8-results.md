@@ -2,7 +2,6 @@
 id: 9tpy5428
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-8-results
 title: Grand Prix ShanghaiRound 8 Results
 published: '2012-07-28'
 column_slug: event-coverage

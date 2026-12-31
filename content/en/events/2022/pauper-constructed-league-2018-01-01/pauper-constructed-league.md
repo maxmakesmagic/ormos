@@ -2,7 +2,6 @@
 id: 2grdrnnr
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2018-01-01/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-01-01'
 column_slug: null

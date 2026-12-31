@@ -2,7 +2,6 @@
 id: eyer04zx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/04-12-dominaria
 title: Dominaria
 published: '2018-04-12'
 column_slug: card-image-gallery

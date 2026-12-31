@@ -2,7 +2,6 @@
 id: apyvpm3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-13-top-standard-decklists
 title: Top Standard Decklists
 published: '2013-10-13'
 column_slug: event-coverage

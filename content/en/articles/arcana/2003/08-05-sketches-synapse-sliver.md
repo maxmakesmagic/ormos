@@ -2,7 +2,6 @@
 id: 3gzb5z59
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-05-sketches-synapse-sliver
 title: 'Sketches: Synapse Sliver'
 published: '2003-08-05'
 column_slug: arcana

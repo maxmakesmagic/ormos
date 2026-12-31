@@ -2,7 +2,6 @@
 id: 0jn7vcqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-eldritch-moon-player-invitation-list
 title: Pro Tour Eldritch Moon Player Invitation List
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pz0rf2b2
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-10-magic-the-gathering-collector-coins-2
 title: 'Magic: The Gathering Collector Coins'
 published: '2014-01-10'
 column_slug: feature

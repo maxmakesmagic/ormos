@@ -2,7 +2,6 @@
 id: pmznyzfz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-15-round-14-results
 title: Round 14 Results
 published: '2005-05-15'
 column_slug: event-coverage

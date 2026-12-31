@@ -2,7 +2,6 @@
 id: w4jx6x2p
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-07-08'
 column_slug: null

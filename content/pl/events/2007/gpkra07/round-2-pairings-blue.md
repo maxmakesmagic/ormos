@@ -2,7 +2,6 @@
 id: rdgzfypf
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-2-pairings-blue
 title: Round 2 Pairings (Blue)
 published: null
 column_slug: null

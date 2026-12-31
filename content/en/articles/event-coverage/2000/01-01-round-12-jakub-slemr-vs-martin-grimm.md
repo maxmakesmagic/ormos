@@ -2,7 +2,6 @@
 id: qmfxd94p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-jakub-slemr-vs-martin-grimm
 title: 'Round 12: Jakub Slemr vs. Martin Grimm'
 published: '2000-01-01'
 column_slug: event-coverage

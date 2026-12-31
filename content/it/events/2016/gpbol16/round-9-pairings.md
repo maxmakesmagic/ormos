@@ -2,7 +2,6 @@
 id: myq9px0q
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-03-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wkyh95mk
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-10-darwin-kastle-vs-ben-stark
 title: 'Round 10: Darwin Kastle vs. Ben Stark'
 published: null
 column_slug: null

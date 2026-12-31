@@ -2,7 +2,6 @@
 id: skqvxwme
 kind: event
 lang: en
-path: /en/events/2013/wc13/decklists-top-4-standard-and-modern
 title: 'Decklists: Top 4, Standard and Modern'
 published: '2013-07-31'
 column_slug: null

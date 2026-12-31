@@ -2,7 +2,6 @@
 id: 30fwryyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mondon-devoted-to-victory-in-okc
 title: Mondon Devoted to Victory in OKC
 published: null
 column_slug: event-coverage

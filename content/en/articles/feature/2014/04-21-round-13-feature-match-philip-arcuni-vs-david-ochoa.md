@@ -2,7 +2,6 @@
 id: n1t539yd
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-21-round-13-feature-match-philip-arcuni-vs-david-ochoa
 title: 'ROUND 13 FEATURE MATCH: PHILIP ARCUNI VS. DAVID OCHOA'
 published: '2014-04-21'
 column_slug: feature

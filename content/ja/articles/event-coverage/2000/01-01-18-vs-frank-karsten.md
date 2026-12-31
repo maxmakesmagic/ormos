@@ -2,7 +2,6 @@
 id: xvp4mshc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-18-vs-frank-karsten
 title: 'ラウンド 18: 森勝洋 vs. Frank Karsten'
 published: '2000-01-01'
 column_slug: event-coverage

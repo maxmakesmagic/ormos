@@ -2,7 +2,6 @@
 id: e3e3y7bj
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

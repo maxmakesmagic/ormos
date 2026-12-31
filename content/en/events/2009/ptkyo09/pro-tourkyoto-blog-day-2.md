@@ -2,7 +2,6 @@
 id: 7xwj97tv
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/pro-tourkyoto-blog-day-2
 title: 'Pro Tour–Kyoto Blog: Day 2'
 published: null
 column_slug: null

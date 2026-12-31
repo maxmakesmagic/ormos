@@ -2,7 +2,6 @@
 id: mxe7qr8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-cube-results-compiled
 title: Cube Results Compiled
 published: '2014-03-28'
 column_slug: event-coverage

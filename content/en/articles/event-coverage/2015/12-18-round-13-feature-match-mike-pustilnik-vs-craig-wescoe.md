@@ -2,7 +2,6 @@
 id: wzenr046
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-13-feature-match-mike-pustilnik-vs-craig-wescoe
 title: 'Round 13 Feature Match: Mike Pustilnik vs. Craig Wescoe'
 published: '2015-12-18'
 column_slug: event-coverage

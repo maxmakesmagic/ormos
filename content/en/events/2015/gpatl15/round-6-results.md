@@ -2,7 +2,6 @@
 id: 9tb3zhzs
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-11-15'
 column_slug: null

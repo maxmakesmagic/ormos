@@ -2,7 +2,6 @@
 id: cy9sex1b
 kind: event
 lang: swe
-path: /swe/events/2015/gpsd15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-08-08'
 column_slug: null

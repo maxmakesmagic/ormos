@@ -2,7 +2,6 @@
 id: wkxhqeqv
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-06-pauper-bans-for-june-6-2024
 title: Pauper Bans for June 6, 2024
 published: '2024-06-06'
 column_slug: announcements

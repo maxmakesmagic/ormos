@@ -1,4 +1,4 @@
-"""Compare archive Markdown paths with the metadata used to build each page."""
+"""Check archive directories against each document's metadata."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from .html import STORY_DIRECTORIES
 
 
 def expected_path(article: ArticleSource) -> Path:
-    """Derive the file location from the header, retaining the URL's filename."""
+    """Check the directories from metadata, keeping the filename and event year."""
     document = article.document
     lang = Path(document.lang)
     parts = document.path.strip("/").split("/")
@@ -53,13 +53,10 @@ def check_paths(content: Path, *, media_report: Path | None = None) -> int:
     errors = 0
     for source in files:
         try:
-            article = ArticleSource.read(source)
+            article = ArticleSource.read(source, content)
             if media is not None:
                 media.scan(source, article.markdown)
             expected = content / expected_path(article)
-            declared = content / (article.document.path.lstrip("/") + ".md")
-            if source != declared:
-                raise ValueError(f"the header path points to {declared}")
             if source != expected:
                 raise ValueError(
                     f"the document metadata places this file at {expected}"

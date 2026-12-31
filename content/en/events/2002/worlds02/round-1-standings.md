@@ -2,7 +2,6 @@
 id: 4nfk4ttx
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 83z7zth4
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-02-14'
 column_slug: null

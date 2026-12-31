@@ -2,7 +2,6 @@
 id: qpvepjcy
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-11-feature-match-2
 title: 'Round 11 Feature Match:'
 published: null
 column_slug: null

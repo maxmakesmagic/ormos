@@ -2,7 +2,6 @@
 id: nmj83xbv
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/grand-prix-naples-introduction
 title: Grand Prix Naples Introduction
 published: null
 column_slug: null

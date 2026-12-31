@@ -2,7 +2,6 @@
 id: 8fg27x0h
 kind: event
 lang: de
-path: /de/events/2014/gpslc14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-09-07'
 column_slug: null

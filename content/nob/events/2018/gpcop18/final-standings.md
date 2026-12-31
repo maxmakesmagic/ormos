@@ -2,7 +2,6 @@
 id: cr7a4ysc
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/final-standings
 title: Final Standings
 published: '2018-06-11'
 column_slug: null

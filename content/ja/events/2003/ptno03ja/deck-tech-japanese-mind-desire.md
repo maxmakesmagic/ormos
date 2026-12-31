@@ -2,7 +2,6 @@
 id: cc71hzxk
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/deck-tech-japanese-mind-desire
 title: 'Deck Tech: Japanese Mind Desire'
 published: null
 column_slug: null

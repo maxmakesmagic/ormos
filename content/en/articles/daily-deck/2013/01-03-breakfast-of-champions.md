@@ -2,7 +2,6 @@
 id: c5srgxky
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-03-breakfast-of-champions
 title: Breakfast of Champions
 published: '2013-01-03'
 column_slug: daily-deck

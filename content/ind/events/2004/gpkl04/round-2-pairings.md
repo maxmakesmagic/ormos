@@ -2,7 +2,6 @@
 id: nx1k2gbd
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

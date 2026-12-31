@@ -2,7 +2,6 @@
 id: 042j0vst
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-9-pairings-blue-bracket
 title: Round 9 Pairings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

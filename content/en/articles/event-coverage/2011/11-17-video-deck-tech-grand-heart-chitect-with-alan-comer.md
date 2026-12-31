@@ -2,7 +2,6 @@
 id: rtmnd7md
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-deck-tech-grand-heart-chitect-with-alan-comer
 title: 'Video Deck Tech: Grand Heart-chitect with Alan Comer'
 published: '2011-11-17'
 column_slug: event-coverage

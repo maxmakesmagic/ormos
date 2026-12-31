@@ -2,7 +2,6 @@
 id: 0p4z3ne9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-nine-results-solomon-draft
 title: Round Nine Results (Solomon Draft)
 published: '2000-01-01'
 column_slug: event-coverage

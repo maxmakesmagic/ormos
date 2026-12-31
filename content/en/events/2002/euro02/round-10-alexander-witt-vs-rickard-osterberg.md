@@ -2,7 +2,6 @@
 id: d6hm9d6k
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-10-alexander-witt-vs-rickard-osterberg
 title: 'Round 10: Alexander Witt vs. Rickard Österberg'
 published: null
 column_slug: null

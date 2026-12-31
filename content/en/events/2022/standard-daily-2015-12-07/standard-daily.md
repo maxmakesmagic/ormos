@@ -2,7 +2,6 @@
 id: zm88w4qf
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-12-07/standard-daily
 title: Standard Daily
 published: '2015-12-07'
 column_slug: null

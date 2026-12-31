@@ -2,7 +2,6 @@
 id: cr4p6xe6
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-14-william-jensen-vs-patrick-cox
 title: 'ROUND 14: WILLIAM JENSEN VS. PATRICK COX'
 published: '2014-08-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hww5dnyy
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/patrick-chapin-vs-gabriel-nassif
 title: '準決勝: Patrick Chapin(アメリカ) vs. Gabriel Nassif(フランス)'
 published: null
 column_slug: null

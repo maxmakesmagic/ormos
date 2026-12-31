@@ -2,7 +2,6 @@
 id: 0v1k021a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: event-coverage

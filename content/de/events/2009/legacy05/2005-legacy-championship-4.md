@@ -2,7 +2,6 @@
 id: b0mwy74d
 kind: event
 lang: de
-path: /de/events/2009/legacy05/2005-legacy-championship-4
 title: 2005 Legacy Championship
 published: '2005-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bk2pbyqy
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-10-standings
 title: Grand Prix Baltimore Round 10 Standings
 published: '2012-02-25'
 column_slug: null

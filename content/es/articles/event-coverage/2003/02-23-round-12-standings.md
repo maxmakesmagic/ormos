@@ -2,7 +2,6 @@
 id: ehcrtfa9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2003/02-23-round-12-standings
 title: Round 12 Standings
 published: '2003-02-23'
 column_slug: event-coverage

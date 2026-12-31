@@ -2,7 +2,6 @@
 id: 70m1x5g6
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition
 title: 'Celebrate 30 Years of Magic: The Gathering with 30th Anniversary Edition'
 published: '2022-10-04'
 column_slug: announcements

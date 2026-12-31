@@ -2,7 +2,6 @@
 id: 48c5k4pb
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-20-theros-is-shiny
 title: Theros Is Shiny
 published: '2013-11-20'
 column_slug: arcana

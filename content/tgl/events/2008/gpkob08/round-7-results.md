@@ -2,7 +2,6 @@
 id: 3k9ddss1
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

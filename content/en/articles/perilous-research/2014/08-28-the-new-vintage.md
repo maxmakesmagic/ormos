@@ -2,7 +2,6 @@
 id: 4mzqwgw2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/08-28-the-new-vintage
 title: The New Vintage
 published: '2014-08-28'
 column_slug: perilous-research

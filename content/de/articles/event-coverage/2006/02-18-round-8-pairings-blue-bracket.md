@@ -2,7 +2,6 @@
 id: pevwkwsq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-8-pairings-blue-bracket
 title: 'Round 8: Pairings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

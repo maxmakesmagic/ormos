@@ -2,7 +2,6 @@
 id: e4921e6m
 kind: event
 lang: dan
-path: /dan/events/2016/standard-constructed-league-2015-12-31/standard-constructed-league
 title: Standard Constructed League
 published: '2015-12-31'
 column_slug: null

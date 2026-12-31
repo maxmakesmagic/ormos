@@ -2,7 +2,6 @@
 id: hv7f4fg2
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-12-13/legacy-daily
 title: Legacy Daily
 published: '2015-12-13'
 column_slug: null

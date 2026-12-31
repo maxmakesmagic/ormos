@@ -2,7 +2,6 @@
 id: wf3spmyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2006-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e8fe4k0y
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-03-25'
 column_slug: null

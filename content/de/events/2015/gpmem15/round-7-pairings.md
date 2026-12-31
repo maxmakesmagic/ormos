@@ -2,7 +2,6 @@
 id: h1efnhyp
 kind: event
 lang: de
-path: /de/events/2015/gpmem15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-02-21'
 column_slug: null

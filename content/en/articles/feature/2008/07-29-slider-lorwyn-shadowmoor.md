@@ -2,7 +2,6 @@
 id: pa44c5sn
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-29-slider-lorwyn-shadowmoor
 title: Slider Lorwyn/Shadowmoor
 published: '2008-07-29'
 column_slug: feature

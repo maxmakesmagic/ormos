@@ -2,7 +2,6 @@
 id: 4a39brak
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-24-wallpaper-of-the-week-steel-hellkite
 title: 'Wallpaper of the Week: Steel Hellkite'
 published: '2010-11-24'
 column_slug: arcana

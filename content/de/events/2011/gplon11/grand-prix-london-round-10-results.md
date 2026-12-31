@@ -2,7 +2,6 @@
 id: 66d4f8tp
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-10-results
 title: Grand Prix London Round 10 Results
 published: '2011-05-01'
 column_slug: null

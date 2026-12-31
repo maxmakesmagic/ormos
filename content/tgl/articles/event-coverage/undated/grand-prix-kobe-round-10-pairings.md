@@ -2,7 +2,6 @@
 id: 2caqydkx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-10-pairings
 title: 'Grand-Prix Kobe: Round 10 Pairings'
 published: null
 column_slug: event-coverage

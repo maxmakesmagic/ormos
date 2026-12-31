@@ -2,7 +2,6 @@
 id: kx9freyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-justin-muir-vs-andrew-corney
 title: 'Round 11: Justin Muir vs. Andrew Corney'
 published: '2000-01-01'
 column_slug: event-coverage

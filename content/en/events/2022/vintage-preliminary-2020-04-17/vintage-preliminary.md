@@ -2,7 +2,6 @@
 id: 67rtd3w7
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-04-17/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-04-17'
 column_slug: null

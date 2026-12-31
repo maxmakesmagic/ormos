@@ -2,7 +2,6 @@
 id: 1r5qfqkn
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-04-wallpaper-of-the-week-sigarda-host-of-herons
 title: 'Wallpaper of the Week: Sigarda, Host of Herons'
 published: '2012-05-04'
 column_slug: arcana

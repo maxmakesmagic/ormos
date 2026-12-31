@@ -2,7 +2,6 @@
 id: 8325n8vw
 kind: event
 lang: en
-path: /en/events/2021/modern-ptq-2016-11-21/modern-ptq
 title: Modern PTQ
 published: '2016-11-21'
 column_slug: null

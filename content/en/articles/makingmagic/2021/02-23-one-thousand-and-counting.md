@@ -2,7 +2,6 @@
 id: beg4mxa5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/02-23-one-thousand-and-counting
 title: One Thousand and Counting
 published: '2021-02-23'
 column_slug: makingmagic

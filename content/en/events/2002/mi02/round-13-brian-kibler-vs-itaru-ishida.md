@@ -2,7 +2,6 @@
 id: 6e8rtt8n
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-13-brian-kibler-vs-itaru-ishida
 title: 'Round 13: Brian Kibler vs. Itaru Ishida'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v9h3n2rn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-14-pairings
 title: Round 14 Pairings
 published: '2006-10-21'
 column_slug: event-coverage

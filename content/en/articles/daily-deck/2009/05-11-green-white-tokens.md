@@ -2,7 +2,6 @@
 id: a50hezs9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-11-green-white-tokens
 title: Green-White Tokens
 published: '2009-05-11'
 column_slug: daily-deck

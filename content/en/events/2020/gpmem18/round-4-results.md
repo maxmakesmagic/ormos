@@ -2,7 +2,6 @@
 id: de000xq7
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-4-results
 title: Round 4 Results
 published: '2018-02-21'
 column_slug: null

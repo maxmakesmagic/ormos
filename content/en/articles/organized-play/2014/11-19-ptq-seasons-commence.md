@@ -2,7 +2,6 @@
 id: a9vnm1c1
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/11-19-ptq-seasons-commence
 title: PTQ Seasons Commence!
 published: '2014-11-19'
 column_slug: organized-play

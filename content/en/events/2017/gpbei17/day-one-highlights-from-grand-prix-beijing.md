@@ -2,7 +2,6 @@
 id: z6pe1wxg
 kind: event
 lang: en
-path: /en/events/2017/gpbei17/day-one-highlights-from-grand-prix-beijing
 title: Day One Highlights from Grand Prix Beijing
 published: '2017-05-06'
 column_slug: null

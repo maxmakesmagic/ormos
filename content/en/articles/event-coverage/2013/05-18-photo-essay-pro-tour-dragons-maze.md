@@ -2,7 +2,6 @@
 id: 5dpqcqxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-photo-essay-pro-tour-dragons-maze
 title: 'Photo Essay: Pro Tour Dragon''s Maze'
 published: '2013-05-18'
 column_slug: event-coverage

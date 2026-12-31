@@ -2,7 +2,6 @@
 id: 2d5qne5b
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-12-the-magic-online-zendikarticle
 title: The Magic Online Zendikarticle
 published: '2015-10-12'
 column_slug: magiconline

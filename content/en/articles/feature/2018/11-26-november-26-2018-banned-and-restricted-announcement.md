@@ -2,7 +2,6 @@
 id: 4trvc731
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-26-november-26-2018-banned-and-restricted-announcement
 title: November 26, 2018 Banned and Restricted Announcement
 published: '2018-11-26'
 column_slug: feature

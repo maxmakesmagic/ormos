@@ -2,7 +2,6 @@
 id: dd31wq7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/illuminati
 title: Illuminati
 published: null
 column_slug: event-coverage

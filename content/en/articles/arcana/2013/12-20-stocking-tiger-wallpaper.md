@@ -2,7 +2,6 @@
 id: zpws9np4
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-20-stocking-tiger-wallpaper
 title: Stocking Tiger Wallpaper
 published: '2013-12-20'
 column_slug: arcana

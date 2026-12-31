@@ -2,7 +2,6 @@
 id: w5w3ydea
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/10-08-honolulu-hype
 title: Honolulu Hype
 published: '2014-10-08'
 column_slug: organized-play

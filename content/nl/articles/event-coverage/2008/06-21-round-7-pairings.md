@@ -2,7 +2,6 @@
 id: 9e6jax6h
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/06-21-round-7-pairings
 title: Round 7 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

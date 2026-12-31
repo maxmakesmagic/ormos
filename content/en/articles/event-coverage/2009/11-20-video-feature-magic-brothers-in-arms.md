@@ -2,7 +2,6 @@
 id: 2q2bjw3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-video-feature-magic-brothers-in-arms
 title: 'Video Feature: Magic Brothers in Arms'
 published: '2009-11-20'
 column_slug: event-coverage

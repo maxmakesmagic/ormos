@@ -2,7 +2,6 @@
 id: jseqzzaa
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

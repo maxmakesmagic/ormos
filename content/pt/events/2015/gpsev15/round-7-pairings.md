@@ -2,7 +2,6 @@
 id: 9tad1w10
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-02-14'
 column_slug: null

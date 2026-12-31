@@ -2,7 +2,6 @@
 id: 2j3p6vn3
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/the-9-0-decks
 title: THE 9-0 DECKS
 published: '2014-11-16'
 column_slug: null

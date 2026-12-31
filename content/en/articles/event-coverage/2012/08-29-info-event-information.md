@@ -2,7 +2,6 @@
 id: w2excqxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-info-event-information
 title: 'Info: Event Information'
 published: '2012-08-29'
 column_slug: event-coverage

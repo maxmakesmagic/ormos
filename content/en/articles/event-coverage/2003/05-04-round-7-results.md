@@ -2,7 +2,6 @@
 id: c8gy0116
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-7-results
 title: Round 7 Results
 published: '2003-05-04'
 column_slug: event-coverage

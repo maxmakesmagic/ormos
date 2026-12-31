@@ -2,7 +2,6 @@
 id: phxgajvm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-22-isd-block-constructed-daily-304558711
 title: 'ISD Block Constructed Daily #304558711'
 published: '2011-11-22'
 column_slug: magic-online-results

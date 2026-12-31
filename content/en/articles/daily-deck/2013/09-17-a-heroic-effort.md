@@ -2,7 +2,6 @@
 id: h8wcz824
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-17-a-heroic-effort
 title: A Heroic Effort
 published: '2013-09-17'
 column_slug: daily-deck

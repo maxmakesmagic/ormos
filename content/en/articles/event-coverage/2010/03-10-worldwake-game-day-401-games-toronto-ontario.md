@@ -2,7 +2,6 @@
 id: jk834de2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-10-worldwake-game-day-401-games-toronto-ontario
 title: 'Worldwake Game Day: 401 Games, Toronto, Ontario'
 published: '2010-03-10'
 column_slug: event-coverage

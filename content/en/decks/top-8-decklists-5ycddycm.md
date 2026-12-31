@@ -2,7 +2,6 @@
 id: 5ycddycm
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-5ycddycm
 title: TOP 8 DECKLISTS
 published: 2015-08-24
 event_code: null

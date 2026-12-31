@@ -2,7 +2,6 @@
 id: 3vx2yzbw
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-09-jeff-grubb
 title: Jeff Grubb
 published: '2009-04-09'
 column_slug: feature

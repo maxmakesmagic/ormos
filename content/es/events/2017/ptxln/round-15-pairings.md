@@ -2,7 +2,6 @@
 id: b8h8empp
 kind: event
 lang: es
-path: /es/events/2017/ptxln/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-11-04'
 column_slug: null

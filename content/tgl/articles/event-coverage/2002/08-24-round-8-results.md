@@ -2,7 +2,6 @@
 id: df97q263
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-8-results
 title: Round 8 Results
 published: '2002-08-24'
 column_slug: event-coverage

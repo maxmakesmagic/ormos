@@ -2,7 +2,6 @@
 id: mws5m2jg
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-12-12'
 column_slug: null

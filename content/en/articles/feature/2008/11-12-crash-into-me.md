@@ -2,7 +2,6 @@
 id: bf9dm0tn
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-12-crash-into-me
 title: Crash Into Me
 published: '2008-11-12'
 column_slug: feature

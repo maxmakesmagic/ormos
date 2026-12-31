@@ -2,7 +2,6 @@
 id: pzr10dx4
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-16-play-or-draw
 title: Play or Draw?
 published: '2015-03-16'
 column_slug: feature

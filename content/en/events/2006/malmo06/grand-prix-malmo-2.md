@@ -2,7 +2,6 @@
 id: tpkacmeq
 kind: event
 lang: en
-path: /en/events/2006/malmo06/grand-prix-malmo-2
 title: Grand Prix - Malmö
 published: null
 column_slug: null

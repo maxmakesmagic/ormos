@@ -2,7 +2,6 @@
 id: ag84gxab
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-12-10'
 column_slug: null

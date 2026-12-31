@@ -2,7 +2,6 @@
 id: aem4qexj
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/08-15-modern-vogue
 title: Modern Vogue
 published: '2013-08-15'
 column_slug: perilous-research

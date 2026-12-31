@@ -2,7 +2,6 @@
 id: n6fep768
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

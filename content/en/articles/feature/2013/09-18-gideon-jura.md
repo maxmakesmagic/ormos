@@ -2,7 +2,6 @@
 id: 2mndt8y5
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-gideon-jura
 title: GIDEON JURA
 published: '2013-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e9mtmvwp
 kind: event
 lang: en
-path: /en/events/2002/gpla02/semifinals-ken-krouner-vs-phil-freneau
 title: 'Semifinals: Ken Krouner vs. Phil Freneau'
 published: null
 column_slug: null

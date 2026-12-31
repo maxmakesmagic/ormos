@@ -2,7 +2,6 @@
 id: rr0ac80r
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-7-results-by-table
 title: Round 7 Results (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

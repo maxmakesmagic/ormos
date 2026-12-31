@@ -2,7 +2,6 @@
 id: 87h327aa
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-07-collecting-kaldheim
 title: Collecting Kaldheim
 published: '2021-01-07'
 column_slug: feature

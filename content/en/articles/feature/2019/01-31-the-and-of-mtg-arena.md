@@ -2,7 +2,6 @@
 id: h1h2b34q
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-31-the-and-of-mtg-arena
 title: The "And" of MTG Arena
 published: '2019-01-31'
 column_slug: feature

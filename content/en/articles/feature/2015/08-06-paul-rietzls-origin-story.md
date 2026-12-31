@@ -2,7 +2,6 @@
 id: r79vb3sr
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-06-paul-rietzls-origin-story
 title: Paul Rietzl's Origin Story
 published: '2015-08-06'
 column_slug: feature

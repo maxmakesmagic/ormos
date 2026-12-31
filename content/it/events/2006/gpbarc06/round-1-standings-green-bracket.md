@@ -2,7 +2,6 @@
 id: 818g2kvy
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-1-standings-green-bracket
 title: Round 1 Standings (Green Bracket)
 published: null
 column_slug: null

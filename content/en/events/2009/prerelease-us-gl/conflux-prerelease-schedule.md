@@ -2,7 +2,6 @@
 id: 47pashw7
 kind: event
 lang: en
-path: /en/events/2009/prerelease-us-gl/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

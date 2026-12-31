@@ -2,7 +2,6 @@
 id: n974gmbj
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-top-8-decklists
 title: Grand Prix–Brussels:Top 8 Decklists
 published: '2010-03-28'
 column_slug: null

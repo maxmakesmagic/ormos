@@ -2,7 +2,6 @@
 id: v98y7h8t
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/dissension-card-set-archive-products-game-info
 title: DISSENSION - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

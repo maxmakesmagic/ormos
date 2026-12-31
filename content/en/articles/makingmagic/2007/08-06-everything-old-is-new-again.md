@@ -2,7 +2,6 @@
 id: 1157dpg6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/08-06-everything-old-is-new-again
 title: Everything Old Is New Again
 published: '2007-08-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: z7m9z2g1
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-04-16'
 column_slug: null

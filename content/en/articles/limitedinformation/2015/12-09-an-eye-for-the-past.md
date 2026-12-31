@@ -2,7 +2,6 @@
 id: png6ztxj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/12-09-an-eye-for-the-past
 title: An Eye for the Past
 published: '2015-12-09'
 column_slug: limitedinformation

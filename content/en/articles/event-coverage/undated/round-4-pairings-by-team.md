@@ -2,7 +2,6 @@
 id: tter88r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-pairings-by-team
 title: Round 4 Pairings (by Team)
 published: null
 column_slug: event-coverage

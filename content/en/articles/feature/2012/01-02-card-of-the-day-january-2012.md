@@ -2,7 +2,6 @@
 id: 37033jsr
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-02-card-of-the-day-january-2012
 title: Card of the Day - January, 2012
 published: '2012-01-02'
 column_slug: feature

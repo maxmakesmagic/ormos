@@ -2,7 +2,6 @@
 id: 1pjba5ex
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/live-coverage-of-2003-pro-tour-chicago
 title: Live Coverage of 2003 Pro Tour Chicago
 published: null
 column_slug: null

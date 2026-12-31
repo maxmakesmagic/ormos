@@ -2,7 +2,6 @@
 id: a4sbfqxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-by-team-round-18
 title: 'Standings by Team: Round 18'
 published: '2011-11-19'
 column_slug: event-coverage

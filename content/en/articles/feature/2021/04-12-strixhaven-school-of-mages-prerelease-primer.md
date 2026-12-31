@@ -2,7 +2,6 @@
 id: h704xwyp
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-12-strixhaven-school-of-mages-prerelease-primer
 title: 'Strixhaven: School of Mages Prerelease Primer'
 published: '2021-04-12'
 column_slug: feature

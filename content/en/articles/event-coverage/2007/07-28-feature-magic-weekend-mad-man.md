@@ -2,7 +2,6 @@
 id: t61pxzhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-feature-magic-weekend-mad-man
 title: 'Feature: Magic Weekend Mad Man'
 published: '2007-07-28'
 column_slug: event-coverage

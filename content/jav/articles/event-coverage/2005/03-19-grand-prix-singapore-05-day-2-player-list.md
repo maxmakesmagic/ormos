@@ -2,7 +2,6 @@
 id: edea5x5v
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-19-grand-prix-singapore-05-day-2-player-list
 title: Grand Prix Singapore 05 - Day 2 Player List
 published: '2005-03-19'
 column_slug: event-coverage

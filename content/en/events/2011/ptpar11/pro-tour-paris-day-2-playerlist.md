@@ -2,7 +2,6 @@
 id: mbtfmkyq
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-day-2-playerlist
 title: Pro Tour Paris Day 2 Playerlist
 published: '2011-02-11'
 column_slug: null

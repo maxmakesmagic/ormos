@@ -2,7 +2,6 @@
 id: 7qj2tr13
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-16-pairings
 title: Round 16 Pairings
 published: '2005-12-01'
 column_slug: event-coverage

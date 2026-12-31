@@ -2,7 +2,6 @@
 id: 9t0134yw
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2003/05-03-la-troisieme-ronde-est-bien-entamee
 title: La troisième ronde est bien entamée
 published: '2003-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vctrkbgs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-round-8-results
 title: Round 8 Results
 published: '2002-03-02'
 column_slug: event-coverage

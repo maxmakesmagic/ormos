@@ -2,7 +2,6 @@
 id: v74fdejb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-world-championship
 title: Live Coverage of 2003 World Championship
 published: null
 column_slug: event-coverage

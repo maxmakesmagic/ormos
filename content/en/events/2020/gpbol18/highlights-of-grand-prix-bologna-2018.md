@@ -2,7 +2,6 @@
 id: kffxqzm0
 kind: event
 lang: en
-path: /en/events/2020/gpbol18/highlights-of-grand-prix-bologna-2018
 title: Highlights of Grand Prix Bologna 2018
 published: '2018-04-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gt6cxj95
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/standard-formats-gameplay-game-info
 title: STANDARD - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

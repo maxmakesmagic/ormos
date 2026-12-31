@@ -2,7 +2,6 @@
 id: d9s8zzwq
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/round-15-results
 title: Round 15 Results
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dkx7py6w
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/02-11-breaking-flamebreak
 title: Breaking Flamebreak
 published: '2004-02-11'
 column_slug: singlecardstrategies

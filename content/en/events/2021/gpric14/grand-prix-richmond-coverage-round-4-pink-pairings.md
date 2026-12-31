@@ -2,7 +2,6 @@
 id: 4jz147se
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-4-pink-pairings
 title: Grand Prix Richmond Coverage Round 4 Pink Pairings
 published: '2014-03-08'
 column_slug: null

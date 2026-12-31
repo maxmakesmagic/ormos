@@ -2,7 +2,6 @@
 id: kfw3hhqk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/psychatog-in-extended
 title: Psychatog in Extended
 published: null
 column_slug: event-coverage

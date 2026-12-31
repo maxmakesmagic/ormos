@@ -2,7 +2,6 @@
 id: 9avwewa3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-9-pairings
 title: Grand Prix GhentGreen Bracket Round 9 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

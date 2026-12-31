@@ -2,7 +2,6 @@
 id: whrycefd
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-11-the-lps-and-creating-play-groups
 title: The LPS and Creating Play Groups
 published: '2012-12-11'
 column_slug: feature

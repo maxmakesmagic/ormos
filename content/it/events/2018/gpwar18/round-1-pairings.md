@@ -2,7 +2,6 @@
 id: xfh3qtzj
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-11-21'
 column_slug: null

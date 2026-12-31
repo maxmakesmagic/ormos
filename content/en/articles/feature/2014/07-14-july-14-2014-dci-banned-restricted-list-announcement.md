@@ -2,7 +2,6 @@
 id: bya4xeqq
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-14-july-14-2014-dci-banned-restricted-list-announcement
 title: July 14, 2014, DCI Banned & Restricted List Announcement
 published: '2014-07-14'
 column_slug: feature

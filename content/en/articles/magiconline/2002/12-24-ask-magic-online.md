@@ -2,7 +2,6 @@
 id: y8cwpmdh
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-24-ask-magic-online
 title: Ask Magic Online
 published: '2002-12-24'
 column_slug: magiconline

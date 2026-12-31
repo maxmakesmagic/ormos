@@ -2,7 +2,6 @@
 id: w7gkcdc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-preview
 title: Pro Tour Chicago Preview
 published: '2000-01-01'
 column_slug: event-coverage

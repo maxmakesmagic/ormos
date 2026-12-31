@@ -2,7 +2,6 @@
 id: 9bpgxfd6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/03-07-yukora-the-paroled
 title: Yukora the Paroled
 published: '2007-03-07'
 column_slug: houseofcards

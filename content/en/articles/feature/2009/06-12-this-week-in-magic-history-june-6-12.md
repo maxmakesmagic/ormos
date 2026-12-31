@@ -2,7 +2,6 @@
 id: tczp0n54
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-12-this-week-in-magic-history-june-6-12
 title: 'This Week in Magic History: June 6-12'
 published: '2009-06-12'
 column_slug: feature

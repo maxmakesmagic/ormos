@@ -2,7 +2,6 @@
 id: 0vemcnkf
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

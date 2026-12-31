@@ -2,7 +2,6 @@
 id: ykrce0ew
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-12-09'
 column_slug: null

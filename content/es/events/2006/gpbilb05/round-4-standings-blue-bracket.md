@@ -2,7 +2,6 @@
 id: 5y4dwmrb
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-4-standings-blue-bracket
 title: Round 4 Standings (Blue Bracket)
 published: null
 column_slug: null

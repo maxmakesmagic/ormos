@@ -2,7 +2,6 @@
 id: hyb11qng
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-vi-23-27-standard-match-point-decklists-hyb11qng
 title: Mythic Championship VI 23-27 Standard Match Point Decklists
 published: null
 event_code: null

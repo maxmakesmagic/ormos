@@ -2,7 +2,6 @@
 id: z5ybe867
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2016-06-12'
 column_slug: null

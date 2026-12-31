@@ -2,7 +2,6 @@
 id: etew0s0s
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/06-05-eldritch-moon-rptq-decklists-montreal
 title: Eldritch Moon RPTQ Decklists Montreal
 published: '2016-06-05'
 column_slug: rptq-top-8-decklists

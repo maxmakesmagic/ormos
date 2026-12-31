@@ -2,7 +2,6 @@
 id: brb1j1t6
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-7-results
 title: Round 7 Results
 published: '2018-02-21'
 column_slug: null

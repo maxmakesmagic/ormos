@@ -2,7 +2,6 @@
 id: qvak18he
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-06-26/vintage-premier
 title: Vintage Premier
 published: '2016-06-26'
 column_slug: null

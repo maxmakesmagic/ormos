@@ -2,7 +2,6 @@
 id: rf5x2q36
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-08-wallpaper-of-the-week-genju-of-the-falls
 title: 'Wallpaper of the Week: Genju of the Falls'
 published: '2005-04-08'
 column_slug: feature

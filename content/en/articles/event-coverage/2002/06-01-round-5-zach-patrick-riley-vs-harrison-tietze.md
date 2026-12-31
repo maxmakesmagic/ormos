@@ -2,7 +2,6 @@
 id: 02ekgzat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-5-zach-patrick-riley-vs-harrison-tietze
 title: 'Round 5: Zach Patrick-Riley vs. Harrison Tietze'
 published: '2002-06-01'
 column_slug: event-coverage

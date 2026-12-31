@@ -2,7 +2,6 @@
 id: 7wnhej8r
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-13-results
 title: Round 13 Results
 published: '2018-01-18'
 column_slug: null

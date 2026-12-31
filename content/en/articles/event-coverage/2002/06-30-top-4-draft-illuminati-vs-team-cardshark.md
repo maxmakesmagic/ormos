@@ -2,7 +2,6 @@
 id: q20wmw19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-top-4-draft-illuminati-vs-team-cardshark
 title: 'Top 4 Draft: Illuminati vs. Team CardShark'
 published: '2002-06-30'
 column_slug: event-coverage

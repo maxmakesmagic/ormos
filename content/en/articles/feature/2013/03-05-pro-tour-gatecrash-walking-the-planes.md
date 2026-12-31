@@ -2,7 +2,6 @@
 id: jp1s1haw
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-05-pro-tour-gatecrash-walking-the-planes
 title: Pro Tour Gatecrash Walking the Planes
 published: '2013-03-05'
 column_slug: feature

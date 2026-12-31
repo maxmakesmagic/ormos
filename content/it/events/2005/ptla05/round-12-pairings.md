@@ -2,7 +2,6 @@
 id: 5586mxcb
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

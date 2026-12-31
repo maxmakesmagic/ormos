@@ -2,7 +2,6 @@
 id: jma2zysc
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/04-07-mtg-arena-announcements-april-7-2021
 title: MTG Arena Announcements, April 7, 2021
 published: '2021-04-07'
 column_slug: mtg-arena

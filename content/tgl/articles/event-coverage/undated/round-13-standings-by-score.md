@@ -2,7 +2,6 @@
 id: c7dnrz3d
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-13-standings-by-score
 title: Round 13 Standings (by Score)
 published: null
 column_slug: event-coverage

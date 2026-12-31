@@ -2,7 +2,6 @@
 id: 87zayhvk
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-10-june-2011-update-bulletin-2
 title: June 2011 Update Bulletin
 published: '2011-06-10'
 column_slug: feature

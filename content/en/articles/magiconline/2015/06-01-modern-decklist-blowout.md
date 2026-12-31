@@ -2,7 +2,6 @@
 id: vj4cecrf
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-01-modern-decklist-blowout
 title: Modern Decklist Blowout
 published: '2015-06-01'
 column_slug: magiconline

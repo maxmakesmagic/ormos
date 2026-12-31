@@ -2,7 +2,6 @@
 id: 8c55d2ds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-01-round-1-results-blue-bracket-grand-prixboston
 title: Round 1 Results - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

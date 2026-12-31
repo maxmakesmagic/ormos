@@ -2,7 +2,6 @@
 id: 02fem8p8
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

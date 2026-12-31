@@ -2,7 +2,6 @@
 id: 9b1rgk9k
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/2013-rookie-of-the-year-felipe-tapia-becerra
 title: '2013 Rookie of the Year: Felipe Tapia Becerra'
 published: '2013-05-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xghsnwvk
 kind: event
 lang: en
-path: /en/events/2016/gplon16/top-8-players-of-grand-prix-london-2016
 title: Top 8 Players of Grand Prix London 2016
 published: '2016-10-09'
 column_slug: null

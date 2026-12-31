@@ -2,7 +2,6 @@
 id: xv3ht1pw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-22-the-ten-greatest-battles-of-all-time
 title: The Ten Greatest Battles of All Time
 published: '2002-04-22'
 column_slug: event-coverage

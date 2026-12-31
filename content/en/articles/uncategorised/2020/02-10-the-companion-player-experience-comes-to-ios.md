@@ -2,7 +2,6 @@
 id: nkdqbx2t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/02-10-the-companion-player-experience-comes-to-ios
 title: The Companion Player Experience comes to iOS
 published: '2020-02-10'
 column_slug: uncategorised

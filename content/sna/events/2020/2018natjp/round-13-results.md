@@ -2,7 +2,6 @@
 id: 8yzcsw11
 kind: event
 lang: sna
-path: /sna/events/2020/2018natjp/round-13-results
 title: Round 13 Results
 published: '2018-09-07'
 column_slug: null

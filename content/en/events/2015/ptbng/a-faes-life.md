@@ -2,7 +2,6 @@
 id: zmjeay97
 kind: event
 lang: en
-path: /en/events/2015/ptbng/a-faes-life
 title: A Fae's Life
 published: '2014-02-22'
 column_slug: null

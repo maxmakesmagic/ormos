@@ -2,7 +2,6 @@
 id: sx15m38g
 kind: event
 lang: jav
-path: /jav/events/2007/valencia07-asia/pro-tour-valencia-qualifier-season
 title: Pro Tour Valencia Qualifier Season
 published: null
 column_slug: null

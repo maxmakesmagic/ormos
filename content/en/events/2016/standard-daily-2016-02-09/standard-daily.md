@@ -2,7 +2,6 @@
 id: jzhddh9d
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-09/standard-daily
 title: Standard Daily
 published: '2016-02-09'
 column_slug: null

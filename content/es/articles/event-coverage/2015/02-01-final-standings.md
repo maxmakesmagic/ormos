@@ -2,7 +2,6 @@
 id: p081fkf2
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/02-01-final-standings
 title: FINAL STANDINGS
 published: '2015-02-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6gcpp836
 kind: event
 lang: en
-path: /en/events/2016/competitive-standard-constructed-league-2016-09-21/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-09-21'
 column_slug: null

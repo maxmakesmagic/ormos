@@ -2,7 +2,6 @@
 id: 6eq610wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-standard-decks
 title: Standard Decks
 published: '2015-09-02'
 column_slug: event-coverage

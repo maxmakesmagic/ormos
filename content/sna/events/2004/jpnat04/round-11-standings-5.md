@@ -2,7 +2,6 @@
 id: szdyhjeb
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-11-standings-5
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 26n36n6b
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-12-sam-gomersall-vs-marco-blume
 title: 'Round 12: Sam Gomersall vs. Marco Blume'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dkmhdt8y
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/09-01-2016-world-championship-faq
 title: 2016 World Championship FAQ
 published: '2016-09-01'
 column_slug: organized-play

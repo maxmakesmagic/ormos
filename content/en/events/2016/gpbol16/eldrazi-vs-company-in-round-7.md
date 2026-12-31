@@ -2,7 +2,6 @@
 id: 46zp2rv4
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/eldrazi-vs-company-in-round-7
 title: Eldrazi vs. Company in Round 7
 published: '2016-03-05'
 column_slug: null

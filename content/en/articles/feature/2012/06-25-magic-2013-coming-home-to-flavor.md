@@ -2,7 +2,6 @@
 id: rzgazbr2
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-25-magic-2013-coming-home-to-flavor
 title: 'Magic 2013 : Coming Home to Flavor'
 published: '2012-06-25'
 column_slug: feature

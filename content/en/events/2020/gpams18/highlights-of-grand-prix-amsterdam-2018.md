@@ -2,7 +2,6 @@
 id: 2exkmvsx
 kind: event
 lang: en
-path: /en/events/2020/gpams18/highlights-of-grand-prix-amsterdam-2018
 title: Highlights of Grand Prix Amsterdam 2018
 published: '2018-04-01'
 column_slug: null

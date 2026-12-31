@@ -2,7 +2,6 @@
 id: 0rsxk9ak
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-08-ten-reasons-for-a-facelift
 title: Ten Reasons for a Facelift
 published: '2005-08-08'
 column_slug: feature

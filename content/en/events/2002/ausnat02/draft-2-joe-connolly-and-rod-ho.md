@@ -2,7 +2,6 @@
 id: 9nr1x68a
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/draft-2-joe-connolly-and-rod-ho
 title: 'Draft 2: Joe Connolly and Rod Ho'
 published: null
 column_slug: null

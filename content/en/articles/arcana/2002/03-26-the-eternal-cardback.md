@@ -2,7 +2,6 @@
 id: mgpk19e4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-26-the-eternal-cardback
 title: The eternal cardback
 published: '2002-03-26'
 column_slug: arcana

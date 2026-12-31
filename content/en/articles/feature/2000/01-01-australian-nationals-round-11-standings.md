@@ -2,7 +2,6 @@
 id: r1jzbn01
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-11-standings
 title: Australian Nationals Round 11 Standings
 published: '2000-01-01'
 column_slug: feature

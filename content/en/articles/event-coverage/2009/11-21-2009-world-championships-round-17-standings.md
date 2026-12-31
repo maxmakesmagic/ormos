@@ -2,7 +2,6 @@
 id: kjvbtbbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-2009-world-championships-round-17-standings
 title: '2009 World Championships: Round 17 Standings'
 published: '2009-11-21'
 column_slug: event-coverage

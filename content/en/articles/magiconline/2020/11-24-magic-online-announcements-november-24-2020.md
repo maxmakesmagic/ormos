@@ -2,7 +2,6 @@
 id: nvexnn44
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/11-24-magic-online-announcements-november-24-2020
 title: Magic Online Announcements, November 24, 2020
 published: '2020-11-24'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 1qmk89n4
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-23-karn-deck-wins
 title: Karn Deck Wins
 published: '2011-03-23'
 column_slug: feature

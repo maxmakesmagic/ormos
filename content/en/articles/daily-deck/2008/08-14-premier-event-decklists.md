@@ -2,7 +2,6 @@
 id: 7y99qd2b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/08-14-premier-event-decklists
 title: Premier Event Decklists
 published: '2008-08-14'
 column_slug: daily-deck

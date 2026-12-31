@@ -2,7 +2,6 @@
 id: 1s3rcpbj
 kind: event
 lang: nob
-path: /nob/events/2017/gpoma17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-06-04'
 column_slug: null

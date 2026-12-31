@@ -2,7 +2,6 @@
 id: d0kscvwm
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2019-10-06/vintage-challenge
 title: Vintage Challenge
 published: '2019-10-06'
 column_slug: null

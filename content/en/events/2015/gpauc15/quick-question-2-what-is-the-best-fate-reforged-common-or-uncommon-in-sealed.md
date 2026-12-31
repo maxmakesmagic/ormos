@@ -2,7 +2,6 @@
 id: hq77axpa
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-2-what-is-the-best-fate-reforged-common-or-uncommon-in-sealed
 title: 'Quick Question #2: What is the best Fate Reforged common or uncommon in sealed
   deck?'
 published: '2015-03-13'

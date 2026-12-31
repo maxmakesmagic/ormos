@@ -2,7 +2,6 @@
 id: 57g5bpf1
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-26-duel-or-die
 title: Duel or Die
 published: '2012-03-26'
 column_slug: feature

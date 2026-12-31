@@ -2,7 +2,6 @@
 id: 0agdxb75
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/11-01-too-many-archetypes
 title: Too Many Archetypes!
 published: '2007-11-01'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 94jffjmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-metagames-vs-les-plus-class
 title: 'Round 11: Metagames vs. Les Plus Class'
 published: '2000-01-01'
 column_slug: event-coverage

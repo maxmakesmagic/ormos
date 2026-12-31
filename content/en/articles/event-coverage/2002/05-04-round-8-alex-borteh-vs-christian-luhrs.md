@@ -2,7 +2,6 @@
 id: t8yr0ef9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-8-alex-borteh-vs-christian-luhrs
 title: 'Round 8: Alex Borteh vs. Christian Lührs'
 published: '2002-05-04'
 column_slug: event-coverage

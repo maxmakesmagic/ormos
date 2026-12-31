@@ -2,7 +2,6 @@
 id: 9pqk7f57
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-04-13'
 column_slug: null

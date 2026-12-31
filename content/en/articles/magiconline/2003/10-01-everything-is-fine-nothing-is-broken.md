@@ -2,7 +2,6 @@
 id: 37k1a94a
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/10-01-everything-is-fine-nothing-is-broken
 title: Everything Is Fine. Nothing Is Broken.
 published: '2003-10-01'
 column_slug: magiconline

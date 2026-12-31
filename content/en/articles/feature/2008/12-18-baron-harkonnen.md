@@ -2,7 +2,6 @@
 id: nex064qj
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-18-baron-harkonnen
 title: Baron Harkonnen
 published: '2008-12-18'
 column_slug: feature

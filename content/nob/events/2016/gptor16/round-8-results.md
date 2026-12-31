@@ -2,7 +2,6 @@
 id: bqnca8yd
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-04-30'
 column_slug: null

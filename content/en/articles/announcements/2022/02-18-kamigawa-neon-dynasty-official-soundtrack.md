@@ -2,7 +2,6 @@
 id: jy7hw4zn
 kind: article
 lang: en
-path: /en/articles/announcements/2022/02-18-kamigawa-neon-dynasty-official-soundtrack
 title: 'Kamigawa: Neon Dynasty Official Soundtrack'
 published: '2022-02-18'
 column_slug: announcements

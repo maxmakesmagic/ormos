@@ -2,7 +2,6 @@
 id: av46dbwk
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-20-magic-invitational-whos-the-resident-genius
 title: 'Magic Invitational: Who''s the Resident Genius?'
 published: '2007-06-20'
 column_slug: arcana

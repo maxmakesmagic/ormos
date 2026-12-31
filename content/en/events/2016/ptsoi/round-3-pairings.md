@@ -2,7 +2,6 @@
 id: cmywf9e1
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-04-22'
 column_slug: null

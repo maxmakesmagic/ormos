@@ -2,7 +2,6 @@
 id: psnrkd5k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-24-dave-marsees-chromatic-devastators
 title: Dave Marsee's Chromatic Devastators
 published: '2015-06-24'
 column_slug: daily-deck

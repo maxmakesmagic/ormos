@@ -2,7 +2,6 @@
 id: 32hcr4jk
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-22-wallpaper-of-the-week-carnifex-demon
 title: 'Wallpaper of the Week: Carnifex Demon'
 published: '2010-10-22'
 column_slug: arcana

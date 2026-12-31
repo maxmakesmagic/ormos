@@ -2,7 +2,6 @@
 id: rsx962dj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-round-14-no-return-on-investment
 title: 'Round 14: No Return on Investment'
 published: '2013-02-16'
 column_slug: event-coverage

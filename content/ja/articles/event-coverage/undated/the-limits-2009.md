@@ -2,7 +2,6 @@
 id: xr61qemr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-limits-2009
 title: The Limits 2009 チャンピオンシップ開催案内
 published: null
 column_slug: event-coverage

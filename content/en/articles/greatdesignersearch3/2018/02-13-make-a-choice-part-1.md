@@ -2,7 +2,6 @@
 id: beckj5ev
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/02-13-make-a-choice-part-1
 title: Make a Choice, Part 1
 published: '2018-02-13'
 column_slug: greatdesignersearch3

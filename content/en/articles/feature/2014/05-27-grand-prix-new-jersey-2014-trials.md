@@ -2,7 +2,6 @@
 id: zaf1mr24
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-27-grand-prix-new-jersey-2014-trials
 title: Grand Prix New Jersey 2014 Trials
 published: '2014-05-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sm369kq1
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-22-grand-prix-sao-paulo-byes
 title: Grand Prix Sao Paulo Byes
 published: '2002-04-22'
 column_slug: feature

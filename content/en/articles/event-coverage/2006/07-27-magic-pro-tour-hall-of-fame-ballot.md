@@ -2,7 +2,6 @@
 id: 69r4m08b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-27-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2006-07-27'
 column_slug: event-coverage

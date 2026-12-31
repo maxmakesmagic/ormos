@@ -2,7 +2,6 @@
 id: 0fdyqdrm
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-6-pairings-by-team
 title: Round 6 Pairings (by Team)
 published: null
 column_slug: feature

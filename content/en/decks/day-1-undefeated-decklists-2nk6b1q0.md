@@ -2,7 +2,6 @@
 id: 2nk6b1q0
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-2nk6b1q0
 title: Day 1 Undefeated Decklists
 published: 2017-08-15
 event_code: null

@@ -2,7 +2,6 @@
 id: vy6v66ec
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/07-22-reddy-aim-fire
 title: Reddy, Aim, Fire
 published: '2004-07-22'
 column_slug: houseofcards

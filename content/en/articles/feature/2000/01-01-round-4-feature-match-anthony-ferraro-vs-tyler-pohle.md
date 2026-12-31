@@ -2,7 +2,6 @@
 id: 4qaw4e4f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-feature-match-anthony-ferraro-vs-tyler-pohle
 title: Round 4 Feature Match - Anthony Ferraro vs. Tyler Pohle
 published: '2000-01-01'
 column_slug: feature

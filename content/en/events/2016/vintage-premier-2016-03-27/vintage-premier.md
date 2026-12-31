@@ -2,7 +2,6 @@
 id: c01sx5ty
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-03-27/vintage-premier
 title: Vintage Premier
 published: '2016-03-27'
 column_slug: null

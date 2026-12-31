@@ -2,7 +2,6 @@
 id: 5gb02b69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-1-standings
 title: Round 1 Standings
 published: '2018-08-30'
 column_slug: event-coverage

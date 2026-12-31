@@ -2,7 +2,6 @@
 id: zmha44ys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-mark-le-pine-united-states-vs-ryan-fuller-canada
 title: 'Round 8 Feature Match: Mark Le Pine (United States) vs. Ryan Fuller (Canada)'
 published: '2015-12-16'
 column_slug: event-coverage

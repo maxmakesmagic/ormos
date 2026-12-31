@@ -2,7 +2,6 @@
 id: kwcjxsw8
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-dilemmas-of-kamigawa
 title: 'Feature: Dilemmas of Kamigawa'
 published: null
 column_slug: null

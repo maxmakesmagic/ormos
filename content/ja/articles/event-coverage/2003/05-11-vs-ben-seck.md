@@ -2,7 +2,6 @@
 id: nke4mp36
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-vs-ben-seck
 title: '準々決勝: 池田剛 vs. Ben Seck'
 published: '2003-05-11'
 column_slug: event-coverage

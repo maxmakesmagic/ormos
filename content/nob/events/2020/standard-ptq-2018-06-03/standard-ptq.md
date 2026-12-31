@@ -2,7 +2,6 @@
 id: ba61ckkj
 kind: event
 lang: nob
-path: /nob/events/2020/standard-ptq-2018-06-03/standard-ptq
 title: Standard PTQ
 published: '2018-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vfdpsv55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-sunday-2-30-p-m-quick-questions-between-your-two-decks-which-card-has-been-the
 title: 'Sunday, 2:30 p.m. – Quick Questions: Between your two decks, which card has
   been the best for you this weekend?'
 published: '2014-06-01'

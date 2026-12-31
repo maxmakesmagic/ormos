@@ -2,7 +2,6 @@
 id: 76z5t3rc
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-08-17'
 column_slug: null

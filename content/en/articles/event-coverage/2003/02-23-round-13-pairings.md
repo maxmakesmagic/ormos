@@ -2,7 +2,6 @@
 id: bqfr68nf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-13-pairings
 title: Round 13 Pairings
 published: '2003-02-23'
 column_slug: event-coverage

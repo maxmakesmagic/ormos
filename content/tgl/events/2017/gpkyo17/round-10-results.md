@@ -2,7 +2,6 @@
 id: pexvfjmt
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-07-23'
 column_slug: null

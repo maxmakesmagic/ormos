@@ -2,7 +2,6 @@
 id: qh6bprma
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-pairings-by-table-19
 title: Round 12 Pairings (by Table)
 published: null
 column_slug: event-coverage

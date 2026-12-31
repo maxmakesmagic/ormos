@@ -2,7 +2,6 @@
 id: cwtrn119
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

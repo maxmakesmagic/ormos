@@ -2,7 +2,6 @@
 id: 5wkzymtm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/06-12-saturday-school-82
 title: 'Saturday School #82'
 published: '2004-06-12'
 column_slug: saturdayschool

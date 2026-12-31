@@ -2,7 +2,6 @@
 id: y8cze54q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-eleven-feature-match-jeremy-neeman-vs-justin-west
 title: 'Round Eleven Feature Match: Jeremy Neeman vs Justin West'
 published: '2003-05-29'
 column_slug: event-coverage

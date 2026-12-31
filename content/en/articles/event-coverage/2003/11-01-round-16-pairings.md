@@ -2,7 +2,6 @@
 id: zea4vx2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-round-16-pairings
 title: Round 16 Pairings
 published: '2003-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a8qrsptw
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/multiball-green-pod
 title: Multiball Green Pod
 published: '2012-10-25'
 column_slug: null

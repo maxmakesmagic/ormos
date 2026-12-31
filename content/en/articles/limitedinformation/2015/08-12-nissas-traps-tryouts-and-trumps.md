@@ -2,7 +2,6 @@
 id: 70gm639v
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/08-12-nissas-traps-tryouts-and-trumps
 title: Nissa's Traps, Tryouts, and Trumps
 published: '2015-08-12'
 column_slug: limitedinformation

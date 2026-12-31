@@ -2,7 +2,6 @@
 id: ernaxyrd
 kind: article
 lang: en
-path: /en/articles/feature/2024/05-21-modern-horizons-3-mechanics
 title: Modern Horizons 3 Mechanics
 published: '2024-05-21'
 column_slug: feature

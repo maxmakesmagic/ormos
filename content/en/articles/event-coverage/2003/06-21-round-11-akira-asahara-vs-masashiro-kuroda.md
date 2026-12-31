@@ -2,7 +2,6 @@
 id: 94bnc0vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-11-akira-asahara-vs-masashiro-kuroda
 title: 'Round 11: Akira Asahara vs. Masashiro Kuroda'
 published: '2003-06-21'
 column_slug: event-coverage

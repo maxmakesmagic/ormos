@@ -2,7 +2,6 @@
 id: d9k955sw
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

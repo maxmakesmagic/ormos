@@ -2,7 +2,6 @@
 id: e4sq9sde
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

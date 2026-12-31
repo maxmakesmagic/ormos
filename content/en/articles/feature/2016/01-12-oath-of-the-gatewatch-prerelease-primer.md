@@ -2,7 +2,6 @@
 id: cvf7y79h
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-12-oath-of-the-gatewatch-prerelease-primer
 title: Oath of the Gatewatch Prerelease Primer
 published: '2016-01-12'
 column_slug: feature

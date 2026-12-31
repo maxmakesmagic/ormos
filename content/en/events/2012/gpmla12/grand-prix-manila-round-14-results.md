@@ -2,7 +2,6 @@
 id: zfxr6jpe
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-14-results
 title: Grand Prix Manila Round 14 Results
 published: '2012-06-17'
 column_slug: null

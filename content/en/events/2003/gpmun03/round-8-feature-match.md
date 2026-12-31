@@ -2,7 +2,6 @@
 id: 2wxewapf
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-8-feature-match
 title: 'Round 8 Feature Match:'
 published: null
 column_slug: null

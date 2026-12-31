@@ -2,7 +2,6 @@
 id: mn76sb4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-semifinal-jason-ford-vs-tom-martell
 title: Semifinal - Jason Ford vs. Tom Martell
 published: '2010-08-01'
 column_slug: event-coverage

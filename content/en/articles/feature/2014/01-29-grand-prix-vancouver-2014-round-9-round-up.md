@@ -2,7 +2,6 @@
 id: e9s7w3hx
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-round-9-round-up
 title: GRAND PRIX VANCOUVER 2014 - ROUND 9 ROUND-UP
 published: '2014-01-29'
 column_slug: feature

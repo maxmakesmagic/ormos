@@ -2,7 +2,6 @@
 id: s1fcpn3j
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-final-standings
 title: Grand Prix San Diego Final Standings
 published: '2013-03-17'
 column_slug: null

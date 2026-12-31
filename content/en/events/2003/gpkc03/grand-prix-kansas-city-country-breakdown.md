@@ -2,7 +2,6 @@
 id: f9eep7wy
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/grand-prix-kansas-city-country-breakdown
 title: Grand Prix Kansas City Country Breakdown
 published: null
 column_slug: null

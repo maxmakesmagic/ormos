@@ -2,7 +2,6 @@
 id: h9zawnh5
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-andrew-baeckstrom-with-bant-planeswalkers
 title: 'Video Deck Tech: Andrew Baeckstrom with Bant Planeswalkers'
 published: '2014-05-17'
 column_slug: null

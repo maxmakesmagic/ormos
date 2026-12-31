@@ -2,7 +2,6 @@
 id: qvs4g5w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-day-1-decklists-i-m
 title: 'Pro Tour–Berlin Day 1 Decklists: I-M'
 published: null
 column_slug: event-coverage

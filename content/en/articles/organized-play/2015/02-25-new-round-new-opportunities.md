@@ -2,7 +2,6 @@
 id: s3nq0953
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/02-25-new-round-new-opportunities
 title: New Round, New Opportunities
 published: '2015-02-25'
 column_slug: organized-play

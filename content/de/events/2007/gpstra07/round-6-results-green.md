@@ -2,7 +2,6 @@
 id: 0qpd6bwf
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-6-results-green
 title: Round 6 Results (Green)
 published: null
 column_slug: null

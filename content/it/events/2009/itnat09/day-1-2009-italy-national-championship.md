@@ -2,7 +2,6 @@
 id: dpqqk9jj
 kind: event
 lang: it
-path: /it/events/2009/itnat09/day-1-2009-italy-national-championship
 title: 'Day 1: 2009 Italy National Championship'
 published: '2009-07-17'
 column_slug: null

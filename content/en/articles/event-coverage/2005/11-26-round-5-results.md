@@ -2,7 +2,6 @@
 id: hc49sz06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-26-round-5-results
 title: Round 5 Results
 published: '2005-11-26'
 column_slug: event-coverage

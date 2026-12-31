@@ -2,7 +2,6 @@
 id: 1vdm151t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/05-08-setting-up-standard
 title: Setting up Standard
 published: '2009-05-08'
 column_slug: theweekthatwas

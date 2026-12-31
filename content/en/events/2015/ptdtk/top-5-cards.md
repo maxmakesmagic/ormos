@@ -2,7 +2,6 @@
 id: prcmq60w
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/top-5-cards
 title: Top 5 Cards
 published: '2015-04-12'
 column_slug: null

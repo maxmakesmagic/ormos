@@ -2,7 +2,6 @@
 id: rkatwerq
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-ajani-goldmane
 title: AJANI GOLDMANE
 published: '2013-09-18'
 column_slug: feature

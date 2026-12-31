@@ -2,7 +2,6 @@
 id: n8grebhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-2-results
 title: Round 2 Results
 published: '2002-06-01'
 column_slug: event-coverage

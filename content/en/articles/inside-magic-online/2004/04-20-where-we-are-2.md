@@ -2,7 +2,6 @@
 id: v4knx8s7
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/04-20-where-we-are-2
 title: Where We Are
 published: '2004-04-20'
 column_slug: inside-magic-online

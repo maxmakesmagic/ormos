@@ -2,7 +2,6 @@
 id: 54jp5qwe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-21-midrange-evolves
 title: Midrange Evolves
 published: '2014-03-21'
 column_slug: daily-deck

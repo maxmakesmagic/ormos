@@ -2,7 +2,6 @@
 id: hz3f6nyr
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/pro-tour-osaka-player-list
 title: Pro Tour Osaka Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: djv35fdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-draft-1-finkel-williams-and-price
 title: 'Draft 1: Finkel, Williams, and Price'
 published: '2003-01-17'
 column_slug: event-coverage

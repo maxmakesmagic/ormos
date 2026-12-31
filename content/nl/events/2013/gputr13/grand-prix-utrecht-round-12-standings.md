@@ -2,7 +2,6 @@
 id: 2bf9zkwt
 kind: event
 lang: nl
-path: /nl/events/2013/gputr13/grand-prix-utrecht-round-12-standings
 title: Grand Prix Utrecht Round 12 Standings
 published: '2013-03-17'
 column_slug: null

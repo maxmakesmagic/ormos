@@ -2,7 +2,6 @@
 id: sbtj1b1x
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-20-community-team-player-profiles-part-1
 title: 'Community Team Player Profiles: Part 1'
 published: '2014-08-20'
 column_slug: magiconline

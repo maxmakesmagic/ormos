@@ -2,7 +2,6 @@
 id: knmh7aey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-round-6-olivier-ruel-vs-jelger-wiegersma
 title: 'Round 6: Olivier Ruel vs. Jelger Wiegersma'
 published: '2002-04-06'
 column_slug: event-coverage

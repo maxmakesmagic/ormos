@@ -2,7 +2,6 @@
 id: sfwkx3f5
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-11-12'
 column_slug: null

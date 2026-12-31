@@ -2,7 +2,6 @@
 id: f2n0p9jw
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-aniol-alcaraz-wins-vienna
 title: Aniol Alcaraz Wins Vienna
 published: '2014-04-04'
 column_slug: feature

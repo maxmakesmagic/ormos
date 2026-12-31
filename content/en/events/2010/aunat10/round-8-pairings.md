@@ -2,7 +2,6 @@
 id: vtg71naq
 kind: event
 lang: en
-path: /en/events/2010/aunat10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-07-23'
 column_slug: null

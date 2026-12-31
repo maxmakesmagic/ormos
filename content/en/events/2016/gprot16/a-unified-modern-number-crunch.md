@@ -2,7 +2,6 @@
 id: tdawecq2
 kind: event
 lang: en
-path: /en/events/2016/gprot16/a-unified-modern-number-crunch
 title: A Unified Modern Number Crunch
 published: '2016-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5z6nq9sy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-30-my-fires
 title: My Fires
 published: '2009-09-30'
 column_slug: daily-deck

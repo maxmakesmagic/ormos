@@ -2,7 +2,6 @@
 id: 9hngh67r
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-06-round-6-standings
 title: Round 6 Standings
 published: '2005-05-06'
 column_slug: event-coverage

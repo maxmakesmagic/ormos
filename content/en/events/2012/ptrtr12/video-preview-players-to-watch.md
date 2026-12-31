@@ -2,7 +2,6 @@
 id: ekzmts79
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-preview-players-to-watch
 title: 'Video Preview: Players to Watch'
 published: '2012-10-19'
 column_slug: null

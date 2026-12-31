@@ -2,7 +2,6 @@
 id: ve1gvx5p
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-6-standings
 title: Round 6 Standings
 published: '2018-04-24'
 column_slug: null

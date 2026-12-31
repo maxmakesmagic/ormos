@@ -2,7 +2,6 @@
 id: 3c3t7r7p
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/12-05-vintage-masters-flashbacks-and-vintage-cube
 title: Vintage Masters Flashbacks and Vintage Cube!
 published: '2017-12-05'
 column_slug: magiconline

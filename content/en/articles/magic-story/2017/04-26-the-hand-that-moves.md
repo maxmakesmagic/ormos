@@ -2,7 +2,6 @@
 id: rcc16g3q
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/04-26-the-hand-that-moves
 title: The Hand That Moves
 published: '2017-04-26'
 column_slug: magic-story

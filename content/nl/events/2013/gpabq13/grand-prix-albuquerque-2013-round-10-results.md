@@ -2,7 +2,6 @@
 id: af60v87p
 kind: event
 lang: nl
-path: /nl/events/2013/gpabq13/grand-prix-albuquerque-2013-round-10-results
 title: Grand Prix Albuquerque 2013 Round 10 Results
 published: '2013-11-24'
 column_slug: null

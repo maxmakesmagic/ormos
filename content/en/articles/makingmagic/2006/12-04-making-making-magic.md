@@ -2,7 +2,6 @@
 id: dbnf0qc3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/12-04-making-making-magic
 title: Making “Making Magic”
 published: '2006-12-04'
 column_slug: makingmagic

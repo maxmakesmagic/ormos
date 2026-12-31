@@ -2,7 +2,6 @@
 id: gkjh515s
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-05-draft-simulator-1-5-2009
 title: 'Draft Simulator: 1/5/2009'
 published: '2009-01-05'
 column_slug: feature

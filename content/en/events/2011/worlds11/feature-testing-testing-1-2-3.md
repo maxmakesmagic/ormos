@@ -2,7 +2,6 @@
 id: bxzvcnpv
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-testing-testing-1-2-3
 title: 'Feature: Testing Testing 1, 2, 3'
 published: '2011-11-19'
 column_slug: null

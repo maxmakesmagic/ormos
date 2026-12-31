@@ -2,7 +2,6 @@
 id: 6tpc4a8w
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/10-01-card-of-the-day-october-2003
 title: Card of the Day - October, 2003
 published: '2003-10-01'
 column_slug: cardoftheday

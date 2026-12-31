@@ -2,7 +2,6 @@
 id: 0yh2gszh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-green-bracket-results-round-8
 title: 'Green Bracket: Results Round 8'
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cj9qre97
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-13-grand-prix-nagoya-2014-coverage-round-13-standings
 title: Grand Prix Nagoya 2014 Coverage Round 13 Standings
 published: '2014-04-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rzcxaa0n
 kind: article
 lang: en
-path: /en/articles/announcements/2022/02-09-celebrate-the-year-of-the-tiger-with-apac-league-events-and-promos
 title: Celebrate the Year of the Tiger with APAC League Events and Promos
 published: '2022-02-09'
 column_slug: announcements

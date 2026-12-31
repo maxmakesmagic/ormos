@@ -2,7 +2,6 @@
 id: hyyc1994
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/06-14-decks-of-the-week-6-14-2013
 title: 'Decks of the Week: 6/14/2013'
 published: '2013-06-14'
 column_slug: decks-of-the-week

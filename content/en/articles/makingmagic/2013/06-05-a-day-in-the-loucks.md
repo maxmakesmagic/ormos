@@ -2,7 +2,6 @@
 id: mmxn3dt4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-05-a-day-in-the-loucks
 title: A Day in the Loucks
 published: '2013-06-05'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: cnmpacra
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-two-color-combos-in-magic-2014-draft
 title: Two-Color Combos in Magic 2014 Draft
 published: '2013-08-01'
 column_slug: feature

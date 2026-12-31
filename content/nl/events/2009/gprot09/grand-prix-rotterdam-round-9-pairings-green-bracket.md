@@ -2,7 +2,6 @@
 id: zesthnhr
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-9-pairings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 9 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

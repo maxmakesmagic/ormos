@@ -2,7 +2,6 @@
 id: wv54jp74
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-08-product-information
 title: Product Information
 published: '2013-01-08'
 column_slug: feature

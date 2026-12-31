@@ -2,7 +2,6 @@
 id: 682mf5yp
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-16-grand-prix-kuala-lumpur-event-information
 title: Grand Prix Kuala Lumpur Event Information
 published: '2012-01-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tk1d3agr
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-05-04/pauper-league
 title: Pauper League
 published: '2022-05-04'
 column_slug: null

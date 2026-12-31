@@ -2,7 +2,6 @@
 id: pnr4tc9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-quarterfinal-shouta-yasooka-vs-shamshul-zainuddin
 title: Quarterfinal – Shouta Yasooka vs Shamshul Zainuddin
 published: '2014-01-25'
 column_slug: event-coverage

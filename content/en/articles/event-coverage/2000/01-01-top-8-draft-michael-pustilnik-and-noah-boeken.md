@@ -2,7 +2,6 @@
 id: fjxj31ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-michael-pustilnik-and-noah-boeken
 title: 'Top 8 Draft: Michael Pustilnik and Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p11dqxw9
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-european-junior-finals
 title: 'Feature: European Junior Finals'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jxmft1hw
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/2003-grand-prix-atlanta-top-8-decks
 title: 2003 Grand Prix Atlanta Top 8 Decks
 published: null
 column_slug: null

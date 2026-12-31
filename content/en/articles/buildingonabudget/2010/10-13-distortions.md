@@ -2,7 +2,6 @@
 id: eenkv0fb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/10-13-distortions
 title: Distortions
 published: '2010-10-13'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: et48qdw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-round-11-results
 title: ROUND 11 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

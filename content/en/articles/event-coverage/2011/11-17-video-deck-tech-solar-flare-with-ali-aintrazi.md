@@ -2,7 +2,6 @@
 id: 20rfd19n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-deck-tech-solar-flare-with-ali-aintrazi
 title: 'Video Deck Tech: Solar Flare with Ali Aintrazi'
 published: '2011-11-17'
 column_slug: event-coverage

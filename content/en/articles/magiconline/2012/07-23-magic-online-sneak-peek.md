@@ -2,7 +2,6 @@
 id: vkgy24da
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-23-magic-online-sneak-peek
 title: Magic Online Sneak Peek
 published: '2012-07-23'
 column_slug: magiconline

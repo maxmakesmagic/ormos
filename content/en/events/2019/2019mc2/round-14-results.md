@@ -2,7 +2,6 @@
 id: 7qn6jkqw
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-14-results
 title: Round 14 Results
 published: '2019-04-24'
 column_slug: null

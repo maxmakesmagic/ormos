@@ -2,7 +2,6 @@
 id: 9kzrr51y
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-02-05'
 column_slug: null

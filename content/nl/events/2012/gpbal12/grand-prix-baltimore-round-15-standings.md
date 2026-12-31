@@ -2,7 +2,6 @@
 id: g90n5gh0
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-15-standings
 title: Grand Prix Baltimore Round 15 Standings
 published: '2012-02-25'
 column_slug: null

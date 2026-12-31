@@ -2,7 +2,6 @@
 id: jht9p0v0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-14-pairings
 title: Round 14 Pairings
 published: '2002-08-15'
 column_slug: event-coverage

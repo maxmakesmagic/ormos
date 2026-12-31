@@ -2,7 +2,6 @@
 id: 7tvbp9n3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/10-09-gray-matters
 title: Gray Matters
 published: '2013-10-09'
 column_slug: limitedinformation

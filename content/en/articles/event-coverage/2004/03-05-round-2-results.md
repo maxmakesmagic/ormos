@@ -2,7 +2,6 @@
 id: pp0110gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-05-round-2-results
 title: Round 2 Results
 published: '2004-03-05'
 column_slug: event-coverage

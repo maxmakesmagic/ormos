@@ -2,7 +2,6 @@
 id: th3pj5mn
 kind: event
 lang: ind
-path: /ind/events/2007/gpkra07/round-8-standings-green
 title: Round 8 Standings (Green)
 published: null
 column_slug: null

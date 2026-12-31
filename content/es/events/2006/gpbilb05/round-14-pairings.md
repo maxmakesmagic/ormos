@@ -2,7 +2,6 @@
 id: xx9zx0z4
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

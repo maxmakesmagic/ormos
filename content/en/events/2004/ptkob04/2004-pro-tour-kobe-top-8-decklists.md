@@ -2,7 +2,6 @@
 id: zx4py0yb
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/2004-pro-tour-kobe-top-8-decklists
 title: 2004 Pro Tour Kobe Top 8 Decklists
 published: null
 column_slug: null

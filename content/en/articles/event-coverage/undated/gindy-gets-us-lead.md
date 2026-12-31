@@ -2,7 +2,6 @@
 id: 1m5mhwy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gindy-gets-us-lead
 title: Gindy Gets US Lead!
 published: null
 column_slug: event-coverage

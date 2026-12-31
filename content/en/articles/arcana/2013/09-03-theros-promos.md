@@ -2,7 +2,6 @@
 id: jb1eccth
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-03-theros-promos
 title: Theros Promos
 published: '2013-09-03'
 column_slug: arcana

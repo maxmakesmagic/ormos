@@ -2,7 +2,6 @@
 id: hmr22rmx
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-4-vincent-gan-vs-sam-lau
 title: 'Round 4: Vincent Gan vs. Sam Lau'
 published: null
 column_slug: null

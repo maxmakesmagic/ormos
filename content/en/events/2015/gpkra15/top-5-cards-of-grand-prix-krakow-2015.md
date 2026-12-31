@@ -2,7 +2,6 @@
 id: j0rf0jpc
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/top-5-cards-of-grand-prix-krakow-2015
 title: Top 5 Cards of Grand Prix Kraków 2015
 published: '2015-04-19'
 column_slug: null

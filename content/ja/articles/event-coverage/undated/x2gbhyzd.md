@@ -2,7 +2,6 @@
 id: x2gbhyzd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/x2gbhyzd
 title: スタンダードデッキ解説：ウェイク
 published: null
 column_slug: event-coverage

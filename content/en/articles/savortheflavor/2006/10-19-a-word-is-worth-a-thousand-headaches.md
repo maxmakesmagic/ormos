@@ -2,7 +2,6 @@
 id: mfh9qfdk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/10-19-a-word-is-worth-a-thousand-headaches
 title: A Word Is Worth A Thousand Headaches
 published: '2006-10-19'
 column_slug: savortheflavor

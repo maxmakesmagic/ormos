@@ -2,7 +2,6 @@
 id: eartjc9k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-02-mistakes-ive-made-a-few
 title: Mistakes? I’ve Made a Few
 published: '2012-03-02'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: v51d1d9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-blog-day-2
 title: '2008 Worlds Blog: Day 2'
 published: '2008-12-11'
 column_slug: event-coverage

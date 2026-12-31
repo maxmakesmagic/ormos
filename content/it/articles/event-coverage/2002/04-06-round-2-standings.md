@@ -2,7 +2,6 @@
 id: e9q06dmb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-06-round-2-standings
 title: Round 2 Standings
 published: '2002-04-06'
 column_slug: event-coverage

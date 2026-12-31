@@ -2,7 +2,6 @@
 id: de41mnq4
 kind: event
 lang: en
-path: /en/events/2005/beijing05/grand-prix-beijing
 title: Grand Prix - Beijing
 published: null
 column_slug: null

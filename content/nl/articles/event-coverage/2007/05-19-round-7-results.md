@@ -2,7 +2,6 @@
 id: rx3f43jp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-19-round-7-results
 title: Round 7 Results
 published: '2007-05-19'
 column_slug: event-coverage

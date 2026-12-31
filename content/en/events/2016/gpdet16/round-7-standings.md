@@ -2,7 +2,6 @@
 id: sb1eqmfz
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-03-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t9yrxtn2
 kind: deck
 lang: en
-path: /en/decks/first-drafts-3-0-decklists-t9yrxtn2
 title: First Draft's 3-0 Decklists
 published: 2017-05-07
 event_code: null

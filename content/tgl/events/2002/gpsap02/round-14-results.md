@@ -2,7 +2,6 @@
 id: cy1kkak3
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

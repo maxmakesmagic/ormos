@@ -2,7 +2,6 @@
 id: s00r4q21
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/deck-tech-jonathan-melameds-blue-red-fevered-visions
 title: Deck Tech - Jonathan Melamed's Blue-Red Fevered Visions
 published: '2016-10-30'
 column_slug: null

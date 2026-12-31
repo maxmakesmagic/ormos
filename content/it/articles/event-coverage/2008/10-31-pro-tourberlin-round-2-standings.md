@@ -2,7 +2,6 @@
 id: 7zgfnnjz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-2-standings
 title: Pro Tour–Berlin Round 2 Standings
 published: '2008-10-31'
 column_slug: event-coverage

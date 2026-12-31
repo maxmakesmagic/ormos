@@ -2,7 +2,6 @@
 id: 7s7ce0as
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-23-decklists-day-1-undefeated-decks
 title: 'Decklists: Day 1 Undefeated Decks'
 published: '2005-07-23'
 column_slug: event-coverage

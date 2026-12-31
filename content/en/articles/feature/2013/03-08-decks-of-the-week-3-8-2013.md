@@ -2,7 +2,6 @@
 id: ejjf5gjj
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-08-decks-of-the-week-3-8-2013
 title: 'Decks of the Week: 3/8/2013'
 published: '2013-03-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k460pvnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-quarterfinal-pairings
 title: Quarterfinal Pairings
 published: '2000-10-29'
 column_slug: event-coverage

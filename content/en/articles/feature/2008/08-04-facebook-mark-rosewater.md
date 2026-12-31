@@ -2,7 +2,6 @@
 id: p988hjae
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-04-facebook-mark-rosewater
 title: '"Facebook" | Mark Rosewater'
 published: '2008-08-04'
 column_slug: feature

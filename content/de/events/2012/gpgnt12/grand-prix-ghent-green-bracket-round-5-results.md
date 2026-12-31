@@ -2,7 +2,6 @@
 id: mx8txrv3
 kind: event
 lang: de
-path: /de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-5-results
 title: Grand Prix Ghent Green Bracket Round 5 Results
 published: '2012-07-21'
 column_slug: null

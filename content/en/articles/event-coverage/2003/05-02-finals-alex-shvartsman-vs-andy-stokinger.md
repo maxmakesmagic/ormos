@@ -2,7 +2,6 @@
 id: xmftv026
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-finals-alex-shvartsman-vs-andy-stokinger
 title: 'Finals: Alex Shvartsman vs Andy Stokinger'
 published: '2003-05-02'
 column_slug: event-coverage

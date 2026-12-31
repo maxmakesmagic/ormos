@@ -2,7 +2,6 @@
 id: y3sw5cg3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/03-08-is-a-machine-gun-a-robot
 title: Is a Machine Gun a Robot?
 published: '2011-03-08'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: z059b3yh
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-03-05'
 column_slug: null

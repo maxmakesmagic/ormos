@@ -2,7 +2,6 @@
 id: xt5kn45e
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-5-feature-match
 title: ROUND 5 FEATURE MATCH
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vkf0an2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-koichiro-maki-vs-kenichi-fujita
 title: 'Round 11: Koichiro Maki vs. Kenichi Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

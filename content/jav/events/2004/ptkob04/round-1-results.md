@@ -2,7 +2,6 @@
 id: 1kcsdkd1
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

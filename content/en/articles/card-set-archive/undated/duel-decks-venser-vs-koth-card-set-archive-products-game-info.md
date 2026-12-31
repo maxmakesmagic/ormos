@@ -2,7 +2,6 @@
 id: wd9ez0dw
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-venser-vs-koth-card-set-archive-products-game-info
 title: 'DUEL DECKS: VENSER VS. KOTH - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

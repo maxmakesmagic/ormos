@@ -2,7 +2,6 @@
 id: 98f7mjty
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-17-guess-the-playtest-cardwith-a-twist
 title: Guess the Playtest Card—With a Twist!
 published: '2008-07-17'
 column_slug: arcana

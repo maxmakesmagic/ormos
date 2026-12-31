@@ -2,7 +2,6 @@
 id: s4vkh5k9
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/04-26-wheres-the-beats
 title: Where's the Beats?
 published: '2007-04-26'
 column_slug: swimmingwithsharks

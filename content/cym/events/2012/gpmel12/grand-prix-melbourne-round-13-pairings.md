@@ -2,7 +2,6 @@
 id: ec3ztcfc
 kind: event
 lang: cym
-path: /cym/events/2012/gpmel12/grand-prix-melbourne-round-13-pairings
 title: Grand Prix Melbourne Round 13 Pairings
 published: '2012-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4dbmcwgk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-8-pairings
 title: Grand Prix Providence Round 8 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

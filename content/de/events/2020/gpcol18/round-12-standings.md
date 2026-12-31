@@ -2,7 +2,6 @@
 id: fxwxsbdj
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-12-standings
 title: Round 12 Standings
 published: '2018-04-24'
 column_slug: null

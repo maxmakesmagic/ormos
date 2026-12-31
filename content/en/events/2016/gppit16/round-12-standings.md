@@ -2,7 +2,6 @@
 id: hyr8n6pd
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: efpbcg8a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/07-12-psychatog-redux
 title: Psychatog Redux
 published: '2002-07-12'
 column_slug: latestdevelopments

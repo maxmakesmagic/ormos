@@ -2,7 +2,6 @@
 id: dqd5yges
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2024/05-06-alchemy-thunder-junction-card-image-gallery
 title: 'Alchemy: Thunder Junction Card Image Gallery'
 published: '2024-05-06'
 column_slug: card-image-gallery

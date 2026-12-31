@@ -2,7 +2,6 @@
 id: 4276003v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-7-feature-match-haymakers
 title: 'Round 7 Feature Match: Haymakers'
 published: '2013-08-02'
 column_slug: event-coverage

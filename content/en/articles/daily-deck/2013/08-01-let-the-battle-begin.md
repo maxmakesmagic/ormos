@@ -2,7 +2,6 @@
 id: cvhp4r7e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-01-let-the-battle-begin
 title: Let the Battle Begin
 published: '2013-08-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: h2tnqjv9
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/the-victory-lap
 title: THE VICTORY LAP
 published: '2014-10-25'
 column_slug: null

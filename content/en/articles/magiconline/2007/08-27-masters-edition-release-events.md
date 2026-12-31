@@ -2,7 +2,6 @@
 id: 64vs02ds
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/08-27-masters-edition-release-events
 title: Masters Edition Release Events
 published: '2007-08-27'
 column_slug: magiconline

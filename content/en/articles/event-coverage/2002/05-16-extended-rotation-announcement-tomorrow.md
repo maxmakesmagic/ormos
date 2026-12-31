@@ -2,7 +2,6 @@
 id: 6vwgf16w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-16-extended-rotation-announcement-tomorrow
 title: Extended Rotation Announcement Tomorrow
 published: '2002-05-16'
 column_slug: event-coverage

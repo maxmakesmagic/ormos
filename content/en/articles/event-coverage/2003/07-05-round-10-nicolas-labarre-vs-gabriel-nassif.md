@@ -2,7 +2,6 @@
 id: mny7ffje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-10-nicolas-labarre-vs-gabriel-nassif
 title: 'Round 10: Nicolas Labarre vs. Gabriel Nassif'
 published: '2003-07-05'
 column_slug: event-coverage

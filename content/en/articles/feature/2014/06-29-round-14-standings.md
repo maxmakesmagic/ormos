@@ -2,7 +2,6 @@
 id: xmm9mxb9
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-06-29'
 column_slug: feature

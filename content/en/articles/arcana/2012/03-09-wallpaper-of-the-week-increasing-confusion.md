@@ -2,7 +2,6 @@
 id: cecp8ky5
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-09-wallpaper-of-the-week-increasing-confusion
 title: 'Wallpaper of the Week: Increasing Confusion'
 published: '2012-03-09'
 column_slug: arcana

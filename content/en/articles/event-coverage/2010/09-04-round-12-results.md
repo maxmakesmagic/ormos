@@ -2,7 +2,6 @@
 id: c6marnj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-12-results
 title: Round 12 Results
 published: '2010-09-04'
 column_slug: event-coverage

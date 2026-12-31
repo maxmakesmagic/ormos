@@ -2,7 +2,6 @@
 id: pacc7yba
 kind: event
 lang: it
-path: /it/events/2003/gpdet03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

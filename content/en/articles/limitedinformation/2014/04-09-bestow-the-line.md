@@ -2,7 +2,6 @@
 id: 9h45ymv6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/04-09-bestow-the-line
 title: Bestow the Line
 published: '2014-04-09'
 column_slug: limitedinformation

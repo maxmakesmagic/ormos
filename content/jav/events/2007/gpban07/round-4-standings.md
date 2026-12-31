@@ -2,7 +2,6 @@
 id: 7kfh6w7b
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

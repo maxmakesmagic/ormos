@@ -2,7 +2,6 @@
 id: yf2nkx9p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/04-26-of-polls-and-pies
 title: Of Polls and Pies
 published: '2002-04-26'
 column_slug: latestdevelopments

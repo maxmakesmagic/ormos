@@ -2,7 +2,6 @@
 id: yybpddxs
 kind: article
 lang: en
-path: /en/articles/player-rewards/2024/12-02-player-rewards
 title: 'Magic Online Player Rewards: December 2, 2024'
 column_slug: player-rewards
 column: Player Rewards

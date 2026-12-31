@@ -2,7 +2,6 @@
 id: 7k3d7fqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-new-zealand-south-island
 title: '2004 Champs: New Zealand, South Island'
 published: '2004-10-25'
 column_slug: event-coverage

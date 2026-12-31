@@ -2,7 +2,6 @@
 id: gkwn3s21
 kind: event
 lang: en
-path: /en/events/2009/seattle09/grand-prixseattle-tacoma-event-information
 title: Grand Prix–Seattle/Tacoma Event Information
 published: '2009-04-16'
 column_slug: null

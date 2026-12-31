@@ -2,7 +2,6 @@
 id: t3sthxh6
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: null
 column_slug: null

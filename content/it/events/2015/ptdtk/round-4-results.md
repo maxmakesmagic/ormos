@@ -2,7 +2,6 @@
 id: 0xj0cav4
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-04-10'
 column_slug: null

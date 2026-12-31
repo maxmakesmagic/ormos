@@ -2,7 +2,6 @@
 id: tqnp9ajq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/01-14-mtg-arena-state-of-the-beta-january-2019
 title: 'MTG Arena: State of the Beta – January 2019'
 published: '2019-01-14'
 column_slug: mtg-arena

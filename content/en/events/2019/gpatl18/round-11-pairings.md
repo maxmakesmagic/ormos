@@ -2,7 +2,6 @@
 id: aa033893
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-10-31'
 column_slug: null

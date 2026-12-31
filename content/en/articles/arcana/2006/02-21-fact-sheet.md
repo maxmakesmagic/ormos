@@ -2,7 +2,6 @@
 id: ps1j63yq
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-21-fact-sheet
 title: Fact Sheet
 published: '2006-02-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t18mghbe
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/decklists-the-top-4-decks
 title: 'Decklists: The Top 4 Decks'
 published: null
 column_slug: null

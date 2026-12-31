@@ -2,7 +2,6 @@
 id: b1382a2e
 kind: article
 lang: en
-path: /en/articles/duelist-house-rules/1999/34-one-is-the-loneliest-number
 title: 'One is the Loneliest Number: Playing Magic Solitaire'
 published: '1999'
 column_slug: duelist-house-rules

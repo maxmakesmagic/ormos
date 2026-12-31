@@ -2,7 +2,6 @@
 id: pve06fst
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-5-team-standings
 title: Round 5 Team Standings
 published: null
 column_slug: null

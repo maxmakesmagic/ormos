@@ -2,7 +2,6 @@
 id: d3cfhaka
 kind: event
 lang: en
-path: /en/events/2022/commander-challenge-2017-06-18/commander-challenge
 title: Commander Challenge
 published: '2017-06-18'
 column_slug: null

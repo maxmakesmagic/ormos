@@ -2,7 +2,6 @@
 id: 6m90zprt
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-artifex-entertainment-san-diego-california
 title: 'Zendikar Game Day: Artifex Entertainment, San Diego, California'
 published: null
 column_slug: null

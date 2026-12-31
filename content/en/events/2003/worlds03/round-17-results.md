@@ -2,7 +2,6 @@
 id: 1pwt4hnd
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-17-results
 title: Round 17 Results
 published: null
 column_slug: null

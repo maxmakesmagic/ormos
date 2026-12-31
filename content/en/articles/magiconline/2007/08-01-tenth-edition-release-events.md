@@ -2,7 +2,6 @@
 id: q9hnk646
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/08-01-tenth-edition-release-events
 title: Tenth Edition Release Events
 published: '2007-08-01'
 column_slug: magiconline

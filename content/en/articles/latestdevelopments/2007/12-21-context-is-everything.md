@@ -2,7 +2,6 @@
 id: e2db59dk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/12-21-context-is-everything
 title: Context is Everything
 published: '2007-12-21'
 column_slug: latestdevelopments

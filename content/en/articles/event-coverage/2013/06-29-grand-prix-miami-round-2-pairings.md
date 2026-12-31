@@ -2,7 +2,6 @@
 id: fxgc3fc7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-grand-prix-miami-round-2-pairings
 title: Grand Prix Miami Round 2 Pairings
 published: '2013-06-29'
 column_slug: event-coverage

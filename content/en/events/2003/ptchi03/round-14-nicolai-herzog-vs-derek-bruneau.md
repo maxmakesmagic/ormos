@@ -2,7 +2,6 @@
 id: 9hs76zcs
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-14-nicolai-herzog-vs-derek-bruneau
 title: 'Round 14: Nicolai Herzog vs. Derek Bruneau'
 published: null
 column_slug: null

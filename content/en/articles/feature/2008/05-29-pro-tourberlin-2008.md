@@ -2,7 +2,6 @@
 id: q2tabzyz
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-29-pro-tourberlin-2008
 title: Pro Tour–Berlin 2008
 published: '2008-05-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gmkgcnr4
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-09-the-many-looks-of-ob-nixilis
 title: The Many Looks of Ob Nixilis
 published: '2015-09-09'
 column_slug: arcana

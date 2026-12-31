@@ -2,7 +2,6 @@
 id: vb3hnhjm
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-28-innistrad-crimson-vow-mechanics
 title: 'Innistrad: Crimson Vow Mechanics'
 published: '2021-10-28'
 column_slug: feature

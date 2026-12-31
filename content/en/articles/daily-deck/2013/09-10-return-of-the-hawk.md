@@ -2,7 +2,6 @@
 id: kc3y72cq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-10-return-of-the-hawk
 title: Return of the Hawk
 published: '2013-09-10'
 column_slug: daily-deck

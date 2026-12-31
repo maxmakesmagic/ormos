@@ -2,7 +2,6 @@
 id: 3nqyhqk2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/09-30-10-things-i-learned-at-the-battle-for-zendikar-prerelease
 title: 10 Things I Learned at the Battle for Zendikar Prerelease
 published: '2015-09-30'
 column_slug: limitedinformation

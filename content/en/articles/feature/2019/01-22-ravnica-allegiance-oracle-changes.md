@@ -2,7 +2,6 @@
 id: 9heahqct
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-22-ravnica-allegiance-oracle-changes
 title: Ravnica Allegiance Oracle Changes
 published: '2019-01-22'
 column_slug: feature

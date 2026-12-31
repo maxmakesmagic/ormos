@@ -2,7 +2,6 @@
 id: 22yc6hgg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-singapore-round-11-pairings
 title: Grand Prix Singapore Round 11 Pairings
 published: '2013-01-13'
 column_slug: event-coverage

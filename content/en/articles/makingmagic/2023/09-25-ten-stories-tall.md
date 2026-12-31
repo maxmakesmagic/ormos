@@ -2,7 +2,6 @@
 id: scxj0mhj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/09-25-ten-stories-tall
 title: Ten Stories Tall
 published: '2023-09-25'
 column_slug: makingmagic

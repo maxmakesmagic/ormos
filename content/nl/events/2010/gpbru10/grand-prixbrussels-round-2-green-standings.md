@@ -2,7 +2,6 @@
 id: f2fd5htr
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-2-green-standings
 title: 'Grand Prix–Brussels: Round 2 Green Standings'
 published: '2010-03-27'
 column_slug: null

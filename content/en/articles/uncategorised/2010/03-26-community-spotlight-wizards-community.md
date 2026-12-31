@@ -2,7 +2,6 @@
 id: 5ksfe3p3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/03-26-community-spotlight-wizards-community
 title: 'Community Spotlight: Wizards Community'
 published: '2010-03-26'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: vq5f9j1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-draft-4-japan-vs-portugal
 title: 'Team Draft 4: Japan vs. Portugal'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eavr8zh0
 kind: event
 lang: en
-path: /en/events/2014/2014wc/standard-metagame
 title: STANDARD METAGAME
 published: '2014-12-03'
 column_slug: null

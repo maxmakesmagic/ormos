@@ -2,7 +2,6 @@
 id: 1fjywzjp
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/1fjywzjp
 title: '準々決勝:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qct8z2fh
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/morningtide-card-set-archive-products-game-info
 title: MORNINGTIDE - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: 81pmcvda
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-19-standard-premier-662219614
 title: 'Standard Premier #662219614'
 published: '2014-01-19'
 column_slug: magic-online-results

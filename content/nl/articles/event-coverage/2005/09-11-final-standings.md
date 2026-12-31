@@ -2,7 +2,6 @@
 id: 85t6mbn5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-11-final-standings
 title: Final Standings
 published: '2005-09-11'
 column_slug: event-coverage

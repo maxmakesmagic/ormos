@@ -2,7 +2,6 @@
 id: prawtejy
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-03-02/pauper-league
 title: Pauper League
 published: '2022-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mqwem3st
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-04-30/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-04-30'
 column_slug: null

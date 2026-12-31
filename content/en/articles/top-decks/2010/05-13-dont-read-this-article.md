@@ -2,7 +2,6 @@
 id: kzpxvf2q
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/05-13-dont-read-this-article
 title: Don't Read This Article
 published: '2010-05-13'
 column_slug: top-decks

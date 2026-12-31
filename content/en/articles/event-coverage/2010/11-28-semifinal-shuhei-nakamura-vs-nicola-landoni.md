@@ -2,7 +2,6 @@
 id: csgj3ztq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-semifinal-shuhei-nakamura-vs-nicola-landoni
 title: Semifinal – Shuhei Nakamura vs. Nicola Landoni
 published: '2010-11-28'
 column_slug: event-coverage

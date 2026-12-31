@@ -2,7 +2,6 @@
 id: hm0rwffk
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-09-the-abcs-of-khans-of-tarkir
 title: The ABCs of Khans of Tarkir
 published: '2014-10-09'
 column_slug: arcana

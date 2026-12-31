@@ -2,7 +2,6 @@
 id: 3t3svp49
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/11-09-count-me-vs-threshold-zero
 title: Count-Me vs. Threshold Zero
 published: '2007-11-09'
 column_slug: latestdevelopments

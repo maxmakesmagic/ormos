@@ -2,7 +2,6 @@
 id: bw071gvv
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-01-its-magic-onlines-12th-anniversary
 title: It's Magic Online's 12th Anniversary!
 published: '2014-07-01'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: z2qzexnt
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-coldsnap-theme-decks
 title: Coldsnap Theme Decks
 published: '2008-08-18'
 column_slug: feature

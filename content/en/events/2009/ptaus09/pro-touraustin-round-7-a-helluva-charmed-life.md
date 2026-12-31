@@ -2,7 +2,6 @@
 id: b7qhvr89
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-7-a-helluva-charmed-life
 title: 'Pro Tour–Austin Round 7: “A Helluva Charmed Life”'
 published: '2009-10-16'
 column_slug: null

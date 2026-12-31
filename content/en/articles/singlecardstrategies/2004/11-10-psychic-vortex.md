@@ -2,7 +2,6 @@
 id: 7tjghwxw
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/11-10-psychic-vortex
 title: Psychic Vortex
 published: '2004-11-10'
 column_slug: singlecardstrategies

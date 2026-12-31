@@ -2,7 +2,6 @@
 id: 5v6j6zjs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-pairings-by-player
 title: Round 1 Pairings (by Player)
 published: '2000-01-01'
 column_slug: feature

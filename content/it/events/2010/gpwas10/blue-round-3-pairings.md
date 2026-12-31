@@ -2,7 +2,6 @@
 id: 91v6kk40
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/blue-round-3-pairings
 title: Blue Round 3 Pairings
 published: '2010-05-22'
 column_slug: null

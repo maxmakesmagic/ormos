@@ -2,7 +2,6 @@
 id: nk0zqv3z
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-2-results-green
 title: Grand Prix Leipzig 05 - Round 2 Results (Green)
 published: null
 column_slug: null

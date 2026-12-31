@@ -2,7 +2,6 @@
 id: 8sxftqfn
 kind: article
 lang: en
-path: /en/articles/level-one/2015/01-05-role-assignment
 title: Role Assignment
 published: '2015-01-05'
 column_slug: level-one

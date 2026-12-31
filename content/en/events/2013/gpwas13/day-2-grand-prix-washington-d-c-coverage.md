@@ -2,7 +2,6 @@
 id: 16rwrhzc
 kind: event
 lang: en
-path: /en/events/2013/gpwas13/day-2-grand-prix-washington-d-c-coverage
 title: Day 2 Grand Prix Washington D.C. Coverage
 published: '2013-11-17'
 column_slug: null

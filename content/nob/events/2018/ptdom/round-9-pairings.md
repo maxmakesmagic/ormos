@@ -2,7 +2,6 @@
 id: t62mhpge
 kind: event
 lang: nob
-path: /nob/events/2018/ptdom/round-9-pairings
 title: Round 9 Pairings
 published: '2018-05-30'
 column_slug: null

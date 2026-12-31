@@ -2,7 +2,6 @@
 id: meyat70g
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-19-round-1-results
 title: Round 1 Results
 published: '2003-06-19'
 column_slug: event-coverage

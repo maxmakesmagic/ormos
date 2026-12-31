@@ -2,7 +2,6 @@
 id: axgmrdz1
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-12-osamu-fujita-vs-junichi-kinoshita
 title: 'Round 12: Osamu Fujita vs. Junichi Kinoshita'
 published: null
 column_slug: null

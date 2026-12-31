@@ -2,7 +2,6 @@
 id: g6qq6aza
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-08-whats-coming-up-on-magics-discord-server-november-2023
 title: What's Coming up on Magic's Discord Server – November 2023
 published: '2023-11-08'
 column_slug: announcements

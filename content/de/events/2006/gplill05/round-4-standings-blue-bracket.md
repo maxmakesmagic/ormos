@@ -2,7 +2,6 @@
 id: a6d3s7bm
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-4-standings-blue-bracket
 title: Round 4 Standings (Blue Bracket)
 published: null
 column_slug: null

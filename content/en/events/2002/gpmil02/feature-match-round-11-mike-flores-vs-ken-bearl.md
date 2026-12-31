@@ -2,7 +2,6 @@
 id: 0p9vr960
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-11-mike-flores-vs-ken-bearl
 title: Feature Match Round 11 - Mike Flores vs. Ken Bearl
 published: null
 column_slug: null

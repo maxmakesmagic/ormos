@@ -2,7 +2,6 @@
 id: w0e7nxq5
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-9-pairings
 title: Pro Tour Theros Round 9 Pairings
 published: '2013-10-11'
 column_slug: null

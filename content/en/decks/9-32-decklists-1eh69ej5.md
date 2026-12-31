@@ -2,7 +2,6 @@
 id: 1eh69ej5
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-1eh69ej5
 title: 9-32 Decklists
 published: 2016-08-28
 event_code: null

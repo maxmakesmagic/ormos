@@ -2,7 +2,6 @@
 id: jdbzbeb8
 kind: event
 lang: nob
-path: /nob/events/2002/gpcop02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

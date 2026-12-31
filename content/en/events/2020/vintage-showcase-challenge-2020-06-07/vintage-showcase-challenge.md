@@ -2,7 +2,6 @@
 id: 3mytyb35
 kind: event
 lang: en
-path: /en/events/2020/vintage-showcase-challenge-2020-06-07/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2020-06-07'
 column_slug: null

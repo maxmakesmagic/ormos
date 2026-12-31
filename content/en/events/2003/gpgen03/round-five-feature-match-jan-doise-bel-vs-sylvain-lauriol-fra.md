@@ -2,7 +2,6 @@
 id: h7fkny2g
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-five-feature-match-jan-doise-bel-vs-sylvain-lauriol-fra
 title: 'Round Five Feature Match: Jan Doise (BEL) vs. Sylvain Lauriol (FRA)'
 published: null
 column_slug: null

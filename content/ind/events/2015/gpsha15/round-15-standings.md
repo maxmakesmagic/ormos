@@ -2,7 +2,6 @@
 id: 3cem1ac6
 kind: event
 lang: ind
-path: /ind/events/2015/gpsha15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-18'
 column_slug: null

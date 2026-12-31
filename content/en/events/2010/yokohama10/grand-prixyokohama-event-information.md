@@ -2,7 +2,6 @@
 id: 1rfm4zpp
 kind: event
 lang: en
-path: /en/events/2010/yokohama10/grand-prixyokohama-event-information
 title: Grand Prix–Yokohama Event Information
 published: '2010-01-15'
 column_slug: null

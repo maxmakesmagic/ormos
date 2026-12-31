@@ -2,7 +2,6 @@
 id: ef410td8
 kind: event
 lang: nob
-path: /nob/events/2020/brawl-league-2018-04-30/brawl-league
 title: Brawl League
 published: '2018-04-30'
 column_slug: null

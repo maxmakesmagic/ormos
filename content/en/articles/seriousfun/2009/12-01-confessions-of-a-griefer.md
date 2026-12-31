@@ -2,7 +2,6 @@
 id: ahg12mak
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/12-01-confessions-of-a-griefer
 title: Confessions of a Griefer
 published: '2009-12-01'
 column_slug: seriousfun

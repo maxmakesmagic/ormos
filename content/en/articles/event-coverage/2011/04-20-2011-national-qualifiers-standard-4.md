@@ -2,7 +2,6 @@
 id: zvabc1rz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-20-2011-national-qualifiers-standard-4
 title: '2011 National Qualifiers: Standard'
 published: '2011-04-20'
 column_slug: event-coverage

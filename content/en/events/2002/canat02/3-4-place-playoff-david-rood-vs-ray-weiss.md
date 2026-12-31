@@ -2,7 +2,6 @@
 id: tdm7jh88
 kind: event
 lang: en
-path: /en/events/2002/canat02/3-4-place-playoff-david-rood-vs-ray-weiss
 title: '3/4-Place Playoff: David Rood vs. Ray Weiss'
 published: null
 column_slug: null

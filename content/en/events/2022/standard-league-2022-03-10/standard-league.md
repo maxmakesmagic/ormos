@@ -2,7 +2,6 @@
 id: 9dcyhra4
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-03-10/standard-league
 title: Standard League
 published: '2022-03-10'
 column_slug: null

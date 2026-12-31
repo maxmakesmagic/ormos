@@ -2,7 +2,6 @@
 id: e66ngvjn
 kind: event
 lang: en
-path: /en/events/2005/mi05/2005-magic-invitational-schedule
 title: 2005 Magic Invitational Schedule
 published: null
 column_slug: null

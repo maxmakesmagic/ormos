@@ -2,7 +2,6 @@
 id: zqepz1dp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-round-9-standings
 title: Round 9 Standings
 published: '2005-12-18'
 column_slug: event-coverage

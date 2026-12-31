@@ -2,7 +2,6 @@
 id: 0zdazpmh
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-0zdazpmh
 title: Standard Decklists
 published: 2015-08-28
 event_code: null

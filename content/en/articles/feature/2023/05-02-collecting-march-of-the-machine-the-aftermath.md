@@ -2,7 +2,6 @@
 id: 469bb6j4
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-02-collecting-march-of-the-machine-the-aftermath
 title: 'Collecting March of the Machine: The Aftermath'
 published: '2023-05-02'
 column_slug: feature

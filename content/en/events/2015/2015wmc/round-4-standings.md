@@ -2,7 +2,6 @@
 id: bzp5293d
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-12-12'
 column_slug: null

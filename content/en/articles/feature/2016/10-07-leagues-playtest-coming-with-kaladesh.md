@@ -2,7 +2,6 @@
 id: pb7pqk44
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-07-leagues-playtest-coming-with-kaladesh
 title: Leagues Playtest Coming with Kaladesh
 published: '2016-10-07'
 column_slug: feature

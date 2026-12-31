@@ -2,7 +2,6 @@
 id: qs6ae52w
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-03-grand-prix-miami-2013-trials
 title: Grand Prix Miami 2013 Trials
 published: '2012-12-03'
 column_slug: feature

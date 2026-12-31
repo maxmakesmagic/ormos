@@ -2,7 +2,6 @@
 id: a0rn6371
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-quarterfinal-william-jensen-vs-edgar-magalhaes
 title: Quarterfinal - William Jensen vs. Edgar Magalhaes
 published: '2013-12-01'
 column_slug: event-coverage

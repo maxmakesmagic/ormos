@@ -2,7 +2,6 @@
 id: p84wqa13
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-08-09'
 column_slug: null

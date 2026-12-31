@@ -2,7 +2,6 @@
 id: eqs416p4
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-02-worldwide-prerelease-tournaments
 title: Worldwide Prerelease Tournaments
 published: '2008-09-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6nv12n24
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-29-whats-new-on-the-list-for-dominaria-united
 title: What's New on The List for Dominaria United
 published: '2022-08-29'
 column_slug: feature

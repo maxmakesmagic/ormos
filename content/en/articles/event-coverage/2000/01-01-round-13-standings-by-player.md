@@ -2,7 +2,6 @@
 id: 7hc38ny9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-standings-by-player
 title: Round 13 Standings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

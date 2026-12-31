@@ -2,7 +2,6 @@
 id: 5nv6dje7
 kind: event
 lang: de
-path: /de/events/2003/gplon03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

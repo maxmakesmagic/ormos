@@ -2,7 +2,6 @@
 id: 58ffpg3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-matt-vienneau-crosis-go-vs-terry-tsang-skies
 title: 'Round 9: Matt Vienneau (Crosis-Go) vs. Terry Tsang (Skies)'
 published: '2000-01-01'
 column_slug: event-coverage

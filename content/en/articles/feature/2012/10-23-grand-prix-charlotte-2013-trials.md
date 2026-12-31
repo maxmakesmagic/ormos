@@ -2,7 +2,6 @@
 id: y20ad0jp
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-23-grand-prix-charlotte-2013-trials
 title: Grand Prix Charlotte 2013 Trials
 published: '2012-10-23'
 column_slug: feature

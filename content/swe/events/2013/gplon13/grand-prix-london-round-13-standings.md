@@ -2,7 +2,6 @@
 id: 51r8n4v1
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-13-standings
 title: Grand Prix London Round 13 Standings
 published: '2013-02-10'
 column_slug: null

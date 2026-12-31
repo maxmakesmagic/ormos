@@ -2,7 +2,6 @@
 id: hew1jq3p
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2015/09-19-cube-stipulations-draft-decklists
 title: Cube Stipulations Draft Decklists
 published: '2015-09-19'
 column_slug: magic-online-results

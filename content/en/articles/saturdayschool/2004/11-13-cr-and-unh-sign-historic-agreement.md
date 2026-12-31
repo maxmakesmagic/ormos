@@ -2,7 +2,6 @@
 id: btp79ycx
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/11-13-cr-and-unh-sign-historic-agreement
 title: CR and UNH Sign Historic Agreement
 published: '2004-11-13'
 column_slug: saturdayschool

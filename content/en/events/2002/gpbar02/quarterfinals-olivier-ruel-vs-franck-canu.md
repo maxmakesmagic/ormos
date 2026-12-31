@@ -2,7 +2,6 @@
 id: b06g57jx
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/quarterfinals-olivier-ruel-vs-franck-canu
 title: 'Quarterfinals: Olivier Ruel vs. Franck Canu'
 published: null
 column_slug: null

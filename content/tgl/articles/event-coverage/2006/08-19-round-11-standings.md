@@ -2,7 +2,6 @@
 id: rd0mbx45
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-19-round-11-standings
 title: Round 11 Standings
 published: '2006-08-19'
 column_slug: event-coverage

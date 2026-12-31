@@ -2,7 +2,6 @@
 id: cg0ya9ex
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-08-magic-premier-play-in-2013
 title: Magic Premier Play in 2013
 published: '2012-08-08'
 column_slug: feature

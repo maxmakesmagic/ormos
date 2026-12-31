@@ -2,7 +2,6 @@
 id: zx3mvkes
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

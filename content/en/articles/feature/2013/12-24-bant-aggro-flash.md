@@ -2,7 +2,6 @@
 id: 8wqw2bmc
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-24-bant-aggro-flash
 title: Bant Aggro Flash
 published: '2013-12-24'
 column_slug: feature

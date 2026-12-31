@@ -2,7 +2,6 @@
 id: rrjd4824
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-04-whats-a-wolf-eel
 title: What's a Wolf Eel?
 published: '2008-09-04'
 column_slug: arcana

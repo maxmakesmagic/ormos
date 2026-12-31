@@ -2,7 +2,6 @@
 id: gd9n2329
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-11-it-is-fated-2
 title: It is Fated!
 published: '2014-03-11'
 column_slug: arcana

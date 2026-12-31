@@ -2,7 +2,6 @@
 id: ejpsnjxc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/06-26-theres-no-business-like-snow-business
 title: There’s No Business Like Snow Business
 published: '2006-06-26'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 2rpz4fes
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-23-existence-revoked
 title: Existence Revoked
 published: '2014-01-23'
 column_slug: arcana

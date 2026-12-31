@@ -2,7 +2,6 @@
 id: 657m8qxc
 kind: event
 lang: de
-path: /de/events/2002/ptosa02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

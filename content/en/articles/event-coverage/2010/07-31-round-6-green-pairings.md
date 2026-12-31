@@ -2,7 +2,6 @@
 id: qxcc4erv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-6-green-pairings
 title: Round 6 Green Pairings
 published: '2010-07-31'
 column_slug: event-coverage

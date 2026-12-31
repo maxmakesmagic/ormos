@@ -2,7 +2,6 @@
 id: y25wr5p5
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-origins
 title: MAGIC ORIGINS
 published: null
 column_slug: uncategorised

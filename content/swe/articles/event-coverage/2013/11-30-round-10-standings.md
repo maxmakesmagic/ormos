@@ -2,7 +2,6 @@
 id: pd9abm0v
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-10-standings
 title: Round 10 Standings
 published: '2013-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 80nf9wpe
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2016-03-03/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-03-03'
 column_slug: null

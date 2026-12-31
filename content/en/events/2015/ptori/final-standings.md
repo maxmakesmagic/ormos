@@ -2,7 +2,6 @@
 id: kajdc2ze
 kind: event
 lang: en
-path: /en/events/2015/ptori/final-standings
 title: FINAL STANDINGS
 published: '2015-08-03'
 column_slug: null

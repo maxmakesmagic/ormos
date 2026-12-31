@@ -2,7 +2,6 @@
 id: rgsn4eaf
 kind: article
 lang: en
-path: /en/articles/surveys/2003/08-11-eighth-edition-product-survey
 title: Eighth Edition Product Survey
 published: '2003-08-11'
 column_slug: surveys

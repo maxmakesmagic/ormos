@@ -2,7 +2,6 @@
 id: 781cmpz1
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/day-two-summary
 title: Day Two Summary
 published: '2017-03-05'
 column_slug: null

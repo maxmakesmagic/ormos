@@ -2,7 +2,6 @@
 id: v6p5qm08
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-6-pairings
 title: Round 6 Pairings
 published: '2003-12-13'
 column_slug: event-coverage

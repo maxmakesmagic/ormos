@@ -2,7 +2,6 @@
 id: 51n94yj5
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-29-boggart-weaponry
 title: Boggart Weaponry
 published: '2007-11-29'
 column_slug: arcana

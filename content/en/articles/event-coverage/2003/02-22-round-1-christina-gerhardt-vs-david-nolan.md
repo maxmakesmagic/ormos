@@ -2,7 +2,6 @@
 id: x2gp3bnv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-1-christina-gerhardt-vs-david-nolan
 title: 'Round 1: Christina Gerhardt vs. David Nolan'
 published: '2003-02-22'
 column_slug: event-coverage

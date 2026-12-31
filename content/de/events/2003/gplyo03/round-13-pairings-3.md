@@ -2,7 +2,6 @@
 id: 9n7t67ny
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-13-pairings-3
 title: Round 13 Pairings
 published: null
 column_slug: null

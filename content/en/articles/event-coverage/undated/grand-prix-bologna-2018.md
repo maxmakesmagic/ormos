@@ -2,7 +2,6 @@
 id: t8qxbtd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-bologna-2018
 title: Grand Prix Bologna 2018
 published: null
 column_slug: event-coverage

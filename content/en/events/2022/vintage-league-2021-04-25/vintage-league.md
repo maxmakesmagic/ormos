@@ -2,7 +2,6 @@
 id: nk6yppjw
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2021-04-25/vintage-league
 title: Vintage League
 published: '2021-04-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4kjy74dq
 kind: article
 lang: en
-path: /en/articles/announcements/2018/08-27-introducing-magic-game-night-and-updated-gift-pack
 title: Introducing Magic Game Night and Updated Gift Pack
 published: '2018-08-27'
 column_slug: announcements

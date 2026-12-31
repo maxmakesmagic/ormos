@@ -2,7 +2,6 @@
 id: bqp1x99z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-robert-dougherty-usa-vs-kai-budde-germany
 title: 'Round 11 Feature Match: Robert Dougherty (USA) vs. Kai Budde (Germany)'
 published: null
 column_slug: event-coverage

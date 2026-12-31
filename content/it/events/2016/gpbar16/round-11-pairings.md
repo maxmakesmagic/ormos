@@ -2,7 +2,6 @@
 id: rhfe84sh
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-04-17'
 column_slug: null

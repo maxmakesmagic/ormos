@@ -2,7 +2,6 @@
 id: 6vpeaff8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/02-01-inboxing-day-dark-ascension
 title: 'Inboxing Day: Dark Ascension'
 published: '2012-02-01'
 column_slug: savortheflavor

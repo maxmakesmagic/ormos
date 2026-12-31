@@ -2,7 +2,6 @@
 id: fm4ze8s9
 kind: event
 lang: en
-path: /en/events/2015/gpden15/the-view-from-the-top
 title: THE VIEW FROM THE TOP
 published: '2015-01-04'
 column_slug: null

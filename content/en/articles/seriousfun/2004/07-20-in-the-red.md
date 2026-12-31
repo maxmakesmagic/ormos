@@ -2,7 +2,6 @@
 id: 0a222aa6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/07-20-in-the-red
 title: In The Red
 published: '2004-07-20'
 column_slug: seriousfun

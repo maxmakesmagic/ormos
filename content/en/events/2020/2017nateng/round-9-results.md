@@ -2,7 +2,6 @@
 id: dvgdvncp
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-09-08'
 column_slug: null

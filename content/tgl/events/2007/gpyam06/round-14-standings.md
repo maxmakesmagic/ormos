@@ -2,7 +2,6 @@
 id: sz1a1efc
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 37bkrcrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-feature-disqualification-in-round-6
 title: 'Feature: Disqualification in Round 6'
 published: '2012-10-19'
 column_slug: event-coverage

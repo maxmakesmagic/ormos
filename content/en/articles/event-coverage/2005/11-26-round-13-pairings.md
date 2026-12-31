@@ -2,7 +2,6 @@
 id: zm4rh9rh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-26-round-13-pairings
 title: Round 13 Pairings
 published: '2005-11-26'
 column_slug: event-coverage

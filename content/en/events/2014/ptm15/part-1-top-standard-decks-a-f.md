@@ -2,7 +2,6 @@
 id: y3pbnqmv
 kind: event
 lang: en
-path: /en/events/2014/ptm15/part-1-top-standard-decks-a-f
 title: PART 1 - TOP STANDARD DECKS A-F
 published: '2014-08-03'
 column_slug: null

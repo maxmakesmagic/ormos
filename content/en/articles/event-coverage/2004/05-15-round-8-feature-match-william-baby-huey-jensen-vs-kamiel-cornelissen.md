@@ -2,7 +2,6 @@
 id: kry6q981
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-8-feature-match-william-baby-huey-jensen-vs-kamiel-cornelissen
 title: 'Round 8 Feature Match: William "Baby Huey" Jensen vs. Kamiel Cornelissen'
 published: '2004-05-15'
 column_slug: event-coverage

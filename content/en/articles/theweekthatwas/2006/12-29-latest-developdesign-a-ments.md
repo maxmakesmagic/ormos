@@ -2,7 +2,6 @@
 id: vp6x7y1g
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/12-29-latest-developdesign-a-ments
 title: Latest DevelopDesign-a-ments
 published: '2006-12-29'
 column_slug: theweekthatwas

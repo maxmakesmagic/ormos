@@ -2,7 +2,6 @@
 id: fc75gsga
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-19-individual-standings
 title: Individual Standings
 published: '2015-09-19'
 column_slug: uncategorised

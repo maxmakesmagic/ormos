@@ -2,7 +2,6 @@
 id: knq5vv83
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/03-25-magic-at-pax-east
 title: Magic at PAX East
 published: '2011-03-25'
 column_slug: theweekthatwas

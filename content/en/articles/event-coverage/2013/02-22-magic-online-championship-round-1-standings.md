@@ -2,7 +2,6 @@
 id: rw4m0e55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-1-standings
 title: Magic Online Championship Round 1 Standings
 published: '2013-02-22'
 column_slug: event-coverage

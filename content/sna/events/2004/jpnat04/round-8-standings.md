@@ -2,7 +2,6 @@
 id: 4y6s6q8x
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

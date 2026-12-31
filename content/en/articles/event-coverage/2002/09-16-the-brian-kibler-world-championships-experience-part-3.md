@@ -2,7 +2,6 @@
 id: sdfwnanj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-16-the-brian-kibler-world-championships-experience-part-3
 title: The Brian Kibler World Championships Experience - Part 3
 published: '2002-09-16'
 column_slug: event-coverage

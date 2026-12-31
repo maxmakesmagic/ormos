@@ -2,7 +2,6 @@
 id: hhw7xzz6
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/disqualification-in-round-6
 title: DISQUALIFICATION IN ROUND 6
 published: '2014-07-26'
 column_slug: null

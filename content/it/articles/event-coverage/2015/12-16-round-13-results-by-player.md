@@ -2,7 +2,6 @@
 id: s1yw9wf5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-13-results-by-player
 title: Round 13 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

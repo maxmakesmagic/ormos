@@ -2,7 +2,6 @@
 id: z9k5jjpf
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-deck-tech-uwr-delver
 title: 'Video Deck Tech: UWR Delver'
 published: '2012-10-19'
 column_slug: null

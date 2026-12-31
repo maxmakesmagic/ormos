@@ -2,7 +2,6 @@
 id: bhbxxhd3
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/draft-4-pods
 title: Draft 4 Pods
 published: null
 column_slug: null

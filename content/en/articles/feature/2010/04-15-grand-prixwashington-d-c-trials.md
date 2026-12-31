@@ -2,7 +2,6 @@
 id: 3c8t1np5
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-15-grand-prixwashington-d-c-trials
 title: Grand Prix–Washington D.C. Trials
 published: '2010-04-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wvcwj8jn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-vi-event-information
 title: Mythic Championship VI Event Information
 published: null
 column_slug: event-coverage

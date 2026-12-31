@@ -2,7 +2,6 @@
 id: j8khazcs
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-10-twitch-chat-and-the-world-magic-cup
 title: Twitch Chat and the World Magic Cup
 published: '2018-12-10'
 column_slug: feature

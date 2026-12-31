@@ -2,7 +2,6 @@
 id: eynft146
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-5-standings
 title: Grand Prix Anaheim Round 5 Standings
 published: '2012-05-26'
 column_slug: null

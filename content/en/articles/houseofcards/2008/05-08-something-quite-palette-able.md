@@ -2,7 +2,6 @@
 id: ze5xdnry
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/05-08-something-quite-palette-able
 title: Something Quite Palette-able
 published: '2008-05-08'
 column_slug: houseofcards

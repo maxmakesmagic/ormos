@@ -2,7 +2,6 @@
 id: 7360a9s0
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-8-results
 title: Grand Prix Moscow Round 8 Results
 published: '2012-09-15'
 column_slug: null

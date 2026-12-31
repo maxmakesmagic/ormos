@@ -2,7 +2,6 @@
 id: ec1rvqqn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/09-01-state-of-design-2008
 title: State of Design 2008
 published: '2008-09-01'
 column_slug: makingmagic

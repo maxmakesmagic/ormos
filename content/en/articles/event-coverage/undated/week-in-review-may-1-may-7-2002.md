@@ -2,7 +2,6 @@
 id: 4xd9nnqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-may-1-may-7-2002
 title: 'Week In Review: May 1 - May 7, 2002'
 published: null
 column_slug: event-coverage

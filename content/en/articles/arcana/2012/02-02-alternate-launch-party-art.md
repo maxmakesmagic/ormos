@@ -2,7 +2,6 @@
 id: cj8a1xkj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-02-alternate-launch-party-art
 title: Alternate Launch Party Art
 published: '2012-02-02'
 column_slug: arcana

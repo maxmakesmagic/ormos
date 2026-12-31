@@ -2,7 +2,6 @@
 id: aatsdhzw
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-13-standings
 title: Grand Prix Manila Round 13 Standings
 published: '2012-06-17'
 column_slug: null

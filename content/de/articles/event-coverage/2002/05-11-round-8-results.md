@@ -2,7 +2,6 @@
 id: m7zmbhyw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/05-11-round-8-results
 title: Round 8 Results
 published: '2002-05-11'
 column_slug: event-coverage

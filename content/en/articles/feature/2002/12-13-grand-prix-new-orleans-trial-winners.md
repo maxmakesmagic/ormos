@@ -2,7 +2,6 @@
 id: sgzxgabn
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-13-grand-prix-new-orleans-trial-winners
 title: Grand Prix - New Orleans Trial Winners
 published: '2002-12-13'
 column_slug: feature

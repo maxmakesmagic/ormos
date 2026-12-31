@@ -2,7 +2,6 @@
 id: ntw6c8xn
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-25-abyssal-black-red
 title: Abyssal Black-Red
 published: '2010-06-25'
 column_slug: feature

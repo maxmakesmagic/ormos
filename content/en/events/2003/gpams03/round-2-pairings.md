@@ -2,7 +2,6 @@
 id: c4mffw75
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

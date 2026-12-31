@@ -2,7 +2,6 @@
 id: dhkfd4mx
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/10-04-something-else-entirely-2
 title: Something Else Entirely
 published: '2017-10-04'
 column_slug: magic-story

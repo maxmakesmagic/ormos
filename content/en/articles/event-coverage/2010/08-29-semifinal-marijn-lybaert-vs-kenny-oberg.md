@@ -2,7 +2,6 @@
 id: 72qc0zbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-semifinal-marijn-lybaert-vs-kenny-oberg
 title: Semifinal – Marijn Lybaert vs. Kenny Öberg
 published: '2010-08-29'
 column_slug: event-coverage

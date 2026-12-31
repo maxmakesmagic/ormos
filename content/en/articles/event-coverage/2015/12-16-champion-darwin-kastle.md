@@ -2,7 +2,6 @@
 id: f3w1gbr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-champion-darwin-kastle
 title: 'Champion: Darwin Kastle'
 published: '2015-12-16'
 column_slug: event-coverage

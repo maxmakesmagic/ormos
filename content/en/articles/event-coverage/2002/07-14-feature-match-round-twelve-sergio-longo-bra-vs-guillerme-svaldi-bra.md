@@ -2,7 +2,6 @@
 id: 376ad091
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-feature-match-round-twelve-sergio-longo-bra-vs-guillerme-svaldi-bra
 title: 'Feature Match Round Twelve: Sergio Longo (BRA) vs. Guillerme Svaldi (BRA)'
 published: '2002-07-14'
 column_slug: event-coverage

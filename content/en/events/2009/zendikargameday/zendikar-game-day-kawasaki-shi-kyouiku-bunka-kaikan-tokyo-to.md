@@ -2,7 +2,6 @@
 id: sgwjczt4
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-kawasaki-shi-kyouiku-bunka-kaikan-tokyo-to
 title: 'Zendikar Game Day: Kawasaki-shi Kyouiku Bunka Kaikan, Tokyo-to'
 published: null
 column_slug: null

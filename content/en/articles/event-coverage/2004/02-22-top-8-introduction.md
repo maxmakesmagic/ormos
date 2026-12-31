@@ -2,7 +2,6 @@
 id: ae3cpam8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-top-8-introduction
 title: 'Top 8: Introduction'
 published: '2004-02-22'
 column_slug: event-coverage

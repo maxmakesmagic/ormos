@@ -2,7 +2,6 @@
 id: m5qnwy42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-rob-doughertys-sealed-deck
 title: Rob Dougherty's Sealed Deck
 published: '2000-01-01'
 column_slug: event-coverage

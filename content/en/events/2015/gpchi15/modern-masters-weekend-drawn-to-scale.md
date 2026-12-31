@@ -2,7 +2,6 @@
 id: 0t4bsk20
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/modern-masters-weekend-drawn-to-scale
 title: Modern Masters Weekend Drawn to Scale
 published: '2015-05-29'
 column_slug: null

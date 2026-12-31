@@ -2,7 +2,6 @@
 id: a7afz0ve
 kind: event
 lang: it
-path: /it/events/2017/gpcle17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-06-24'
 column_slug: null

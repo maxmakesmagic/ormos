@@ -2,7 +2,6 @@
 id: n7j8fzk2
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/deck-tech-white-blue-cycling
 title: 'Deck Tech: White-Blue Cycling'
 published: '2017-12-02'
 column_slug: null

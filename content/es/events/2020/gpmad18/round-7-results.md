@@ -2,7 +2,6 @@
 id: etzy44sm
 kind: event
 lang: es
-path: /es/events/2020/gpmad18/round-7-results
 title: Round 7 Results
 published: '2018-03-08'
 column_slug: null

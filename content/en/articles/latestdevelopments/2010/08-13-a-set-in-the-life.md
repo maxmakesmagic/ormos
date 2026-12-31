@@ -2,7 +2,6 @@
 id: 5z9kepjv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/08-13-a-set-in-the-life
 title: A Set in the Life
 published: '2010-08-13'
 column_slug: latestdevelopments

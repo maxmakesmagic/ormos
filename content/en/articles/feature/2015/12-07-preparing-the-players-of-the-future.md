@@ -2,7 +2,6 @@
 id: wegrh3vw
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-preparing-the-players-of-the-future
 title: Preparing the Players of the Future
 published: '2015-12-07'
 column_slug: feature

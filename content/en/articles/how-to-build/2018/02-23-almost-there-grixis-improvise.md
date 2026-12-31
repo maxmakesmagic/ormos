@@ -2,7 +2,6 @@
 id: 9517z5bb
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/02-23-almost-there-grixis-improvise
 title: 'Almost There: Grixis Improvise'
 published: '2018-02-23'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: 3jbthcq8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-20-alternate-mox-pearl-art
 title: Alternate Mox Pearl Art
 published: '2006-06-20'
 column_slug: arcana

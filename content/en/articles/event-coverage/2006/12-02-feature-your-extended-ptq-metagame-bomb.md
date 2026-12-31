@@ -2,7 +2,6 @@
 id: 1895a105
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-feature-your-extended-ptq-metagame-bomb
 title: 'Feature: Your Extended PTQ Metagame Bomb'
 published: '2006-12-02'
 column_slug: event-coverage

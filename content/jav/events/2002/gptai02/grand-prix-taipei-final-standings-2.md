@@ -2,7 +2,6 @@
 id: qqhr0hdy
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/grand-prix-taipei-final-standings-2
 title: Grand Prix Taipei Final Standings
 published: null
 column_slug: null

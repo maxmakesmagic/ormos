@@ -2,7 +2,6 @@
 id: y51kgsze
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-18-grand-prix-copenhagen
 title: Grand Prix – Copenhagen
 published: '2008-04-18'
 column_slug: feature

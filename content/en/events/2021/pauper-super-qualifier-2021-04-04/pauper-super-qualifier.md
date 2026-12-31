@@ -2,7 +2,6 @@
 id: kep3r7r4
 kind: event
 lang: en
-path: /en/events/2021/pauper-super-qualifier-2021-04-04/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2021-04-04'
 column_slug: null

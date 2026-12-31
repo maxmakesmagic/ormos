@@ -2,7 +2,6 @@
 id: mkght571
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-29-round-8-standings
 title: Round 8 Standings
 published: '2003-03-29'
 column_slug: event-coverage

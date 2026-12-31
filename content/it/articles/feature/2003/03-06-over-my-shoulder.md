@@ -2,7 +2,6 @@
 id: cdc1c9pm
 kind: article
 lang: it
-path: /it/articles/feature/2003/03-06-over-my-shoulder
 title: Over My Shoulder
 published: '2003-03-06'
 column_slug: feature

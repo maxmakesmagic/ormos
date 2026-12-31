@@ -2,7 +2,6 @@
 id: djc4w8tk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-3-pairings
 title: Round 3 Pairings
 published: '2003-09-13'
 column_slug: event-coverage

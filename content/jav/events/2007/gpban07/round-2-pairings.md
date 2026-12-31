@@ -2,7 +2,6 @@
 id: a1n77z56
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

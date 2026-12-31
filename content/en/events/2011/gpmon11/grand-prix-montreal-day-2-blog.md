@@ -2,7 +2,6 @@
 id: raj7x6yv
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-day-2-blog
 title: Grand Prix Montreal Day 2 Blog
 published: '2011-09-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y3wncgz7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-results-by-player
 title: Round 4 Results (by Player)
 published: '2000-01-01'
 column_slug: feature

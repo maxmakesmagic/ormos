@@ -2,7 +2,6 @@
 id: g20ksg8h
 kind: event
 lang: de
-path: /de/events/2018/gpdfw18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-05-04'
 column_slug: null

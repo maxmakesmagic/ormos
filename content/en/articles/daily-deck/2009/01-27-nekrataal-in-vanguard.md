@@ -2,7 +2,6 @@
 id: zcfvygf6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-27-nekrataal-in-vanguard
 title: Nekrataal in Vanguard
 published: '2009-01-27'
 column_slug: daily-deck

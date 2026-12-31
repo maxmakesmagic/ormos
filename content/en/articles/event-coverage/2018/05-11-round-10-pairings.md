@@ -2,7 +2,6 @@
 id: ts9qva0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-10-pairings
 title: Round 10 Pairings
 published: '2018-05-11'
 column_slug: event-coverage

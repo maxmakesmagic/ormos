@@ -2,7 +2,6 @@
 id: kvgecmh8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-results-9
 title: Round 10 Results
 published: null
 column_slug: event-coverage

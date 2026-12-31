@@ -2,7 +2,6 @@
 id: xptk1nby
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-10-episode-1-echoes-in-the-dark
 title: 'Episode 1: Echoes In The Dark'
 published: '2022-08-10'
 column_slug: magic-story

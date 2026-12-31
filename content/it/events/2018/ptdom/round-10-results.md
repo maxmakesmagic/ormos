@@ -2,7 +2,6 @@
 id: 18jkwfpg
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-10-results
 title: Round 10 Results
 published: '2018-05-30'
 column_slug: null

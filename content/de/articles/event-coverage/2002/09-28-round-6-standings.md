@@ -2,7 +2,6 @@
 id: 2cspav2q
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-6-standings
 title: Round 6 Standings
 published: '2002-09-28'
 column_slug: event-coverage

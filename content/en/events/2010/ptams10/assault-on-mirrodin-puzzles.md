@@ -2,7 +2,6 @@
 id: c6p6p655
 kind: event
 lang: en
-path: /en/events/2010/ptams10/assault-on-mirrodin-puzzles
 title: Assault on Mirrodin Puzzles
 published: '2010-09-04'
 column_slug: null

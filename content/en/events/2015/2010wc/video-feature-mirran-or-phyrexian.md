@@ -2,7 +2,6 @@
 id: zdf1en4d
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-mirran-or-phyrexian
 title: 'Video Feature: Mirran or Phyrexian?'
 published: '2010-12-10'
 column_slug: null

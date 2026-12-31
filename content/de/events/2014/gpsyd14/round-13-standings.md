@@ -2,7 +2,6 @@
 id: h18tyc7m
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-08-23'
 column_slug: null

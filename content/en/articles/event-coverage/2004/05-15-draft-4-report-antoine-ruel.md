@@ -2,7 +2,6 @@
 id: 8xt7pmj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-draft-4-report-antoine-ruel
 title: 'Draft 4 Report: Antoine Ruel'
 published: '2004-05-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wtzw8qws
 kind: deck
 lang: en
-path: /en/decks/mol121536-wtzw8qws
 title: Magic Online Premier Event Top 8 Decklists (mol121536)
 published: null
 event_code: null

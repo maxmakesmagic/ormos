@@ -2,7 +2,6 @@
 id: btr3nsa9
 kind: event
 lang: en
-path: /en/events/2012/lille12/grand-prix-lille-2012-trials
 title: Grand Prix Lille 2012 Trials
 published: null
 column_slug: null

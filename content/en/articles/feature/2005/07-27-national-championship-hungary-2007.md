@@ -2,7 +2,6 @@
 id: sg6q3sfm
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-27-national-championship-hungary-2007
 title: National Championship Hungary 2007
 published: '2005-07-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 82r6n5me
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

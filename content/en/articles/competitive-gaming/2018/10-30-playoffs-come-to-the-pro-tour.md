@@ -2,7 +2,6 @@
 id: f21qkwxr
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/10-30-playoffs-come-to-the-pro-tour
 title: Playoffs Come to the Pro Tour
 published: '2018-10-30'
 column_slug: competitive-gaming

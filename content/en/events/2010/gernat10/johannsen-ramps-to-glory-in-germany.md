@@ -2,7 +2,6 @@
 id: 1ssvpkvs
 kind: event
 lang: en
-path: /en/events/2010/gernat10/johannsen-ramps-to-glory-in-germany
 title: Johannsen Ramps to Glory in Germany
 published: '2010-08-22'
 column_slug: null

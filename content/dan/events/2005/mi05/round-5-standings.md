@@ -2,7 +2,6 @@
 id: 8a7cnr0d
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

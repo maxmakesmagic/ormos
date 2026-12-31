@@ -2,7 +2,6 @@
 id: d5682eqb
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-13-pairings-2
 title: Round 13 Pairings
 published: null
 column_slug: null

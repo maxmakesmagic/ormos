@@ -2,7 +2,6 @@
 id: fhwvfkys
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-20-team-standings
 title: Round 20 Team Standings
 published: null
 column_slug: event-coverage

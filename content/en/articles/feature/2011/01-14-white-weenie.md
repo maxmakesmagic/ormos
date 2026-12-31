@@ -2,7 +2,6 @@
 id: de9922jq
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-14-white-weenie
 title: White Weenie
 published: '2011-01-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t00cq89t
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-24-theros-update-bulletin-3
 title: Theros Update Bulletin
 published: '2013-09-24'
 column_slug: feature

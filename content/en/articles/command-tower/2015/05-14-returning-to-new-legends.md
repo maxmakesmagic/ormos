@@ -2,7 +2,6 @@
 id: qmdg6cgm
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/05-14-returning-to-new-legends
 title: Returning to New Legends
 published: '2015-05-14'
 column_slug: command-tower

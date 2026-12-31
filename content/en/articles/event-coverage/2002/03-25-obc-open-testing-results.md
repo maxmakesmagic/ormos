@@ -2,7 +2,6 @@
 id: 1ktbgk7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-25-obc-open-testing-results
 title: OBC Open Testing - Results
 published: '2002-03-25'
 column_slug: event-coverage

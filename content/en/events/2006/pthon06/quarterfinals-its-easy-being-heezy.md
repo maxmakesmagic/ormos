@@ -2,7 +2,6 @@
 id: rd6n907w
 kind: event
 lang: en
-path: /en/events/2006/pthon06/quarterfinals-its-easy-being-heezy
 title: 'Quarterfinals: It''s Easy Being Heezy'
 published: null
 column_slug: null

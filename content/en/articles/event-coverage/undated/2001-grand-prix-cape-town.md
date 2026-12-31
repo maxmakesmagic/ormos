@@ -2,7 +2,6 @@
 id: amq0y0er
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-cape-town
 title: 2001 Grand Prix Cape Town
 published: null
 column_slug: event-coverage

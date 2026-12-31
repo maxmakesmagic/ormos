@@ -2,7 +2,6 @@
 id: macvfnp5
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-8-ojutai-standings
 title: ROUND 8 OJUTAI STANDINGS
 published: '2015-06-13'
 column_slug: null

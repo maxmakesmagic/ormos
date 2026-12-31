@@ -2,7 +2,6 @@
 id: 9a337y6e
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/07-18-alchemy-rebalancing-for-july-18-2023
 title: Alchemy Rebalancing for July 18, 2023
 published: '2023-07-18'
 column_slug: mtg-arena

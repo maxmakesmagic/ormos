@@ -2,7 +2,6 @@
 id: rs5dqct9
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-02-01/modern-preliminary
 title: Modern Preliminary
 published: '2022-02-01'
 column_slug: null

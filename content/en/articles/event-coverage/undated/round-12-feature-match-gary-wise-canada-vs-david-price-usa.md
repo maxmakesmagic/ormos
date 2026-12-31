@@ -2,7 +2,6 @@
 id: 9ckkgrtv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-gary-wise-canada-vs-david-price-usa
 title: 'Round 12 Feature Match: Gary Wise (Canada) vs. David Price (USA)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gfhxjesz
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/final-standings
 title: FINAL STANDINGS
 published: '2016-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1e7st2p7
 kind: event
 lang: en
-path: /en/events/2009/prerelease-regional/alara-reborn-worldwide-regional-prerelease-schedule
 title: Alara Reborn Worldwide Regional Prerelease Schedule
 published: null
 column_slug: null

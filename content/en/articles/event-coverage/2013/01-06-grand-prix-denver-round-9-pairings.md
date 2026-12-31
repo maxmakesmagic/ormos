@@ -2,7 +2,6 @@
 id: e297jjmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-06-grand-prix-denver-round-9-pairings
 title: Grand Prix Denver Round 9 Pairings
 published: '2013-01-06'
 column_slug: event-coverage

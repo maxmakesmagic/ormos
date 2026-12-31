@@ -2,7 +2,6 @@
 id: zdxyyggb
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/10-31-the-great-designer-search
 title: The Great Designer Search
 published: '2006-10-31'
 column_slug: greatdesignersearch

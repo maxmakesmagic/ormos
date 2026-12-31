@@ -2,7 +2,6 @@
 id: a0t8gbjp
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-09-les-anecdotes-des-side-events
 title: Les anecdotes des side events
 published: '2008-08-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ff23fvdt
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-12-03'
 column_slug: null

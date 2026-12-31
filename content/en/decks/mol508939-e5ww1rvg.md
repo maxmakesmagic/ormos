@@ -2,7 +2,6 @@
 id: e5ww1rvg
 kind: deck
 lang: en
-path: /en/decks/mol508939-e5ww1rvg
 title: Magic Online Premier Event Top 8 Decklists (mol508939)
 published: null
 event_code: null

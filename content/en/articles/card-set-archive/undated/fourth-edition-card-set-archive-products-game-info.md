@@ -2,7 +2,6 @@
 id: srf8e292
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/fourth-edition-card-set-archive-products-game-info
 title: FOURTH EDITION - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

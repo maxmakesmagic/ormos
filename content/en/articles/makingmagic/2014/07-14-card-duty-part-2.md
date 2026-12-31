@@ -2,7 +2,6 @@
 id: 3gg125g1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/07-14-card-duty-part-2
 title: Card Duty, Part 2
 published: '2014-07-14'
 column_slug: makingmagic

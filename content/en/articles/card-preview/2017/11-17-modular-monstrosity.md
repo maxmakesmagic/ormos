@@ -2,7 +2,6 @@
 id: naf2yskr
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-17-modular-monstrosity
 title: Modular Monstrosity
 published: '2017-11-17'
 column_slug: card-preview

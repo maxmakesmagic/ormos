@@ -2,7 +2,6 @@
 id: 9tb9bmpy
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-07-grand-prixhiroshima
 title: Grand Prix–Hiroshima
 published: '2006-06-07'
 column_slug: feature

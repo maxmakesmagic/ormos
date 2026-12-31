@@ -2,7 +2,6 @@
 id: 9dqszsah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-dave-williams-vs-dan-clegg
 title: 'Round 5 Feature Match: Dave Williams vs. Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

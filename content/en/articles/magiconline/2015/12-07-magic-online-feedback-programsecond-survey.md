@@ -2,7 +2,6 @@
 id: 94aedm43
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-07-magic-online-feedback-programsecond-survey
 title: Magic Online Feedback Program—Second Survey
 published: '2015-12-07'
 column_slug: magiconline

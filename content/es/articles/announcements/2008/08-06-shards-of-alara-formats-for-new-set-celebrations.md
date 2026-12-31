@@ -2,7 +2,6 @@
 id: sn3khbdt
 kind: article
 lang: es
-path: /es/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Fragmentos de Alara - Formatos para las celebraciones de nuevas colecciones
 published: '2008-08-06'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: x08z2k37
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

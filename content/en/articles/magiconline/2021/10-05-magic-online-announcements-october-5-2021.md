@@ -2,7 +2,6 @@
 id: 9jwe3js5
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/10-05-magic-online-announcements-october-5-2021
 title: Magic Online Announcements, October 5, 2021
 published: '2021-10-05'
 column_slug: magiconline

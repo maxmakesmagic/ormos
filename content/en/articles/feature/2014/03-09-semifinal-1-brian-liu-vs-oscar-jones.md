@@ -2,7 +2,6 @@
 id: 4qkxv8yf
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-semifinal-1-brian-liu-vs-oscar-jones
 title: SEMIFINAL 1 - BRIAN LIU VS. OSCAR JONES
 published: '2014-03-09'
 column_slug: feature

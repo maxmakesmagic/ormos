@@ -2,7 +2,6 @@
 id: ehs263nk
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-14-standings
 title: Grand Prix Phoenix 2014 Coverage Round 14 Standings
 published: '2014-04-06'
 column_slug: null

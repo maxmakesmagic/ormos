@@ -2,7 +2,6 @@
 id: yjfhv10h
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-18-all-in
 title: 'Worlds 2009 Round 18: All In'
 published: '2009-11-21'
 column_slug: null

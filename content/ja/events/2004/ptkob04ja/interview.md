@@ -2,7 +2,6 @@
 id: 7kq9jgb0
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/interview
 title: 'Interview:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xz0q6c4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-8-results
 title: Round 8 Results
 published: '2004-07-24'
 column_slug: event-coverage

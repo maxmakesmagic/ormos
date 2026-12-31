@@ -2,7 +2,6 @@
 id: 8jggx92s
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-02-nymphs-of-theros
 title: Nymphs of Theros
 published: '2013-10-02'
 column_slug: feature

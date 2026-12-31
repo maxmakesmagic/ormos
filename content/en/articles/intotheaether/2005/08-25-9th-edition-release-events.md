@@ -2,7 +2,6 @@
 id: j0j2z28r
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/08-25-9th-edition-release-events
 title: 9th Edition Release Events
 published: '2005-08-25'
 column_slug: intotheaether

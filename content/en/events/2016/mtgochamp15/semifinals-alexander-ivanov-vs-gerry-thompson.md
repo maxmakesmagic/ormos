@@ -2,7 +2,6 @@
 id: ez342kjk
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/semifinals-alexander-ivanov-vs-gerry-thompson
 title: 'Semifinals: Alexander Ivanov vs. Gerry Thompson'
 published: '2016-05-15'
 column_slug: null

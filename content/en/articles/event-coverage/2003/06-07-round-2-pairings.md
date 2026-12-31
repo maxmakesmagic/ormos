@@ -2,7 +2,6 @@
 id: raq269bg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-2-pairings
 title: Round 2 Pairings
 published: '2003-06-07'
 column_slug: event-coverage

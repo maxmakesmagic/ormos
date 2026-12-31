@@ -2,7 +2,6 @@
 id: 2j790398
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/08-15-dog-days
 title: Dog Days
 published: '2007-08-15'
 column_slug: houseofcards

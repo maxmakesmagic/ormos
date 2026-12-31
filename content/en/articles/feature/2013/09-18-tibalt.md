@@ -2,7 +2,6 @@
 id: vw2cf84c
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-tibalt
 title: TIBALT
 published: '2013-09-18'
 column_slug: feature

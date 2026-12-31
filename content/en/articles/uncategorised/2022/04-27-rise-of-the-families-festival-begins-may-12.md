@@ -2,7 +2,6 @@
 id: fwnkkdn0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2022/04-27-rise-of-the-families-festival-begins-may-12
 title: Rise of the Families Festival Begins May 12!
 published: '2022-04-27'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 75282gr8
 kind: article
 lang: en
-path: /en/articles/feature/2023/11-10-planeswalkers-guide-to-the-lost-caverns-of-ixalan
 title: Planeswalker's Guide to The Lost Caverns of Ixalan
 published: '2023-11-10'
 column_slug: feature

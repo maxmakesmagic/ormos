@@ -2,7 +2,6 @@
 id: c91vrr2t
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/10-24-the-decks-of-return-to-ravnica-part-1
 title: The Decks of Return to Ravnica, Part 1
 published: '2012-10-24'
 column_slug: limitedinformation

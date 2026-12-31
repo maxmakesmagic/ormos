@@ -2,7 +2,6 @@
 id: xyr1519e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-13-quarterfinals-we-didnt-start-the-bonfire
 title: 'Quarterfinals: We Didn''t Start the Bonfire'
 published: '2012-05-13'
 column_slug: event-coverage

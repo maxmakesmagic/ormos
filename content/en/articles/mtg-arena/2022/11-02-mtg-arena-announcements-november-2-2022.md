@@ -2,7 +2,6 @@
 id: cwywcwd3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-02-mtg-arena-announcements-november-2-2022
 title: MTG Arena Announcements, November 2, 2022
 published: '2022-11-02'
 column_slug: mtg-arena

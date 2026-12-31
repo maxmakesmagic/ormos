@@ -2,7 +2,6 @@
 id: xppv2htm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-round-14-a-flash-bash
 title: 'Round 14: A Flash Bash'
 published: '2014-02-22'
 column_slug: daily-deck

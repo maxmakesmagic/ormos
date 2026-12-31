@@ -2,7 +2,6 @@
 id: 2fc6r9tr
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-chicago-1999round-9-feature-match
 title: Pro Tour-Chicago 1999Round 9 Feature Match
 published: null
 column_slug: feature

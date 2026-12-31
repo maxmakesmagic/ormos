@@ -2,7 +2,6 @@
 id: k00se0qs
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/12-10-tis-the-season
 title: '''Tis the Season'
 published: '2013-12-10'
 column_slug: seriousfun

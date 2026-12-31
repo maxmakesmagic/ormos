@@ -2,7 +2,6 @@
 id: c8f38prc
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-01-eventide-video-2-chroma
 title: 'Eventide Video #2: Chroma'
 published: '2008-07-01'
 column_slug: arcana

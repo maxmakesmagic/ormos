@@ -2,7 +2,6 @@
 id: 6a8n0150
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-gateway-top-8-tony-dobson-vs-noah-weil
 title: 'Gateway Top 8: Tony Dobson vs. Noah Weil'
 published: '2000-01-01'
 column_slug: feature

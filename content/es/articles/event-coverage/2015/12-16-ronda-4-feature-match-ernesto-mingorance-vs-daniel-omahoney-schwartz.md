@@ -2,7 +2,6 @@
 id: fs2p7wap
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-ronda-4-feature-match-ernesto-mingorance-vs-daniel-omahoney-schwartz
 title: 'Ronda 4 Feature Match: Ernesto Mingorance vs. Daniel O''Mahoney-Schwartz'
 published: '2015-12-16'
 column_slug: event-coverage

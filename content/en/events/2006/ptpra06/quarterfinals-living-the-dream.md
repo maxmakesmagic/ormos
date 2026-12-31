@@ -2,7 +2,6 @@
 id: 50v0hbfb
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/quarterfinals-living-the-dream
 title: Quarterfinals:Living the Dream
 published: null
 column_slug: null

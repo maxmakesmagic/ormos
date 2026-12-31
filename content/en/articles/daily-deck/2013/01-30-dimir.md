@@ -2,7 +2,6 @@
 id: j4q7dnne
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-30-dimir
 title: Dimir
 published: '2013-01-30'
 column_slug: daily-deck

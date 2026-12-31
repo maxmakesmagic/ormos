@@ -2,7 +2,6 @@
 id: 8f13fqtr
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-10-09'
 column_slug: null

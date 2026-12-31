@@ -2,7 +2,6 @@
 id: gtz81b82
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-2-standings
 title: Round 2 Standings
 published: '2018-08-10'
 column_slug: null

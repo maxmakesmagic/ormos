@@ -2,7 +2,6 @@
 id: v97ry8xa
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: null
 column_slug: null

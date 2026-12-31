@@ -2,7 +2,6 @@
 id: mpbm88dt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-helsinki-coverage
 title: 2000 Grand Prix Helsinki Coverage
 published: null
 column_slug: event-coverage

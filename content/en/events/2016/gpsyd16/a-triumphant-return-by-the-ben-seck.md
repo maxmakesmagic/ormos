@@ -2,7 +2,6 @@
 id: 26rmerr3
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/a-triumphant-return-by-the-ben-seck
 title: A Triumphant Return By The Ben Seck
 published: '2016-07-31'
 column_slug: null

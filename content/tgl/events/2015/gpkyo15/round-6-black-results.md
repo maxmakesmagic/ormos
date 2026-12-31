@@ -2,7 +2,6 @@
 id: 0tk884ve
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-6-black-results
 title: ROUND 6 BLACK RESULTS
 published: '2015-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0q8gybhc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/03-19-magic-and-the-married-man
 title: Magic and the Married Man
 published: '2010-03-19'
 column_slug: theweekthatwas

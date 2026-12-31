@@ -2,7 +2,6 @@
 id: 9ymn5tj9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-17-cascade-control
 title: Cascade Control
 published: '2009-06-17'
 column_slug: daily-deck

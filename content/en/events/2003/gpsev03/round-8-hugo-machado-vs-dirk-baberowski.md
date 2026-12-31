@@ -2,7 +2,6 @@
 id: 4x3929ng
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-8-hugo-machado-vs-dirk-baberowski
 title: 'Round 8: Hugo Machado vs. Dirk Baberowski'
 published: null
 column_slug: null

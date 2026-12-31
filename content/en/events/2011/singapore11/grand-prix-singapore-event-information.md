@@ -2,7 +2,6 @@
 id: jq68mzn5
 kind: event
 lang: en
-path: /en/events/2011/singapore11/grand-prix-singapore-event-information
 title: Grand Prix Singapore Event Information
 published: '2011-03-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r0egzyfj
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/10-22-frequently-asked-questions-for-mirage-take-ii
 title: 'Frequently Asked Questions for Mirage: Take II'
 published: '2005-10-22'
 column_slug: saturdayschool

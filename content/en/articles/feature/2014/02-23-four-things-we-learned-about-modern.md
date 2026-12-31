@@ -2,7 +2,6 @@
 id: tds5g3wv
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-four-things-we-learned-about-modern
 title: FOUR THINGS WE LEARNED ABOUT MODERN
 published: '2014-02-23'
 column_slug: feature

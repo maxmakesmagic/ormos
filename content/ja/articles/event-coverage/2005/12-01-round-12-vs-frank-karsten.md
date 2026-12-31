@@ -2,7 +2,6 @@
 id: 3jaa53e6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-12-vs-frank-karsten
 title: 'Round 12: 森 勝洋(東京) vs. Frank Karsten(オランダ)'
 published: '2005-12-01'
 column_slug: event-coverage

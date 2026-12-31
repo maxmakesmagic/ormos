@@ -2,7 +2,6 @@
 id: wyay8dys
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-12-standings
 title: 'Grand-Prix Sydney: Round 12 Standings'
 published: '2010-10-10'
 column_slug: null

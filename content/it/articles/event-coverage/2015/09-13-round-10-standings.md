@@ -2,7 +2,6 @@
 id: z99hbbs6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

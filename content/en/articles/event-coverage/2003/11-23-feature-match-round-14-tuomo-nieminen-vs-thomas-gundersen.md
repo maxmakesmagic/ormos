@@ -2,7 +2,6 @@
 id: j4e71vy6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-14-tuomo-nieminen-vs-thomas-gundersen
 title: 'Feature Match Round 14: Tuomo Nieminen vs Thomas Gundersen'
 published: '2003-11-23'
 column_slug: event-coverage

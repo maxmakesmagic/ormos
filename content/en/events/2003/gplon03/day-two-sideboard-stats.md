@@ -2,7 +2,6 @@
 id: ts6wx27t
 kind: event
 lang: en
-path: /en/events/2003/gplon03/day-two-sideboard-stats
 title: Day Two Sideboard Stats
 published: null
 column_slug: null

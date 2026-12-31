@@ -2,7 +2,6 @@
 id: 2ee3teer
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-7
 title: Standings Round 7
 published: '2008-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g2bt93r1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-14-pairings
 title: 'Grand-Prix Hanover: Round 14 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

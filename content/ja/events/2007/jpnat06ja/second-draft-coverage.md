@@ -2,7 +2,6 @@
 id: aw4s3r5c
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/second-draft-coverage
 title: 'Second Draft Coverage : 中村 修平'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4pfkdnmd
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

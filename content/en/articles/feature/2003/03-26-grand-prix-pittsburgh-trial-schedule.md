@@ -2,7 +2,6 @@
 id: ff7s15gf
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-26-grand-prix-pittsburgh-trial-schedule
 title: Grand Prix - Pittsburgh Trial Schedule
 published: '2003-03-26'
 column_slug: feature

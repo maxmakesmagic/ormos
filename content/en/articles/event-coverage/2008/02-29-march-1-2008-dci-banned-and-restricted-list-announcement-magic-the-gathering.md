@@ -2,7 +2,6 @@
 id: z4gjmpmv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-29-march-1-2008-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'March 1 2008 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2008-02-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ew54en7c
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

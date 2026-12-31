@@ -2,7 +2,6 @@
 id: m4b13g10
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-feature-drafting-with-adam-chambers
 title: 'Feature: Drafting with Adam Chambers'
 published: '2005-08-12'
 column_slug: event-coverage

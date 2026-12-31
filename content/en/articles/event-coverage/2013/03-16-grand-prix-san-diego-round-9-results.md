@@ -2,7 +2,6 @@
 id: zherbnkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-9-results
 title: Grand Prix San Diego Round 9 Results
 published: '2013-03-16'
 column_slug: event-coverage

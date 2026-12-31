@@ -2,7 +2,6 @@
 id: y9rgszaw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-25-round-14-masahiko-morita-vs-shu-komuro
 title: 'Round 14: Masahiko Morita vs. Shu Komuro'
 published: '2002-08-25'
 column_slug: event-coverage

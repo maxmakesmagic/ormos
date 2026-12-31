@@ -2,7 +2,6 @@
 id: 0344eqh2
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-koutarou-ootsuka
 title: Top 8 Profile：Koutarou Ootsuka
 published: '2002-06-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5wqv6ynk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-feature-wizards-of-the-cats
 title: 'Feature: Wizards of the Cats'
 published: '2011-09-03'
 column_slug: event-coverage

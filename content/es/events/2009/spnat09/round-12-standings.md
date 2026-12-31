@@ -2,7 +2,6 @@
 id: ybcc6bwc
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-12-standings
 title: Round 12 Standings
 published: '2009-07-18'
 column_slug: null

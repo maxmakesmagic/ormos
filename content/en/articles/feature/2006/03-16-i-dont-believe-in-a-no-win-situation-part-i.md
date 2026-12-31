@@ -2,7 +2,6 @@
 id: y8vdskan
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-16-i-dont-believe-in-a-no-win-situation-part-i
 title: I Don’t Believe in a No Win Situation - Part I
 published: '2006-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7dqfwv2a
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2002/10-13-runde-12-palle-poulsen-mod-matthias-jorstedt
 title: 'Runde 12: Palle Poulsen mod Matthias Jorstedt'
 published: '2002-10-13'
 column_slug: event-coverage

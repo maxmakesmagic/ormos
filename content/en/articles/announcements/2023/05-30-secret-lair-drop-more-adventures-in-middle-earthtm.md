@@ -2,7 +2,6 @@
 id: bkx9pqr0
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-30-secret-lair-drop-more-adventures-in-middle-earthtm
 title: Secret Lair Drop More Adventures in Middle-earth™
 published: '2023-05-30'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 87fd0z9v
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-15-standings
 title: 2008 Grand Prix–Denver Round 15 Standings
 published: null
 column_slug: null

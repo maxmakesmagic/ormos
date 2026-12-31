@@ -2,7 +2,6 @@
 id: nej7y5pn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-05-meddling-mage-control
 title: Meddling Mage Control
 published: '2009-06-05'
 column_slug: daily-deck

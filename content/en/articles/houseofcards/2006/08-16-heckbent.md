@@ -2,7 +2,6 @@
 id: 0z0vc6kv
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/08-16-heckbent
 title: Heckbent
 published: '2006-08-16'
 column_slug: houseofcards

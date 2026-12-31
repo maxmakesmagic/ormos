@@ -2,7 +2,6 @@
 id: w61tgys6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-02-alchemy-rebalancing-philosophy
 title: Alchemy Rebalancing Philosophy
 published: '2021-12-02'
 column_slug: mtg-arena

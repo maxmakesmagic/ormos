@@ -2,7 +2,6 @@
 id: gtkcjv8y
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-7-results-green-bracket
 title: 'Round 7: Results (Green Bracket)'
 published: null
 column_slug: null

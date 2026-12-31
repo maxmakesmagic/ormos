@@ -2,7 +2,6 @@
 id: 4jz3kwcn
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-12-shauku-and-sidar
 title: Shauku and Sidar
 published: '2008-11-12'
 column_slug: arcana

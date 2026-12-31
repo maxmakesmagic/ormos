@@ -2,7 +2,6 @@
 id: eh91n2nr
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

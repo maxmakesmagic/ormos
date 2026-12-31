@@ -2,7 +2,6 @@
 id: 56nnjq5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-06-magic-invitational-2002-seattle-magic-online
 title: Magic Invitational 2002 - Seattle (Magic Online)
 published: '2002-09-06'
 column_slug: event-coverage

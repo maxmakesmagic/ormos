@@ -2,7 +2,6 @@
 id: tc72cr2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-25-round-1-results
 title: Round 1 Results
 published: '2005-11-25'
 column_slug: event-coverage

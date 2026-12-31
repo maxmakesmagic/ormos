@@ -2,7 +2,6 @@
 id: gpzcdmf1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/07-12-pairings-for-all-rounds
 title: Pairings for All Rounds
 published: '2010-07-12'
 column_slug: event-coverage

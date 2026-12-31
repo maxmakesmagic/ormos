@@ -2,7 +2,6 @@
 id: 7pjcyhs2
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-22-wallpaper-of-the-week-bloodlord-of-vaasgoth
 title: 'Wallpaper of the Week: Bloodlord of Vaasgoth'
 published: '2011-07-22'
 column_slug: arcana

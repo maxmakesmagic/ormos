@@ -2,7 +2,6 @@
 id: r9xc4425
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-28-lightem-up
 title: Light'em Up!
 published: '2013-02-28'
 column_slug: daily-deck

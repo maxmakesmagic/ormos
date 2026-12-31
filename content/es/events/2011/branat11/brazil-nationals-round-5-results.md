@@ -2,7 +2,6 @@
 id: thh4ey0k
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-5-results
 title: Brazil Nationals Round 5 Results
 published: '2011-09-17'
 column_slug: null

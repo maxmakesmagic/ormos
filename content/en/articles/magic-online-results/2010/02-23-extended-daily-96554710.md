@@ -2,7 +2,6 @@
 id: kdeqf4wc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-23-extended-daily-96554710
 title: 'Extended Daily #96554710'
 published: '2010-02-23'
 column_slug: magic-online-results

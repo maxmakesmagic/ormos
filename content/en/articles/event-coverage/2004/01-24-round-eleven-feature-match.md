@@ -2,7 +2,6 @@
 id: x6h1r2yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-round-eleven-feature-match
 title: 'Round Eleven Feature Match:'
 published: '2004-01-24'
 column_slug: event-coverage

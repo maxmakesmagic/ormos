@@ -2,7 +2,6 @@
 id: 42vrg8g6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-pairings-by-table
 title: Round 12 Pairings (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

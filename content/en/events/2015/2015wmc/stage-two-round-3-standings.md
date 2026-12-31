@@ -2,7 +2,6 @@
 id: 61rg0sxp
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-two-round-3-standings
 title: STAGE TWO ROUND 3 STANDINGS
 published: '2015-12-13'
 column_slug: null

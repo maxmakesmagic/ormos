@@ -2,7 +2,6 @@
 id: nw9gepa1
 kind: event
 lang: en
-path: /en/events/2002/gprei02/quarterfinals-patrick-mello-vs-anton-jonsson
 title: 'Quarterfinals: Patrick Mello vs. Anton Jonsson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ktefgnc0
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-scott-richards
 title: 'Magic Invitational Report: Scott Richards'
 published: '2001-12-07'
 column_slug: null

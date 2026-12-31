@@ -2,7 +2,6 @@
 id: srrnpz80
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/07-27-grand-prix-calgary-round-8-results
 title: Grand Prix Calgary Round 8 Results
 published: '2013-07-27'
 column_slug: event-coverage

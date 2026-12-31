@@ -2,7 +2,6 @@
 id: 2g4dgmcm
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-18-leadership-and-team-management-a-theoretical-approach
 title: Leadership and Team Management – A Theoretical Approach
 published: '2009-05-18'
 column_slug: feature

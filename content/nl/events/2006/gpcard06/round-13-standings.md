@@ -2,7 +2,6 @@
 id: bbsaev0y
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pzfy2f54
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-09-14/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-09-14'
 column_slug: null

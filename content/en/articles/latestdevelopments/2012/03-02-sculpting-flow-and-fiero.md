@@ -2,7 +2,6 @@
 id: 23qd05nq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/03-02-sculpting-flow-and-fiero
 title: Sculpting Flow and Fiero
 published: '2012-03-02'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: daf334mh
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-4-pairings-by-table
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: feature

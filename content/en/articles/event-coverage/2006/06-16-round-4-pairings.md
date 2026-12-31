@@ -2,7 +2,6 @@
 id: dwn9v10k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-4-pairings
 title: Round 4 Pairings
 published: '2006-06-16'
 column_slug: event-coverage

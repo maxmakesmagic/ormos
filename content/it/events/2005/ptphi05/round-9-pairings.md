@@ -2,7 +2,6 @@
 id: xf2h3vry
 kind: event
 lang: it
-path: /it/events/2005/ptphi05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

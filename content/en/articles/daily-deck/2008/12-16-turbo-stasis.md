@@ -2,7 +2,6 @@
 id: 6p5744mf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-16-turbo-stasis
 title: Turbo Stasis
 published: '2008-12-16'
 column_slug: daily-deck

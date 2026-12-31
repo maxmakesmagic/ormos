@@ -2,7 +2,6 @@
 id: 312qa6qr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-29-modern-death-cloud
 title: Modern Death Cloud
 published: '2015-05-29'
 column_slug: daily-deck

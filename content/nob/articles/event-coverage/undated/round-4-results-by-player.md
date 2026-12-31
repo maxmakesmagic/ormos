@@ -2,7 +2,6 @@
 id: 4v5nwe49
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-4-results-by-player
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

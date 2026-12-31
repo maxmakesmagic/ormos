@@ -2,7 +2,6 @@
 id: f2dfzf9k
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-5-zvi-mowshowitz-vs-kai-budde
 title: 'Round 5: Zvi Mowshowitz vs. Kai Budde'
 published: null
 column_slug: null

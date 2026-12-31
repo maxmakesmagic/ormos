@@ -2,7 +2,6 @@
 id: d9naabrb
 kind: deck
 lang: en
-path: /en/decks/mol348092-d9naabrb
 title: Magic Online Premier Event Top 8 Decklists (mol348092)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: xp9ns2jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-21-pro-toursan-diego-standard-public-event-top-8-decklists-2
 title: Pro Tour–San Diego Standard Public Event Top 8 Decklists
 published: '2010-02-21'
 column_slug: event-coverage

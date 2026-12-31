@@ -2,7 +2,6 @@
 id: 8qx9fqag
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/obc-breakdown
 title: OBC Breakdown
 published: null
 column_slug: null

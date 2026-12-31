@@ -2,7 +2,6 @@
 id: 1w0ykv4d
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

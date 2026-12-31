@@ -2,7 +2,6 @@
 id: 1qmsz9cp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/06-26-making-your-quota
 title: Making Your Quota
 published: '2007-06-26'
 column_slug: limitedinformation

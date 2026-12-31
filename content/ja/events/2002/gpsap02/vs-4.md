@@ -2,7 +2,6 @@
 id: hahtv2p9
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/vs-4
 title: '準々決勝: 中村聡 vs. 鹿田暢亮'
 published: null
 column_slug: null

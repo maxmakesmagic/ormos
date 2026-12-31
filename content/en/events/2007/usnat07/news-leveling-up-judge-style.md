@@ -2,7 +2,6 @@
 id: t9fkypga
 kind: event
 lang: en
-path: /en/events/2007/usnat07/news-leveling-up-judge-style
 title: 'News: Leveling Up, Judge Style'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2ej40wtj
 kind: deck
 lang: en
-path: /en/decks/top-16-standard-decklists-2ej40wtj
 title: Top 16 Standard Decklists
 published: 2018-09-02
 event_code: null

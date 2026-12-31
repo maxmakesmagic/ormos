@@ -2,7 +2,6 @@
 id: szbac713
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-coverage-of-grand-prix-las-vegas-day-2
 title: Coverage of Grand Prix Las Vegas Day 2
 published: '2013-06-23'
 column_slug: event-coverage

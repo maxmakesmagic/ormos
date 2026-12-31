@@ -2,7 +2,6 @@
 id: tv9ayjbj
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/02-11-lightning-bolt
 title: Lightning Bolt
 published: '2016-02-11'
 column_slug: wallpapers

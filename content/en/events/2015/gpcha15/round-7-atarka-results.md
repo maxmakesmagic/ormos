@@ -2,7 +2,6 @@
 id: gaj30pzr
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-7-atarka-results
 title: ROUND 7 ATARKA RESULTS
 published: '2015-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k8ag1vyb
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/04-07-might-i-suggest-a-celestial-colonnade
 title: Might I Suggest a Celestial Colonnade?
 published: '2011-04-07'
 column_slug: top-decks

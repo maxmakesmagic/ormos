@@ -2,7 +2,6 @@
 id: wwb641y7
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/02-16-draft-simulator-2-16-2009
 title: 'Draft Simulator: 2/16/2009'
 published: '2009-02-16'
 column_slug: draft-simulator

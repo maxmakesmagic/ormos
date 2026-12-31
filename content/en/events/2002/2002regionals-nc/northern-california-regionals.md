@@ -2,7 +2,6 @@
 id: h2zf7991
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-nc/northern-california-regionals
 title: Northern California Regionals
 published: null
 column_slug: null

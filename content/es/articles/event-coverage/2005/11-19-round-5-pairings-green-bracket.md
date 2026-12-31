@@ -2,7 +2,6 @@
 id: 4c2zfrk8
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-5-pairings-green-bracket
 title: Round 5 Pairings (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

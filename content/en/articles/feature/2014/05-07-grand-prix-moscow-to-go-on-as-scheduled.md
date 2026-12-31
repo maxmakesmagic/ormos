@@ -2,7 +2,6 @@
 id: q14n6dzg
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-07-grand-prix-moscow-to-go-on-as-scheduled
 title: Grand Prix Moscow to go on as Scheduled
 published: '2014-05-07'
 column_slug: feature

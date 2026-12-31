@@ -2,7 +2,6 @@
 id: h89bm8fs
 kind: event
 lang: en
-path: /en/events/2014/gptai14/bubble-match-reports
 title: Bubble Match Reports
 published: '2014-07-26'
 column_slug: null

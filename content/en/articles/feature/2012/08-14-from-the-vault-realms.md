@@ -2,7 +2,6 @@
 id: 4sh1xpqj
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-14-from-the-vault-realms
 title: 'From the Vault: Realms'
 published: '2012-08-14'
 column_slug: feature

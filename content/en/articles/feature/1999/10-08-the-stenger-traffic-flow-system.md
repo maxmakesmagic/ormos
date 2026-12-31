@@ -2,7 +2,6 @@
 id: hy2p4kjt
 kind: article
 lang: en
-path: /en/articles/feature/1999/10-08-the-stenger-traffic-flow-system
 title: The Stenger Traffic Flow System
 published: '1999-10-08'
 column_slug: feature

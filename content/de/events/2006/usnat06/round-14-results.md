@@ -2,7 +2,6 @@
 id: zxs79cwa
 kind: event
 lang: de
-path: /de/events/2006/usnat06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

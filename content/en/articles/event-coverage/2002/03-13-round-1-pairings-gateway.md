@@ -2,7 +2,6 @@
 id: 67wnp2z7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-round-1-pairings-gateway
 title: Round 1 Pairings - Gateway
 published: '2002-03-13'
 column_slug: event-coverage

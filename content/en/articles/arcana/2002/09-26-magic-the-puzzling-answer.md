@@ -2,7 +2,6 @@
 id: p27v5p8t
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-26-magic-the-puzzling-answer
 title: 'Magic: The Puzzling answer'
 published: '2002-09-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: csr4dxfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-finals-tom-martell-vs-philip-yam
 title: Finals – Tom Martell vs. Philip Yam
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n838b0hp
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-08-23/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-08-23'
 column_slug: null

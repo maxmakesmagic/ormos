@@ -2,7 +2,6 @@
 id: k6rhkrfd
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/finals-christian-calcano-white-black-v-alexander-hayne-24-red-white
 title: 'Finals: Christian Calcano (White-Black) v. Alexander Hayne (24) (Red-White)'
 published: '2015-05-10'
 column_slug: null

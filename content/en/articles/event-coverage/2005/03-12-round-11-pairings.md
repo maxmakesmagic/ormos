@@ -2,7 +2,6 @@
 id: jryr1cs0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-round-11-pairings
 title: Round 11 Pairings
 published: '2005-03-12'
 column_slug: event-coverage

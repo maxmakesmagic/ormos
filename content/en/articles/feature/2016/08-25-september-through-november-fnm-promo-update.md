@@ -2,7 +2,6 @@
 id: 4ddxnbre
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-25-september-through-november-fnm-promo-update
 title: September Through November FNM Promo Update
 published: '2016-08-25'
 column_slug: feature

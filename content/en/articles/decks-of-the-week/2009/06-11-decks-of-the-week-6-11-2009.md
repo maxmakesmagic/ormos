@@ -2,7 +2,6 @@
 id: 5ecdsamn
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/06-11-decks-of-the-week-6-11-2009
 title: 'Decks of the Week: 6/11/2009'
 published: '2009-06-11'
 column_slug: decks-of-the-week

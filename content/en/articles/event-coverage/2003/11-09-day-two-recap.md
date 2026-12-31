@@ -2,7 +2,6 @@
 id: z777qpqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-day-two-recap
 title: Day Two Recap
 published: '2003-11-09'
 column_slug: event-coverage

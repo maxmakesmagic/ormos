@@ -2,7 +2,6 @@
 id: 8ftqh1dk
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-20-team-standings
 title: Round 20 Team Standings
 published: null
 column_slug: null

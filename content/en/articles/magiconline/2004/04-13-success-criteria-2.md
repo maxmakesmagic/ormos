@@ -2,7 +2,6 @@
 id: 171n6fnv
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/04-13-success-criteria-2
 title: Success Criteria
 published: '2004-04-13'
 column_slug: magiconline

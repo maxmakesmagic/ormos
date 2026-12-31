@@ -2,7 +2,6 @@
 id: gfr6xa8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-coverage-round-8-pairings
 title: Magic Online Championship Coverage Round 8 Pairings
 published: '2014-03-29'
 column_slug: event-coverage

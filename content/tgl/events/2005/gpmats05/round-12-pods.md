@@ -2,7 +2,6 @@
 id: yfkc7qf3
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

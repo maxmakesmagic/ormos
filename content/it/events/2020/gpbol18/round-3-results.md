@@ -2,7 +2,6 @@
 id: qqvbk0zf
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-3-results
 title: Round 3 Results
 published: '2018-04-24'
 column_slug: null

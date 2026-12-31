@@ -2,7 +2,6 @@
 id: zx0fv9w2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-11-antoine-ruel-vs-raphael-levy
 title: 'Round 11: Antoine Ruel vs. Raphael Levy'
 published: '2002-12-01'
 column_slug: event-coverage

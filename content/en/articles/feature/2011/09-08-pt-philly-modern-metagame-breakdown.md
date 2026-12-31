@@ -2,7 +2,6 @@
 id: er0350pw
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-08-pt-philly-modern-metagame-breakdown
 title: PT Philly Modern Metagame Breakdown
 published: '2011-09-08'
 column_slug: feature

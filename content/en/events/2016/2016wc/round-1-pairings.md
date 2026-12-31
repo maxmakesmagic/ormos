@@ -2,7 +2,6 @@
 id: 0sdtdsra
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-09-01'
 column_slug: null

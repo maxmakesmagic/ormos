@@ -2,7 +2,6 @@
 id: h8mnby12
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-philadelphia-united-states
 title: Philadelphia, United States
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists
