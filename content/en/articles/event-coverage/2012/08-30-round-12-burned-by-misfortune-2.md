@@ -42,14 +42,6 @@ archive_source:
   template: drupal
   sha256: 9aad68269482eebbf8baa1920ed9d7e7f472711df80959709f580bd3c339c8fa
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: Semifinals:%0AJon%20Finkel%20%0Avs.%0AShouta%20Yasooka
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - 'Semifinals: Jon Finkel vs. Shouta Yasooka'
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -62,7 +54,7 @@ render_recovery:
 
 ## Paulo Vitor Damo da Rosa (Zoo) vs. Martin Juza (Jund)
 
-Semifinals: Jon Finkel vs. Shouta Yasooka
+[Semifinals: Jon Finkel vs. Shouta Yasooka](/en/events/2012/tpc12/semifinals-the-vial-files)
 
 With so many people on 18 points, there was a ton of math involved prior to the round as players scrambled to figure out if they were still live for the Top 4. Martin Juza and Paulo Vitor Damo da Rosa were each among the cluster of players vying for one of those final spots.
 

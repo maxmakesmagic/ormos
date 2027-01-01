@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-05-18 12:17:53+00'
   template: drupal
   sha256: 41c3a71b882423c6eaea46bfe74f45786cb580803628cd8b5915cdd896bfa433
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/RavnicaTrailer.asp',%20480,%20320);
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 ### September 30, 2005
 
@@ -243,7 +236,7 @@ render_recovery:
 
 **A:** From **Brady Dommermuth**, **Magic** Creative Director
 
-"**RAV-nih-kuh**. We're told that "ravnica" is a Croatian word pronouned "rav-NEETS-uh," but in **Magic's** case, "Ravnica" is "RAV-nih-kuh." In fact, you can hear Michael Dorn's mellifluous voice pronounce "Ravnica" in the animated teaser for the set, available here. "
+"**RAV-nih-kuh**. We're told that "ravnica" is a Croatian word pronouned "rav-NEETS-uh," but in **Magic's** case, "Ravnica" is "RAV-nih-kuh." In fact, you can hear Michael Dorn's mellifluous voice pronounce "Ravnica" in the animated teaser for the set, available [here](/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f). "
 
   
 

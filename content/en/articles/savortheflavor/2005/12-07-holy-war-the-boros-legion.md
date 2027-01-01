@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:makeWinXY(
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - the Ravnica trailer
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:alert("Not implemented yet (newwindow)");
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -121,7 +114,7 @@ Let's take a look at the Boros chain of command, starting at the top and working
 
 |
 
-<table><tbody><tr><td><p><b>7. Section Commander</b><br> There are 10 section commanders, one for each of the districts of Rav. </p></td><td><p><i>Each of Ravnica's ten districts is guarded by a Sentinel Titan, a colossal statue that can be “activated” by a Boros or Wojek of power band 7 or higher. A Sentinel Titan can be seen in action in <a>the Ravnica trailer</a> as well as on the promo poster below. (note, Characters are not depicted to scale in the poster; the Titans are over 50' tall.)</i></p></td></tr></tbody></table>
+<table><tbody><tr><td><p><b>7. Section Commander</b><br> There are 10 section commanders, one for each of the districts of Rav. </p></td><td><p><i>Each of Ravnica's ten districts is guarded by a Sentinel Titan, a colossal statue that can be “activated” by a Boros or Wojek of power band 7 or higher. A Sentinel Titan can be seen in action in <a href="/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f">the Ravnica trailer</a> as well as on the promo poster below. (note, Characters are not depicted to scale in the poster; the Titans are over 50' tall.)</i></p></td></tr></tbody></table>
 
 |
 

@@ -57,14 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: https://<em>Magic</em>.wizards.com/en/events/coverage/gppra18/trial-winning-decklists-grand-prix-prague-2018-2018-08-25
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - GPT winners
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://clips.twitch.tv/embed?clip=InterestingSpotlessGrouseDogFace&autoplay=false
@@ -176,7 +168,7 @@ Argentinian Luis Salvatto might be in third place, but since he has only a few p
 
 # Old Decks...
 
-With almost 2,000 players it's hard to get an exact picture of the entire metagame. But the usual suspects were out in full force. After browsing the tournament tables for 8 rounds if I had to give a guess I would say that Five-color Humans, Tron and Blue-White Control were the most common decks. Naya Burn also seemed to have fixed seating at the top tables, and Hardened Scaled Affinity decks were making quite a showing as well. Some of the top players hade also tried to improve the archtype by splashing additional colors, like Ben Seck, who opted for a Black splash or Marco Carvalho who was running Blue. With a format as diverse as Modern any selection of deck lists gives a grasp of what to expect in any given field. So the GPT winnersfrom Friday can serve as a sampler of the field here in Prague. We do however hope to do a full metagame breakdown of the decks that makes Day Two.
+With almost 2,000 players it's hard to get an exact picture of the entire metagame. But the usual suspects were out in full force. After browsing the tournament tables for 8 rounds if I had to give a guess I would say that Five-color Humans, Tron and Blue-White Control were the most common decks. Naya Burn also seemed to have fixed seating at the top tables, and Hardened Scaled Affinity decks were making quite a showing as well. Some of the top players hade also tried to improve the archtype by splashing additional colors, like Ben Seck, who opted for a Black splash or Marco Carvalho who was running Blue. With a format as diverse as Modern any selection of deck lists gives a grasp of what to expect in any given field. So the [GPT winners](/en/decks/trial-winning-decklists-of-grand-prix-prague-2018-ys2e5w5v) from Friday can serve as a sampler of the field here in Prague. We do however hope to do a full metagame breakdown of the decks that makes Day Two.
 
 # ... And New
 

@@ -289,14 +289,6 @@ render_recovery:
   - Rootwalla
   - Trygon Predator
   occurrences: 630
-- code: unsupported_link
-  element: a
-  target: 'link: http://www.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcol10/welcome#1'
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Grand Prix Trial winning deck lists
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>EVENT COVERAGE</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <ul>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#13">Feature Match Round 9</a>: <div>Brian Arnoldy vs. Caleb Durward</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#12">Feature Match Round 8</a>: <div>Ben Lundquist vs. Alex Bertoncini</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#11">Feature Match Round 7</a>: <div>Brett Blackman vs. Tommy Kolowith</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#10">Video Feature</a>: <div>Deck Primer - CounterTop</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#9">Saturday, 5:15 p.m.</a>: Public Events <div>&quot;Just how you like it&quot;</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#8">Feature Match Round 6</a>: <div>Noah Swartz vs. Gabe Walls</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#7">Feature Match Round 5</a>: &quot;How many cards do you have?&quot; <div>Kyle Boggemes vs. Josh Utter-Leyton</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#6">Feature Match Round 4</a>: <div>Brad Nelson vs. Adam Yurchick</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#5">Saturday, 2:30 p.m.</a>&#10;          <div>The Variety of Legacy</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#4">Feature Match </a>&#10;          <div>Steve Sadin and Cory Deroos</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#3">Saturday, 12:30 p.m.</a>&#10;          <div>Dealing with Legacy</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#2">Saturday, 12:00 p.m.</a>&#10;          <div>Quick Hits: Dealer Talk</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#1">Saturday, 9:30 a.m.</a>&#10;          <div>Trial and Error</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/columbus10/grand-prixcolumbus-event-information">Info</a>: Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -305,7 +297,7 @@ render_recovery:
   
   
   
-*   **Saturday, 9:30 a.m. – Trial and Error**
+*   **<span id="1">Saturday, 9:30 a.m. – Trial and Error</span>**
 
     *by Event Coverage Staff*
 
@@ -1049,7 +1041,7 @@ Sadin did some math, checked that Deroos had no cards, and then attacked with ev
 
 More so than any other format, Legacy gives players options. With a card pool that spans the entire history of **Magic**, new decks and old cards are always threatening to step back into the limelight. And with the banning of Mystical Tutor, Grand Prix Columbus is one of the most diverse tournaments in terms of viable deck choices in recent memory.
 
-A quick scan of the top tables and the Grand Prix Trial winning deck lists reveals nearly 20 viable decks.
+A quick scan of the top tables and the [Grand Prix Trial winning deck lists](#1) reveals nearly 20 viable decks.
 
 Goblins, Merfolk and Zoo looked to be battling it out for the most popular decks among the top 50 or so tables, but they faced some steep competition from some known and unknown decks.
 

@@ -55,14 +55,7 @@ archive_source:
   captured_at: '2022-05-26 04:11:54+00'
   template: drupal
   sha256: 753d1d9638f8bc0ef31ff671d8674a7ca41e9cb01fe81baf873f716e13a74c8c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/RavnicaTrailer.asp',%20480,%20320);
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - the Ravnica trailer
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -146,7 +139,7 @@ Battle tactics and war strategy are the bread and butter of the CGs. [Master War
 
 There are 10 section commanders, one for each of the districts of Rav.
 
-*Each of Ravnica's ten districts is guarded by a Sentinel Titan, a colossal statue that can be “activated” by a Boros or Wojek of power band 7 or higher. A Sentinel Titan can be seen in action in the Ravnica trailer as well as on the promo poster below. (note, Characters are not depicted to scale in the poster; the Titans are over 50' tall.)*
+*Each of Ravnica's ten districts is guarded by a Sentinel Titan, a colossal statue that can be “activated” by a Boros or Wojek of power band 7 or higher. A Sentinel Titan can be seen in action in [the Ravnica trailer](/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f) as well as on the promo poster below. (note, Characters are not depicted to scale in the poster; the Titans are over 50' tall.)*
 
 ![](https://i.ormos.uk/e9/a1/e9a1a8386aed75940ad90ffcab09e7c9c82ddc927849351cc8aa3a7d860e9c5d.jpg)
 

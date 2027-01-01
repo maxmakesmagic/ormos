@@ -77,29 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:makeWinXY('/magic/images/mtgcom/fcpics/taste/mc1_serra1.jpg',273,361);
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Card 43.9
-  - '43.9'
-  occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/images/mtgcom/fcpics/taste/mc1_hippie1.jpg',273,361);
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Card 141.9
-  - '141.9'
-  occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/images/mtgcom/fcpics/taste/mc1_nekrataal1.jpg',273,361);
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Card 149.9
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:makeWinXY('/company/emailtoauthor.asp?author=Matt%20Cavotta&amp;headline=Taste%20the%20Magic',500,455);
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -116,15 +93,15 @@ Welcome to the inaugural installment of **Taste the Magic**. Before I get into w
 
 **Game A**
 
-It is my turn, and I attempt to take points away from you with Card 43.9. It is one of many cards that are In-Play Interactive (henceforth IPI). Card 43.9 has a special quality that allows it to maintain a defensive position even after taking points, while most IPI cards must be tilted sideways and remain inactive until their controller’s next turn. Strong! This makes it an easy decision to utilize 43.9 in this way. You have an IPI card, Card 141.9, in play that can prevent Card 43.9 from reducing your points.
+It is my turn, and I attempt to take points away from you with [Card 43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg). It is one of many cards that are In-Play Interactive (henceforth IPI). [Card 43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) has a special quality that allows it to maintain a defensive position even after taking points, while most IPI cards must be tilted sideways and remain inactive until their controller’s next turn. Strong! This makes it an easy decision to utilize [43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) in this way. You have an IPI card, [Card 141.9](https://i.ormos.uk/0b/09/0b09157f3953fcbb4d2c356ff8df33a642f1925bcd027109776a1c11f438ae1a.jpg), in play that can prevent [Card 43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) from reducing your points.
 
 ![](https://i.ormos.uk/1e/b8/1eb80f7850533e8aa8efdfecca72a1db043984f70209b5408c8adf16d48c4526.jpg)
 
-However, 43.9 has numerical interplay statistics of 4 and 4 - superior to Card 141.9’s 2 and 2. Card 43.9 would overmatch 141.9 and you would have to put it into your discard pile. Card 141.9 has a powerful ability to force an opponent to discard a card at random when it reduces that opponent’s points. It would be a waste to sacrifice this potent card, so you choose to allow 43.9 to take away 4 of your 20 points. Card 43.9 remains upright and I pass the turn to you.
+However, [43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) has numerical interplay statistics of 4 and 4 - superior to [Card 141.9](https://i.ormos.uk/0b/09/0b09157f3953fcbb4d2c356ff8df33a642f1925bcd027109776a1c11f438ae1a.jpg)’s 2 and 2. Card [43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) would overmatch [141.9](https://i.ormos.uk/0b/09/0b09157f3953fcbb4d2c356ff8df33a642f1925bcd027109776a1c11f438ae1a.jpg) and you would have to put it into your discard pile. Card [141.9](https://i.ormos.uk/0b/09/0b09157f3953fcbb4d2c356ff8df33a642f1925bcd027109776a1c11f438ae1a.jpg) has a powerful ability to force an opponent to discard a card at random when it reduces that opponent’s points. It would be a waste to sacrifice this potent card, so you choose to allow [43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) to take away 4 of your 20 points. [Card 43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) remains upright and I pass the turn to you.
 
 ![](https://i.ormos.uk/19/4d/194da544a0d6b0feee4d6757b254f64144d578068520930fdbcf71604c73e986.jpg)
 
-We each have one IPI card in play, along with some resource cards, and one more card in hand. Card 43.9 clearly gives me the advantage with regard to the cards in play, and I have another one in my hand. Undaunted, you confidently tilt 4 of your resource cards sideways and play the dreaded IPI Card 149.9! Card 149.9, like 141.9, has inferior interplay statistics to Card 43.9\- but it has a powerful strategic affect when it is played - it forces me to put one of my IPI cards into my discard pile! Wow, that’s a beating.
+We each have one IPI card in play, along with some resource cards, and one more card in hand. [Card 43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg) clearly gives me the advantage with regard to the cards in play, and I have another one in my hand. Undaunted, you confidently tilt 4 of your resource cards sideways and play the dreaded IPI [Card 149.9](https://i.ormos.uk/5c/88/5c8868dd27269ca8266b98f3faeea6896dd4e3bd7dcba167b395def698c46043.jpg)! [Card 149.9](https://i.ormos.uk/5c/88/5c8868dd27269ca8266b98f3faeea6896dd4e3bd7dcba167b395def698c46043.jpg), like [141.9](https://i.ormos.uk/0b/09/0b09157f3953fcbb4d2c356ff8df33a642f1925bcd027109776a1c11f438ae1a.jpg), has inferior interplay statistics to [Card 43.9](https://i.ormos.uk/e6/d8/e6d84d6c5fffef119bca985a3574942a06901caf49427f560ee35c06112fa092.jpg)\- but it has a powerful strategic affect when it is played - it forces me to put one of my IPI cards into my discard pile! Wow, that’s a beating.
 
 ![](https://i.ormos.uk/5e/98/5e982fa298f5694ad5aadd1ab4174d8f084c29d26150a4bd5b415baa35f88389.jpg)
 

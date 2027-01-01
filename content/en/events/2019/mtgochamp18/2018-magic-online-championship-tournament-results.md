@@ -43,14 +43,6 @@ archive_source:
   template: drupal
   sha256: bde0fbbedc9db9594dcfbaf72df25d8987bc4dd45d10500811f471f5050e5915
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://Results:%20https://magic.wizards.com/en/events/coverage/mtgochamp18/round-11-results
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - '11'
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Pairings, Results, and Standings
@@ -69,7 +61,7 @@ RESULTS
 
 DAY ONE:  [1](/en/events/2019/mtgochamp18/round-1-results)    [2](/en/events/2019/mtgochamp18/round-2-results)    [3](/en/events/2019/mtgochamp18/round-3-results)    [4](/en/events/2019/mtgochamp18/round-4-results)    [5](/en/events/2019/mtgochamp18/round-5-results)    [6](/en/events/2019/mtgochamp18/round-6-results)    [7](/en/events/2019/mtgochamp18/round-7-results) 
 
-DAY TWO:  [8](/en/events/2019/mtgochamp18/round-8-results)    [9](/en/events/2019/mtgochamp18/round-9-results)    [10](/en/events/2019/mtgochamp18/round-10-results)    11    [12](/en/events/2019/mtgochamp18/round-12-results)    [13](/en/events/2019/mtgochamp18/round-13-results)    [14](/en/events/2019/mtgochamp18/round-14-results) 
+DAY TWO:  [8](/en/events/2019/mtgochamp18/round-8-results)    [9](/en/events/2019/mtgochamp18/round-9-results)    [10](/en/events/2019/mtgochamp18/round-10-results)    [11](/en/events/2019/mtgochamp18/round-11-results)    [12](/en/events/2019/mtgochamp18/round-12-results)    [13](/en/events/2019/mtgochamp18/round-13-results)    [14](/en/events/2019/mtgochamp18/round-14-results)
 
 STANDINGS
 

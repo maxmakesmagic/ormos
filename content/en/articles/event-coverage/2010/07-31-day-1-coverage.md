@@ -49,14 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: link:%20http://www.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcol10/welcome#1
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Grand Prix Trial winning deck lists
-  occurrences: 1
 ---
 ## EVENT COVERAGE
 
@@ -144,7 +136,7 @@ render_recovery:
 
   
 
-## Saturday, 9:30 a.m. – Trial and Error
+## <span id="1">Saturday, 9:30 a.m. – Trial and Error</span>
 
 *by Event Coverage Staff*
 
@@ -938,7 +930,7 @@ Sadin did some math, checked that Deroos had no cards, and then attacked with ev
 
 More so than any other format, Legacy gives players options. With a card pool that spans the entire history of **Magic**, new decks and old cards are always threatening to step back into the limelight. And with the banning of [Mystical Tutor](https://web.archive.org/web/20100731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor), Grand Prix Columbus is one of the most diverse tournaments in terms of viable deck choices in recent memory.
 
-A quick scan of the top tables and the Grand Prix Trial winning deck lists reveals nearly 20 viable decks.
+A quick scan of the top tables and the [Grand Prix Trial winning deck lists](#1) reveals nearly 20 viable decks.
 
 Goblins, Merfolk and Zoo looked to be battling it out for the most popular decks among the top 50 or so tables, but they faced some steep competition from some known and unknown decks.
 

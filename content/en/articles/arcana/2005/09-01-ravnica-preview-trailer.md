@@ -83,14 +83,6 @@ render_recovery:
   - Macromedia Flash player
   - Quicktime
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY(
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Ravnica Preview Trailer
-  - Scenes from the Ravnica preview trailer
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -100,9 +92,9 @@ It's only four days until *Ravnica: City of Guilds* previews officially begin he
 
 *(You'll need Macromedia Flash player or Quicktime installed for your browser.)*
 
-<table><tbody><tr><td></td><td><a><i>Ravnica</i> Preview Trailer</a> (High or low bandwidth Flash)</td></tr><tr><td></td><td><a href="https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4"><i>Ravnica</i> Preview Trailer</a> (15 MB zipped Quicktime .MOV)</td></tr></tbody></table>
+<table><tbody><tr><td></td><td><a href="/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f"><i>Ravnica</i> Preview Trailer</a> (<a href="/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f">High</a> or <a href="/flash/70042c4fb69d02073dd24ef99a00c963752cf0c7b3ef1254ec558e681dc571a1">low</a> bandwidth Flash)</td></tr><tr><td></td><td><a href="https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4"><i>Ravnica</i> Preview Trailer</a> (15 MB zipped Quicktime .MOV)</td></tr></tbody></table>
 
 This preview trailer is just one feature offered as part of the new *Ravnica: City of Guilds* mini-site, which also brings you a growing collection of information about Ravnica's guilds, previews of *Ravnica* card art, and the ever-popular Orb of Insight. [Check it out.](https://web.archive.org/web/20080514054733/http://www.wizards.com/default.asp?x=magic/ravnica/home)
 
-![Ravnica: City of Guilds preview trailer](https://i.ormos.uk/fb/3b/fb3b10a691c24b64e10a2d5fafabdba0ba8c20ce062ed901441630710fd01bb0.jpg)  
-*Scenes from the Ravnica preview trailer*
+[![Ravnica: City of Guilds preview trailer](https://i.ormos.uk/fb/3b/fb3b10a691c24b64e10a2d5fafabdba0ba8c20ce062ed901441630710fd01bb0.jpg)\
+*Scenes from the Ravnica preview trailer*](/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f)

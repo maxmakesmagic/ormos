@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2008-05-03 20:41:05+00'
   template: classic_asp
   sha256: adaebf7df7a48016c2a64e9aadab8a223a2f4a41de46b2e28a977ba2ff009caf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:makeWinXY('/magic/RavnicaTrailer.asp', 480, 320);
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Ravnica Preview Trailer
-  - Scenes from the Ravnica preview trailer
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
@@ -82,9 +74,9 @@ It's only four days until *Ravnica: City of Guilds* previews officially begin he
 
 *(You'll need [Macromedia Flash player](http://www.macromedia.com/go/getflashplayer) or [Quicktime](http://www.apple.com/quicktime) installed for your browser.)*
 
-<table><tbody><tr><td><img alt="Macromedia Flash logo" src="https://i.ormos.uk/55/f7/55f73e70186e9b2eaa8ad0acf06e2861886fb8a8ea9561da46a9dd2673e80ad5.jpg"></td>&#10;<td><a><i>Ravnica</i> Preview Trailer</a> (High or low bandwidth Flash)</td>&#10;</tr>&#10;<tr><td><img alt="Quicktime logo" src="https://i.ormos.uk/37/e9/37e9332c1d2f26cf1d5bb81e3e251683084b044c85817a51b0c3849039287f54.jpg"></td>&#10;<td><a href="https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4"><i>Ravnica</i> Preview Trailer</a> (15 MB zipped Quicktime .MOV)</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img alt="Macromedia Flash logo" src="https://i.ormos.uk/55/f7/55f73e70186e9b2eaa8ad0acf06e2861886fb8a8ea9561da46a9dd2673e80ad5.jpg"></td>&#10;<td><a href="/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f"><i>Ravnica</i> Preview Trailer</a> (<a href="/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f">High</a> or <a href="/flash/70042c4fb69d02073dd24ef99a00c963752cf0c7b3ef1254ec558e681dc571a1">low</a> bandwidth Flash)</td>&#10;</tr>&#10;<tr><td><img alt="Quicktime logo" src="https://i.ormos.uk/37/e9/37e9332c1d2f26cf1d5bb81e3e251683084b044c85817a51b0c3849039287f54.jpg"></td>&#10;<td><a href="https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4"><i>Ravnica</i> Preview Trailer</a> (15 MB zipped Quicktime .MOV)</td>&#10;</tr>&#10;</tbody></table>
 
 This preview trailer is just one feature offered as part of the new *Ravnica: City of Guilds* mini-site, which also brings you a growing collection of information about Ravnica's guilds, previews of *Ravnica* card art, and the ever-popular Orb of Insight. [Check it out.](https://web.archive.org/web/20080514054733/http://www.wizards.com/default.asp?x=magic/ravnica/home)
 
-![Ravnica: City of Guilds preview trailer](https://i.ormos.uk/fb/3b/fb3b10a691c24b64e10a2d5fafabdba0ba8c20ce062ed901441630710fd01bb0.jpg "Ravnica: City of Guilds preview trailer")  
-*Scenes from the Ravnica preview trailer*
+[![Ravnica: City of Guilds preview trailer](https://i.ormos.uk/fb/3b/fb3b10a691c24b64e10a2d5fafabdba0ba8c20ce062ed901441630710fd01bb0.jpg "Ravnica: City of Guilds preview trailer")\
+*Scenes from the Ravnica preview trailer*](/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f)

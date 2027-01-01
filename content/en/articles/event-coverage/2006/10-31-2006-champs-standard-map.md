@@ -41,15 +41,7 @@ archive_source:
   captured_at: '2022-07-07 13:23:54+00'
   template: drupal
   sha256: d124bdca8b9e26a222f2130b67b9e972930f3b64bc9e0c5222dc34e0aec0bbd7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttp://magic.wizards.com/en/articles/archive/event-coverage/2006-champs-two-headed-giant-limited-2006-03-20-17
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Kentucky
-  occurrences: 1
+render_recovery: []
 ---
 Congratulations to 2006 Champs Triple Crown winners Thomas Evaristo (Delaware), Brett McCleaf (Kansas), Guillaume Daoust (Quebec), Robert Kadlec (Indiana), and Wilbert Yeung (Rhode Island). Each Triple Crown winner will be sent a case of *Time Spiral* booster packs and a bevy of foil promotional cards, including [Sol Ring](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), [Regrowth](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regrowth), [Vampiric Tutor](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), and [Ball Lightning](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning).
 
@@ -89,7 +81,7 @@ Congratulations to 2006 Champs Triple Crown winners Thomas Evaristo (Delaware), 
 *   [Indiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-6)
 *   [Iowa](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-45)
 *   [Kansas](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-15)
-*   Kentucky
+*   [Kentucky](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-22)
 *   [Louisiana](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-7)
 *   [Maine](/en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-27)
 *   Maryland

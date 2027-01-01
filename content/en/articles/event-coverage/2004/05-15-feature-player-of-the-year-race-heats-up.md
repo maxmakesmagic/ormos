@@ -41,19 +41,11 @@ archive_source:
   captured_at: '2022-01-19 08:06:20+00'
   template: drupal
   sha256: 1d97c8d535bff821d9d6afccae1f1e2790142d4228cd8c000ba1ff0fb783447b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: ftp://webcast.wizards.com/pub/04san_diego/sd_day_1_wrap.mp4.zip%20
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Day One Wrap-Up Video
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
-Rounding the halfway point of this Pro Tour season, as mentioned in the Day One Wrap-Up Video, we're enjoying one of the closest races in the game's history. Two players neck-and-neck at nearly sixty points, and then behind them a logjam at the forty-point mark. And with three Pro Tours to go, it's still very much anyone's game. That's because this year, Wizards is rotating things so that the Pro Tour Year will coincide with the Calendar year, and as a by-product there's one more Pro Tour counting toward end-of-the-year point totals. Between this event, Pro Tour Seattle (teams) and then World Championships in San Francisco, it'll take more than one big performance to take home top honors.
+Rounding the halfway point of this Pro Tour season, as mentioned in the [Day One Wrap-Up Video](https://media.ormos.uk/24/e4/24e472b05a636ba88805660e9951fdb0fc9231a0dbde5ce45e1239642abf4e56.mp4), we're enjoying one of the closest races in the game's history. Two players neck-and-neck at nearly sixty points, and then behind them a logjam at the forty-point mark. And with three Pro Tours to go, it's still very much anyone's game. That's because this year, Wizards is rotating things so that the Pro Tour Year will coincide with the Calendar year, and as a by-product there's one more Pro Tour counting toward end-of-the-year point totals. Between this event, Pro Tour Seattle (teams) and then World Championships in San Francisco, it'll take more than one big performance to take home top honors.
 
 </div>
 
