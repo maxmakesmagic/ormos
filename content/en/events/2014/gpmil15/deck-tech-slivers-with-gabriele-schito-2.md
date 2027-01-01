@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: 7a543679f9e91ddd2aa928a11d00d52a0b2bb63e2b107e764e2dfb9f57e780fb
 render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAKAAD/4QMDaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvM…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -69,8 +64,8 @@ As much as *Magic* is a game of skill and choosing the best deck for a tournamen
   
  Schito made the two hour drive from his home town Savona on the Mediterranean coast with an interesting deck in his backpack. A Sliver deck, filled with both old and new Slivers surely has made his opponents raise their eyebrows in surprise this weekend.
 
-  
-  
+![Gabriele Schito playing Slivers at Grand Prix Milan](https://i.ormos.uk/4b/5d/4b5d01ab9666420fef6cb7f3ea0038076a386f916f949138c8ea527a27a15277.jpg)
+
  The deck contains slivers that you might expect, like Predatory Sliver and Sinew Sliver, but also a package with Homing Sliver, Virulent Sliver, Darkheart Sliver, and several Harmonic Sliver and Necrotic Sliver. It even has Virulent Sliver to be able to beat infinite lifegain combos.
 
 "There are so many tricks you can do with this deck, and it has a lot of answers. But most importantly it is a lot of fun to play," Schito says.  
@@ -84,6 +79,8 @@ As much as *Magic* is a game of skill and choosing the best deck for a tournamen
  With a 7-1-1 record on Day One, Gabriele Schito is already a winner, and he gladly recommends the deck for anyone who wants to keep their opponents guessing at an FNM or a PPTQ the upcoming season.  
   
  "I think it can do well. But sometimes it also drives you crazy. There's no card manipulation, so you are left with what you draw every turn, and sometimes the deck doesn't draw that well. But when it does, it's amazing."
+
+![Gabriele Schito holds up a card from his Slivers deck](https://i.ormos.uk/ac/0a/ac0abc6e10213673505fba30c51bd4a726b20b81d8385a8add0bf34abc7b3014.jpg)
 
 When we talked to Schito, he fell in a close match against Spaniard Javier Dominguez, whose Squadron Hawks and Baneslayer Angel came over the top of Galerider Sliver, Sedge Sliver and Necrotic Sliver. But with a draw accelerated with Aether Vial, Schito assured us that the deck can beat anything. And he has the Day Two ticket to prove it.
 

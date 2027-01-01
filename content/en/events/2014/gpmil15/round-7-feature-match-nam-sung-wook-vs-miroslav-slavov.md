@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 14:46:23+00'
   template: drupal
   sha256: 5b198827b8fc6a1444c3c43cd5a47931336d51b17c9d0572bdb037e240222351
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAKAAD/4QMDaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvM…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 4
 ---
 The last few weeks have been hectic for South Korean Platinum Pro Nam Sung-Wook. Two weeks ago he played in Grand Prix Strasbourg and last week he lead the South Korean team to a fifth place finish at the World Magic Cup.  
   
@@ -62,8 +56,8 @@ The last few weeks have been hectic for South Korean Platinum Pro Nam Sung-Wook.
   
  His opponent for Round 7 was Bulgarian Miroslav Slavov.
 
-  
-  
+![Miroslav Slavov in round seven](https://i.ormos.uk/d1/6b/d16bd4177fb97a17ebd25d4b62f103e674743e40597a22702a806151d603c525.jpg)
+
  With one of the more interesting decks of the format it would be interesting to see if it could deliver. Would we see explosive starts with Emrakul the Aeons Torn cheated into play as turn four? Would it be an old fashioned game plan of turn five [Primeval Titan](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) that could do it or would he fail miserably against a fast aggro deck? We would soon find out.  
   
  With Nam Sung-Wook on the play, action started with a suspended [Search for Tomorrow](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow). His opponent matched it with one of his own, revealing that he too, was on a ramp based strategy.  
@@ -78,8 +72,8 @@ The last few weeks have been hectic for South Korean Platinum Pro Nam Sung-Wook.
   
  Slavov let out a sigh of relief before resolving his [Search for Tomorrow](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), making it a race to who could find enough lands in play to win with [Scapeshift](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), as it turned out both players were now holding a copy of the card. With seven lands in play, either of them could sacrifice enough lands to fetch [Valakut, the Molten Pinnacle](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and 6 Mountains into play. To allow them to deal a lethal 18 damage to their opponents, as they both had fetched to drop lower than the magic life total.
 
-  
-  
+![Nam Sung-Wook in round seven](https://i.ormos.uk/28/27/2827bf47bf95098b5e5f607f19a2c764ad40d90b988ac02396bb44c4ec6adfda.jpg)
+
  Nam Sung-Wook drew for his fourth turn, played a land and cast...  
   
  … still nothing.  
@@ -106,14 +100,16 @@ He cast it on his second turn, straight into Slavov's two open mana. And Slavov 
   
  Sung-Wook shrugged and revealed that he had bigger plans for this game by casting a free [Summoning Trap](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap).
 
+![The battlefield after Summoning Trap](https://i.ormos.uk/79/d7/79d7f5eb61117d72b7d9b5078809671995758ce7f4c16ab598459ac828f8c656.jpg)
+
 He looked at his top seven cards, and instantly slammed down [Primeval Titan](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). Quite the upgrade from the innocent looking [Sakura-Tribe Elder](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). Not only accelerating him instantly, but also adding a 6/6 trample threat to end the game in a hurry.  
   
  His next turn was crazy. Attack with [Primeval Titan](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), search for two copies of [Valakut, the Molten Pinnacle](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle). Deal six damage with the titan. Cast [Farseek](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), get a Mountain, deal another six. Finally recasting the [Sakura-Tribe Elder](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), sacrificing it for another Mountain, dealing a lethal six damage and finishing the game.
 
 On his third turn!
 
-  
-  
+![The final attack on turn three](https://i.ormos.uk/e4/75/e475f17b60ec268a2dcbc64a61116b6db96acc158cbd9cc6e64c6d3c4388e140.jpg)
+
  Amazing. A third turn kill enabled by a card most people wouldn't expect. [Summoning Trap](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap). The people who had gathered to watch the game were amazed. And coverage reporter Marijn Lybaert couldn't believe his eyes when he walked up to the table to see what had won the game so fast.
 
 *   [Complete coverage of Grand Prix Milan](https://web.archive.org/web/20141213000000/https://magic.wizards.com/node/317876)

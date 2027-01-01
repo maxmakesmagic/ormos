@@ -49,18 +49,14 @@ archive_source:
   captured_at: '2022-01-22 16:11:12+00'
   template: drupal
   sha256: 1bb8684b738c408bb3beaf84edf74922407fc0c4929957c59edbc1c5f961a57b
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAKAAD/4QMDaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvM…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 ---
 With Modern on the menu. What could be better than two Modern master chefs being paired up in one of the most important rounds to make top 8?  
   
  That's the scenario that took place when Andrej Prost and Eduard Sajgalik pulled each others names from the pairings hat in round 14. Both players with top 8 finishes at Modern Pro Tours to their resumes. Andrej Prost made top 8 at the first Modern Pro Tour in Philadelphia 2011 and Eduard Sajgalik in Seattle 2012.  
   
  ”I was actually qualified for Philadelphia, but chose my Silver level invite for another Pro Tour,”  Sajgalik explained when the players compared their Pro Tour results.
+
+![Eduardo Sajgalik and Andrej Prost in round fourteen](https://i.ormos.uk/3c/d9/3cd9017807ddcb567a482ab1d3483ef0fcaef38f7b38ffaaf299632261fad308.jpg)
 
 As for their deck choices this weekend Prost was on [Birthing Pod](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) and Sajgalik, one on the few [Jeskai Ascendancy](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) players in Madrid, was running his deck back in Milan, with some slight changes.  
   
@@ -93,6 +89,8 @@ Prost had no plays for his first two turns, despite keeping his opening seven. W
 ”Yeah, maybe that's your sideboard plan,” Prost answered.  
   
 [Kitchen Finks](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) came down for Prost, but with no more lands in his hand, he would be unable to add  more to the board and still hold mana up for [Abrupt Decay](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). So the game might end up more exciting than a mulligan to 5 usually suggests.
+
+![The battlefield during Sajgalik and Prost’s match](https://i.ormos.uk/81/dc/81dc4791d1334fac2d4cabe2f605df39a004284075d74fd4ce53164e27917827.jpg)
 
 Sajgalik made up for the card loss from his mulligans with a [Treasure Cruise](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) on his third turn, fueled up with [Thought Scour](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) and a [Gitaxian Probe](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe).  
   

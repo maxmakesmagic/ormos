@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 59699323740d8d47f60f09dca57029b4fc88438b2e2a133ee978aa654960a59e
 render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA8CAYAAADxJz2MAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA4ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNS1jMDIxID…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void(0);
@@ -66,7 +61,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 ## PRODUCT INFORMATION
 
-**Set Name:** *Modern Masters 2015 Edition*  
+<img class="archive-float-left" src="https://i.ormos.uk/87/c7/87c77725acb21b1d0417ae9b749304b9fdd1d56c2d6f3111426eb7627037fca3.png" alt="Modern Masters 2015 Edition set symbol" width="80" height="60"> **Set Name:** *Modern Masters 2015 Edition*\
 **Number of Cards:** 249  
 **Languages:** English, Chinese Simplified, Japanese
 

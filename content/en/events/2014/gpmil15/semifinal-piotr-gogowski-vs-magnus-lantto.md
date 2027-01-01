@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 15:19:50+00'
   template: drupal
   sha256: c30d1016bcccbd566e61342b882bb0e45308b44f8a566267af1791ea212420d7
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4Ti/RXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjE0IDEwOjM1O…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two little-known players met in this semifinal pairing, two players still looking to make a name for themselves. One of them would have further opportunity by advancing to the finals of this 1,760-player event!
 
@@ -67,6 +61,8 @@ Głogowski only cast his first spells on turn three: [Summoner's Pact](https://w
 Meanwhile, Lantto had summoned some creatures, stuffed those creatures into [Birthing Pod](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) to get bigger creatures, but all of that proved immaterial when, on turn five, Głogowski cast [Hive Mind](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) and two [Summoner's Pact](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact)s Lantto couldn't pay for.
 
 Piotr Głogowski 1-0 Magnus Lantto
+
+![The semifinal between Piotr Głogowski and Magnus Lantto](https://i.ormos.uk/09/42/09425d7d66981456723d848054db5bbbd7073a970e654b988b4d625f1e62afe5.jpg)
 
 # Game 2
 

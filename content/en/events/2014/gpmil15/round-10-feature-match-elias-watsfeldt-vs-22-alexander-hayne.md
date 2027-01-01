@@ -49,14 +49,10 @@ archive_source:
   captured_at: '2022-01-22 15:24:29+00'
   template: drupal
   sha256: deb83ede5ec595e18a9effe9b746f6fa13923d4d284caba2b2d31a14fff1898d
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4TZSRXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjE0IDAxOjA5O…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 With four Grand Prix Top 8s to his name, Sweden's Elias Watsfeldt was still no match for Canada's Alexander Hayne. At least not when comparing their career stats. Currently ranked No. 22, Hayne could boast a whopping three Grand Prix wins out of five Top 8s with a Pro Tour victory to boot!
+
+![Elias Watsfeldt and Alexander Hayne’s round ten match](https://i.ormos.uk/03/a8/03a8b83293e8a3a7b4766a8d3d521f4f5d37fe0a76e2888467235ff7b5b703ff.jpg)
 
 Watsfeldt was playing Red-Green-White Zoo, an old favorite that had fallen out of favor in modern Modern times but was currently experiencing something similar to a small comeback. Hayne, on the other hand, was running three-color [Jeskai Ascendancy](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), one of the newest and most popular creations of the format.
 

@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 15:51:42+00'
   template: drupal
   sha256: 355bdfa9cf660d300e716256ba97620b6a718bd51196b59b46c7ebd5f47fab52
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAKAAD/4QMDaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvM…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 ---
 Two constructed specialists faced off when Slovenia was paired against Austria. This time in the form of Grand Prix Boston winner Robin Dolar against Pro Tour Avacyn [Restore](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore)d top 8 competitor Thomas Holzinger.
 
@@ -63,6 +57,8 @@ Before the round I was in a heated discussion with Dolar about the current state
 ”I really want to play Abzan, but the Delver decks are just so good and consistent,” was Dolar's final verdict before he entered the feature match area.
 
 Dolar is also fresh off the World Magic Cup in Nice last week. Holzinger didn't qualify this year, but was the Austrian captain of 2013. He explained that he simply hadn't played enough Grand Prix to get enough Pro Points to race for the spot as the Austrian captain as the players shuffled up for the match.
+
+![Robin Dolar and Thomas Holzinger in round four](https://i.ormos.uk/7c/4b/7c4b575d9b4939600776fce1a71a08a6956f777474ab3e0dcebc732b894d63b5.jpg)
 
 It turned out to be a battle of [Treasure Cruise](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)s, burn spells and hard, well thought through decisions, in spite of this, neither game lasted more than a few actual turns.
 
@@ -79,6 +75,8 @@ Between games both players only did minor sideboard adjustments. Taking out weak
 With his back against the wall in game two. Robin Dolar chose to play first, and drew his opening hand. As it had no lands, he was quick to mulligan. Just like in the fencing games of his youth, proving that he is a master of quick decisions.
 
 Holzinger calmly smiled, and the silent drama continued with Dolar dealing himself a six card-hand. It had more lands, but not a lot. With a mere [Scald](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scald)ing Tarn, [Geist of Saint Traft](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), [Treasure Cruise](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), [Young Pyromancer](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), [Fork](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork)ed Bolt and [Monastery Swiftspear](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) he opted for another mulligan and prayed for a good five.
+
+![The battlefield during Dolar and Holzinger’s match](https://i.ormos.uk/c5/fd/c5fd6061447f77edd62ad994984cae3a20d6d176614a19f6bc9e4e792007d12a.jpg)
 
 [Hallowed Fountain](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain), [Seachrome Coast](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seachrome+Coast), [Scald](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scald)ing Tarn, [Delver of Secrets](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), [Gitaxian Probe](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) it was. And the game was on.
 

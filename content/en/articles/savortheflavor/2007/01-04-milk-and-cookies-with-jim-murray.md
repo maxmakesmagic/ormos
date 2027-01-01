@@ -74,13 +74,6 @@ archive_source:
   captured_at: '2022-08-14 07:33:32+00'
   template: drupal
   sha256: b5633b63a08d21154483582f21e0bfd1ee0f98994af50e261ffc6873843ae491
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - http://www.wizards.com/magic/images/cardart/5DN/Solarion.jpg
-  occurrences: 1
 ---
 ## Matt sits down to chat with Jim Murray and his numerous creations.
 
@@ -157,6 +150,8 @@ And that’s where Milk and Cookies with Jim Murray actually went down. Once I t
 **JM**: Typically the stuff I do for games is not for distribution. It gets used for production, to sell a concept to a client, occasionally surfacing at expos like E3 but usually ending up festering in some backwater server in the company basement. I have two Batman graphic novels out, *Batman/Judge Dredd: Die Laughing* and *Batman/Demon*, both pretty old now though. Anyone interested can check out a selection of pages on my site [www.jimmurrayart.com](http://www.jimmurrayart.com/). I'm currently trying to produce a graphic novel with my writer friend Robbie Morrison that will hopefully come out late '07.
 
 **MC**: Be sure to let us know when that hits the shelves. I am sure there are goobers everywhere who would love to see it. (One is sitting right here.) Speaking of goobers, do you know how to play **Magic** or any other fantasy-genre games?
+
+![Solarion by Jim Murray](https://i.ormos.uk/e6/49/e649b6bda378e0e01674c0e0ab2b2153c18571f3c0c129cabf91738795c1b950.jpg)
 
 **JM**: Unfortunately I haven't fully learnt **Magic** yet; I simply don't get enough time to sit down and learn the game, although every tournament or pre-release I go to I pick up more and more from players kind enough to explain a few things to me. I played a lot of **D&D** and fantasy role-playing games in my youth, but I was equally fascinated in creating the world we played in. I guess I'm privileged to be doing that now to a small extent with **Magic**.
 

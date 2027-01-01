@@ -49,14 +49,6 @@ archive_source:
   captured_at: '2022-01-22 14:36:07+00'
   template: drupal
   sha256: 8f04b31f94c8f7d5b4968d57cd5a0064b44310f9dd7d9eab084c64550b5ce2d2
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAKAAD/4QMDaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvM…
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Nam Sung-Wook, Tzu-Ching Kuo, and Chapman Sim
-  occurrences: 1
 ---
 When multiple large Magic tournaments take place on weekends after one another it's always interesting to catch up with the people who travel to play in all of them. One team that does a lot of traveling is the Asian Team MTG Mint Card. Several of their members played the World Magic Cup in Nice last week, and South Korean Platinum Pro Nam Sung-Wook is here along with Tzu-Ching Kuo, the captain Chinese Taipei's national team, and Chapman Sim from Singapore, who might not be a Platinum Pro, but the 29 year-old is certainly a Platinum member of his airlines frequent flier program.  
   
@@ -64,7 +56,7 @@ When multiple large Magic tournaments take place on weekends after one another i
   
  His visit here in Milan is in fact part of a seven week trip, that includes Grand Prix Strasbourg, a visit to Marseille before he played in the World Magic Cup in Nice. After that he spent a few days in Kraków before Grand Prix Milan, after which he's off to Copenhagen, Tromsø, Kiruna, Stockholm, Helsinki. Finally rounding things off with a PTQ in Taipei, a Grand Prix in Manila and one in Shizuoka.
 
-Nam Sung-Wook also played the World Magic Cup, and took his South Korean team to a fifth place finish. He explains that he's spent the week after in Nice before getting in to Milan two days before the Grand Prix.
+<img class="archive-float-left" src="https://i.ormos.uk/ff/4e/ff4e981d599eff8db5160170d635f61142fa12761fb691ed38c307045f4d2bb5.jpg" alt="Nam Sung-Wook, Tzu-Ching Kuo, and Chapman Sim" width="750" height="563"> Nam Sung-Wook also played the World Magic Cup, and took his South Korean team to a fifth place finish. He explains that he's spent the week after in Nice before getting in to Milan two days before the Grand Prix.
 
 “Unfortunately I haven't had the time to see Milan yet, since I've tested online for this tournament for two days, but I stay here until Wednesday before I fly back home,” he says.
 

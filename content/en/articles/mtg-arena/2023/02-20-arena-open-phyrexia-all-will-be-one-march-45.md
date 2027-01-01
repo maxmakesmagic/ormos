@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2024-05-18 01:24:57+00'
   template: contentful
   sha256: 895a68a900ea11c8d9ca05de60824afafa9271cfc5811d11b62f8d955a4465ed
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 You've seen [the *Phyrexia: All Will Be One* cards](/en/articles/card-image-gallery/2023/01-17-phyrexia-all-will-be-one-card-image-gallery), you've studied [the set's mechanics](/en/articles/feature/2023/01-17-phyrexia-all-will-be-one-mechanics), and you've read up on [how the set works in *MTG Arena*](/en/articles/mtg-arena/2023/02-06-mtg-arena-release-notes-phyrexia-all-will-be-one). Now it's time to pair all that knowledge with your *Magic* skills in the March 4–5 Arena Open: *Phyrexia: All Will Be One* event, competing for up to $2,000 plus your own invitation to the April Qualifier Weekend event!
 
@@ -85,6 +80,8 @@ The Arena Open begins on Saturday, March 4, with both Best-of-One and Best-of-Th
 You may enter Day 1 events as many times as you like, but multiple Day 2 invitation tokens you may win only count as a single Day 2 entry.
 
 Everyone who enters will receive the Elesh Norn, Mother of Machines card style:
+
+![Elesh Norn, Mother of Machines in Phyrexian, the Arena Open entry reward](https://i.ormos.uk/04/aa/04aa36180cf403bd6d4ec6dbfdd1db795711cc71f4a9837ce2e9aabc14198c64.png)
 
 ### Day 1 Event Details
 

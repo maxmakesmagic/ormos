@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 15:36:37+00'
   template: drupal
   sha256: 0aef527e3e537eac3798440748c860c318b767fdc3125f48c6502b9bf4a480c7
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4TWhRXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjEzIDEyOjA1O…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Paired this round, with scores of 6-1, were Switzerland's Andreas Ganz and the world's current No. 14 Jacob Wilson from Canada. One more win would put either one of them into Day 2, while the loser would have just one more chance to claim his spot in Round 9.
 
@@ -63,6 +57,8 @@ Wilson was playing one of Modern's oldest mainstays in [Birthing Pod](https://we
 **Game 1**
 
 Wilson had a quick turn-two [Birthing Pod](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) off of [Noble Hierarch](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), which Ganz then offed with the help of [Lightning Bolt](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). And indeed, the game continued to be a fight over creatures: Wilson cast [Wall of Roots](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and turned it into an [Eternal Witness](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) before casting another [Noble Hierarch](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), then lost both to [Fork](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork)ed Bolt.
+
+![Round eight at Grand Prix Milan, Andreas Ganz vs. Jacob Wilson](https://i.ormos.uk/9c/b4/9cb496c5c109dec789c6b3f32035620842f96c564c60a94017fe0a3cd0c32ce7.jpg)
 
 Another [Wall of Roots](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots)-turned-Kitchen Finks was dispatched via [Lightning Bolt](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)-Snapcaster Mage-Lightning Bolt, but one [Snapcaster Mage](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) later Wilson turned the tables and cleared Ganz's side of the battlefield, for a change, with [Orzhov Pontiff](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Pontiff). Ganz restocked up on creatures with [Young Pyromancer](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), [Gitaxian Probe](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), and [Fork](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork)ed Bolt, but again lost all when [Murderous Redcap](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) shot down the haunted Pyromancer.
 
