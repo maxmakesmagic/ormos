@@ -168,7 +168,13 @@ _BODY_CLEANER = nh3.Cleaner(
             }
         },
         "figure": {
-            "class": {"archive-banner", "archive-card-image-tiles", "card-frame"}
+            "class": {
+                "archive-banner",
+                "archive-card-image-tiles",
+                "archive-missing-image-left",
+                "archive-missing-image-right",
+                "card-frame",
+            }
         },
         "img": {"class": {"archive-float-left", "archive-float-right"}},
         "p": {"class": {"archive-deck-subtitle", "drop-cap"}},
@@ -252,6 +258,9 @@ def render_content_page(
         '<div class="archive-note">',
         '<div class="archive-note" role="note" data-pagefind-ignore>'
         "<strong>Archivist:</strong> ",
+    ).replace(
+        '<figure class="archive-missing-image-',
+        '<figure data-pagefind-ignore class="archive-missing-image-',
     )
     puzzle = ""
     for kind in ("crossword", "acrostic"):
