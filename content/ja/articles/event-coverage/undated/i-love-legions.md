@@ -689,7 +689,7 @@ render_recovery:
 《鉤爪の統率者/Caller of the Claw》  
 《森林守りのエルフ/Timberwatch Elf》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Elvish Champion" src="https://i.ormos.uk/2d/be/2dbeaac8d7fc49798d92bac49ef469a3cb32620af13ce0573a9de87cd3f0f34b.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Elvish Champion" src="https://i.ormos.uk/2d/be/2dbeaac8d7fc49798d92bac49ef469a3cb32620af13ce0573a9de87cd3f0f34b.jpg"></figure>
 
   
  エルフ万歳！！エルフデッキもレギオンでだいぶ駒が揃ってきました。《火花鍛冶/Sparksmith》にはまだ弱そうですが全体除去対策とカウンターされないフィニッシュブローを得たのはかなり大きくて、トーナメントレベルに達した可能性は十分に有ります。個人的に《森林守りのエルフ/Timberwatch Elf》に注目していますがまだ使ってないのでなんともいえません。
@@ -733,7 +733,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Coat of Arms" src="https://i.ormos.uk/ef/d4/efd43ed386cce0b83cc064679aed1a45ad6098cf0743edb11f29c0556aa6dcae.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Coat of Arms" src="https://i.ormos.uk/ef/d4/efd43ed386cce0b83cc064679aed1a45ad6098cf0743edb11f29c0556aa6dcae.jpg"></figure>
 
   
 《霧衣の究極体/Mistform Ultimus》＋《伏魔殿/Pandemonium》＋《旗印/Coat of Arms》＋もう一体の《霧衣の究極体/Mistform Ultimus》＝今のところ389ダメージ。

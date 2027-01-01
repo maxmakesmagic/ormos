@@ -107,6 +107,22 @@ def test_card_frame_keeps_the_original_link_and_caption() -> None:
     assert "onclick" not in html
 
 
+def test_card_frame_border_and_size() -> None:
+    """Keep the original border color on both full cards and thumbnails."""
+    html = render_body(
+        '<figure class="card-frame" data-border="white"><img src="/card.jpg"></figure>'
+        '<table><tr><td><figure class="card-frame" data-border="silver" '
+        'data-size="small"><img src="/thumb.jpg"></figure></td></tr></table>'
+        '<figure class="card-frame" data-border="red" data-size="large"></figure>'
+    )
+
+    assert '<figure class="card-frame" data-border="white">' in html
+    assert (
+        '<td><figure class="card-frame" data-border="silver" data-size="small">' in html
+    )
+    assert '<figure class="card-frame"></figure>' in html
+
+
 def test_wallpaper_keeps_the_preview_link_and_download_list() -> None:
     """The preview can link to a file outside the list of sizes."""
     html = render_body(

@@ -1095,7 +1095,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td><td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td><td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td><td><a><img alt="Mana Flair" src="https://i.ormos.uk/43/36/43364784b5234bf6933942cda5760b4483129a051eb2eb7eb60ddb118aec6d07.jpg"></a></td><td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td><td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td><td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td></tr>&#10;</tbody></table><br><i>Didn't this ability used to be black?</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame" data-border="silver"><a><img alt="Mana Flair" src="https://i.ormos.uk/43/36/43364784b5234bf6933942cda5760b4483129a051eb2eb7eb60ddb118aec6d07.jpg"></a></figure><br><i>Didn't this ability used to be black?</i></td>&#10;</tr>&#10;</tbody></table>
 
 <div class="drop-cap">
 

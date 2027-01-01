@@ -81,6 +81,9 @@ If a movie only survives inside a ZIP or StuffIt file, list the downloads in `ar
 Use a `card-frame` figure in Markdown to add a frame around a card image.
 Keep an original card link around the image when available. Add a `figcaption` if the archive records a caption.
 
+The default border is black. For a white or silver border, add `data-border="white"` or `data-border="silver"` to the figure.
+For a Card of the Day thumbnail, add `data-size="small"`. You can use this size with any border color.
+
 ```html
 <figure class="card-frame">
   <img src="https://i.ormos.uk/..." alt="Card name">

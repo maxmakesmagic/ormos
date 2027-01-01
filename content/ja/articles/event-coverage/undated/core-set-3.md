@@ -604,7 +604,7 @@ render_recovery:
 
 　うん。使わない。いつまでも探してなさいってこった。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Phyrexian Arena" src="https://i.ormos.uk/40/09/400986a401a724f6f6218e89b6acb2a485d21be685c0c7195174fe9a6d62e922.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Phyrexian Arena" src="https://i.ormos.uk/40/09/400986a401a724f6f6218e89b6acb2a485d21be685c0c7195174fe9a6d62e922.jpg"></figure>
 
   
 《ファイレクシアの闘技場/Phyrexian Arena》
@@ -617,7 +617,7 @@ render_recovery:
 
 　どうやら８版のテーマは邪魔されないことのような気がする。数々の邪魔されないようにするためのカードに比べれば比較的弱い部類に分類されてしまうだろうけど、エルフという種族の性質上活躍する機会もあるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Lord of the Undead" src="https://i.ormos.uk/ec/d4/ecd4ffe42c91abc8fb8657590ce5241f6d4313f9508b7db018970818253d5fa3.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Lord of the Undead" src="https://i.ormos.uk/ec/d4/ecd4ffe42c91abc8fb8657590ce5241f6d4313f9508b7db018970818253d5fa3.jpg"></figure>
 
 《アンデッドの王/Lord of the Undead》
 
@@ -639,7 +639,7 @@ render_recovery:
 
 　およよ。あれほど強力であった黒のサイドボードカードがついにここまで弱くなってしまった。このカードが使えない部類というわけでなく歴代のってあれ？７版も弱かったね。少しはまともになったって喜ぶべきかしら。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Star Compass" src="https://i.ormos.uk/64/f6/64f6a912e0146989d5729e6b025c4ca745934c027bbb569274dd102cd26fded3.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Star Compass" src="https://i.ormos.uk/64/f6/64f6a912e0146989d5729e6b025c4ca745934c027bbb569274dd102cd26fded3.jpg"></figure>
 
 《星のコンパス/Star Compass》
 
@@ -651,7 +651,7 @@ render_recovery:
 
 ### ◇Invasion
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Coastal Tower" src="https://i.ormos.uk/2e/96/2e965490190edbeeeb4d362cfee2df7cdc12fe96f1d5aa1b2752024be4a7d0ef.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Coastal Tower" src="https://i.ormos.uk/2e/96/2e965490190edbeeeb4d362cfee2df7cdc12fe96f1d5aa1b2752024be4a7d0ef.jpg"></figure>
 
   
 《沿岸の塔/Coastal Tower》  
@@ -696,7 +696,7 @@ render_recovery:
 
 　デカッ！！　最近は生物の巨大化が進行しているが、こいつはそれらより一回り大きい。生き残っているならばそのデメリットも気にならないだろうが、なかなか思うようにならないのがマジック。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Living Terrain" src="https://i.ormos.uk/90/4b/904b63995c2a75bd17e592572d04157db86712a373284e68793bba5774759249.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Living Terrain" src="https://i.ormos.uk/90/4b/904b63995c2a75bd17e592572d04157db86712a373284e68793bba5774759249.jpg"></figure>
 
 《生きている地形/Living Terrain》
 
@@ -718,7 +718,7 @@ render_recovery:
 
 　このやたら大雑把なところが好感を持てるいいカードだ。実際に使うためにはなんらかの工夫が必要とされるが、いざ決めたときの快感は計り知れないものがあるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Spiketail Hatchling" src="https://i.ormos.uk/17/35/17350e822da9d2720436d46e211c06739dde7e1ca0c21407b6928f6f7ced06cb.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Spiketail Hatchling" src="https://i.ormos.uk/17/35/17350e822da9d2720436d46e211c06739dde7e1ca0c21407b6928f6f7ced06cb.jpg"></figure>
 
 《トゲ尾の雛/Spiketail Hatchling》
 
@@ -742,7 +742,7 @@ render_recovery:
 
 　なんだか非常に壁らしくない感じのする壁。黒らしいといえば黒なのだが…。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Death Pit Offering" src="https://i.ormos.uk/79/37/7937034e30f342d99da596be136d4112e500b98b4ef49eddc27d496e180020e7.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Death Pit Offering" src="https://i.ormos.uk/79/37/7937034e30f342d99da596be136d4112e500b98b4ef49eddc27d496e180020e7.jpg"></figure>
 
 《死の奈落の捧げ物/Death Pit Offering》
 
@@ -764,7 +764,7 @@ render_recovery:
 
 　なんだか非常におとぼけた感じのするイラストなんだが、できればこのままで再録されて欲しいものだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Vicious Hunger" src="https://i.ormos.uk/8b/f4/8bf48680495fc74dce362158ea93d6415ea5b8040479340220108f14aae09a1c.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Vicious Hunger" src="https://i.ormos.uk/8b/f4/8bf48680495fc74dce362158ea93d6415ea5b8040479340220108f14aae09a1c.jpg"></figure>
 
 《不純な飢え/Vicious Hunger》
 
@@ -816,7 +816,7 @@ render_recovery:
 
 　こいつはなかなかやりおった。が、それはリミテッドのお話。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Hunted Wumpus" src="https://i.ormos.uk/60/9a/609a781dfd4e1c93ed4dbc650e68583e5d2084bddd1211bd89df9154a777a8a5.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Hunted Wumpus" src="https://i.ormos.uk/60/9a/609a781dfd4e1c93ed4dbc650e68583e5d2084bddd1211bd89df9154a777a8a5.jpg"></figure>
 
 《狩り立てられたウンパス/Hunted Wumpus》
 
@@ -862,7 +862,7 @@ render_recovery:
 
 　マルチプレイ用カード。構築には向かない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td><td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td><td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td><td><img alt="Story Circle" src="https://i.ormos.uk/05/35/0535aec56fab4f964767e9dd63c4b7222890f59198056e88322ac7663aa139b9.jpg"></td><td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td><td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td><td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame" data-border="white"><img alt="Story Circle" src="https://i.ormos.uk/05/35/0535aec56fab4f964767e9dd63c4b7222890f59198056e88322ac7663aa139b9.jpg"></figure>
 
 《物語の円/Story Circle》
 
