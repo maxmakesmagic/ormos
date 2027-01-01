@@ -59,18 +59,6 @@ archive_source:
   template: classic_asp
   sha256: ba868b3ba4e56580b942c52e5d0bcc33fb6e9256fc869365cfcdc2b59ce05b01
 render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#colorscheme'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: colorscheme
-  reason: The preview omitted the clickable image map.
-  labels:
-  - colorscheme
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: JavaScript:self.document.Search.submit();
@@ -78,6 +66,7 @@ render_recovery:
   labels:
   - Search
   occurrences: 1
+- code: broad_content_selector
 ---
 ![](https://i.ormos.uk/c6/63/c663e8ddb1c63de72273f8beef041b28bbae9c90488721bed40ea12f242a5350.jpg) [![MagicTheGathering.com Daily Columns Archive](https://i.ormos.uk/dd/33/dd337c73fe04b0ed9f631da9304e2ab7b64fbe3465b393609cfbc925cd8c1acf.jpg)](https://web.archive.org/web/20021213103824/http://www.wizards.com/default.asp?x=mtgcom/dailyarchive)
 

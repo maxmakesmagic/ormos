@@ -74,6 +74,7 @@ SITE_ASSETS = (
     "column-sort.js",
     "crossword.css",
     "word-puzzle.js",
+    "image-map.js",
     "crossword.js",
     "acrostic.js",
     "ormos-home-preview.png",

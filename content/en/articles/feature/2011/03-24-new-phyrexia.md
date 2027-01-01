@@ -58,20 +58,6 @@ archive_source:
   captured_at: '2022-06-24 23:15:35+00'
   template: drupal
   sha256: bc832856f25f77a6bb198b174e80d13039c70499abc0827c8260777556152434
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#splash'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  labels:
-  - New Phyrexia
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: splash
-  reason: The preview omitted the clickable image map.
-  labels:
-  - splash
-  occurrences: 1
+render_recovery: []
 ---
-<table><tbody><tr><td colspan="4">&#10;			<img alt="New Phyrexia" src="https://i.ormos.uk/8b/01/8b01f9105e5547e78bfaa612424ef27d8cd89d2796cc048d1dcac79dd5803935.png"></td>&#10;	</tr><tr><td>&#10;			<img alt="New Phyrexia" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button1Play.png"></td>&#10;		<td>&#10;			<a href="https://web.archive.org/web/20110324000000/https://magic.wizards.com/en/node/700996"><img alt="New Phyrexia Mechanics" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button2Play.png"></a>&#10;		</td>&#10;		<td>&#10;			<a href="https://web.archive.org/web/20110324000000/https://magic.wizards.com/en/node/701211"><img alt="New Phyrexia Visual Spoiler" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button3.png"></a>&#10;		</td>&#10;		<td>&#10;			<a href="https://web.archive.org/web/20110324000000/https://magic.wizards.com/en/node/701096"><img alt="New Phyrexia Product Information" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button4.png"></a>&#10;		</td>&#10;	</tr></tbody></table>
+<table><tbody><tr><td colspan="4">&#10;			<span class="image-map"><img src="https://i.ormos.uk/8b/01/8b01f9105e5547e78bfaa612424ef27d8cd89d2796cc048d1dcac79dd5803935.png" alt="New Phyrexia" width="800" height="388"> <a href="/sets/scars-of-mirrodin/minisite" data-coords="471,285,513,264,544,242,583,217,621,193,651,176,680,166,699,162,716,162,736,166,748,179,764,210,764,242,761,296,471,285">Explore Mirrodin</a></span></td>&#10;	</tr><tr><td>&#10;			<img alt="New Phyrexia" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button1Play.png"></td>&#10;		<td>&#10;			<a href="https://web.archive.org/web/20110324000000/https://magic.wizards.com/en/node/700996"><img alt="New Phyrexia Mechanics" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button2Play.png"></a>&#10;		</td>&#10;		<td>&#10;			<a href="https://web.archive.org/web/20110324000000/https://magic.wizards.com/en/node/701211"><img alt="New Phyrexia Visual Spoiler" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button3.png"></a>&#10;		</td>&#10;		<td>&#10;			<a href="https://web.archive.org/web/20110324000000/https://magic.wizards.com/en/node/701096"><img alt="New Phyrexia Product Information" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/nph/EN_NPH_Minisite_Button4.png"></a>&#10;		</td>&#10;	</tr></tbody></table>

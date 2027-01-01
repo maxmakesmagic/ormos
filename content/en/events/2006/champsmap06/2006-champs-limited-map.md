@@ -50,22 +50,20 @@ archive_source:
   captured_at: '2013-07-06 02:18:58+00'
   template: aspx
   sha256: fd8c78bcba1f2d2d88fc40d3b109b9e62e5ca8db103a3ab1483aa195ee64ac33
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#champsmap'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: champsmap
-  reason: The preview omitted the clickable image map.
-  labels:
-  - champsmap
-  occurrences: 1
+render_recovery: []
 ---
  Mouse over the map to see the Champs winners in your state or province, and then click on a state or province to see the Top 8 decklists.
 
 Congratulations to Semion Bezrukov (Maryland), Guillaume Daoust (Quebec), Aaron Breider (Michigan), Brett McCleaf (Kansas), Thomas Evaristo (Delaware), Wilbert Yeung (Rhode Island), Robert Kadlec (Indiana), Scott Markeson (Minnesota), and Tom Ross (Texas/Louisiana) for their back-to-back wins in 2006 Champs events. 
 
-![](https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg)
+<span class="image-map" data-list-label="Available results by region"><img src="https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg" alt="2006 Champs: Limited Map" width="910" height="836">
+<span data-coords="366,281,421,281,433,442,353,442">Saskatchewan · Mon Lee</span>
+<span data-coords="429,282,479,278,502,316,531,318,488,382,493,438,438,442">Manitoba · Richard Hedlund</span>
+<span data-coords="606,210,637,206,665,218,680,247,702,249,713,223,741,263,746,276,731,281,721,282,718,302,732,320,756,326,770,322,771,316,820,295,807,324,781,334,760,347,784,360,769,378,752,394,743,417,738,433,714,442,683,445,664,441,650,410,639,380,644,359,626,331,644,301,634,274,618,268">Quebec · Guillaume Daoust</span>
+<span data-coords="764,488,800,486,796,511,771,511,758,487">Rhode Island · Wilbert Yeung</span>
+<span data-coords="686,543,722,533,738,554,734,560,707,546,693,545,687,549">Maryland · Semion Bezrukov</span>
+<span data-coords="730,537,756,535,765,531,772,544,764,554,746,554,736,547">Delaware · Thomas Evaristo</span>
+<span data-coords="434,584,436,619,517,617,514,589,506,577">Kansas · Brett McCleaf</span>
+<span data-coords="479,448,496,446,543,453,528,469,523,487,525,503,543,516,494,522">Minnesota · Scott Markeson</span>
+<span data-coords="593,539,617,533,626,570,616,583,599,592,596,592,599,577,598,564">Indiana · Robert Kadlec</span>
+<span data-coords="553,473,578,480,596,492,601,516,601,533,633,525,634,498,621,479,608,474,601,462,563,461">Michigan · Aaron Breider</span></span>

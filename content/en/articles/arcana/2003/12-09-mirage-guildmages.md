@@ -69,19 +69,15 @@ archive_source:
   captured_at: '2021-10-24 01:07:58+00'
   template: drupal
   sha256: 7974ac543fd64aa310892ddd649b158c4fb17444f4cd60e341b27b6f8102228d
-render_recovery:
-- code: image_map_requires_review
-  element: map
-  reason: The preview omitted the clickable image map.
-  occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#da_map'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
+render_recovery: []
 ---
 The cycle of five Guildmages from *Mirage* underwent a lot of changes from design to development to finished product. Each was a 1/1 creature for one colored mana. Each had two abilities that each required an allied color and a tap. And the ability of each color was the same on both cards on which it appeared.
 
 But what the abilities themselves were, and what the Guildmages' names ended up being, did not start out the way they are now. Can you recall what their abilities are now? Can you remember their final names? (Click on each card image below to see its final version.)
 
-![](https://i.ormos.uk/57/bb/57bb56088cd4f2520869761930766c5e89642fa5ca37cdda6424e6197c5c7506.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/57/bb/57bb56088cd4f2520869761930766c5e89642fa5ca37cdda6424e6197c5c7506.jpg" alt="Mirage guildmages" width="575" height="583">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Guildmage" data-coords="9,10,193,273">Civic Guildmage</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Guildmage" data-coords="200,96,379,368">Shaper Guildmage</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Guildmage" data-coords="381,18,567,285">Shadow Guildmage</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granger+Guildmage" data-coords="383,307,565,570">Granger Guildmage</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorer+Guildmage" data-coords="16,301,202,565">Armorer Guildmage</a></span>

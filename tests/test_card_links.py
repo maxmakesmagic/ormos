@@ -32,6 +32,8 @@ def test_archive_build_links_to_card_previews(tmp_path: Path) -> None:
     (content / "en/articles/review.md").write_text(
         "---\nid: review\nkind: article\ntitle: Review\n---\n"
         f"[Original label]({REPLAY}{DETAILS}?name={KNOWN})\n\n"
+        '<span class="image-map"><img src="/puzzle.jpg" alt="Puzzle">'
+        f'<a href="{DETAILS}?name={KNOWN}" data-coords="1,2,3,4">City</a></span>\n\n'
         "[Old card](http://gatherer.wizards.com/gathererlookup.asp?name=City_in_a_Bottle)\n\n"
         f"[Unknown]({DETAILS}?NaMe=Some+Unlisted+Card)\n\n"
         f"[Bracketed]({REPLAY}{SEARCH}?name=+%5BHero%5D+%5BDownfall%5D)\n\n"
@@ -51,6 +53,11 @@ def test_archive_build_links_to_card_previews(tmp_path: Path) -> None:
     )
     assert preview + "Original label</a>" in html
     assert preview + "Old card</a>" in html
+    assert (
+        f'<a href="{CITY}" data-coords="1,2,3,4" data-card-name="City in a Bottle" '
+        f'data-card-image="{IMAGE}">City</a>' in html
+    )
+    assert (output / "assets/image-map.js").is_file()
     assert (
         'href="https://scryfall.com/search?q=%21%22Some+Unlisted+Card%22">Unknown'
         in html

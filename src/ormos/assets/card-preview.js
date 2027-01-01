@@ -47,6 +47,17 @@ function positionPreview() {
   preview.hidden = false;
   activeLink.setAttribute("aria-describedby", preview.id);
   const { offsetWidth, offsetHeight } = preview;
+  // Keep the rest of a puzzle reachable when there is room beside it.
+  const map = activeLink.closest(".image-map")?.getBoundingClientRect();
+  if (map && (clientWidth - map.right >= offsetWidth + margin + gap ||
+              map.left >= offsetWidth + margin + gap)) {
+    const left = clientWidth - map.right >= offsetWidth + margin + gap
+      ? map.right + gap : map.left - offsetWidth - gap;
+    const top = anchor.top + (anchor.height - offsetHeight) / 2;
+    preview.style.left = left + "px";
+    preview.style.top = Math.max(margin, Math.min(top, clientHeight - offsetHeight - margin)) + "px";
+    return;
+  }
   const centered = anchor.left + (anchor.width - offsetWidth) / 2;
   const left = Math.max(margin, Math.min(centered, clientWidth - margin - offsetWidth));
   const top = below >= offsetHeight ? anchor.bottom + gap : anchor.top - gap - offsetHeight;

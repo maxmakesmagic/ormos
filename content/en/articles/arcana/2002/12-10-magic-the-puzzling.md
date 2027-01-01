@@ -61,19 +61,7 @@ archive_source:
   captured_at: '2021-10-23 21:40:15+00'
   template: drupal
   sha256: 460fa3de336093bf8bab501070d2377a93957c66b1ee63abd76998e9da6ae640
-render_recovery:
-- code: image_map_requires_review
-  element: map
-  target: puzzle
-  reason: The preview omitted the clickable image map.
-  labels:
-  - puzzle
-  occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#puzzle'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
+render_recovery: []
 ---
 Below is a fun puzzle from Mark's *Magic: The Puzzling* book.
 
@@ -83,4 +71,25 @@ Below is a fun puzzle from Mark's *Magic: The Puzzling* book.
 
 Each card image is clickable to view a larger image and the current Oracle wording.
 
-![](https://i.ormos.uk/9c/4a/9c4a4a3095cce08f9927609ae491d78ce06b6fa557191b2014dcb8c702e8f5bb.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/9c/4a/9c4a4a3095cce08f9927609ae491d78ce06b6fa557191b2014dcb8c702e8f5bb.jpg" alt="Magic: The Puzzling" width="575" height="1057">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine" data-coords="11,45,127,191">Urza&#x27;s Mine</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant" data-coords="153,46,268,191">Urza&#x27;s Power Plant</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower" data-coords="295,45,408,190">Urza&#x27;s Tower</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop" data-coords="439,188,545,44">Mishra&#x27;s Workshop</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Ruby" data-coords="22,212,118,358">Mox Ruby</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire" data-coords="163,211,257,358">Mox Sapphire</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain" data-coords="304,214,397,356">Mountain</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island" data-coords="448,213,542,360">Island</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring" data-coords="23,376,116,525">Sol Ring</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault" data-coords="164,375,260,525">Mana Vault</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt+Monolith" data-coords="306,378,404,524">Basalt Monolith</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candelabra+of+Tawnos" data-coords="435,378,557,519">Candelabra of Tawnos</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Calendar" data-coords="162,538,258,687">Stone Calendar</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog" data-coords="307,539,402,687">Atog</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copy+Artifact" data-coords="19,738,117,887">Copy Artifact</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare" data-coords="164,738,259,885">Mana Flare</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall" data-coords="309,736,402,885">Hurkyl&#x27;s Recall</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball" data-coords="451,737,546,885">Fireball</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle" data-coords="93,904,190,1050">Twiddle</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recall" data-coords="242,902,335,1051">Recall</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang" data-coords="383,902,478,1050">Boomerang</a></span>

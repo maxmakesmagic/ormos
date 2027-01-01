@@ -179,11 +179,6 @@ render_recovery:
   labels:
   - Arrest
   occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#picks'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Tower_of_Murmurs')
@@ -295,13 +290,6 @@ render_recovery:
   labels:
   - limitedinformation@yahoo.com
   occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: picks
-  reason: The preview omitted the clickable image map.
-  labels:
-  - picks
-  occurrences: 1
 ---
 Let’s get the most important thing out of the way first: I **love** Limited formats. Whether it’s Booster draft, Sealed Deck, Rochester draft or even a heads-up Solomon draft, Limited **Magic** is what it’s all about for me. I like the fact that you have to exercise your deck-building skills and your playing skills at the same time. I like the fact that every event you play brings a different pool of cards, and that every opponent within that event will have a different deck. Most of all, I like the fact that you have to actually interact with your opponent’s deck. There are no turn 3 kills, and there’s no sitting around for 10 minutes waiting to see if your opponent’s combo deck successfully ‘goes off’.
 
@@ -371,7 +359,22 @@ That’s all I have to say on the Longbow for now. Hopefully it’s given you a 
 
 Which brings us to next week’s column. You've just sat down for a *Mirrodin-Mirrodin-Darksteel* booster draft and are presented with the following selection for your first pick of the draft:
 
-![](https://i.ormos.uk/71/30/71309fb4df76f55db6ae0a335a3129409f119cb185c6f7ca3a071fe0e9b18d78.jpg) 
+<span class="image-map"><img src="https://i.ormos.uk/71/30/71309fb4df76f55db6ae0a335a3129409f119cb185c6f7ca3a071fe0e9b18d78.jpg" alt="Cards in the draft pack" width="570" height="470">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+of+Murmurs" data-coords="0,0,112,155">Tower of Murmurs</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taj-Nar+Swordsmith" data-coords="113,0,229,156">Taj-Nar Swordsmith</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Progress" data-coords="229,0,341,155">Talisman of Progress</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustmouth+Ogre" data-coords="342,0,456,155">Rustmouth Ogre</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker" data-coords="457,0,569,154">Nim Shrieker</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol" data-coords="0,154,113,312">Skyhunter Patrol</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer" data-coords="113,157,227,312">Myr Enforcer</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr" data-coords="228,156,341,313">Iron Myr</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard" data-coords="340,156,455,313">Somber Hoverguard</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen" data-coords="457,157,569,311">Tel-Jilad Chosen</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanium+Golem" data-coords="0,314,113,468">Titanium Golem</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker" data-coords="113,314,226,468">Vulshok Berserker</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem" data-coords="228,314,341,467">Cobalt Golem</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror" data-coords="343,314,456,469">Terror</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmskin+Forger" data-coords="457,314,568,467">Wurmskin Forger</a></span>
 
   
   

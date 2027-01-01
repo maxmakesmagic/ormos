@@ -69,19 +69,7 @@ archive_source:
   captured_at: '2021-10-19 16:02:15+00'
   template: drupal
   sha256: f9a081184f345e7acd6684f347f1b4d6f7904b3c84446965d1664b2480e34916
-render_recovery:
-- code: image_map_requires_review
-  element: map
-  target: puzzle
-  reason: The preview omitted the clickable image map.
-  labels:
-  - puzzle
-  occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#puzzle'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
+render_recovery: []
 ---
 ### Network Connection -- by Mark L. Gottlieb
 
@@ -91,4 +79,25 @@ You're playing former First Lady Barbara Bush in an *Onslaught* Sealed Deck game
 
 All card images are clickable so that you can read their text. Tune in Monday for the answer!
 
-![](https://i.ormos.uk/0f/b3/0fb387c2b9e0508e83da20e5c24da5968483dd27d03ce4fe4f93e3a60c928a56.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/0f/b3/0fb387c2b9e0508e83da20e5c24da5968483dd27d03ce4fe4f93e3a60c928a56.jpg" alt="Magic Puzzle" width="575" height="1095">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venomspout+Brackus" data-coords="54,154,182,8">Venomspout Brackus</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain" data-coords="318,276,502,2">Mountain</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest" data-coords="36,163,307,276">Forest</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Groundshaker" data-coords="281,401,413,276">Krosan Groundshaker</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elven+Riders" data-coords="109,284,238,394">Elven Riders</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spy+Network" data-coords="237,399,449,431,448,526,214,526">Spy Network</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith" data-coords="70,537,165,672">Sparksmith</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder" data-coords="174,679,266,554">Goblin Sledder</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Slateback" data-coords="264,538,369,677">Charging Slateback</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist" data-coords="370,679,465,554">Riptide Biologist</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest" data-coords="10,810,161,678">Forest</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain" data-coords="160,681,429,807">Mountain</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island" data-coords="438,679,570,814">Island</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Thicket" data-coords="30,937,124,816">Tranquil Thicket</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche" data-coords="124,940,219,817">Pinpoint Avalanche</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten" data-coords="25,944,124,1059">Threaten</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain" data-coords="123,944,217,1065">Mountain</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fever+Charm" data-coords="344,937,439,821">Fever Charm</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Machinist" data-coords="439,936,533,824">Goblin Machinist</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Pyromancer" data-coords="343,1064,438,942">Goblin Pyromancer</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+Cliffs" data-coords="438,1062,533,945">Contested Cliffs</a></span>

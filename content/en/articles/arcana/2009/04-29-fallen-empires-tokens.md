@@ -66,31 +66,7 @@ archive_source:
   captured_at: '2013-05-19 11:55:38+00'
   template: aspx
   sha256: 7c0ac267e2acaebd539a3c0b66683f2209e36191c6b85a603fdf4cdf1391b25e
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#Tokens1'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#Tokens2'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: Tokens1
-  reason: The preview omitted the clickable image map.
-  labels:
-  - Tokens1
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: tokens2
-  reason: The preview omitted the clickable image map.
-  labels:
-  - tokens2
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f0/a7/f0a7413aa535cdaa982888d33e84529ae06c2afaf7804fa27861a8478c16b539.jpg)
 
@@ -103,9 +79,47 @@ Instead of just showing you the counters, we've decided to make a little game of
 
 Just mouse over a token and a card that requires it will appear!
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/12/2f/122fe91efc501edad70f3ad7cdb6d0cd68f11fcafadb28330a47fb6151a94e3a.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img id="tokens1" src="https://i.ormos.uk/b8/26/b826b094af942d7fa1768c615b32583cef62f33fc5fa3bba482172fe2a9b473e.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="image-map-pair">
+<span class="image-map"><img src="https://i.ormos.uk/12/2f/122fe91efc501edad70f3ad7cdb6d0cd68f11fcafadb28330a47fb6151a94e3a.jpg" alt="Fallen Empires counters" width="400" height="495">
+<a href="https://i.ormos.uk/b8/26/b826b094af942d7fa1768c615b32583cef62f33fc5fa3bba482172fe2a9b473e.jpg" data-coords="12,12,73,38">+2/+1</a>
+<a href="https://i.ormos.uk/32/b3/32b35d08979601bc4c88205777338635705440ee67833c12c031077c90cff156.jpg" data-coords="41,60,72,87">+2/+2</a>
+<a href="https://i.ormos.uk/5d/88/5d8814ff82242e1ec966c662af41ef887388b0dd2e204caec128633bf5154efd.jpg" data-coords="72,103,133,178">+0/+1</a>
+<a href="https://i.ormos.uk/32/b3/32b35d08979601bc4c88205777338635705440ee67833c12c031077c90cff156.jpg" data-coords="11,102,73,129">+2/+2</a>
+<a href="https://i.ormos.uk/32/b3/32b35d08979601bc4c88205777338635705440ee67833c12c031077c90cff156.jpg" data-coords="12,128,42,152">+2/+2</a>
+<a href="https://i.ormos.uk/fc/09/fc09edb816f23d61e2ca74ec222d6a1d450714e9f6b305ccd252518c8a631221.jpg" data-coords="42,128,73,177">-2/-2</a>
+<a href="https://i.ormos.uk/fc/09/fc09edb816f23d61e2ca74ec222d6a1d450714e9f6b305ccd252518c8a631221.jpg" data-coords="13,151,43,176">-2/-2</a>
+<a href="https://i.ormos.uk/a8/37/a83710af96c39fd0057b8da83e19ccb944973ed2328e1262246d9256923f9f38.jpg" data-coords="13,195,73,270">-1/-1</a>
+<a href="https://i.ormos.uk/6a/71/6a7154d5519ca3dc3710eaa94a04f3c9d3a09601d4e0ab22fce5d0ea00cd4e69.jpg" data-coords="72,195,134,269">+1/+1</a>
+<a href="https://i.ormos.uk/ff/34/ff34472afd2fd9be0ef05137da6068e9d5a7b1ff32c55ac103273266500731a4.jpg" data-coords="13,288,73,363">-0/-1</a>
+<a href="https://i.ormos.uk/ff/34/ff34472afd2fd9be0ef05137da6068e9d5a7b1ff32c55ac103273266500731a4.jpg" data-coords="13,363,42,388">-0/-1</a>
+<a href="https://i.ormos.uk/a2/86/a286b5c9dcf13e8661ad86d0028b7539dafa05745d5467414f10f078bb5f8c70.jpg" data-coords="42,361,134,388">-1/-0</a>
+<a href="https://i.ormos.uk/a8/37/a83710af96c39fd0057b8da83e19ccb944973ed2328e1262246d9256923f9f38.jpg" data-coords="72,338,133,362">-1/-1</a>
+<a href="https://i.ormos.uk/b8/26/b826b094af942d7fa1768c615b32583cef62f33fc5fa3bba482172fe2a9b473e.jpg" data-coords="73,314,133,339">+1/-1</a>
+<a href="https://i.ormos.uk/6a/71/6a7154d5519ca3dc3710eaa94a04f3c9d3a09601d4e0ab22fce5d0ea00cd4e69.jpg" data-coords="72,287,134,315">+1/+1</a>
+<a href="https://i.ormos.uk/07/1f/071f249ffb28393d30a9dbe8ab993c320600a41e04c3488dc130f0d5a9aeaa23.jpg" data-coords="12,37,42,87">+1/+2</a>
+<a href="https://i.ormos.uk/07/1f/071f249ffb28393d30a9dbe8ab993c320600a41e04c3488dc130f0d5a9aeaa23.jpg" data-coords="42,38,71,61">+1/+2</a>
+<a href="https://i.ormos.uk/fc/09/fc09edb816f23d61e2ca74ec222d6a1d450714e9f6b305ccd252518c8a631221.jpg" data-coords="72,12,134,87">+1/+0</a>
+<a href="https://i.ormos.uk/29/5b/295bbee802b09234b9c35b1a2cd3c8f6e4137b8c6534b4e697d3b756d383cc38.jpg" data-coords="144,11,380,103">goblin</a>
+<a href="https://i.ormos.uk/51/89/51897efecd796e7935210b4a9aec86e016ccf65040b6bf7aafe9333dc7fe80bb.jpg" data-coords="145,102,381,195">saproling</a>
+<a href="https://i.ormos.uk/b1/19/b1191202c6eb3926093270e30916301606f6195ad5e3f62af11c60cafcc91007.jpg" data-coords="145,195,380,290">citizen</a>
+<a href="https://i.ormos.uk/a0/31/a0310a0f26865d307ca89fbd0ec163ce2dc6d35385257adc088c91fd09aba351.jpg" data-coords="146,289,380,383">thrull</a>
+<a href="https://i.ormos.uk/31/b2/31b21f50abe406bc6082ef0c302a4b0d096e5f350420f41bb9765fb4ee5c3071.jpg" data-coords="145,383,381,473">camarid</a></span>
+<img src="https://i.ormos.uk/b8/26/b826b094af942d7fa1768c615b32583cef62f33fc5fa3bba482172fe2a9b473e.jpg" alt="Card back">
+</div>
 
-  
-  
-
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img id="tokens2" src="https://i.ormos.uk/b8/26/b826b094af942d7fa1768c615b32583cef62f33fc5fa3bba482172fe2a9b473e.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8e/80/8e802b90b2c4eace53d52657294fda87737e472dbf20299954dd0ef8efc70bdc.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="image-map-pair">
+<img src="https://i.ormos.uk/b8/26/b826b094af942d7fa1768c615b32583cef62f33fc5fa3bba482172fe2a9b473e.jpg" alt="Card back">
+<span class="image-map"><img src="https://i.ormos.uk/8e/80/8e802b90b2c4eace53d52657294fda87737e472dbf20299954dd0ef8efc70bdc.jpg" alt="Fallen Empires tokens" width="400" height="495">
+<a href="https://i.ormos.uk/a0/31/a0310a0f26865d307ca89fbd0ec163ce2dc6d35385257adc088c91fd09aba351.jpg" data-coords="17,10,250,102">thrull</a>
+<a href="https://i.ormos.uk/31/b2/31b21f50abe406bc6082ef0c302a4b0d096e5f350420f41bb9765fb4ee5c3071.jpg" data-coords="17,100,252,195">camarid</a>
+<a href="https://i.ormos.uk/51/89/51897efecd796e7935210b4a9aec86e016ccf65040b6bf7aafe9333dc7fe80bb.jpg" data-coords="18,194,251,289">saproling</a>
+<a href="https://i.ormos.uk/29/5b/295bbee802b09234b9c35b1a2cd3c8f6e4137b8c6534b4e697d3b756d383cc38.jpg" data-coords="18,288,251,382">goblin</a>
+<a href="https://i.ormos.uk/b1/19/b1191202c6eb3926093270e30916301606f6195ad5e3f62af11c60cafcc91007.jpg" data-coords="18,381,251,475">citizen</a>
+<a href="https://i.ormos.uk/58/dd/58dd755436f49c882f7314221f109e2ac6077a553f668145dbdac2ca706e9f19.jpg" data-coords="326,288,386,388">tide</a>
+<a href="https://i.ormos.uk/57/cc/57cc9c291c5ac137ea731333fa46e1a5d3ba8ff8cebc14ff4eba69454d1696e3.jpg" data-coords="262,288,328,388">credit</a>
+<a href="https://i.ormos.uk/f6/ae/f6ae75d6a5237f3f54d61c5fd31af19e3cfa5dfd19cb66c59eaa21dd87337c03.jpg" data-coords="261,195,385,269">spore</a>
+<a href="https://i.ormos.uk/f6/ae/f6ae75d6a5237f3f54d61c5fd31af19e3cfa5dfd19cb66c59eaa21dd87337c03.jpg" data-coords="324,102,386,179">spore</a>
+<a href="https://i.ormos.uk/33/c5/33c5d1a37ea3a178b91c8883e963f4ddfa9d47306587b9b90fdee6628d23b6ae.jpg" data-coords="262,103,325,182">net</a>
+<a href="https://i.ormos.uk/c9/d3/c9d342dbcbf0054cc7ac30a100fbef7bc55a33fa9796250e988360e3e676e625.jpg" data-coords="323,13,385,89">javelin</a>
+<a href="https://i.ormos.uk/73/f5/73f5e50b4dd1787bd451672b0daecdbae2d953de95d25704681b018abf193aa4.jpg" data-coords="262,12,325,88">time</a></span>
+</div>

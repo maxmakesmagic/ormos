@@ -91,18 +91,6 @@ render_recovery:
   labels:
   - Information Dealer
   occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#puzzle'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: puzzle
-  reason: The preview omitted the clickable image map.
-  labels:
-  - puzzle
-  occurrences: 1
 ---
 * * *
 
@@ -112,6 +100,20 @@ You're playing British Prime Minister Tony Blair in a game following an *Onslaug
 
 (All card images are clickable.)
 
-![](https://i.ormos.uk/13/d2/13d28ef20de6c6ccfa735eb8fff8aabea2ccabd4e1d90ea82b4d8382ee19c56c.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/13/d2/13d28ef20de6c6ccfa735eb8fff8aabea2ccabd4e1d90ea82b4d8382ee19c56c.jpg" alt="Magic: The Puzzling" width="575" height="815">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island" data-coords="48,4,207,143">Island</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp" data-coords="214,13,358,141">Swamp</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains" data-coords="366,139,505,15">Plains</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver" data-coords="83,276,207,144">Mistform Skyreaver</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer" data-coords="223,275,319,143">Daru Healer</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Eel" data-coords="337,158,461,282">Slipstream Eel</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm" data-coords="109,658,198,796">Biorhythm</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp" data-coords="377,657,464,798">Swamp</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest" data-coords="15,446,108,593">Forest</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain" data-coords="108,593,205,446">Mountain</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp" data-coords="209,462,292,598">Swamp</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island" data-coords="298,462,380,597">Island</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains" data-coords="387,463,468,597">Plains</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum" data-coords="476,462,558,611">Grand Coliseum</a></span>
 
 Check back for the answer tomorrow!
