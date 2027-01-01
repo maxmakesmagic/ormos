@@ -57,7 +57,16 @@ sources:
   captured_at: '2014-04-24 18:05:49+00'
   capture_id: 592380
   wayback_url: https://web.archive.org/web/20140424180549id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/213a
-source_selection: The catalog's primary source rendered.
+- document_id: rgragx59
+  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-to-return-to-ravnica-part-3
+  page_key: magic.wizards.com/en/news/feature/planeswalkers-guide-to-return-to-ravnica-part-3
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:49:26+00'
+  capture_id: 191225
+  wayback_url: https://web.archive.org/web/20240518034926id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-to-return-to-ravnica-part-3
+  sha256: 0780d5f5e0ca48b867a2fae946d5fdbe37039c18b7bb426d9b2393a331c4ef26
+source_selection: The September copy includes the end of the Azorius section and its illustrations.
 archive_source:
   document_id: m7rm4ete
   capture_id: 656448
