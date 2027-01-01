@@ -68,19 +68,7 @@ archive_source:
   captured_at: '2009-06-03 17:09:56+00'
   template: aspx
   sha256: a46e25db43e5bdbf04afe10b16c785300018445416f0c7570659b6d6272b0092
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -98,13 +86,24 @@ Deal?
 
 What's that? You want more preview goodness too? You drive a hard bargain. Okay, for you, I'll throw that in too. 
 
-Click here for your next look. 
+<details class="reveal">
+<summary>Click here for your next look.</summary>
 
-![](https://i.ormos.uk/44/61/44618eef775d32cbcb6c9c97b5489276328789a98174ce7a0ac44a00953c9bd3.jpg) 
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1" title="Switch previews">![](https://i.ormos.uk/44/61/44618eef775d32cbcb6c9c97b5489276328789a98174ce7a0ac44a00953c9bd3.jpg)</a>
+
+</div>
 
  
 
-![](https://i.ormos.uk/e9/d8/e9d82d2757362ddc523283db1a73300324d0cee28da4691b6d19e321ca876179.jpg) 
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2" title="Switch previews">![](https://i.ormos.uk/e9/d8/e9d82d2757362ddc523283db1a73300324d0cee28da4691b6d19e321ca876179.jpg)</a>
+
+</div>
+
+</details>
 
  
 

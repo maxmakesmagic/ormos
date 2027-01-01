@@ -70,17 +70,6 @@ archive_source:
   template: classic_asp
   sha256: 37bba271c49bcdc0f0a54bb63b84981d196c30a0d733b03dcba958e3ee6d36c5
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Card A
-  - Card B
-  - Card C
-  - Card D
-  - Card E
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Nova_Chaser')
@@ -160,15 +149,35 @@ Today we take a look at a few art descriptions of *Lorwyn* cards. But we're goin
 
 ### Answers
 
-Card A | Card B | Card C | Card D | Card E  
+<a href="#reveal-carda" data-hide="reveal-cardb reveal-cardc reveal-cardd reveal-carde">Card A</a> | <a href="#reveal-cardb" data-hide="reveal-carda reveal-cardc reveal-cardd reveal-carde">Card B</a> | <a href="#reveal-cardc" data-hide="reveal-carda reveal-cardb reveal-cardd reveal-carde">Card C</a> | <a href="#reveal-cardd" data-hide="reveal-carda reveal-cardb reveal-cardc reveal-carde">Card D</a> | <a href="#reveal-carde" data-hide="reveal-carda reveal-cardb reveal-cardc reveal-cardd">Card E</a>
   
+
+<div id="reveal-carda" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Nova Chaser" src="https://i.ormos.uk/31/8d/318d3d0f75dd207e4ca153cb039e4f07d9e215dc9f27eab9f9d9f3b9440fe4cc.jpg"></a></figure>
 
+</div>
+
+<div id="reveal-cardb" data-reveal="closed">
+
 <figure class="card-frame"><a><img alt="Familiar's Ruse" src="https://i.ormos.uk/af/01/af01318cb3a4045cbdf7ac0d09b055d45c0da6f72dd9ada452501f56b37c9666.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-cardc" data-reveal="closed">
 
 <figure class="card-frame"><a><img alt="Hunt Down" src="https://i.ormos.uk/da/c5/dac5db14c4102f862939496844ed2bf881722d6a0c1cdf60410c1ca7ca709fb4.jpg"></a></figure>
 
+</div>
+
+<div id="reveal-cardd" data-reveal="closed">
+
 <figure class="card-frame"><a><img alt="Hoarder's Greed" src="https://i.ormos.uk/ad/b0/adb0051b89d2d33124e2d10984114426ad2f17737dd233b2d59b58bc4cf10ade.jpg"></a></figure>
 
+</div>
+
+<div id="reveal-carde" data-reveal="closed">
+
 <figure class="card-frame"><a><img alt="Streambed Aquitects" src="https://i.ormos.uk/ba/af/baaf11f7fb584b1e7de17737741d7ed390e788239f411f7fefb1ba36c9c48f78.jpg"></a></figure>
+
+</div>

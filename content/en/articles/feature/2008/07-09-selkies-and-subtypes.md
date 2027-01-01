@@ -175,13 +175,6 @@ render_recovery:
   labels:
   - Cemetery Puca
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check it out
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Giant_Growth')
@@ -280,9 +273,12 @@ As you can see, it sort of splits the difference between its deceptive human for
   
 *Art by Mark Tedin*
 
-And since this is Shadowmoor, they also have a dark and vindictive side, a side that distrusts land-dwellers and conjures up trickery and watery malice. Check it out.
+<details class="reveal">
+<summary>And since this is Shadowmoor, they also have a dark and vindictive side, a side that distrusts land-dwellers and conjures up trickery and watery malice. Check it out.</summary>
 
 ![Cold-Eyed Selkie](https://i.ormos.uk/cf/f8/cff8343095e07f6dfc94f8f72b422c4649613cc6ddfe8a9078548ae674837b66.jpg "Cold-Eyed Selkie")
+
+</details>
 
 On the face of it, this is a straight-up green-blue hybrid card. It has a "saboteur ability" that is appropriate in both green and blue (lets you draw cards when it hits the opponent) and has an evasion ability which is customary in blue and occasionally occurs as a hoser-ability in green (islandwalk). It has an additional spicy tweak in that it draws not exactly one card, but a number of cards equal to *how much* damage it deals. Augmenting its power also augments how many cards you'll draw.
 

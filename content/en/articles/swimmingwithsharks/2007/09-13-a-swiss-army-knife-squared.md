@@ -117,13 +117,6 @@ render_recovery:
   labels:
   - Boomerang
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - the card
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Dismiss')
@@ -457,9 +450,12 @@ What, oh what, was I supposed to do with Cryptic Command? The only *cryptic* thi
 
 Okay... Spite // Malice. Spite // Malice is the lens. Bend back the last six years, YT. Get into a Spite // Malice mindset. You hate countering target spell for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). Will you spend ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)? Boomerang, though... You won't spend ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) for that at Split Second. Not much to say about that, play that one down. You've actually tapped all of the opponent's... Does that only say *creatures*? This is sizing up to be the bluntest Swiss Army... Drawing a card... Well? You love drawing a card... But for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)? This is...
 
-Confession Time Squared: I re-read the card.
+<details class="reveal">
+<summary>Confession Time Squared: I re-read the card.</summary>
 
 ![Cryptic Command](https://i.ormos.uk/1a/a8/1aa816dbbfe4b530d2bd91b8cadfddf8d2928e9e2c7c99d0d9043df125bce4bb.jpg "Cryptic Command")
+
+</details>
 
 Did you see what I missed in my plaintext email version? You pick *two* of the abilities! Wow. This card is... about twice as good as I thought it was. Awesome!
 

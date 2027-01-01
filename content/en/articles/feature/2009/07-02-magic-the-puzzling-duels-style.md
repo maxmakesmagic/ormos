@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-08-08 07:50:40+00'
   template: drupal
   sha256: 2729bdb2c75df2cb58e402f3e52e38ba84d073facd3ec7a429b8a038582c1386
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal Bog Wraith's fate!
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -345,10 +338,18 @@ You can [Fling](https://web.archive.org/web/20090702000000/https://gatherer.wiza
 
 There are exactly sixteen cards that have been in every core set from *Alpha* to *Tenth Edition*. When ***Magic** 2010* comes out, only *eight* cards will have been in every core set. Over the weeks before the ***Magic** 2010* prerelease, we'll be counting them down in this special Arcana sub-feature, giving you an "IN" or "OUT" on one card a day. Step forward, [Bog Wraith](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Wraith).
 
-Reveal Bog Wraith's fate!
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1">Reveal Bog Wraith's fate!</a>
 
 <table><tbody><tr><td>&#10;			<p>Air Elemental<br>&#10;			Bog Wraith<br><b>Drudge Skeletons—IN</b><br><b>Fear—OUT</b><br><b>Giant Growth—IN</b><br>&#10;			Giant Spider<br><b>Goblin King—OUT</b><br><b>Grizzly Bears—OUT</b><br><b>Howling Mine—IN</b><br><b>Nightmare—IN</b><br><b>Orcish Artillery—OUT</b><br><b>Regeneration—OUT</b><br>&#10;			Rod of Ruin<br>&#10;			Samite Healer<br>&#10;			Scathe Zombies<br>&#10;			Wrath of God</p>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bog Wraith" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bog+Wraith"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-Reveal Bog Wraith's fate! It's **IN**! [Bog Wraith](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Wraith) is in ***Magic** 2010*!
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2">Reveal Bog Wraith's fate!</a> It's **IN**! [Bog Wraith](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Wraith) is in ***Magic** 2010*!
 
 <table><tbody><tr><td>&#10;			<p>Air Elemental<br><b>Bog Wraith—IN</b><br><b>Drudge Skeletons—IN</b><br><b>Fear—OUT</b><br><b>Giant Growth—IN</b><br>&#10;			Giant Spider<br><b>Goblin King—OUT</b><br><b>Grizzly Bears—OUT</b><br><b>Howling Mine—IN</b><br><b>Nightmare—IN</b><br><b>Orcish Artillery—OUT</b><br><b>Regeneration—OUT</b><br>&#10;			Rod of Ruin<br>&#10;			Samite Healer<br>&#10;			Scathe Zombies<br>&#10;			Wrath of God</p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/df/0b/df0bb6f6df9dbff97e2b10b6edf359c582beb0dd880fe98416b4c1b5b3fcf8c0.jpg"></td>&#10;		</tr></tbody></table>
+
+</div>

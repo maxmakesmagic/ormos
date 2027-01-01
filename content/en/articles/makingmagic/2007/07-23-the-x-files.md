@@ -91,15 +91,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - CLICK HERE TO SEE WHO'S IN
-  - CLICK HERE TO SEE WHO'S OUT
-  occurrences: 6
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Fireball','BD')
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -470,7 +461,8 @@ Let's start with some trivia.
 
 Given the five monocolored frames, the gold multicolor frame and the artifact frame, order the frames from the frame that has the most X spells (defined as a spell that has ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) in its mana cost) to the one that has the least.
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 1) Red, with 42  
  2) Blue and black, tied with 27  
@@ -479,14 +471,19 @@ Click here to see the answer.
  6) White, with 9  
  7) Multicolor, with 6
 
+</details>
+
 Okay, now using the same seven frames, order the frames from highest to lowest with ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) in its mana cost.
 
-Click here to see the answer.
+<details class="reveal">
+<summary>Click here to see the answer.</summary>
 
 1) Red, with 3  
  2) Blue & artifacts, tied with 2  
  4) White, with 1  
  5) Black, green and multicolor, with 0
+
+</details>
 
 ### Tidbit II – Initially Yours
 
@@ -532,9 +529,12 @@ Yes, six cards. (There are 285 cards that have an X in their title, for the triv
 
 So what is my favorite X spell? There are a lot of cards I could pick but when I looked through the list I found my choice was guided by emotion. It wasn't a card I created but rather one that I played. I've talked numerous times about my weenie blue-green deck that I played for over a year. The X card in question was in that deck. What was it?
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 <figure class="card-frame"><a><img alt="Venarian Gold" src="https://i.ormos.uk/f7/4d/f74dffd62e922726b5bbb66579871266fdcd3db5c6d52540c805710df6aaec25.jpg"></a></figure>
+
+</details>
 
 My deck was a speed beatdown weenie deck. What was I to do when my opponent put out a big fat blocker? Sideboard in Venarian Gold and spend ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) or ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) to essentially destroy it. You see, I usually only needed one or two turns to defeat my opponent, and temporarily removing the threat most often did the job. 
 
@@ -572,9 +572,12 @@ And thus a Nightmare was born.
 
 Time for another trivia question. Okay, in the history of **Magic** design, there has only ever been one five-card cycle (that is, a cycle that shows up one in each color all at the same rarity with some consistent mechanical execution) in which all five cards have an X in their mana cost. Name that cycle.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 <table><tbody><tr><td colspan="2">&#10;<figure class="card-frame"><a><img alt="Shining Shoal" src="https://i.ormos.uk/cb/b9/cbb9a695357f0fbcc07902579e5b833e1f178db1686c1e88fc6d4e7beac86c8c.jpg"></a></figure>&#10;</td>&#10;<td colspan="2">&#10;<figure class="card-frame"><a><img alt="Disrupting Shoal" src="https://i.ormos.uk/65/3b/653b8da7603cbe673b39b8842e673fd627fd4918e6a82f9e117e9ac88df4a473.jpg"></a></figure>&#10;</td>&#10;<td colspan="2">&#10;<figure class="card-frame"><a><img alt="Sickening Shoal" src="https://i.ormos.uk/4e/12/4e1226f74776cab7b34c0eda76313e91aaf7d8aec7fd58d62fe8034e49eddee8.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td></td>&#10;<td colspan="2">&#10;<figure class="card-frame"><a><img alt="Blazing Shoal" src="https://i.ormos.uk/36/d1/36d11deb1053890ae21c516cb97750e732a4366762dff970777a8663eaf277c7.jpg"></a></figure>&#10;</td>&#10;<td colspan="2">&#10;<figure class="card-frame"><a><img alt="Nourishing Shoal" src="https://i.ormos.uk/34/95/3495fba324291ccc2a86cb5c7a4775eb20ce43e319dcb7cabf402ef91244b402.jpg"></a></figure>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr><td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 The answer is the Shoals from *Betrayers of Kamigawa*. Ironically, these cards were often played without any X being spent (well, in mana at least). 
 
@@ -603,10 +606,10 @@ I'll end today on the piece that has been most requested from me since *Tenth Ed
 
 **Narrator:** Through nine expansions 285 cards had been whittled down to 24. With *Tenth Edition*, the game was starting to get interesting. 
 
-CLICK HERE TO SEE WHO'S IN.  
-CLICK HERE TO SEE WHO'S OUT.
+<a href="#in">CLICK HERE TO SEE WHO'S IN</a>.\
+<a href="#out">CLICK HERE TO SEE WHO'S OUT</a>.
 
-<table><tbody><tr><td>&#10;<div id="in">&#10;<h3>IN</h3><a>Air Elemental</a><br><a>Bog Wraith</a><br><a>Drudge Skeletons</a><br><a>Fear</a><br><a>Giant Growth</a><br><a>Giant Spider</a><br><a>Goblin King</a><br><a>Grizzly Bears</a><br><a>Howling Mine</a><br><a>Nightmare</a><br><a>Orcish Artillery</a><br><a>Regeneration</a><br><a>Rod of Ruin</a><br><a>Samite Healer</a><br><a>Scathe Zombies</a><br><a>Wrath of God</a></div>&#10;</td>&#10;<td>&#10;<div id="out">&#10;<h3>OUT</h3><a>Circle of Protection: Red</a><br><a>Disrupting Scepter</a><br><a>Flight</a><br><a>Raise Dead</a><br><a>Shatter</a><br><a>Stone Rain</a><br><a>Stream of Life</a><br><a>Verduran Enchantress</a></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<div data-reveal="closed" id="in">&#10;<h3>IN</h3><a>Air Elemental</a><br><a>Bog Wraith</a><br><a>Drudge Skeletons</a><br><a>Fear</a><br><a>Giant Growth</a><br><a>Giant Spider</a><br><a>Goblin King</a><br><a>Grizzly Bears</a><br><a>Howling Mine</a><br><a>Nightmare</a><br><a>Orcish Artillery</a><br><a>Regeneration</a><br><a>Rod of Ruin</a><br><a>Samite Healer</a><br><a>Scathe Zombies</a><br><a>Wrath of God</a></div>&#10;</td>&#10;<td>&#10;<div data-reveal="closed" id="out">&#10;<h3>OUT</h3><a>Circle of Protection: Red</a><br><a>Disrupting Scepter</a><br><a>Flight</a><br><a>Raise Dead</a><br><a>Shatter</a><br><a>Stone Rain</a><br><a>Stream of Life</a><br><a>Verduran Enchantress</a></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 **Stream of Life:** Okay, I'll honest. I didn't see that coming. I mean, I always thought everyone loved life gain. 
 

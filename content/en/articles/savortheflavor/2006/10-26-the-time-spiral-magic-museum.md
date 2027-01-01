@@ -143,13 +143,6 @@ render_recovery:
   labels:
   - Moonlace
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Ask the Curator
-  occurrences: 6
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Purelace')
@@ -486,7 +479,8 @@ Moonlace
 **Historical references**:  
  Name, Art, Storyline, Flavor Text
 
-Ask the Curator
+<details class="reveal">
+<summary>Ask the Curator</summary>
 
 Moonlace is interesting in that it has direct lineage to 6 other **Magic** cards; the “Lace” cycle, Purelace, Thoughtlace, Deathlace, Chaoslace, and Lifelace, as well as the card Pale Moon. 
 
@@ -504,6 +498,8 @@ It’s interesting how the concept of the color-washing moon is worked into the 
 
 ![](https://i.ormos.uk/b2/45/b24552bd99b69cc81e8c8b5f8daab78b5d218ab649a63436158f982d3625a986.jpg)
 
+</details>
+
 * * *
 
 ### <figure class="card-frame"><a><img alt="Sangrophage" src="https://i.ormos.uk/b5/35/b535e4b38793f6438181a7a537ef9148233110866e03bbaf676db246dc92b002.jpg"></a></figure>
@@ -513,7 +509,8 @@ Sangrophage
 **Historical references**:  
  Name, Art, Artist, Flavor Text
 
-Ask the Curator
+<details class="reveal">
+<summary>Ask the Curator</summary>
 
 Looking at Sangrophage is like finding an entire fossilized skeleton intact in one place. It relates to its ancient predecessor, Carnophage, in just about every way possible.
 
@@ -529,6 +526,8 @@ Carnophage
 Sangrophage  
 *The living is all it eats.*
 
+</details>
+
 * * *
 
 ### <figure class="card-frame"><a><img alt="Lightning Axe" src="https://i.ormos.uk/6c/18/6c186e6f8fe29cb0a885ebbe9e9e82145160736d3d39355134ba27c0ad392d68.jpg"></a></figure>
@@ -538,7 +537,8 @@ Lightning Axe
 **Historical references**:  
  Name, Art, Flavor Text
 
-Ask the Curator
+<details class="reveal">
+<summary>Ask the Curator</summary>
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/21/f9/21f91bafaf702397b3ae71083ecabe4d4567c56ae2366cb6d6cc8c7c31d9856f.jpg"></a></figure>
 
@@ -554,7 +554,9 @@ Granite Gargoyle
 Lightning Axe  
 *“A gargoyle’s flesh can be carved with an ordinary cleaver, but for its petrous hide…” —The Underworld Cookbook by Asmoranomardicadaistinaculdacar* 
 
-Ha! Apparently, you need an electrically charged blade to saw through a gargoyle’s stony hide to get to the succulent flesh beneath. This is not only historically significant, it is completely relevant to the abused and overused food theme of this column! 
+Ha! Apparently, you need an electrically charged blade to saw through a gargoyle’s stony hide to get to the succulent flesh beneath. This is not only historically significant, it is completely relevant to the abused and overused food theme of this column!
+
+</details>
 
   
   
@@ -568,7 +570,8 @@ Pendelhaven Elder
 **Historical references**:  
  Name, Flavor Text
 
-Ask the Curator
+<details class="reveal">
+<summary>Ask the Curator</summary>
 
 Pendelhaven Elder’s historic ties are legendary, literally. Its flavor is derived from the combination of two cards from *Legends*, Jacques le Vert and Pendelhaven. The relationship in the name is quite obvious, but you have to dig into flavor text to find the ancient link. Let’s first look at the flavor text of Pendelhaven Elder:
 
@@ -580,6 +583,8 @@ Jacques le Vert
 
 <table><tbody><tr><td> You can see, right there in le Vert’s flavor text, why the present day elders seek to emulate this long-dead hero. While the trees and greenery of historic <a>Pendelhaven</a> are withered by the harsh post-apocalyptic conditions, the <i>“ancestral mantle of Jacques le Vert</i>” lives on in <i>Time Spiral</i>! </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Jacques le Vert" src="https://i.ormos.uk/b3/67/b367d168315776d657c12c45db6de5e8595206df4eaf1056c9c98eba5b0568e3.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Pendelhaven" src="https://i.ormos.uk/e2/f5/e2f5a10ece744347d7fdf257433265526f92a65fdf507f9d8e3d3d28d074055f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 * * *
 
 ### <figure class="card-frame"><a><img alt="Scion of the Ur-Dragon" src="https://i.ormos.uk/77/9b/779ba258087b2d0a767844e55c188efe09f46b135c3bc06702c872598befa9e9.jpg"></a></figure>
@@ -589,7 +594,8 @@ Scion of the Ur-Dragon
 **Historical references**:  
  Name, Flavor Text
 
-Ask the Curator
+<details class="reveal">
+<summary>Ask the Curator</summary>
 
 It is here, in present day Dominaria, to remind us of the ancient power of a name long since uttered—that of the Ur-Dragon. The Scion of the Ur-Dragon is a living projection of the great spirit of all dragonkind, the Ur-Dragon. We last heard of the Ur-Dragon back during the *Invasion*, when the dragon legends lived as examples of its might. The card name, Scion of the Ur-Dragon, has a historical tie to the flavor text of all five *Invasion* dragon legends’ attendants:
 
@@ -618,6 +624,8 @@ Scion of the Ur-Dragon
 
 ![](https://i.ormos.uk/e0/c1/e0c1f2fa2ca9ba4e30f940410e67b04d57e7980dac18467ba9a634827aac3dad.jpg)
 
+</details>
+
 * * *
 
 ### <figure class="card-frame"><a><img src="https://i.ormos.uk/10/35/1035b873fe37da74582e852e95116e16bd8c9b2169bd688debe707e7c996dfb4.jpg"></a></figure>
@@ -627,7 +635,8 @@ Scion of the Ur-Dragon
 **Historical references**:  
  Name, Art
 
-Ask the Curator
+<details class="reveal">
+<summary>Ask the Curator</summary>
 
 *Sarpadian Empires, Vol. VII* is not just a card that references other facets of **Magic** history, it is a history book in itself! It and its 6 sister volumes, recount the history of Sarpadia and the many races that struggled for dominance. This place and these races are the building blocks of the slice of **Magic** history we know as *Fallen Empires*.
 
@@ -638,6 +647,8 @@ You might notice that the name of this card is in italics. This is because the c
 ![sarpadian_empires_vol_vii](https://i.ormos.uk/90/8f/908f5b953935a99bbf671aeccf163e7eab95ba12ef291db532a257dd6f026f92.jpg)
 
 That’s a whole lot of **Magic** history all packed in this one book. But there’s a bit more too, and it’s packed on this book. Take a look at the illustration – there, on the cover of the book, you can see appearances of 5 of the many “empires” that are accounted for in the 7 volumes; humans, homarids, goblins, thallids, and thrulls.
+
+</details>
 
   
   

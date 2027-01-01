@@ -75,13 +75,6 @@ render_recovery:
   - Kindercatch
   - Creepy Doll
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -111,9 +104,10 @@ Oh, hey! A bag full of children! Creepy! However, that's not what we're here to 
 
   
 
-That puppet ... it looks somehow familiar, doesn't it? If not, Click here to see it in another context.
+<details class="reveal">
+<summary>That puppet ... it looks somehow familiar, doesn't it? If not, Click here to see it in another context.</summary>
 
- ![Creepy Doll](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Creepy%20Doll&options=) 
+![Creepy Doll](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Creepy%20Doll&options=)
 
   
 
@@ -124,3 +118,5 @@ No, not the one in the foreground with the scissors. The one in the back. The ma
 Creepy Doll | Art by [Matt Stewart](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22matt+stewart%22])
 
 Wow!
+
+</details>

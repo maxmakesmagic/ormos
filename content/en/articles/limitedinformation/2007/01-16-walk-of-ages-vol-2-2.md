@@ -193,14 +193,6 @@ render_recovery:
   labels:
   - Wormwood Dryad
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'Clue #1'
-  - 'Clue #2'
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Snapback')
@@ -313,13 +305,19 @@ Sadly, game two was far less interesting. A turn-one Ancestral Visions was a gre
 
 Having nine points of flying in play, with an opponent at nine, is a nice feeling. That morph was worth attention though. There's one relevant morph a R/G deck could be playing here. Can you guess? Here are a couple of clues:
 
-Clue #1
+<details class="reveal">
+<summary>Clue #1</summary>
 
 “F-”
 
-Clue #2
+</details>
+
+<details class="reveal">
+<summary>Clue #2</summary>
 
 “-ortune Thief”
+
+</details>
 
 There was an easy solution though. The fliers attack for their damage, while the Zealot deals a random point to the face-down 2/2. Yes, Snapback and Fortify made the turn academic, but it's still the right move.
 

@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Zombify
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click for the answer.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mindslicer')
@@ -102,8 +95,11 @@ Check out what’s doing the dreadful returning in the art. Need a hint? It’s 
 ![Dread_Return_640](https://i.ormos.uk/61/01/6101c412b2c29ac4afc445e13f6413214bfc66a55ebb96130c3df1ac3ec033d0.jpg)  
 *Dread Return art by Kev Walker*
 
-Click for the answer.
+<details class="reveal">
+<summary>Click for the answer.</summary>
 
 <figure class="card-frame" data-border="white"><a><img alt="Mindslicer" src="https://i.ormos.uk/56/23/562346a3a9f79056c50fdc5933863de270b4d902057e6c060cff2b2a53e71d43.jpg"></a></figure>
 
 It’s an undead Mindslicer! You might want to Zombify your already-sac’ed Mindslicers, or sacrifice one to trigger its vicious ability again… Mmm, artistic combo!
+
+</details>

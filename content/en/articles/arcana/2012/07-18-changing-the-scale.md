@@ -68,12 +68,7 @@ archive_source:
   captured_at: '2022-08-17 05:17:55+00'
   template: drupal
   sha256: 5eaff7b45abc416eb9afd59dccf6b4f88e46695440c971f94ccd562f6e2e1b22
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -101,13 +96,21 @@ The creative team liked it, but they asked for a wider shot. Normally that would
 
 In the final version, the elf is smaller and the background trees are farther away. But the two main branches are pretty much the same as in the sketch, which keeps the composition feeling the same. To see this more clearly, click on this version of the art to flip back and forth between the sketch and the final version.
 
-![](https://i.ormos.uk/6d/a3/6da32e836dde2e2f3c35eca6b0a07acb76901cd4667470a0bffa958a16fa33cc.jpg)
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1" title="Show the other side">![](https://i.ormos.uk/6d/a3/6da32e836dde2e2f3c35eca6b0a07acb76901cd4667470a0bffa958a16fa33cc.jpg)</a>
 
 *Click to see the final version*
 
-![](https://i.ormos.uk/3d/0d/3d0defc443814e3b0a5c9aefc91c3491a4a49eefbda750e7a779bd7a0fa087fe.jpg)
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2" title="Show the other side">![](https://i.ormos.uk/3d/0d/3d0defc443814e3b0a5c9aefc91c3491a4a49eefbda750e7a779bd7a0fa087fe.jpg)</a>
 
 *Click to see the sketch*
+
+</div>
 
 And here's the card as it appears in ***Magic** 2013*.
 

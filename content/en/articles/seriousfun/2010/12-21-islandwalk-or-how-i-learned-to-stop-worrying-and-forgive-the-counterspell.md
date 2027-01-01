@@ -134,13 +134,6 @@ render_recovery:
   - Garruk Wildspeaker
   - Rhys the Redeemed
   occurrences: 83
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 *It may be the end of the year but it isn't the end of **Magic** content here on **magicthegathering.com**, as we've selected the choicest bits from the year over to rerun and show off. For the first week I wanted to grab something that would jar the memories and minds of readers but would also open up a world of things to consider and discuss.* 
 
@@ -170,9 +163,13 @@ While I could wax philosophic about the nature and meaning of these vast array o
 
 **Foreshadow** 
 
-[A few weeks ago](/en/articles/seriousfun/2010/02-23-casually-kicked) I shared that there is a color that I dislike more than the others. This wasn't hyperbole to emphasize a point; I used to utterly despise this color. My natural reaction was flinching and revilement for the player who pulled it out. This isn't to say there aren't things I don't like with other colors, but that most of the things this color does are the things I don't enjoy. Take a moment to ready your guess, then click here to find out.
+[A few weeks ago](/en/articles/seriousfun/2010/02-23-casually-kicked) I shared that there is a color that I dislike more than the others. This wasn't hyperbole to emphasize a point; I used to utterly despise this color. My natural reaction was flinching and revilement for the player who pulled it out. This isn't to say there aren't things I don't like with other colors, but that most of the things this color does are the things I don't enjoy. Take a moment to ready your guess, then <a href="#reveal-hidden1">click here</a> to find out.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 The color I dislike the most is blue.
+
+</div>
 
 Yet before I hated it, and then (mostly) got over it, I truly loved it above all others.
 

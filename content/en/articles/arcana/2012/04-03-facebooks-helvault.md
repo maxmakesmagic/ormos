@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2013-05-19 11:35:51+00'
   template: aspx
   sha256: 8243ed0a90834948f52022b3e0af7c8bb7fd18519ab53487483856c9d00b10be
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -84,9 +79,17 @@ We had a Facebook thing (on [our Facebook page](http://www.facebook.com/magicthe
 
 Click on the Helvault to see a sneak preview from *Avacyn Restored*!
 
-![](https://i.ormos.uk/a5/62/a56253609d1445a942e78c6d74e5f60fab2d6d925794cb9062d70c1b4b3fcb7a.jpg)
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1" title="Open the Helvault">![](https://i.ormos.uk/a5/62/a56253609d1445a942e78c6d74e5f60fab2d6d925794cb9062d70c1b4b3fcb7a.jpg)</a>
+
+</div>
 
 
  
 
-![](http://media.wizards.com/images/magic/daily/arcana/942_helvault_f58nlff4tb.jpg)
+<div id="reveal-div2" data-reveal="closed">
+
+![](https://i.ormos.uk/a0/71/a071e88e38ccc52523d07f4878d4768e0073fee2e9032b8e4345aa3c231f23a8.jpg)
+
+</div>

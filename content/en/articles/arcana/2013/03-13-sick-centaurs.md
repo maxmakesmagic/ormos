@@ -67,13 +67,6 @@ render_recovery:
   - Illness in the Ranks
   - Coursers' Accord
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -87,7 +80,8 @@ This is Nils Hamm's Illness in the Ranks from *Gatecrash*.
 
 Illness in the Ranks | Art by [Nils Hamm](https://web.archive.org/web/20130313000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nils%20hamm%22])
 
-These poor centaurs appear to have been stricken by some sort of horrible disease. Do they look a little familiar? Click here to find out where you've seen them before.
+<details class="reveal">
+<summary>These poor centaurs appear to have been stricken by some sort of horrible disease. Do they look a little familiar? Click here to find out where you've seen them before.</summary>
 
 ![](https://i.ormos.uk/23/09/230959469643d90ba1e49281b9b3f4070e10f683f5d63dbddb0cc64163896806.jpg) 
 
@@ -96,6 +90,8 @@ Coursers' Accord | Art by [Nils Hamm](https://web.archive.org/web/20130313000000
 It's the centaurs from Coursers' Accord, also illustrated by Nils Hamm, from *Return to Ravnica*! That's what happens when you summon tokens into a world ravaged by anti-token plagues. On the upside, though, those centaurs probably aren't dead. They're just taking a little rest because they're not used to being only 2/2.
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Illness in the Ranks" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Illness%20in%20the%20Ranks&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Coursers' Accord" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Coursers%27%20Accord&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</details>
 
   
 

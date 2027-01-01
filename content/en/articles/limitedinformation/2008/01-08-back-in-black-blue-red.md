@@ -961,13 +961,6 @@ render_recovery:
   labels:
   - Dismiss
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Well...
-  occurrences: 1
 ---
 * * *
 
@@ -1445,9 +1438,12 @@ Although last game's draw was tier 1, this one wasn't far behind. The MVP card w
 
 6-1-1
 
-That felt good. A stumble early on, but the deck found its groove. Was it enough to make the Top 8? Well...
+<details class="reveal">
+<summary>That felt good. A stumble early on, but the deck found its groove. Was it enough to make the Top 8? Well...</summary>
 
 ![](https://i.ormos.uk/d7/9b/d79b3e1414ecb34ea408f28dc1ad66d015b03abb87d1227c372c09ccefe4de95.gif)
+
+</details>
 
 In another time and place, 6-1-1 would be good for a Top 8 berth, but no dice here. Look at those tiebreakers. They are *awful*. A first-round loss does you no favors. But poor Mikey P got the worst of it. At 6-1 going into the final round, Mike thought he and his opponent could intentionally draw into the Top 8. Well they were half right. Congratulations to Chris Ripple, who ended up winning the whole thing.
 

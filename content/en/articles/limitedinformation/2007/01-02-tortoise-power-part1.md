@@ -107,15 +107,6 @@ render_recovery:
   labels:
   - Storm Crow
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - What's the play here?
-  - What's the play?
-  - What's the move?
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shock')
@@ -235,13 +226,17 @@ Attacking is the surest way to do exactly that in Limited play. You know they'll
 ![](https://i.ormos.uk/f2/cd/f2cdcbb86488a8fcd149181061a05246cd4c600b39102f95bcb8e1d49a550260.jpg)  
 **You**: Phantom Warrior, Storm Crow, 3 Island, 3 Plains 
 
-You are the Blue/White player with 17 life. Your opponent has 19 life. It is your main phase and neither player has any cards in their hand, although this is a Limited match and there are regular cards still lurking in both players' decks. What's the play here?
+You are the Blue/White player with 17 life. Your opponent has 19 life. It is your main phase and neither player has any cards in their hand, although this is a Limited match and there are regular cards still lurking in both players' decks. <a href="#reveal-1">What's the play here?</a>
+
+<div id="reveal-1" data-reveal="closed">
 
 Attack! This is an easy one, since if the board stayed exactly the same, you win the game. Check it out: 
 
 <table><tbody><tr><td>Your attack brings them to:</td>&#10;<td>Their attack brings you to:</td>&#10;</tr>&#10;<tr><td>16 life</td>&#10;<td>14 life</td>&#10;</tr>&#10;<tr><td>13 life</td>&#10;<td>11 life</td>&#10;</tr>&#10;<tr><td>10 life</td>&#10;<td>8 life</td>&#10;</tr>&#10;<tr><td>7 life</td>&#10;<td>5 life</td>&#10;</tr>&#10;<tr><td>4 life</td>&#10;<td>2 life</td>&#10;</tr>&#10;</tbody></table>
 
 Now it looks like you'll get them down to 1 life and then die. This is easily remedied - just leave the Storm Crow to block one turn. On the second to last turn, attack them to two life, chump with Storm Crow, and deal the final points on the final turn. No sweat.
+
+</div>
 
 Racing is fundamentally about math and probabilities. The above example was simplistic, but the essence is there. You saw how the turns would progress and you made the move that best exploited it. Yes, under this plan you lose if they draw a Shock at some point. There are all kinds of cards they can draw that will cause you to lose, but that's exactly why attacking is so important here. Currently, you are winning! *They* are the ones going uphill, the player that needs to draw out or lose. If you start holding back, blocking and protecting your life total, then that merely gives them additional turns to draw answer X or threat Z. Why give them that opportunity? Let's try one a little harder:
 
@@ -251,9 +246,12 @@ Racing is fundamentally about math and probabilities. The above example was simp
 ![](https://i.ormos.uk/f2/cd/f2cdcbb86488a8fcd149181061a05246cd4c600b39102f95bcb8e1d49a550260.jpg)  
 **You**: Phantom Warrior, Storm Crow, 3 Island, 3 Plains 
 
-Everything is exactly the same except this time you are at 14 life while your opponent remains at 19. What's the play?
+<details class="reveal">
+<summary>Everything is exactly the same except this time you are at 14 life while your opponent remains at 19. What's the play?</summary>
 
-Attack! Yes, technically you are the one losing here. However your position is not that precarious. All you need is one more threat or one more chump block to take the game over. A lot depends on the top of each of your decks. This situation is closer, no doubt. The problem is, your only other play is double blocking, and that's fraught with issues. You get decimated with any pump spell or any kill spell. If your plan works, you've traded a Phantom Warrior for a Hill Giant. That's not the worst thing, except you're left with a Storm Crow with an opponent at 19 life. That's a lot of damage for one little Crow. Basically, if your double block plan works, you're in trouble, and if your double block plan *doesn't* work, you're in very deep trouble. Avoid the whole mess and keep attacking. You need to get a bit lucky to win, but you need to get far luckier to win in any other scenario. The statistics are in your favor. 
+Attack! Yes, technically you are the one losing here. However your position is not that precarious. All you need is one more threat or one more chump block to take the game over. A lot depends on the top of each of your decks. This situation is closer, no doubt. The problem is, your only other play is double blocking, and that's fraught with issues. You get decimated with any pump spell or any kill spell. If your plan works, you've traded a Phantom Warrior for a Hill Giant. That's not the worst thing, except you're left with a Storm Crow with an opponent at 19 life. That's a lot of damage for one little Crow. Basically, if your double block plan works, you're in trouble, and if your double block plan *doesn't* work, you're in very deep trouble. Avoid the whole mess and keep attacking. You need to get a bit lucky to win, but you need to get far luckier to win in any other scenario. The statistics are in your favor.
+
+</details>
 
 Racing is being on the edge, making yourself vulnerable just to exploit opponent's vulnerabilities as well. Racing requires understanding beyond what's immediately in front of you. You'll see some real **Magic** as each player struggles for every tiny edge as their Armageddon Clock clicks down. It's not reckless though. Attacking every turn because you don't want to do the math is reckless. Racing requires a sharp understanding of the relative worth of your creatures now, and down the road. With that in mind, one final base set puzzle:
 
@@ -261,9 +259,12 @@ Racing is being on the edge, making yourself vulnerable just to exploit opponent
 ![](https://i.ormos.uk/b9/a0/b9a052e4959e643b0526f9786bce84a1f381dbc9e411777e2b0ac5ee9683508d.jpg)  
 **You**: Goblin Chariot, 3 Mountain, 3 Forest, Goblin Chariot (in hand) 
 
-This time it's a little different. You're at 11 life with an opponent at 18. Unlike the previous examples, your creatures are not evasive. What's the move?
+<details class="reveal">
+<summary>This time it's a little different. You're at 11 life with an opponent at 18. Unlike the previous examples, your creatures are not evasive. What's the move?</summary>
 
-Attack! This might not be intuitive, since these cards aren't as worthy as Phantom Warrior or, um, Storm Crow. However, that's the very reason to use them. These creatures get obsoleted quickly. When your opponent plays an X/3 creature, the Chariots will hold back. When you play a creature that requires the Hill Giant to stop attacking, your Chariots hold back. Most likely, any further creature you play would probably swing the race in your favor, causing the Hill Giant to stop attacking. *Only after* your Chariots can't viably attack should you be looking at blocking duty. With the above scenario, you're not there yet. Get in the damage while you still can. By the way, getting to a place where the Hill Giant does stop attacking is pretty favorable. If you can push them into a defensive role, and be the last person to stop attacking, you've set the stage well for scenarios down the road. After all, they're the ones running scared. 
+Attack! This might not be intuitive, since these cards aren't as worthy as Phantom Warrior or, um, Storm Crow. However, that's the very reason to use them. These creatures get obsoleted quickly. When your opponent plays an X/3 creature, the Chariots will hold back. When you play a creature that requires the Hill Giant to stop attacking, your Chariots hold back. Most likely, any further creature you play would probably swing the race in your favor, causing the Hill Giant to stop attacking. *Only after* your Chariots can't viably attack should you be looking at blocking duty. With the above scenario, you're not there yet. Get in the damage while you still can. By the way, getting to a place where the Hill Giant does stop attacking is pretty favorable. If you can push them into a defensive role, and be the last person to stop attacking, you've set the stage well for scenarios down the road. After all, they're the ones running scared.
+
+</details>
 
 <figure class="card-frame"><a><img alt="Glare of Subdual" src="https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg"></a></figure>
 

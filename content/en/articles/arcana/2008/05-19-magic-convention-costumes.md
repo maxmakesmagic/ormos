@@ -61,13 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -89,6 +82,9 @@ Long ago, when Wizards of the Coast was young, it was harder to drum up exciteme
 
 ![](http://www.wizards.com/magic/images/mtgcom/arcana1000/1593_costumes.jpg)
 
-To see what cards are represented, click here.
+<details class="reveal">
+<summary>To see what cards are represented, click here.</summary>
 
 Back row: Order of the Ebon Hand (Christopher Rush version), Hurloon Minotaur, Natural Selection, Alpha Prodigal Sorcerer (possibly holding an Alpha Icy Manipulator). Front row: Counterspell, Bird Maiden, Benalish Hero
+
+</details>

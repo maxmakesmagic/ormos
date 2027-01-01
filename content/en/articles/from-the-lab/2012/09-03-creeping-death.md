@@ -79,13 +79,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Death's Presence
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -152,9 +145,13 @@ Welcome back to the Lab. *Return to Ravnica* previews! All right! But first, som
 
 We are all in the presence of death, living up until the firm experience. Death blankets life, spreads over and through it, tunneling a path to a nowhere. We witness the rigidity of death from various distances without fully understanding. We only die when we live, or, as Metallica put it, "[To Live Is to Die](http://en.wikipedia.org/wiki/To_Live_Is_to_Die)."
 
-I'm sure that reading my amateurish philosophic droppings (gleaned from many Metallica records) is entertaining and all, but I do have a preview to unveil. Recognize (and dare I say it, *embrace*) Death's Presence. 
+I'm sure that reading my amateurish philosophic droppings (gleaned from many Metallica records) is entertaining and all, but I do have a preview to unveil. Recognize (and dare I say it, *embrace*) <a href="#reveal-hidden1">Death's Presence</a>.
 
-![Death's Presence](https://i.ormos.uk/dd/9e/dd9ef8243f5b6e2621bf4bff33ad063f9a8fca5affeb1adc712e4932babd63de.jpg "Death's Presence") 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![Death's Presence](https://i.ormos.uk/dd/9e/dd9ef8243f5b6e2621bf4bff33ad063f9a8fca5affeb1adc712e4932babd63de.jpg "Death's Presence")
+
+</div>
 
   
  

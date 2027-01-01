@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-01-25 01:44:19+00'
   template: drupal
   sha256: f99ef17f44beaff9d58b1014113c1a58ab507d16917f079ffbfba8a0cbdf4574
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to show answer
-  occurrences: 6
+render_recovery: []
 ---
 ## Need you hint: to read both
 
@@ -145,41 +138,59 @@ As we get started, you may eventually find this random haiku useful:
  gcgktdwg bggrx jsglk mgxj jdtx  
  ywe zlqsj xrgyb wdwxgwxg.*
 
-Click here to show answer
+<details class="reveal">
+<summary>Click here to show answer</summary>
 
 *In modern haiku  
  Everyone keeps their best toys  
  And might speak nonsense.*
 
+</details>
+
 ![](https://i.ormos.uk/70/c5/70c5fbcac0d147abbe5d6d3a5ca245cf1a058511b6a16d29b83ca287a7e8a4a7.gif)Uivg #1: Jslx myjjig-fgykt ukgyjvkg akdz jsg Myjjig Kdtyig xgj uyw udzg dvj dw jsg alkxj jvkw, mvj lx yixd vxgavi iyjgk lw jsg qyzg jd zybg drrdwgwjx' midublwq usdlugx elaaluvij.
 
-Click here to show answer
+<details class="reveal">
+<summary>Click here to show answer</summary>
 
 Clue #1: This battle-weary creature from the Battle Royale set can come out on the first turn, but is also useful later in the game to make opponents' blocking choices difficult.
 
+</details>
+
 Uivg #2: Fsyj xlwqig uyke uyw egxjkdt jfd Eklii-Xblzzgkx; **dk** y udzmd da Sywwy'x Uvxjdet, Fslxrgkxlib Uidyb, ywe Ryiyelw gw-Cgu; **dk** yw lwalwljg wvzmgk da Wlzmig Zdwqddxg – mvj uyw'j egxjkdt jsgz yii yj dwug?
 
-Click here to show answer
+<details class="reveal">
+<summary>Click here to show answer</summary>
 
 Clue #2: What single card can destroy two Drill-Skimmers; **or** a combo of Hanna's Custody, Whispersilk Cloak, and Paladin en-Vec; **or** an infinite number of Nimble Mongoose – but can't destroy them all at once?
 
+</details>
+
 Uivg #3: Ywjsdwt ilxjge fsyj ykjlayuj yx #22 yzdwq yii ykjlayujx lw slx zdxj kgugwj Zvijlriytgk Uyke Syii da Ayzg? Gpjky uivg: Lw zdxj clxldwx, syia jsg sgye lx rkgjjt xbgjust.
 
-Click here to show answer
+<details class="reveal">
+<summary>Click here to show answer</summary>
 
 Clue #3: Anthony listed what artifact as #22 among all artifacts in his most recent Multiplayer Card Hall of Fame? Extra clue: In most visions, half the head is pretty sketchy.
 
+</details>
+
 Uivg #4: Fslus *Vwslwqge* udzzdw vxgx y uiyxxlu ukgyjvkg lw jsg ykjfdkb jd xsdfuyxg y cgkt qkggw zgusywlu?
 
-Click here to show answer
+<details class="reveal">
+<summary>Click here to show answer</summary>
 
 Clue #4: Which *Unhinged* common uses a classic creature in the artwork to showcase a very green mechanic?
 
+</details>
+
 Uivg #5: Vkny elxudcgkge y ugkjylw "udwjlwvdvx" ykjlayuj lw y uycg. Fsyj xgj sdiex jslx zlqsjt xjdwg?
 
-Click here to show answer
+<details class="reveal">
+<summary>Click here to show answer</summary>
 
 Clue #5: Urza discovered a certain "continuous" artifact in a cave. What set holds this mighty stone?
+
+</details>
 
 DB – I mean, OK, we're out of code now! You'll need to go to [Jay's article](/en/articles/intotheaether/2004/12-14-excellent-and-anthonys-part-two-puzzle-jay) today to locate the rest of the hint, solve the rest of the clues, and assemble your answer!
 

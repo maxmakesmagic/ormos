@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2022-01-21 22:57:48+00'
   template: drupal
   sha256: 0a728b8496a01de994693c99e94fb06a398642db99dfc759101fb6ad1738e25a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 17
+render_recovery: []
 ---
+<div id="reveal-divmain" data-reveal="open">
+
 <div class="drop-cap">
 
 Welcome to Goblin Week #2: This Time It's Personal. We decided a while back that in its eighth year it was okay for **magicthegathering.com** to start repeating theme weeks when the topic seemed appropriate. As goblins are among the most beloved and beused (no, not actually a word... yet) creatures in the game it only seemed fair to allow a second theme for them. Remember, the last one was in October of 2002. 
@@ -171,7 +168,7 @@ I love goblins! I really do. I think it's because it's the one part of **Magic**
 
 Big Button of Goblin Doom
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<a href="#reveal-divdestroyed" data-hide="reveal-divmain" title="Push the Big Button of Goblin Doom">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
   
   
@@ -441,7 +438,7 @@ Scroll down ....
   
   
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<a href="#reveal-divdestroyed" data-hide="reveal-divmain" title="Push the Big Button of Goblin Doom">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
   
   
@@ -727,9 +724,17 @@ You ready? Keep scrolling ....
   
   
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<div id="reveal-div1" data-reveal="open">
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<a href="#reveal-div2" data-hide="reveal-div1" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-divdestroyed" data-hide="reveal-divmain" title="Push the Big Button of Goblin Doom">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
+
+</div>
 
   
   
@@ -1083,43 +1088,83 @@ Scroll down ....
   
   
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<div id="reveal-div3" data-reveal="open">
+
+<a href="#reveal-div4" data-hide="reveal-div3" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **DO NOT PUSH. SERIOUSLY. YOU'RE BETTER THAN THIS.**
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
+<a href="#reveal-div5" data-hide="reveal-div4" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **WHAT DID I SAY?**
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
+
+<a href="#reveal-div6" data-hide="reveal-div5" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **WHAT PART OF "DON'T PUSH" IS THROWING YOU?**
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+</div>
+
+<div id="reveal-div6" data-reveal="closed">
+
+<a href="#reveal-div7" data-hide="reveal-div6" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **IS IT THE "DON'T"?**
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+</div>
+
+<div id="reveal-div7" data-reveal="closed">
+
+<a href="#reveal-div8" data-hide="reveal-div7" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **IT'S TRUE THAT THE "PUSH" IS MISLEADING IN THAT YOU ARE ACTUALLY CLICKING THE BUTTON.**
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+</div>
+
+<div id="reveal-div8" data-reveal="closed">
+
+<a href="#reveal-div9" data-hide="reveal-div8" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **OKAY, DON'T CLICK THE BUTTON.**
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+</div>
+
+<div id="reveal-div9" data-reveal="closed">
+
+<a href="#reveal-div10" data-hide="reveal-div9" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **ARE YOU JUST NOT READING THE WORDS?**
 
-![](https://i.ormos.uk/76/5b/765b68e6a25d945e55dfa2640ac89a77354a1f0934081888b1e606371c61474d.jpg)  
+</div>
+
+<div id="reveal-div10" data-reveal="closed">
+
+<a href="#reveal-div11" data-hide="reveal-div10" title="Change the picture">![](https://i.ormos.uk/76/5b/765b68e6a25d945e55dfa2640ac89a77354a1f0934081888b1e606371c61474d.jpg)</a>
+
+</div>
   
   
 
-![](https://i.ormos.uk/ee/a2/eea24728b8326c313694b7d73d6952606f8e424ae25d997f3fb155817cd7b9d4.jpg)  
+<div id="reveal-div11" data-reveal="closed">
+
+<a href="#reveal-div12" data-hide="reveal-div11" title="Change the picture">![](https://i.ormos.uk/ee/a2/eea24728b8326c313694b7d73d6952606f8e424ae25d997f3fb155817cd7b9d4.jpg)</a>
+
+</div>
   
   
 
-![](https://i.ormos.uk/8b/b2/8bb2c35cefa4d230e5b71da39c8803b9464f92f68cd7f810631bbd74e681bf2b.jpg)  
+<div id="reveal-div12" data-reveal="closed">
+
+<a href="#reveal-divdestroyed" data-hide="reveal-divmain" title="Push the Big Button of Goblin Doom">![](https://i.ormos.uk/8b/b2/8bb2c35cefa4d230e5b71da39c8803b9464f92f68cd7f810631bbd74e681bf2b.jpg)</a>
+
+</div>
   
   
 
@@ -1391,7 +1436,7 @@ Scroll down for this next section ....
   
   
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<a href="#reveal-divdestroyed" data-hide="reveal-divmain" title="Push the Big Button of Goblin Doom">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
 
 **IGNORE THIS BUTTON. DO NOT GIVE IN TO YOUR GOBLIN DESIRES. YOU ARE BETTER THAN THIS BUTTON.**
 
@@ -1701,9 +1746,17 @@ One last thing. Scroll down ....
 
 I try every week to leave you with some insight. Here is today's lesson. You can't fight your goblin nature. I've been having some fun at your expense, because I knew you'd push the button every time. You can't help it. Just as I know you're going to push the button one last time even after I've told you that you have no choice but to push it. Simply accept your goblin nature. See you in three weeks.
 
-![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)  
+<div id="reveal-divlast" data-reveal="open">
 
-![](https://i.ormos.uk/52/eb/52eb438d07a0a123a9f971316db49e2f0c65ac262984c435462e2331d9d137f4.jpg)  
+<a href="#reveal-divcard" data-hide="reveal-divlast" title="Change the picture">![](https://i.ormos.uk/a1/f6/a1f6cc36c08941d7de8a02c0302c45f31d86288cf42dcc6bb48e6df90ccf3a6e.jpg)</a>
+
+</div>
+
+<div id="reveal-divcard" data-reveal="closed">
+
+<a href="#reveal-divlast" data-hide="reveal-divcard" title="Change the picture">![](https://i.ormos.uk/52/eb/52eb438d07a0a123a9f971316db49e2f0c65ac262984c435462e2331d9d137f4.jpg)</a>
+
+</div>
 
   
   
@@ -2728,6 +2781,10 @@ I try every week to leave you with some insight. Here is today's lesson. You can
 
 At what point did you figure out I wasn't repeating this joke again?
 
+</div>
+
+<div id="reveal-divdestroyed" data-reveal="closed">
+
 <div class="drop-cap">
 
 Wəl▀▄mə r▄ G▄bl*i*n Wəək #Щ: rh*i*š r*i*mə *I*r"š Pəŧš▄nÃl. Wə də▀*i*dəd Ã wh*i*lə bÃ▀k rhÃr *i*n *i*rš ə*i*ghrh yəÃŧ *i*r wÃš ▄kÃy f▄ŧ **mÃg*i*▀rhəgÃrhəŧ*i*ng.▀▄m** r▄ šrÃŧr ŧəpəÃr*i*ng rhəmə wəəkš whən rhə r▄p*i*▀ šəəməd Ãppŧ▄pŧ*i*Ãrə. Ãš g▄bl*i*nš Ãŧə Ãm▄ng rhə m▄šr bəl▄**v**əd Ãnd bəüšəd (n▄, n▄r Ã▀rüÃlly Ã w▄ŧd... yər) ▀ŧəÃrüŧəš *i*n rhə gÃmə *i*r ▄nly šəəməd fÃ*i*ŧ r▄ Ãll▄w Ã šə▀▄nd rhəmə f▄ŧ rhəm. Ŧəməmbəŧ, rhə lÃšr ▄nə wÃš *i*n ▄▀r▄bəŧ ▄f Щ00Щ. 
@@ -3213,3 +3270,5 @@ LÃšr wəək *I* rÃlkəd Ãll Ãb▄ür *Ŧišə ▄f rhə əldŧÃzi*. Wh*i*l
   
 
 H▄pəfülly, wə ▀Ãn pür rh*i*š *i*ššüə bəh*i*nd
+
+</div>

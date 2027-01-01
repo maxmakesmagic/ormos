@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Unnatural Predation
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to see it
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -90,10 +83,13 @@ This card represents a creature being made slightly larger by Phyrexian means. S
 
   
 
-Oh, and as long as we're here, do you recognize the creature in the art? Click here to see it a little more clearly!
+<details class="reveal">
+<summary>Oh, and as long as we're here, do you recognize the creature in the art? Click here to see it a little more clearly!</summary>
 
 ![](https://i.ormos.uk/6e/b5/6eb515bf384296bf788e20422f2c9e3fd95a476b5a2aaf13112728ccf4848c41.jpg)
 
   
 
  ![Putrefax](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Putrefax&options=)
+
+</details>

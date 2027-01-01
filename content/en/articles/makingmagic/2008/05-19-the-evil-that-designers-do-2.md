@@ -59,14 +59,7 @@ archive_source:
   captured_at: '2009-06-04 15:06:14+00'
   template: aspx
   sha256: 1c967603ec3d91c2ab2f812959b915562272a1f8a5f4c4859ce3fe171ef9b8f6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 4
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -150,7 +143,8 @@ Ah, yes human psychology. You can always count on it to make people act like idi
 
 I’m about to say something I almost never do: Mark’s right. I mean about this one isolated thing. He’s right that human nature is a potent force, but it's one just as easily used for evil. In today’s column I’m going to walk you through four different human psychological foibles that you can totally abuse to annoy players. 
 
-Click here for #1.
+<details class="reveal">
+<summary>Click here for #1.</summary>
 
 ### Psychological Foible #1 – Players Assume Things Work
 
@@ -179,7 +173,11 @@ Now we can see the true evilness at work. The player who owns the card will assu
 
 Let's move on. We have much more evil to do.
 
-Click here.
+Click <a href="#reveal-divS2_A">here</a>.
+
+</details>
+
+<div id="reveal-divS2_A" data-reveal="closed">
 
 ### Psychological Foible #2 – Players Need Every Piece of Text to Mean Something
 
@@ -213,7 +211,11 @@ This card will kill any creature it deals damage to in combat. You know, all the
 
 The final and sneakiest way to take advantage of this foible is to create two abilities that do have a connection to each other but cannot be played at the same time. For example:
 
-Click here.
+Click <a href="#reveal-part3">here</a>.
+
+</div>
+
+<div id="reveal-part3" data-reveal="closed">
 
 ### Psychological Foible #3 – Players Assume Similar Things Work the Same
 
@@ -249,7 +251,11 @@ Lather. Rinse. Repeat. This trick can be used so many times. It's like a death o
 
 One more.
 
-Click here.
+Click <a href="#reveal-part4_right">here</a>.
+
+</div>
+
+<div id="reveal-part4_right" data-reveal="closed">
 
 ### Live Backwards
 
@@ -264,3 +270,5 @@ Remember to come back next week and read this same column again.
 Until then, may you choke on a chicken bone, have the Heimlich Maneuver incorrectly performed on you, break a few ribs, and then sue the person who tried to save your life for everything they have.
 
 "Evil" Mark Rosewater
+
+</div>

@@ -67,13 +67,6 @@ render_recovery:
   - Martial Law
   - Azorius Guildgate
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -91,12 +84,16 @@ Let's take a look at Martial Law.
 
 Martial Law | Art by [Tyler Jacobson](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22tyler%20jacobson%22])
 
-Now, where would you expect a card like Martial Law to take place? Do you see anything in the card art that might locate it on another *Return to Ravnica* card? Click here to get past the vague hints and see what we're talking about!
+Now, where would you expect a card like Martial Law to take place? Do you see anything in the card art that might locate it on another *Return to Ravnica* card? <a href="#reveal-hidden1">Click here</a> to get past the vague hints and see what we're talking about!
 
- ![Azorius Guildgate](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Azorius%20Guildgate&options=) 
+ <div id="reveal-hidden1" data-reveal="closed">
+
+![Azorius Guildgate](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Azorius%20Guildgate&options=)
 
   
 
 ![](https://i.ormos.uk/b7/b5/b7b53c23220a64e284f14a6b5df71f7197744f3b482dd5828e55b2f94ea7e9e6.jpg)
 
 Azorius Guildgate | Art by [Drew Baker](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22drew%20baker%22])
+
+</div>

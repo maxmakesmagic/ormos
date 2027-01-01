@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2008-12-03 02:33:03+00'
   template: aspx
   sha256: 26dfba84666e2bf4f5da3c30f79e95bdd31babd5c1ff4ae2744354f2e5c52e52
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 3
+render_recovery: []
 ---
 ![](https://i.ormos.uk/62/98/629872a2054e6bc05c135277d6fb245a33c5989737bd55bf5594419eb20769b7.jpg) 
 
@@ -73,9 +66,12 @@ Rewriting a photo column is a little harder than rewriting a normal column. This
 
 Before I show you the first photo, I just want to say a few words about the Help Desk. There are very few extensions I have memorized. The Help Desk is one of them. When I have technical problems (most often with my computer), this is where I go for help. You might also notice that this part of the second floor really doesn't like having their lights on. It's probably the darkest part of the office.
 
-Click here to see the original photo.
+<details class="reveal">
+<summary>Click here to see the original photo.</summary>
 
-![](https://i.ormos.uk/61/42/6142d0db4e9aab3f823636b406c4f28e3573591580599b40bb442e4036389d0d.jpg) 
+![](https://i.ormos.uk/61/42/6142d0db4e9aab3f823636b406c4f28e3573591580599b40bb442e4036389d0d.jpg)
+
+</details>
 
 I'm not sure that I had to retake this photo but as I had to redo my joke I felt it made sense to give it a second take. In this first photo, I'm not really looking at the camera. My biggest regret is that Eugene is much more invested in this photo than the one we used.
 
@@ -83,9 +79,12 @@ I'm not sure that I had to retake this photo but as I had to redo my joke I felt
 
 As I was showing around the first draft of this column, people just weren't getting this joke, that I was asking the Help Desk to help me with my design. Since I had to reshoot I decided to rewrite and make the joke clearer. As I said above, while it is better, this is one of the jokes that falls the flattest in the column. 
 
-Click here for the earlier photo.
+<details class="reveal">
+<summary>Click here for the earlier photo.</summary>
 
-![](https://i.ormos.uk/1b/42/1b42a21cb4cb878dfbaa2a34e9673e242781c89c5f3755c191b0d7e714f3c0a5.jpg) 
+![](https://i.ormos.uk/1b/42/1b42a21cb4cb878dfbaa2a34e9673e242781c89c5f3755c191b0d7e714f3c0a5.jpg)
+
+</details>
 
 Two things make me sad about losing this picture. One, I like my smile. Two, I like that Eugene is now on the phone. He's actually helping at his desk while I'm doing my tour.
 
@@ -105,9 +104,12 @@ While we tend to show off **Magic** on **magicthegathering.com**, our office has
 
 My question upon reviewing this photo is this: what's going on with my face? I think I was attempting fear. 
 
-Click here for the last photo I cut from the first half of the tour.
+<details class="reveal">
+<summary>Click here for the last photo I cut from the first half of the tour.</summary>
 
-![](https://i.ormos.uk/4c/7a/4c7a5ef05c986e22c76350e27baa21319ea8157f964f94bb09e2b4d22662480c.jpg) 
+![](https://i.ormos.uk/4c/7a/4c7a5ef05c986e22c76350e27baa21319ea8157f964f94bb09e2b4d22662480c.jpg)
+
+</details>
 
 This picture got cut because it's doesn't really add anything. Yes, floor two has a kitchen, but it doesn't have anything remotely unique or **Magic**-y. As such, when I was axing photos, this ended on the cutting room floor.
 

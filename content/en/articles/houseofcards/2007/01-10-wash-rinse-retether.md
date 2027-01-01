@@ -85,13 +85,6 @@ archive_source:
   template: classic_asp
   sha256: a5591d6495d59f5590e8437f08c9141039d346fb28249238301a928f57ae7683
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Giant_Solifuge')
@@ -1077,9 +1070,13 @@ render_recovery:
 
 </div>
 
-My preview card hasn't done anything indecent to the colour pie. What it does is in the colour it's always been in. You might've seen its granddad somewhere before, like on various banned and restricted lists. All right, you jackals, I won't keep you in suspense any longer. But since it's so fun to be a tease during preview weeks, I'm going to make you click for your card.
+My preview card hasn't done anything indecent to the colour pie. What it does is in the colour it's always been in. You might've seen its granddad somewhere before, like on various banned and restricted lists. All right, you jackals, I won't keep you in suspense any longer. But since it's so fun to be a tease during preview weeks, I'm going to make you <a href="#reveal-1">click</a> for your card.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/e1/72/e17287c16b7d2bf9b5a9c07ede5d430f646c5132532193184309d44b919711fb.jpg)
+
+</div>
 
 This is a bit more complicated than it appears, so here's the rules FAQ entry for the card:
 

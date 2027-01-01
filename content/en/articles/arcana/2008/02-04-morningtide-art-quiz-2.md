@@ -50,12 +50,12 @@ archive_source:
   captured_at: '2022-07-02 01:56:48+00'
   template: drupal
   sha256: c32556fd86254d86d720bab4feb8b2aed2f29da3c9bb496b83f8db3cba16c547
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
+supplemental_sources:
+- url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1518
+  wayback_url: https://web.archive.org/web/20080430152800id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1518
+  captured_at: '2008-04-30 15:28:00+00'
+  sha256: abe79c7378df916823329dded7a7ad36c260567b10fbab42b4afa4dfbc930cbf
 ---
 <div class="drop-cap">
 
@@ -63,4 +63,49 @@ The world of Lorwyn teems with life, and creatures are always cropping up in the
 
 </div>
 
-<table><tbody><tr><td><a><img alt="Click for answer" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1518_ArtQuiz1.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1518_ArtQuiz2.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1518_ArtQuiz3.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1518_ArtQuiz4.jpg"></a></td>&#10;			<td><a><img alt="Click for answer" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1518_ArtQuiz5.jpg"></a></td>&#10;		</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/60/d4/60d47ad2fa65fe9a9fb89fc46decd01e48b760b452d5da6ed4865c682fe85534.jpg"></a></td>&#10;			<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/9c/74/9c74bc240a071ab4c36f81ef763949752e44906c92fca7a6d0d2c3500adab13b.jpg"></a></td>&#10;			<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/ad/77/ad7703f7505412e2531936c175b8f552575cf7affa68f94bf8e27be552479e46.jpg"></a></td>&#10;			<td><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5"><img alt="Click for answer" src="https://i.ormos.uk/45/5b/455b10af7aac66a008ed0c1c0717a364cede7f832182bb9b48321882812f910f.jpg"></a></td>&#10;			<td><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4"><img alt="Click for answer" src="https://i.ormos.uk/ac/08/ac086fb5aba4e36254abdf8d13e1c87c8bde9792837de100d12799b66adb4f36.jpg"></a></td>&#10;		</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;		</tr></tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
+
+![Forfend_640](https://i.ormos.uk/45/66/4566ceb7812c84eb3cb8008c1bbd0a031325c46356e0c01e29554e4bb7dafb71.jpg)\
+*Forfend art by Franz Vohwinkel*
+
+<figure class="card-frame"><a><img alt="Forfend" src="https://i.ormos.uk/28/0a/280a66d21d1a0880facd3a329189c7c1c0a76f5b8b5bd4e39adde4058fc5810c.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+![Waterspout_Weavers_640](https://i.ormos.uk/71/54/7154bb82ecd6585a7ef0a82ba6e6a10ef37ac0d982cff4a184867935d4895563.jpg)\
+*Waterspout Weavers art by Eric Fortune*
+
+<figure class="card-frame"><a><img alt="Waterspout Weavers" src="https://i.ormos.uk/2a/92/2a927e5c991596327eabb58e2305aa662f40e36d89ff931aa3b4a338845a3fce.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
+![Fendeep_Summoner_640](https://i.ormos.uk/46/71/4671bb234636078ac2a9a54b174cb22a8114dfbb1c0ed6770ba6c07101bacc04.jpg)\
+*Fendeep Summoner art by Jesper Ejsing*
+
+<figure class="card-frame"><a><img alt="Fendeep Summoner" src="https://i.ormos.uk/af/83/af831c1ef67d93f794945ffea10a83ba35ed45790111960772743a9b4f8a0876.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
+![Boldwyr_Intimidator_640](https://i.ormos.uk/c2/0a/c20a80f6df0c8d8ef73ef7172d73833705e64b3853d4a43d7d3629005c8f3ac4.jpg)\
+*Boldwyr\_Intimidator art by Christopher Moeller*
+
+<figure class="card-frame"><a><img alt="Boldwyr_Intimidator" src="https://i.ormos.uk/c3/2d/c32dd55023d6b6bede4278bcb86d74fbb1071f60548126d396468e383e8d5950.jpg"></a></figure>
+
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
+
+![Earthbrawn_640](https://i.ormos.uk/8f/12/8f12ae8c9d83aa080b0942505b7c757f82ee9a0885fad6ff1e8a1744fa7ab9a3.jpg)\
+*Earthbrawn art by Kev Walker*
+
+<figure class="card-frame"><a><img alt="Earthbrawn" src="https://i.ormos.uk/a9/4c/a94c0807c1557830f4a5564a1b1d8109bf3867e87e7f44f53196daf7bde390ac.jpg"></a></figure>
+
+</div>

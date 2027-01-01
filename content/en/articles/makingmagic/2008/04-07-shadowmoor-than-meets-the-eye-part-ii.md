@@ -134,13 +134,6 @@ render_recovery:
   labels:
   - Plains
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Glory_Seeker')
@@ -334,9 +327,12 @@ Why then do I say it pushes towards two-color play? Because of the other great f
 
 The last important thing that hybrid brings to the table is that while only requiring one color of mana to play, it is always a multicolored card. A monowhite deck that plays green/white hybrid spells will have green cards in its deck. While normally this isn't all that important, in a set built around hybrid, color wants to matter. Which brings us to today's preview card. Let me show it to you first and then I'll talk about all the ramifications of what it means.
 
-Click here to see it.
+<details class="reveal">
+<summary>Click here to see it.</summary>
 
 ![Shield of the Oversoul](https://i.ormos.uk/05/f4/05f47b3285a976a414a7a0ffd86eb76a189f4410a8038c1c87a5ac2bbf336548.jpg "Shield of the Oversoul")
+
+</details>
 
 To discuss this common Aura, let's assume I have the following three cards in play: 
 

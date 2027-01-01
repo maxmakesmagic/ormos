@@ -69,15 +69,7 @@ archive_source:
   captured_at: '2021-11-29 20:05:06+00'
   template: drupal
   sha256: f2b7a92abd423ba0576704b5953b1d1f1b8761a8b105ab57701d37fa3cbe07bd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Chandra Ablaze
-  - Chandra Nalaar
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -87,10 +79,18 @@ As you are presumably aware, the planeswalker Chandra, who first appeared in *Lo
 
 So what we're going to do today is give you a chance to compare the two portraits of Chandra. Ready? Go!
 
-Chandra Nalaar | Chandra Ablaze
+<div id="reveal-div1" data-reveal="open">
 
-![](https://i.ormos.uk/b6/dd/b6dd6221973c24edb8d4a5d8f1aeb3647cbc233ca8115dbec45bbb01c3a6c49e.jpg)*[Chandra Nalaar](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) art by Aleksi Briclot*  
+Chandra Nalaar | <a href="#reveal-div2" data-hide="reveal-div1">Chandra Ablaze</a>
 
-Chandra Nalaar | Chandra Ablaze
+![](https://i.ormos.uk/b6/dd/b6dd6221973c24edb8d4a5d8f1aeb3647cbc233ca8115dbec45bbb01c3a6c49e.jpg)*[Chandra Nalaar](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) art by Aleksi Briclot*
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2">Chandra Nalaar</a> | Chandra Ablaze
 
 ![](https://i.ormos.uk/68/9a/689ac2eded16c58fe18e2f639642d86ff53f4a9addd5de2129f69147687ac6cb.jpg)*[Chandra Ablaze](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze) art by Steve Argyle*
+
+</div>

@@ -92,12 +92,7 @@ archive_source:
   captured_at: '2024-05-18 04:03:33+00'
   template: contentful
   sha256: 2f4427d30efedbe550ed700e43ff5901049c6e4c5f5603a107b7eac7590d3a12
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 1
+render_recovery: []
 reprint_of:
   path: /en/articles/makingmagic/2009/05-04-kind-acts-of-randomness
   published: '2009-05-04'
@@ -109,9 +104,17 @@ reprint_of:
 
 *Click to open*
 
+<div id="reveal-opencard" data-reveal="closed">
+
 ![](https://i.ormos.uk/1b/e0/1be07bb1af616f972bf52ceacf348758b8b58439a05518a301022e6f98001b08.jpg)
 
-![](https://i.ormos.uk/39/31/39315d6369d575dd2b6acca05f8f24a48754a77816b3bfb643c4c4645a5d98d5.jpg)
+</div>
+
+<div id="reveal-closedcard" data-reveal="open">
+
+<a href="#reveal-opencard" data-hide="reveal-closedcard" title="Open the holiday card">![](https://i.ormos.uk/39/31/39315d6369d575dd2b6acca05f8f24a48754a77816b3bfb643c4c4645a5d98d5.jpg)</a>
+
+</div>
 
 *This article originally ran on May 4, 2009.*
 

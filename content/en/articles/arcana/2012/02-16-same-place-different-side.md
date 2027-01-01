@@ -82,11 +82,6 @@ render_recovery:
   - Soul Seizer
   - Ghastly Haunting
   occurrences: 12
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 6
 ---
 <div class="drop-cap">
 
@@ -94,13 +89,21 @@ When *Innistrad* introduced double-faced cards to **Magic**, we did [an arcana](
 
 </div>
 
-![](https://i.ormos.uk/11/90/119054ab474c59f16a63e735f377e5ad37bb89de401a2d204fef9667428a6035.jpg) 
+<div id="reveal-div1a" data-reveal="open">
+
+<a href="#reveal-div1b" data-hide="reveal-div1a" title="Show the other side">![](https://i.ormos.uk/11/90/119054ab474c59f16a63e735f377e5ad37bb89de401a2d204fef9667428a6035.jpg)</a>
 
 Huntmaster of the Fells | Art by [Chris Rahn](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris+rahn%22])
 
-![](https://i.ormos.uk/4a/0c/4a0cf60ec5e4305894842313534fb50ec2749b9ae026d12c7da00a4fbd7b53d8.jpg) 
+</div>
+
+<div id="reveal-div1b" data-reveal="closed">
+
+<a href="#reveal-div1a" data-hide="reveal-div1b" title="Show the other side">![](https://i.ormos.uk/4a/0c/4a0cf60ec5e4305894842313534fb50ec2749b9ae026d12c7da00a4fbd7b53d8.jpg)</a>
 
 Ravager of the Fells | Art by [Chris Rahn](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris+rahn%22])
+
+</div>
 
 Click on the image to switch to the other version!
 
@@ -111,13 +114,21 @@ Click on the image to switch to the other version!
 
 Another example is Mondronen Shaman and Tovolar's Magehunter. When these pieces of art were [shown in a previous arcana](/en/articles/arcana/2012/02-02-alternate-launch-party-art), they were separated and you weren't looking at the background. This time, watch the church in the background. It's a whole new experience!
 
-![](https://i.ormos.uk/cd/35/cd35c88cbae5540aeaebc4da0f6572453f33fa72a255f520f2d27c028abaaa96.jpg) 
+<div id="reveal-div2a" data-reveal="open">
+
+<a href="#reveal-div2b" data-hide="reveal-div2a" title="Show the other side">![](https://i.ormos.uk/cd/35/cd35c88cbae5540aeaebc4da0f6572453f33fa72a255f520f2d27c028abaaa96.jpg)</a>
 
 Mondronen Shaman | Art by [Mike Sass](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mike+sass%22])
 
-![](https://i.ormos.uk/bf/e7/bfe76055863dffbe481bc93f558ba278794bf1900b855f8285a59bd60674c17e.jpg) 
+</div>
+
+<div id="reveal-div2b" data-reveal="closed">
+
+<a href="#reveal-div2a" data-hide="reveal-div2b" title="Show the other side">![](https://i.ormos.uk/bf/e7/bfe76055863dffbe481bc93f558ba278794bf1900b855f8285a59bd60674c17e.jpg)</a>
 
 Mondronen Shaman | Art by [Mike Sass](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mike+sass%22])
+
+</div>
 
 Click on the image to switch to the other version!
 
@@ -128,13 +139,21 @@ Click on the image to switch to the other version!
 
 On Soul Seizer and Ghastly Haunting, Lucas Graciano uses a changed version of the same location. The candles have been extinguished and the frame is slightly tilted to heighten the feeling of an unsettling scene.
 
-![](https://i.ormos.uk/48/3a/483a35f65a3002fe8c9f3644d8b342e3760929ae8eec327e267792beae19c36b.jpg) 
+<div id="reveal-div3a" data-reveal="open">
+
+<a href="#reveal-div3b" data-hide="reveal-div3a" title="Show the other side">![](https://i.ormos.uk/48/3a/483a35f65a3002fe8c9f3644d8b342e3760929ae8eec327e267792beae19c36b.jpg)</a>
 
 Soul Seizer | Art by [Lucas Graciano](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22lucas+graciano%22])
 
-![](https://i.ormos.uk/c6/2c/c62c9c38bb5de800f7783b789e391e65a7b060de1c67f94f57319070e695ee64.jpg) 
+</div>
+
+<div id="reveal-div3b" data-reveal="closed">
+
+<a href="#reveal-div3a" data-hide="reveal-div3b" title="Show the other side">![](https://i.ormos.uk/c6/2c/c62c9c38bb5de800f7783b789e391e65a7b060de1c67f94f57319070e695ee64.jpg)</a>
 
 Ghastly Haunting | Art by [Lucas Graciano](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22lucas+graciano%22])
+
+</div>
 
 Click on the image to switch to the other version!
 

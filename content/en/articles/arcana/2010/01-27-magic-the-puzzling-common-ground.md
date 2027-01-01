@@ -93,13 +93,6 @@ render_recovery:
   - War Elephant
   - Giant Spider
   occurrences: 28
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - See Answer.
-  occurrences: 8
 ---
 <div class="drop-cap">
 
@@ -123,9 +116,12 @@ Memory Lapse, Soldier of Fortune, Atog, Rohgahh of Kher Keep, Vesuvan Doppelgang
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Cards which reference other specific spells; Rohgahh of Kher Keep
+
+</details>
 
 ### Group B
 
@@ -133,9 +129,12 @@ Cards which reference other specific spells; Rohgahh of Kher Keep
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Two artists; Mishra's Factory
+
+</details>
 
 ### Group C
 
@@ -143,9 +142,12 @@ Two artists; Mishra's Factory
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Cards whose art appeared on T-shirts in 1996, when this puzzle was written, and yes, we agree that this one was impossble; Vesuvan Doppelganger
+
+</details>
 
 ### Group D
 
@@ -153,9 +155,12 @@ Cards whose art appeared on T-shirts in 1996, when this puzzle was written, and 
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Lets you shuffle your deck; Soldier of Fortune
+
+</details>
 
 ### Group E
 
@@ -163,9 +168,12 @@ Lets you shuffle your deck; Soldier of Fortune
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Cards whose powers exist on blue cantrips (Updraft, Portent, Jolt, and Force Void) Interestingly, although these are the old "draw a card at the beginning of the next turn's upkeep" cantrips, Leap, Ponder (nearly), Twitch, and Runeboggle are modern cantrips that work; Force Spike
+
+</details>
 
 ### Group F
 
@@ -173,9 +181,12 @@ Cards whose powers exist on blue cantrips (Updraft, Portent, Jolt, and Force Voi
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Cards that were effectively reprinted in *Mirage*, although here in 2010 we would not consider Noble Elephant and Giant Mantis exact reprints of War Elephant and Giant Spider; Memory Lapse
+
+</details>
 
 ### Group G
 
@@ -183,9 +194,12 @@ Cards that were effectively reprinted in *Mirage*, although here in 2010 we woul
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Cards which round up or down; Infernal Contract
+
+</details>
 
 ### Group H
 
@@ -193,6 +207,9 @@ Cards which round up or down; Infernal Contract
 
   
 
-See Answer. 
+<details class="reveal">
+<summary>See Answer.</summary>
 
 Card names which are anagrams: "Bad Touch," "Gorillas," "Mr. Toilet," and "Goat"; Atog
+
+</details>

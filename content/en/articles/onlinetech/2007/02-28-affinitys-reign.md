@@ -627,13 +627,6 @@ render_recovery:
   labels:
   - Serra Avenger
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - What is 'What If?' Week?
-  occurrences: 1
 ---
 * * *
 
@@ -894,7 +887,9 @@ Join me next week, when I preview a *Sea's Rule* card that will fit perfectly in
   
   
 
-What is 'What If?' Week?  
-  
+<details class="reveal">
+<summary>What is 'What If?' Week?</summary>
 
 It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table), explain the premise up-front; others, Kelly Digges’s [feature article](/en/articles/feature/2007/02-26-space-academy-lesson-one), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
+
+</details>

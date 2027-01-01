@@ -75,13 +75,6 @@ archive_source:
   template: classic_asp
   sha256: ae97aa144656f452dead683b897671d2a11c936eb0f71ee4ff93595418928411
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - you just got an extension
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Crucible_of_Worlds')
@@ -853,9 +846,13 @@ It's that time of year again, folks. The leaves are changing colour, a man from 
 
 I remember my college days quite fondly. Somehow, between sixteen-hour Diablo sessions and illegally downloading eighty bajillion mp3 files, I managed to get all (most) of my assignments completed within four or five days of the deadline. I'm happy to report that things have changed, I've matured, stopped slacking, become a man, and procrastination is no longer a problem for me. Still, couldn't we all use a little extra time? 
 
-*Time Spiral* has just the ticket. Originally, I wasn't supposed to be previewing a card this week. Luckily for me, there was a bit of a rift in the space-time continuum last week, and it turns out that I'll be previewing one after all. It's a bit of a rule-bender. Just in case that assignment you had was due at the beginning of your upkeep, you just got an extension:
+*Time Spiral* has just the ticket. Originally, I wasn't supposed to be previewing a card this week. Luckily for me, there was a bit of a rift in the space-time continuum last week, and it turns out that I'll be previewing one after all. It's a bit of a rule-bender. Just in case that assignment you had was due at the beginning of your upkeep, <a href="#reveal-1">you just got an extension</a>:
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/8a/22/8a22f94c47bca046d1ffea79e9438a114f591679d8b975bf374b049c3d03a64b.jpg)
+
+</div>
 
 Perceptive readers might recognize this as a variation on the world-famous “Mechanic H” from You Make the Card 2, the contest that [eventually produced *10th Edition* inductee](/en/articles/makingmagic/2003/06-30-you-make-the-card-too), Crucible of Worlds. There are two key differences. One, Paradox Haze is an enchantment, not an artifact. And two, it's targeted so it will only affect one person at a time (i.e. it's not symmetrical). To me, this makes the card much more interesting. Aaron Forsythe advised me that this was, in fact, the first “real” Enchant Player. Volrath's Motion Sensor and Charm School live in Silver-Border land with a number of barnyard animals, while *Dissension*'s Psychic Possession was, and continues to be, an Aura with Enchant Opponent.
 

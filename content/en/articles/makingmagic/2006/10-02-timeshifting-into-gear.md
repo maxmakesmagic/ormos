@@ -83,13 +83,6 @@ archive_source:
   template: classic_asp
   sha256: 20ac4196d92f9e46b3e60206b6b44cc7fc3d7debd1bb5d9c05288a7ba3a97360
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Ertai,_the_Corrupted')
@@ -173,9 +166,12 @@ I remember the moment very clearly. It was December and I was in Yokohama, Japan
 
 This was unprecedented. *Time Spiral* was ten months away from release. We’d had leaks before, but never this far in advance. We’d never had a leak about a future block before the current block had all been released. I ran to the computer and brought up the following image:
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/2e/f3/2ef36fc6f084c06f49a0f4f8c3e673092a7aa524cbc200526e47951d6c47353c.jpg)
+
+</details>
 
 I screamed a few obscenities. (A fine tradition when a rumor sites reveals something I really didn’t want revealed.) “They have a timeshifted card!” 
 

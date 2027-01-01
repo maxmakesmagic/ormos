@@ -115,13 +115,6 @@ render_recovery:
   - Pack Rat
   - Deathcult Rogue
   occurrences: 75
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Master of Waves
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -147,7 +140,8 @@ Now maybe you're thinking, "Well, [chroma](https://web.archive.org/web/201309030
 
 Like what kind of cards? You've already seen [what the gods look like](https://web.archive.org/web/20140217105645/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig), and those are certainly no slouches. But what else does devotion have in store for you? 
 
-Well, let me introduce you to my good friend Master of Waves. 
+<details class="reveal">
+<summary>Well, let me introduce you to my good friend Master of Waves.</summary>
 
 ![](https://i.ormos.uk/e6/8c/e68c133d84c5ffbac98daee76e28d10ae28b4e6a0236a0baf92024d454478d9e.jpg) 
 
@@ -164,6 +158,8 @@ Now imagine what happens when you curve Nightveil Specter into Master of Waves. 
 Now imagine what happens when you play *another* Master of Waves on the next turn. Not only do you generate a mass of Elemental tokens, but all of the ones from the previous turn get an additional +1/+1 from the second master! So, attack for 12 with my four elementals? 
 
 But that's getting ahead of myself...
+
+</details>
 
 You're probably pretty interested in how to use this mechanic and how Master of Waves translates into you becoming a master of wins. So let's move into some discussion about just that: Master of Waves in decks!
 

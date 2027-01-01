@@ -83,13 +83,6 @@ archive_source:
   template: classic_asp
   sha256: d66aa61d5e9ba6a9b9a3beafe67a66ac1d74bfe03c8995ed79af511eb2d25e0b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Maro')
@@ -177,13 +170,20 @@ On June 6, a new image showed up on the front page:
 
 [![Eventide Booster](https://i.ormos.uk/0d/1a/0d1a30a7b94648ddf588bdee2d59206e693f5d8ee79fe6438c1953527c49db89.jpg "Eventide Booster")](https://web.archive.org/web/20080609000941/http://www.wizards.com/default.asp?x=magic/preview/evepack)
 
-Just as with the *Shadowmoor* booster, the *Eventide* booster showed off the card frames (complete with art, names and mana cost) of fifteen cards from the expansion. (If you've seen this already, bear with me for a few paragraphs.) I am about to show them to you, so if you want to remain spoiler-free, I recommend leaving now. Click here to see the pack.
+Just as with the *Shadowmoor* booster, the *Eventide* booster showed off the card frames (complete with art, names and mana cost) of fifteen cards from the expansion. (If you've seen this already, bear with me for a few paragraphs.) I am about to show them to you, so if you want to remain spoiler-free, I recommend leaving now. Click <a href="#reveal-1">here</a> to see the pack.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![Eventide Preview Pack](https://i.ormos.uk/00/0b/000b9ab6a0dd674fae28862c6f255a58a0ba2d003e9f582c336a743fb238b97a.jpg "Eventide Preview Pack")
 
-Just as with the *Shadowmoor* booster, the rare revealed its text when moused over. Click here to see it in all its glory.
+</div>
+
+<details class="reveal">
+<summary>Just as with the <em>Shadowmoor</em> booster, the rare revealed its text when moused over. Click here to see it in all its glory.</summary>
 
 ![Overbeing of Myth](https://i.ormos.uk/a2/fe/a2fec3c5dd0fc9339408b9cb29cbdfa64b027af181102b9b4b45a59a7c258b7f.jpg "Overbeing of Myth")
+
+</details>
 
 Ooh, Super Maro. I like.
 

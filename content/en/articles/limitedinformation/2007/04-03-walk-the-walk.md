@@ -197,13 +197,6 @@ render_recovery:
   labels:
   - Avoid Fate
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 25
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Basal_Sliver')
@@ -1830,85 +1823,112 @@ MTGO economics aside, to the Draft er.... Cave!
   
  Viscerid Deepwalker, Ironclaw Buzzardiers, Search for Tomorrow, Icatian Crier, Dark Withering, Goblin Skycutter, Cyclopean Giant, Brass Gnat, Savage Thallid, Screeching Sliver, Fledgling Mawcor, Phantom Wurm, Plated Pegasus, Nether Traitor, Avoid Fate
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Nothing awe-inspiring about this pack, and straight off the bat it leaves us with a decision to make. The three most powerful cards are Dark Withering, Search for Tomorrow, and Fledgling Mawcor. There's not too much power difference between these cards, so it can often come down to color preference. You could run the black gambit and go with the Withering, but I feel that Fledgling Mawcor edges the others out slightly in power, and I like blue to boot.
 
 Pick: Fledgling Mawcor
+
+</details>
 
 Aside: During the first few picks, once I have decided what card I will pick, I work out how many solid playables there are in the pack to see if I know what will wheel. It is often the late picks and the foreknowledge that something as simple as a Basal Sliver or a Jedit's Dragoons will wheel, that will determine which card you might pick earlier.
 
 **Pack 1, Pick 2**  
  Temporal Eddy, Mogg War Marshal, Terramorphic Expanse, Drudge Reavers, Psychotic Episode, Jedit's Dragoons, Sprout, Foriysian Interceptor, Basalt Gargoyle, Celestial Crusader, Saltcrusted Steppe, Magus of the Candelabra, Flying Men, Plains
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A very poor booster. Here we have the option of Terramorphic Expanse or Celestial Crusader. Early on in a draft, I like to pick cards with potential. A powerful Might Sliver or Psionic Sliver in an empty pack will often shape the draft. This normally leads to my first few picks being in different colors, but it means that I have the highest chance for a high-power deck, whilst also getting the most out of the color signals of the drafter on the right. With this in consideration, the oft-overrated Celestial Crusader is our pick of choice.
 
 Pick: Celestial Crusader
 
+</details>
+
 **Pack 1, Pick 3**  
  Aether Web, Cloudchaser Kestrel, Drudge Reavers, Goblin Skycutter, Cancel, Drifter *il*-Dal, Subterranean Shambler, Mindlash Sliver, Havenwood Wurm, Telekinetic Sliver, Paradise Plume, Curse of the Cabal, Dragonstorm
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Another weak pack, but this time bringing a tight choice. The potential and synergy of our two options are both high. Either the Cloudchaser Kestrel to follow the heavy white theme of the Crusader or the Telekinetic Sliver to open the doors to the powerful white-blue Sliver archetype. This pick took me a lot of time and I eventually decided on the Kestrel. I haven't seen any solid blue cards since my Fledgling Mawcor, and it is likely that it is being cut.
 
 Pick: Cloudchaser Kestrel
 
+</details>
+
 **Pack 1, Pick 4**  
  Strength in Numbers, Zealot *il*-Vec, Snapback, Momentary Blink, Ancient Grudge, Greenseeker, Foriysian Interceptor, Basal Sliver, Voidmage Husher, Firewake Sliver, Hail Storm, Penumbra Spider
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Several options here. Penumbra Spider is a more powerful card than Hailstorm or Strength in Numbers and Momentary Blink is more powerful than Snapback. This narrows it down a little, but leaves us once more with a conundrum. Blink and Spider are of similar power levels but the problem is that I haven't had any particularly strong signals for either color to use as a guideline. I have yet to take a green card, and the only signal so far was the Telekinetic Sliver, so I take the Blink to try and bring my Fledgling Mawcor back into focus.
 
 Pick: Momentary Blink
 
+</details>
+
 **Pack 1, Pick 5**  
  Ironclaw Buzzardiers, Temporal Eddy, Mogg War Marshal, Psychotic Episode, Sprout, Aetherflame Wall, Pit Keeper, Scryb Ranger, Spirit Loop, Restore Balance, The Rack
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Looks like green is open. Scryb Ranger is a very powerful card and easily good enough to take over the far weaker Temporal Eddy. Success in this format seems to be determined by a good reading of the signals. Let's just hope this one is right.
 
 Pick: Scryb Ranger
 
+</details>
+
 **Pack 1, Pick 6**  
  Ashcoat Bear, Cloudchaser Kestrel, Thallid Germinator, Sage of Epityr, Divine Congregation, Mindlash Sliver, Thallid Shell-Dweller, Jhoira's Timebug, Tectonic Fiend, Dralnu, Lich Lord
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pack is a joyful sight but comes with mixed blessings. It shows that both of our colors, green and white, are open. The Kestrel is the strongest card here, especially given that we already have a Crusader. The only problem is that we are passing three green cards, giving poor signals to the guy on our left. This is normally never a strong enough reason to not pick the best card for you. I do not expect to see much green from the left, having passed Strength in Numbers, Hailstorm, and Penumbra Spider on top of the cards in this pack.
 
 Pick: Cloudchaser Kestrel
 
+</details>
+
 **Pack 1, Pick 7**  
  Pentarch Ward, Thallid Germinator, Zealot *il*-Vec, Chameleon Blur, Bewilder, Detainment Spell, Spell Burst, Honorable Passage, Thrill of the Hunt
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 An easy pick as Thrill of the Hunt is just so powerful, but it is yet again a pity to be shipping another green card so late.
 
 Pick: Thrill of the Hunt
 
+</details>
+
 **Pack 1, Pick 8**  
  Errant Doomsayers, Corpulent Corpse, Aetherflame Wall, Detainment Spell, Thallid Shell-Dweller, Bewilder, Call to the Netherworld, Skittering Monstrosity
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 It should be noted that the Corpulent Corpse indicates that black might be open, but as we saw no early strength in that color and are now happily entrenched in our colors, we can safely ignore it. Here we are offered a choice in two drops. White-green favors aggression over defense, and the Errant Doomsayers is better in this department. 
 
 Pick: Errant Doomsayers
 
+</details>
+
 **Pack 1, Pick 9**  
  Icatian Crier, Cyclopean Giant, Brass Gnat, Savage Thallid, Screeching Sliver, Plated Pegasus, Avoid Fate
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I'm normally never a fan of Icatian Crier, but given that we already have a Celestial Crusader, it is easy to pick over the potential sideboard card – Avoid Fate.
 
 Pick: Icatian Crier
+
+</details>
 
 **Pack 1, Pick 10**  
  Temporal Eddy, Drudge Reavers, Psychotic Episode, Sprout, Foriysian Interceptor, Plains
@@ -1946,34 +1966,44 @@ When it comes to this late stage of a draft, you will seldom pick up any playabl
   
  Scarwood Treefolk, Slipstream Serpent, Gaze of Justice, Strangling Soot, Fathom Seer, Mwonvuli Acid-Moss, Viashino Bladescout, Ophidian Eye, Molder, Children of Korlis, Molten Slagheap, Pendelhaven Elder, Dreadship Reef, Stronghold Overseer, Avatar of Woe
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Wow, have we had poor luck in opening packs. Our options are either to take one of the two very weak green cards, or hate one of the powerful black rares that our white-green deck will have difficulty dealing with. Note: I seldom advocate hating if you can take a card that will make your main deck, but I'm doubtful about whether either of these cards will. Since we might end up playing the Icatian Crier and we already have the Doomsayers and Srcyb Ranger, I grudgingly pick the Pendelhaven Elder.
 
 Pick: Pendelhaven Elder
 
+</details>
+
 **Pack 2, Pick 2**  
  Scarwood Treefolk, Orcish Cannonade, Amrou Scout, Keldon Halberdier, Mana Skimmer, Skulking Knight, Brass Gnat, Dream Stalker, Watcher Sliver, Fool's Demise, Harmonic Sliver, Ixidron, Jasmine Boreal, Restore Balance
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Jasmine Boreal and Amrou Scout are our options. Rebels are one of the few sources of card advantage in this archetype, and I'm hoping the legend will wheel as the pack is pretty deep, so I opt for the common.
 
 Pick: Amrou Scout
 
+</details>
+
 **Pack 2, Pick 3**  
  Orcish Cannonade, Strangling Soot, Gemhide Sliver, Mindstab, Gaze of Justice, Viashino Bladescout, Mystical Teachings, Thrill of the Hunt, Shadow Sliver, Spell Burst, Dementia Sliver, Phyrexian Totem, Squall Line
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Gemhide Sliver is pretty weak in white-green, where you are normally more concerned with hitting an aggressive curve than accelerating to your few expensive threats. This leaves us with the option of Squall Line versus Thrill of the Hunt. I think most people would slam the Squall Line with a sheepish grin on their face, but it is inferior to the Thrill of the Hunt. Thrill is an incredibly powerful card when you can easily play it twice, and I pick it here for that very reason.
 
 Pick: Thrill of the Hunt
 
+</details>
+
 **Pack 2, Pick 4**  
  Tolarian Sentinel, Trespasser *il*-Vec, Spinneret Sliver, Fortify, Spiketail Drakeling, Skulking Knight, Brass Gnat, Dream Stalker, Watcher Sliver, Saltcrusted Steppe, Primal Forcemage, Sacred Mesa
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a rare surprise in a 4-3-2-2, although we did do a very good job of cutting the normally underdrafted white so it shouldn't be too much of a surprise. Sacred Mesa fell into my pile with a more-than-sheepish grin plastered on my face. 
 
@@ -1981,50 +2011,67 @@ But this is not all we learn from this booster. Most people see the Mesa, click 
 
 Pick: Sacred Mesa
 
+</details>
+
 **Pack 2, Pick 5**  
  Fortify, Tolarian Sentinel, Benalish Cavalry, Eternity Snare, Molder, Children of Korlis, Sangrophage, Molten Slagheap, Fallen Ideal, Foriysian Totem, Magus of the Mirror
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Fortify is an amazing trick for white-green, but Benalish Cavalry is one of white-green's best friends. It's the most aggressive common two drop available and we already have two Thrill of the Hunts, so I take the beater.
 
 Pick: Benalish Cavalry
 
+</details>
+
 **Pack 2, Pick 6**  
  Fathom Seer, Chromatic Star, Gorgon Recluse, Herd Gnarr, Blazing Blade Askari, Glass Asp, Traitor's Clutch, Plunder, Volcanic Awakening, Durkwood Tracker
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Fathom Seer should never go this late. The card is almost certainly better than Looter *il*-Kor and is one of the best commons in the set. Herd Gnarr is the only playable for us, and a welcomed one at that.
 
 Pick: Herd Gnarr
 
+</details>
+
 **Pack 2, Pick 7**  
  Herd Gnarr, Trespasser *il*-Vec, Ground Rift, Eternity Snare, Skulking Knight, Sidewinder Sliver, Ignite Memories, Skittering Monstrosity, Mistform Ultimus
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The second Gnarr means we can start things synergy. With the Mesa, two Flash guys and the prospect of a wheeling Forcemage, our Icatian Crier will almost certainly make the maindeck now. I will also be looking out for Uktabi Drakes and Giant Dustwasps to help enforce the strategy.
 
 Pick: Herd Gnarr
 
+</details>
+
 **Pack 2, Pick 8**  
  Bogardan Rager, Traitor's Clutch, D'Avenant Healer, Glass Asp, Primal Forcemage, Gustcloak Cavalier, Dreadship Reef, Thallid
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 We now have a Forcemage, irrelevant of whether the other wheels or not, so all systems go.
 
 Pick: Primal Forcemage
 
+</details>
+
 **Pack 2, Pick 9**  
  Slipstream Serpent, Gaze of Justice, Mwonvuli Acid-Moss, Ophidian Eye, Molder, Children of Korlis, Dreadship Reef
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A weak pack, but instead of hating the Slipstream Serpent I will take the Gaze of Justice for the sideboard, given that I have an Amrou Scout and a Crier, though it is unlikely I will board it unless I see something like a Fortune Thief.
 
 Pick: Gaze of Justice
+
+</details>
 
 **Pack 2, Pick 10**  
  Scarwood Treefolk, Skulking Knight, Brass Gnat, Fool's Demise, Harmonic Sliver, Jasmine Boreal
@@ -2059,65 +2106,86 @@ Nothing too exciting here, other than a slight disappointment that the Forcemage
   
  Giant Dustwasp, Dreamscape Artist, Ridged Kusite, Dawn Charm, Dust Corona, Vitaspore Thallid, Dash Hopes, Primal Plasma, Essence Warden, Mana Tithe, Sulfur Elemental, Ana Battlemage, Shrouded Lore, Magus of the Tabernacle, Body Double
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Magus of the Tabernacle is a power card. It is a card that this deck definitely does not wish to face. But it is far better suited at home in a white-blue or white-black control deck than here. Giant Dustwasp, however, finds a happy home. It's a pity to see the Sulfur Elemental as it is particularly devastating against our deck, but such things happen.
 
 Pick: Giant Dustwasp
 
+</details>
+
 **Pack 3, Pick 2**  
  Battering Sliver, Reflex Sliver, Midnight Charm, Saltfield Recluse, Evolution Charm, Shade of Trokair, Fury Charm, Vampiric Link, Brute Force, Prodigal Pyromancer, Sulfur Elemental, Deadwood Treefolk, Molten Firebird, Magus of the Library
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Lots of playables here – Saltfield Recluse, Deadwood Treefolk, Evolution Charm, Shade of Trokair, and Magus of the Library. The same that was said about the Gemhide Sliver goes for the Magus – this deck has no splash, so the Charm can also be dismissed, and the Shade is not close enough in power to the other two to warrant too much thought. The Treefolk is an awesome card, but we don't actually have too many stand out creatures that we wish to be returned, and we already have an Amrou Scout with few Rebels to find. The Recluse is also an awesomely powerful card. Also to be noted whilst playing, there is another Sulfur Elemental...
 
 Pick: Saltfield Recluse
 
+</details>
+
 **Pack 3, Pick 3**  
  Mire Boa, Battering Sliver, Aven Riftwatcher, Shade of Trokair, Vitaspore Thallid, Brain Gorgers, Fury Charm, Wistful Thinking, Simian Spirit Guide, Piracy Charm, Fa'adiyah Seer, Phantasmagorian, Shivan Meteor
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Shade is an oft-underrated card and works very well the Gnarrs and Forcemage. We also have a lot of two drops already, decreasing the Mire Boa's still stellar value. This is still a close pick, and I, mistakenly, went with the traditional choice of the Boa. I missed the synergy the Shade had with the deck – oops.
 
 Pick: Mire Boa
 
+</details>
+
 **Pack 3, Pick 4**  
  Stingscourger, Synchronous Sliver, Utopia Vow, Spitting Sliver, Wistful Thinking, Keldon Marauders, Dash Hopes, Healing Leaves, Sinew Sliver, Venarian Glimmer, Gaea's Anthem, Dreamscape Artist
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 We have a deck with lots of small beaters and two token generators. Hey Gaea's Anthem!
 
 Pick: Gaea's Anthem
 
+</details>
+
 **Pack 3, Pick 5**  
  Cradle to Grave, Giant Dustwasp, Aquamorph Entity, Uktabi Drake, Ghost Tactician, Firefright Mage, Bog Serpent, Piracy Charm, Dismal Failure, Malach of the Dawn, Magus of the Bazaar
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Another tough decision – Giant Dustwasp, Uktabi Drake, and Malach of the Dawn. Lots of things to factor in here. The Malach is white, so it goes along with the Crusader and also provides us with some much-needed defense. The Drake is great and goes with all of the synergy, as does the Dustwasp, which is better in this deck due to its size as we are lacking in formidable bodies. Now, looking back at how well the synergy of the deck came together I think the Dustwasp was the correct pick, but I was concerned with being overrun before I had a chance to get to my Mesa or establish a controlling board position, so I took the Malach.
 
 Pick: Malach of the Dawn
 
+</details>
+
 **Pack 3, Pick 6**  
  Erratic Mutation, Cradle to Grave, Reflex Sliver, Dreamscape Artist, Poultice Sliver, Firefright Mage, Pallid Mycoderm, Bog Serpent, Sophic Centaur, Dichotomancy
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A disappointing selection after the previous loaded pack. None of the on-color cards will make our maindeck, nor are they worth taking for sideboard options, so we have to resort to hating. The Erratic Mutation is better than the Cradle to Grave and, if we pick up a late Evolution Charm, will give us the option of sideboarding it and the Mawcor in a match where the removal is needed.
 
 Pick: Erratic Mutation
 
+</details>
+
 **Pack 3, Pick 7**  
  Synchronous Sliver, Vitaspore Thallid, Deadly Grub, Aquamorph Entity, Firefright Mage, Fa'adiyah Seer, Merfolk Thaumaturgist, Mantle of Leadership, Keen Sense
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Another blank pack, so I snatch the Aquamorph Entity as it is the card I would least like to face.
 
 Pick: Aquamorph Entity
+
+</details>
 
 **Pack 3, Pick 8**  
  Ridged Kusite, Uktabi Drake, Deadly Grub, Dust Corona, Reality Acid, Blightspeaker, Merfolk Thaumaturgist, Waning Wurm

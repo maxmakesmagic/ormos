@@ -116,13 +116,6 @@ render_recovery:
   - Wring Flesh
   - Supreme Verdict
   occurrences: 73
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Without further ado, I present Ashiok, Nightmare Weaver!
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -140,9 +133,12 @@ My favorite anti-control card of all time was Ajani Vengeant. I loved ticking up
 
 This new control-mirror breaker excels against decks with high creature density too, especially midrange strategies that don't apply a lot of pressure before the third turn.
 
-At this point, you're probably scratching your head, wondering what today's card could possibly do. Without further ado, I present Ashiok, Nightmare Weaver!
+<details class="reveal">
+<summary>At this point, you're probably scratching your head, wondering what today's card could possibly do. Without further ado, I present Ashiok, Nightmare Weaver!</summary>
 
-![](https://i.ormos.uk/ed/a4/eda4b87bc38e9cbf12ae6e436dbbf068fd8579a040b99a87f5e7f96fe9a3ffb5.jpg) 
+![](https://i.ormos.uk/ed/a4/eda4b87bc38e9cbf12ae6e436dbbf068fd8579a040b99a87f5e7f96fe9a3ffb5.jpg)
+
+</details>
 
   
  

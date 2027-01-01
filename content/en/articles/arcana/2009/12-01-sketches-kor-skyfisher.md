@@ -75,13 +75,6 @@ render_recovery:
   labels:
   - Kor Skyfisher
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click to change!
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -103,12 +96,20 @@ The art description was this:
 
 And now here's the final art. Click it to see the original sketch. Then click it again to change it back. Whee!
 
- ![](https://i.ormos.uk/ca/70/ca70c56c2269fb8391dc3ff846210e172af11965d101fa0593a24872c8c8404b.jpg)  
+ <div id="reveal-div1" data-reveal="open">
 
-Click to change!
+<a href="#reveal-div2" data-hide="reveal-div1" title="Switch between the sketch and the finished art">![](https://i.ormos.uk/ca/70/ca70c56c2269fb8391dc3ff846210e172af11965d101fa0593a24872c8c8404b.jpg)</a>
+
+<a href="#reveal-div2" data-hide="reveal-div1">Click to change!</a>
+
+</div>
 
  
 
- ![](https://i.ormos.uk/8d/90/8d903b3ab3052a69aeb86556b4f12478466f3764c5d08cd7aa7e38d72b91dfb2.jpg)  
+ <div id="reveal-div2" data-reveal="closed">
 
-Click to change!
+<a href="#reveal-div1" data-hide="reveal-div2" title="Switch between the sketch and the finished art">![](https://i.ormos.uk/8d/90/8d903b3ab3052a69aeb86556b4f12478466f3764c5d08cd7aa7e38d72b91dfb2.jpg)</a>
+
+<a href="#reveal-div1" data-hide="reveal-div2">Click to change!</a>
+
+</div>

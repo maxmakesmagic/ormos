@@ -76,13 +76,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -459,6 +452,8 @@ Until next time, may your [Goblin Guide](https://web.archive.org/web/20091214000
 
 Here are my favourite Goblin-related flavour texts. See if you can match the quote to the Goblin it is from. I shall be frankly awed if any reader can match every quote to the relevant card without looking them up:
 
+<div id="reveal-div1" data-reveal="open">
+
 *Tired of waiting for a dragon to eat them, some hardy goblins struck out to become meals for the unknown.*  
   
 
@@ -537,7 +532,11 @@ Here are my favourite Goblin-related flavour texts. See if you can match the quo
 *"In its natural habitat, the goblin is stupid, yet devious. Now it's stupid, devious, and powerful."*  
   
 
-Click here to reveal the answers.
+Click <a href="#reveal-div2" data-hide="reveal-div1">here</a> to reveal the answers.
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 *Tired of waiting for a dragon to eat them, some hardy goblins struck out to become meals for the unknown.*  
 **ANSWER:** [Wandering Goblins](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Goblins)
@@ -617,4 +616,6 @@ Click here to reveal the answers.
 *"In its natural habitat, the goblin is stupid, yet devious. Now it's stupid, devious, and powerful."*  
 **ANSWER:** [Cabal Slaver](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Slaver)
 
-Click here to hide the answers again.
+Click <a href="#reveal-div1" data-hide="reveal-div2">here</a> to hide the answers again.
+
+</div>

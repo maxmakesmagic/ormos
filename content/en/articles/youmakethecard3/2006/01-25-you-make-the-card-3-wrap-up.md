@@ -84,14 +84,7 @@ archive_source:
   captured_at: '2012-10-21 00:56:06+00'
   template: aspx
   sha256: 1299918146f9bee0ad25242ca9383c207d360328ffe06d71fb1c4de5809d665f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -107,11 +100,15 @@ And that means that *Out of sight, into mind* is our winner.
 
 The winning flavor text was submitted by Thomas Lefler. And Mike Lose. And also Tim Ebert, as well as Robinson Mead and somebody who goes by just "Chris." Congratulations to all five of them.
 
-As a special treat for finishing this incarnation of **You Make the Card**, I thought I'd treat you with the first preview card from the *Coldsnap* expansion coming out. Click here to see it.
+As a special treat for finishing this incarnation of **You Make the Card**, I thought I'd treat you with the first preview card from the *Coldsnap* expansion coming out. <a href="#reveal-hiddencard">Click here</a> to see it.
+
+<div id="reveal-hiddencard" data-reveal="closed">
 
 ![Vanish Into Memory](https://i.ormos.uk/a0/7e/a07e9314fae017aa80dc1bce1153c3ea3f8cd0692aff08d01108c7d7556dcaa7.jpg) 
 
-Yes, Vanish Into Memory has been slotted for *Coldsnap*. And just between you and me, the fact that the entire readership of **magicthegathering.com** came up word for word (and art for art) with a card the *Ice Age* designers made over a decade ago only to be misplaced in Richard Garfield's file cabinet for ten years is staggering. Staggering! (You all seem okay with the brain in the jar running R&D so work with me here.) 
+Yes, Vanish Into Memory has been slotted for *Coldsnap*. And just between you and me, the fact that the entire readership of **magicthegathering.com** came up word for word (and art for art) with a card the *Ice Age* designers made over a decade ago only to be misplaced in Richard Garfield's file cabinet for ten years is staggering. Staggering! (You all seem okay with the brain in the jar running R&D so work with me here.)
+
+</div>
 
 I think you guys did an excellent job and I'm excited to see what happens when Vanish Into Memory finally sees print. Once again, good job!
 

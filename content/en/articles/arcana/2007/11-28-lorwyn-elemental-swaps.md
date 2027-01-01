@@ -77,15 +77,6 @@ archive_source:
   template: classic_asp
   sha256: 56b8b5b0d38c7606de4d2eb06d8dee754b591b5e9639030113e224107cd8b0d3
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  - this card
-  - meant for
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shriekmaw')
@@ -126,27 +117,36 @@ render_recovery:
 
 > *This large creature is an elemental of undoing and forgetting. How to represent it is up to you. One idea is to show a creature with a many-legged giant newt or lizard body, and the face of tawny frogmouth (an owl with an unusually large mouth). The creature's large mouth is the source of the weirdness in this case, with blue light and vapor coming from it, and a fog like that from dry ice around its feet. At its hind end the creature seems to be dissipating into its own fog, as though slipping out of reality.*
 
-That description might sound familiar. Ready to identify the piece of art? Click here.
+<details class="reveal">
+<summary>That description might sound familiar. Ready to identify the piece of art? Click here.</summary>
 
 ![](https://i.ormos.uk/f8/36/f83616a6b6277ab7ab4e7ac621a5a19d71d6db1809b2528b3a3cb7ef15ca23dd.jpg)
 
 Surprised? This card got its art swapped to Shriekmaw after all the elementals' art came in, but the art description was originally written for the *card* that would become Æthersnipe.
 
+</details>
+
 Want to see another? Here's another art description for a greater elemental:
 
 > *This creature is an elemental of brute force and destructiveness. How to represent this is up to you. One idea is to show a monster that looks something like a rockfish with horns or something else it could ram things with. The creatures moves across land with centipede-like legs that run the length of its sides. At its hind end, the creature seems to dissipate, perhaps in a way that looks like its scales are drifting apart.*
 
-That piece of art, if it hadn't been swapped, would have ended up on this card:
+<details class="reveal">
+<summary>That piece of art, if it hadn't been swapped, would have ended up on this card:</summary>
 
 ![](https://i.ormos.uk/9e/50/9e5052570bb9bba90a83a590a80baff2f43ffc9879aba34d2513809ca08dfa1a.jpg)
+
+</details>
 
 Here's the third piece in the puzzle. This was one more art description for a greater elemental:
 
 > *This creature is an elemental of decomposition and decay. How to represent this is up to you, but it can't be outright creepy or horrifying -- this is Lorwyn, after all. One idea is to show a creature similar to a giant mole with many blind eyes, but where its backward-sweeping claws would be, instead there are earthworms that flail around and burrow into the soil. At its hind end, the creature seems to dissipate somehow, such as by breaking into pieces that float away behind it.*
 
-This was the card it was originally meant for.
+<details class="reveal">
+<summary>This was the card it was originally meant for.</summary>
 
 ![](https://i.ormos.uk/f5/4a/f54a6f55d256daba346a1666a6e86bbba4c382f19b2e8c4be64d7d0948e8a964.jpg)
+
+</details>
 
 After the final art came in for all these cards, the pieces were swapped around to match the functions of the cards more closely. The rockfish-centipede with horns ended up a huge creature leaning against an island, so it went onto the 4/4 blue card, Æthersnipe. The giant burrowing mole with blind eyes ended up going onto the red anti-artifact elemental, Ingot Chewer. And the newtlike elemental with the tawny frogmouth beak ended up with a black-scaled snake look, and was moved to Shriekmaw.
 

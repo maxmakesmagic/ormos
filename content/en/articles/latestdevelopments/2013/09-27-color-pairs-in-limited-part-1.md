@@ -99,22 +99,6 @@ render_recovery:
   - Rathi Trapper
   - Latchkey Faerie
   occurrences: 26
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - White-Blue
-  - White-Black
-  - Blue-Black
-  - Blue-Red
-  - Black-Red
-  - Black-Green
-  - Red-Green
-  - Red-White
-  - Green-White
-  - Green-Blue
-  occurrences: 10
 ---
 <div class="drop-cap">
 
@@ -179,92 +163,122 @@ Setting up these strategies lets us create environments that are deep and (hopef
 
 To see more of this in action, let's take a quick peek at *Modern Masters*. This was a set where we had no ability to change the actual numbers or text on cards, so we had to work with what was given. We could switch cards in and out, but we couldn't create new cards to fill in a curve or to make something work. If an archetype we wanted to use didn't have enough cards, it just never would. Of course, restriction breeds creativity. We had to find something else for the color pairs to do until we found ten that had both enough cards to work, and cards that were fun. Can you name them? Well, give it a try: 
 
-White-Blue 
+<details class="reveal">
+<summary>White-Blue</summary>
 
 **Artifacts** 
 
-![](https://i.ormos.uk/49/e6/49e6ef3e09f74f1b59f1d9fa776016d60f16f745f11f57a0c578f06b43356dae.jpg) 
+![](https://i.ormos.uk/49/e6/49e6ef3e09f74f1b59f1d9fa776016d60f16f745f11f57a0c578f06b43356dae.jpg)
+
+</details>
 
   
  
 
-White-Black 
+<details class="reveal">
+<summary>White-Black</summary>
 
 **Rebels** 
 
-![](https://i.ormos.uk/6f/5b/6f5b33c4ac59ffbabcdb3a55da78c35ef773fc269d04baad5a9b4171697a8ab1.jpg) 
+![](https://i.ormos.uk/6f/5b/6f5b33c4ac59ffbabcdb3a55da78c35ef773fc269d04baad5a9b4171697a8ab1.jpg)
+
+</details>
 
   
  
 
-Blue-Black 
+<details class="reveal">
+<summary>Blue-Black</summary>
 
 **Faeries** 
 
-![](https://i.ormos.uk/12/dc/12dcab0d52a2518b758c675581b5d448112261a97000412b03857c2899cdafe5.jpg) 
+![](https://i.ormos.uk/12/dc/12dcab0d52a2518b758c675581b5d448112261a97000412b03857c2899cdafe5.jpg)
+
+</details>
 
   
  
 
-Blue-Red 
+<details class="reveal">
+<summary>Blue-Red</summary>
 
 **Spells/Arcane/Storm** 
 
-![](https://i.ormos.uk/7a/58/7a5838c9679f12aa3b91a19ac7f12a94fd739b542591c29872779caecf725426.jpg) 
+![](https://i.ormos.uk/7a/58/7a5838c9679f12aa3b91a19ac7f12a94fd739b542591c29872779caecf725426.jpg)
+
+</details>
 
   
  
 
-Black-Red 
+<details class="reveal">
+<summary>Black-Red</summary>
 
 **Goblins** 
 
-![](https://i.ormos.uk/c1/9b/c19b6a229424a961989a438c2c7216d8db6b832261e9a1a04f1274b67d2c9bf2.jpg) 
+![](https://i.ormos.uk/c1/9b/c19b6a229424a961989a438c2c7216d8db6b832261e9a1a04f1274b67d2c9bf2.jpg)
+
+</details>
 
   
  
 
-Black-Green 
+<details class="reveal">
+<summary>Black-Green</summary>
 
 **Dredge** 
 
-![](https://i.ormos.uk/13/0c/130cbb73e066d94ef966dce82b4d5c0e5cf5e8c8abc05a847fb2c0e7c6434ed6.jpg) 
+![](https://i.ormos.uk/13/0c/130cbb73e066d94ef966dce82b4d5c0e5cf5e8c8abc05a847fb2c0e7c6434ed6.jpg)
+
+</details>
 
   
  
 
-Red-Green 
+<details class="reveal">
+<summary>Red-Green</summary>
 
 **Suspend/Storm** 
 
-![](https://i.ormos.uk/2a/e6/2ae64cdd38f23db63a888e73c918fbf433ed83fd0c996955eafac4961dbd8878.jpg) 
+![](https://i.ormos.uk/2a/e6/2ae64cdd38f23db63a888e73c918fbf433ed83fd0c996955eafac4961dbd8878.jpg)
+
+</details>
 
   
  
 
-Red-White 
+<details class="reveal">
+<summary>Red-White</summary>
 
 **Giants** 
 
-![](https://i.ormos.uk/e7/cf/e7cf468d1413675abb0c252da2c3f1a0648ef7e59287ee25b1dfdc5592d9613a.jpg) 
+![](https://i.ormos.uk/e7/cf/e7cf468d1413675abb0c252da2c3f1a0648ef7e59287ee25b1dfdc5592d9613a.jpg)
+
+</details>
 
   
  
 
-Green-White 
+<details class="reveal">
+<summary>Green-White</summary>
 
 **Saprolings** 
 
-![](https://i.ormos.uk/ac/52/ac52861e76b1402e58abf22dab386860e9bda479031992ff3c628a6ea3cda191.jpg) 
+![](https://i.ormos.uk/ac/52/ac52861e76b1402e58abf22dab386860e9bda479031992ff3c628a6ea3cda191.jpg)
+
+</details>
 
   
  
 
-Green-Blue 
+<details class="reveal">
+<summary>Green-Blue</summary>
 
 **Sunburst/Ramp** 
 
-![](https://i.ormos.uk/07/74/0774d4aea3133244c22cb2752647353de4c1c59a3996e4663b04808b71241fd0.jpg) 
+![](https://i.ormos.uk/07/74/0774d4aea3133244c22cb2752647353de4c1c59a3996e4663b04808b71241fd0.jpg)
+
+</details>
 
   
  

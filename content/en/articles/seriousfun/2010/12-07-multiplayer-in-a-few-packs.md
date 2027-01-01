@@ -611,13 +611,6 @@ render_recovery:
   labels:
   - Tel-Jilad Fallen
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal the rest of the story!
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: "\n            javascript:autoCardWindow('Swamp')\n          "
@@ -935,7 +928,8 @@ While reading about how the possibilities in *Scars of Mirrodin* are diverse can
 
   
 
-Reveal the rest of the story! (Pro Tip: Write your deck list down and post it on the forum! I'd love to see how you thought about everything!)
+<details class="reveal">
+<summary>Reveal the rest of the story! (Pro Tip: Write your deck list down and post it on the forum! I'd love to see how you thought about everything!)</summary>
 
 <section class="archive-deck" data-deck id="adams_multiplayer_sealed_deck">
 <h2>Adam's Multiplayer Sealed Deck</h2>
@@ -1033,6 +1027,8 @@ All in all my deck felt right and I knew that I'd be ready for some multiplayer 
 So show off your thoughts on a multiplayer deck and tell me if there is something you would change (completely or just a card, it doesn't matter). I can't wait to see what you have cooked up!
 
 Join me next week when we steel ourselves with the dark.
+
+</details>
 
 * * *
 

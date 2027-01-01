@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2021-10-21 04:34:20+00'
   template: drupal
   sha256: a23a712833f1a81a8f6b2f28e7a6b92e4b97accb103665a2f5fd35240226f2df
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -76,22 +71,37 @@ Today's **Magic** Arcana takes a trip in the way-back machine to the *Mirage* er
 
 *(Click each picture below to reveal the name of the card. If you have questions, ask at the [Magic message boards](https://web.archive.org/web/20040203000000/http://boards1.wizards.com/forumdisplay.php?s=&forumid=144).)*
 
-![Rules text of a mystery Mirage black card](https://i.ormos.uk/3f/f3/3ff3d9f743b1d569cd9ab895269f6f1c8c5c406dc29e2a156eeaa4a577580aaa.jpg)
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/3f/f3/3ff3d9f743b1d569cd9ab895269f6f1c8c5c406dc29e2a156eeaa4a577580aaa.jpg" alt="Rules text of a mystery Mirage black card"></summary>
 
 ### [Sewer Rats](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewer+Rats)
 
-![Rules text of a mystery Mirage black card](https://i.ormos.uk/19/80/1980c6f68e13b7c5fdf00c65d3b16a42c5326d8a0f8e0e6de0c6b10be3abdfb4.jpg)
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/19/80/1980c6f68e13b7c5fdf00c65d3b16a42c5326d8a0f8e0e6de0c6b10be3abdfb4.jpg" alt="Rules text of a mystery Mirage black card"></summary>
 
 ### [Infernal Contract](https://web.archive.org/web/20040203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Infernal%2BContract)
 
-![Rules text of a mystery Mirage black card](https://i.ormos.uk/8d/9e/8d9e15401ec54b551ae2a81da2262d04c35738cd4a7d424c1a12a688d7fa01ad.jpg)
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/8d/9e/8d9e15401ec54b551ae2a81da2262d04c35738cd4a7d424c1a12a688d7fa01ad.jpg" alt="Rules text of a mystery Mirage black card"></summary>
 
 ### [Urborg Panther](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Panther)
 
-![Rules text of a mystery Mirage black card](https://i.ormos.uk/28/af/28af8fb8eebda724a77d7c0556105dbc66ec98be92af11677a98b4cd1ec997ab.jpg)
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/28/af/28af8fb8eebda724a77d7c0556105dbc66ec98be92af11677a98b4cd1ec997ab.jpg" alt="Rules text of a mystery Mirage black card"></summary>
 
 ### [Dread Specter](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Specter)
 
-![Rules text of a mystery Mirage black card](https://i.ormos.uk/6b/8d/6b8d9d2b99ccbc908ac9f734c17c0658be6372838ea514e80fe95303da37dd35.jpg)
+</details>
+
+<details class="reveal">
+<summary><img src="https://i.ormos.uk/6b/8d/6b8d9d2b99ccbc908ac9f734c17c0658be6372838ea514e80fe95303da37dd35.jpg" alt="Rules text of a mystery Mirage black card"></summary>
 
 ### [Harbinger of Night](https://web.archive.org/web/20040203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbinger+of+Night)
+
+</details>

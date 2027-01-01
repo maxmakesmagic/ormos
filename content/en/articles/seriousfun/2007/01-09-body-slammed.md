@@ -86,13 +86,6 @@ archive_source:
   template: classic_asp
   sha256: 40efaeffdb36db7c973e0b62178b22948c4fc73157b0ebda5ff21fa2b3a56764
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - trust me
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Phage_the_Untouchable')
@@ -478,9 +471,12 @@ It was like my *whole deck* was morph. If you can ever play with cards you can't
 
 But you? Well, it's time. I can share with *you* the total awesomeness of Wizards' latest preview card. 
 
-But trust me. It's totally kicking your ass.
+<details class="reveal">
+<summary>But trust me. It's totally kicking your ass.</summary>
 
 ![](https://i.ormos.uk/30/8d/308dba6f08c603faff637a61a22394092bf45e58bcb6d68a01f3c3cc8a23bd01.jpg)
+
+</details>
 
 Now. This may not look like much. And yet it's one of those cards that grows *so well* in multiplayer. 
 

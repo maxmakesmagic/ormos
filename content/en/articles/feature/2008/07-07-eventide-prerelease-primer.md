@@ -105,13 +105,6 @@ render_recovery:
   labels:
   - Incremental Blight
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check it out
-  occurrences: 1
 ---
 * * *
 
@@ -185,9 +178,13 @@ Assuming that both players draw a good mix of lands and spells, there are a few 
 
 Thinking of bombs, I should probably mention my preview card for the day. Yes, in addition to being able to wax lyrical about all the good times at a Prerelease, I get to give you another card to look out for on the weekend.
 
-This card is a common "trick," which I would not be at all surprised to see being played quite a bit at the weekend. Being able to deal with many of your opponent's cards with just one of your own puts you in great shape to be able to pull out an otherwise tight game, and that is exactly what my preview card does. Check it out.
+This card is a common "trick," which I would not be at all surprised to see being played quite a bit at the weekend. Being able to deal with many of your opponent's cards with just one of your own puts you in great shape to be able to pull out an otherwise tight game, and that is exactly what my preview card does. <a href="#reveal-1">Check it out</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![Fire at Will](https://i.ormos.uk/6c/6b/6c6bb46ab44b5fdbdf1e54fe77ce160418012214926017af966746fe7cb525e3.jpg "Fire at Will")
+
+</div>
 
 This common combat trick is one that, if well-timed, can leave opponents reeling and wondering what hit them.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2012-02-29 18:00:05+00'
   template: aspx
   sha256: 1ab7ecdde4dce707c12eedb81bb74b15ee5e55d9a9ba915627f9dd2b60f1502f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click this reveal link thingy
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,9 +76,12 @@ You've seen the [*Coldsnap* product page](https://web.archive.org/web/2011082915
 
 “Self, has Wizards chosen a card that not only shows off a set mechanic but also is designed to 'wow' me when I see it for the first time? Self, will the art be cool and will its ability be splashy? Self, will the prerelease card be, as it often has in past sets, a creature whose primary function is to beat down with abandon?”
 
-Okay, that's enough talking to yourself. Why don't you just click this reveal link thingy?
+<details class="reveal">
+<summary>Okay, that's enough talking to yourself. Why don't you just click this reveal link thingy?</summary>
 
-![](https://i.ormos.uk/15/f6/15f679cc961949c2591989af9e26df9a67f559513f964f6a494e358701f809fa.jpg) 
+![](https://i.ormos.uk/15/f6/15f679cc961949c2591989af9e26df9a67f559513f964f6a494e358701f809fa.jpg)
+
+</details>
 
 You're probably asking yourself one last question—
 

@@ -70,13 +70,6 @@ archive_source:
   template: classic_asp
   sha256: 951d055d128c314790d49eba3dfc17b60c5312c7616585ba94d7d7467627c683
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'Answer:'
-  occurrences: 4
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Battering_Sliver')
@@ -122,7 +115,8 @@ Today you get a chance to play art director. The artists have sent in sketches o
 
 ![](https://i.ormos.uk/57/dc/57dc19673a17f117a9d4be661dc2a192a480125a3937ddaa8e84479acda9cd85.jpg)
 
-Answer:
+<details class="reveal">
+<summary>Answer:</summary>
 
 ![](https://i.ormos.uk/fd/17/fd17d5a98eedf4e8a4dfb140878dfdde996169b004c481f2929f3a15ad47dd85.jpg)
 
@@ -130,12 +124,15 @@ Answer:
 
 <figure class="card-frame"><a><img alt="Battering Sliver" src="https://i.ormos.uk/f3/c7/f3c75ec31cf3eb813c0ec090b31abff7790a83245c0894a9bec3a6773acc5750.jpg"></a></figure>
 
+</details>
+
   
   
 
 ![](https://i.ormos.uk/e0/10/e010ef6bfab2269d1369186a00bda612bd43be644aeaa5db222db90f9cd42315.jpg)
 
-Answer:
+<details class="reveal">
+<summary>Answer:</summary>
 
 ![](https://i.ormos.uk/83/c8/83c8579e07af0bdd1df0cb970e12ea422f63e440af47ed9658cfef4da259092f.jpg)
 
@@ -143,12 +140,15 @@ Answer:
 
 <figure class="card-frame"><a><img alt="Spitting Sliver" src="https://i.ormos.uk/f8/d8/f8d8582c689943393af7db97c6e52bf2b298100d031c0dc6fd042d3c97b2dcd6.jpg"></a></figure>
 
+</details>
+
   
   
 
 ![](https://i.ormos.uk/a1/b6/a1b68ca1eb6cd78ab469299050a4159bce04b9cd9435f29ddac854276926eadc.jpg)
 
-Answer:
+<details class="reveal">
+<summary>Answer:</summary>
 
 ![](https://i.ormos.uk/e2/35/e235e6224e775e0e394aee973e9a0adb36d23b662cade54d44b5a51b69fe713f.jpg)
 
@@ -156,15 +156,20 @@ Answer:
 
 <figure class="card-frame"><a><img alt="Dormant Sliver" src="https://i.ormos.uk/98/d3/98d3c5e9cc0907024a44f75128041e0fea5e1a499b45c3b40ec219391624f428.jpg"></a></figure>
 
+</details>
+
   
   
 
 ![](https://i.ormos.uk/06/3c/063c5f83d0399e98eea5d62447676ed4f0e288d5bd0b99f7d6ecb29640651d3d.jpg)
 
-Answer:
+<details class="reveal">
+<summary>Answer:</summary>
 
 ![](https://i.ormos.uk/23/6c/236cc8ec9722124fd855e9e31f93ba81047b5d425d85e73367ea814b862d6e21.jpg)
 
 *[Cautery Sliver](https://web.archive.org/web/20070129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cautery+Sliver) art by Danny Orizio*
 
 <figure class="card-frame"><a><img alt="Cautery Sliver" src="https://i.ormos.uk/03/59/0359542d080a50ec6bee4577fdd9edbbb0b079add2a8f5d3d7d12baed818b95a.jpg"></a></figure>
+
+</details>

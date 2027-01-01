@@ -125,13 +125,6 @@ render_recovery:
   - Darksteel Axe
   - Baneslayer Angel
   occurrences: 89
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - take a look
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -206,9 +199,13 @@ Hello and welcome to the first preview week for *Scars of Mirrodin*. Lords, crea
 
 That's a lot of lords. Marijn was able to continue progressing the strength of his army long after the third turn when his creature curve stops. He was able to put all that mana that he wasn't tapping on subsequent turns to good use by casting spells like Mana Leak and Cryptic Command. 
 
-The lord I'm about to reveal is of a very rare pedigree. The "color lord" has always had a very interesting place. Celestial Crusader is still one of the best cards in a White Weenie cube draft deck. Without further ado, let's take a look at Grand Architect.
+The lord I'm about to reveal is of a very rare pedigree. The "color lord" has always had a very interesting place. Celestial Crusader is still one of the best cards in a White Weenie cube draft deck. Without further ado, let's <a href="#reveal-hidden2">take a look</a> at Grand Architect.
 
-![](https://i.ormos.uk/6a/17/6a1775c2c058924958cf8fe27df12073c2052fbf163a0431dc3e1c098bd5f00f.jpg) 
+<div id="reveal-hidden2" data-reveal="closed">
+
+![](https://i.ormos.uk/6a/17/6a1775c2c058924958cf8fe27df12073c2052fbf163a0431dc3e1c098bd5f00f.jpg)
+
+</div>
 
   
  

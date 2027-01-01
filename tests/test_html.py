@@ -115,6 +115,47 @@ def test_image_map_keeps_links_and_labels_without_archived_scripts() -> None:
     assert "image-map.js" not in ArticleSource(document, "Text only").render()
 
 
+def test_reveal_keeps_the_answer_and_needs_no_script_for_a_summary() -> None:
+    """Keep the answer inside a native disclosure that starts closed."""
+    document = Document.read(
+        {"id": "quiz", "kind": "article", "path": "/en/articles/quiz", "title": "Quiz"}
+    )
+    body = (
+        '<details class="reveal" open onclick="discard()">\n'
+        "<summary>See answer</summary>\n\n"
+        "The answer is **Akroma**.\n\n</details>"
+    )
+    page = ArticleSource(document, body).render()
+    assert '<details class="reveal">' in page
+    assert "<summary>See answer</summary>" in page
+    assert "<p>The answer is <strong>Akroma</strong>.</p>" in page
+    assert "discard()" not in page
+    assert "reveal.js" not in page
+
+
+def test_reveal_preserves_links_and_groups_but_discards_archived_scripts() -> None:
+    """Keep the controls usable as fragment links when JavaScript is off."""
+    document = Document.read(
+        {"id": "quiz", "kind": "article", "path": "/en/articles/quiz", "title": "Quiz"}
+    )
+    body = (
+        '<table><tr><td><a href="#back" data-hide="front" data-show="caption" '
+        'onclick="discard()">Turn over</a></td></tr></table>\n\n'
+        '<div id="front" data-reveal="open">Question</div>\n\n'
+        '<div id="back" data-reveal="closed" hidden>Answer</div>\n\n'
+        '<div id="caption" data-reveal="closed">Caption</div>\n\n'
+        '<div data-reveal="discard()"><script>legacy()</script></div>'
+    )
+    page = ArticleSource(document, body).render()
+    assert 'href="#back" data-hide="front" data-show="caption">Turn over</a>' in page
+    assert '<div id="front" data-reveal="open">Question</div>' in page
+    assert '<div id="back" data-reveal="closed">Answer</div>' in page
+    assert "discard()" not in page
+    assert "<script>legacy()" not in page
+    assert '<script type="module" src="/assets/reveal.js"></script>' in page
+    assert "reveal.js" not in ArticleSource(document, "Text only").render()
+
+
 def test_drop_caps_preserve_the_opening_word_and_markdown() -> None:
     """A drop cap can follow an introduction or begin a later section."""
     html = render_body(

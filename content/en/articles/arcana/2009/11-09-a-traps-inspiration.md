@@ -133,13 +133,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Pit_Trap','IA')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -156,6 +149,9 @@ Z*endikar* wasn't the first appearance of traps in **Magic**. A quick Gatherer s
 
 </div>
 
-But there's one pre-*Zendikar* trap that has a striking similarity to the deadly peril that awaits adventurers in the latest set. Can you think of what it is? Click here to see.
+<details class="reveal">
+<summary>But there's one pre-<em>Zendikar</em> trap that has a striking similarity to the deadly peril that awaits adventurers in the latest set. Can you think of what it is? Click here to see.</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img src="https://i.ormos.uk/0a/48/0a48e86fc69839f41659b65366905173f3b287ec2064da62fcaf16cecdf7aa6e.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Pitfall Trap" src="https://i.ormos.uk/d2/67/d2673d3577203831a3056d63b8e2116cf6502945077221e3ed1307e3fb10b1d4.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</details>

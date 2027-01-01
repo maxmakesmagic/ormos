@@ -58,16 +58,7 @@ archive_source:
   captured_at: '2021-09-23 23:15:18+00'
   template: drupal
   sha256: 83519b30b5b3391fe97929ca599ca689ae7ab2a19aafd89ab51bd53e12e48020
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Steam
-  - PS3
-  - XBox
-  occurrences: 3
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3a/d5/3ad58d8575a5ddfb2010bebaf8092af217f173a3bb3bec3301b15718e591289c.jpg)
 
@@ -88,23 +79,35 @@ Features:
 
 ### Achievements and Trophies
 
-Select a platform to see its achievements and trophies: Steam | PS3 | XBox
+Select a platform to see its achievements and trophies: <a href="#reveal-div1" data-hide="reveal-div2 reveal-div3">Steam</a> | <a href="#reveal-div2" data-hide="reveal-div1 reveal-div3">PS3</a> | <a href="#reveal-div3" data-hide="reveal-div1 reveal-div2">XBox</a>
+
+<div id="reveal-div3" data-reveal="open">
 
 ### XBox Achievements
 
 <table><tbody><tr><td> </td><td><b>Name</b></td><td><b>Description</b></td><td><b>Points</b></td></tr><tr><td><img src="https://i.ormos.uk/07/36/0736c18f9ed277fb188226fb7bd6a3a3ce337c81e91f9682e2938dee3997fb9b.png"></td><td>Your Puny Minds Cannot Fathom</td><td>Host a match on Xbox LIVE® as the Archenemy</td><td>15G</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/6e/51/6e51b1d612e7c066e628026d5a8225d1a7a15e21381f0b368772949816d0644b.png"></td><td>Your Fate is Thrice Sealed</td><td>Win three Archenemy matches on Xbox LIVE®</td><td>15G</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/bb/22/bb228b7217f45855274d9793f168e958bbb2db188bb3ec2da0851528da4fa210.png"></td><td>My Crushing Masterstroke</td><td>Defeat Jace, Jace, and Jace as the Archenemy in a campaign game </td><td>20G</td>&#10;						</tr></tbody></table>
 
+</div>
+
   
+
+<div id="reveal-div1" data-reveal="closed">
 
 ### Steam Achievements
 
 <table><tbody><tr><td> </td><td><b>Name</b></td><td><b>Description</b></td></tr><tr><td><img src="https://i.ormos.uk/07/36/0736c18f9ed277fb188226fb7bd6a3a3ce337c81e91f9682e2938dee3997fb9b.png"></td><td>Your Puny Minds Cannot Fathom</td><td>Host a match online as the Archenemy</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/6e/51/6e51b1d612e7c066e628026d5a8225d1a7a15e21381f0b368772949816d0644b.png"></td><td>Your Fate is Thrice Sealed</td><td>Win three Archenemy matches online</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/fe/6f/fe6f331b9497eccf3160dad79a23115142b2c87795add0b765407161bd977935.png"></td><td>Tempest </td><td>Win a game with Ral’s deck </td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/65/d7/65d7dec9cbe9293fd0c20b4865ccb8365e910c6d8db96cee43de92b33e04b4e1.png"></td><td>Auramancer </td><td>Win a game with Ajani’s deck</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/1a/b9/1ab97c10832381e83ada955440d95707aed94e865ee6ba0e0311ed88dcfbf5af.png"></td><td>Necromancer </td><td>Win a game with Liliana’s deck</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/bb/22/bb228b7217f45855274d9793f168e958bbb2db188bb3ec2da0851528da4fa210.png"></td><td>My Crushing Masterstroke</td><td>Defeat Jace, Jace, and Jace as the Archenemy in a campaign game </td>&#10;						</tr></tbody></table>
 
+</div>
+
   
+
+<div id="reveal-div2" data-reveal="open">
 
 ### PlayStation® Trophies
 
 <table><tbody><tr><td> </td><td><b>Name</b></td><td><b>Description</b></td><td><b>Trophy</b></td></tr><tr><td><img src="https://i.ormos.uk/07/36/0736c18f9ed277fb188226fb7bd6a3a3ce337c81e91f9682e2938dee3997fb9b.png"></td><td>Your Puny Minds Cannot Fathom</td><td>Host a match on PlayStation® Network as the Archenemy</td><td>Bronze (15 pts)</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/6e/51/6e51b1d612e7c066e628026d5a8225d1a7a15e21381f0b368772949816d0644b.png"></td><td>Your Fate is Thrice Sealed</td><td>Win three Archenemy matches on PlayStation® Network </td><td>Silver (30 pts)</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/fe/6f/fe6f331b9497eccf3160dad79a23115142b2c87795add0b765407161bd977935.png"></td><td>Tempest</td><td>Win a game with Ral’s deck</td><td>Bronze (15 pts)</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/65/d7/65d7dec9cbe9293fd0c20b4865ccb8365e910c6d8db96cee43de92b33e04b4e1.png"></td><td>Auramancer</td><td>Win a game with Ajani’s deck</td><td>Bronze (15 pts)</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/1a/b9/1ab97c10832381e83ada955440d95707aed94e865ee6ba0e0311ed88dcfbf5af.png"></td><td>Necromancer</td><td>Win a game with Liliana’s deck</td><td>Bronze (15 pts)</td>&#10;						</tr><tr><td><img src="https://i.ormos.uk/bb/22/bb228b7217f45855274d9793f168e958bbb2db188bb3ec2da0851528da4fa210.png"></td><td>My Crushing Masterstroke</td><td>Defeat Jace, Jace, and Jace as the Archenemy in a campaign game </td><td>Silver (30 pts)</td>&#10;						</tr></tbody></table>
+
+</div>
 
   
 

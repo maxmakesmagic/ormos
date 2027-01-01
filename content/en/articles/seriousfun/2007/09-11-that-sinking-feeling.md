@@ -113,13 +113,6 @@ render_recovery:
   labels:
   - Invisibility
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('No_Mercy')
@@ -217,9 +210,12 @@ dread (drĕd)
   
  So you know they thought about it before making a card worthy of such an evocative name. But can the mechanics live up to such a potent word? Oh yes. This card will create all three definitions at *your* very multiplayer table.
 
-Click here to face your Dread.
+<details class="reveal">
+<summary>Click here to face your Dread.</summary>
 
 ![Dread](https://i.ormos.uk/0e/98/0e9828ee29a892a2412d9146c717dea6ab3a287fa9505163506134f366c784f7.jpg "Dread")
+
+</details>
 
 To understand why this card is awesome in chaos multiplayer, let's discuss a couple of things. First off, there's the thing that Timmy will not fail to miss: It's a 6/6 creature *with fear*. This means that if your opponents have no black or artifact creatures to block, they *will* be taking 6 to the dome when you decide to put a little Dread into 'em. 
 

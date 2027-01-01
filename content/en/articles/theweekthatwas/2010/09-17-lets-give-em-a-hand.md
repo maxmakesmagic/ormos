@@ -84,13 +84,6 @@ render_recovery:
   - Propaganda
   - Swamp Mosquitos
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -100,9 +93,12 @@ I have been spending a lot of time thinking about how infect is going to change 
 
 I know I have been keeping an eye out for first-striking creatures to hold the infectious swarm at bay and could easily see myself more willing to play Fog effects than I normally am in Limited. Unfortunately, today's preview card does a nice little bit around blockers, Fogs, Propagandas, and whatever else you might do to not get poisoned. 
 
-Click here to see what I mean.
+<details class="reveal">
+<summary>Click here to see what I mean.</summary>
 
 ![](https://i.ormos.uk/5f/a5/5fa5dbcce321abe8c643c85c5eee2e3f0e7ddede4f3eac7a9a8b7d3bc186fcc1.jpg)
+
+</details>
 
   
  

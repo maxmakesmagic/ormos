@@ -69,12 +69,7 @@ archive_source:
   captured_at: '2022-06-29 04:28:25+00'
   template: drupal
   sha256: a2482b88c322b48e5bf3e6e40c1104fcb72209847be001b45888af5c4fddc363
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -82,34 +77,54 @@ As of this weekend, *Dark Ascension* is available in stores. Possibly even *your
 
 </div>
 
-<table><tbody><tr><td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_1.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_2.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_3.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_4.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_5a.jpg"></a>&#10;					</td>&#10;				</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/1a/70/1a702ba73368d2c6102a36e6bf0d144cf7fe331f0bb3d7220b2c7261f50d8f63.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/de/35/de359c833ffa0f6982cdbdf8f448130c7efbdc86a616155ca9b5f0dee0c76949.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/f6/48/f648ddd558f15308c3d96a52fcc08c073c3b82f7a4d50a782eb3d0a9727c97d5.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5"><img alt="Click to see!" src="https://i.ormos.uk/a0/59/a059c8a83a5e12996ed2cf85b48ee740991ff64bbaa2e8990c5efc6652430047.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4"><img alt="Click to see!" src="https://i.ormos.uk/4a/45/4a45508e4b7d8642110461780292decf3acaa024d1cfd3e9a1a8779b1e87e688.jpg"></a>&#10;					</td>&#10;				</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td></tr></tbody></table>
 
-![Farbog Boneflinger](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_farbogboneflinger.jpg)
+<div id="reveal-div1" data-reveal="closed">
+
+![Farbog Boneflinger](https://i.ormos.uk/94/9b/949be2be6eccc65adf1888f64d59611787710a383c8afd743cd08a1a5f1bcffb.jpg)
 
 [Farbog Boneflinger](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farbog+Boneflinger) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tomasz+Jedruszek%22%5D)
 
 ![Farbog Boneflinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farbog+Boneflinger)
 
-![Archangel's Light](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_archangelslight.jpg)
+</div>
+
+<div id="reveal-div2" data-reveal="open">
+
+![Archangel's Light](https://i.ormos.uk/2b/a6/2ba6b960683d04a0a5071a1693924eb3579fb24ee87ba4727b9f6e8aed7a4841.jpg)
 
 [Archangel's Light](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel%27s+Light) | Art by [Volkan Baga](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 
 ![Archangel's Light](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archangel%27s+Light)
 
-![Scorch the Fields](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_scorchthefields.jpg)
+</div>
+
+<div id="reveal-div3" data-reveal="open">
+
+![Scorch the Fields](https://i.ormos.uk/d7/c1/d7c1d58943a887bcc4340915222d0ed40501877e4bc6b9a2aa88adda17c40c32.jpg)
 
 [Scorch the Fields](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorch+the+Fields) | Art by [Jaime Jones](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Jaime+Jones%22%5D)
 
 ![Scorch the Fields](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scorch+the+Fields)
 
-![Break of Day](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_breakofday.jpg)
+</div>
+
+<div id="reveal-div4" data-reveal="open">
+
+![Break of Day](https://i.ormos.uk/7b/a3/7ba388f2e07324816d99080b07b5e618fa77c3f85e128d57e0270baedfa6c6d6.jpg)
 
 [Break of Day](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Break+of+Day) | Art by [Karl Kopinski](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl+Kopinski%22%5D)
 
 ![Break of Day](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Break+of+Day)
 
-![Deranged Outcast](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_derangedoutcast.jpg)
+</div>
+
+<div id="reveal-div5" data-reveal="open">
+
+![Deranged Outcast](https://i.ormos.uk/d0/83/d0830838b0d90822a740313c1010622ba205b62ef25467085dd61a2bab36032a.jpg)
 
 [Deranged Outcast](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Outcast) | Art by [Nils Hamm](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Nils+Hamm%22%5D)
 
 ![Deranged Outcast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deranged+Outcast)
+
+</div>

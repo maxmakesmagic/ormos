@@ -67,14 +67,6 @@ render_recovery:
   labels:
   - Castle Sengir
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Here
-  - here
-  occurrences: 2
 ---
 ![](https://i.ormos.uk/70/32/7032589ecc930d9395bfb4f7a3313720e951e897eff8c7c07b35a9cbfa985c0a.jpg) 
 
@@ -96,9 +88,12 @@ Why didn't I want to name the room Castle Sengir? Because I didn't think the car
 
 Since this picture was taken, the couch has been stolen. Yes, Wizards of the Coast has office furniture poachers. 
 
-Here, by the way, is a second shot we tried with me in the shot on the couch.
+<details class="reveal">
+<summary>Here, by the way, is a second shot we tried with me in the shot on the couch.</summary>
 
-![](https://i.ormos.uk/d0/23/d023c26d20e03c89174303c493461120c45c39954c28c6ccdb04a157ad9f477d.jpg) 
+![](https://i.ormos.uk/d0/23/d023c26d20e03c89174303c493461120c45c39954c28c6ccdb04a157ad9f477d.jpg)
+
+</details>
 
 I decided later that you didn't need to actually see the couch to get that the room had a couch. 
 
@@ -118,9 +113,12 @@ This photo is in the running for the lamest one in the tour. When the shelves ar
 
 This was another pick-up shot. I felt we needed something that conveyed how hard the creative team worked. Blank shelves really didn't do the job. This shot was one of the ones that we had to go over with a fine tooth comb to make sure we weren't making something public that wasn't supposed to be.
 
-Now here's a photo of the creative team that I had to cut. Click here.
+<details class="reveal">
+<summary>Now here's a photo of the creative team that I had to cut. Click here.</summary>
 
-![](https://i.ormos.uk/cc/b7/ccb7bade1c56085e70fdf5495c307acb8e88d5ccfa225056e45d13c7626b29c8.jpg) 
+![](https://i.ormos.uk/cc/b7/ccb7bade1c56085e70fdf5495c307acb8e88d5ccfa225056e45d13c7626b29c8.jpg)
+
+</details>
 
 Why was this cut? Because I forgot that we hadn't yet made it public knowledge that Doug had replaced Matt Cavotta.
 

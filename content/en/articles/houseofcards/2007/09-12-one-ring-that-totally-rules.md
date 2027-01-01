@@ -99,13 +99,6 @@ render_recovery:
   labels:
   - Paradox Haze
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mirari')
@@ -1349,9 +1342,12 @@ On Monday, Rei Nakazawa started things off by [showing you Gaddock Teeg](/en/art
 
 Oh, wait that’s me and that’s now. At the risk of sounding overenthusiastic about my card, I will say that it’s the most versatile and open-ended card I’ve ever previewed, more so than even Paradox Haze. It’s as nonlinear as a Spirograph sketch. Not only can it do a million different things, but many of those things are outright ridiculous. While I was brainstorming deck ideas, I lost track of the number of times I said, “Wait... Can you...? Oh, my God.” I don’t know why I was keeping track of this particular statistic in the first place, but trust me when I say that you will probably experience a few of those moments yourselves as you discover some new card to pair with it. What’s the card, you ask? 
 
-Click here to see for yourselves: 
+<details class="reveal">
+<summary>Click here to see for yourselves:</summary>
 
 ![](https://i.ormos.uk/2f/0c/2f0c8a916df63b8fae4839b6d86576aa626220116a50e9a728863403e8b7d11c.jpg)
+
+</details>
 
   
 

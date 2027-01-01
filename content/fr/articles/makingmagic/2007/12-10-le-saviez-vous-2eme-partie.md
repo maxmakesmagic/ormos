@@ -91,13 +91,6 @@ render_recovery:
   labels:
   - Apocalypse
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 23
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Degavolver')
@@ -961,7 +954,8 @@ Ceci étant clarifié, revenons aux trivia :
 
 Quel cycle de créatures de *Apocalypse* a reçu le surnom de ‘créatures Lego’ lors de la conception ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Les ‘Volvers ('voliens) (Degavolver (Ordavolien), Cetavolver (Cétavolien), Necravolver (Nécravolien), Rakavolver (Rakavolien) et Anavolver (Anavolien)).
 
@@ -985,11 +979,14 @@ Ce cycle a d’ailleurs été créé à l’origine avec les ‘kicks alliés’
 
 Les deux conceptions étaient bonnes mais il s’avérait qu’elles étaient trop semblables pour figurer dans la même extension. Un cycle devait passer dans *Apocalypse*. On a débattu sur le sujet dans tous les sens car chacun de nous aimait vraiment sa conception mais au bout du compte, j’ai réalisé que les Mages de bataille étaient plus appropriés dans une extension avec le ‘gating’(c’est le surnom pour la mécanique qui vous obligeait à faire rebondir une carte du même type et de la même couleur dans votre main – mais, vous n’avez donc pas lu la 1ère partie ?) alors j’ai finalement cédé sur ce point.
 
+</details>
+
 ### Question No 29 (*Odyssée*)
 
 Deux cartes dans *Odyssée* utilisent une illustration qui est découpée dans une image plus grande. En fait, chaque carte ne représente qu’une petite partie d’une œuvre plus importante. Quelles sont ces deux cartes ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Repentant Vampire (Vampire repentant) et Gallantry (Galanterie)
 
@@ -997,11 +994,14 @@ Repentant Vampire (Vampire repentant) et Gallantry (Galanterie)
 
 Hmmm, un vampire noir qui devient bon et part attaquer des créatures sombres et une blonde qui poutre. Que diable viendraient faire ces deux là dans une même illustration ? Ils forment un joli couple ceci dit. (Peut-être aurais-je du aussi réimprimer une certaine créature volante au souffle ardent de *Tempête*.)
 
+</details>
+
 ### Question No 30 (*Torment* - Tourment)
 
 Une créature légendaire dans *Torment (Tourment)* est d’un type de créature qu’on ne trouve nulle part ailleurs dans le bloc *Odyssée*. Quelle est cette créature ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Ambassador Laquatus (Ambassadeur Laquatus)
 
@@ -1011,11 +1011,14 @@ L’une des choses inhabituelles que j’ai faites dans le bloc *Odyssée* étai
 
 Le problème était que, dans le roman, l’auteur avait fait de l’un des personnages un ondin, ne réalisant pas qu’on avait spécialement décidé de ne pas les inclure dans le bloc. Après une petite réécriture, Laquatus est devenu un ambassadeur d’un endroit où existaient les ondins. Pour coller au roman, on a permis à Laquatus d’être l’unique ondin du bloc *Odyssée*.
 
+</details>
+
 ### Question No 31 (*Jugement*)
 
 Pour mettre en valeur le thème vert-blanc de *Jugement*, l’équipe de conception a décidé de ne mettre que des cartes dorées vert/blanc dans l’extension. Une de ces cartes était une reconception basée sur un artefact d’*Alpha* dont j’avais de bons souvenirs. Quelle est la carte dorée de *Jugement* et quelle était son inspiration Alpha ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Mirari's Wake (Éveil du Mirari) et Gauntlet of Might (Gantelet de pouvoir)
 
@@ -1023,23 +1026,29 @@ Mirari's Wake (Éveil du Mirari) et Gauntlet of Might (Gantelet de pouvoir)
 
 L’un des grands plaisirs en tant que concepteur est de pouvoir prendre vos cartes favorites du passé, les adapter et les ressortir pour le plus grand plaisir du public actuel. Gauntlet of Might (Gantelet de pouvoir) était une de ces cartes. Plus tard, pendant la conception de *Jugement*, je me suis rendu compte que donner un +1/+1 à toutes vos créatures semblait être très ‘blanc’ et recevoir un mana supplémentaire en engageant vos terrains semblait très ‘vert’. Combinez les deux et nous obtenons une fabuleuse carte vert-blanc. Je pense que la suite m’a donné raison.
 
+</details>
+
 ### Question No 32 (*Carnage*)
 
 L’illustration de la version *Carnage* de Shock (Choc) montre le sort frappant une créature de **Magic** bien connue de niveau de tournoi. Quelle est cette créature ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Psychatog
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/98/a3/98a365c934ba6e24f17790765677d82a9dd1a0fa0babc09755969bd85f9b9b89.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-À l’époque, le Psychatog était la créature dominante des tournois et nous pensions que ce serait marrant de voir le Shock (Choc) terrassant un Psychatog 1/2. C’est sûr que ce truc fonctionnait moins bien dans les vrais tournois car il fallait pour cela que l’adversaire n’ait aucune carte en main et au plus une carte dans son cimetière. 
+À l’époque, le Psychatog était la créature dominante des tournois et nous pensions que ce serait marrant de voir le Shock (Choc) terrassant un Psychatog 1/2. C’est sûr que ce truc fonctionnait moins bien dans les vrais tournois car il fallait pour cela que l’adversaire n’ait aucune carte en main et au plus une carte dans son cimetière.
+
+</details>
 
 ### Question No 33 (*Légions*)
 
 Les petites extensions précédant *Légions* avaient 143 cartes. *Légions* en avait 145. Pourquoi ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Une des règles en vigueur depuis longtemps pour les extensions de **Magic** est qu’elles ont le même nombre de cartes de chaque couleur. Oui, c’est une règle qu’on a enfreinte dans *Torment (Tourment)* et dans *Jugement* et oui, il y a une poignée de sets comme *The Dark* qui ont compté les cartes multicolores comme une demi-carte dans chaque couleur pour obtenir un nombre différent de cartes monochromes. Mais en gros, c’est une des règles importantes qu’on respecte. 
 
@@ -1047,11 +1056,14 @@ Une des règles en vigueur depuis longtemps pour les extensions de **Magic** est
 
 Ceci voulait dire que la seule possibilité était de changer chaque rareté pour tomber sur un multiple de cinq. Plutôt que de faire baisser le nombre, on a décidé de l’augmenter. C’est pour cette raison que *Légions* a 145 cartes. Les inhabituelles et les rares sont passées de 44 à 45.
 
+</details>
+
 ### Question No 34 (*Fléau*)
 
 *Fléau* était l’‘extension des dragons’. Combien y a-t-il de Dragons dans *Fléau* ? (Notez bien, je vous demande le nombre de créatures dans l’extension pour lesquelles le mot dragon figure dans la ligne de type de carte.) 
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Quatre : Bladewing the Risen (Ailelame le Ressuscité), Dragon Mage (Dragon mage), Dragon Tyrant (Dragon tyran) et Eternal Dragon (Dragon éternel).
 
@@ -1077,13 +1089,16 @@ Et enfin, il y a cinq cartes qui ont ‘dragon’ uniquement dans leur nom : Dra
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Dragon Shadow" src="https://i.ormos.uk/fd/96/fd9678685b026296fa8ce8677a8e5b7f6ee349c385294acefbe9ccd5fd5036d0.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Dragon Wings" src="https://i.ormos.uk/20/0d/200d861d3852ff52638211bf6030e4951cea67392d20d0e7372a85d64f164f52.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question No 35 (*Mirrodin*)
 
 ![Hall of Famer Gary Wise](http://www.wizards.com/images/global/mtgevent_hofplayer_gwise_picMain_en.jpg)
 
 Chaque année au **Magic** Invitational, chacun des seize invités soumet la carte qu’il aimerait voir imprimée s’il gagnait l’événement. Chaque gagnant a vu sa carte imprimée (ou une carte alternative si l’équipe de développement rejetait la carte initiale) à part Antoine Ruel et Tiago Chan dont les cartes ne l’ont pas encore été. Une année, c’est par une vote public qu’une carte soumise fut choisie pour impression. La carte Cavernes aux Gemmes de Tsuyoshi Fujita avait été élue à cette occasion. À part ces cartes, il n’y a qu’une autre soumission lors de l’Invitational qui ait jamais été imprimée. Cette carte de *Mirrodin* était la version adaptée par l’équipe de développement de la carte soumise par Gary Wise, membre du Temple de la Renommée du Pro Tour. Quelle était cette carte ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Chalice of the Void (Calice du vide)
 
@@ -1098,11 +1113,14 @@ Alors, que s’est-il passé? Et bien, lors de l’Invitational de Cape Town (en
 
 Je me suis souvenu de la carte en travaillant sur la conception de *Mirrodin* et l’ai mise dans le dossier. Mon seul changement fut d’adapter le prix auquel on pouvait verrouiller un coût de mana donné. En effet, je pensais que la carte pourrait avoir une utilité en Vintage si je gardais le coût bas pour arrêter les cartes peu chères. Le coût ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) était ma façon de rendre des coûts plus élevés plus difficiles à verrouiller. Ainsi, la carte pouvait facilement arrêter les mox en Vintage sans causer de problèmes en Standard.
 
+</details>
+
 ### Question No 36 (*Sombracier*)
 
 Un cycle classique d’*Alpha* a été mis à jour dans *Sombracier*. Nommez les cinq cartes de ce cycle.
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Angel's Feather (Plume d’ange), Kraken's Eye (Œil du kraken), Demon's Horn (Corne de démon), Dragon's Claw (Griffe du dragon) et Wurm's Tooth (Dent de la guivre)
 
@@ -1124,21 +1142,27 @@ On les a mises à jour parce qu’on pensait qu’elles fonctionneraient mieux d
 
 L’élément intéressant de la conception de ces cartes est le temps que cela a pris pour les voir imprimées. On voulait les faire depuis un certain temps mais ce n’est pas facile de trouver une extension ayant la place nécessaire pour inclure un cycle de cinq cartes qui n’y est pas connecté. C’est alors qu’arriva le bloc *Mirrodin* et son thème lourd en artefacts. Les cartes faisaient partie de *Mirrodin* mais furent repoussées pour des raisons d’espace. Puis, dans *Sombracier*, Henry Stern (direction du développement de l’extension) voulait s’en débarrasser en argumentant que le bloc *Mirrodin* était un mauvais choix pour des cartes dont la couleur était importante. Alors que nous étions à priori d’accord, on savait qu’il fallait qu’elles soient imprimées pour qu’on puisse les intégrer dans l’édition de base et qu’il n’y aurait pas d’endroit plus approprié que le bloc Artefact. Alors Henry a pris sur lui et a gardé les cartes dans l’extension.
 
+</details>
+
 ### Question No 37 (*La Cinquième Aube*)
 
 *La Cinquième Aube* était l’aube du cinquième quoi ? Pour des points supplémentaires, quelle était sa couleur ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Le cinquième soleil. Quand l’histoire a débuté, chaque couleur de mana avait son propre soleil sur Mirrodin à part le vert. La cinquième aube était l’aube du soleil vert, lacuna comme ils l’ont appelé dans l’histoire.
 
 ![All_Suns_Dawn_640](https://i.ormos.uk/aa/e2/aae248ac172f78c344726c11e27d9c4fd933c615b024bf8a916e86677a260540.jpg)
 
+</details>
+
 ### Question No 38 (*Guerriers de Kamigawa*)
 
 Cette carte de *Guerriers De Kamigawa* a un rappel de règle qui est quatorze fois plus long que son texte de règle. Quelle est cette carte ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Time Stop (Arrêt du temps). Oui, trois mots de règle et quarante-deux mots (quarante-neuf en français) de rappel de règle.
 
@@ -1146,11 +1170,14 @@ Time Stop (Arrêt du temps). Oui, trois mots de règle et quarante-deux mots (qu
 
 Cette carte reflétait notre nouvelle approche pour rendre les ‘templates’ plus faciles à gnoquer. (Jetez un coup d’œil sur ma chronique [Between a Grok and a Hard Place](/en/articles/makingmagic/2006/10-16-between-a-grok-and-a-hard-place) si vous ne savez pas ce que gnoquer - ‘to grok’ en anglais - signifie.) L’idée étant, dans le cas d’une carte avec un concept simple mais avec une exécution difficile, d’essayer de dissimuler la majorité de l’inélégance des règles dans le rappel de règle.
 
+</details>
+
 ### Question No 39 (*Unhinged*)
 
 À part leur type de créature, quel était le point de mécanique de jeu commun à tous les ânes dans *Unhinged* ? 
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Tous les ânes ont une force ou une endurance avec une fraction.
 
@@ -1162,11 +1189,14 @@ Tous les ânes ont une force ou une endurance avec une fraction.
 
 Pourquoi l’ai-je fait ? Pour qu’ils soient tous plus que ‘la moitié d’un âne’. Si-si, je vous assure !
 
+</details>
+
 ### Question No 40 (*Traîtres de Kamigawa*)
 
 Nous répétons souvent des cartes mais beaucoup moins souvent les cycles, surtout dans les extensions experts. Quel cycle de cinq cartes a été répété dans *Traîtres de Kamigawa* ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Le cycle ‘Lobotomy’ (Lobotomie) de *La destinée d’Urza* (Scour (Abolition rigoureuse), Quash (Oppression rigoureuse), Eradicate (Éradication rigoureuse), Sowing Salt (Salage rigoureux) et Splinter (Démantèlement rigoureux)). 
 
@@ -1178,11 +1208,14 @@ Le cycle ‘Lobotomy’ (Lobotomie) de *La destinée d’Urza* (Scour (Abolition
 
 Elles ont été choisies pour être rééditées parce qu’à ce moment-là, leur capacité à éliminer des menaces du jeu semblait une bonne réponse à certaines questions de l’édition standard (Eternal Witness (Témoin éternel), Kokousho, Goblin Charbelcher (Rotefeu gobelin), Cloudpost (Guet des nuages), etc.).
 
+</details>
+
 ### Question No 41 (*Libérateurs de Kamigawa*)
 
 Une carte mal imprimée dans Alpha fut la première à involontairement omettre cet élément. *Libérateurs de Kamigawa* était le premier à le faire intentionnellement. À quoi fais-je référence et de quelle carte *Libérateurs* s’agit-il ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 L’élément en question est le coût de mana. L’Alpha Cyclopean Tomb (Tombe cyclopéenne) l’avait omis par accident. Evermind (Souvenir éternel) n’en avait tout simplement pas besoin.
 
@@ -1190,11 +1223,14 @@ L’élément en question est le coût de mana. L’Alpha Cyclopean Tomb (Tombe 
 
 La carte fut créée parce que l’équipe de conception de *Libérateurs* (Brian Tinsman (direction), Brandon Bozzi, Devon Low et Brian Schneider) pensait que ce serait cool d’avoir une carte d’imprégnation qui ne pouvait que s’imprégner. Notez que la carte devait porter la mention ‘Evermind (Souvenir éternel) est bleu’ car, sans coût de mana, la carte n’est pas bleue sans ce texte. (La couleur d’une carte est définie par les symboles de mana de couleur dans son coût de mana.)
 
+</details>
+
 ### Question No 42 (*Ravnica : la cité des Guildes*)
 
 Les cadres utilisés pour les cartes hybrides n’ont pas été conçus pour les hybrides. Dans quel but ont-ils été conçus ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Les cadres ont été conçus comme nouvelle approche des cadres multicolores. 
 
@@ -1206,6 +1242,8 @@ L’idée est partie d’une observation de plusieurs membres de l’équipe de 
 
 Quand vint le temps de décider de l’apparence des cartes hybrides, la toute première proposition fut d’essayer les cadres multicolores alternatifs. Tout le monde les aimait tellement qu’on n’a jamais vraiment cherché un autre type de cadre.
 
+</details>
+
 ### Question No 43 (*Le pacte des guildes*)
 
 Voici Niv-Mizzet, the Firemind (Niv-Mizzet, le cérébropyre). 
@@ -1214,7 +1252,8 @@ Voici Niv-Mizzet, the Firemind (Niv-Mizzet, le cérébropyre).
 
 Quand vous traduisez le texte d’ambiance, que signifie-t-il ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 NIV-MIZZET. Laissez-moi vous expliquer.
 
@@ -1254,11 +1293,14 @@ Ceci veut dire : équivaut à 1 exemplaire de son nom..
 
 Mettez le tout ensemble et vous obtenez NIV-MIZZET.
 
+</details>
+
 ### Question No 44 (*Discorde*)
 
 Une des cartes doubles de *Discorde* a utilisé une combinaison de noms prévue à l’origine pour la carte Assault // Battery (Assaillement // Barrissement) d’*Invasion* (ou comme j’aime l’appeler Assault & Battery (NdT : un jeu de mots en anglais qui correspond à ‘coups et blessures’)). De quelle carte divisée s’agit-il ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Hit // Run (Coup // Fuite) (aussi connue comme Hit & Run, (NdT : c.a.d. ‘délit de fuite’)). L’équipe créative pour *Invasion* trouvait que cela sonnait trop ‘moderne’. Wax // Wane (Grandeur // Décadence) a d’ailleurs aussi été changé. Le nom aurait dû être Pride // Prejudice. Il fut changé parce qu’il faisait référence à un titre existant dans le monde réel. (NdT : c.a.d. Orgueil et Préjugés, le titre d’un fameux roman de Jane Austen.)
 
@@ -1266,19 +1308,25 @@ Hit // Run (Coup // Fuite) (aussi connue comme Hit & Run, (NdT : c.a.d. ‘déli
 
 Pourquoi le nom a-t-il été accepté cette fois-ci ? Soit parce que c’était une nouvelle équipe créative, soit parce que nommer les cartes divisées devient de plus en plus difficile.
 
+</details>
+
 ### Question No 45 (*Souffle Glaciaire*)
 
 Dans l’[annonce initiale](/en/articles/feature/2005/10-26-coldsnap-q-a) pour *Souffle Glaciaire* (vous savez, celle où Randy Buehler explique qu’on a trouvé le dossier perdu dans un des vieux classeurs de Richard Garfield), Randy a laissé transparaître par de nombreux indices que cette histoire clochait quelque part. Un de ces détails était le nom de code pour *Souffle Glaciaire*. Quel était-il ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 ’Rock & Roll.’ La blague cachée dans ce nom était qu’il s’agissait de la troisième partie d’un trio. C’est une technique qu’on utilise pour nommer les sets dans un bloc spécifique (bien qu’à l’époque du bloc d’*Ère Glaciaire*, on n’avait pas encore adopté cette convention – oui, un autre indice). Mais si *Souffle Glaciaire* était ‘Rock & Roll’, ceci aurait fait d’*Ère Glaciaire* ‘Sexe’ et d’*Alliances* ‘Drogues’, deux noms de code qu’on n’utiliserait jamais. Au demeurant, le nom de code d’*Ère* *Glaciaire* était ‘Ice Age’ (Ère Glaciaire) et celui d’*Alliances* était ‘Quack’. (Cela remonte à l’époque où on donnait les noms de code d’après des fichiers de son de Macintosh pour qu’ils fassent un bruit à chaque fois que vous ouvriez le document.)
+
+</details>
 
 ### Question No 46 (*Spirale temporelle*)
 
 Quelle carte de *Spirale temporelle* mélangeait une créature rare de *Légendes* et un rituel inhabituel de *Mirage* ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Unyaro Bees (Abeilles de l’Ounyaro). Elle prenait les Killer Bees (Abeilles tueuses) de *Légendes* et les combinait avec Unyaro Bee Sting (Piqûre de l’abeille de l’Ounyaro) de *Mirage*.
 
@@ -1286,11 +1334,14 @@ Unyaro Bees (Abeilles de l’Ounyaro). Elle prenait les Killer Bees (Abeilles tu
 
 Une idée qu’on poursuivait lors de la conception de *Spirale temporelle* était d’essayer de voir si nous pouvions trouver deux vieilles cartes nostalgiques qui se rejoignaient dans quelque élément créatif. Ma préférée parmi celles qui n’ont finalement pas été imprimées était ‘Navire fantôme de pirate’, qui combinait le Pirate Ship (Navire pirate) d’Alpha avec le Ghost Ship (Navire fantôme) de *The Dark*. Toutes deux se sont retrouvées sur la liste des cartes décalées dans le temps en qualité de chouchous de la conception.
 
+</details>
+
 ### Question No 47 (*Chaos planaire*)
 
 Bien que les cartes dans *Chaos Planaire* montrent une multitude de réalités alternatives, l’une d’entre elles apparaît sur plusieurs cartes. Que se passe-t-il dans cette réalité ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Selesnya est abattue dans la Volrath's Stronghold (Forteresse de Wöhlrajh), non par Crovax mais par Mirri. En conséquence, Mirri devient maudite (et se transforme en vampire) et Crovax est épargné. Tous deux poursuivront leurs chemins et deviendront bien sûr des personnages très différents.
 
@@ -1300,17 +1351,22 @@ La dernière carte est probablement ma préférée. Keen Sense (Sens à vif) est
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/0f/ae/0fae5c3317221dc5b5056f9df804a142e79ea38608c122abd162fb535d691aa1.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Keen Sense" src="https://i.ormos.uk/0f/dc/0fdc377bd79fae8610c7b6e397c674b18425032f86c4ba355c97f9856333279b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question No 48 (*Vision de l’avenir*)
 
 Quelle mécanique dans *Vision de l’avenir* apparaît dans un cycle vertical – c’est-à-dire dans un cycle de trois cartes dont une est commune, une est inhabituelle et une est rare ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 La mue. Le cycle vertical est composé de Lumithread Field (Champ de lumifilaments) en tant que commune, Zoetic Cavern (Caverne zoécite) en tant qu’inhabituelle et Whetwheel (Roue à aiguiser) en tant que rare.
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Lumithread Field" src="https://i.ormos.uk/88/6b/886ba36ca440ab0788e203c5116245ce86ea8d448ece15e4588978e430607835.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Zoetic Cavern" src="https://i.ormos.uk/52/d3/52d33bc0f9a512c4417948f1c68ea4f2862a0c6a34ff2e70fdeb9f622596800a.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Whetwheel" src="https://i.ormos.uk/ab/bf/abbfb47c6b55554b06441cc237ab2b83cb7e62f4ad6e93c9f3713e706f18b28e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Quand la Mue apparaissait pour la première fois dans le bloc *Carnage*, elle n’était utilisée que sur des créatures. Le cycle vertical montre la mue appliquée à chacun des autres types de permanents. (Oui, les Arpenteurs étaient mentionnés sur Tarmogoyf mais ils n’existaient pas encore.) 
+Quand la Mue apparaissait pour la première fois dans le bloc *Carnage*, elle n’était utilisée que sur des créatures. Le cycle vertical montre la mue appliquée à chacun des autres types de permanents. (Oui, les Arpenteurs étaient mentionnés sur Tarmogoyf mais ils n’existaient pas encore.)
+
+</details>
 
 ### Question No 49 (*Lorwyn*)
 
@@ -1325,7 +1381,8 @@ Géant blanc
  Peuple fée noir  
  Sangami vert
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 Sylvin blanc, peuple fée noir et sangami vert.
 
@@ -1355,15 +1412,20 @@ Gobelin noir
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/8c/20/8c202a4efdf1414b693773bf642908f9890fd44c76f742faac93b15f9181f8f1.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Goblin Turncoat" src="https://i.ormos.uk/59/6f/596f642d7aabdcb8b6c912416790ae01762129ee770975bc626b88880774d6d1.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Marsh Goblins" src="https://i.ormos.uk/75/b6/75b615357807c517fa24ee578cdc50ec0b9c7e8af6e839e6c4b89f9ef404285e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question No 50 (*Lèveciel*)
 
 Quel est le thème de *Lèveciel* ?
 
-Cliquez ici pour la réponse.
+<details class="reveal">
+<summary>Cliquez ici pour la réponse.</summary>
 
 *Lèveciel* a un thème tribal basé sur la classe. Notez bien, ceci ne veut pas dire qu’on abandonne les cartes tribales basées sur la race – on ne fait qu’ajouter celles basées sur la classe dans l’équation. Le principe derrière *Lèveciel*, pour les cartes de créatures humanoïdes, est de donner une plus grande importance à ‘l’autre’ type de la carte. Attendez-vous à voir le fait d’être gredin, shamane, soldat, guerrier ou sorcier (parmi d’autres) prendre de l’importance dans la mécanique du jeu. Et en plus, on a plein de nouvelles friandises pour vos decks élémentals, elfes, peuples fée, géants, gobelins, sangamis, ondins et sylvins. Et encore plus de changelins ! Revenez en janvier quand nous commencerons les avant-premières pour une des extensions les plus classe-ieuses qu’on ait jamais fait.
 
 ![](https://i.ormos.uk/85/6c/856cb9d3d675173de7d8f2c95ec677cd70c24bd7675603e1fa11e71da74311a2.jpg)
+
+</details>
 
 C’est tout ce que j’ai à vous offrir comme trivia pour cette fois-ci. J’espère que vous avez apprécié notre petite ballade dans les recoins de **Magic** depuis ses débuts. Faites-moi savoir si vous désirez en voir plus (ou non) dans le futur.
 

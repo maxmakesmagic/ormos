@@ -50,16 +50,19 @@ archive_source:
   captured_at: '2022-09-27 11:31:19+00'
   template: drupal
   sha256: 061464d20aaf8c7ce01131c854f3dddb6fbbc5f202340b44f8c7f00d523d4893
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 1
+render_recovery: []
 ---
+<div id="reveal-openbox" data-reveal="closed">
+
 ![](https://i.ormos.uk/9b/2b/9b2b4fa178aa23510d4d6c6709634899460ccdbe2cc22d1ba6a66ccd5d460201.jpg)
 
-![](https://i.ormos.uk/e5/1a/e51ae022250e8308394d3d4aca4b8d9c121a51082fb9c99b963db1a08c408215.jpg)
+</div>
+
+<div id="reveal-closedbox" data-reveal="open">
+
+<a href="#reveal-openbox" data-hide="reveal-closedbox" title="Open the present">![](https://i.ormos.uk/e5/1a/e51ae022250e8308394d3d4aca4b8d9c121a51082fb9c99b963db1a08c408215.jpg)</a>
+
+</div>
 
 Happy Holidays from **magicthegathering.com**, and welcome to the "Best Of" Weeks! During these two weeks each year, Wizards of the Coasts staffers get to go home for the holidays. And because that includes the web team, the site takes a break as well.
 

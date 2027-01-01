@@ -58,23 +58,19 @@ archive_source:
   captured_at: '2021-12-05 08:50:03+00'
   template: drupal
   sha256: dfcaa9b5ff3e3c7da7a1ec264708fed6a64842a60fe39846e46545207cfe2a28
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Card Anatomy
-  - Building Your First Deck
-  - Dynamics of a Turn
-  - Mana Base
-  occurrences: 4
+render_recovery: []
 ---
 **Magic: The Gathering** can be almost as complex a game as it is a fun one, but there's no need to despair! We've got *tons* of resources to help you with any questions about getting started in the **Magic** Multiverse, whether you're taking your first steps into the planes or charging through the **Magic: The Gathering** Pro Tour. Read on to find out more about these concepts:
 
-**Card Anatomy** | **Building Your First Deck** | **Dynamics of a Turn** | **Mana Base**
+**<a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4">Card Anatomy</a>** | **<a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4">Building Your First Deck</a>** | **<a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4">Dynamics of a Turn</a>** | **<a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3">Mana Base</a>**
+
+<div id="reveal-div1" data-reveal="closed">
 
 ![](https://i.ormos.uk/0e/0b/0e0b4d3e78074ba0240b817866a3c35e320274eea05bcb64addaa3430cf4b7a1.jpg)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ### Building Your First Deck
 
@@ -93,6 +89,10 @@ After you play with your new deck for a while, you can start to customize it. On
 In addition to your deck of 60-plus cards, many tournament formats allow players to utilize a set of additional cards separate from their maindeck for competitive play. These cards are referred to as a "sideboard" and are not required to simply enjoy a game of **Magic** with your friends. However they can be useful to allow you to change cards from your maindeck with cards from your sideboard between games. Sideboards must include exactly 15 cards (no more and no less) and can be used after the first game in a match (matches are generally best-of-three or best-of-five games). You may choose to exchange any number of sideboard cards for an equal amount of maindeck cards. After you've finished a match, you must reset your deck to its original configuration with all of your sideboard cards removed from the maindeck and the original maindeck cards put back in.
 
 For more advanced information on building your first **Magic** deck, try [this article](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/3). For more information on **Magic** tournament formats [visit this page](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/resources/formats-sanctioned).
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ### Dynamics of a Turn
 
@@ -165,6 +165,10 @@ b. Cleanup step 
 
 The most important rule in all of **Magic: The Gathering** is this: whenever a **Magic** card contradicts a game rule, the card takes precedence.
 
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
 ### Mana Base
 
 Invariably one of the most important characteristics of any **Magic** deck is making sure the player piloting said creation can actually play the cards in the deck from the lands they've included. This foundation of lands is invariably referred to as a player's "mana base." Fortunately there are some useful guidelines that can help make sure you're on the right path.
@@ -180,3 +184,5 @@ Building the perfect mana base is one of the fun deck-building challenges **Magi
 So you feel like you've got a handle on the **Magic: the Gathering** basics? Have you played a few games, built your first few decks, perhaps even tried your hand at a Friday Night **Magic** or another tournament event? Then it may be time to broaden your understanding of the elements that make **Magic** tick, and we've got the perfect series for you!
 
 The Magic Academy is a series of articles that helps walk players through some of the building blocks of **Magic**'s fun and complexity. If you think you're ready for that next step in the game, you'll want to make sure you check out [The Magic Academy](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/49)!
+
+</div>

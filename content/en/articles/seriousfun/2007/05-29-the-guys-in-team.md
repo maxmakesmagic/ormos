@@ -77,18 +77,6 @@ archive_source:
   template: drupal
   sha256: a26e198c50261d31222ab6f7ad3efd76e251d97c2c477fcb72cb13d354184f64
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - How to Lose Like a Pro
-  - The Spike Recovery Program
-  - Managing Impressions
-  - Chaos is not a Duel
-  - Think like a Snake
-  - Confessions of a Casual Player
-  occurrences: 6
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -137,7 +125,9 @@ And my guys? They're *so* friggin' awesome. They came through.
 
 Here's what they had to say. 
 
-<table><tbody><tr><td>&#10;						<p><b><a>How to Lose Like a Pro</a></b><br> By Todd Smith</p>&#10;					</td><td>&#10;						<p><b><a>The Spike Recovery Program</a></b><br> By Ben Stark </p>&#10;					</td><td>&#10;						<p><b><a>Managing Impressions</a></b><br> By Josh Bell</p>&#10;					</td><td>&#10;						<p><b><a>Chaos is not a Duel</a></b><br> By Ian Griffith</p>&#10;					</td><td>&#10;						<p><b><a>Think like a Snake</a></b><br> By Peter Risser</p>&#10;					</td><td>&#10;						<p><b><a>Confessions of a Casual Player</a></b><br> By Robert Morris</p>&#10;					</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<p><b><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5 reveal-div6">How to Lose Like a Pro</a></b><br> By Todd Smith</p>&#10;					</td><td>&#10;						<p><b><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5 reveal-div6">The Spike Recovery Program</a></b><br> By Ben Stark </p>&#10;					</td><td>&#10;						<p><b><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5 reveal-div6">Managing Impressions</a></b><br> By Josh Bell</p>&#10;					</td><td>&#10;						<p><b><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5 reveal-div6">Chaos is not a Duel</a></b><br> By Ian Griffith</p>&#10;					</td><td>&#10;						<p><b><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div6">Think like a Snake</a></b><br> By Peter Risser</p>&#10;					</td><td>&#10;						<p><b><a href="#reveal-div6" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4 reveal-div5">Confessions of a Casual Player</a></b><br> By Robert Morris</p>&#10;					</td></tr></tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
 
 ### How to Lose Like a Pro
 
@@ -226,7 +216,7 @@ Drop your [Blasting Station](https://web.archive.org/web/20070529000000/https://
 
 **Be the Annoying Guy** 
 
-[![Taunting_Elf](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/ONS/Taunting_Elf.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Taunting%2BElf)
+[![Taunting_Elf](https://i.ormos.uk/0c/7b/0c7bb98aec0089061af9ba5633490e7c6be1fcf55a49b8ab9a8c873391b292c0.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Taunting%2BElf)
 
 Throw unfunny insults around. Make inappropriate jokes. Ask your buddies if they've broken up with that girl yet because you are looking for a date this weekend. Play that card that brings the game to a screeching halt two hours in and causes it to stretch out for another three hours. Wait until it's your turn to slowly decide what play you will be making. If they somehow let you win with your [Mephidross Vampire](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mephidross+Vampire) / [Triskelion](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) deck, immediately play it again. Blame your losses on luck (in paper **Magic**) or the shuffler (in **Magic Online**). Don't forget to state how you would have won the game in one or two more rounds. Act like an immature thirteen-year-old (unless you *are* an immature thirteen-year-old, in which case, act like a forty-year-old going through a midlife crisis).
 
@@ -245,6 +235,10 @@ If you want to lose a lot, make sure you don't change your deck from its initial
 And if you are wondering, yes, I give lessons in losing at **Magic**. If you pay for my lessons, I can guarantee you will be a loser too!
 
 **[\[Back to the Table of Contents\]](#ToC)**
+
+</div>
+
+<div id="reveal-div2" data-reveal="open">
 
 ### The Spike Recovery Program
 
@@ -307,6 +301,10 @@ Your deck doesn't need to be perfectly tuned before the first time you play it. 
 No deck can answer everything, nor can any strategy be completely bulletproof. At the end of the night, the *experience* was the important thing, and as long as you have a few tales to tell and witnessed a few good beats, your time was well spent. **Magic** is one of the greatest games ever made, but it is still just a game. Play it, and enjoy yourself.
 
 **[\[Back to the Table of Contents\]](#ToC)**
+
+</div>
+
+<div id="reveal-div3" data-reveal="open">
 
 ### Managing Impressions
 
@@ -595,6 +593,10 @@ Finally, remember that each card you play, each deck you play, leaves a lasting 
 
 **[\[Back to the Table of Contents\]](#ToC)**
 
+</div>
+
+<div id="reveal-div4" data-reveal="open">
+
 ### Chaos is not a Duel
 
 *Ian Griffith*
@@ -607,7 +609,7 @@ Chaos multiplayer is not a duel—and if you have the luxury of building decks s
 
 1. *Chaos takes longer.*
 
-[![Chaosphere](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/MI/Chaosphere.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chaosphere)
+[![Chaosphere](https://i.ormos.uk/fc/66/fc66d0305292d77d2d9598493ef97c22c0c01a7a26f009bb143f9a12cb21e956.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chaosphere)
 
 Generally chaos takes longer, as people have to guard their back and can't immediately commit to a single opponent. This leads to more mana on the table, which leads to bigger creatures, which changes the whole "burning up those creatures" dynamic. 
 
@@ -677,6 +679,10 @@ Now go kill each other!
 
 **[\[Back to the Table of Contents\]](#ToC)**
 
+</div>
+
+<div id="reveal-div5" data-reveal="open">
+
 ### Think like a Snake
 
 *Peter Risser*
@@ -695,7 +701,7 @@ The problem is that all my decks were bred for dueling. Ferrett's talked about i
 
 First, use the snake.
 
-[![Death_Rattle](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/FUT/Death_Rattle.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Death%2BRattle)
+[![Death_Rattle](https://i.ormos.uk/a5/bd/a5bd482a74669409c8504e3292a25ce76a32cf4174a934e6d4079826cf87c857.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Death%2BRattle)
 
 Anthony Alongi likened several types of cards to different animals. One analogy he used was "the Rattlesnake." These are cards that sit on the table, glaring menacingly at potential attackers.
 
@@ -725,6 +731,10 @@ So I've been working at it. I'm slowly adjusting my decks, adding in a variety o
 
 **[\[Back to the Table of Contents\]](#ToC)**
 
+</div>
+
+<div id="reveal-div6" data-reveal="open">
+
 ### Confessions of a Casual Player
 
 *Robert Morris*
@@ -753,7 +763,7 @@ On a whim, I decided that I'd contact Ferrett and take him up on his offer of ho
 
 But while I was expecting a new group and new decks, what I really wasn't prepared for was the immense *difference* in the multiplayer environment that my friends and I had suddenly found ourselves in. Decks that we had built that were nigh-unstoppable in our group's dynamic were suddenly running up against what seemed to us to be decks that were slapped together with powerful multiplayer cards... and we were *losing*. 
 
-[![Diabolic_Machine](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/5e/Diabolic_Machine.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BMachine)
+[![Diabolic_Machine](https://i.ormos.uk/13/20/13202e72101f64781fa3b68aeb621fb7aff7032e827b9c5a55b2c1b841e1215d.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BMachine)
 
 Slowly, it dawned on me that all our theme decks and combo decks, decks that we were so proud of, decks that we *allowed* each other to pull off in our group, were in effect just announcing all of our plays beforehand to Ferrett's group. And those decks that seemed to us almost a random jumble of powerful multiplayer cards were, in fact, well-oiled machines designed to take our pants down and spank us. The group dynamic that I had been involved in just hadn't prepared me for what I was suddenly up against. I needed to adapt, for the first time in a long time. 
 
@@ -764,3 +774,5 @@ And I started to realize something else. I was having fun. I mean, yeah, I was l
 I've played with Ferrett and his group five times now, and tonight marks the sixth. With luck, I'll be able to take another win this evening, but I don't expect it. *\[He did win. —The Ferrett, proud and happy to get whomped\]* I'm still trying to get a feel for this new group dynamic to discover how I can build a deck that will play by my rules and still be successful, and while I haven't yet succeeded, the journey is the exciting thing. I'm just glad to be on it once again.
 
 **[\[Back to the Table of Contents\]](#ToC)**
+
+</div>

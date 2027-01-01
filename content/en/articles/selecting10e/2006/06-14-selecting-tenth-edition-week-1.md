@@ -61,13 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('hurricane','beta')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -213,7 +206,8 @@ Welcome to the first week of Selecting *Tenth Edition*! Each week, we'll walk yo
 
 </div>
 
-All set? Click here to reveal your first choice!
+<details class="reveal">
+<summary>All set? Click here to reveal your first choice!</summary>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/9a/c8/9ac831e5d61beceec190393342248b6eecc2f05aef784844d1c28dcd4258d62a.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/36/c8/36c88c47a49e83c53d1edde681509c9e3a14e341706506c8b5cfe3442371a0b0.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -241,12 +235,17 @@ All set? Click here to reveal your first choice!
 > 
 > What else is there to know? Go forth and vote.
 
+</details>
+
 ### Sketches Contest
 
-For Selecting *Tenth Edition*, eight cards will be getting new art with your help. Click here to reveal them.
+<details class="reveal">
+<summary>For Selecting <em>Tenth Edition</em>, eight cards will be getting new art with your help. Click here to reveal them.</summary>
 
 ![](https://i.ormos.uk/a5/71/a571380fc0e35dd19b10fb324a2cfb01cf03bd3969705a2ab36733805a010d92.jpg)  
 *Lord of the Pit, Fountain of Youth, Howling Mine, Might of Oaks, Story Circle, Nekrataal, Vampire Bats, Incinerate*
+
+</details>
 
 This week, you'll get to assign two artists to each of those cards. Below is a list of the artists you'll be assigning. For each of them, you can click on their name to bring up a [Gatherer](http://gatherer.wizards.co/) search showing cards they've illustrated. (However, note that some may not show up depending on which name was used, such as "Anthony S. Waters" (Aven Fateshaper) as opposed to "Anthony Waters" (Dream Coat), so if you have a specific piece you're looking for you may have to try a couple variations on some of the artists' names, or look the card up by its title instead.)
 

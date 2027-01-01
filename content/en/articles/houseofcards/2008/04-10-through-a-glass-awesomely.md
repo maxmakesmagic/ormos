@@ -99,13 +99,6 @@ render_recovery:
   labels:
   - Moat
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'this gem:'
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Vesuvan_Doppelganger')
@@ -923,7 +916,9 @@ Springtime in southern Ontario also means one very important thing: No snow! (Ap
 
 That's the thing about spring. It's full of possibities. The days are longer, the weather is warmer, the Leafs are golfier. Animals feel friskier, human beings feel livelier (and probably friskier), **magicthegathering.com** gets preview-ier, and my segues become hackier.
 
-Besides spring, another thing that is rife with possibilities is my preview card. Have you ever wanted to kill an Angel with an Insect (or, for that matter, a Leper)? Have you ever wished you could play with ten copies of your favourite creature? Have you ever wanted to kill your opponent with Walls, but thought Rolling Stones was too easy? Have you ever felt helpless while your poor Elves are being held back by a Moat of some kind and your opponent is beating down through the air with \[insert flying fatty here\]? Well, if the answer to any of these is yes, consider leveling the playing field with this gem:
+Besides spring, another thing that is rife with possibilities is my preview card. Have you ever wanted to kill an Angel with an Insect (or, for that matter, a Leper)? Have you ever wished you could play with ten copies of your favourite creature? Have you ever wanted to kill your opponent with Walls, but thought Rolling Stones was too easy? Have you ever felt helpless while your poor Elves are being held back by a Moat of some kind and your opponent is beating down through the air with \[insert flying fatty here\]? Well, if the answer to any of these is yes, consider leveling the playing field with <a href="#reveal-1">this gem:</a>
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/1d/2b/1d2b74992a3f535726b378c7419dd6b791a23e59bac8d122985ddc4f144bdb36.jpg)
 
@@ -937,6 +932,8 @@ Some notes:
 *   As the turn ends, the other creatures revert to what they were before. If two Mirrorweaves are played on the same turn, they'll both wear off at the same time.
 
 Frankly, I don't really know where to start. There are plenty of ways to mess with combat using Mirrorweave, turning the most lopsided victory into mutually-assured destruction. You can certainly muck up any number of scenarios that seem promising for your opponent, and, judo-like, use their strength against them. Of course, those are all reactive uses which have to be taken case-by-case and are hardly predictable given a casual environment. Instead, let's take a look at some proactive uses for Mirrorweave. With nearly 5000 creatures in Magic (according to Gatherer), there is no shortage of options, so why don't we start with one of the simplest:
+
+</div>
 
 ### Mana Creatures --> Fatty
 

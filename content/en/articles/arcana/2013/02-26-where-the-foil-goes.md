@@ -66,14 +66,6 @@ render_recovery:
   labels:
   - Gideon, Champion of Justice
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  - Click here
-  occurrences: 4
 ---
 <div class="drop-cap">
 
@@ -87,9 +79,13 @@ Let's say you have a foil Gideon, Champion of Justice. It looks like this, right
 
   
 
-Well, no. Not really. Because the foiling process is applied differently on different parts of the card. Some parts are shiny and some parts aren't. To see what parts get the foil treatment, click here.
+Well, no. Not really. Because the foiling process is applied differently on different parts of the card. Some parts are shiny and some parts aren't. To see what parts get the foil treatment, <a href="#reveal-hidden1">click here</a>.
 
-![](https://i.ormos.uk/6d/ea/6dea4eca9cc662545e0bad5f1abd954a54589059f56cc37017a60919e6822e8d.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/6d/ea/6dea4eca9cc662545e0bad5f1abd954a54589059f56cc37017a60919e6822e8d.jpg)
+
+</div>
 
   
  
@@ -100,24 +96,33 @@ Now that we've established all that, here are a few more cards with keen foily e
 
  ![Shielded Passage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Shielded%20Passage&options=) 
 
-Click here to see the foiling.
+<details class="reveal">
+<summary>Click here to see the foiling.</summary>
 
-![](https://i.ormos.uk/8d/c9/8dc903d89b0e85e4f242502c3e54f81407694dca738d6e320bf9eee20c4a4e57.jpg) 
+![](https://i.ormos.uk/8d/c9/8dc903d89b0e85e4f242502c3e54f81407694dca738d6e320bf9eee20c4a4e57.jpg)
+
+</details>
 
   
  
 
  ![Last Thoughts](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Last%20Thoughts&options=) 
 
-Click here to see the foiling.
+<details class="reveal">
+<summary>Click here to see the foiling.</summary>
 
-![](https://i.ormos.uk/35/ef/35ef21a33cb947dc3910a52fde312da69737998650e32f55c4c012a2531614cf.jpg) 
+![](https://i.ormos.uk/35/ef/35ef21a33cb947dc3910a52fde312da69737998650e32f55c4c012a2531614cf.jpg)
+
+</details>
 
   
  
 
  ![Miming Slime](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Miming%20Slime&options=) 
 
-Click here to see the foiling.
+<details class="reveal">
+<summary>Click here to see the foiling.</summary>
 
 ![](https://i.ormos.uk/20/71/207120ae531e4fad4ebae366204d2c96a1bc8164c1bbd2f733a3a7f53cab5d1a.jpg)
+
+</details>

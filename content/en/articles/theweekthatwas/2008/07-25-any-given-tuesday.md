@@ -195,13 +195,6 @@ render_recovery:
   labels:
   - Crag Puca
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 * * *
 
@@ -275,8 +268,11 @@ In practice, *Eventide* is specific where *Shadowmoor* is general. It may well b
 
 Mimic Week is over! Did you guess who wrote this article?
 
-Click here to find out if you're right.
+<details class="reveal">
+<summary>Click here to find out if you're right.</summary>
 
 ![Kenneth Nagle](https://i.ormos.uk/16/05/16053b7b64b9e7e5aa81d46a9f7443e364df99c959f8bc26ce8f2d50e0a65053.jpg "Kenneth Nagle")
 
 This article was written by Swimming with Sharks author Mike Flores!
+
+</details>

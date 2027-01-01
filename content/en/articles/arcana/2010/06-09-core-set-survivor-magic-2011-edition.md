@@ -81,14 +81,6 @@ render_recovery:
   - Nightmare
   - Rod of Ruin
   occurrences: 27
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here to find out
-  - Click here
-  occurrences: 3
 ---
 <div class="drop-cap">
 
@@ -134,9 +126,12 @@ So! Let's get some results!
 
   
 
-And the winner is ... click here to find out!
+<details class="reveal">
+<summary>And the winner is ... click here to find out!</summary>
 
 ...**two**! Yes! As of ***Magic** 2011*, only two cards will have been in every Core Set! Betcha didn't see that coming! Except for the 1.5% of you that did!
+
+</details>
 
 ### Which Cards Made It?
 
@@ -146,19 +141,26 @@ In order to get a prediction from the crowd (that's you), we asked the same ques
 
   
 
-If there's a consensus to be drawn from these two polls, it's that the community is pretty confident that Giant Growth is in ***Magic** 2010*. And the community is ... click here to find out
+If there's a consensus to be drawn from these two polls, it's that the community is pretty confident that Giant Growth is in ***Magic** 2010*. And the community is ... <a href="#reveal-hidden2">click here to find out</a>
+
+<div id="reveal-hidden2" data-reveal="closed">
 
 ... correct!
 
-![](https://i.ormos.uk/b8/c6/b8c6709ace7186c9963976cb8cba93a94d8bdffa848552edfe9a1715202a926d.jpg) 
+![](https://i.ormos.uk/b8/c6/b8c6709ace7186c9963976cb8cba93a94d8bdffa848552edfe9a1715202a926d.jpg)
+
+</div>
 
   
  
 
-So Giant Growth is one of two cards that has made it through twelve core sets. And which is the other? Click here one last time!
+<details class="reveal">
+<summary>So Giant Growth is one of two cards that has made it through twelve core sets. And which is the other? Click here one last time!</summary>
 
 ![](https://i.ormos.uk/9c/a0/9ca031f396b54ad62197f299e4fbf46f852916914d4cf1a80f1e67537c20f55c.jpg) 
 
   
 
 Giant Spider! It didn't do all that well on the "what card do you think is in" poll, but it was second-to-last on "what card do you think is out?"
+
+</details>

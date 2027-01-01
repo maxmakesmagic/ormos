@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Soliton
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Gemini_Engine')
@@ -99,12 +92,16 @@ Let's take a look at Soliton, a 3/4 Artifact Creature from *Scars of Mirrodin*.
 
 Soliton | Art by [Jason Felix](https://web.archive.org/web/20101013000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason+felix%22])
 
-Normally at this point, we'd show you some previous 3/4 Artifact Creature that Soliton references. And today is no exception! It turns out that Soliton is a descendant of a card from *Darksteel*. In the distant past, Soliton was part of something that had four arms and four legs. But when it split in two, half of it got lost and half of it became Soliton. Click here to see what it used to be!
+Normally at this point, we'd show you some previous 3/4 Artifact Creature that Soliton references. And today is no exception! It turns out that Soliton is a descendant of a card from *Darksteel*. In the distant past, Soliton was part of something that had four arms and four legs. But when it split in two, half of it got lost and half of it became Soliton. <a href="#reveal-1">Click here</a> to see what it used to be!
 
- ![Gemini Engine](https://i.ormos.uk/47/d6/47d6ed6db80b3e04be0713d6bd4678fee669cab86129a18662a3e22e1802f57c.jpg) 
+ <div id="reveal-1" data-reveal="closed">
+
+![Gemini Engine](https://i.ormos.uk/47/d6/47d6ed6db80b3e04be0713d6bd4678fee669cab86129a18662a3e22e1802f57c.jpg)
 
   
 
 ![](https://i.ormos.uk/9d/89/9d8939bcd0da89c7fa4d40580ef376e5cd4f076065ea33e3541ac6db354574e5.jpg) 
 
 Gemini Engine | Art by [Nottsuo](https://web.archive.org/web/20101013000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nottsuo%22])
+
+</div>

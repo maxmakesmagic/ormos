@@ -90,16 +90,7 @@ archive_source:
   captured_at: '2022-08-08 20:52:23+00'
   template: drupal
   sha256: 639c101b64307bac551955ea7b95fb39ba79612ebf8c486e1774f355f7a88ffe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - a pilgrim
-  - stampede of unpredictable power.
-  - transforming her utterly.
-  occurrences: 3
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -175,13 +166,25 @@ In a way, Ashling became the symbol for the Aurora itself. Standing at a crossro
 
 And now, as *Eventide* is descending on us as we speak, you are ready to see the full transformation that this nomadic young elemental shaman has undergone. (Click the links below the art to watch her progression.)
 
+<div id="reveal-ashling1" data-reveal="closed">
+
 ![Ashling_the_Pilgrim_640](https://i.ormos.uk/87/a3/87a3db476e810b71f7981551458bf345cd15c9d87b987c8f620004dc5b24f6cd.jpg)
+
+</div>
+
+<div id="reveal-ashling2" data-reveal="open">
 
 ![](https://i.ormos.uk/4d/ff/4dff0005775f8cc421a56d18d1a04ce17fb147972243cd773ca77c20bf14e8e5.jpg)
 
+</div>
+
+<div id="reveal-ashling3" data-reveal="open">
+
 ![UmcYVANNwTSmEnKZEIEu](https://i.ormos.uk/fe/84/fe8430da23e5268598e6610221818aa307d3df53d245e44a257e16ac3b4e0775.jpg)
 
-<table><tbody><tr><td><b>1.</b> Ashling wanders the plane of Lorwyn, <a> a pilgrim </a> in search of a way that she can connect with a greater elemental.</td>&#10;			<td><b>2.</b> The greater elemental entity merges with Ashling, letting loose a <a> stampede of unpredictable power. </a></td>&#10;			<td><b>3.</b> Together, the Aurora and the elemental entity wash away Ashling’s former nature, <a> transforming her utterly. </a></td>&#10;		</tr></tbody></table>
+</div>
+
+<table><tbody><tr><td><b>1.</b> Ashling wanders the plane of Lorwyn, <a href="#reveal-ashling1" data-hide="reveal-ashling2 reveal-ashling3"> a pilgrim </a> in search of a way that she can connect with a greater elemental.</td>&#10;			<td><b>2.</b> The greater elemental entity merges with Ashling, letting loose a <a href="#reveal-ashling2" data-hide="reveal-ashling1 reveal-ashling3"> stampede of unpredictable power. </a></td>&#10;			<td><b>3.</b> Together, the Aurora and the elemental entity wash away Ashling’s former nature, <a href="#reveal-ashling3" data-hide="reveal-ashling1 reveal-ashling2"> transforming her utterly. </a></td>&#10;		</tr></tbody></table>
 
 Ashling *has* become a catalyst—in the most dramatic sense. She’s a force for change, all right. Because the ultimate form of change, of course, is destruction.
 

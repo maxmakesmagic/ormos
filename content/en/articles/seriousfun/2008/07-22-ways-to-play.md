@@ -309,13 +309,6 @@ render_recovery:
   labels:
   - Barkshell Blessing
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 * * *
 
@@ -474,8 +467,11 @@ No matter what types of **Magic** you like to play, remember: The Wandering Eye 
 
 Mimic Week is over! Did you guess who wrote this article?
 
-Click here to find out if you're right.
+<details class="reveal">
+<summary>Click here to find out if you're right.</summary>
 
 ![Kenneth Nagle](https://i.ormos.uk/41/94/41940d44ba2ad4dc04a9f3e586d46af25897d1120c62f65579c8d09af0bd1a1a.jpg "Kenneth Nagle")
 
 This article was written by Limited Information author Steve Sadin!
+
+</details>

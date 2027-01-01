@@ -710,13 +710,6 @@ render_recovery:
   labels:
   - Obelisk of Bant
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Forest')
@@ -1042,7 +1035,8 @@ So, while I didn't get to play in any Prerelease flights, I got to battle people
 
 And this is how I built it.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Steve's Prerelease Sealed Deck</h2>
@@ -1098,6 +1092,8 @@ Click here.
 </div>
 </div>
 </section>
+
+</details>
 
   
  

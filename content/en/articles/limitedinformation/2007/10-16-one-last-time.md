@@ -267,13 +267,6 @@ render_recovery:
   labels:
   - Mountain
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 26
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Strangling_Soot')
@@ -2019,101 +2012,131 @@ I went back to the drawing board, still trying to come up with a fun draft deck 
 
 [![Pack 1 -- Click to enlarge](https://i.ormos.uk/59/fc/59fce6c6c5ea4b7fe2cc46d4b6cd90c1ee37521342119ec5d99ea912cb9e88cc.jpg)](https://i.ormos.uk/dd/b2/ddb2504cb0e39dc26c56b450a4ef29d724621e44fcc34c06c678971c82d8619d.jpg)Deathspore Thallid, Errant Ephemeron, Flowstone Channeler, Herd Gnarr, Trespasser *il*-Vec, Amrou Scout, Two-Headed Sliver, Clockspinning, Sidewinder Sliver, Fungal Reaches, Krosan Grip, Voidmage Husher, Kher Keep, Dandân, Mountain
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Once more, we're faced with the classic opening pick of Errant Ephemeron versus Strangling Soot. I've voiced where I stand about this pick and it was especially relevant a few weeks back when I was drafting with Richard Hoaen. Despite my intention to avoid blue, our first pick has thrust it upon me and I shall meekly (and happily) consent.
 
 Pick: Errant Ephemeron
 
+</details>
+
 **Pack 1, Pick 2**
 
 Grapeshot, Scarwood Treefolk, Slipstream Serpent, Gaze of Justice, Strangling Soot, Viscid Lemures, Mwonvuli Acid-Moss, Two-Headed Sliver, Blazing Blade Askari, Shadow Sliver, Smallpox, Fool's Demise, Magus of the Mirror, Withered Wretch
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A quick check through the pack reveals that an uncommon is missing from the pack, which is helpful to know because it would've been awkward if the person on the right had picked an Errant Ephemeron here and would then be cutting our blue. Nothing is even vaguely close in power to the Strangling Soot, so we snap it up and are already on our way to some kind of tricky deck because we're in the right colours.
 
 Pick: Strangling Soot
 
+</details>
+
 **Pack 1, Pick 3**
 
 Gaze of Justice, Coal Stoker, Durkwood Baloth, Coral Trickster, Ivory Giant, Bogardan Rager, Sangrophage, D'Avenant Healer, Wormwood Dryad, Mystical Teachings, Barbed Shocker, Duskrider Peregrine, Conspiracy
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pack is a lot more open. The first thing that came to mind following my first two picks and my desire to do something quirky was to take the Mystical Teachings and never look back. However, it is still too early to be doing something foolish with our picks as we are still not sure of our colours. We can take the semi-on-colour cards of either Coal Stoker or Coral Trickster, but they will limit out options if the signals swing away from our early picks, as they so often do. This means that we have the choice between Duskrider Peregrine and Durkwood Baloth. I think this is a very close pick as both are tremendous creatures. It's hard to say which is the better, but we do know that green is the better colour (in part because it has some pseudo-blue cards...), so I opt for the fattie.
 
 Pick: Durkwood Baloth
 
+</details>
+
 **Pack 1, Pick 4**
 
 Terramorphic Expanse, Snapback, Pentarch Ward, Bonesplitter Sliver, Jhoira's Timebug, Jedit's Dragoons, Savage Thallid, Ancient Grudge, Sudden Shock, Thunder Totem, Tectonic Fiend, Trickbind
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 It doesn't get much trickier than Trickbind. I would pick Trickbind over Snapback and, especially for this final draft, over Terramorphic Expanse. However, there is still a late Sudden Shock in the pack and it would be rude to overlook something like that. It is still too early to say that this is a rock-solid signal, but it would be accurate to say that this gave one of those warm feelings like when you see the light at the end of the tunnel.
 
 Pick: Sudden Shock
 
+</details>
+
 **Pack 1, Pick 5**
 
 Think Twice, Ashcoat Bear, Cloudchaser Kestrel, Thallid Germinator, Pit Keeper, Sage of Epityr, Divine Congregation, Mindlash Sliver, Vampiric Sliver, Gustcloak Cavalier, Defiant Vanguard
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Well, isn't this a big pile of mediocre drivel all in the wrong colours. The white cards are fairly decent, but we have also passed a fair bit of good white (Amrou Scout and Duskrider Peregrine) and if you go white, you really want to get good cards in *Planar Chaos*. This narrows our pick down to Vampiric Sliver, Thallid Germinator, and Think Twice. Looking pack on this pick, there's no real reason to take the Think Twice as we have seen fairly few blue cards since the Ephemeron. Vampiric Sliver would echo the Soot, but again, not much black has flowed since, which would suggest that the Germinator was the correct pick. However, I wanted to be tricky and Think Twice has always been a favourite of mine. I made the wrong pick, doubtless much to the angst of all the people in the forums who chastise me for playing blue too often. 
 
 Pick: Think Twice
 
+</details>
+
 **Pack 1, Pick 6**
 
 Cancel, Icatian Crier, Sage of Epityr, Ghitu Firebreathing, Greenseeker, Thick-Skinned Goblin, Ghostflame Sliver, Dementia Sliver, Academy Ruins, Dodecapod
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 It's getting fairly mediocre fairly quickly. Cancel and Thick-Skinned Goblin are both reasonable options, but I feel that this deck might well become a train wreck if I don't sort out my colours quickly, so I take the neutral Dodecapod to guarantee me a playable at the end of the day.
 
 Pick: Dodecapod
 
+</details>
+
 **Pack 1, Pick 7**
 
 Flamecore Elemental, Feebleness, Ophidian Eye, Watcher Sliver, Thrill of the Hunt, Plunder, Pendelhaven Elder, Saltcrusted Steppe, Faceless Devourer
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Not too much to go on here, so I decide to take the most powerful on-colour (ish) card in Feebleness and try to bring the Soot back into the realms of playability.
 
 Pick: Feebleness
 
+</details>
+
 **Pack 1, Pick 8**
 
 Ashcoat Bear, Amrou Seekers, Call to the Netherworld, Drifter *il*-Dal, Havenwood Wurm, Basal Sliver, Opaline Sliver, Gustcloak Cavalier
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 There's nothing to do here except take the Havenwood Wurm and increase the chance that we have enough playables in green if the colours swing that way. I don't really want to reopen the green option, but I'm almost never going to play the Basal Sliver.
 
 Pick: Havenwood Wurm
 
+</details>
+
 **Pack 1, Pick 9**
 
 Clockspinning, Sidewinder Sliver, Fungal Reaches, Krosan Grip, Voidmage Husher, Kher Keep, Mountain
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 When things go awry, grab fixers as often as possible because it will normally be the case that you are forced to play a three-colour deck with a dodgy manabase to have enough playables.
 
 Pick: Fungal Reaches
 
+</details>
+
 **Pack 1, Pick 10**
 
 Scarwood Treefolk, Gaze of Justice, Viscid Lemures, Mwonvuli Acid-Moss, Blazing Blade Askari, Fool's Demise
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The option here is between the Viscid Lemures and the Blazing Blade Askari. I have more reasons to play black than red at this point, so it makes the Lemures the stronger pick. However, I want to mention some strategy when you feel a draft deck getting away from you, possibly because you made an early mistake, but more often because the players upstream to you have no idea what they are doing and are chopping and changing all the time. What is normally best to do in these circumstances is to take big creatures so that even if your guys are bad, they're going to be big, meaning you can squeeze out victories through size as opposed to quality.
 
 Pick: Viscid Lemures
+
+</details>
 
 **Pack 1, Pick 11**
 
@@ -2154,77 +2177,99 @@ Now we have to use *Planar Chaos* to help fix what we have. It will probably be 
 
 [![Pack 2 -- Click to enlarge](https://i.ormos.uk/7a/16/7a16d2ce5c06aec5be49d7b07e8bb74a78c3125f71cf5026d245e6c7eb11d01d.jpg)](https://i.ormos.uk/c2/c3/c2c3924a481bea98b33a70047968d45f322d7db4eeb05cc5065302bb0600b02a.jpg)Mire Boa, Battering Sliver, Aven Riftwatcher, Erratic Mutation, Wistful Thinking, Keldon Marauders, Dash Hopes, Shade of Trokair, Revered Dead, Rathi Trapper, Fa'adiyah Seer, Aether Membrane, Kavu Predator, Riptide Pilferer, Timbermare
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Not exactly the clear-cut signal I was hoping for to help us decide upon colours. Mire Boa contends for the green corner, but can be dismissed because I'm not sure how open green will be and I don't want to dip into it at this point just for an efficient two-drop. This leaves us with the option of Rathi Trapper or Erratic Mutation. Both are removal, and both are fairly colour light, even if the Trapper demands a little more in the long run. I opted for the trapper because it is the stronger card, being the stronger removal.
 
 Pick: Rathi Trapper
 
+</details>
+
 **Pack 2, Pick 2**
 
 Stingscourger, Synchronous Sliver, Utopia Vow, Dawn Charm, Spitting Sliver, Uktabi Drake, Ghost Tactician, Firefright Mage, Vampiric Link, Skirk Shaman, Healing Leaves, Venarian Glimmer, Treacherous Urge, Keen Sense
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a little more like it, even if I don't really want to be pushed towards red as we saw little after the Sudden Shock. Stingscuorger is the only card in this pack that you genuinely want in your deck—far more so than our other option of Utopia Vow.
 
 Pick: Stingscourger
 
+</details>
+
 **Pack 2, Pick 3**
 
 Cradle to Grave, Reflex Sliver, Dreamscape Artist, Poultice Sliver, Vitaspore Thallid, Brain Gorgers, Fury Charm, Merfolk Thaumaturgist, Mana Tithe, Saltblast, Muck Drubb, Shivan Wumpus, Magus of the Tabernacle
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Even this late, the Magus is a temptation. Even though I do not want to be white, this is about the only card that would cause me to stoop into the colour. Maybe at this point I should have thrown caution to the wind and leapt, but I feel that consolidation of my pool is the only way we will have a playable deck at the end of the draft. This then leaves us to decide between Cradle to Grave and Dreamscape Artist. This is not much of a decision for me as we have already taken a Trapper and the Cradle happily pushes further down the Black path, giving us a definite colour for the first time. The Artist is not powerful enough, even though I will probably need colour-fixing at the end of the day, blue might not even be played and if it is, it might only be a splash, so this two-drop gets left behind.
 
 Pick: Cradle to Grave
 
+</details>
+
 **Pack 2, Pick 4**
 
 Poultice Sliver, Dreamscape Artist, Ridged Kusite, Pallid Mycoderm, Brain Gorgers, Dust Corona, Gossamer Phantasm, Seal of Primordium, Essence Warden, Sophic Centaur, Dormant Sliver, Serendib Sorcerer
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This draft doesn't get any easier as it goes on. I thought I was finally able to leave blue behind but there really isn't anything in this pack strong enough to pick over the Serendib Sorceror. I picked it still with the intent to not play blue if need be, purely because it was the only option here. However, it does now mean that blue (with Ephemeron and this) edges ahead of red in the race (with only Sudden Shock, Rager and the Goblin Man-o'-War). It should also be noted that red is the more splashable of the two as well, so this shift is not necessarily a bad thing.
 
 Pick: Serendib Sorcerer
 
+</details>
+
 **Pack 2, Pick 5**
 
 Veiling Oddity, Ridged Kusite, Needlepeak Spider, Uktabi Drake, Blightspeaker, Aquamorph Entity, Evolution Charm, Primal Plasma, Simian Spirit Guide, Hammerheim Deadeye, Braids, Conjurer Adept
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pick was so open it almost hurt. Blue had three critters worth looking at, black offered up Blightspeaker help our Trapper along and red threw Hammerheim Deadeye to add into the mix. Power wise these cards are all very, very close and the pick normally takes things like curve and need into account. This deck is in need, but not to fill a specific hole, but for aid in general. The Deadeye loses here as red is currently in the splash slot. Of all the blue cards, the Aquamorph Entity leads the trio of critters because it will be playable as a morph, but more importantly, it will provide the defense this deck will surely need. However, the safest pick here is to go with our deepest colour, and leave the colour decision to be made later on.
 
 Pick: Blightspeaker
 
+</details>
+
 **Pack 2, Pick 6**
 
 Veiling Oddity, Midnight Charm, Wistful Thinking, Reality Acid, Citanul Woodreaders, Bog Serpent, Merfolk Thaumaturgist, Psychotrope Thallid, Fungal Behemoth, Cradle to Grave
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Green is no longer really an option, meaning we need not look at Citanual Woodreaders. Our deck is not really looking too aggressive so we do not really want the Oddity and I think the second Cradle is a better card anyway.
 
 Pick: Cradle to Grave
 
+</details>
+
 **Pack 2, Pick 7**
 
 Battering Sliver, Mire Boa, Pallid Mycoderm, Keldon Marauders, Dust Corona, Essence Warden, Bog Serpent, Dismal Failure, Kor Dirge
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Good green cards continue to appear late to frustrate us a little, but we are in no position to be able to switch. Here there are splutterings of playable cards in our colours but none of them as powerful or as game-changing as Kor Dirge. This is helpful because I want to push black as much as possible to alleviate any mana problems that will occur later on when the second colour is finally chosen.
 
 Pick: Kor Dirge
 
+</details>
+
 **Pack 2, Pick 8**
 
 Cradle to Grave, Vitaspore Thallid, Dash Hopes, Aquamorph Entity, Brute Force, Mana Tithe, Primal Plasma, Mycologist
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The first thing that caught my eye when I saw this pack was the absence of red cards and the presence of blue ones, meaning I could finally resolve the colour dilemma. However, no matter how much we might want creatures or to have the dilemma resolved, it is still correct to take the more powerful, more on-colour removal.
 
@@ -2232,15 +2277,20 @@ It's worth noting the effect that having three Cradles will have on our picks. A
 
 Pick: Cradle to Grave
 
+</details>
+
 **Pack 2, Pick 9**
 
 Battering Sliver, Wistful Thinking, Keldon Marauders, Dash Hopes, Fa'adiyah Seer, Kavu Predator, Riptide Pilferer
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a trying pick, but hopefully without too many consequences. It raises the colour issue to the forefront again, with Riptide Pilferer and Battering Sliver sparring on their colour's behalf. I think it's a very tight call, but I opted for the Pilferer, purely because I could envision games being won by dropping him early and then paving the way with Cradles. 
 
 Pick: Riptide Pilferer
+
+</details>
 
 **Pack 2, Pick 10**
 
@@ -2252,11 +2302,14 @@ Pick: Treacherous Urge
 
 Reflex Sliver, Vitaspore Thallid, Brain Gorgers, Fury Charm, Merfolk Thaumaturgist
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A slight choice here. The Fury Charm and Merfolk Thaumaturgist are less favoured than the Brain Gorgers because they are less likely to make the final deck; on top of this, I feel that in this deck, the Gorger adds more as we are in need of creatures with some power.
 
 Pick: Brain Gorgers
+
+</details>
 
 **Pack 2, Pick 12**
 
@@ -2288,17 +2341,21 @@ I think this pack went quite well. Although the colour problem has not been comp
 
 [![Pack 3 -- Click to enlarge](https://i.ormos.uk/1e/b5/1eb5e58287176c33733adc253fa9564b30a8e007d337c8ce8045669e43fb0eeb.jpg)](https://i.ormos.uk/f2/b8/f2b8cffac43e5d6760097dfc1ea0c2fb09f0ab78628169b8b0b41d72aa843b3c.jpg)Unblinking Bleb, Lost Hours, Wrap in Vigor, Knight of Sursi, Leaden Fists, Nessian Courser, Blade of the Sixth Pride, Sarcomite Myr, Death Rattle, Homing Sliver, Snake Cult Initiation, Emblem of the Warmind, Imperiosaur, Cloud Key, Tolaria West
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 No choices here. A few inferior cards in our less certain colours, but nothing to stop us taking the Death Rattle and moving on to the next pick.
 
 Pick: Death Rattle
 
+</details>
+
 **Pack 3, Pick 2**
 
 Bogardan Lancer, Knight of Sursi, Grave Peril, Wrap in Vigor, Samite Censer-Bearer, Grave Scrabbler, Henchfiend of Ukor, Whip-Spine Drake, Lymph Sliver, Homing Sliver, Second Wind, Fleshwrither, Bloodshot Trainee, Bitter Ordeal
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a difficult pick. We cannot pick the Fleshwrither here and stay neutral as we managed throughout *Planar Chaos* because it simply isn't good enough. This means we have to take either the Henchfiend of Ukor or one of the blue cards. I feel that both blue cards are more powerful and I would rather be heavier blue at this point, so we are left with the tricky decision between Second Wind and Whip-Spine Drake. 
 
@@ -2306,35 +2363,46 @@ Normally, the Wind is the better card, providing blue with some much-needed remo
 
 Pick: Whip-Spine Drake
 
+</details>
+
 **Pack 3, Pick 3**
 
 Judge Unworthy, Leaden Fists, Quiet Disrepair, Saltskitter, Unblinking Bleb, Vedalken Aethermage, Blade of the Sixth Pride, Sporoloth Ancient, Grinning Ignus, Whip-Spine Drake, Storm Entity, Spellwild Ouphe, Aven Mindcensor
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Red things don't appear to be coming which is a good thing for us at this point and we are rewarded by taking the plunge into blue by a second Drake. Leaden Fists simply isn't in the same weight category.
 
 Pick: Whip-Spine Drake
 
+</details>
+
 **Pack 3, Pick 4**
 
 Putrid Cyclops, Rift Elemental, Llanowar Empath, Marshaling Cry, Grave Scrabbler, Lumithread Field, Mesmeric Sliver, Flowstone Embrace, Nacatl War-Pride, Aven Mindcensor, Arcanum Wings, Emberwilde Augur
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 What a disappointment. Our deck is too much in need to even contemplate hating the Nacatl War-Pride so we have to make the decision between the now splash colour Flowstone Embrace or the much weaker Grave Scrabbler. As I mentioned in the interim, I am not wild about forcing a madness engine into the deck, so I will pick the splashable removal.
 
 Pick: Flowstone Embrace
 
+</details>
+
 **Pack 3, Pick 5**
 
 Oblivion Crown, Saltskitter, Cutthroat *il*-Dal, Fomori Nomad, Logic Knot, Lucent Liminid, Vedalken Aethermage, Cloudseeder, Minions' Murmurs, Llanowar Reborn, Bloodshot Trainee
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I'm still not certain what the correct pick here is. Having just mentioned how I do not want to force the madness, it is still handy to have outlets for the two Gorgers I will almost certainly be playing, which suggests the Cloud Seeder. The Nomad can be dismissed fairly safely as we already have enough Red cards to splash without causing too many waves for the mana. This leaves us with the option of Seeder versus Logic Knot. The Knot keeps in theme with keeping Cradle mana open. I feel though that it is not powerful enough for the deck at this point and that the Seeder helps our curve and makes the Brain Gorgers more attractive and will mean that we might be able to play a Grave Scrabbler if we pick one up later.
 
 Pick: Cloudseeder
+
+</details>
 
 **Pack 3, Pick 6**
 
@@ -2346,11 +2414,14 @@ Pick: Deepcavern Imp
 
 Gift of Granite, Augur of Skulls, Lost Hours, Petrified Plating, Lymph Sliver, Blind Phantasm, Virulent Sliver, Mass of Ghouls, Ramosian Revivalist
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 For such a late pick we are presented with some options. The Mass of Ghouls can be set aside early as we already have a few late drops and want to leave mana open for Cradle; the main reason though is because our deck is going to need some early defense. I was hoping a Blind Phantasm would make its way into our pile as this is exactly the kind of deck where it finds a home. Unfortunately, I think that Augur of Skulls is probably the better creature because his ability to steal the opponent's last two cards in the late game is not to be overlooked.
 
 Pick: Augur of Skulls
+
+</details>
 
 **Pack 3, Pick 8**
 

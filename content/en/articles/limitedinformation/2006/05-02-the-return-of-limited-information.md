@@ -187,13 +187,6 @@ render_recovery:
   labels:
   - Hunted Horror
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'My Pick:'
-  occurrences: 24
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mourning_Thrull')
@@ -1781,7 +1774,8 @@ Let's get started!
 
 An interesting opener. The best cards from their respective colors are Faith's Fetters, Mausoleum Turnkey, and Mark of Eviction. Snapping Drake and Tidewater Minion are both fine, but the Mark is the strongest (and most annoying) of the three draftable Blue cards, so it's the one to focus on. The Turnkey is an excellent card, providing solid stats and a potentially broken ability. It's near-impossible for it be bad, always returning something or just being a beater on an empty board. It's flexible in that regard, and that's pretty nice for a first pick. Plus there's only one Black mana in the casting cost, so it's an easy splash, right?
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Actually, not so much. Yes, you can run it any deck as the only Black card, but is that effective? Consider that a splashed color is the color you can't exactly count on to be there. That means the cards in a splash color need to be useful at all stages of the game, especially the late ones, where you are most likely to have both a splash card and the mana to cast it. The late game is the only reliable time to count on a splash, and in that regard the Turnkey falls short. If the Turnkey is in your extraneous color, you may be forced to cast it late, perhaps turn 8-9+. If that happens, then a 3/2 body, while decent, probably won't break the game wide open. Worse, the ability gives more options to your opponent, i.e. lots of your stuff has perished on the way to the later stages. It's possible your opponent will give you back absolutely nothing of value (your Mourning Thrull against his Viashino Fangtail or Trophy Hunter for example). Finding your third or fourth or fifth color just to play two unimpressive creatures is not exciting. Turnkey is best in the early game, and hence as a component to a dedicated Black deck. We're not ready to make the decision yet.
 
@@ -1789,17 +1783,22 @@ Between Faith's Fetters and Mark of Eviction, I would be satisfied with either. 
 
 **My pick**: Faith's Fetters
 
+</details>
+
 * * *
 
 **Pack 1, Pick 2**: Selesnya Sanctuary, Stasis Cell, Roofstalker Wight, Clinging Darkness, Perplex, Dryad's Caress, Caregiver, Skyknight Legionnaire, Conclave Equenaut, Golgari Signet, Oathsworn Giant, Twisted Justice, Vindictive Mob, Breath of Fury
 
 Another intriguing pack, with a lot of ramifications for the rest of the draft. The nice thing about this one is that all the potential picks are in our chosen color. The stand out cards are Selesnya Sanctuary, Skyknight Legionnaire, Conclave Equenaut, and Oathsworn Giant. 
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 The Equenaut and the Giant are pretty close in power levels and casting costs, which in this case means double White. The Sanctuary is a very safe pick; an almost automatic inclusion into whatever our final deck ends up being. The Legionnaire is probably the strongest of the four, but it adds another color to the mix. The trick with this pack, and *Ravnica* block in general, is that the Giant and Equenaut *also* add another color to the deck, which is White-White. Fetters goes into any deck; it can be the only White card, even as a fourth or fifth color. Oathsworn Giant, and especially Conclave Equenaut, require a more serious commitment to White; in effect adding a color by omitting the possibility of others. Since all three creatures can alter the color composition of the deck, I went with Skyknight Legionnaire, the strongest of the three. Now I can play a White deck splash Red or a Red deck splash White. Options are still on the table. The Sanctuary, while great, just couldn't compare to any of the three quality creatures. With less powerful cards in the pack, or when our needs were more defined, the Sanctuary would have received more consideration. 
 
 **My pick**: Skyknight Legionnaire
+
+</details>
 
 * * *
 
@@ -1807,7 +1806,8 @@ The Equenaut and the Giant are pretty close in power levels and casting costs, w
 
 The next big decision.
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 A quick look at the cards shows no overwhelmingly strong White or Red cards. There are no playable Red cards at all and the only White card is the adequate but unexciting Divebomber Griffin. Since it shoves us into hard White, it's the same as another color as far as our deck is concerned. Is it time make that leap? Here are the options:
 
@@ -1823,55 +1823,72 @@ That Civic Wayfinder is a gold mine. It puts us into a solid combination and it 
 
 **My pick**: Civic Wayfinder
 
+</details>
+
 * * *
 
 **Pack 1, Pick 4**: Tattered Drake, Strands of Undeath, Barbarian Riftcutter, Muddle the Mixture, Sadistic Augermage, Sundering Vitae, Leave No Trace, Zephyr Spirit, Selesnya Signet, Conclave Phalanx, Belltower Sphinx, Sins of the Past
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Belltower Sphinx now? Maybe that Blue analysis was too convoluted. Oh well, we can't go back now. At least there's a useful card on-color.
 
 **My pick**: Conclave Phalanx
 
+</details>
+
 * * *
 
 **Pack 1, Pick 5**: Goblin Spelunkers, Farseek, Woodwraith Strangler, Dimir House Guard, Grayscaled Gharial, Shred Memory, Rain of Embers, Selesnya Evangel, Ethereal Usher, Sunhome, Fortress of the Legion, Flow of Ideas
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Wow, a 5th pick Selesnya Evangel. Now we know we're in the right place; there might be Green drafters and there might be White drafters but it looks like we are the only G/W drafter. That's excellent, but what's even more shocking is that 5th pick Dimir-House Guard. It's one of Black's best commons; to see it this late is quite peculiar. We still haven't seen quality Red cards since pack 2; it definitely looks like Red is not going to be a primary factor in this deck. The House Guard is roughly analogous to the Evangel, but I'd prefer another indication that Black is actually available. 
 
 **My pick**: Selesnya Evangel
 
+</details>
+
 * * *
 
 **Pack 1, Pick 6**: Coalhauler Swine, Courier Hawk, Surveilling Sprite, Dimir House Guard, Drake Familiar, Shred Memory, Seeds of Strength, Surge of Zeal, Flight of Fancy, Flow of Ideas
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 A 6th pick House Guard? That would do it. There is probably no combination of cards in a pack that the fearfully good skeleton would go this late, but since it's being offered on a silver platter, why not? Passing one House Guard then taking another is unusual, but if Limited is anything it's about adaptability.
 
 **My pick**: Dimir House Guard
 
+</details>
+
 * * *
 
 **Pack 1, Pick 7**: Votary of the Conclave, Terrarion, Sewerdreg, Smash, Rally the Righteous, Elves of Deep Shadow, Seed Spark, Cyclopean Snare, Dimir Machinations
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Seed Spark or Elves of Deep Shadow? This was one of the tougher picks. Seed Spark is quite strong when it hits and it’s in the colors we know we're playing. Elves of Deep Shadow are fine if you're playing G/B, but *only* if you're playing G/B. At some point we need to make that call. Analysis so far seems to indicate Black will be a component in the final build, so I trusted that judgment and went with the Elves. 
 
 **My pick**: Elves of Deep Shadow
 
+</details>
+
 * * *
 
 **Pack 1, Pick 8**: Stasis Cell, Viashino Slasher, Muddle the Mixture, Sundering Vitae, Caregiver, Dizzy Spell, Peregrine Mask, Autochthon Wurm
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Is there a 9/14 Wurm in that pack? In our colors? And it has trample!? Sorry I'm... just not seeing it. Neither did the rest of the table, and I doubt it was because of the Green/White part. I like to pick up an artifact/enchantment kill spell at some instance, now seems fine. 
 
 **My pick**: Sundering Vitae
+
+</details>
 
 * * *
 
@@ -1935,7 +1952,8 @@ A mildly playable 15th pick! Once again we know we're in the right colors.
 
 ![](https://i.ormos.uk/c5/59/c559a9898a3c0ef4662b2bf25f14393fbb026ea73e996ab7339f31bdb3431315.jpg)**Pack 2, Pick 1**: Convolute, Golgari Rot Farm, Dogpile, Sabertooth Alley Cat, Bramble Elemental, Benevolent Ancestor, Golgari Brownscale, Gate Hound, Clinging Darkness, Last Gasp, Galvanic Arc, Wojek Embermage, Dowsing Shaman, Goliath Spider, Spawnbroker
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 This is one of the most interesting picks in the draft. I don't think anyone would argue that Last Gasp is the strongest card in the pack, and between Civic Wayfinder and Elves of Deep Shadow, we will play it. However, Galvanic Arc is quite good as well, and Red could still be a main color. What complicates the issue is that Dowsing Shaman in the uncommon spot. Is there a chance it could table? Absolutely, there are better Green cards in there. We know Green is under-drafted, and there are even excellent picks in other colors to reduce Shaman temptation. There is a good chance that we'll see Dowsing Shaman again, and if we do that Arc might be the stronger pick.
 
@@ -1943,11 +1961,14 @@ This was a difficult decision. Ultimately I went with my instincts and took the 
 
 **My pick**: Last Gasp
 
+</details>
+
 * * *
 
 **Pack 2, Pick 2**: Wojek Siren, Convolute, Dimir Aqueduct, Sabertooth Alley-Cat, Gather Courage, Boros Fury-Shield, Seismic Spike, Stone-Seeder Hierophant, Incite Hysteria, Seeds of Strength, Galvanic Arc, Boros Guildmage, Pollenbright Wings, Pariah's Shield
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Again I spoke too soon. Galvanic Arc is the best card, but Boros Guildmage and Pollenbright Wings are no joke either. I do enjoy the Guildmage but as a mono-White card, it's not exceptional. If it's going to be part of a Red contingent, then the Arc is the better card. Between Arc and Wings:
 
@@ -1955,65 +1976,85 @@ Galvanic Arc over Pollenbright Wings has two pluses for it - the deck we're draf
 
 **My pick**: Galvanic Arc
 
+</details>
+
 * * *
 
 **Pack 2, Pick 3**: Farseek, Boros Garrison, Induce Paranoia, Sparkmage Apprentice, Fists of Ironwood, Centaur Safeguard, Thoughtpicker Witch, Seismic Spike, Elvish Skysweeper, Brainspoil, Svogthos, the Restless Tomb, Chant of Vitu-Ghazi, Duskmantle, House of Shadow
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Not even a question here, after that Galvanic Arc I couldn't pick Boros Garrison fast enough. I know, Farseek looks pretty good when you're four colors, right? Well, yes and no. The advantage of playing four or more colors is you get a deck steeped in power over some degree of consistency. I think with G/W being under-drafted, and our strong splash potential, we will not lack for playables. Therefore, Farseek literally removes a good card from the final deck. Farseek does not replace a land; it really does cost ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). The Garrison actually does replace a land (or two!), giving us additional slots for our strong cards. It even provides the fourth color A.K.A. the color we'd Farseek for anyway. If your goal is to take a fixer in this pack, and I think that's a fine idea, the Garrison is the best one. 
 
 **My pick**: Boros Garrison
 
+</details>
+
 * * *
 
 **Pack 2, Pick 4**: Viashino Slasher, Golgari Rot Farm, Consult the Necrosages, Incite Hysteria, Centaur Safeguard, Screeching Griffin, Drake Familiar, Thoughtpicker Witch, Goblin Fire Fiend, Boros Signet, Blockbuster, Reroute
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 See above, but replace Farseek with Boros Signet. The Rot Farm is a *huge* pull, and it makes me feel very confident about casting all that chromatic goodness.
 
 **My pick**: Golgari Rot Farm
 
+</details>
+
 * * *
 
 **Pack 2, Pick 5**: Terrarion, Votary of the Conclave, Ordruun Commando, Boros Recruit, Smash, Golgari Brownscale, Brainspoil, Sell-Sword Brute, Voyager Staff, Perilous Forays, Loxodon Gatekeeper
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Another interesting pack, finally we get to take a color intensive spell. I think the Brownscale is right out, it's just too weak. Brainspoil and Loxodon Gatekeeper are a little more worthy. The Gatekeeper is a remarkable 5th pick; an excellent card on offense and defense. The Brainspoil is perfectly playable, if a little inefficient. I think this pick comes down to personal preference. I went with Gatekeeper because I believe White will be a bigger factor in the deck than Black, and because I wanted more creatures. There's no shame in taking Brainspoil here; my decider was that, unlikely as it is, I just *hate* playing against Loxodon Gatekeeper. Sometimes drafting is an emotional experience. 
 
 **My pick**: Loxodon Gatekeeper
 
+</details>
+
 * * *
 
 **Pack 2, Pick 6**: Woodwraith Strangler, Strands of Undeath, War-Torch Goblin, Boros Fury-Shield, Rain of Embers, Stone-Seeder Hierophant, Leave No Trace, Cyclopean Snare, Dark Heart of the Wood, Privileged Position
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Which enchantment do we want in our deck? Privileged Position is very effective at what it does, but what it does is pretty narrow. I think it's a great sideboard card, but I find it a little disappointing maindeck. Strands, on the other hand, always makes the cut. It would still go well with that ephemeral Dowsing Shaman. It's another close call, but I just believe the Strands has more impact, more often. 
 
 **My pick**: Strands of Undeath
 
+</details>
+
 * * *
 
 **Pack 2, Pick 7**: Barbarian Riftcutter, Courier Hawk, Ordruun Commando, Zephyr Spirit, Sell-Sword Brute, Vitu-Ghazi, the City-Tree, Suppression Field, Wizened Snitches
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Very, very nice. An endless supply of creatures to go with our control deck. A great pull this late into the draft.
 
 **My pick**: Vitu-Ghazi, the City-Tree
 
+</details>
+
 * * *
 
 **Pack 2, Pick 8**: Gaze of the Gorgon, Goblin Spelunkers, Gather Courage, Dromad Purebred, Grayscaled Gharial, Necromantic Thirst, Fiery Conclusion, Instill Furor
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Gaze and Gather do roughly the same thing, except Gaze costs four and Gather costs... less. 
 
 **My pick**: Gather Courage
+
+</details>
 
 * * *
 
@@ -2081,17 +2122,21 @@ I'm always doing in-draft analysis like this. Online it's easier since it's much
 
 ![](https://i.ormos.uk/0e/48/0e486a36b6b8b63d7767a9e5fb4bdf2d9aed5ca0b23fe6dd3bf74ffbe5be5a77.jpg)**Pack 3, Pick 1**: Wee Dragonauts, Skarrgan Pit-Skulk, Lionheart Maverick, Burning-Tree Bloodscale, Crystal Seer, Pyromatics, Orzhov Basilica, Steamcore Weird, Shrieking Grotesque, Castigate, Necromancer's Magemark, Drowned Rusalka, Belfry Spirit, Cryptwailing, Sanguine Praetor
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Belfry Spirit and Shrieking Grotesque are a good start to the "adding quality creatures" plan. Grotesque is cheap and works well with our removal and Strands of Undeath. However, Belfry Spirit is just incredible. A lot of power in a difficult to stop package, and the price is right too. House Guard and Thoughtpicker Witch even give Haunt applications. This one is a no-brainer.
 
 **My pick**: Belfry Spirit
 
+</details>
+
 * * *
 
 **Pack 3, Pick 2**: Ghost Warden, Ghor-Clan Savage, Repeal, Scab-Clan Mauler, Izzet Boilerworks, Cry of Contrition, Beastmaster's Magemark, Izzet Chronarch, Skyrider Trainee, Gigadrowse, Izzet Guildmage, Predatory Focus, Hypervolt Grasp, Skarrgan Firebird
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Firebird looks nice, but we're barely playing any Red at all. Casting it will be tough, buying it back practically impossible. Furthermore, with such a difficult casting cost, it might not even be possible to find two red on a turn where we can actually do damage to the opponent. These are just too many strikes against it. It's not a tragedy though, Ghor-Clan Savage is very efficient beater. We can certainly get double Green easily enough, and a 5/6 will fit into this deck's style well. As opposed to the decks that don't like 5/6s. Which this one is not.
 
@@ -2099,65 +2144,85 @@ I took the 5/6.
 
 **My pick**: Ghor-Clan Savage
 
+</details>
+
 * * *
 
 **Pack 3, Pick 3**: Mourning Thrull, Cry of Contrition, Tin Street Hooligan, Lionheart Maverick, Leap of Flame, Infiltrator's Magemark, Absolver Thrull, Scab-Clan Mauler, Gruul Turf, Scab-Clan Mauler\*, To Arms!, Revenant Patriarch, Leyline of Lightning
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Gruul Turf had some appeal, but more high power creatures would be nice as well. The mana is set up, let's get the cards to cast already. In that vein, Revenant Patriarch looks promising. This guy/girl/ghoul seems to be quite underrated, offering attention-grabbing power and a moment's respite. It's a fine package, and it's the right grab. 
 
 **My pick**: Revenant Patriarch
 
+</details>
+
 * * *
 
 **Pack 3, Pick 4**: Burning-Tree Bloodscale, Cremate, Skarrgan Pit Skulk, Benediction of Moons, Tin Street Hooligan, Shrieking Grotesque, Necromancer's Magemark, Gruul Scrapper, Gruul Turf, Primeval Light, Exhumer Thrull, Earth Surge
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 This one was a close call. I was staring at the Exhumer Thrull for a very long time. It's quite powerful and easy on color requirements. Unfortunately, we just added three five-mana cards to the deck, so mana curve concerns are starting to crop up. It still would have been the right call if there wasn't the excellent Grotesque in there. The 2/1 flier is cheap and efficient, and at this point, it fits our curve and color requirements perfectly.
 
 **My pick**: Shrieking Grotesque
 
+</details>
+
 * * *
 
 **Pack 3, Pick 5**: Benediction of Moons, Silhana Ledgewalker, Mourning Thrull, Train of Thought, Restless Bones, Fencer's Magemark, Ghost Warden, Wild Cantor, Silhana Starfletcher, Orzhova, the Church of Deals, Leyline of the Meek
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 It's nice to see that late Starfletcher. The color enabling is helpful, and she has decent defensive properties as well. Mourning Thrull is certainly cheap enough, but I'm just not a fan. I think the Starfletcher provides more life overall by blocking the 2/2s. The Thrull loses a lot of appeal in a controlling deck, especially with no way to pump it. Once again, the pinch of being short 6 Moldervine Cloaks. 
 
 **My pick**: Silhana Starfletcher
 
+</details>
+
 * * *
 
 **Pack 3, Pick 6**: Bloodscale Prowler, Runeboggle, Gruul Nodorog, Fencer's Magemark, Poisonbelly Ogre, Leap of Flame, Order of the Stars, Souls of the Faultless, Exhumer Thrull, Petrified Wood-Kin
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 Wow and double wow. Not only does the Thrull provide a good body and card advantage on its own, we just finished adding another "comes into play" creature and another mana source! The perfect addition, and a real bonus as late as 6th pick. 
 
 **My pick**: Exhumer Thrull
 
+</details>
+
 * * *
 
 **Pack 3, Pick 7**: Castigate, Wild Cantor, Cremate, Gruul Nodorog, Guardian's Magemark, Gigadrowse, Drowned Rusalka, Feral Animist, Hatching Plans
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 The Animist is ok, but by the time we can reliably cast it, the opponent will have lots of blockers and/or ping effects. Castigate may or may not make the maindeck, but at least we know we can cast it while it will still matter.
 
 **My pick**: Castigate
 
+</details>
+
 * * *
 
 **Pack 3, Pick 8**: Withstand, Train of Thought, Wild Cantor, Poisonbelly Ogre, Guardian's Magemark, Crash Landing, Thunderheads, Quicken
 
-My Pick:
+<details class="reveal">
+<summary>My Pick:</summary>
 
 A nice, cheap trick that enhances our controlling/card advantage strategy. Easy grab.
 
 **My pick**: Withstand
+
+</details>
 
 * * *
 

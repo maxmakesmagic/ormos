@@ -79,13 +79,6 @@ render_recovery:
   - Giant Growth
   - Giant Spider
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran May 25, 2011.* 
 
@@ -123,10 +116,14 @@ This might be a good time to revisit a "Tales From the Pit" panel from [Mark's c
 
   
 
-Well, guess what? Only one of these two cards is in ***Magic** 2012*. We're about to crown a winner in Core Set Survivor! So... to see the winner... of Core Set Survivor... please pause two minutes and watch some advertisements... and then come back here... congratulations... to the card... called Giant... click here!
+Well, guess what? Only one of these two cards is in ***Magic** 2012*. We're about to crown a winner in Core Set Survivor! So... to see the winner... of Core Set Survivor... please pause two minutes and watch some advertisements... and then come back here... congratulations... to the card... called Giant... <a href="#reveal-hidden1">click here</a>!
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![Giant Spider](https://i.ormos.uk/ee/34/ee346c510b53fba1d89658152f2e41504b9b449ea9a03f77f77f8ada39f0741d.jpg "Giant Spider") 
 
   
 
 Congratulations to **Giant Spider**, the winner of Core Set Survivor! The only card, as of ***Magic** 2012*, to appear in *every* core set of **Magic: The Gathering**!
+
+</div>

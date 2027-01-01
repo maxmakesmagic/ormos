@@ -83,17 +83,6 @@ render_recovery:
   labels:
   - Elfes de Llanowar
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Comment faut-il jouer?
-  - Comment est-ce que je dois jouer ?
-  - Que dois faire China ?
-  - que convient-il de faire ?
-  - Que convient-il de faire ?
-  occurrences: 5
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('V%C3%A9t%C3%A9ran_de_l[infanterie')
@@ -329,9 +318,12 @@ Si vous avez lu l’article de la semaine dernière, vous devriez avoir une bonn
 
 ![](https://i.ormos.uk/c1/a7/c1a778f90c7dacbce397a7df0234a4d996fbfb3181957605c404e8f49fcbc3b8.jpg)
 
-C’est au tour de China1999 - Comment faut-il jouer?
+<details class="reveal">
+<summary>C’est au tour de China1999 - Comment faut-il jouer?</summary>
 
 Il est évident qu’il doit attaquer. J’ai en jeu une créature dotée d’une capacité d’évasion que je ne veux pas perdre et si je bloque avec le drakôn, il n’a qu’à utiliser Vétéran de l’infanterie pour sauver son Chercheur de gloire et tuer mon drakôn. En fait, même sans le vétéran en jeu, la chose à faire, dans le cas présent, est d’attaquer avec la carte Chercheur de gloire . Les cartes 2/2 à deux manas (également connues sous le nom d’Ours ou Grizzlis) sont prévues pour attaquer surtout très tôt au cours de la partie.
+
+</details>
 
 * * *
 
@@ -339,11 +331,15 @@ Il est évident qu’il doit attaquer. J’ai en jeu une créature dotée d’un
 
 ![](https://i.ormos.uk/ac/21/ac21b0d0f4a8837d5672f1adb58292d724be62f4be11ea380ea95cbd9a28daba.jpg)
 
-Cette fois, c’est à moi d’attaquer au tour 5. Comme vous pouvez le constater, China a ajouté un Voyageur hâlé sur le tableau de jeu alors que j’ai ajouté deux cartes Drâkon des vents. C’est mon tour d’attaquer - Comment est-ce que je dois jouer ?
+Cette fois, c’est à moi d’attaquer au tour 5. Comme vous pouvez le constater, China a ajouté un Voyageur hâlé sur le tableau de jeu alors que j’ai ajouté deux cartes Drâkon des vents. C’est mon tour d’attaquer - <a href="#reveal-2">Comment est-ce que je dois jouer ?</a>
+
+<div id="reveal-2" data-reveal="closed">
 
 J’attaque avec mes deux cartes pour deux raisons. Tout d’abord, la carte Vétéran de l’infanterie de China rend difficile toute tentative de bloc de ma part. Donc, si mes drâkons ne peuvent bloquer, ils doivent attaquer. Mais ce qui est plus important, j’ai la carte Guivre vorace qui va entrer en jeu au tour prochain. Le maximum de dégâts (dans la présente situation) que China pourra m’infliger au tour prochain est de 4, ce qui me laisse 9 points de vie et une fois que la Guivre sera en jeu, elle pourra bloquer tout ce que China a en jeu, même avec son vétéran. 
 
 Le plus inquiétant pour moi à cet instant de la partie, c’est que je ne pioche que des terrains. Il faut que cela change si je veux avoir une chance. Ce n’est pas le cas et cela me coûte la victoire.
+
+</div>
 
 * * *
 
@@ -351,11 +347,15 @@ Le plus inquiétant pour moi à cet instant de la partie, c’est que je ne pioc
 
 ![](https://i.ormos.uk/38/0d/380dd3926ddb1d9e792ac71b163360628dcfbcf76329958cc42acf477aeecbea.jpg)
 
-Nouvelle partie, même deck, même adversaire. Comme vous pouvez le constater, cette fois-ci, j’ai du répondant. C’est au tour de China1999 d’attaquer. Il a deux cartes Shaâmane anabaane et j’ai un Kavru grimpeur en défense. Que dois faire China ?
+Nouvelle partie, même deck, même adversaire. Comme vous pouvez le constater, cette fois-ci, j’ai du répondant. C’est au tour de China1999 d’attaquer. Il a deux cartes Shaâmane anabaane et j’ai un Kavru grimpeur en défense. <a href="#reveal-3">Que dois faire China ?</a>
+
+<div id="reveal-3" data-reveal="closed">
 
 Il y a deux manières d’agir dans ce cas. Si China décide que, pour une raison ou pour une autre, mon grimpeur doit absolument mourir, il peut attaquer avec un shaâmane et tuer le Kavru avec l’autre. A mon avis, cela n’a pas grand intérêt puisque m’infliger deux points de dégâts ou tuer une petite créature ne va pas lui conférer un grand avantage. L’attaque n’est pas un très bon choix car j’ai sept cartes en main, ce qui signifie que j’ai sans doute des créatures pour remplacer le Kavru. China agit de la manière la plus raisonnable et n’attaque pas.
 
 Puis il joue un Dragon Shivân. Ewwww. Jusqu’à ce moment, j’étais persuadé que j’allais remporter la partie et, bien que Temps de jusant soit en jeu et actif, il était toujours dans une position qui le forçait à tirer de bonnes cartes pour s’en sortir. Malheureusement, avant que je puisse l’achever, la dernière carte de China fut le Moine vénérable, qui le plaçait à 1 point hors de ma portée.
+
+</div>
 
 * * *
 
@@ -363,11 +363,15 @@ Puis il joue un Dragon Shivân. Ewwww. Jusqu’à ce moment, j’étais persuad�
 
 ![](https://i.ormos.uk/41/ab/41ab5ca4632ad9a9146045fb3ed226074545a2270cd323643a85bda0cbc45280.jpg)
 
-C’est mon tour et, cette fois-ci, je dois affronter un deck Noir/Rouge agressif avec mon deck impertinent Noir/bleu (il n’y a qu’à regarder les cartes que j’ai en main). Mon adversaire, cependant, a commencé très fort avec Force impie et Ecrabouilleur de fluipierre, alors que mes troupes sont quelque peu miteuses (bien que, pour être honnête, nous sommes tous les deux à 12 points de vie. Alors dans ce cas, ça ne pose pas de problème). C’est à moi d’attaquer. En fonction du total de points de vie et de ce qu’il y a en jeu, que convient-il de faire ?
+C’est mon tour et, cette fois-ci, je dois affronter un deck Noir/Rouge agressif avec mon deck impertinent Noir/bleu (il n’y a qu’à regarder les cartes que j’ai en main). Mon adversaire, cependant, a commencé très fort avec Force impie et Ecrabouilleur de fluipierre, alors que mes troupes sont quelque peu miteuses (bien que, pour être honnête, nous sommes tous les deux à 12 points de vie. Alors dans ce cas, ça ne pose pas de problème). C’est à moi d’attaquer. En fonction du total de points de vie et de ce qu’il y a en jeu, <a href="#reveal-4">que convient-il de faire ?</a>
+
+<div id="reveal-4" data-reveal="closed">
 
 La bonne chose à faire est d’attaquer avec la Sentinelle garderrance et laisser le Fossoyeur à la maison. Cependant, ce n’est pas pour que le Fossoyeur défende au prochain tour et serve à faire un chump block, loin de là ! C’est uniquement parce que l’attaque du Fossoyeur serait contrée par le Guerrier de grès et serait donc inutile. Je pourrais laisser les deux créatures en retrait pour tenter un échange contre le broyeur grâce à un double-bloc, mais cela pourrait tourner au vinaigre si mon adversaire à un sort de retrait. De plus, nous avons bien autre chose à faire, de beaucoup plus sournois.
 
 La véritable raison pour laquelle le fossoyeur ne va pas servir à un chump-bloc au prochain tour, c’est parce que nous allons confisquer le Broyeur juste après l’attaque. C’est une manière de jouer parfaitement légale mais, comme pour Velveeta, c’est la plus vile, surtout contre un deck Noir/Rouge qui, probablement, n’a aucun moyen de s’opposer à des enchantements. Eh ! Mon pote, le petit broyeur que tu as là, ça t’ennuie si je te le prends ?
+
+</div>
 
 * * *
 
@@ -375,13 +379,17 @@ La véritable raison pour laquelle le fossoyeur ne va pas servir à un chump-blo
 
 ![](https://i.ormos.uk/eb/03/eb0363d3f082c6260bdca8f203deac2f9675fc41dfff75f9bf7e61b6b381d12c.jpg)
 
-Ce dernier scénario est le plus complexe en terme d’actions à accomplir, bien que les décisions d’attaquer ou non soient assez évidentes. Dans cette partie, j’ai affronté un adversaire avec les mêmes couleurs que les miennes mais, au cours du deuxième match, il a mis en jeu au deuxième tour une Meule suivie, au quatrième tour, par Cérébrotrancheur. Cela m’a mis dans une position où j’étais obligé d’attaquer rapidement avant qu’il n’épuise mon deck avec sa Meule (ce qui peut aller vite quand votre deck n’a que 40 cartes), mais sans sacrifier toute ma main. J’ai finalement réussi à réunir une armée (en essayant de vider ma main le plus possible) et il me restait à déterminer la bonne séquence de jeu pour maximiser ma main et les dégâts que je pourrai infliger. Que convient-il de faire ?
+Ce dernier scénario est le plus complexe en terme d’actions à accomplir, bien que les décisions d’attaquer ou non soient assez évidentes. Dans cette partie, j’ai affronté un adversaire avec les mêmes couleurs que les miennes mais, au cours du deuxième match, il a mis en jeu au deuxième tour une Meule suivie, au quatrième tour, par Cérébrotrancheur. Cela m’a mis dans une position où j’étais obligé d’attaquer rapidement avant qu’il n’épuise mon deck avec sa Meule (ce qui peut aller vite quand votre deck n’a que 40 cartes), mais sans sacrifier toute ma main. J’ai finalement réussi à réunir une armée (en essayant de vider ma main le plus possible) et il me restait à déterminer la bonne séquence de jeu pour maximiser ma main et les dégâts que je pourrai infliger. <a href="#reveal-5">Que convient-il de faire ?</a>
+
+<div id="reveal-5" data-reveal="closed">
 
 1.  Jouez votre marais.
 2.  Lancez Edit cruel. Si DJ sacrifie Chiens creux, vous devez alors utiliser Affaiblissement sur son Cérébrotrancheur . Cependant, s’il sacrifie son Cérébrotrancheur , vous vous débarrassez de la carte Affaiblissement dans votre cimetière. D’un autre côté, si vous jouez Affaiblissement en premier, il sacrifie la créature que vous enchantez et vous lui donnez une chance de mettre la pagaille en vous laissant lancer vos deux sorts de gestion.
 3.  Votre phase d’attaque.
 4.  Activez votre Statue de jade (ce qui implique d’avoir placé un arrêt automatique au bon endroit si vous jouez à ***Magic** Online*).
 5.  Attaquez avec votre équipe.
+
+</div>
 
 Cela réduira DJ à 1 point de vie. A cet instant, même Vent de peste ne pourra le sauver car, à son tour de jouer, Statue de jade ne sera pas une créature et ne pourra donc pas être tuée. Notez bien la phase deux. Il faut toujours pousser son adversaire à commettre des erreurs, surtout si cela ne vous coûte rien. Beaucoup de gens semblent partir du principe que leurs adversaires vont jouer à la perfection et ce n’est généralement pas le cas. A chaque fois que vous donnez à votre adversaire une chance de commettre une erreur, vous vous donnez à vous-même une occasion de prendre un avantage supplémentaire !
 

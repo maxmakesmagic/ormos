@@ -49,20 +49,15 @@ archive_source:
   captured_at: '2014-03-07 18:41:19+00'
   template: aspx
   sha256: 0a84848c9c9ae48ef067c8a0260b23cc8887812cffcde009bf5012d08543843d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - looks like this
-  occurrences: 1
+render_recovery: []
 ---
 **Magic**'s scenery changes every set. Sometimes it's as dramatic as the lands in *Innistrad* as compared to those of *Avacyn Restored*, but it's change that always comes in unique and exciting ways. Today, that change is in the ways we deliver coverage of the Pro Tour to you all.
 
 At Pro Tour *Dark Ascension* we went from one day of coverage to covering all three. 
 
-For Pro Tour *Avacyn Restored*, we are debuting our completely new coverage set, an evolution of our own coverage landscape. No longer is it just the two-man team in the booth. Now our video coverage team is six people, and the set they broadcast from looks like this.
+For Pro Tour *Avacyn Restored*, we are debuting our completely new coverage set, an evolution of our own coverage landscape. No longer is it just the two-man team in the booth. Now our video coverage team is six people, and the set they broadcast from <a href="#reveal-hidden1">looks like this</a>.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/d0/a4/d0a413932381f11930508ec314aee6b7fdfd5aee7b340681a369a715ddab0ef4.jpg) 
 
@@ -70,7 +65,9 @@ For Pro Tour *Avacyn Restored*, we are debuting our completely new coverage set,
 
 ![](https://i.ormos.uk/87/1f/871f86ad91c56a4562995623ce95a9e04b929ac4bff477e8bab6246e28fd7fd3.jpg) 
 
-*The Pro Tour's news desk is the place for event updates, analysis, and deck techs.* 
+*The Pro Tour's news desk is the place for event updates, analysis, and deck techs.*
+
+</div>
 
 Pretty awesome, right?
 

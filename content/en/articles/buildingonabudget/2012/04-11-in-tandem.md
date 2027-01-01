@@ -93,13 +93,6 @@ render_recovery:
   - Tandem Lookout
   - Helvault
   occurrences: 76
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - latest Ophidian
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -113,9 +106,12 @@ A few years later, Jon Finkel was immortalized as Shadowmage Infiltrator in *Ody
 
 These types of creatures continued being reprinted in future sets. Ohran Viper gave green players a steady source of card advantage. Cold-Eyed Selkie punished blue decks by outcarding them with ease.
 
-So let's take a look at the latest Ophidian.
+<details class="reveal">
+<summary>So let's take a look at the latest Ophidian.</summary>
 
-![](https://i.ormos.uk/7b/59/7b5951b4df6ba4fc496cbce420d05f3681529fe59b2a8600c61d430cb3df4e3c.jpg) 
+![](https://i.ormos.uk/7b/59/7b5951b4df6ba4fc496cbce420d05f3681529fe59b2a8600c61d430cb3df4e3c.jpg)
+
+</details>
 
   
  

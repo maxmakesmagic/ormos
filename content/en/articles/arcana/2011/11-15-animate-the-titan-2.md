@@ -75,13 +75,6 @@ render_recovery:
   - Animate Dead
   - Sun Titan
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -97,9 +90,10 @@ Last week, we [took a look at](/en/articles/arcana/2011/11-08-what-animate-dead-
 
 Animate Dead | Art by [Anthony Jones](https://web.archive.org/web/20111115000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22anthony+jones%22])
 
-Do you recognize the creature bursting its way out of the graveyard? *Do* you? Click here to be reminded of where you've seen it before.
+<details class="reveal">
+<summary>Do you recognize the creature bursting its way out of the graveyard? <em>Do</em> you? Click here to be reminded of where you've seen it before.</summary>
 
- ![Sun Titan](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sun%20Titan&options=) 
+![Sun Titan](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sun%20Titan&options=)
 
 ![](https://i.ormos.uk/50/d0/50d06a2fc3b1e894cc5af6d5fad9ae3ca9bf6a2f5fdd77e7965ac34ad5a91c15.jpg) 
 
@@ -110,3 +104,5 @@ Yes, it's an animated Sun Titan. It's a good thing it was buried with that giant
 ![](https://i.ormos.uk/6b/ed/6bed9c61b6871af11334913eb7aad85eb49b4434f1c61b9b22ff9e06474c3bc0.jpg) 
 
 Animate Dead | Sketch by [Anthony Jones](https://web.archive.org/web/20111115000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22anthony+jones%22])
+
+</details>

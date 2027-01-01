@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Goblin Rock Sled
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 2
 ---
 ![](https://i.ormos.uk/3d/d0/3dd0d80a5fc75841b2a0a27f1c6b9a14b02af8d73691c610f98807d3055f2876.jpg) 
 
@@ -129,15 +122,21 @@ This is the first picture we've come across that wasn't shot by Lora during my l
 
 Behind Elaine is a desk filled with numerous stuff, the vast majority of which is Wizards-related. On the shelf in the background are stuffed Neopets. That was a license that we based a TCG on many years back. Elaine and I were two of the four people on the design team. (See, another non-**Magic** design.) There are numerous pieces of **Magic** art. I see Summer Glau as River from *Firefly*. (Our geek blood runs strong at Wizards.) There's all sorts of goodies.
 
-So what did this replace? Two pictures, actually. First was this—click here.
+<details class="reveal">
+<summary>So what did this replace? Two pictures, actually. First was this—click here.</summary>
 
-![](https://i.ormos.uk/e9/4c/e94cbc1d0a1731d0e824b0a4b56e744241c5c329eb2119870d62de46cd5238bb.jpg) 
+![](https://i.ormos.uk/e9/4c/e94cbc1d0a1731d0e824b0a4b56e744241c5c329eb2119870d62de46cd5238bb.jpg)
+
+</details>
 
 In my original jaunt around fourth floor, I held up a sign at every section of the company. When I had to reshoot Elaine's desk (I'm getting to it), I realized that I could include the intro about Brand in the same picture and thus shave a photo.
 
-Okay, now let's go look at the verboten picture—click here.
+<details class="reveal">
+<summary>Okay, now let's go look at the verboten picture—click here.</summary>
 
-![](https://i.ormos.uk/34/44/344474715b98ef0ad8b6a7d6c2e8ae871af8f23a727a7b93a4679aad1512bed1.jpg) 
+![](https://i.ormos.uk/34/44/344474715b98ef0ad8b6a7d6c2e8ae871af8f23a727a7b93a4679aad1512bed1.jpg)
+
+</details>
 
 This picture has a few differences. One, Elaine isn't in it. (She was, of course, at lunch.) Two, the vantage point is slightly different so you can see Elaine's extensive, and quite impressive, collection of Muppet figures. Finally, there were a bunch of **Magic** products on her desk. While it all seems quite innocent now as everything there has since been released, at the time some packaging wasn't public yet and I wasn't allowed to show it.
 

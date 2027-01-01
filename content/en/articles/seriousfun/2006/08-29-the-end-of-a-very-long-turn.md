@@ -75,13 +75,6 @@ archive_source:
   template: aspx
   sha256: 8b078c7c533701385fbcb56402910f0aeefe386d5aee80e70459b225de019eef
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Wild_Mongrel')
@@ -155,7 +148,9 @@ When you do something for so long that only a freak like Mike Flores has done it
 
 While I still have three more weeks to post articles, I do not want to spend them in good-bye gyrations. I will get all of that done this week, and then I will be able to exit gracefully with a set of articles devoted only to **Magic**.
 
-In fact, I'd rather not have *this* week be **Magic**-free, either. In the interests of avoiding a *completely* self-indulgent, Oscar-night-style effort, I've put my larger thank you list here. If you want to see a two-page list of all the folks who have been critical to these articles you've enjoyed, that's where you go. On the other hand, if you're the type of person that thinks that folks in the background aren't really that important – well, then, I guess you don't have to click there, you cold, self-centered son of a valkyrie. But then you won't see the part where I thank you. Which serves you right.
+In fact, I'd rather not have *this* week be **Magic**-free, either. In the interests of avoiding a *completely* self-indulgent, Oscar-night-style effort, I've put my larger thank you list <a href="#reveal-1">here</a>. If you want to see a two-page list of all the folks who have been critical to these articles you've enjoyed, that's where you go. On the other hand, if you're the type of person that thinks that folks in the background aren't really that important – well, then, I guess you don't have to click there, you cold, self-centered son of a valkyrie. But then you won't see the part where I thank you. Which serves you right.
+
+<div id="reveal-1" data-reveal="closed">
 
 An in-house writer like Mark Rosewater or Aaron Forsythe has many design- or development-related opportunities to point to colleagues at Wizards and elsewhere, and thank them for their work. We contracted writers have less opportunities to do so easily. I hope this long list will look less like self-indulgence, than overdue credit to lots of people who don't generally enjoy the spotlight.
 
@@ -183,7 +178,9 @@ Thank you to Wizards and Hasbro, Inc. for a terrific game. It's tremendously eas
 
 My final thank you is to you, the reader. So many of you have written on the boards or emails to share your decks and stories, to point out something I could have done better, or even just to say hello and thanks. I have tried hard to write back to each reader, and to post every week on the message boards, because I believe the interaction with readers is the most worthwhile aspect of writing. It is what I will probably miss most once I'm done, even those of you who drive me nuts. 
 
-Thanks. 
+Thanks.
+
+</div>
 
 ### What To Do At The End Of A Turn
 

@@ -171,13 +171,6 @@ render_recovery:
   labels:
   - Garza's Assassin
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'My pick:'
-  occurrences: 17
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Seal_of_Doom')
@@ -951,15 +944,19 @@ Welcome to another installment of Limited Information. *Time Spiral* speculation
 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/limited/nw19_pack1.jpg)**Pack 1, Pick 1**: Martyr of Ashes, Martyr of Bones, Thermal Flux, Sun's Bounty, Thermopod, Orcish Bloodpainter, Snow-Covered Plains, Sound the Call, Surging Sentinels, Frost Raptor, Disciple of Tevesh Szat, Arctic Flats, Krovikan Rot, Perilous Research, Garza's Assassin
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 What I don't like is a pack consisting of only Black cards as genuine options. This guarantees me and the people after a Black pick. There might be a Frost Raptor or Plains in there somewhere, but this looks like B/X down the line. What I do like is having available one of the format's best cards. Garza's Assassin is simply incredible as a walking, talking Seal of Doom that eliminates a high percentage of genuinely threatening guys. Add in a very payable recover cost, and excellent synergy with Grim Harvest, and you have one of the best rares of the set for Limited play. The signal part is unfortunate, but not so much that it would cause me to send along a primo bomb along to the next lucky soul.
 
 **My pick**: Garza's Assassin
 
+</details>
+
 **Pack 1, Pick 2**: Chilling Shade, Boreal Centaur, Snow-Covered Swamp, Kjeldoran Javelineer, Surging Dementia, Survivor of the Unseen, Ronom Unicorn, Aurochs Herd, Skred, Krovikan Scoundrel, Karplusan Strider, Wilderness Elemental, Phyrexian Ironfoot, Heidar, Rimewind Master
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 This overpowered pack was one of the more defining of the draft. Heidar (hi there!) is a great rare to pick up, although he does bring along some baggage. If he's up and running, he looks amazing. You can save your guys or stop their development at a very reasonable price with a nice body to match. That's a big “if” though; taking him here means not only going into a second color, but going into a specific archetype as well. B/U Snow is certainly fine to draft, but there are other options.
 
@@ -973,21 +970,29 @@ If we took Herd here, for example, it still doesn't lock the player in our left 
 
 **My pick**: Heidar, Rimewind Master
 
+</details>
+
 **Pack 1, Pick 3**: Snow-Covered Island, Gelid Shackles, Ohran Yeti, Frozen Solid, Chill to the Bone, Karplusan Wolverine, Feast of Flesh, Krovikan Mist, Kjeldoran War Cry, Bull Aurochs, Highland Weald, Jotun Grunt, Rimewind Cryomancer
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
-Assuming we want to play both of our first picks, and in this case we should try, then it's time to start turning them on. In Heidar's case, that means snow themes. I want a deck that has at least four snow permanents in play when he's cast, which shouldn't be a real problem at the five mana mark. However we're also going to take Rimewind Taskmages highly, which needs snow much sooner to optimize. The best way to help both is with snow lands, so we may as well get started. All those Black and Blue cards in the pack are fine, they're just not as good as active Rimewind dudes (plus whatever else we add that requires ![Snow](http://www.wizards.com/images/Symbols/snow.gif) along the way). 
+Assuming we want to play both of our first picks, and in this case we should try, then it's time to start turning them on. In Heidar's case, that means snow themes. I want a deck that has at least four snow permanents in play when he's cast, which shouldn't be a real problem at the five mana mark. However we're also going to take Rimewind Taskmages highly, which needs snow much sooner to optimize. The best way to help both is with snow lands, so we may as well get started. All those Black and Blue cards in the pack are fine, they're just not as good as active Rimewind dudes (plus whatever else we add that requires ![Snow](https://i.ormos.uk/1e/5d/1e5d05585892242b0446abc5858b94f2939b97fd661e96679bdb9d844d7099c8.gif) along the way).
 
 **My pick**: Snow-Covered Island
 
+</details>
+
 **Pack 1, Pick 4**: Krovikan Scoundrel, Survivor of the Unseen, Squall Drifter, Thermopod, Into the North, Orcish Bloodpainter, Snow-Covered Plains, Surging Sentinels, Frost Raptor, Frost Marsh, Gristle Grinner, Zur the Enchanter
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 You could make an argument for Frost Raptor here, because it's very good. However, I can't pass up an on-color snow dual land. At the very least for Garza's Assassin, this deck may have heavy color requirements. If we're going to be playing off-color snow lands, then these duals become especially helpful. In a deck like this is shaping up to be, win conditions aren't on my radar this early.
 
 **My pick**: Frost Marsh
+
+</details>
 
 **Pack 1, Pick 5**: Snow-Covered Island, Gelid Shackles, Ohran Yeti, Frozen Solid, Aurochs Herd, Karplusan Wolverine, Surging Dementia, Thermal Flux, Ronom Unicorn, Rimehorn Aurochs, Karplusan Minotaur
 
@@ -997,7 +1002,8 @@ Those are some fine lookin' Aurochs in that pack. Someone's gonna have good eati
 
 **Pack 1, Pick 6**: Goblin Rimerunner, Gelid Shackles, Frost Raptor, Snow-Covered Forest, Icefall, Grim Harvest, Swift Maneuver, Martyr of Spores, Aurochs Herd, Mystic Melting
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Nice Herd #3 for whomever. I see very little Black, which is sad but acceptable. It's not yet time for the Grim Harvest. Despite it being excellent with Garza's, it's a card I want exactly one of in most of my decks. Besides, there are more powerful options available.
 
@@ -1005,15 +1011,20 @@ We don't need to take the Snow-Covered Forest at this point, as we're alright on
 
 **My pick**: Frost Raptor
 
+</details>
+
 **Pack 1, Pick 7**: Krovikan Scoundrel, Rune Snag, Martyr of Sands, Bull Aurochs, Icefall, Snow-Covered Mountain, Chilling Shade, Steam Spitter, Luminesce
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 This pack had three very different but viable options. The Snow-Covered Mountain is always an option, although again, there's a limit to the number of off-color lands you can include in a deck like this. Chilling Shade is another snow permanent that counts as a win condition. Like Grim Harvest though, I'd want at most exactly one in a deck. They're mana intensive, and often require annoying decisions. “Do another point or keep up regeneration mana for Rimebound Dead?” Snow mana is always at a premium, and damage is its least impressive outlet. Most players do know this, which is why you see Chilling Shades very late. So we can pass it around for now, fairly confident in grabbing one when we actually want it.
 
 That leaves Rune Snag. My estimation of this little instant has gone up considerably in the weeks since *Coldsnap*'s release. It's often fine tempo, but more importantly, its one of the cheapest spells with impact in a U/B deck. Between Heidar and hopefully Garza's Assassin, our late game looks pretty solid. A card that helps us to that state, and that doesn't need snow mana to operate, has a lot of appeal. Mana curves are so tight that the singleton Snag can still counter something, although you'd hope for a couple more. Weighing its quality versus the other cards, and the likelihood of seeing it versus the other cards, I went with Rune Snag, reasonably confident it was the right pick. 
 
 **My pick**: Rune Snag
+
+</details>
 
 **Pack 1, Pick 8**: Rite of Flame, Grim Harvest, Martyr of Frost, Frostweb Spider, Ohran Yeti, Kjeldoran Outrider, Chilling Shade, Counterbalance
 
@@ -1067,43 +1078,58 @@ Deck analysis so far: We have two bomby rares, while a full third of our picks h
 
 ![](https://i.ormos.uk/08/43/0843524a361f25c9a5ee72ed9f8261dacb812fe029441cb867b4dc0916097ec4.jpg)**Pack 2, Pick 1**: Snow-Covered Swamp, Drelnoch, Surging Sentinels, Boreal Druid, Disciple of Tevesh Szat, Martyr of Ashes, Surging Dementia, Survivor of the Unseen, Ronom Unicorn, Aurochs Herd, Skred, Rimewind Cryomancer, Deathmark, Magmatic Core, Thrumming Stone
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 We're a little past the Skred/Aurochs Herd debate, although either one will be find a happy home in someone's deck. For us, our choices come to a Black decision: Deathmark, Snow-Covered Swamp, or Disciple of Tevesh Szat. From the analysis above, I think we can disregard the Swamp for now. The decision between Deathmark and the Disciple is pretty close though. Deathmark, targeting restrictive or not, is highly efficient and useful as what it does. Disciple is a bit lower on inherent power level, although only a bit, but it has the added benefit of comboing with other cards very well. Sometimes that means another Disciple or Grim Harvest. In this particular deck, I'm thinking Rimewind Taskmage. The untap ability changes Disciple from a combat trick to a sniper rifle. Do we have any Taskmages at this point? Nope, but from the signals we've been sending, there's no reason to assume that will remain true. The final point in favor of the Disciple over the Deathmark is that we definitely don't care if Deathmark is played against us. The same can't be said of the Disciple.
 
 **My pick**: Disciple of Tevesh Szat
 
+</details>
+
 **Pack 2, Pick 2**: Martyr of Spores, Karplusan Wolverine, Feast of Flesh, Krovikan Mist, Kjeldoran War Cry, Bull Aurochs, Snow-Covered Island, Surging Might, Boreal Griffin, Surging Aether, Zombie Musher, Arctic Nishoba, Luminesce, Thrumming Stone
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 It's a bit late in the game to start looking at Krovikan Mist or Feast of Flesh. Besides, we have two fine picks in either Snow-Covered Island or Zombie Musher. The Island's benefits are the same as always, while Musher deserves analysis. Here it is: Zombie Musher is awesome. It helps our theme, punishes the mirror, and blocks well against any deck that's not snow-crazy. It has genuine influence at any stage of the game, and its probably Black's best common. It's good enough for me. 
 
 **My pick**: Zombie Musher
 
+</details>
+
 **Pack 2, Pick 3**: Snow-Covered Swamp, Drelnoch, Surging Sentinels, Boreal Druid, Disciple of Tevesh Szat, Into the North, Icefall, Krovikan Scoundrel, Survivor of the Unseen, Martyr of Sands, Thermopod, Greater Stone Spirit, Vanish into Memory
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 This pick looks almost exactly the same as p2p1, so why did I take the Swamp this time instead of the second Disciple? There were two reasons. The first is that we just added two four-mana cards to the deck. With Black being dry coming from the current direction, these kinds of cards aren't likely to stop. Second, we just passed two of our own-colored snow lands to the right. We don't really care about sending Forests or Plains down the line, in the sense that they won't change people's colors. But throwing down stuff that we value highly could send a false signal that Blue or Black snow is open, as opposed to just Blue or Black. This would be a bad thing come pack three. Either one of these reasons wouldn't necessarily be enough to take the Swamp over the Disciple here, but together, it's enough of a push for me. 
 
 **My pick**: Snow-Covered Swamp
 
+</details>
+
 **Pack 2, Pick 4**: Martyr of Bones, Rune Snag, Sun's Bounty, Simian Brawler, Martyr of Spores, Rimebound Dead, Kjeldoran Javelineer, Drelnoch, Gutless Ghoul, Balduvian Rage, Mystic Melting, Jokulmorder
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Both Rune Snag and Rimebound Dead are fair picks here, but both are likely to come back and/or have later incarnations down the road. My pick was Gutless Ghoul, a simple-seeming creature I'm growing increasingly fond of. The stats are fine and the snow status is nice, but really, it's just a very effective card on its own and especially with Garza's A.
 
 **My pick**: Gutless Ghoul
 
+</details>
+
 **Pack 2, Pick 5**: Ronom Hulk, Orcish Bloodpainter, Squall Drifter, Rimewind Taskmage, Snow-Covered Mountain, Chill to the Bone, Surging Dementia, Thermal Flux, Ronom Unicorn, Mishra's Bauble, Darien, King of Kjeldor
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 That's a fairly late Ronom Hulk and Darien, but of course we'll be sending them on their way. Finally, finally, we get our first Rimewind Taskmage. This incredibly flexible card is one of the major reasons to draft this archetype. The more the merrier I say.
 
 **My pick**: Rimewind Taskmage
+
+</details>
 
 **Pack 2, Pick 6**: Orcish Bloodpainter, Rimewind Taskmage, Snow-Covered Mountain, Krovikan Scoundrel, Rune Snag, Martyr of Sands, Bull Aurochs, Glacial Plating, Adarkar Windform, Gristle Grinner
 
@@ -1119,13 +1145,16 @@ By the way, the reason this deck doesn't need to seek out win conditions is beca
 
 **Pack 2, Pick 8**: Icefall, Grim Harvest, Swift Maneuver, Rimebound Dead, Snow-Covered Plains, Kjeldoran Javelineer, Drelnoch, Balduvian Frostwaker
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Using the analysis above, it's easy to see why Frostwalker wasn't even under consideration. A three mana 1/1 has to have a pretty spectacular ability to be considerable, and this one's certainly isn't. While the attacking lands are slightly more mana efficient than Chilling Shade, it compensates by making your main strategy actually vulnerable. If you absolutely need a way to win, or if your opponent is *seriously* weak to fliers, than maybe… I just haven't encountered those particular scenarios yet in CCC.
 
 The Plains was the card I was about to take, but this deck's color concerns were still weighing on my mind. I also assumed, erroneously as it turned out, that there would be some other opportunity to take an off-color snow land. In a last second 180, I went with the Rimebound Dead as adequate defense and another minor enabler. My experiences with this card have been mixed, but when it does work, you're really grateful its there. I figured a little more defense couldn't hurt. As it turned out though, were I to do this pick again I may go the other way. It's safe to say in either direction you go it's a pretty close pick. 
 
 **My pick**: Rimebound Dead
+
+</details>
 
 **Pack 2, Pick 9**: Snow-Covered Swamp, Drelnoch, Martyr of Ashes, Surging Dementia, Survivor of the Unseen, Rimewind Cryomancer, Magmatic Core
 
@@ -1173,7 +1202,8 @@ So is the Martyr of Frost any good? This table doesn't think so, and I'm incline
 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/limited/nw19_pack3.jpg)**Pack 3, Pick 1**: Snow-Covered Forest, Goblin Rimerunner, Kjeldoran Outrider, Surging Aether, Boreal Centaur, Gutless Ghoul, Rite of Flame, Grim Harvest, Martyr of Frost, Kjeldoran War Cry, Grim Harvest, Cryoclasm, Deepfire Elemental, Mishra's Bauble, Arcum Dagsson
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 The funny thing here isn't how awful this pack is, it's how I still managed to make the wrong pick regardless. I was still riding the confidence wave over the wheeled Snow-Covered Swamp from before. Hence, I disregarded the Forest here, not even putting together the idea that Forest ≠ Swamp. (Please don't tell my bosses I can't tell lands apart.)
 
@@ -1181,21 +1211,29 @@ Anyway, the right pick here is Snow-Covered Forest, if only for a safety net of 
 
 **My pick**: Gutless Ghoul
 
+</details>
+
 **Pack 3, Pick 2**: Sound the Call, Ronom Serpent, Squall Drifter, Goblin Furrier, Rimebound Dead, Martyr of Ashes, Martyr of Bones, Thermal Flux, Sun's Bounty, Thermopod, Simian Brawler, Tresserhorn Skyknight, Balduvian Rage, Woolly Razorback
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 A little easier, and correct this time too. Another nice benefit to lots of snow lands is a very consistent Ronom Serpent. The Serpent, besides being a fine attacker, also gums up the ground nicely, and as soon as it hits play. I like immediacy in my decks.
 
 **My pick**: Ronom Serpent
 
+</details>
+
 **Pack 3, Pick 3**: Martyr of Ashes, Surging Dementia, Survivor of the Unseen, Ronom Unicorn, Aurochs Herd, Snow-Covered Swamp, Kjeldoran Javelineer, Frozen Solid, Zombie Musher, Magmatic Core, Sheltering Ancient, Arctic Flats, Braid of Fire
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Had there been a Forest from p3p1, then the Musher would be an automatic here. As it is, I still think it's the right pick. The four-spot in the curve is fairly light at this point, and of course Musher kicks booty. I wouldn't fault a Swamp pick here, but Musher just seems more influential. On the assumption we'll get at least one more snow land before the draft is out:
 
 My pick: Zombie Musher
+
+</details>
 
 **Pack 3, Pick 4**: Karplusan Wolverine, Surging Dementia, Thermal Flux, Ronom Unicorn, Frostweb Spider, Chilling Shade, Goblin Furrier, Boreal Griffin, Ronom Serpent, Boreal Druid, Balduvian Frostwaker, Phobian Phantasm
 
@@ -1205,7 +1243,8 @@ Hopefully by now my philosophy would be pretty clear. A few transient victory co
 
 **Pack 3, Pick 5**: Krovikan Mist, Swift Maneuver, Martyr of Spores, Aurochs Herd, Karplusan Wolverine, Snow-Covered Swamp, Kjeldoran Javelineer, Frozen Solid, Zombie Musher, Tresserhorn Skyknight, Cryoclasm
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 Sadly for this archetype, there's this “little” monster known as Ronom Hulk. It's gigantic, and kind of bullet-proof. Its existence, particularly the 5-power part, means taking some worse cards for a deck, just so you don't auto-lose to it. The exact quantity and order you take these lesser cards is still being debated, but I'd say this deck needs more than a couple of Taskmages. Thus, an unfortunately necessary Frozen Solid over Musher and Swamp.
 
@@ -1213,13 +1252,18 @@ Sadly for this archetype, there's this “little” monster known as Ronom Hulk.
 
 **My pick**: Frozen Solid
 
+</details>
+
 **Pack 3, Pick 6**: Ronom Serpent, Goblin Furrier, Rimebound Dead, Frostweb Spider, Martyr of Bones, Rune Snag, Sun's Bounty, Rune Snag, Flashfreeze, Cover of Winter
 
-My pick:
+<details class="reveal">
+<summary>My pick:</summary>
 
 A third Serpent is a bit worse than two. On the other hand, a second Snag is quite a bit nicer than one. Those Hulk thoughts percolating also prompted this pick. I had just lost to Hulk in the previous draft, you see. And my deck was sooooo good! 
 
 **My pick**: Rune Snag
+
+</details>
 
 **Pack 3, Pick 7**: Surging Aether, Gutless Ghoul, Simian Brawler, Rite of Flame, Martyr of Frost, Swift Maneuver, Ursine Fylgja, Frost Marsh, Rime Transfusion
 

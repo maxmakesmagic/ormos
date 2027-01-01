@@ -107,13 +107,6 @@ render_recovery:
   labels:
   - here
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 10
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Dash_Hopes')
@@ -249,14 +242,12 @@ Click here.
 
 No really, you’re gullible idiots. Here’s how gullible. I’m going to do this yet a third time and you’re still going to click on it. 
 
-Click here.
-
-  
-  
-  
-  
+<details class="reveal">
+<summary>Click here.</summary>
 
 Now that we’ve firmly established that you’re gullible idiots, let’s move on.
+
+</details>
 
   
   
@@ -296,9 +287,12 @@ Next, you can design a card where part of it works but the other part doesn't. T
 
 Here's where we get to the good stuff. Design a card with two parts that each work independently. Make the two parts imply that they work together but actually not. For example, imagine that *Future Sight* had the following card:
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
-Notice how I've gotten you nervous to click. You still click, because you have to, but now you're just a touch hesitant. That's the kind of nuanced work evil can do. Anyway, click here. 
+Notice how I've gotten you nervous to click. You still click, because you have to, but now you're just a touch hesitant. That's the kind of nuanced work evil can do. Anyway, click <a href="#reveal-h">here</a>.
+
+<div id="reveal-h" data-reveal="closed">
 
 > **Baby's Got Back**  
 >  1U  
@@ -307,9 +301,13 @@ Notice how I've gotten you nervous to click. You still click, because you have t
 >  Buyback 5  
 >  Flashback 3U
 
-This card seems cool. You can keep drawing cards with buyback. You can draw an extra card with flashback. The best part though is that it seems these two abilities work together. For ![8 Mana](http://www.wizards.com/images/Symbols/Symbol_8_mana.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), you can play the card out of the graveyard for its flashback cost, pay its buyback cost as well, and put it into your hand when it resolves. Except, it doesn't work that way. Flashback removes the card from the game when—there's just no way around it.
+This card seems cool. You can keep drawing cards with buyback. You can draw an extra card with flashback. The best part though is that it seems these two abilities work together. For ![8 Mana](https://i.ormos.uk/0d/80/0d8091d38e0011d5708d271b9cca86a75d10a178696a19f59af76aa5b56b036a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), you can play the card out of the graveyard for its flashback cost, pay its buyback cost as well, and put it into your hand when it resolves. Except, it doesn't work that way. Flashback removes the card from the game when—there's just no way around it.
 
 Now we can see the true evilness at work. The player who owns the card will assume that the two halves work together. They have to. They're on the same card. How could they not work together? The rules lawyer knows they don't. But here's the best part: Even once the player learns that the two halves don't work together, they still play the card because even without the two halves working together, it's still a good card. But each and every time the opportunity to play the two halves together comes up, it will create an unhappy moment for the player. Not only do you get arguing, you get perpetual sadness, maybe even anger. The amount of ill will you can create is staggering.
+
+</details>
+
+</div>
 
 Let's move on. We have much more evil to do.
 
@@ -323,7 +321,8 @@ Now there are a number of ways to take advantage of this. First is to include me
 
 Next is to include text that seems relevant but never really is. Imagine this card...
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 > **Valiant Knight**  
 >  WW  
@@ -333,9 +332,12 @@ Click here.
 
 The ability will feel very flavorful. That is, until the day that a Dragon beats them down while the Knight watches from below. I always like to see how long before you can get a vein in the forehead to pulse.
 
+</details>
+
 Now we get to the subtler execution: create a card with two aspects that basically overlap in function. Take this card, for example:
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 > **Basilisk Behemoth**  
 >  3BBGG  
@@ -345,9 +347,12 @@ Click here.
 
 This card will kill any creature it deals damage to in combat. You know, all the ones that 9 power of damage doesn't take care of. Here's the fun part: The above card as a vanilla 9/9 probably wouldn't upset anyone. Add the deathtouch ability and they get all flustered. Why? Because everything has to mean something. If text is on the card, it has to be relevant. Psychologically this ties into the same issues as the first foible. If it's there, it must be important. When they figure out it isn't, it just feels out of place and thus annoys them.
 
+</details>
+
 The final and sneakiest way to take advantage of this foible is to create two abilities that do have a connection to each other but cannot be played at the same time. For example:
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 > **Spitfire Elemental**  
 >  2RR  
@@ -357,6 +362,8 @@ Click here.
 >  Whenever CARDNAME attacks, all other Elementals get +2/+0 until end of turn.
 
 These two abilities work wonderfully together except without jumping through major hoops they can't be used on the same turn. Either ability by itself would be exciting, but by putting them together you constantly create the moment where the player gets frustrated that he can't use them together. This is a much subtler annoyance that to a connoisseur of evil such as myself gets extra brownie points. Be careful not to accidentally do something idiotic like make the first ability more expensive but drop the tap ability, as that would release all this pent up frustration we're working so hard to create.
+
+</details>
 
 Which brings us to the next foible.
 
@@ -374,7 +381,8 @@ Here's an example I was able to sneak into actual **Magic**. (Yes, I too have an
 
 You can get even subtler. Try these two cards.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 > **Mill Hawk**  
 >  2UU  
@@ -389,6 +397,8 @@ Click here.
 >  1/1  
 >  Flying  
 >  Whenever Mill Sparrow deals damage to another player, for each damage dealt, that player puts the top card of his or her library into his or her graveyard.
+
+</details>
 
 Can you spot the difference? Yes, the 2/2 cares about "combat damage," while the 1/1 only cares about "damage." Once a player learns one of them, there's no way they're going to even check on any other version. Of course, they work the same. And when it turns out they don't, they'll be pissed—both because it's confusing and because it flies in the face of what they assume must be true.
 
@@ -406,21 +416,30 @@ The simplest way to do this is make incomplete cycles. Not one or two cards—th
 
 One of my favorite stories is how the *Mirage* design team (Bill Rose, Charlie Catino, Don Felice, Howard Kahlenberg and Joel Mick) did this by accident. So the team likes the idea of making tutors that put cards on top of the library. They think about what kinds of things players would want to search for: artifacts, creatures, enchantments, instants, and sorceries. They combined a couple of them to make the following three cards.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/c0/a0/c0a09380261697953d4bc27a5bb22acafb5cd1cf4a50de0fba7b51b90a781520.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="https://i.ormos.uk/14/88/148884157b6ccf2d0dee30ae150f20080a2658c176befc195cfb9716775c582c.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img src="https://i.ormos.uk/5a/d6/5ad6129d44a7961dae2240171ead470ed8e86f7a2f0099c11ca93e7c459dc496.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 There were only three, so they didn't feel compelled to finish out the cycle. Then in *Visions* (note that it was the same design team), the team independently made this card:
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/eb/17/eb179b19821d28b700fbdc6f2d5a7bae397fafa5a3f4c37e772b08148ea2bd93.jpg"></a></figure>
 
+</details>
+
 White, blue and green in the first set. Black in the second set. It was pretty clear what was showing up in *Weatherlight*. Except it didn't, because the designers didn't see the pattern they'd created. Oh, but the players did, and they complained about it. They were pretty vocal too. So much so that not one but two different cards were made to fill the "red tutor" void. Can you name them?
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Goblin Tutor" src="https://i.ormos.uk/81/71/817162b63733c50c0e694c85d437da17d810253fd3bcebc2f315ac50490fdd48.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Gamble" src="https://i.ormos.uk/72/c6/72c61aa14bfbd4a23478a6041c474919c6f52ba5ff1700735f44e62379e559f0.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 The point is that players want to complete the pattern. If you set it up and almost complete it, you can cause such sweet agony. Note that the pattern doesn't have to be a five-card cycle. Make the North, East, and South of something. Make creatures comprised of Water, Earth, and Fire. Find any pattern that suits your fancy and just leave one out. It'll gnaw on the players. The best part is that they'll expect it's coming and then get frustrated with each set as the final piece doesn't show up. It's the gift that keeps on giving.
 

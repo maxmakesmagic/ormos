@@ -116,14 +116,6 @@ render_recovery:
   labels:
   - Windreaver
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - one creature
-  - another
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Krosan_Tusker')
@@ -153,6 +145,6 @@ But—a total power/toughness of four? We’re thinking too small here. Check ou
 
 <figure class="card-frame"><a><img alt="Wild Pair" src="https://i.ormos.uk/9b/6c/9b6c75f076546a49b8765e34a3e09b29e10cd81213352deddea5698da3949ff9.jpg"></a></figure>
 
-Two critters are shown busting out of the aether here: on the left, we have one creature and on the right we have another. Can you recognize them without clicking the links? Here’s a hint: these creatures go to eleven.
+Two critters are shown busting out of the aether here: on the left, we have <a href="#1">one creature</a> and on the right we have <a href="#2">another</a>. Can you recognize them without clicking the links? Here’s a hint: these creatures go to eleven.
 
-<table><tbody><tr><td>&#10;<div id="1">&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/c2/1a/c21a3ee29d76256337af12879f2c458e22771e373728f0efd9ca0f6a877f71c4.jpg"></td>&#10;</tr>&#10;<tr><td><i><a>Krosan Tusker</a> art by Kev Walker</i></td>&#10;</tr>&#10;</tbody></table>&#10;</div>&#10;</td>&#10;<td>&#10;<div id="2">&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/92/f7/92f78f97aae2bd9021dc500cc01e82be55363116e48d91ec420113d49057fc60.jpg"></td>&#10;</tr>&#10;<tr><td><i><a>Verdeloth the Ancient</a> art by Daren Bader</i></td>&#10;</tr>&#10;</tbody></table>&#10;</div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<div data-reveal="closed" id="1">&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/c2/1a/c21a3ee29d76256337af12879f2c458e22771e373728f0efd9ca0f6a877f71c4.jpg"></td>&#10;</tr>&#10;<tr><td><i><a>Krosan Tusker</a> art by Kev Walker</i></td>&#10;</tr>&#10;</tbody></table>&#10;</div>&#10;</td>&#10;<td>&#10;<div data-reveal="closed" id="2">&#10;<table><tbody><tr><td><img src="https://i.ormos.uk/92/f7/92f78f97aae2bd9021dc500cc01e82be55363116e48d91ec420113d49057fc60.jpg"></td>&#10;</tr>&#10;<tr><td><i><a>Verdeloth the Ancient</a> art by Daren Bader</i></td>&#10;</tr>&#10;</tbody></table>&#10;</div>&#10;</td>&#10;</tr>&#10;</tbody></table>

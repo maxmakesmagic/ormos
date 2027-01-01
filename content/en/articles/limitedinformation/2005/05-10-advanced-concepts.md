@@ -74,15 +74,7 @@ archive_source:
   captured_at: '2022-01-19 09:06:36+00'
   template: drupal
   sha256: d5c9553248ac268c5daf2bb3cdc2c82c067494b4b2a19d16da8fa59e9c7cfe0a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - 'Yes'
-  - 'No'
-  occurrences: 6
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -109,27 +101,39 @@ The main reason you mulligan in any game of **Magic**, constructed or limited, i
 ![](https://i.ormos.uk/05/19/0519911ec64abc2696e66e2bb824a0c347737131d6f3cc04d0dc7b92ed2890e1.jpg)  
 *Plains, Plains, Plains, Plains, [Kami of Ancient Law](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law), [Mystic Restraints](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints), [Teller of Tales](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales).* 
 
-Do you mulligan that? Yes / No
+Do you mulligan that? <a href="#reveal-part1">Yes</a> / <a href="#reveal-part1">No</a>
+
+<div id="reveal-part1" data-reveal="closed">
 
 I hope I don't need to tell many people that this is an instant mulligan. To turn it into a good draw you need two Islands in the first four or five turns. Chances are you have nine Islands in the deck and with 33 cards remaining in your deck that gives you a 27% chance of drawing an Island each turn. If you're playing first you don't even get to draw a card on the first turn so you have four draw phases to find two Islands by turn five. You've got about a 30% chance of that happening. That really isn't very high at all. The problem here is that even if that happens you're looking at a hand with a minimum of six lands and five spells on turn five, and perhaps more if you've drawn a third Island or a fourth Plains to go along with those two Islands you needed. You basically need a **perfect** draw with this hand, and that is so unlikely that you definitely improve your chances of winning the game by taking the mulligan.
 
-That hand is an obvious mulligan, but let's modify one card: 
+That hand is an obvious mulligan, but let's modify one card:
+
+</div>
 
 ![](https://i.ormos.uk/b0/34/b034e48d1ad0bda8e12bc58ce33f3e108aa3ad2ad4b163f74a9ba85e687edaa2.jpg)  
 *Plains, Plains, Plains, [Eye of Nowhere](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere), [Kami of Ancient Law](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law), [Mystic Restraints](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints), [Teller of Tales](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales).* 
 
-Do you mulligan this? Yes / No
+Do you mulligan this? <a href="#reveal-part2">Yes</a> / <a href="#reveal-part2">No</a>
+
+<div id="reveal-part2" data-reveal="closed">
 
 Once again, that's a pretty easy mulligan for me. The addition of the [Eye of Nowhere](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) doesn't do anything to improve the odds that you'll draw the Islands you need. It will mean you're less likely to be flooded if you do draw the Island but the [Eye of Nowhere](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) isn't going to do much to help you win the game even if you do draw the Islands.
 
 Let's modify things ever so slightly one more time:
 
+</div>
+
 ![](https://i.ormos.uk/88/2e/882e604cca4f7f82ac5060708df5fdc4247b9600047187d6ddd99d1b304dca45.jpg)  
 *Plains, Plains, Plains, [Reach Through Mists](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists), [Kami of Ancient Law](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law), [Mystic Restraints](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints), [Teller of Tales](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales).* 
 
-Do you mulligan that? Yes / No
+Do you mulligan that? <a href="#reveal-part3">Yes</a> / <a href="#reveal-part3">No</a>
 
-That one change makes things a lot closer. I'd probably keep that if I were going second. There's about a 60% chance you'll see at least one Island by your third turn and if you do so that means you've sped up your chance of getting the second Island by a full turn. There's also the issue of flooding to consider here. That [Reach Through Mists](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists) is basically half a land (approximately half the time the card you draw with it it'll be a land, the other half a spell) and that means you're basically looking at a hand of 3.5 spells and 3.5 lands where you need to draw two more lands in four or five draw phases for it to be effective. It's not great but it's not terrible either. If you're going second hopefully that extra card you draw over your opponent will balance that out. If I were playing first though I'd mulligan it. The chance of drawing Island number one by turn three drops to about 46% when you only have two draw phases and even if you do get the double Island you need you're still a card down on your opponent and in danger of flooding. 
+<div id="reveal-part3" data-reveal="closed">
+
+That one change makes things a lot closer. I'd probably keep that if I were going second. There's about a 60% chance you'll see at least one Island by your third turn and if you do so that means you've sped up your chance of getting the second Island by a full turn. There's also the issue of flooding to consider here. That [Reach Through Mists](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists) is basically half a land (approximately half the time the card you draw with it it'll be a land, the other half a spell) and that means you're basically looking at a hand of 3.5 spells and 3.5 lands where you need to draw two more lands in four or five draw phases for it to be effective. It's not great but it's not terrible either. If you're going second hopefully that extra card you draw over your opponent will balance that out. If I were playing first though I'd mulligan it. The chance of drawing Island number one by turn three drops to about 46% when you only have two draw phases and even if you do get the double Island you need you're still a card down on your opponent and in danger of flooding.
+
+</div>
 
 The basic rule for mana-based mulligans is to work out what lands you need first of all. You've got around a 1-in-4 chance of drawing a specific land each turn (if you need a Plains for example) and about a 1-in-2 chance of drawing any land (if you need to hit that third land drop and only have two). Then work out how good your draw will be if you do actually draw them. Sometimes drawing the lands you need won't help if your spells aren't great or you'll be flooded as a result of doing so.
 

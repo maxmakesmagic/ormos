@@ -84,13 +84,6 @@ render_recovery:
   - Jace, the Mind Sculptor
   - Chandra Nalaar
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -214,7 +207,8 @@ We also taught him how to make even bigger things than Beasts.
 
   
 
-Click here to meet Garruk, Primal Hunter.
+<details class="reveal">
+<summary>Click here to meet Garruk, Primal Hunter.</summary>
 
 ![](https://i.ormos.uk/54/45/5445157156c7de112fcaf57344832e76cc508219b63fe2a333719cd23787705d.jpg) 
 
@@ -223,6 +217,8 @@ Click here to meet Garruk, Primal Hunter.
 ![](https://i.ormos.uk/de/f4/def4a3c677f172f66053c40a71d8b9d0a9ea80ee956dbd2135ddc3663019babd.jpg) 
 
 Garruk, Primal Hunter | Illustration by [D. Alexander Gregory](https://web.archive.org/web/20110701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22D.+Alexander+Gregory%22])
+
+</details>
 
 The process of making the ***Magic** 2012* planeswalkers was neither straightforward nor easy, but I think it was worth it. I hope you enjoy meeting them a week from tomorrow at the Prerelease.
 

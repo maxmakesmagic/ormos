@@ -169,14 +169,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  - click here
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Fungus_Sliver')
@@ -374,13 +366,16 @@ Ready for more? Let's say you're facing two Call of the Herd tokens. You've got 
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Smallpox" src="https://i.ormos.uk/b8/fa/b8fa75706751de5b64df26693ca737f31e19b65fffffbf0a27ed8dd43d7a45fe.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Nightshade Assassin" src="https://i.ormos.uk/01/d7/01d74cf0c172f95d5c098bb93adf158cb36593b03df1a1d98fc386cb52773019.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Cyclopean Giant" src="https://i.ormos.uk/c8/11/c811f5ede4635aac74c71efb8a98e0148daede6d62b97da5a321350c6a3658d3.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td></td>&#10;<td></td>&#10;<td><p><b>X 3</b></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Did you know you could kill your opponent's whole team this turn *and* have a creature still in play on your side? Click here when you're ready to see the answer.
+<details class="reveal">
+<summary>Did you know you could kill your opponent's whole team this turn <em>and</em> have a creature still in play on your side? Click here when you're ready to see the answer.</summary>
 
 Thanks to the way madness works, when you cast Smallpox you'll be able to remove the Nightshade Assassin from the game with madness, then wait until the Smallpox is done resolving (the next time the triggered ability can go on the stack) before bringing the assassin into play. 
 
 Madness can get confusing, so let's take it step by step. You tap all four Swamps and cast Smallpox. Time to start resolving the spell. Each of you loses 1 life. Each of you discards a card, which is when you discard your Assassin to madness, removing it from the game for now. Next you each sacrifices a creature. You don't have a creature in play (yet), so you're fine. Your opponent loses an Elephant. Then you each sacrifice a land. Now that Smallpox is done, your assassin gets to come into play, offing the remaining elephant token in the process by revealing the remaining three black cards in your hand. Your opponent just lost two creatures *and* a card, and all you lost was the Smallpox - and you got a 2/1 first striker into play in the process! 
 
-(That one was courtesy of Ted Knutson, who came across it as a possible interaction with one of Anton Jonsson's decks yesterday.)  
+(That one was courtesy of Ted Knutson, who came across it as a possible interaction with one of Anton Jonsson's decks yesterday.)
+
+</details>
 
 Fun, right? Another crazy thing comes up courtesy of just plain old first strike. Say you've got this guy in play:
 
@@ -390,9 +385,13 @@ Now, for fun, let's say he's got first strike somehow. (Perhaps you've got Valor
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Bewilder" src="https://i.ormos.uk/07/f7/07f75e19872401c762ffdd31b25c312331de2357d67436ddfd3e73d39368142e.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Might of Old Krosa" src="https://i.ormos.uk/b1/95/b195c04e68a124df2d208fffa479d27acc08655865f718b750cab141f4ea9cc9.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Your opponent sends over a 1/1 Goblin token with no abilities or anything else. Did you know there's a way to kill off the 1/1 and grow your Fungus Sliver in the process? When you think you've got it figured out (or when you give up), click here for the answer. 
+Your opponent sends over a 1/1 Goblin token with no abilities or anything else. Did you know there's a way to kill off the 1/1 and grow your Fungus Sliver in the process? When you think you've got it figured out (or when you give up), <a href="#reveal-2">click here</a> for the answer.
 
-Here's the play: Block the token with the Fungus Sliver, then before first strike damage cast Bewilder on your Sliver, making it -1/2 (0/2 for all purposes except changing its power). At this point, first strike damage would be assigned, but since you have no power, you can't assign it. (This is where things get whacky.) Now, there's a rule that says that if a first striker can't assign damage during first strike damage, it gets to assign damage normally instead. So, once first strike damage is out of the way, just cast Might of Old Krosa, making your sliver a 1/2. Now you go to normal damage assignment and get to put a point of *non-first strike* damage on the Goblin, enough to kill it while 
+<div id="reveal-2" data-reveal="closed">
+
+Here's the play: Block the token with the Fungus Sliver, then before first strike damage cast Bewilder on your Sliver, making it -1/2 (0/2 for all purposes except changing its power). At this point, first strike damage would be assigned, but since you have no power, you can't assign it. (This is where things get whacky.) Now, there's a rule that says that if a first striker can't assign damage during first strike damage, it gets to assign damage normally instead. So, once first strike damage is out of the way, just cast Might of Old Krosa, making your sliver a 1/2. Now you go to normal damage assignment and get to put a point of *non-first strike* damage on the Goblin, enough to kill it while
+
+</div>
 
 Another interesting rules interaction involves Crookclaw Transmuter, and actually happened at the main event this weekend. 
 
@@ -428,13 +427,16 @@ Speaking of madness, how about a final question to drive you nuts? This one's fr
 
 Say you've got a Mana Skimmer and a Dauthi Slayer in play from the previous turn. Your opponent is at 2, and his only creatures in play are a Penumbra Spider and a Looter il-Kor. Your opponent has no cards in hand. The only card you have is Aether Web, and you have enough mana to cast it. It's your main phase. Can you win this turn if your opponent plays optimally?
 
-When you're ready, click here to reveal the answer. 
+<details class="reveal">
+<summary>When you're ready, click here to reveal the answer.</summary>
 
 You sure can! All you have to do is play Aether Web on the Looter il-Kor and then attack with both of your creatures. The spider can block your Mana Skimmer, but the Looter now *can't* block your Dauthi Slayer. 
 
 Why? Because Aether Web says the looter "…can block creatures with shadow as though they didn't have shadow." That "can" there is mandatory, not optional, so rules-wise that's effectively the same as "…*must* block creatures with shadow as if they didn't have shadow." (The point is, you can't opt out.) But because the Looter *does* have shadow, it now can't block creatures with shadow because of the Web on it!
 
-With a Web on it, the Looter now blocks creatures with shadow as though they didn't have shadow, i.e., it treats shadow creatures as non-shadow creatures. Since the Looter has shadow, now you've effectively got a shadow creature trying to block a non-shadow creature, which can't be done. Even worse, the Looter can't block non-shadow creatures *either*, because it has shadow! (Aether Web doesn't say anything allowing shadow creatures to block non-shadow creatures.) Tournament players take note: the lesson here is that a shadow creature with Aether Web on it can't block *anything*!  
+With a Web on it, the Looter now blocks creatures with shadow as though they didn't have shadow, i.e., it treats shadow creatures as non-shadow creatures. Since the Looter has shadow, now you've effectively got a shadow creature trying to block a non-shadow creature, which can't be done. Even worse, the Looter can't block non-shadow creatures *either*, because it has shadow! (Aether Web doesn't say anything allowing shadow creatures to block non-shadow creatures.) Tournament players take note: the lesson here is that a shadow creature with Aether Web on it can't block *anything*!
+
+</details>
 
 Although some of these examples may seem ridiculous, rest assured that many of them *have* come up this weekend, and the rest easily *could have*. PTQ competitors would do very well to study the latest rules twists brought on by *Time Spiral*.
 

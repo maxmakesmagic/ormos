@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2009-06-04 16:05:19+00'
   template: aspx
   sha256: 917528959b07843e041f8f2242fe38bbfe43375df957942290147f6750482721
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -95,9 +88,12 @@ In fact, let's kick things off with part of the puzzle, shall we?
 
 Uivg: Dwg da jsg agf adkugx da wyjvkg akdz Yirsy tdv uyw vxg lw tdvk ***Zyqlu** Dwilwg* egubx. 
 
-Reveal
+<details class="reveal">
+<summary>Reveal</summary>
 
 Clue: One of the few forces of nature from Alpha you can use in your ***Magic** Online* decks.
+
+</details>
 
 ### Feeling Blue
 
@@ -133,9 +129,12 @@ For those who wanted me to keep the deck Monowhite, refer to the version 1.5 dec
 
 Uivg: Iyd-jnv dwug xyle, "Sg fsd bwdfx edgx wdj xrgyb. Sg fsd xrgybx edgx wdj bwdf." Mt jsyj kgyxdwlwq, jslx igqgweykt agiidf akdz Usyzrldwx fdvie wdj gyj. 
 
-Reveal
+<details class="reveal">
+<summary>Reveal</summary>
 
-Clue: Lao-tzu once said, "He who knows does not speak. He who speaks does not know." By that reasoning, this legendary fellow from Champions would not eat. 
+Clue: Lao-tzu once said, "He who knows does not speak. He who speaks does not know." By that reasoning, this legendary fellow from Champions would not eat.
+
+</details>
 
 ### Throttling Back My Aggression
 
@@ -193,9 +192,12 @@ Way of the Warrior v.2.1
 
 Uivg: Adpt Jskgg-Zvxbgjggkx-fywwymg, ywe xjlii lw Oyt'x xyzvkyl egub.
 
-Reveal
+<details class="reveal">
+<summary>Reveal</summary>
 
 Clue: Foxy Three-Musketeers-wannabe, and still in Jay's samurai deck.
+
+</details>
 
 *Game 46: Monoblack Ogres/Oni*
 
@@ -207,9 +209,12 @@ Ah humility. This was almost like a game in which Konda, Lord of Eiganjo himself
 
 Uivg: Y igqgweykt ayj qvt Oyt ekdrrge akdz slx egub lw iyxj fggb'x ykjluig.
 
-Reveal
+<details class="reveal">
+<summary>Reveal</summary>
 
 Clue: A legendary fat guy Jay dropped from his deck in last week's article.
+
+</details>
 
 *Game 48: Monored Aggro*
 
@@ -239,9 +244,12 @@ Way of the Warrior v.2.2
 
 Uivg: Oyt jslwbx lj fdvie mg uddi jd mg y aitlwq xyzvkyl, gcgw jsdvqs lj fdvie mg blwe da qkdxx jd kleg y mvq.
 
-Reveal
+<details class="reveal">
+<summary>Reveal</summary>
 
 Clue: Jay thinks it would be cool to be a flying samurai, even though it would be kind of gross to ride a bug.
+
+</details>
 
 Here is the place in the article--right at the end of a four-part series, unfortunately--in which I lamely cop-out. You see, I had thought that the decklist above was my final one. I figured it would match my play style I could wrap up my series. Period. The end. I even wrote up a little piece about sideboards and made up a speculative sideboard for the deck and wrote the end of my article.
 

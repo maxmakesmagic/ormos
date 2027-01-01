@@ -92,13 +92,6 @@ render_recovery:
   - Origin Spellbomb
   - Tempered Steel
   occurrences: 41
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Myrsmith
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -106,9 +99,12 @@ Hello and welcome to the second week of previews here on **magicthegathering.com
 
 </div>
 
-This is a Myrsmith:
+<details class="reveal">
+<summary>This is a Myrsmith:</summary>
 
-![](https://i.ormos.uk/0b/0a/0b0a17cfcce1ea97000b38cf1fec3a2aa81dd8122536df17021a6fcd8ee5652e.jpg) 
+![](https://i.ormos.uk/0b/0a/0b0a17cfcce1ea97000b38cf1fec3a2aa81dd8122536df17021a6fcd8ee5652e.jpg)
+
+</details>
 
   
  

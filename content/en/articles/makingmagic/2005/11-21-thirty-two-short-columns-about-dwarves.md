@@ -115,14 +115,6 @@ render_recovery:
   labels:
   - Reparations
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - click here to see the answer
-  occurrences: 11
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Dwarven_Armorer')
@@ -491,9 +483,12 @@ Of the thirty-two dwarves in **Magic**, twenty-one of them have their name begin
 
 <table><tbody><tr><td>1) Armorer</td>&#10;<td>a) <i>Alliances </i></td>&#10;</tr>&#10;<tr><td>2) Berserker </td>&#10;<td>b) Alpha </td>&#10;</tr>&#10;<tr><td>3) Blastminer</td>&#10;<td>c) <i>Apocalypse </i></td>&#10;</tr>&#10;<tr><td>4) Driller</td>&#10;<td>d) <i>Fallen Empires</i></td>&#10;</tr>&#10;<tr><td>5) Demolition Team</td>&#10;<td>e) <i>Homelands</i></td>&#10;</tr>&#10;<tr><td>6) Patrol</td>&#10;<td>f) <i>Judgment</i></td>&#10;</tr>&#10;<tr><td>7) Sea Clan </td>&#10;<td>g) <i>Odyssey</i></td>&#10;</tr>&#10;<tr><td>8) Strike Force</td>&#10;<td>h) <i>Onslaught</i></td>&#10;</tr>&#10;<tr><td>9) Vigilantes</td>&#10;<td>i) <i>Visions</i></td>&#10;</tr>&#10;<tr><td>10) Weaponsmith</td>&#10;<td>j) <i>Weatherlight</i></td>&#10;</tr>&#10;</tbody></table>
 
-The answers: (click here to reveal)
+<details class="reveal">
+<summary>The answers: (click here to reveal)</summary>
 
 <table><tbody><tr><td><a>Dwarven Armorer</a></td>&#10;<td><i>Fallen Empires</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Berserker</a></td>&#10;<td><i>Weatherlight</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Blastminer</a></td>&#10;<td><i>Onslaught</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Driller</a></td>&#10;<td><i>Judgment</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Demolition Team</a></td>&#10;<td>Alpha</td>&#10;</tr>&#10;<tr><td><a>Dwarven Patrol</a></td>&#10;<td><i>Apocalypse</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Sea Clan</a></td>&#10;<td><i>Homelands</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Strike Force</a></td>&#10;<td><i>Odyssey</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Vigilantes</a></td>&#10;<td><i>Visions</i></td>&#10;</tr>&#10;<tr><td><a>Dwarven Weaponsmith</a></td>&#10;<td><i>Alliances</i></td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 * * *
 
@@ -1058,45 +1053,75 @@ Whenever I attend a Pro Tour I run something called Question Mark, the **Magic**
 
 **Small Talk (this category is about our wee little friends the dwarves)**
 
-1\. What dwarf has the most mana symbols in its mana cost? (click here to see the answer)
+<details class="reveal">
+<summary>1. What dwarf has the most mana symbols in its mana cost? (click here to see the answer)</summary>
 
 **Dwarven Bloodboiler (from *Judgment*). It has three red mana in its mana cost.**
 
-2\. What is the only dwarf to begin with a vowel? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>2. What is the only dwarf to begin with a vowel? (click here to see the answer)</summary>
 
 **Enslaved Dwarf (from *Torment*).**
 
-3\. What dwarf has the least amount of rules text? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>3. What dwarf has the least amount of rules text? (click here to see the answer)</summary>
 
 **Dwarven Trader (from *Homelands*). It has no rules text.**
 
-4\. What kind of tokens does Bomb Squad create? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>4. What kind of tokens does Bomb Squad create? (click here to see the answer)</summary>
 
 **Fuse counters.**
 
-5\. How many of the thirty-two dwarves in existence have the word "land" in their text box? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>5. How many of the thirty-two dwarves in existence have the word "land" in their text box? (click here to see the answer)</summary>
 
 **Only five (Dwarven Blastminer, Dwarven Driller, Dwarven Miner, Mine Layer and Pardic Miner).**
 
-6\. Who is the only dwarf wizard? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>6. Who is the only dwarf wizard? (click here to see the answer)</summary>
 
 **Spark Mage.**
 
-7\. What two dwarves have the exact same rules text with the exception of one word. (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>7. What two dwarves have the exact same rules text with the exception of one word. (click here to see the answer)</summary>
 
 **Enslaved Dwarf and Liberated Dwarf.**
 
-8\. What is the only dwarf to have reminder text when it was first printed in an expansion? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>8. What is the only dwarf to have reminder text when it was first printed in an expansion? (click here to see the answer)</summary>
 
 **Dwarven Blastminer (from *Onslaught*).**
 
-9\. What dwarf was reprinted the farthest away from its first printing? (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>9. What dwarf was reprinted the farthest away from its first printing? (click here to see the answer)</summary>
 
 **Dwarven Demolition Team. It appeared first in Alpha, Beta and Unlimited. It wasn't reprinted until *Eighth Edition*.**
 
-10\. Name all the other creature types that appear in the rules text of dwarves. (click here to see the answer)
+</details>
+
+<details class="reveal">
+<summary>10. Name all the other creature types that appear in the rules text of dwarves. (click here to see the answer)</summary>
 
 **Barbarians (Balthor the Stout), Minions (Balthor the Defiled), and Orcs (Dwarven Soldier).**
+
+</details>
 
 Score yourself:
 

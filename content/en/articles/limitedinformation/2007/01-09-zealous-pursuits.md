@@ -195,13 +195,6 @@ render_recovery:
   labels:
   - Safe Haven
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 27
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Viscerid_Deepwalker')
@@ -1697,7 +1690,8 @@ Why all this *Time Spiral* love? In the process of drafting and playing the next
 
 [![](https://i.ormos.uk/57/4c/574c60272761eb679610183de03348140a51008d8f221c8deaa4b970c3fa3b77.jpg)](https://i.ormos.uk/68/c0/68c0364d953144f924cf2641003862b1b69fbc0f323f269ef86016bdb9d369f3.jpg)Slipstream Serpent, Nantuko Shaman, Castle Raptors, Gorgon Recluse, Spiketail Drakeling, Scarwood Treefolk, Eternity Snare, Molder, Venser's Sliver, Children of Korlis, Chronatog Totem, Spirit Loop, Weatherseed Totem, Magus of the Mirror, Safe Haven
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 It's nice when you get an obvious first pick to kick off the draft. Unfortunately, this isn't it. This pack is a textbook case of providing possibilities based on color preference rather than absolute power. Admittedly, there are cards here that are more powerful than others. But if you were dead set on a particular color combination over anything else, you could argue a number of choices. Nantuko Shaman, Slipstream Serpent, Castle Raptors, Gorgon Recluse; some of these picks are worse on a technical level, but the option is legitimate. If you wanted to force an archetype, you have the option.
 
@@ -1705,11 +1699,14 @@ Me, I'm not so forceful with my decks. As far as strength and consistency are co
 
 **My pick**: Castle Raptors
 
+</details>
+
 **Pack 1, Pick 2**
 
 Viscerid Deepwalker, Ironclaw Buzzardiers, Search for Tomorrow, Icatian Crier, Dark Withering, Goblin Skycutter, Cyclopean Giant, Screeching Sliver, Psychotic Episode, Jedit's Dragoons, Fledgling Mawcor, Aspect of Mongoose, Walk the Aeons, Darkness
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Here's another booster where personal preference has influence over the “correct” pick. In this case, assuming I want to stick with the Castle Raptors, do I want it to pair it alongside blue, black, or green? Of these options, black is the least favorable. Dark Withering is a reasonable card, but I believe B/W to be the worst combination in *Time Spiral* Limited. Why? Well, black and white are both colors that appreciate being very self-contained (e.g. Celestial Crusader, Tendrils of Corruption). You oftentimes get mana that's a complete mess, a particular problem when the archetype in question is depressingly slow. When you have a combination that has tricky mana and is so glacial it can't afford to mana-stumble, you have a recipe for trouble. Now, I do know of people who have drafted B/W successfully. *Time Spiral* is deep enough that any combination has potential. But I've seen a lot of B/W decks end in disaster, and a number of those I've picked up myself. Considering the pack density of *Time Spiral*, a truly bad deck is a rare occurrence, yet B/W seems to pull it off with frequency – a combination I'll make efforts to avoid.
 
@@ -1719,11 +1716,14 @@ Blue-white is a great combination. Between internal synergies, a generally good 
 
 **My pick**: Fledgling Mawcor
 
+</details>
+
 **Pack 1, Pick 3**
 
 Errant Doomsayers, Corpulent Corpse, Viscerid Deepwalker, Ironclaw Buzzardiers, Icatian Crier, Jhoira's Timebug, Jedit's Dragoons, Savage Thallid, Ancient Grudge, Return to Dust, Sarpadian Empires, Vol. VII, Conspiracy, Zealot il-Vec
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 In *Time Spiral*, signaling is an interesting animal. On the one hand, strongly cutting a color can mean very late bombs in pack two, and sometimes even pack three. I remember a sixth-pick Magus of the Disk, Verdeloth the Ancient ninth, etc. Receiving a higher percentage of “first” picks is the most famous attribute to good signaling. The other result of effective signals is simply getting enough cards to finish your deck. Getting bombs over bombs is nice, but barring that, getting the 22-24 nonland cards is a priority. Not reading color signals and/or sending bad ones could very well force a player to play with their 12th-15th picks; the dregs, the “skill testers.” However, that particular fear doesn't carry much weight in *Time Spiral*. As Aaron Forsythe has [reminded us](/en/articles/latestdevelopments/2006/12-29-the-state-of-limited) (twice), *Time Spiral* has a very high quantity of playable cards in a given booster. As such, even if you're getting cut and missing the primo picks, your deck shouldn't be an utter failure, which is to say you'll have enough cards to give your opponent a run for his or her money. Consequently, signaling isn't the end-all be-all of draft in this set, as your errors or random color-rich packs being sent along aren't fatal. So while I personally *consider* signaling in my picks, it rarely makes me take a far worse card just to send good notation down the line. By the same token, if there's reason enough I'll jump into a color I know is getting plumbed. It's a gamble, but since I'm not worried about quantity with *Time Spiral*, why not grab quality too?
 
@@ -1741,65 +1741,85 @@ Quite a bit of analysis for a five-mana 2/3! To recap, I like blue, Viscerid Dee
 
 **My pick**: Viscerid Deepwalker
 
+</details>
+
 **Pack 1, Pick 4**
 
 Flamecore Elemental, Mana Skimmer, Coral Trickster, Feebleness, Molder, Children of Korlis, Viscid Lemures, Ground Rift, Dread Return, Fool's Demise, Urza's Factory, Slipstream Serpent
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a pretty weak pack for all colors, but especially white. Blue actually gets the most representation, with two decent morphs. In this instance, I prefer Slipstream over the Coral Trickster. I like Coral Trickster, and it already combos with (at least) Fledgling Mawcor. Yet the Slipstream pick comes with a big benefit: it's good against blue. That's the color we're playing, by the way. The extension to this vulnerability is that Slipstream Serpent is good against the other blue decks, which are often (but not always) strong. Therefore, drafting Slippy lets me take a good card away from the best decks, *and* gives me a tool to use against them. It's less good against other builds, but I hope the natural strength of U/W shores that up. Any pick that's fine on its own and has extra value against strong opposition deserves serious consideration, and it's my choice here.
 
 **My pick**: Slipstream Serpent
 
+</details>
+
 **Pack 1, Pick 5**
 
 Scarwood Treefolk, Orcish Cannonade, Amrou Scout, Mana Skimmer, Two-Headed Sliver, Prismatic Lens, Clockspinning, Sidewinder Sliver, Viscid Lemures, Plated Pegasus, Haunting Hymn
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Here's where all the blue being drafted behind us catches up. Luckily there are still some on-color options, specifically Amrou Scout and Prismatic Lens. I personally like the Lens a lot, as it provides good options as well as a functional accelerant. Also you'll get some decks notably absent of two-mana cards. Blue-white, historically, is not one of them. A Lens here is reasonable, but it doesn't offer the raw potential of Amrou Scout. Even if Lens were the better pick, we wouldn't want to push anyone into white now. Staying on-color, with good signaling and probably the best card, makes this easy.
 
 **My pick**: Amrou Scout
 
+</details>
+
 **Pack 1, Pick 6**
 
 Cancel, Pentarch Ward, Pit Keeper, Divine Congregation, Jhoira's Timebug, Chameleon Blur, Subterranean Shambler, Vampiric Sliver, Chronatog Totem, Hivestone
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Yuck, nothing in blue or white jumps out here. Pentarch Ward, Cancel, and Chronatog Totem are playable, but strictly unexciting. Instead, that Hivestone offers strong utility against an opposing sliver deck. Pentarch Ward is far more likely to be played main than Hivestone but at the same time is far less likely to outright win games than the Hivestone is. There will be plenty of time to pick up filler if/when this deck needs it. That depth gives us some cushioning in sacrificing possible maindeck picks for strong but narrow sideboard ones. Since the danger of the pick outright backfiring is small, why not grab the opportunity while it's on the (digital) table?
 
 **My pick**: Hivestone
 
+</details>
+
 **Pack 1, Pick 7**
 
 Pentarch Ward, Zealot il-Vec, Savage Thallid, Screeching Sliver, Ancient Grudge, Dreadship Reef, Ghostflame Sliver, Angel's Grace, Sidewinder Sliver
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A single Zealot il-Vec is underwhelming, but at least it's a Rebel to be searched out by the Scout. Getting multiples has some intriguing possibilities, more so than Angel's Grace or Sidewinder Sliver. I wouldn't be enamored with a single Zealot, but if a goal is to collect multiples, one has to start somewhere. In a pinch, it does play nicely alongside Fledgling Mawcor. Again, the potential of the pick is more important than just its strength in the abstract. I continue to find that *Time Spiral* rewards picks like this, since punishment for unmet potential isn't very strict. You'll get your 22-24 cards, so take some risk!
 
 **My pick**: Zealot il-Vec
 
+</details>
+
 **Pack 1, Pick 8**
 
 Gaze of Justice, Shadow Sliver, Bogardan Rager, D'Avenant Healer, Dementia Sliver, Dread Return, Sindbad, Zealot il-Vec
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Go scheme. One Zealot is weak, but two approaches interesting. I certainly like two Zealots over one Zealot and one Healer. At this time, Gaze of Justice is way too optimistic.
 
 **My pick**: Zealot il-Vec
 
+</details>
+
 **Pack 1, Pick 9**
 
 Eternity Snare, Molder, Venser's Sliver, Children of Korlis, Chronatog Totem, Spirit Loop, Safe Haven
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 After grabbing two more 3cc cards, cards that wanted to be played as early as possible, the interest in totems has waned. Venser's Sliver is decent as an emergency Corpulent Corpse blocker, or as another tool against opposing sliver decks, or simply as a player with average stats. Both artifacts are completely unremarkable, but I'd feel just a little better maindecking Venser's than the totem.
 
 **My pick**: Venser's Sliver
+
+</details>
 
 **Pack 1, Pick 10**
 
@@ -1859,47 +1879,60 @@ Things are looking good so far. We've defined our colors well. The cards represe
 
 [![](https://i.ormos.uk/8c/27/8c27e39aa909c771290297f6b69bab18d3fcd204876fd81b9a879b80720a716d.jpg)](https://i.ormos.uk/fa/34/fa3407b2e2d4c1ede907e20179ed8b165ca06f9cc54dcc6187f41ab6f2dff64f.jpg)Flamecore Elemental, Gemhide Sliver, Feebleness, Castle Raptors, Chromatic Star, Tolarian Sentinel, Glass Asp, Prismatic Lens, Ground Rift, Eternity Snare, Spirit Loop, Truth or Tale, Premature Burial, Bogardan Hellkite, Wildfire Emissary
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Which is more dangerous against this deck, Bogardan Hellkite or Wildfire Emissary? It's just an idle question, since the pick here is definitely Castle Raptors. While neither card is a welcome sight across the table, they're not so insane as to pass on Castle Raptors. Raptors remain excellent; good racing against these red cards, and good against everyone else. Besides, we wouldn't want to see Castle Raptors across the table either!
 
 **My pick**: Castle Raptors
 
+</details>
+
 **Pack 2, Pick 2**
 
 Ironclaw Buzzardiers, Temporal Eddy, Tendrils of Corruption, Lightning Axe, Mogg War Marshal, Foriysian Interceptor, Basal Sliver, Drifter il-Dal, Subterranean Shambler, Vampiric Sliver, Thick-Skinned Goblin, Yavimaya Dryad, Greater Gargadon, Vhati il-Dal
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Feh. Not the second pick one wants to see with a dedicated U/W deck. Stay the course with Temporal Eddy, or hate draft/splash for Lightning Axe? This was, to me, really close. There's no question that Lightning Axe is the stronger card. Temporal Eddy is alright, but it frequently ends up as sideboard fodder. Does this deck need Lightning Axe to survive? Will including it in the deck be crippling? Again, it's a tough call. My thinking at the time was that with a lack of pure removal, and the pingers taking out the little guys, Axe fills a hole. Looking back, this is true but somewhat flawed. The deck has zero spells that target opposing creatures right now, so anything that does affect them goes up in value. If my Temporal Eddys hit the bench it's because I'm loaded to the brim with Temporal Isolations, Snapback, Wipe Away, etc. Without any of those cards, Temporal Eddy is crude but totally functional. In addition, taking the blue card means I don't have to alter picks later on to pick up a Terramorphic Expanse or Chromatic Star earlier than I'd like. It's surprisingly close, and while I went with the Axe this time, I'm not convinced it was the right call. 
 
 **My pick**: Lightning Axe
 
+</details>
+
 **Pack 2, Pick 3**
 
 Orcish Cannonade, Keldon Halberdier, Durkwood Baloth, Sangrophage, Viashino Bladescout, Mystical Teachings, Thrill of the Hunt, Shadow Sliver, Evil Eye of Urborg, Barbed Shocker, Cavalry Master, Stonewood Invocation, Smallpox
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The Invocation has a little appeal as a finisher with shadow and flying. Unfortunately, taking it here not only requires being forced into those mana fixing picks discussed above, it also invalidates the Lightning Axe grab entirely. That's assuming Stonewood Invocation is even better than Lightning Axe, which is a tough argument. Luckily this time there's a reasonable on-color card in Cavalry Master. It's no Nagao, but Cavalry Master is still a fine beater. Avoiding that mana juggling act is no small benefit as well 
 
 **My pick**: Cavalry Master
 
+</details>
+
 **Pack 2, Pick 4**
 
 Looter il-Kor, Keldon Halberdier, Ivory Giant, Grapeshot, Wormwood Dryad, Venser's Sliver, Clockspinning, Pendelhaven Elder, Quilled Sliver, Basalt Gargoyle, Ancestral Vision, Bogardan Rager
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 That's more like it. Ivory Giant and Looter il-Kor are both high picks in their respective colors. Quilled Sliver is the base for an effective Sliver defense, and Ancestral Vision just draws a bunch of cards. This went to the wire, but I went with Ancestral here. Trust me, this one received a lot of internal debate. Quilled Sliver was eliminated right away, but the remaining three all offered plenty of benefits to the W/U deck. The tiebreaker was pack 2 pick 2, that much-deliberated Lightning Axe. If I'm going to splash for a card, a card with potential card disadvantage built in, drawing three seems like an effective salve. In addition, this particular W/U deck is more controlling than the norm, making quantifiable card advantage more appealing than raw tempo cards. Plus, on a personal note, I really like Ancestral Vision in Limited. I've had a lot of success and been happy with Ancestral every time I've drafted it. I know that's not concrete reasoning, but empirical evidence is certainly valid. If that Lightning Axe had been Momentary Blink I would have gone with Ivory Giant instead. If it had been Fathom Seer I would have gone with Looter il-Kor. But it was Lightning Axe, a card worth playing if possible. Under these circumstances, with an added boost of personal affections, Ancestral Vision got the nod here. 
 
 **My pick**: Ancestral Vision
 
+</details>
+
 **Pack 2, Pick 5**
 
 Crookclaw Transmuter, Strength in Numbers, Zealot il-Vec, Flickering Spirit, Call to the Netherworld, Drifter il-Dal, Havenwood Wurm, Basal Sliver, Volcanic Awakening, Trickbind, Dandan
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A classic: Do you pick the card that's abstractly stronger, or the one that better fits your particular deck? Drafters have to answer this question all the time, and needless to say, there's no automatic solution. In this case, I had the choice between Crookclaw Transmuter and a third Zealot il-Vec. The title of the article may give a clue to my inclination, but for fun I'll go through the thought process. The core question for this booster and this deck is simple: Will this deck play its Zealots? That is to say, will the deck actually be a Zealot deck, or will the two drafted so far be stamped as sideboard material? Let's start out by saying, given the choice, one would rather draft a regular U/W deck than a gimmicked Zealot il-Vec deck. The reason goes back to that signal discussion above, where drafting a more dedicated deck limits the depth of your picks. In addition, I don't think Zealots are all that great. Three mana 1/1s, in an aggressive color, just aren't as threatening as I'd like. Given the choice I'd prefer to draft a U/W deck with a high quantity of first pick material, but that just doesn't seem to be happening. True, a fourth pick Looter/Ancestral option might indicate blue was flowing, but aside from that things have been pretty dry. Sad to say, it looks like the double cut plan didn't pan out.
 
@@ -1907,11 +1940,14 @@ Given that we're getting shut out of quality blue from both sides, we need other
 
 **My pick**: Zealot il-Vec
 
+</details>
+
 **Pack 2, Pick 6**
 
 Amrou Seekers, Temporal Eddy, Mogg War Marshal, Drudge Reavers, Sage of Epityr, Ghitu Firebreathing, Momentary Blink, Thunder Totem, Saltcrusted Steppe, Kher Keep
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Not a tough one here. Momentary Blink is excellent in U/W, where flashback potential combines nicely with Ivory Giants, Slipstream Serpents, Riftwing Cloudskates, etc. It's cheap and effective, and I'm always happy to add a few to the final forty. While blue may be a lost cause, our vein of white remains fertile. Half a loaf is better than none.
 
@@ -1919,11 +1955,14 @@ Not a tough one here. Momentary Blink is excellent in U/W, where flashback poten
 
 **My pick**: Momentary Blink
 
+</details>
+
 **Pack 2, Pick 7**
 
 Chromatic Star, Mwonvuli Acid-Moss, Two-Headed Sliver, Blazing Blade Askari, Shadow Sliver, Paradox Haze, Firewake Sliver, Pulmonic Sliver, Essence Sliver
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Wow, and wow again. The two best white Slivers, two of the best Slivers period, in one pack. The likelihood of seeing this booster at any point is extremely dim, much less at pick seven. This was yet another pick where I took the maximum amount of time to make a decision, something *Time Spiral* provides quite often (in my view, a good thing).
 
@@ -1933,11 +1972,14 @@ This decision comes down to mana concerns more than anything else, although flig
 
 **My pick**: Pulmonic Sliver
 
+</details>
+
 **Pack 2, Pick 8**
 
 Zealot il-Vec, Sprout, Foriysian Interceptor, Aetherflame Wall, Detainment Spell, Thallid Shell-Dweller, Paradise Plume, Valor
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is a Zealot deck, right? Valor is nice and all, but it's a *Zealot* deck. I could submit a proof of this on a graph, but those seem to end half-baked (although good for getting a rise out of the audience…).
 
@@ -1945,15 +1987,20 @@ Four is more than three; the mathletes told me so.
 
 **My pick**: Zealot il-Vec
 
+</details>
+
 **Pack 2, Pick 9**
 
 Feebleness, Chromatic Star, Tolarian Sentinel, Ground Rift, Eternity Snare, Spirit Loop, Truth or Tale
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Tolarian Sentinel combines nicely with a lot of cards, but short those, it's just average. I don't know if Lightning Axe is even going to make the final cut at this point, but I know the Star gives the option. 
 
 **My pick**: Chromatic Star
+
+</details>
 
 **Pack 2, Pick 10**
 
@@ -2007,7 +2054,8 @@ Paradox Haze
 
 [![](https://i.ormos.uk/55/6f/556f514a71d94f2899ba17d33411e59b6788244b2e9d939e2449b15afa402e60.jpg)](https://i.ormos.uk/8a/cc/8acc9b413b0b8ef4ff9cd2735b84c0cf4f4adf0e3a67d51de0f768625f4250cb.jpg)Errant Ephemeron, Flowstone Channeler, Trespasser il-Vec, Amrou Scout, Grapeshot, Children of Korlis, Sangrophage, Viashino Bladescout, Mystical Teachings, Gustcloak Cavalier, Pendelhaven Elder, Might Sliver, Swarmyard, Pandemonium, Phantom Wurm
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This booster was another brutal set of options. The Amrou Scout and Errant Ephemeron stand out, but that Grapeshot is not unreasonable. With all the neat ping effects, just one or two extra points could take down a Baloth. Even though Grapeshot is completely reasonable, and rather deadly against this deck, I couldn't justify it against the other two.
 
@@ -2021,11 +2069,14 @@ It's again a question of what's better for the deck. While Amrou Scout fits the 
 
 **My pick**: Errant Ephemeron
 
+</details>
+
 **Pack 3, Pick 2**
 
 Crookclaw Transmuter, Strength in Numbers, Errant Doomsayers, Corpulent Corpse, Pit Keeper, Divine Congregation, Jhoira's Timebug, Chameleon Blur, Subterranean Shambler, Telekinetic Sliver, Outrider en-Kor, Conflagrate, Flagstones of Trokair, Arena
 
-Click here. 
+<details class="reveal">
+<summary>Click here.</summary>
 
 Outrider or Crookclaw Transmuter? On one hand, the Transmuter is another evasive threat that fits the curve a little bit better than another three drop. On the other hand, Outrider is fairly evasive too and can be searched out by the single Amrou Scout. This one might seem even, but looking at the deck gives heavy favoritism to the Outrider.
 
@@ -2033,11 +2084,14 @@ Don't get me wrong, the Transmuter is a great card. It's switching ability could
 
 **My pick**: Outrider en-Kor
 
+</details>
+
 **Pack 3, Pick 3**
 
 Snapback, Aether Web, Cloudchaser Kestrel, Drudge Reavers, Sage of Epityr, Ghitu Firebreathing, Momentary Blink, Careful Consideration, Thunder Totem, Brine Elemental, Norin the Wary, Withered Wretch, Keldon Halberdier
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A busted booster for the U/W mage. Careful Consideration, Momentary Blink, Snapback, and Brine Elemental are all great cards for these kinds of decks. The Kestrel and Totem, while adequate, don't offer as much punch as these four. So again we ask what does this deck want? What does this deck need? 
 
@@ -2045,65 +2099,85 @@ In a way this deck is short. It's missing extra aggression, but it's also short 
 
 **My pick**: Snapback
 
+</details>
+
 **Pack 3, Pick 4**
 
 Flowstone Channeler, Trespasser il-Vec, Fortify, Spiketail Drakeling, Skulking Knight, Mwonvuli Acid-Moss, Viashino Bladescout, Ophidian Eye, Fungal Reaches, Phyrexian Totem, Orgg, Screeching Sliver
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Yay, another spell. Spiketail Drakeling is fine and all, but Fortify is more of that flexibility the deck craves. Turning all those puny Zealots into marauders in the endgame will probably be a necessity. As the deck is mostly creatures anyway, I can't imagine how Spiketail does more damage to an opponent than a well-timed Fortify. 
 
 **My pick**: Fortify
 
+</details>
+
 **Pack 3, Pick 5**
 
 Spinneret Sliver, Ivory Giant, Mindstab, Watcher Sliver, Blazing Blade Askari, Glass Asp, Traitor's Clutch, Plunder, Primal Forcemage, Urza's Factory, Kher Keep
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 A second Ivory Giant is exciting. Partially by design and partially by failed signals, most of the creatures in the deck are white. Ivory Giant plays nicely with that attribute and is a decent threat on his own. Watcher Sliver actually has some credibility here alongside Pulmonic and Venser's, but not quite enough to offset picking up a second Ivory Giant. More chances for Fog/Falter tricks via Momentary Blink are enough to seal the deal.
 
 **My pick**: Ivory Giant
 
+</details>
+
 **Pack 3, Pick 6**
 
 Aether Web, Drudge Reavers, Cancel, Bewilder, Call to the Netherworld, Cyclopean Giant, Brass Gnat, Assembly-Worker, Hypergenesis, Unstable Mutation
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I glossed over the Unstable Mutation at the first go around, erroneously. If you're going to play the card, U/W is a fine deck for it. It's a remarkably narrow card though, and I'm not sure this deck truly wants it. Infinite shadow and flight seems ideal, but it's actually the opposite. For cards like Unstable Mutation, I want them to create unblockables, not just enhance the ones I already have. If my guys above and guys below are dealing damage, that should be enough. Should I play against a deck that's all about the race, than Unstable can turn things around. That's a good enough reason to take it here, even though I doubt I would have maindecked it. As it was, I grabbed Assembly-Worker as a general blocker, specifically towards Corpulent Corpse. Probably a mistake, but for this deck, not a major one 
 
 **My pick**: Assembly-Worker
 
+</details>
+
 **Pack 3, Pick 7**
 
 Mindstab, Nantuko Shaman, Sangrophage, D'Avenant Healer, Wormwood Dryad, Mystical Teachings, Ignite Memories, Paradox Haze, Squire
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I was all set to grab the Squire, but in a rare turn of events, there was something better to find in D'Avenant Healer. To tell the truth, the Healer adds almost nothing to the deck and this could easily have been a hate draft. What *that* card is is anyone's guess, although I suppose Nantuko Shaman would have been decent. For this pick, if there was a deck that was really vulnerable to one-toughness killing, it was going to be *really* punished.
 
 **My pick**: D'Avenant Healer
 
+</details>
+
 **Pack 3, Pick 8**
 
 Mindlash Sliver, Havenwood Wurm, Chameleon Blur, Flickering Spirit, Ghitu Firebreathing, Opaline Sliver, Paradise Plume, Feldon's Cane
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This pick was half defensive draft and half taking the strongest card. Flickering Spirit fits the deck slightly better, but I was far less concerned with their Spirit than some crazy Sliver army. Keep in mind I had already given up Telekinetic, Essence, and Watcher Sliver, and those were just the in-color ones. Hivestone and Venser's were effective counters, but there's no reason to force me in a position to draw those cards. Opaline's not bad on its own, it gets even better with Pulmonic, and it slightly lessens the chance of being blown out by an opponent. Flickering Spirit and Opaline Sliver were close enough in power that I didn't mind dipping a little bit in one to get all those other advantages. 
 
 **My pick**: Opaline Sliver
 
+</details>
+
 **Pack 3, Pick 9**
 
 Children of Korlis, Sangrophage, Viashino Bladescout, Mystical Teachings, Gustcloak Cavalier, Swarmyard, Pandemonium
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I want them playing Bladescout, I can't prevent them from getting a Mystical Teachings, and this is not a deck for Gustcloak Cavalier (if such a thing exists). What's left but a card that usually backfires for its controller? I say usually, but the possibility for success is there. Was there.
 
 **My pick**: Pandemonium
+
+</details>
 
 **Pack 3, Pick 10**
 

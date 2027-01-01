@@ -78,13 +78,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - demonic rising
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -211,9 +204,12 @@ Now the roles are reversed—it's the demons who are on the run. [Griselbrand is
 
 But demons have still not entirely vanished from Innistrad. As long as they have a single believer, their presence will always linger. As soon as the angels rest their guard, as soon as Avacyn conveniently finds her way into another enchanted prison, demons will rule the plane once more.
 
-And then it'll be time for a demonic rising.
+<details class="reveal">
+<summary>And then it'll be time for a demonic rising.</summary>
 
-![](https://i.ormos.uk/7e/02/7e027fe20fd3f36f92ce136452590a7e945c6c91f8636a1a2e5b23b2c8442142.jpg) 
+![](https://i.ormos.uk/7e/02/7e027fe20fd3f36f92ce136452590a7e945c6c91f8636a1a2e5b23b2c8442142.jpg)
+
+</details>
 
   
  

@@ -231,13 +231,6 @@ render_recovery:
   - Praetor's Counsel
   - Contagious Nim
   occurrences: 436
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - who didn't get to play?
-  occurrences: 1
 ---
 *   *by David Sutcliffe*
 
@@ -804,9 +797,12 @@ Which Planeswalker uses the most Loyalty to activate their ultimate?
   
   
 
-Bonus Point – There are 21 Planeswalkers in Magic. I just listed 20 of them - who didn't get to play?  
+<details class="reveal">
+<summary>Bonus Point – There are 21 Planeswalkers in Magic. I just listed 20 of them - who didn't get to play?</summary>
 
 ![Nissa Revane](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nissa%20Revane&options=)
+
+</details>
 
 In Prague we had over 20 teams battling it out for prizes, with the winners getting only slightly more than the losers. Among the prizes were Magic mousepads, Archenemy sets, and an entire display box of the sought-after Worldwake expansion for the winners! 
 

@@ -79,13 +79,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Show me the rules!
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -194,9 +187,12 @@ That was easy.
 
 ### Star Power
 
-For those of you who need a refresher on the format, you can click "Show me the rules!" and I'll, well, you know.
+<details class="reveal">
+<summary>For those of you who need a refresher on the format, you can click "Show me the rules!" and I'll, well, you know.</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;                 <b>Star Draft</b></td>&#10;            <td> </td>&#10;            <td>&#10;              <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td colspan="3">&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>&#10;                      <b>In Brief: </b>Star Draft is the combination of two ways to play: <a href="/en/articles/seriousfun/2008/08-05-star-power">Star <b>Magic</b></a> and <a href="/en/articles/seriousfun/2008/11-04-draft">Draft</a>.</p>&#10;                    <p>&#10;                      <b>Rules Rundown:</b> With exactly five players, draft three booster packs. Then, each player builds a deck for a game of Star <b>Magic</b>. You can randomly assign seats for the draft or game portion (or both!), or keep everyone where they plopped down. In any case, each player's goal is to knock out of the two &quot;enemy color&quot; players across from them.</p>&#10;                    <p>&#10;                      <b>Pros: </b>It's multiplayer! It's Limited! Most forms of Draft involve just duels or at least eight players. Star Draft requires just five, and everyone plays at once. With the restriction to end the game when the two opposing players are defeated, games move faster than Group Game Draft. And to throw a cherry on top, it's possible to win the game even after being defeated–as long as the two opposing players from you are gone before anyone else wins, you get it!</p>&#10;                    <p>&#10;                      <b>Cons: </b>It's multiplayer! It's Limited! Players that don't enjoy one or the other will have a hard time piling both together. The usual multiplayer Limited caveats apply: deck building, card evaluation, and other ways we normally approach Limited (duels) doesn't necessarily apply. It can be an uncomfortable experience for new-to-multiplayer players.</p>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</details>
 
   
  

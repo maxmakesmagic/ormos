@@ -70,13 +70,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - (click)
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -218,10 +211,12 @@ If there were a Dimir, they might have a theme week. And, *if* they did, then I 
 
 That might be something I would do. You know, *if* there really was a Dimir. 
 
-![](https://i.ormos.uk/ad/a1/ada1045d01a2dec80c2690c57d2c08fca5d7eca154affa231814403cdbf80dd0.jpg)\
- *(click)* 
+<a href="#reveal-hidden1" title="Read the article">![](https://i.ormos.uk/ad/a1/ada1045d01a2dec80c2690c57d2c08fca5d7eca154affa231814403cdbf80dd0.jpg)</a>\
+ *<a href="#reveal-hidden1">(click)</a>*
 
   
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 Is that... a Dimir Charm I see on the inside of your cloak? You really shouldn't make it so obvious. It stood out like a herd of indriks at a Rauck-Chauv festival. 
 
@@ -1186,3 +1181,5 @@ I'll be back next week with a take on our last guild: Orzhov! Talk with you then
 Gavin
 
 [@GavinVerhey](https://twitter.com/GavinVerhey)
+
+</div>

@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Rumbling Aftershocks
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Teetering_Peaks')
@@ -95,7 +88,8 @@ Consider Rumbling Aftershocks. Apparently it's set in a part of Zendikar where t
 
 Rumbling Aftershocks | Art by [Tomasz Jedruszek](https://web.archive.org/web/20100215000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22tomasz+jedruszek%22])
 
-Can you identify the place these two goblins are standing? Click here!
+<details class="reveal">
+<summary>Can you identify the place these two goblins are standing? Click here!</summary>
 
 ![](https://i.ormos.uk/86/b3/86b38b345c821b60c1307adf1c653a6f82fa0705b537bb73178d3971d883e0c9.jpg) 
 
@@ -104,3 +98,5 @@ Teetering Peaks | Art by [Fred Fields](https://web.archive.org/web/2010021500000
 They're journeying through the teetering peaks! Too much magic in this area could easily dislodge one of those boulders. Better step carefully!
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Rumbling Aftershocks" src="https://i.ormos.uk/84/ed/84edc8201854c7918cf2995404d44683432064df0ec2460df9eafaa534502900.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Teetering Peaks" src="https://i.ormos.uk/0b/5b/0b5b660eeaf9de0dcb5273ce7a2ab037399b915e3471182d69c669baa70e54b7.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</details>

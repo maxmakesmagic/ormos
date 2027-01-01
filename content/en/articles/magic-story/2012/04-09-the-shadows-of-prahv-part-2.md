@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 03:53:47+00'
   template: contentful
   sha256: bb1172726ad2c346e7b9de33f1a422765e70841c3ea19680f094f99ce10a0e08
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - And you'll see the face of your judge
-  occurrences: 2
+render_recovery: []
 ---
 [*Find Part 1 here*.](/en/articles/magic-story/2012/08-28-the-shadows-of-prahv-part-1)
 
@@ -220,6 +213,8 @@ Art by [Karl Kopinski](https://web.archive.org/web/20120409000000/http://gathere
 
 "Who, your guildmaster?" Relov asked. He'd heard rumors that Guildmaster Aurelia was radicalizing her Boros soldiers, and if so, the Azorius couldn't let it stand.
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/a1/97/a197b0df71ac709689788ef91ec4ea0954b93ee23d919bd23c4408ed0d415fab.jpg)
 
 "I have found a new teacher, and she eclipses my work with the Boros," Javy told him. "She holds the truth. Life into death and death into life. It's an eternal circle, and those who disturb it with their own ambitions must experience a profound death. "
@@ -234,7 +229,7 @@ Relov stared at Javy and decided she must have lost her mind.
 
 There was a loud thud outside in the hall. He jumped to his feet. Javy didn't move.
 
-"That will be your doorman falling dead to the floor. Next, your door will open. And you'll see the face of *your* judge."
+"That will be your doorman falling dead to the floor. Next, your door will open. <a href="#reveal-div2" data-hide="reveal-div1">And you'll see the face of *your* judge</a>."
 
 ![](https://i.ormos.uk/2f/6b/2f6b50cbcff11f01be572b436c03269b223fe56c63fca617dc4a42cb1ff7e6a3.jpg)
 
@@ -260,6 +255,10 @@ Javy didn't hesitate. "Inaction," she said.
 
 The gorgon smiled thinly. "Perfect."
 
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
 ![](https://i.ormos.uk/a1/97/a197b0df71ac709689788ef91ec4ea0954b93ee23d919bd23c4408ed0d415fab.jpg)
 
 "I have found a new teacher, and she eclipses my work with the Boros," Javy told him. "She holds the truth. Life into death and death into life. It's an eternal circle, and those who disturb it with their own ambitions must experience a profound death. "
@@ -274,7 +273,7 @@ Relov stared at Javy and decided she must have lost her mind.
 
 There was a loud thud outside in the hall. He jumped to his feet. Javy didn't move.
 
-"That will be your doorman falling dead to the floor. Next, your door will open. And you'll see the face of *your* judge."
+"That will be your doorman falling dead to the floor. Next, your door will open. <a href="#reveal-div1" data-hide="reveal-div2">And you'll see the face of *your* judge</a>."
 
 ![](https://i.ormos.uk/2f/6b/2f6b50cbcff11f01be572b436c03269b223fe56c63fca617dc4a42cb1ff7e6a3.jpg)
 
@@ -299,6 +298,8 @@ The gorgon placed her thumbs on Relov's eyelids. "Javy. Name a profound death. I
 Javy didn't hesitate. "Inaction," she said.
 
 The gorgon smiled thinly. "Perfect."
+
+</div>
 
 By morning the new statue had already been installed near the main gate, much to the surprise of the Stewards, who weren't expecting it for another week. There was some kerfuffle among the Arbiters, who said it didn't really look like Grand Arbiter Leonos. See the unpleasant gaping of the lips? And there was entirely too much hair. But the craftsmanship was exquisite, so the chatter ended soon enough.
 

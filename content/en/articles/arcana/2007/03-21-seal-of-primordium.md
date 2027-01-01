@@ -94,13 +94,6 @@ render_recovery:
   labels:
   - Seal of Cleansing
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - recognizable artifact
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Gauntlet_of_Power')
@@ -125,8 +118,12 @@ Christopher Moeller illustrated the original five seals, and was asked to return
 
 *[Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium) art by Christopher Moeller*
 
-Note that [Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium) is shown destroying a recognizable artifact from the *Time Spiral* set. Perhaps the world from which [Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium) comes was plagued by this particular artifact.
+Note that [Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium) is shown destroying a <a href="#reveal-primordium">recognizable artifact</a> from the *Time Spiral* set. Perhaps the world from which [Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium) comes was plagued by this particular artifact.
+
+<div id="reveal-primordium" data-reveal="closed">
 
 [Seal of Primordium](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Primordium) is blowing up [Gauntlet of Power](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power).
 
 <figure class="card-frame"><a><img alt="Gauntlet of Power" src="https://i.ormos.uk/3d/94/3d94a18c8844a2871994c9a4cff69f27bd36b60851289634073a87af45ccf0fa.jpg"></a></figure>
+
+</div>

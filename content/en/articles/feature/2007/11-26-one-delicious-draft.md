@@ -55,20 +55,6 @@ archive_source:
   template: drupal
   sha256: 6ba3f5e80f3d71f761d9d0bf8ce914ac73eb0f8b10e66d9cf8a093c046ba2a68
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Greg Marques
-  - Mark Globus
-  - Kelly Digges
-  - Paul Sottosanti
-  - Alexis Janson
-  - Lee Sharpe
-  - Nik Davidson
-  - Dave Guskin
-  occurrences: 8
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -230,7 +216,9 @@ And all that? That was just the set-up. There were still 270 cards on the table.
 
 Click on each player's name to read his or her take on the draft, as posted in our shared folder after the fact. We didn't have a well-organized tournament structure—play was as-available that night and over the next few days—but people also shared their records and some game stories.
 
-<table><tbody><tr><td><a>Greg Marques</a></td>&#10;				<td><a>Mark Globus</a></td>&#10;				<td><a>Kelly Digges</a></td>&#10;				<td><a>Paul Sottosanti</a></td>&#10;			</tr><tr><td><a>Alexis Janson</a></td>&#10;				<td><a>Lee Sharpe</a></td>&#10;				<td><a>Nik Davidson</a></td>&#10;				<td><a>Dave Guskin</a></td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td><a href="#reveal-Greg" data-hide="reveal-Mark reveal-Kelly reveal-Paul reveal-Alexis reveal-Lee reveal-Nik reveal-Dave">Greg Marques</a></td>&#10;				<td><a href="#reveal-Mark" data-hide="reveal-Greg reveal-Kelly reveal-Paul reveal-Alexis reveal-Lee reveal-Nik reveal-Dave">Mark Globus</a></td>&#10;				<td><a href="#reveal-Kelly" data-hide="reveal-Greg reveal-Mark reveal-Paul reveal-Alexis reveal-Lee reveal-Nik reveal-Dave">Kelly Digges</a></td>&#10;				<td><a href="#reveal-Paul" data-hide="reveal-Greg reveal-Mark reveal-Kelly reveal-Alexis reveal-Lee reveal-Nik reveal-Dave">Paul Sottosanti</a></td>&#10;			</tr><tr><td><a href="#reveal-Alexis" data-hide="reveal-Greg reveal-Mark reveal-Kelly reveal-Paul reveal-Lee reveal-Nik reveal-Dave">Alexis Janson</a></td>&#10;				<td><a href="#reveal-Lee" data-hide="reveal-Greg reveal-Mark reveal-Kelly reveal-Paul reveal-Alexis reveal-Nik reveal-Dave">Lee Sharpe</a></td>&#10;				<td><a href="#reveal-Nik" data-hide="reveal-Greg reveal-Mark reveal-Kelly reveal-Paul reveal-Alexis reveal-Lee reveal-Dave">Nik Davidson</a></td>&#10;				<td><a href="#reveal-Dave" data-hide="reveal-Greg reveal-Mark reveal-Kelly reveal-Paul reveal-Alexis reveal-Lee reveal-Nik">Dave Guskin</a></td>&#10;			</tr></tbody></table>
+
+<div id="reveal-Greg" data-reveal="closed">
 
 > I was the first-picker, and after stalling for what I felt was a little too long I took [Mirror Entity](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) . I'm no Paul Sottosanti so I knew I wasn't going to make the best possible pick, I just wanted something that wouldn't embarrass me. In addition I wanted not to pick a red card because I thought that red would be highly contested and I wasn't going to get my second pick for a long time. For much the same reason I also wanted a card that had only one colored mana in its mana cost.
 > 
@@ -312,6 +300,10 @@ Click on each player's name to read his or her take on the draft, as posted in o
 
 I do indeed. Greg's efficient Merfolk engine and smattering of bombs annihilated my big, clunky Giant deck. (More on my deck in a bit.)
 
+</div>
+
+<div id="reveal-Mark" data-reveal="open">
+
 > I intentionally tried to take picks that I thought would be potentially contested earlier (like a mana elf or fertile ground) and left more "powerful" cards (like [Vigor](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor) ) for later. I think I could have done this a little better as I got almost no removal, but I was happy with the overall result.
 > 
 > The environment has the potential to be fast and two drops are at a premium. I was really happy with picking the [Leaf Glider](https://web.archive.org/web/20071126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leaf%2BGlider) early, but was bummed to miss out on the [Woodland Changeling](https://web.archive.org/web/20071126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Woodland%2BChangeling).
@@ -388,6 +380,10 @@ I do indeed. Greg's efficient Merfolk engine and smattering of bombs annihilated
 </section>
 
 Mark played Elves, going 2-1.
+
+</div>
+
+<div id="reveal-Paul" data-reveal="open">
 
 > Since it seems like it's basically impossible to lose when you play [Profane Command](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) in a game of Limited, I was happy to take that as my first pick. The only problem was that it didn't really set me up in a tribe, and additionally, I really didn't want to draft Elves. This left me hoping for Faeries, but Dave Guskin quickly put an end to that by wheeling Wydwen and [Mistbind Clique](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) . Frown.
 > 
@@ -482,6 +478,10 @@ Mark played Elves, going 2-1.
 > As for results, my Treefolk defeated the Elementals \[Alexis\] and Merfolk \[Greg\] but lost to the Faeries \[Dave\] and Elves \[Mark\]. The matchup against the Faeries, with their quick flying beats backed by counterspells and [Sower of Temptation](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) , seemed almost unwinnable. As for the Elves, [Dread](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread) took on [Vigor](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor) in Game 1 and emerged victorious, but a slow start in Game 2 and an unopposed [Vigor](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor) Game 3 spelled doom for the trees.
 > 
 > All in all it was a great time and I'm excited to try it again.
+
+</div>
+
+<div id="reveal-Kelly" data-reveal="open">
 
 > The more I look at my deck the less happy I am with it.
 > 
@@ -598,6 +598,10 @@ Nik graciously invited me to perform a victory lap, which I did with gusto.
 
 Then he smashed me again with Wort. Oh well.
 
+</div>
+
+<div id="reveal-Alexis" data-reveal="open">
+
 > My goal with both [Ashling the Pilgrim](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashling+the+Pilgrim) and [Brion Stoutarm](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brion+Stoutarm) was to take good cards that would make my deck regardless of tribe. At the time, I was eyeing Giants more than Elementals, but Kelly quickly cut me off by taking [Thundercloud Shaman](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman) . Having no good reason to stay in Giants, I snapped up [Mulldrifter](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) with the plan of going X-color Elementals. I grabbed [Smokebraider](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) to cement that, then spent my next few picks getting the few pieces of removal that were left in the draft.
 > 
 > After that, my main goal was to draft as aggressive a deck as possible. Cards like [Blades of Velis Vel](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blades+of+Velis+Vel) and [Glarewielder](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glarewielder) were important picks for that reason. I was pretty satisfied with all of my later picks except [Needle Drop](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Drop) , which ended up not making the cut. I was happy to steal [Adder-Staff Boggart](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adder-Staff+Boggart) before Nik got it—two-drops were at quite a premium. I also started grabbing mana fixing far earlier than other players, to ensure my Brion and [Mulldrifter](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) would be easy to splash.
@@ -668,6 +672,10 @@ Then he smashed me again with Wort. Oh well.
 </section>
 
 > In the end, I went 4-1, losing only to Paul's [Profane Command](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) and [Doran, the Siege Tower](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) .
+
+</div>
+
+<div id="reveal-Lee" data-reveal="open">
 
 > One idea that was discussed was taking [Thundercloud Shaman](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman) as that sends a strong signal that you're not likely to be fought over. But, being in 6th pick with two of the three drafters in front of me already signaling red, I decided to stick with my favorite color in **Magic**: White! (I know, a rules guy and judge likes white, go figure.) Since Greg was several seats away and the only other white drafter, this seemed like a good option.
 > 
@@ -759,6 +767,10 @@ Then he smashed me again with Wort. Oh well.
 
 Although I'm firmly on the [Nameless Inversion](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) side of the debate, I think Dave Guskin said it best in his post "One Scholar's Opinion":
 
+</div>
+
+<div id="reveal-Nik" data-reveal="open">
+
 > Regarding [Shriekmaw](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) vs. [Nameless Inversion](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) post-Wort:  
 >  lol no u r dumb
 > 
@@ -827,6 +839,10 @@ Although I'm firmly on the [Nameless Inversion](https://web.archive.org/web/2007
 </section>
 
 I don't know what Nik's record ended up being, but he definitely beat me and lost to Paul, and I believe he also lost to Alexis.
+
+</div>
+
+<div id="reveal-Dave" data-reveal="open">
 
 > ![Cryptic Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)
 > 
@@ -914,6 +930,8 @@ I don't know what Nik's record ended up being, but he definitely beat me and los
 > I also played with Mark Globus's deck against Lee, and lost, possibly because I wasn't playing it properly.
 > 
 > My favorite play was vs. Greg, when he had [Deeptread Merrow](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deeptread+Merrow) and [Surgespanner](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgespanner) vs. my [Dreamspoiler Witches](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamspoiler+Witches) . The turn after he had played [Surgespanner](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgespanner) , I had played [Sower of Temptation](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) to steal it, but he fired back a [Crib Swap](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crib+Swap) to take it back. He played [Protective Bubble](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protective+Bubble) on his [Surgespanner](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgespanner) while I had ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) up, but rather than [Faerie Trickery](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Trickery) it, I instead allowed it to resolve. He attacked with [Surgespanner](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgespanner) and targeted my [Dreamspoiler Witches](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamspoiler+Witches) to return, but I played [Scion of Oona](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) to both give my Faerie shroud (countering his bounce) and kill his 2/1 with the Witches trigger. The rest of the game, his only creature target for [Surgespanner](https://web.archive.org/web/20071126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgespanner) was my Scion, which just meant I could retrigger the Witches with the flashed in Scion!
+
+</div>
 
 ### Just Desserts
 

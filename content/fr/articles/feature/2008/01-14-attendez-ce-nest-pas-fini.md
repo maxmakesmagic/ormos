@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 8402e72784bf4c0100235c41062a974b6a43a602d82ccce7ff8f6404ee7196fa
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 10
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shapesharer')
@@ -111,7 +104,9 @@ Avant de commencer, je tiens à signaler que je vais vous montrer plein de chose
 
 Comme la semaine dernière était consacrée aux classes, j'ai décidé qu'aujourd'hui, j'allais continuer sur ma lancée, puis passer aux autres aspects de l'extension. Et oui, il n’y a pas que les classes dans Lèveciel... En fait, certaines choses n'ont même rien à voir avec les interactions tribales. Installez-vous confortablement et laissez-moi vous donner un petit avant-goût de ce qui vous attend.
 
-Chaque section sera illustrée par au moins une carte. Une fois de plus, et j'insiste, chacune d'elles, à l'exception de ma carte en avant-première, a déjà été présentée autre part, dans un article ou un magazine, et apparaît sur le mini-site *Lèveciel*. Pour ajouter un peu de suspens (j'adore les effets dramatiques), j'ai caché chaque section et sa carte pour que vous ne sachiez pas de quoi je vais parler avant d’arriver à la section concernée. Pour découvrir la première série de cartes, cliquez ici.
+Chaque section sera illustrée par au moins une carte. Une fois de plus, et j'insiste, chacune d'elles, à l'exception de ma carte en avant-première, a déjà été présentée autre part, dans un article ou un magazine, et apparaît sur le mini-site *Lèveciel*. Pour ajouter un peu de suspens (j'adore les effets dramatiques), j'ai caché chaque section et sa carte pour que vous ne sachiez pas de quoi je vais parler avant d’arriver à la section concernée. Pour découvrir la première série de cartes, cliquez <a href="#reveal-1">ici</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 <table><tbody><tr><td colspan="2">&#10;<div><img alt="Oona's Blackguard" src="https://i.ormos.uk/1c/8d/1c8d937133b0aa4046f61065e061e4ed4b179f81717f74b278ffa2bf9dc3cf99.jpg" title="Oona's Blackguard"></div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<div><img alt="Sage of Fables" src="https://i.ormos.uk/b2/25/b225eba16f56d4720513e825a50b6e277552fb76eec4a7f358469b0eedd15cef.jpg" title="Sage of Fables"></div>&#10;</td>&#10;<td>&#10;<div><img alt="Rage Forger" src="https://i.ormos.uk/ef/0b/ef0b33f3ffff76ffb45730fe9cbf1bc3d7661af81fe2cba3e552af0eb7d584cb.jpg" title="Rage Forger"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -121,7 +116,10 @@ Chaque section sera illustrée par au moins une carte. Une fois de plus, et j'in
 
 Elles ont été conçues de la sorte pour deux raisons. D'abord, c'était une excellente variante des seigneurs. Plutôt que donner une augmentation par effet statique, ils utilisent des marqueurs +1/+1. Ceci permet aux effets des seigneurs de survivre une fois qu'ils ne sont plus là. Ensuite, *Lèveciel* a un sous-thème 'l'important, c'est les marqueurs +1/+1' et ces seigneurs en font du coup partie. C'est pourquoi, en plus de booster les créatures avec des marqueurs +1/+1, toutes ces cartes peuvent aussi donner à ces marqueurs +1/+1 une importance secondaire.
 
-Ensuite, cliquez ici.
+</div>
+
+<details class="reveal">
+<summary>Ensuite, cliquez ici.</summary>
 
 ![Frogtosser Banneret](https://i.ormos.uk/50/b1/50b1ea0ddea2835d75e38d983aef2106109419d4a965cc830abd77d31c3c4269.jpg "Frogtosser Banneret")
 
@@ -129,15 +127,21 @@ Ensuite, cliquez ici.
 
 Les créatures de ce genre sont souvent appelées 'familiers' à cause du cycle apparu dans *Planeshift*. Au lieu de jouer avec les couleurs, le cycle de *Lèveciel* (oui, c'est un cycle — à vous de deviner quelle couleur fait quoi) réduit le coût d'une race et d'une classe spécifique, toujours en rapport avec la créature. Ce qui bien entendu entraîne une excellente question : Le Banneret de Lancegrenouille réduit-il le coût d'un gobelin et gredin de deux ? La réponse est non. Ça aurait été le cas si nous avions rédigé la réduction de coût en deux capacités, mais le service de R&D nous a demandés de ne pas le faire. (Oui, au départ, on avait une version rédigée en deux capacités.) Pourquoi à la fois la race et la classe ? Je vous suggère de jeter un coup d'œil à [la chronique de la semaine dernière](/en/articles/makingmagic/2008/01-07-class-is-in-session) pour connaître la réponse. L'équipe de conception de *Lorwyn* pensait mettre les bannerets dans la première extension, mais une fois qu'il a été décidé de garder les classes pour *Lèveciel*, nous avons voulu conserver quelques interactions tribales et pensé que la classe conviendrait parfaitement à la mécanique. Ensuite, quand nous avons réalisé que nous ne voulions pas uniquement nous limiter aux classes sur les cartes courantes de *Lèveciel* (une fois de plus, si c'est nouveau pour vous, consultez la chronique de la semaine dernière), les bannerets se sont révélés être les cartes parfaites pour affecter à la fois la race et la classe.
 
-Ce qui nous conduit tout naturellement au point numéro trois. Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Ce qui nous conduit tout naturellement au point numéro trois. Cliquez ici.</summary>
 
 ![Distant Melody](https://i.ormos.uk/c6/be/c6be08f1bc48f8a850ad9a433b14959df10cac5490c079e1805b62cf150e7303.jpg "Distant Melody")
 
 ### Choisissez un type de créature
 
-Pendant la conception de *Lorwyn*, nous avions pour règle de ne pas inclure de carte pour laquelle la classe serait importante. À cause de cette règle, cette série de cartes a été repoussée à *Lèveciel*. C'est un autre groupe de cartes courantes parce qu’elles sont d’une utilisation logique pour la race ou la classe. Ce que j’adore avec ce type de cartes, c'est qu’il vous fait vraiment prendre conscience des types de créature que vous avez en jeu. Je suis étonné de voir comment une carte jouée dans le même deck en Limité peut obtenir des résultats si différents en fonction des types de créature choisis. Et quand je n’ai rien que des créatures avec le changelin en jeu, ça me permet carrément de nommer le type de créature légal dans **Magic** de mon choix, ce qui est plutôt cool (et qui, en fait, l’a été bien plus lors des tests précédant la grande mise à jour des types de créature vu qu’on pouvait même utiliser les types-*Un*.) 
+Pendant la conception de *Lorwyn*, nous avions pour règle de ne pas inclure de carte pour laquelle la classe serait importante. À cause de cette règle, cette série de cartes a été repoussée à *Lèveciel*. C'est un autre groupe de cartes courantes parce qu’elles sont d’une utilisation logique pour la race ou la classe. Ce que j’adore avec ce type de cartes, c'est qu’il vous fait vraiment prendre conscience des types de créature que vous avez en jeu. Je suis étonné de voir comment une carte jouée dans le même deck en Limité peut obtenir des résultats si différents en fonction des types de créature choisis. Et quand je n’ai rien que des créatures avec le changelin en jeu, ça me permet carrément de nommer le type de créature légal dans **Magic** de mon choix, ce qui est plutôt cool (et qui, en fait, l’a été bien plus lors des tests précédant la grande mise à jour des types de créature vu qu’on pouvait même utiliser les types-*Un*.)
 
-Et c'est parti pour le numéro quatre. Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Et c'est parti pour le numéro quatre. Cliquez ici.</summary>
 
 <table><tbody><tr><td>&#10;<div><img alt="Lightning Crafter" src="https://i.ormos.uk/b4/bb/b4bb64d51f4c0ab84c00f9cce4bc73bd89c109075174b9ad84fd7868e2ca2142.jpg" title="Lightning Crafter"></div>&#10;</td>&#10;<td>&#10;<div><img alt="Unstoppable Ash" src="https://i.ormos.uk/57/81/5781abac21ae45513da7fef3f786cac19cf5a7cf381b4d2784d5d0fa0b407ec8.jpg" title="Unstoppable Ash"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -145,7 +149,10 @@ Et c'est parti pour le numéro quatre. Cliquez ici.
 
 Cette modification est assez simple. Il existe maintenant des cartes qui vous permettent d'appuyer un type de créature (sur deux) que vous choisissez. Quels sont les choix ? Comme on pourrait s'y attendre désormais, toujours une race et une classe. D'accord, ce n'est pas une innovation renversante, mais elle fait le boulot qu'on lui demande.
 
-Ensuite, nous avons quelque chose qui a suscité quelques réactions. Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Ensuite, nous avons quelque chose qui a suscité quelques réactions. Cliquez ici.</summary>
 
 ![?](https://i.ormos.uk/96/5c/965ce0c2fe9256772994e2d7184cd67dc3bb71cc3f843727dd905345350cdde7.jpg "?")
 
@@ -155,7 +162,10 @@ Je n'ai pas de carte pour illustrer ce point parce que nous n'avons pas fait d'a
 
 Ce qui nous amène à la question : pourquoi ne l'avons-nous pas fait avec les races ? La réponse est, parce qu'il n'y a pas d'autres races à satisfaire. En fait, la seule race autre que celles déjà représentées et qui soit en nombres suffisants pour être importante est le changeforme, et nous lui avons fait un joli petit cadeau avec le Shapesharer (Partageforme). De plus, alors que **Magic** n'a pas manqué de cartes tribales dans son existence, beaucoup des classes n'ont jamais eu (ou presque) de cartes tribales qui leur soient consacrées. Nous avons décidé que *Lèveciel* serait l'occasion idéale de réparer cet oubli.
 
-Enfin, nous voici arrivés à notre carte en avant-première. Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Enfin, nous voici arrivés à notre carte en avant-première. Cliquez ici.</summary>
 
 ![Notorious Throng](https://i.ormos.uk/18/c2/18c23d0a061d32833f13d40c4f7393ada7e4b56e089b2fbcc177baca6391fa56.jpg "Notorious Throng")
 
@@ -167,15 +177,21 @@ L'autre chose importante à savoir, c'est que les cartes avec l'incursion ont le
 
 Enfin, laissez-moi répondre à la dernière question que vous devez sans doute vous poser sur le sujet. De la manière dont l'incursion est rédigée, est-il obligatoire qu'elle soit uniquement sur des cartes de gredin ? Non, la mécanique telle qu'elle a été rédigée pourrait être utilisée avec n'importe quel type de créature. (Mais une fois de plus, j'insiste, ce n'est pas le cas — seuls les gredins ont l'incursion dans *Lèveciel*.) Nous avons conçu la mécanique de manière à ce qu'elle reste suffisamment générale pour nous permettre de nous amuser quand nous la ferons revenir. (Un peu comme le bloc *L'Épopée d'Urza* a créé Recyclage ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif), même si chaque carte a le même coût de recyclage.)
 
-Et maintenant, les seules cartes liées aux classes qu'on a laissé filtrer dans *Lorwyn* débarquent à leur tour dans *Lèveciel*. Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Et maintenant, les seules cartes liées aux classes qu'on a laissé filtrer dans <em>Lorwyn</em> débarquent à leur tour dans <em>Lèveciel</em>. Cliquez ici.</summary>
 
 <table><tbody><tr><td>&#10;<div><img alt="Taurean Mauler" src="https://i.ormos.uk/c4/68/c4687dc2aff005ace93b323709a6f9f04373876b0f4f757a852d11255eb24f03.jpg" title="Taurean Mauler"></div>&#10;</td>&#10;<td>&#10;<div><img alt="Chameleon Colossus" src="https://i.ormos.uk/b2/ea/b2ea1ac61cd6443584862277c5a71fb87a31031aea3b907eddca148f1bcf6882.jpg" title="Chameleon Colossus"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Modification du changelin
 
-Comme le changelin faisait déjà largement le poids dans la première extension, il n'y avait pas grand chose à modifier pour *Lèveciel*. Les changeformes avec le changelin sont de retour, mais à part augmenter leurs nombres, il n’y avait pas grand-chose à faire. Remarquez tout de même que le Meurtrisseur du taureau et le Colosse caméléon terminent le cycle de changeformes rares commencé dans *Lorwyn* (avec Mirror Entity (Entité miroir), Shapesharer (Partageforme) et Cairn Wanderer (Vagabond des cairns)). 
+Comme le changelin faisait déjà largement le poids dans la première extension, il n'y avait pas grand chose à modifier pour *Lèveciel*. Les changeformes avec le changelin sont de retour, mais à part augmenter leurs nombres, il n’y avait pas grand-chose à faire. Remarquez tout de même que le Meurtrisseur du taureau et le Colosse caméléon terminent le cycle de changeformes rares commencé dans *Lorwyn* (avec Mirror Entity (Entité miroir), Shapesharer (Partageforme) et Cairn Wanderer (Vagabond des cairns)).
 
-Maintenant, nous pouvons enfin nous éloigner du tribal. Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Maintenant, nous pouvons enfin nous éloigner du tribal. Cliquez ici.</summary>
 
 ![Titan's Revenge](https://i.ormos.uk/45/57/4557d5eaa39a24cee061e5ef73999e692265086aa62fad16f4746c435830c594.jpg "Titan's Revenge")
 
@@ -183,7 +199,10 @@ Maintenant, nous pouvons enfin nous éloigner du tribal. Cliquez ici.
 
 Je vais commencer par dire que l'addition de la parenté ne rend pas la confrontation plus tribale qu'elle ne l'était dans *Lorwyn*. Ceci dit, ce n'est pas vraiment une mécanique tribale. La confrontation revient avec quelques nouvelles variantes. La modification la plus importante, c'est le nombre de cartes qui fonctionnent comme la Revanche du titan, en gardant la carte (genre rappel) si vous gagnez la confrontation. C'est ce qu'on a appelé le 'retour de confrontation'. Je veux aussi faire remarquer que non seulement la confrontation aide la parenté, mais que la parenté peut aussi aider la confrontation. Avec la parenté, vous regardez la carte avant de devoir la piocher, ce qui vous donne une fenêtre pour jouer un sort avec la confrontation en sachant parfaitement ce qui est au-dessus de votre deck (à condition, bien sûr, que le sort en question soit un éphémère ou une créature avec le flash).
 
-L'appui est de retour. Les changelins sont de retour. La confrontation aussi. Hmm, je me demande qui est le prochain sur la liste ? Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>L'appui est de retour. Les changelins sont de retour. La confrontation aussi. Hmm, je me demande qui est le prochain sur la liste ? Cliquez ici.</summary>
 
 ![Meadowboon](https://i.ormos.uk/c7/72/c772cf96fea52918dc1f9e27e94d2b60161d066118af1eab7cd6a19b7b35205c.jpg "Meadowboon")
 
@@ -191,7 +210,10 @@ L'appui est de retour. Les changelins sont de retour. La confrontation aussi. Hm
 
 Il faut quelques secondes pour comprendre les modifications complexes de l'évocation. Dans *Lorwyn*, les créatures avec l'évocation avaient toutes des effets 'd'arrivée en jeu'. Dans *Lèveciel*, toutes les créatures avec l'évocation ont des effets de 'départ de jeu'. Comme je le disais, il suffit de quelques secondes. Le résultat, c'est que les créatures de *Lèveciel* avec l'évocation se jouent un peu différemment. Qui devons-nous remercier pour ce changement ? Mon Némésis / le directeur des règles de **Magic** / l'ancien chroniqueur de 'Château de cartes' / le chef de culte / le super-méchant Mark Gottlieb. En fait, son cerveau fonctionne de cette manière un peu tordue.
 
-Et enfin, pour terminer, même si ce n'est pas le dernier de la classe... Cliquez ici.
+</details>
+
+<details class="reveal">
+<summary>Et enfin, pour terminer, même si ce n'est pas le dernier de la classe... Cliquez ici.</summary>
 
 <table><tbody><tr><td colspan="2">&#10;<div><img alt="Earthbrawn" src="https://i.ormos.uk/40/e1/40e13dfd0ee0196fd724a79c7a57fb6101b58ac40fdc43728260de9731ae2cc6.jpg" title="Earthbrawn"></div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<div><img alt="Hunting Triad" src="https://i.ormos.uk/82/46/8246cd1c156bc5b3c8678c481fd282276a6f60d7bae0e1f0be955b91ddc6b29f.jpg" title="Hunting Triad"></div>&#10;</td>&#10;<td>&#10;<div><img alt="Rustic Clachan" src="https://i.ormos.uk/4c/0b/4c0b7151db82b728d7d866f0045adff7978d8248116ddd58bbb961378fbed2cd.jpg" title="Rustic Clachan"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -206,6 +228,8 @@ Comme c'est une chronique sur la conception et que je n'en ai pas encore parlé,
 Quand nous découvrons qu'une mécanique a de nombreuses applications, nous nous réservons le droit de concevoir des sous-mécaniques qui ne nous obligeront pas à utiliser le nom de la mécanique dont elle est issue. C'est important pour deux raisons. La première, nous voulons êtres capables de donner une nouvelle identité aux sous-mécaniques, ce qui est difficile si on continue de réutiliser le même nom. Et deuxièmement, cela nous permet de rédiger la capacité de la manière la plus claire possible. 
 
 Alors quelle mécanique a inspiré le renfort si ce n'est pas le transfert ? Le recyclage. Oui, je considère le renfort comme une variante du recyclage. Au lieu d'avoir l’option de transformer une carte en une autre, vous pouvez la transformer en marqueurs +1/+1. Au cas où vous ne l’auriez pas remarqué, il y a un petit thème marqueurs +1/+1 dans *Lèveciel* et, en tant que grand fan des marqueurs, je voulais développer ce thème un peu plus. J'aimais l'idée du renfort parce qu'elle était simple et qu'elle permettait quand même de prendre des décisions intéressantes. Mais bon, le meilleur moyen de vous convaincre, c'est d'essayer la mécanique. Il est difficile de déterminer ce dont elle est capable sans l'utiliser en jeu.
+
+</details>
 
 C'est tout pour aujourd'hui. J'espère que cette chronique vous aura donné un avant-goût de ce qui vous attend quand vous mettrez enfin la main sur des boosters de *Lèveciel* (avec un peu de chance samedi ou dimanche aux [tournois Avant-premières](/en/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet)). Quand vous jouerez, vous comprendrez mieux comment cette extension est liée à *Lorwyn* tout en explorant de nouveaux aspects des interactions tribales et d'autres thèmes.
 

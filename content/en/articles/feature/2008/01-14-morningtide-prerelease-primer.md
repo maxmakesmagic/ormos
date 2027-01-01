@@ -157,14 +157,6 @@ render_recovery:
   labels:
   - Fistful of Force
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - Or...
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Specter[s_Shroud')
@@ -236,9 +228,12 @@ Now *Lorwyn* and *Morningtide* take the creature decisions a bit farther with tr
 
 Finally, you've got "other stuff." Creatures are important, but tricks and removal to clear the way or stop the bleeding are critical as well. Removal is the best of this stuff, but cards that return creatures to their owner's hand, or combat tricks, are fine too. Combat tricks are the cards that, as you would expect, are ideal in combat situations. Fistful of Force is a popular *Lorwyn* combat trick for example; it's good for keeping your creature alive or having a guy deal lots of trample damage. While these spells can be powerful and splashy, creatures really are your bread-and-butter cards in Sealed Deck. There are no hard rules on the subject, but generally your nonland cards should be at least two-thirds creatures, with the remaining reserved for growth effects, countermagic, removal, etc. Of course those numbers get a little skewed with cards that are both creatures *and* tricks. *Morningtide* offers a number of such creatures, like today's preview card. It's a goodie. 
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 ![](https://i.ormos.uk/76/ee/76ee652db958d21c57127e8ff150eb98529a98c69a56f0353d90db68bcf37425.jpg)
+
+</details>
 
 <table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>Reinforce: Official Rules</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p> Reinforce is an activated ability you can play from your hand. The official rules for reinforce are as follows:</p>&#10;<p>502.77. Reinforce</p>&#10;<p>502.77a Reinforce is an activated ability that functions only while the card with reinforce is in a player's hand. &quot;Reinforce N--[cost]&quot; means &quot;[Cost], Discard this card: Put N +1/+1 counters on target creature.&quot;</p>&#10;<p>*Reinforce is an activated ability you can play any time you could play an instant as long as the card with reinforce is in your hand.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -256,13 +251,19 @@ Burrenton Bombadier + Kinsbaile Borderguard = More damage and more Kithkin. Rais
 
 ![Burrenton Bombardier + Kinsbailer Borderguard = Raise the Alarm!](https://i.ormos.uk/56/22/562203b0e954338f5734f507660c9c72e3223bb012875d4fd5ecc9570768f99f.jpg)
 
-Or...
+<details class="reveal">
+<summary>Or...</summary>
 
 ![Burrenton Bombardier + Hunter of Eyeblights = TARGET ACQUIRED](https://i.ormos.uk/71/44/7144c9554b0f7fd28f7acdbc920bfeffb0aca9889b33b52dc32e18c9da563502.jpg)
 
-Or...
+</details>
+
+<details class="reveal">
+<summary>Or...</summary>
 
 ![Burrenton Bombardier + Ashling the Pilgrim = Kaboom! (the sound effect, not the card)](https://i.ormos.uk/23/2a/232a2c4e98dd40ee8a560d1053596a3447c27512c9f37065f1294782d8064075.jpg)
+
+</details>
 
 You can find your local Prerelease location [here](/en/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet) (and watch the **Magic** Arcana slot for an even better way to find a Prerelease near you). All you need to do is show up, and if you haven't yet, register with the DCI for your personal DCI number. It's completely free to sign up, and you get some cool rewards for being a tourney going player. Again, the judges or tournament staff will be happy to set you up if you have any questions. In the meantime make sure to check out the *Morningtide* [downloadable rules primer](https://media.ormos.uk/1e/ad/1eaddb34059412098a5dafa82554b4efc6ed542125044e027920f6c3c52bdf0c.doc), a great resource that walks you through the set's mechanics using specific cards as examples. It's a great way to learn more about the set while also finding out in advance the kinds of rules interactions you'll want to be aware of. 
 

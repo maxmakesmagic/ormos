@@ -61,13 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Don't wake it up
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -184,9 +177,12 @@ How do adventurers usually end up waking a sleeping Dragon? They go prowling ins
 
   
 
-Here's my friend. *Don't wake it up*.
+<details class="reveal">
+<summary>Here's my friend. <em>Don't wake it up</em>.</summary>
 
-![](https://i.ormos.uk/4e/4a/4e4a45d4f302b4ed7dbd4bea0bf58f9e6399e5c0156b115a4e61c703ed91436f.jpg) 
+![](https://i.ormos.uk/4e/4a/4e4a45d4f302b4ed7dbd4bea0bf58f9e6399e5c0156b115a4e61c703ed91436f.jpg)
+
+</details>
 
   
  

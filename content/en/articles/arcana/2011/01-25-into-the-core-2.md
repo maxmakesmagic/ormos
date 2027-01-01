@@ -61,13 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to see what's being destroyed
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -90,10 +83,14 @@ What's happening in this card is that the Phyrexians have created a gigantic hol
 
 Into the Core | Art by [Whit Brachna](https://web.archive.org/web/20110125000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22whit+brachna%22])
 
-Now, do you see anything familiar in this piece? Maybe something that the Phyrexians might consider enough of a threat that they'd need to resort to this kind of overkill? Click here to see what's being destroyed!
+Now, do you see anything familiar in this piece? Maybe something that the Phyrexians might consider enough of a threat that they'd need to resort to this kind of overkill? <a href="#reveal-hidden1">Click here to see what's being destroyed</a>!
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/be/79/be7935a151eaab6bc363780e7b82cd281e503e01cf9ca47fbcd544eddfd073a1.jpg) 
 
 Darksteel Juggernaut | Art by [Randis Albion](https://web.archive.org/web/20110125000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22randis+albion%22])
 
  ![Darksteel Juggernaut](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Darksteel%20Juggernaut&options=)
+
+</div>

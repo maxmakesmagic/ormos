@@ -109,13 +109,6 @@ render_recovery:
   occurrences: 2
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal the answer
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('Blood_Pet','tempest')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -155,9 +148,9 @@ It’s not just the art of *Planar Chaos*’s timeshifted cards that look back i
 
 And Jim Nelson looked at an older piece for Muck Drubb, too—this time not for a direct mechanical link at all, but rather a similar composition and mood. Can you see the resemblance to a creature from **Magic**’s past? 
 
-Reveal the answer.  
-  
+<details class="reveal">
+<summary>Reveal the answer.</summary>
 
-  
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/37/b9/37b92d76ad2bb211dca0d842dd027a0790bac53426de99a69c63bf08341e7ddb.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Muck Drubb" src="https://i.ormos.uk/a6/15/a615bbdc05037cbaf5f6b01bb2d1157782df5c467a4e17ab0c332f88aa5a7f17.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/tempest/Blood_Pet.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Muck Drubb" src="https://i.ormos.uk/a6/15/a615bbdc05037cbaf5f6b01bb2d1157782df5c467a4e17ab0c332f88aa5a7f17.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+</details>

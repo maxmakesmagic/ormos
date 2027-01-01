@@ -243,13 +243,6 @@ render_recovery:
   labels:
   - Wild Ricochet
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 14
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Herbal_Poultice')
@@ -1446,41 +1439,53 @@ The internet connection in my new house is shockingly bad meaning it's really a 
 
 [![Pack 1 -- Click to enlarge](https://i.ormos.uk/1f/d8/1fd856e8d5775b7fdc1ab89bd2bf81ebfd9a107862e4e68aee85ee3c1d694dce.jpg)](https://i.ormos.uk/06/b3/06b33d6da1b6e4b8154a62e6594f4c9944189d748be23b1e0c76e7c3c2c483b8.jpg)Stonybrook Angler, Dreamspoiler Witches, Tarfire, Kinsbaile Balloonist, Streambed Aquitects, Axegrinder Giant, Kithkin Greatheart, Wellgabber Apothecary, Gilt-Leaf Seer, Boggart Birth Rite, Zephyr Net, Faerie Tauntings, Thorntooth Witch, Flamekin Harbinger, Wild Ricochet
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 No real strength here. A couple of Merfolk and a good Faerie card, but for now I am happy to take the strongest, most flexible card and keep my options open.
 
 Pick: Tarfire
 
+</details>
+
 **Pack 1, Pick 2**
 
 Tarfire, Herbal Poultice, Kithkin Greatheart, Oakgnarl Warrior, Hornet Harasser, Elvish Branchbender, Amoeboid Changeling, Kinsbaile Skirmisher, Lace with Moonglove, Kithkin Harbinger, Sylvan Echoes, Seedguide Ash, Secluded Glen, Forest
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Nothing else falls into the same category as the Tarfire and it's very easy to follow a first pick with a duplicate. Interestingly, if it wasn't here, I would pick the Secluded Glen over the Seedguide Ash and the Kithkin Harbinger as it leaves me with more options. 
 
 Pick: Tarfire
 
+</details>
+
 **Pack 1, Pick 3**
 
 Fistful of Force, Quill-Slinger Boggart, Surge of Thoughtweft, Cloudcrown Oak, Tarfire, Zephyr Net, Scarred Vinebreeder, Gilt-Leaf Seer, Protective Bubble, Ingot Chewer, Hoarder's Greed, Lammastide Weave, Ethereal Whiskergill
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 The two four-drops here are great cards but they're both inferior to the removal, and three of a kind is always fun.
 
 Pick: Tarfire
 
+</details>
+
 **Pack 1, Pick 4**
 
 Leaf Gilder, Boggart Sprite-Chaser, Thieving Sprite, Kinsbaile Balloonist, Whirlpool Whelm, Adder-Staff Boggart, Goldmeadow Dodger, Faerie Trickery, Nightshade Stinger, Blades of Velis Vel, Flamekin Spitfire, Vivid Crag
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Looking back at this draft, I make a mistake here. The options are Kinsbaile Balloonist, Flamekin Spitfire, and Vivid Crag. I used to think the Balloonist was a solid card, but I've been pretty disappointed with it recently as it is seldom that there's a good enough guy to lift with it and it's a bit fragile. I've still not had enough experience with the Spitfire but, apart from having a great name, it really is a solid card and better than the Balloonist. At this point though, I've three Tarfires so in order to both maximize the chances of the Taxfires making my final deck and increasing the chances of any other splash I might wind up with, I should pick the Vivid land. However, when I did this draft, I thought that the white creature was pretty good.
 
 Pick: Kinsbaile Balloonist
+
+</details>
 
 **Pack 1, Pick 5**
 
@@ -1494,11 +1499,14 @@ Pick: Axegrinder Giant
 
 Battlewand Oak, Hurly-Burly, Plover Knights, Paperfin Rascal, Runed Stalactite, Triclopean Sight, Nightshade Stinger, Faultgrinder, Faerie Trickery, Arbiter of Knollridge
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 With the simple Axegrinder Giant last pick, I'm already beginning to think Giants. Battlewand Oak is the card to signal going Treefolk but I don't like them and there are two better cards. Plover Knights are amazing but I have a soft spot for the Arbiter of Knollridge. Jelger Wiegersma first turned me onto it. It doesn't cost too much if you have some Stinkdrinker Daredevils, but even without, it's a massive body that will turn the game around and often, if you were losing, gain you a lot of life. When you have it in your hand early, it allows you to sculpt almost the perfect game plan where you are in no hurry to race. It's better in Merfolk or splashed in Faeries as they tend to be further behind, but it's no slouch in red-white.
 
 Pick: Arbiter of Knollridge
+
+</details>
 
 **Pack 1, Pick 7**
 
@@ -1562,21 +1570,27 @@ This draft got off to a great start with the triple Tarfire. Most people seem to
 
 [![Pack 2 -- Click to enlarge](https://i.ormos.uk/77/9b/779b88f952e2f748c8ee20306b92fed34af63851e0552dbe5ff08c702a6a3719.jpg)](https://i.ormos.uk/da/15/da155abcf9ac1dcaaf3d6a9efd2d756d6b1618a733b6fd5bea6f319db3dd2392.jpg)Mulldrifter, Lowland Oaf, Lignify, Weed Strangle, Kithkin Healer, Bog Hoodlums, Judge of Currents, Inkfathom Divers, Needle Drop, Soaring Hope, Turtleshell Changeling, Elvish Harbinger, Thundercloud Shaman, Surgespanner, Militia's Pride
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Exactly the card I wanted to open. Militia's Pride is very powerful, and Mulldrifter can almost always be splashed, but neither are as powerful as Thundercloud Shaman.
 
 Pick: Thundercloud Shaman
 
+</details>
+
 **Pack 2, Pick 2**
 
 Whirlpool Whelm, Leaf Gilder, Adder-Staff Boggart, Wispmare, Streambed Aquitects, Consuming Bonfire, Nightshade Stinger, Faultgrinder, Faerie Trickery, Warren-Scourge Elf, Lairwatch Giant, Vivid Marsh, Shriekmaw, Familiar's Ruse
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 I always find is hard to believe people can pass a Shriekmaw, but it is often correct do so—when you're not in black and you have no fixers and there's first-pick removal in your colours. I snap it up here and hope to get the fixers to play it, but I only sacrificed a Consuming Bonfire to give this very powerful option. Note that it would have been even better had I correctly picked the Vivid Crag in the first pack.
 
 Pick: Shriekmaw
+
+</details>
 
 **Pack 2, Pick 3**
 
@@ -1588,21 +1602,27 @@ Pick: Giant Harbinger
 
 Glimmerdust Nap, Warren Pilferers, Soulbright Flamekin, Kithkin Daggerdare, Surge of Thoughtweft, Lace with Moonglove, Blind-Spot Giant, Exiled Boggart, Heal the Scars, Kithkin Harbinger, Sylvan Echoes, Guardian of Cloverdell
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 When you go Giants there are two routes that you can take. One is the more aggressive route where Blind-Spot Giants, Avian Changelings and Kithkin Greathearts comprise most of your team. With three tempo-generating Tarfires in my pile, this was the route I wanted to take. It seldom comes together, though, and you normally end up with several Daredevil and big giants, but this is not really a problem. Giant's Ire is also very powerful in the aggressive version, especially when it only costs two mana. Warren Pilferers is often a pick to consider once you have a Shriekmaw, but I'm already chockablock with five drops, as is the nature of this format, and the three-mana giant is what I need.
 
 Pick: Blind-Spot Giant
 
+</details>
+
 **Pack 2, Pick 5**
 
 Wanderer's Twig, Avian Changeling, Bog-Strider Ash, Mudbutton Torchrunner, Springleaf Drum, Amoeboid Changeling, Spring Cleaning, Exiled Boggart, Shields of Velis Vel, Glen Elendra Pranksters, Incandescent Soulstoke
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 If your Giant draft heads towards the slower version, then Mudbutton Torchrunner is exactly what you want. He's a great card anyway and would get picked here if it weren't for the phenomenal Avian Changeling. The Wanderer's Twig doesn't even get considered here, because as great as Shriekmaw is, it's not worth sacrificing a good pick to squeeze him into the deck as a splash. I have a feeling the deck is going to pan out well regardless, as a solid two-colour deck with a plethora of late drops, so it will hardly be missed.
 
 Pick: Avian Changeling
+
+</details>
 
 <figure class="card-frame"><a><img alt="Oblivion Ring" src="https://i.ormos.uk/26/56/26565174e22bf4f13f2b4d9a29f89062b44377ef4d0906549a6e31b86a9b9036.jpg"></a></figure>
 
@@ -1610,11 +1630,14 @@ Pick: Avian Changeling
 
 Oblivion Ring, Herbal Poultice, Oakgnarl Warrior, Hornet Harasser, Ponder, Bog Hoodlums, Protective Bubble, Fire-Belly Changeling, Summon the School, Harpoon Sniper
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Well this is a pleasant surprise. I passed a late Plover Knights in the first pack but that was about the only good white card that made it through me. I guess there must have been a foil one in the pack or just a lot of great picks for it to make it to me this late.
 
 Pick: Oblivion Ring
+
+</details>
 
 **Pack 2, Pick 7**
 
@@ -1640,11 +1663,14 @@ Pick: Lowland Oaf
 
 Adder-Staff Boggart, Streambed Aquitects, Faultgrinder, Warren-Scourge Elf, Lairwatch Giant, Familiar's Ruse
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 No real reason to favour the Giant to the Goblin in this pack. I have plenty of both early and late game, but I feel I am more likely to board in the six-drop in a slow or mirror match.
 
 Pick: Lairwatch Giant
+
+</details>
 
 **Pack 2, Pick 11**
 
@@ -1698,11 +1724,14 @@ Pick: Stinkdrinker Daredevil
 
 Weed Strangle, Woodland Changeling, Springleaf Drum, Kithkin Healer, Footbottom Feast, Skeletal Changeling, Shields of Velis Vel, Fire-Belly Changeling, Elvish Branchbender, Prowess of the Fair, Merrow Harbinger, Harpoon Sniper
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Well, those first three picks certainly didn't require any thought. I've already mentioned how good Springleaf Drum is, but, despite picking it, I actually think it was a mistake in this deck. I was a little too focused on trying to still squeeze the Shriekmaw in, I think. I like the Drum in Giant decks as it lets your filler two drops help accelerate you to your fat giants if you don't draw the Daredevil. However, this deck's curve is so solid that I would rather curve out aggressively than accelerate. I also want to maximize the chances of getting powerful Blind-Spot Giant draws. To this end, I think Fire-Belly Changeling was the correct pick.
 
 Pick: Springleaf Drum
+
+</details>
 
 <figure class="card-frame"><a><img alt="Kinsbaile Balloonist" src="https://i.ormos.uk/fe/f1/fef104c05026130c740abccdedb6b8845a9d9cbab7df5e980a92714509226fd0.jpg"></a></figure>
 
@@ -1716,11 +1745,14 @@ Pick: Kinsbaile Balloonist
 
 Boggart Loggers, Runed Stalactite, Inner-Flame Acolyte, Neck Snap, Spellstutter Sprite, Black Poplar Shaman, Elvish Eulogist, Caterwauling Boggart, Knight of Meadowgrain, Vivid Creek
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 Several strong card to choose from here. Runed Stalactite is a card that almost never makes my decks these days, but in Giants it really helps the aggressive version by powering up the Greathearts and Blind-Spots. However, the other two cards to consider are better. Neck Snap is a card that I find getting worse and worse. It is always completely obvious whenever my opponents have it, which means about the only time it is actually good is when it's in a deck with lots of counters and flash guys (read: splashed in a Faerie deck). The four-drop is looking very heavy so far and I have plenty of removal so I don't want it. The Knight of Meadowgrain, on the other hand, fits the deck perfectly. It provides me with some solid early aggression and gains me life if I'm mana-screwed to survive until my big Giants can take over.
 
 Pick: Knight of Meadowgrain
+
+</details>
 
 **Pack 3, Pick 7**
 
@@ -1732,11 +1764,14 @@ Pick: Blind-Spot Giant
 
 Kinsbaile Balloonist, Paperfin Rascal, Boggart Sprite-Chaser, Hunt Down, Triclopean Sight, Nath's Buffoon, Caterwauling Boggart, Burrenton Forge-Tender
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
 This is the kind of pick which shows how I've improved as a drafter in the time since this draft. I already have too many Balloonists and four-drops and even as I picked it I knew it would be nestling in the sideboard and that I was picking it just to stop others from flying over me. But I have three Tarfire and plenty of other removal if this is the case. I should've picked the Burrenton Forge-Tender for my sideboard in case I play against a very aggressive Goblin deck.
 
 Pick: Kinsbaile Balloonist
+
+</details>
 
 **Pack 3, Pick 9**
 

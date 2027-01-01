@@ -51,13 +51,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -79,9 +72,13 @@ The Daily MTG Podcast is now on iTunes! You can visit its page [right here](http
 > *   [**Episode 7 - "*Gatecrash* Crashing Down Around Us"**](https://media.ormos.uk/d6/77/d6779b489a659aa59e5ac5a21b70b939744fbefe0b3be280fc5b2a04af9f84cc.mp3) : *(51:11)* Tifa, Mike, and Trick catch up about what they did over the holidays before bringing Mark Rosewater into the studio and talking all about *Gatecrash*, exploring the mechanics and diving into some of the awesome things which await the players!
 >      (18 MB)
 > 
->     Click here to see Undercity Plague.
+>     <a href="#reveal-hidden1">Click here</a> to see Undercity Plague.
 
-![](https://i.ormos.uk/e0/d5/e0d5269442e880989b70bacd5f0ec5ab50008e566c39fa4539c78c216c04d6f6.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/e0/d5/e0d5269442e880989b70bacd5f0ec5ab50008e566c39fa4539c78c216c04d6f6.jpg)
+
+</div>
 
   
  

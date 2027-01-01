@@ -73,13 +73,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - reveal the answers
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Skyship_Weatherlight')
@@ -242,7 +235,9 @@ When you click on an autocard link for a *Tenth Edition* card in a **magicthegat
 
 ### Legacy Weapon Answers
 
-[Last week](/en/articles/arcana/2007/07-10-the-legacy-weapon) we looked at the new Tenth Edition art of Legacy Weapon, in which Terese Nielsen embedded many, many of the Legacy artifacts into one piece of art. Today we reveal the answers.
+[Last week](/en/articles/arcana/2007/07-10-the-legacy-weapon) we looked at the new Tenth Edition art of Legacy Weapon, in which Terese Nielsen embedded many, many of the Legacy artifacts into one piece of art. Today we <a href="#reveal-1">reveal the answers</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 There were seventeen Legacy artifacts shown in the piece. How many did you catch? Mouse over the image to see the answers.
 
@@ -265,3 +260,5 @@ There were seventeen Legacy artifacts shown in the piece. How many did you catch
 15.  Power Matrix
 16.  Mightstone (embedded in one of the eye sockets of Urza's head)
 17.  Weakstone (ditto)
+
+</div>

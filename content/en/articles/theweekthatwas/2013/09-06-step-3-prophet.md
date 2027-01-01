@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Prophet
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -113,13 +106,17 @@ I have been thinking about how to best exploit this week's preview card and I ha
 
 > Step 1: Play a Simic deck.  
 >  Step 2: ????  
->  Step 3: Prophet
+>  Step 3: <a href="#reveal-hidden1">Prophet</a>
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/14/78/1478f223b842a551e37a46b39b858a525c418432458784e9e47d21a891d94c58.jpg) 
 
   
 
-Wow! I love this card and I expect that it will see Standard play—not to mention going right into my Commander deck. Let's try and answer some of those question marks in Step 2 and see what the future might hold for the Prophet of Kruphix. At first glance, the card it is most reminiscent of is Seedborn Muse, a card famously played by Katsuhiro Mori in [the finals of the 2005 World Championships](/en/events/2005/worlds05/final-convoluted-chaos-crowns-champion) but not one that has been a major player outside of Commander. So what makes the Prophet better? The Yeva-like ability to play creatures as if they had flash. 
+Wow! I love this card and I expect that it will see Standard play—not to mention going right into my Commander deck. Let's try and answer some of those question marks in Step 2 and see what the future might hold for the Prophet of Kruphix. At first glance, the card it is most reminiscent of is Seedborn Muse, a card famously played by Katsuhiro Mori in [the finals of the 2005 World Championships](/en/events/2005/worlds05/final-convoluted-chaos-crowns-champion) but not one that has been a major player outside of Commander. So what makes the Prophet better? The Yeva-like ability to play creatures as if they had flash.
+
+</div>
 
 I love playing Simic decks with some counter magic and this is exactly the type of card that type of deck desperately needs. It lets you play against a control deck with board sweepers by recovering a turn after a Supreme Verdict by playing this card and then untapping with mana up for a Syncopate, Spell Rupture, Negate, or Gainsay for your opponent's Detention Sphere. You can then play your Kalonian Hydra at the end of your opponent's turn, untap, and play REDACTED, REDACTED, and attack with everyone to attack for a staggering REDACTED. 
 

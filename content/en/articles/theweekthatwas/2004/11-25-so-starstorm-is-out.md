@@ -75,13 +75,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to see deck list
-  occurrences: 3
 ---
 Wizards of the Coast is out of the office for the Thanksgiving holiday, and will return with new articles beginning Monday, 11/29. In case you missed it, what follows is the article that ran in this slot last week. In the meantime, we'll still be running new content in Card of the Day, **Magic** Arcana, and Ask Wizards. 
 
@@ -166,7 +159,8 @@ I can give you a couple of hints about the decks to help you puzzle them out.
 </div>
 </section>
 
-Click here to see deck list
+<details class="reveal">
+<summary>Click here to see deck list</summary>
 
 <section class="archive-deck" data-deck id="gatherer_consultation_i">
 <h2>Gatherer Consultation I</h2>
@@ -214,6 +208,8 @@ Click here to see deck list
 </div>
 </section>
 
+</details>
+
 Or how about this famous decklist…?
 
 <section class="archive-deck" data-deck id="gatherer_consultation_ii">
@@ -248,7 +244,8 @@ Or how about this famous decklist…?
 </div>
 </section>
 
-Click here to see deck list
+<details class="reveal">
+<summary>Click here to see deck list</summary>
 
 <section class="archive-deck" data-deck id="gatherer_consultation_ii">
 <h2>Gatherer Consultation II</h2>
@@ -303,6 +300,8 @@ Click here to see deck list
 </div>
 </section>
 
+</details>
+
 Of course if you were especially greedy -- as I am often accused of being by Mike Flores -- you could play with eight Consultations and have twice the brokenness! I might even try resurrecting this deck for some fun casual games.
 
 <section class="archive-deck" data-deck id="gatherer_consultation_iii">
@@ -336,7 +335,8 @@ Of course if you were especially greedy -- as I am often accused of being by Mik
 </div>
 </section>
 
-Click here to see deck list
+<details class="reveal">
+<summary>Click here to see deck list</summary>
 
 <section class="archive-deck" data-deck id="gatherer_consultation_iii">
 <h2>Gatherer Consultation III</h2>
@@ -390,6 +390,8 @@ Click here to see deck list
 </div>
 </div>
 </section>
+
+</details>
 
 Now I realize that [Polluted Delta](https://web.archive.org/web/20041125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) is a million times better than [Bad River](https://web.archive.org/web/20041125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bad+River) but I was trying to avoid any duplicates among the artists and my original list featured Therese Nielsen in the land slot over Alexander. In talking to Mike Flores about the decklist he guided me away from that plan, “I can't imagine you would want to play a land that comes into play tapped in a Consultation deck just because it has the same artist as another card in the deck!” Hence the Rob Alexander duplication.
 

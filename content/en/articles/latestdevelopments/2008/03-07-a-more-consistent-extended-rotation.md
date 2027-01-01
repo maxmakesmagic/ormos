@@ -111,13 +111,6 @@ render_recovery:
   - Disenchant
   - Words of Wind
   occurrences: 18
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -238,9 +231,12 @@ The details of the next block's Extended rotation will always be available and u
 
 We haven't changed the Extended rotation policy since May 2002. I won't say we'll never change it again, but I would expect this rotation policy to last at least that long, which takes us up through 2014 and beyond. If anyone has early predictions about which Extended decks will be good in 2014, send them my way!
 
-As for myself, I have an early prediction of a card I'm pretty sure will be highly playable in Extended of 2014. Click here to see it and decide if you agree: 
+<details class="reveal">
+<summary>As for myself, I have an early prediction of a card I'm pretty sure will be highly playable in Extended of 2014. Click here to see it and decide if you agree:</summary>
 
- ![Forest](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Forest&options=) 
+![Forest](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Forest&options=)
+
+</details>
 
 ### Last Week
 

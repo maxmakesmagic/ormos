@@ -75,13 +75,6 @@ archive_source:
   template: classic_asp
   sha256: 93bcd0ae861c306c4891b6f36d61f7b12cb8481fb3fb691c26e583f292281977
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - one click away
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Junktroller')
@@ -709,9 +702,13 @@ Welcome to House of Cards! Those of you looking to see a *Time Spiral* preview a
 
 There were rumours, corroborated by **Magic** novelist Jeff Grubb, that this particular character had a bit of a sibling rivalry going on … with his brother! I'm not sure how it started (probably with a girlfriend-stealing), but things got so heated between the two that their rivalry quickly escalated into a full-blown war. The Brothers' War. If I remember correctly, the tale goes that the brothers, unknown to their divorced parents, meet at a summer camp. Products of single parent households, they switch places (surprise!) so as to meet the parent they never knew, and then contrive to reunite them. I might have that story confused with something else.
 
-While Urza, his millionaire-playboy brother, was dabbling in real estate, developing fashionable eye-wear, and chilling in a hot tub, Mishra was hard at work maintaining the family business. The younger, blonder Urza, full of rage and guilt, and jealous of all the attention given to Mishra, could often be seen exclaiming exasperatedly, “Mishra, Mishra, Mishra!” It's been a long time, but today we finally get to see the man in the flesh. Which one of the brothers am I going to preview? More importantly, which one will win the affections of Sabrina? The answer is but one click away. 
+While Urza, his millionaire-playboy brother, was dabbling in real estate, developing fashionable eye-wear, and chilling in a hot tub, Mishra was hard at work maintaining the family business. The younger, blonder Urza, full of rage and guilt, and jealous of all the attention given to Mishra, could often be seen exclaiming exasperatedly, “Mishra, Mishra, Mishra!” It's been a long time, but today we finally get to see the man in the flesh. Which one of the brothers am I going to preview? More importantly, which one will win the affections of Sabrina? The answer is but <a href="#reveal-1">one click away</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![](https://i.ormos.uk/e8/0a/e80a6e15d0add54197d54eb665886b8767b9a365e90ef15c6449de5a8761a952.jpg)
+
+</div>
 
 You might recognize him from such widgets as the *Time Spiral* Orb of Insight. The guy keeps himself in shape, that's for sure. Probably been working out at Mishra's Gym. As a 4/4 for four mana, he's already above-average (especially for a U/B/R creature). But it's the ability that'll make your jaw drop. (*Note: If your jaw actually dropped, consult a physician.*) 
 

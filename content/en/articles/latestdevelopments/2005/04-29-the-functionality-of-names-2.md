@@ -157,13 +157,6 @@ render_recovery:
   labels:
   - Hisoka's Guard
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here for the answers.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Possessed_Portal')
@@ -332,7 +325,8 @@ Our creative team generally tries to avoid situations like these, but there are 
 9.   Hidden Ancients, Hidden Gibbons, Hidden Stag, Hidden Horror, Hidden Predators
 10.  Gemstone Mine; Howling Mine; Orcish Mine; Urza's Mine; Mine, Mine, Mine!
 
-Click here for the answers.
+<details class="reveal">
+<summary>Click here for the answers.</summary>
 
 ### Answers:
 
@@ -348,6 +342,8 @@ Click here for the answers.
 8.   Unlike the others listed, Guardian Angel is not a creature, but instead a damage prevention spell from Alpha. Garfield dropped the ball with that card name.
 9.   In *Urza's Saga*, “Hidden” meant “green enchantment that your opponent may or may not turn into a creature.” In *Weatherlight*, it apparently meant “giant 4/4 black slimy thing,” which is what Hidden Horror is.
 10.  If you were thinking something about lands or artifacts, you're wrong. There is in fact no correlation between these five cards at all.
+
+</details>
 
 ### Last Week's Poll:
 

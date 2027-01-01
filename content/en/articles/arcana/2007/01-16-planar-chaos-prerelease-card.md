@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2013-07-02 09:04:53+00'
   template: aspx
   sha256: 41e2782359adfd8e2b1a186ed54c6dac0cfc9e26c50c7f1108ac681e8bce3260
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - get set
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg)
 
@@ -93,11 +86,14 @@ render_recovery:
 
 The *Planar Chaos* prerelease: Leave your expectations at the door. (Look for the convenient expectation-receptacle near the main entrance of a venue near you.)
 
-It’s time to reveal the prerelease card, so get set:
+<details class="reveal">
+<summary>It’s time to reveal the prerelease card, so get set:</summary>
 
 ![](https://i.ormos.uk/08/b7/08b7aa7d9735b950662a434ccfe2d4526d927ddaca07f9aef9ddd69b9f9be750.jpg)  
  *Planar Chaos prerelease card* 
 
 Mmm… dragon. Mmm… mass creature kill. Mmm… white \*spit-take\* damage ability.
+
+</details>
 
 The *Planar Chaos* worldwide [prerelease events](https://web.archive.org/web/20130219105155/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/planarchaos) begin Saturday, January 20th.

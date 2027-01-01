@@ -86,14 +86,6 @@ render_recovery:
   labels:
   - Wrath of God
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - See answer
-  - Hide answer
-  occurrences: 6
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Ivory_Tower')
@@ -121,6 +113,6 @@ In this week's feature article, Monty Ashley celebrates the ten-year anniversary
 
 Today's Magic Arcana tests your knowledge of old-timer **Magic** art. Each of these closeups are from cards used in the final match of the first World Championships. Click "See answer" to reveal each card.
 
-<table><tbody><tr><td>&#10;<h3>#1</h3><img src="https://i.ormos.uk/6f/e2/6fe2496d648ef212827005aa2859007ec1cd4c409aadfe21b8fc3801ebf0a31e.jpg"><p><a>See answer</a> | <a>Hide answer</a></p>&#10;</td>&#10;<td>&#10;<div id="q1"><figure class="card-frame"><a><img alt="Ivory Tower" src="https://i.ormos.uk/1d/f9/1df96dbbe3665666189d0ef4e467d81aec114766c80afd8560d64918ec3e3c44.jpg"></a></figure>&#10;</div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<h3>#2</h3><img src="https://i.ormos.uk/c9/16/c916c378353d29d278057a480ca50a990301e816493b63d77119938dbe274e3d.jpg"><p><a>See answer</a> | <a>Hide answer</a></p>&#10;</td>&#10;<td>&#10;<div id="q2"><figure class="card-frame"><a><img alt="Whirling Dervish" src="https://i.ormos.uk/48/38/48388628712d4fafed9483439b90c666370bc4b634c723a6b4c39ac0aee68169.jpg"></a></figure>&#10;</div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<h3>#3</h3><img src="https://i.ormos.uk/ca/a8/caa83b147492cb2c25994ed8c77117e56256b474741d8238c93336789dcd9bac.jpg"><p><a>See answer</a> | <a>Hide answer</a></p>&#10;</td>&#10;<td>&#10;<div id="q3"><figure class="card-frame"><a><img alt="Stasis" src="https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg"></a></figure>&#10;</div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<h3>#1</h3><img src="https://i.ormos.uk/6f/e2/6fe2496d648ef212827005aa2859007ec1cd4c409aadfe21b8fc3801ebf0a31e.jpg"><p><a href="#q1">See answer</a> | <a href="#q1" data-hide="q1">Hide answer</a></p>&#10;</td>&#10;<td>&#10;<div data-reveal="closed" id="q1"><figure class="card-frame"><a><img alt="Ivory Tower" src="https://i.ormos.uk/1d/f9/1df96dbbe3665666189d0ef4e467d81aec114766c80afd8560d64918ec3e3c44.jpg"></a></figure>&#10;</div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<h3>#2</h3><img src="https://i.ormos.uk/c9/16/c916c378353d29d278057a480ca50a990301e816493b63d77119938dbe274e3d.jpg"><p><a href="#q2">See answer</a> | <a href="#q2" data-hide="q2">Hide answer</a></p>&#10;</td>&#10;<td>&#10;<div data-reveal="closed" id="q2"><figure class="card-frame"><a><img alt="Whirling Dervish" src="https://i.ormos.uk/48/38/48388628712d4fafed9483439b90c666370bc4b634c723a6b4c39ac0aee68169.jpg"></a></figure>&#10;</div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<h3>#3</h3><img src="https://i.ormos.uk/ca/a8/caa83b147492cb2c25994ed8c77117e56256b474741d8238c93336789dcd9bac.jpg"><p><a href="#q3">See answer</a> | <a href="#q3" data-hide="q3">Hide answer</a></p>&#10;</td>&#10;<td>&#10;<div data-reveal="closed" id="q3"><figure class="card-frame"><a><img alt="Stasis" src="https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg"></a></figure>&#10;</div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 How well did you do?

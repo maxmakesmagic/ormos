@@ -239,13 +239,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 ---
 * * *
 
@@ -364,7 +357,8 @@ Mark Rosewater
 
 Last week, all of the site’s authors were scrambled, and every article was attributed to a mysterious figure known only as [The Mimic](/en/authors/the-mimic-2e90cacf). (Click The Mimic’s name to read last week’s articles, if you missed them.)
 
-Last week’s articles have all been updated with the answers in hidden text at the bottom, but if you want to know all the answers at once, click here.
+<details class="reveal">
+<summary>Last week’s articles have all been updated with the answers in hidden text at the bottom, but if you want to know all the answers at once, click here.</summary>
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)
 
@@ -432,6 +426,8 @@ Last week’s articles have all been updated with the answers in hidden text at 
 ![](https://i.ormos.uk/16/05/16053b7b64b9e7e5aa81d46a9f7443e364df99c959f8bc26ce8f2d50e0a65053.jpg)
 
 [The Week That Was](/en/articles/theweekthatwas/2008/07-25-any-given-tuesday) was written by Swimming with Sharks author Mike Flores!
+
+</details>
 
   
   

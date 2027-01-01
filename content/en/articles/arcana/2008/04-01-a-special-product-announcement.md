@@ -77,16 +77,6 @@ archive_source:
   template: classic_asp
   sha256: a0d33b7655c84be727f6174a25fdec79761606369389703bbb238e72aedcf518
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - It must be September 19, 2008!
-  - Click here
-  - Show the Ninja deck!
-  - Show the Pirates decklist!
-  occurrences: 7
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('City_of_Shadows')
@@ -854,7 +844,8 @@ It’s bad enough you had to walk the plank, but then you died five times before
 
 </div>
 
-It must be September 19, 2008!
+<details class="reveal">
+<summary>It must be September 19, 2008!</summary>
 
 ![](https://i.ormos.uk/a6/a9/a6a9191e0f07e59cc5511a8f937d4e2e8c7343d06443c6fe8e367e5586ed6f2d.jpg)
 
@@ -862,19 +853,31 @@ Get ready to settle the ultimate rivalry, **Magic** style, with *Duel Decks: Pir
 
 With such awesome power in your hands, who will you choose? Will it be those elusive masters of fear and subterfuge? Across the entire known Multiverse, only one ninja has risen to legendary status. (Well, only one *blue* ninja, so obviously you’re going with that one rather than settle for some second-rate leader.) Choose the path of the ninja and this legendary villain shall lead your shadowy forces. 
 
-Click here to reveal him in all his special promo awesomeness!
+<a href="#reveal-div2">Click here</a> to reveal him in all his special promo awesomeness!
+
+</details>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![Higure the Still Wind](https://i.ormos.uk/f0/2e/f02ea2f7cdde53a4d02c355d9a35c2c6619722a90a678474e42eee6618f115ab.jpg "Higure the Still Wind")
 
 What’s that you say, there are *two* (blue) pirates of legendary status? Good point!
 
-Click here to reveal the other alternate art promo that will lead your treacherous ninja forces to ultimate victory.
+<a href="#reveal-div3">Click here</a> to reveal the other alternate art promo that will lead your treacherous ninja forces to ultimate victory.
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![Mistform Ultimus](https://i.ormos.uk/a8/b6/a8b657f576c7c9fe3d0f29627c32c5239b65caa7a8a961a4be45da52899bc560.jpg "Mistform Ultimus")
 
 Normally we wouldn’t be able to show deck lists for a product this far out but let’s face it, none of you are ready for this level of awesomeness. So, in an act of mercy, we’re going to show you the deck in all its glory. Behold and tremble, for you are not worthy (yet) of such cool awesomeness. 
 
-Show the Ninja deck!
+<a href="#reveal-div4">Show the Ninja deck!</a>
+
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Ninjas!</h2>
@@ -940,19 +943,31 @@ Show the Ninja deck!
 
 You were warned! But wait, the awesomeness doesn’t stop there. Who can possibly hope to stand against such epic power? As you already know, the answer can only be Pirates! (And not just because that’s the name of the product!)
 
-In a game with thousands and thousands of creatures, only one Pirate’s dread exploits have risen to legendary status. Click here to reveal the notorious captain of your crew!
+In a game with thousands and thousands of creatures, only one Pirate’s dread exploits have risen to legendary status. <a href="#reveal-div5">Click here</a> to reveal the notorious captain of your crew!
+
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
 
 ![Ramirez DePietro](https://i.ormos.uk/82/cf/82cf28bc9572757a27a28eb30c3a72e61d262db6d6df163d74d8be7b00c5215c.jpg "Ramirez DePietro")
 
 Still not impressed? How about *another* rare alternate art promo to lead your salty sailors! 
 
-Click here to reveal the other Pirate promo!
+<a href="#reveal-div6">Click here</a> to reveal the other Pirate promo!
+
+</div>
+
+<div id="reveal-div6" data-reveal="closed">
 
 ![](https://i.ormos.uk/98/b1/98b11161d2564088c9b9acab3417f7b2e446dd00466e3fc50f983a4832982ad3.jpg)
 
 That’s right, *Dual Decks: Pirates vs. Ninjas* features four awesome alternate-art rare promos! Obviously you’re blown away at this point, and you haven’t even seen the other deck list yet!
 
-Show the Pirates decklist!
+<a href="#reveal-div7">Show the Pirates decklist!</a>
+
+</div>
+
+<div id="reveal-div7" data-reveal="closed">
 
 <section class="archive-deck" data-deck>
 <h2>Pirates!</h2>
@@ -1057,3 +1072,5 @@ September 19 is a *long* time from now, so in the meantime we’re going to give
   
 
 <table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>What should be next for <i>Duel Decks</i>? <b>You Decide!</b></b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;Ghosts vs. Goblins<br>Wolverines vs. Juggernauts<br>Apes vs. Obelisks<br>Townsfolk vs. Livestock<br>Slivers vs. Slivers<br>Clone vs. Clone<br>Spy vs. Spy<br>Worms vs. Wurms vs. Wyrms (Three Player Action!)<br>Dragons vs. Scarecrows<br>Beebles vs. Baubles<br>Ultimus and the Changelings vs. The Trivia Buffs<br>Bears vs. Packers<br>Ball Lightning Variants vs. Juzam Djinn Variants<br>Mana Screw vs. Flood<br>Foxes vs. Hounds <br>Rhinos vs. Babies<br><i>Ballistic: Ecks vs. Sever</i><br>Snidds<br>Tokens vs. Counters<br>Wizards vs. Lizards<br><i>Homelands</i> vs. <i>Fallen Empires</i><br>Chickens vs. Eggs (includes collectable coin to determine who goes first!)<br>Changelings vs. Nameless Race<br>Vampires vs. Reflections<br>Lands vs. Creatures<br>Clerics vs. Skeletons, Zombies, Spirits, Shades, Specters, Horrors, Wraiths, Vampires, and Liches<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</div>

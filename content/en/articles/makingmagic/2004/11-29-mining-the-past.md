@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 04:20:30+00'
   template: contentful
   sha256: 584a552ba1fc7017596e5233cd2a6510fafb1f18b547f805736517523303f737
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to see what Unhinged card it inspired.
-  occurrences: 8
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -103,9 +96,8 @@ Here's how it's going to work. I'll name a card from **Magic's** past that inspi
 
 Drop of Honey
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![Zzzyxas's Abyss](https://i.ormos.uk/c7/c7/c7c7eba27cb0c8af93addd6ba385e934aaa4f3a56a4a0b02fa3c9fb5c9c9c1a8.jpg)
 
@@ -121,13 +113,14 @@ Then it hit me, that I was in charge here. Who said the card had to start destro
 
 When I flavored the card, I decided to mimic the Abyss because I didn't think all that many players would recognize a somewhat obscure *Arabian Nights* rare.
 
+</details>
+
 ### ![Chaos Orb](https://i.ormos.uk/01/47/01479a1b63732763305f91a728ea0e707439d62b6430698d83d823b1a8b11c2f.jpg)
 
 Chaos Orb
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### Orcish Paratroopers & Pointy Finger of Doom
 
@@ -149,13 +142,14 @@ The Finger (isn't it cool to have a card I can casually call the finger – “M
 
 And that is how one little Alpha card inspired two *Unhinged* cards.
 
+</details>
+
 ### ![Takklemaggot](https://i.ormos.uk/59/23/5923bc270780b1ab94b0c202d2cdc5ff883431b0b4c92b9d54e1b70cb50ca5f2.jpg)
 
 Takklemaggot
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![Curse Of The Fire Penguin](https://i.ormos.uk/a7/17/a71779010c39594a4bc6492120ef761ed194003ec8eba34d8d6f423b8b32523d.jpg)
 
@@ -167,13 +161,14 @@ Flash forward to *Unhinged* design. I was determined to find new ways to layout 
 
 And then it hit me. What if [Curse of the Fire Penguin](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Fire+Penguin) was not a singular transformation but a larger event – like [Takklemaggot](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takklemaggot)? It could be some kind of curse that turns creatures into something silly (the fire penguin part was added in later). So why didn't I include the final part of [Takklemaggot](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takklemaggot) that turns it into a global enchantment if there are no creatures in play? Who says I didn't? Consumes and confuses? Just kidding. No global enchantment effect.
 
+</details>
+
 ### ![Plague Rats](https://i.ormos.uk/50/5f/505fdd6f88d8f0e91ad867b199479c9cf01b9d1fd263abb2e364d761d7354cab.jpg)
 
 Plague Rats
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![SNOT](https://i.ormos.uk/8d/99/8d9928a720d6ff96c71041474c9bf54b6e169b0093d34a20e5d0211ce4aac335.jpg)
 
@@ -185,13 +180,14 @@ Some of these cards might be subtle homages. Not S.N.O.T. You have one in play, 
 
 Stay tuned to this column for more [Plague Rats](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Rats) inspired cards.
 
+</details>
+
 ### ![Survival Of The Fittest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Survival+Of+The+Fittest)
 
 Survival Of The Fittest
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![Urza's Hot Tub](https://i.ormos.uk/7d/ea/7dea3b7069ed2829c54f15bef220b53d4942b5d4afb0418b1c7e747518ee8f14.jpg)
 
@@ -203,13 +199,14 @@ As this was an *Un* set, I was determined to find a more offbeat attribute to pl
 
 And that, my friends, is how the hot tub found its heat.
 
+</details>
+
 ### ![Rabid Wombat](https://i.ormos.uk/6e/a1/6ea145a9b6c95ea75c06df406612f1ba76218b735dbec7c5e0eea13d78967f92.jpg)
 
 Rabid Wombat
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![Wordmail](https://i.ormos.uk/7c/46/7c462f9f5a1a0b4688870de10472765279132a24c5debe4e0987f4cdea534e64.jpg)
 
@@ -221,13 +218,14 @@ First, flavorwise the card is just odd enough to be endearing but not so odd tha
 
 Often in design when you can't figure something out, you mentally table it so that your unconscious can work on it for a while. Then one day while looking at the *Unglued* godbook, I saw what it was that the hard data said our audience wanted to do – play with cards with really long names. And thus, [Wordmail](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wordmail) was born.
 
+</details>
+
 ### ![Sneak Attack](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)
 
 Sneak Attack
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![Yet Another Aether Vortex](https://i.ormos.uk/e9/cc/e9cccde94c0b2a129ce8503d1c1423b53a37c10debb120ffcfac26703a90793f.jpg)
 
@@ -241,13 +239,14 @@ Would the enchantment just take the top card of the library each turn and put it
 
 Then *Unhinged* was announced internally and I knew I had a home for Sneak Attack #2: Electric Boogaloo.
 
+</details>
+
 ### ![Humility](https://i.ormos.uk/f9/0b/f90b3176775eb96a6b008c900e6ef2c2baef1441dd921be59d32b3b1f65ec32b.jpg)
 
 Humility
 
-Click here to see what *Unhinged* card it inspired.
-
-  
+<details class="reveal">
+<summary>Click here to see what <em>Unhinged</em> card it inspired.</summary>
 
 ### ![Staying Power](https://i.ormos.uk/0e/b8/0eb891561dc532ee68a16a08edb7968001136af95407155e321ad7f68a1a5137.jpg)
 
@@ -269,6 +268,8 @@ The idea behind the card was that it just made “until end of turn” effects l
 I submitted the card as an identical version but I white as color pie shifting had moved rules changing global cards into white. During *Unhinged* design, the team (Randy Buehler, Brady Dommermuth, Brandon Bozzi and myself) decided to juice the card up (but at no time thought of rejecting it – I love the *Un* sets) by making the effect permanent rather than merely extending it one turn.
 
 And thus we end up with a fifty foot [Wild Mongrel](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel).
+
+</details>
 
 ### And So It Goes
 

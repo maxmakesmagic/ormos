@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-09-18 14:40:58+00'
   template: drupal
   sha256: f37380851122cdef82884be7d075f3fa07145fe3bd1ce8e4170b00d124cd67cc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Reveal Drudge Skeletons's fate!
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -191,10 +184,18 @@ The lesson is clear: Mamas, don't let your babies grow up to be Minotaurs.
 
 There are exactly sixteen cards that have been in every core set from *Alpha* to *Tenth Edition*. When ***Magic** 2010* comes out, only *eight* cards will have been in every core set. Over the weeks before the ***Magic** 2010* prerelease, we'll be counting them down in this special Arcana sub-feature, giving you an "IN" or "OUT" on one card a day. Step forward, [Drudge Skeletons](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons).
 
-Reveal Drudge Skeletons's fate!
+<div id="reveal-div1" data-reveal="open">
+
+<a href="#reveal-div2" data-hide="reveal-div1">Reveal Drudge Skeletons's fate!</a>
 
 <table><tbody><tr><td>&#10;			<p>Air Elemental<br>&#10;			Bog Wraith<br>&#10;			Drudge Skeletons<br>&#10;			Fear<br>&#10;			Giant Growth<br>&#10;			Giant Spider<br>&#10;			Goblin King<br>&#10;			Grizzly Bears<br>&#10;			Howling Mine<br><b>Nightmare—IN</b><br>&#10;			Orcish Artillery<br>&#10;			Regeneration<br>&#10;			Rod of Ruin<br>&#10;			Samite Healer<br>&#10;			Scathe Zombies<br>&#10;			Wrath of God</p>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Drudge Skeletons" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Drudge+Skeletons"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-Reveal Drudge Skeletons's fate! It's **IN**! [Drudge Skeletons](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons) is in ***Magic** 2010*!
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2">Reveal Drudge Skeletons's fate!</a> It's **IN**! [Drudge Skeletons](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons) is in ***Magic** 2010*!
 
 <table><tbody><tr><td>&#10;			<p>Air Elemental<br>&#10;			Bog Wraith<br><b>Drudge Skeletons—IN</b><br><b>Fear—OUT</b><br>&#10;			Giant Growth<br>&#10;			Giant Spider<br>&#10;			Goblin King<br>&#10;			Grizzly Bears<br>&#10;			Howling Mine<br><b>Nightmare—IN</b><br>&#10;			Orcish Artillery<br>&#10;			Regeneration<br>&#10;			Rod of Ruin<br>&#10;			Samite Healer<br>&#10;			Scathe Zombies<br>&#10;			Wrath of God</p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/d9/eb/d9eba6e0da6f0620616169f3f6be475ec19f17997c742edc475bad94acef7804.jpg"></td>&#10;		</tr></tbody></table>
+
+</div>

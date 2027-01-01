@@ -177,14 +177,6 @@ render_recovery:
   - Accorder's Shield
   - Piston Sledge
   occurrences: 313
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - (Click to reveal the artwork)
-  - (Click to reveal the actual printed card)
-  occurrences: 8
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>EVENT COVERAGE</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <ul>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#14">Decklists</a>: <div>Day 1 Undefeated Decks</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by David Sutcliffe</i>&#10;          </div>&#10;          <a href="#13">Feature Match Round-Up</a>: Round 9 <div><br></div></li>&#10;        <li>&#10;          <div>&#10;            <i>by Tim Willoughby</i>&#10;          </div>&#10;          <a href="#12">Saturday, 8:21 p.m.</a>: <div>Meet the English!</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#11">Podcast</a>: <div>End Game</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Tim Willoughby</i>&#10;          </div>&#10;          <a href="#10">Saturday, 7:30 p.m.</a>: <div>Art Quiz</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by David Sutcliffe</i>&#10;          </div>&#10;          <a href="#9">Feature Match</a>: Round 8 <div>Olivier Ruel vs. Bram Snepvangers</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by David Sutcliffe</i>&#10;          </div>&#10;          <a href="#8">Saturday, 7:28 p.m.</a>: <div>An Irishman, a Welshman, and a Scot...</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Tim Willoughby</i>&#10;          </div>&#10;          <a href="#7">Feature Match</a>: Round 7 <div>The Phantom Phyrexian vs. The Mystery Mirran</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#5a">Podcast</a>: <div>Se7en</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by David Sutcliffe</i>&#10;          </div>&#10;          <a href="#5">Feature Match</a>: Round 6 <div>Stuart Wright vs. Raul Porojan</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Tim Willoughby</i>&#10;          </div>&#10;          <a href="#4">Saturday, 4:24 p.m.</a>: <div>Catching up with the Meddling Mage</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#3a">Podcast</a>: <div>Here We Go, Here We Go, Here We Go</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Tim Willoughby</i>&#10;          </div>&#10;          <a href="#3">Feature Match</a>: Round 5 <div>Shuhei Nakamura vs. the Mystery Mirran</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Tim Willoughby</i>&#10;          </div>&#10;          <a href="#2">Saturday, 12:49 p.m.</a>: <div>Send him to the Tower!</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by David Sutcliffe</i>&#10;          </div>&#10;          <a href="#1a">Feature Match</a>: Round 4 <div>Humberto Patarca vs. The Phantom Phyrexian</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#1aa">Podcast</a>: <div>Simply Capital</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by David Sutcliffe</i>&#10;          </div>&#10;          <a href="#1">Saturday, 11:48 a.m.</a>: <div>Building with... uh... with who?</div><hr></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2011/london11/grand-prix-london-event-information">Info</a>: Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -684,28 +676,40 @@ See if you can work out what each of the card names below actually refer to. To 
 
 The name for this card has only changed a small amount, so it’s kind of a warm-up. The next few will be harder.
 
-(Click to reveal the artwork)
+<details class="reveal">
+<summary>(Click to reveal the artwork)</summary>
 
 ![](https://i.ormos.uk/eb/22/eb227b5d6e9423a20c8fd094dae6da94b054ece75fd3f6769f2d27cec4ddd249.jpg)
 
-(Click to reveal the actual printed card)
+</details>
+
+<details class="reveal">
+<summary>(Click to reveal the actual printed card)</summary>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/04/6c/046cae1dff0eac139e61e315af97fbdd0424f75f64781dc55bcda7022884340f.jpg"></div></td><td><div><div><a><img alt="Lockjaw Snapper" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lockjaw%20Snapper&amp;options="></a></div></div></td></tr></tbody></table>
+
+</details>
 
   
   
 
 ### Card #2 – Feather Stab"
 
-(Click to reveal the artwork)
+<details class="reveal">
+<summary>(Click to reveal the artwork)</summary>
 
 ![](https://i.ormos.uk/48/f9/48f908b99da54a90dd15dbc723db94527371b7e709a64361517cdbfa0a6dcb55.jpg)
 
+</details>
+
 This instant is one whose name is wholly new, but from the artwork, I don’t think it is wholly unguessable.
 
-(Click to reveal the actual printed card)
+<details class="reveal">
+<summary>(Click to reveal the actual printed card)</summary>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/19/09/19096d1251a062facc95e64af149f66a444b59c71ea82d5303fafe5cfe478281.jpg"></div></td><td><div><div><a><img alt="Wing Shards" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Wing%20Shards&amp;options="></a></div></div></td></tr></tbody></table>
+
+</details>
 
   
   
@@ -714,13 +718,19 @@ This instant is one whose name is wholly new, but from the artwork, I don’t th
 
 I’ll give you a clue on this one. "Tarrendyd" was a word that got changed into "Flamekin" by the time this card came out.
 
-(Click to reveal the artwork)
+<details class="reveal">
+<summary>(Click to reveal the artwork)</summary>
 
 ![](https://i.ormos.uk/3d/4e/3d4eb89993a2bb3df20af415a5085c07e050c350d86a82009b80d903eee10481.jpg)
 
-(Click to reveal the actual printed card)
+</details>
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/mtg/images/daily/events/gplon11/blog5Boxer223.jpg"></div></td><td><div><div><a><img alt="Flamekin Brawler" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Flamekin%20Brawler&amp;options="></a></div></div></td></tr></tbody></table>
+<details class="reveal">
+<summary>(Click to reveal the actual printed card)</summary>
+
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/87/9d/879d67e9af2fe2902d67881ba7364ef7ed6b992d9ffc89c2c67535fbc75390f1.jpg"></div></td><td><div><div><a><img alt="Flamekin Brawler" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Flamekin%20Brawler&amp;options="></a></div></div></td></tr></tbody></table>
+
+</details>
 
   
   
@@ -729,13 +739,19 @@ I’ll give you a clue on this one. "Tarrendyd" was a word that got changed into
 
 I’d be very surprised if anyone guesses this one. Even with [a full spoiler of Daren Bader’s cards](https://web.archive.org/web/20110430000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=+[daren]+[bader]), I will be impressed if you work this one out. No prizes, but I *will* be impressed.
 
-(Click to reveal the artwork)
+<details class="reveal">
+<summary>(Click to reveal the artwork)</summary>
 
 ![](https://i.ormos.uk/2c/85/2c85d3926a533b035941cafa6652dab8d2322fba9a4fa0bdd89aaf25eeb85fe7.jpg)
 
-(Click to reveal the actual printed card)
+</details>
+
+<details class="reveal">
+<summary>(Click to reveal the actual printed card)</summary>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/f1/92/f192cdf9a2e3ef4fb8b0aa7338b6e032cd9224d834c38c4f8dbcb7e4b09a3dab.jpg"></div></td><td><div><div><a><img alt="Cantivore" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Cantivore&amp;options="></a></div></div></td></tr></tbody></table>
+
+</details>
 
   
 

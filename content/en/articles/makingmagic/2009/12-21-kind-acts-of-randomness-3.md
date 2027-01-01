@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2009-12-27 06:20:58+00'
   template: aspx
   sha256: abe36df8c994fc1757e933d17212a621a3b86eaea9787bc86cccaa2ebfb3628d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 1
+render_recovery: []
 reprint_of:
   path: /en/articles/makingmagic/2009/05-04-kind-acts-of-randomness-3
   published: '2009-05-04'
@@ -75,9 +70,17 @@ reprint_of:
 
 *Click to open* 
 
-![](https://i.ormos.uk/1b/e0/1be07bb1af616f972bf52ceacf348758b8b58439a05518a301022e6f98001b08.jpg) 
+<div id="reveal-opencard" data-reveal="closed">
 
-![](https://i.ormos.uk/39/31/39315d6369d575dd2b6acca05f8f24a48754a77816b3bfb643c4c4645a5d98d5.jpg) 
+![](https://i.ormos.uk/1b/e0/1be07bb1af616f972bf52ceacf348758b8b58439a05518a301022e6f98001b08.jpg)
+
+</div>
+
+<div id="reveal-closedcard" data-reveal="open">
+
+<a href="#reveal-opencard" data-hide="reveal-closedcard" title="Open the holiday card">![](https://i.ormos.uk/39/31/39315d6369d575dd2b6acca05f8f24a48754a77816b3bfb643c4c4645a5d98d5.jpg)</a>
+
+</div>
 
  
 

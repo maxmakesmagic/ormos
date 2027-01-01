@@ -85,13 +85,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check it out
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -129,9 +122,13 @@ The Magus cycle in *Time Spiral* was a late addition, making popular, powerful o
 
 Because lands have no mana costs but creatures need to, mana costs and stats were assigned to the creatures to maximize how interesting they'd be to play. Some of the lands that were picked had links to specific colors already in place, but the colorless lands needed colors assigned to them.
 
-When the team returned from their meeting and showed me what they'd come up with, I was most surprised by the green one. And guess what? It ended up seeing print almost exactly as designed. Check it out.
+When the team returned from their meeting and showed me what they'd come up with, I was most surprised by the green one. And guess what? It ended up seeing print almost exactly as designed. <a href="#reveal-hidden1">Check it out</a>.
 
-![](https://i.ormos.uk/db/47/db4744ba120be2b0c2d59778282211b00fd79d8df1fb6b173ff9c615769bfc93.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/db/47/db4744ba120be2b0c2d59778282211b00fd79d8df1fb6b173ff9c615769bfc93.jpg)
+
+</div>
 
 Look familiar? That text was taken straight from the so-called "tenth member" of the original Power 9, Library of Alexandria, a card so powerful that it is restricted in Vintage and banned in Legacy. Mana, card drawing, he does it all.
 

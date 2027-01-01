@@ -97,13 +97,6 @@ render_recovery:
   labels:
   - Plague Rats
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Elvish_Spirit_Guide')
@@ -225,9 +218,12 @@ I'll begin by playing a little game. What one card was the impetus for the Chann
 > **Clue #4**: The card had an ability that could be activated in the hand. (At least it does in the latest Oracle wording.)  
 > **Clue #5**: The card rhymes with Smelvish Fear-It Ride.
 
-Click here to see the card.
+<details class="reveal">
+<summary>Click here to see the card.</summary>
 
 <figure class="card-frame"><a><img alt="Elvish Spirit Guide" src="https://i.ormos.uk/1d/89/1d89de8aeea5d5931226412aac0e4a01ce87d3fb4e44d176681f99b43380c951.jpg"></a></figure>
+
+</details>
 
 *Alliances* is filled with single cards that touch upon giant chasms of unexplored design space. Elvish Spirit Guide is one such card. It's a creature and a spell all in one. This was the concept that intrigued Brandon. What if there was a mechanic that allowed you to have cards that doubled as creatures and spells? Brandon's initial suggestion: (it's interesting to note that the guy formerly in charge of names failed to give his design card or his mechanic a name.)
 

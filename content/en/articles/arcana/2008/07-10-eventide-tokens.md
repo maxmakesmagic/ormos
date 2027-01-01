@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2014-03-11 21:05:20+00'
   template: aspx
   sha256: 9cc81482be849397d3c6e3573521116acdcf5d339717ae7e5f3f50806415f2fe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -115,8 +108,11 @@ This image of a Beast seems to be from the point of view of someone being eaten 
 
 This 1/1 bird token seems fairly straightforward. It's a bird, it's flying, basically it does what it says in the advertisements.
 
-We have one token left, and to create some sense of mystery, we're hiding it. Click here to see it.
+<details class="reveal">
+<summary>We have one token left, and to create some sense of mystery, we're hiding it. Click here to see it.</summary>
 
 ![Goat Token](https://i.ormos.uk/93/ff/93ff26607d45a3c834a65f4b4434abfb28d33b70e0eb8e1fa924d942eb75fd01.jpg)
 
 *Yes.*
+
+</details>

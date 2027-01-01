@@ -71,20 +71,6 @@ render_recovery:
   - Illuminate
   - Tranquil Path
   occurrences: 17
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Who is this?
-  occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -92,26 +78,29 @@ It's *Planechase* week, which we are interpreting to mean "anything to do with P
 
 </div>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Mirth" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Mirth&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div1c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Diversionary Tactics" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Diversionary%20Tactics&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div1a">&#10;        <a>Who is this?</a>&#10;      </div>&#10;      <div id="div1b">It's Commodore Guff, seen here on the right side of <a>Diversionary Tactics</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Mirth" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Mirth&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="div1c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Diversionary Tactics" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Diversionary%20Tactics&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div data-reveal="open" id="div1a">&#10;        <a href="#div1b" data-show="div1c" data-hide="div1a">Who is this?</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div1b">It's Commodore Guff, seen here on the right side of <a>Diversionary Tactics</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Mischief" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Mischief&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div2c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Gainsay" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Gainsay&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div2a">&#10;        <a>Who is this?</a>&#10;      </div>&#10;      <div id="div2b">It's Bo Levar, seen here on <a>Gainsay</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Mischief" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Mischief&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="div2c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Gainsay" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Gainsay&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div data-reveal="open" id="div2a">&#10;        <a href="#div2b" data-show="div2c" data-hide="div2a">Who is this?</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div2b">It's Bo Levar, seen here on <a>Gainsay</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Scorn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Scorn&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div3c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Confound" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Confound&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div3a">&#10;        <a>Who is this?</a>&#10;      </div>&#10;      <div id="div3b">It's Tevesh Szat, seen here on <a>Confound</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Scorn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Scorn&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="div3c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Confound" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Confound&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div data-reveal="open" id="div3a">&#10;        <a href="#div3b" data-show="div3c" data-hide="div3a">Who is this?</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div3b">It's Tevesh Szat, seen here on <a>Confound</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Fury" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Fury&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div4c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Illuminate" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Illuminate&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div4a">&#10;        <a>Who is this?</a>&#10;      </div>&#10;      <div id="div4b">It's Lord Windgrace, seen here on <a>Illuminate</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Fury" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Fury&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="div4c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Illuminate" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Illuminate&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div data-reveal="open" id="div4a">&#10;        <a href="#div4b" data-show="div4c" data-hide="div4a">Who is this?</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div4b">It's Lord Windgrace, seen here on <a>Illuminate</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Favor" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Favor&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="div5c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Tranquil Path" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tranquil%20Path&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div id="div5a">&#10;        <a>Who is this?</a>&#10;      </div>&#10;      <div id="div5b">It's Freyalise, seen here on <a>Tranquil Path</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Planeswalker's Favor" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Planeswalker%27s%20Favor&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div data-reveal="closed" id="div5c">&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Tranquil Path" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tranquil%20Path&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <div data-reveal="open" id="div5a">&#10;        <a href="#div5b" data-show="div5c" data-hide="div5a">Who is this?</a>&#10;      </div>&#10;      <div data-reveal="closed" id="div5b">It's Freyalise, seen here on <a>Tranquil Path</a>!</div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 * * *
 
-Now for a bonus tidbit! Four of the five planeswalkers shown above appear together on a single *Apocalypse* card. Do you know which one? Click here!
+<details class="reveal">
+<summary>Now for a bonus tidbit! Four of the five planeswalkers shown above appear together on a single <em>Apocalypse</em> card. Do you know which one? Click here!</summary>
 
- ![False Dawn](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=False%20Dawn&options=)
+![False Dawn](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=False%20Dawn&options=)
+
+</details>

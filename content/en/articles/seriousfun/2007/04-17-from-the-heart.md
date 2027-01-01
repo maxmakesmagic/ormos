@@ -83,13 +83,6 @@ render_recovery:
   labels:
   - Donate
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Howling_Mine')
@@ -282,9 +275,12 @@ Their reply floated back over the aether of the Intarweb pipes:
 
 So I did. And now you can, too. 
 
-Click.
+<details class="reveal">
+<summary>Click.</summary>
 
 ![Heartwood Storyteller](https://i.ormos.uk/a2/23/a223971ab31780bc6ca8a83ecf345ad3596b1f622383c3025857eaaa66db0958.jpg "Heartwood Storyteller")
+
+</details>
 
 At first, I wondered what was going on here. Obviously, it's a card designed for multiplayer—whenever a card says "A player" and has a triggered effect, it's a safe bet that Wizards is trying to cater to the multiplayer crowd. 
 

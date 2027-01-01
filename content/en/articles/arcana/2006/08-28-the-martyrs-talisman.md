@@ -108,13 +108,6 @@ render_recovery:
   - Dan Scott
   - Martyr of Spores
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Malachite_Talisman')
@@ -139,8 +132,11 @@ Dan Scott chose to hide a little Easter egg in his finished art of Martyr of Spo
 ![Martyr_of_Spores_640](https://i.ormos.uk/18/8d/188d8781122b4910d39788952ed6e875e152cec020c2076e72044ffb67a5430d.jpg)  
 *Martyr of Spores art by Dan Scott*
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 The shaman in the picture is wearing a Malachite Talisman, an *Ice Age* artifact that triggers on green spells, around her neck.
 
 <figure class="card-frame"><a><img alt="Malachite Talisman" src="https://i.ormos.uk/3e/26/3e26be3261fabd3d8576b3fccd026ebdf07afbb9bff3e125f685cb45766296d5.jpg"></a></figure>
+
+</details>

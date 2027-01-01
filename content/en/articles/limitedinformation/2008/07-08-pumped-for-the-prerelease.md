@@ -155,13 +155,6 @@ render_recovery:
   labels:
   - Plains
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Scrubland')
@@ -289,9 +282,12 @@ Earlier I mentioned one card, Gwyllion Hedge-Mage, that you haven't seen yet.
 
 You might be asking yourself, "Why haven't I seen it yet? Is Steve just making things up to throw us off?"
 
-Well the reason why you haven't seen it yet is pretty simple: it's my preview card for the week. Want to see it? Then click here.
+<details class="reveal">
+<summary>Well the reason why you haven't seen it yet is pretty simple: it's my preview card for the week. Want to see it? Then click here.</summary>
 
 ![Gwyllion Hedge-Mage](https://i.ormos.uk/02/14/0214de6c4f430ea7062f2b9390393886559e739927327b93ad469ce144706429.jpg "Gwyllion Hedge-Mage")
+
+</details>
 
 This is one of a cycle of five Hedge-Mages. So, how do they work exactly?
 

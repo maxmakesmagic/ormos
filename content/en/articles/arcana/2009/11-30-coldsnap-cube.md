@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2009-12-28 16:52:38+00'
   template: aspx
   sha256: b24ffab2d84233a3240b664d91a585174b8703e676c985c2116cb27a90325d11
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click to change!
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -81,12 +74,20 @@ You're probably familiar with the usual swag that comes with new sets. For examp
 
 But here's something you might not have seen! At first glance, it's an innocuous plastic ice cube, distinguished only by the *Coldsnap* and **Magic** logos.
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/74/cd/74cd9976a0f3df0daf141a1deafc1c7373f3b8ce408fde4d1f1bec5d56d1c3f4.jpg)  
 
-Click to change! 
+<a href="#reveal-div2" data-hide="reveal-div1">Click to change!</a>
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/24/fb/24fb6a33f184dbc40d6d807c02965e6f92845d4fcb9a1c8126de829b497ecc88.jpg)  
 
-Click to change! 
+<a href="#reveal-div1" data-hide="reveal-div2">Click to change!</a>
+
+</div>
 
 But when you click the "Click to change!" link, you can see it in all its glowy glory! In fact, it can be set to flash on and off, which you can replicate by clicking the link many times in quick succession. Enjoy!

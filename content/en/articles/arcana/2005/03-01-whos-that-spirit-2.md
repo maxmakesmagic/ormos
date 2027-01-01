@@ -67,14 +67,6 @@ render_recovery:
   labels:
   - Twist Allegiance
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Show
-  - Hide
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Myojin_of_Infinite_Rage')
@@ -95,8 +87,12 @@ The *Betrayers of Kamigawa* card **Twist Allegiance** is a spell that causes cre
 ![Twist Allegiance art by Wayne Reynolds](https://i.ormos.uk/d7/d8/d7d86ecd62274065cdfbc291518c55e8be0857e64d38f4c9d77649e9a0d57eb0.jpg)  
 *Who's that roaring kami?*
 
-Do you recognize that roaring kami in the upper left? Want a hint? (Show the answer. Hide the answer.)
+Do you recognize that roaring kami in the upper left? Want a hint? (<a href="#reveal-q1">Show</a> the answer. <a href="#reveal-q1" data-hide="reveal-q1">Hide</a> the answer.)
+
+<div id="reveal-q1" data-reveal="closed">
 
 ![Myojin of Infinite Rage art by Kev Walker](https://i.ormos.uk/4a/00/4a00361d2b185c3ae0065c7bdcd2966d43acf0754d3ca7f0c7a668e4baabb3e4.jpg)
 
 Why, it's the **Myojin of Infinite Rage**! No surprise he enjoys a chaotic tussle now and again, what with all that infinite rage and all.
+
+</div>

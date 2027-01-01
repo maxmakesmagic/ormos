@@ -150,13 +150,6 @@ render_recovery:
   - Riptide Replicator
   - Springleaf Drum
   occurrences: 94
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - this one
-  occurrences: 1
 ---
 *The dripping sweat and spattered blood glistened in the morning sun. It was unseasonably cool for this time of year near Kazandu, but the lower temperature wasn't something Garren was cursing: fighting the near constant stream of* things *was tough enough, and heat would only complicate rest rotations and add to the overall weariness of his men.*
 
@@ -230,9 +223,12 @@ Mundane cards like lands can come in various flavors, providing different benefi
 
 So the real question I've been asking myself is this: which Eldrazi is the one I'm going to want the most? I've seen the three big ones (Emrakul, Kozilek, and Ulamog) and many of their lesser companions. But these haven't hit me where I really feel it yet (although taking an extra turn *is* pretty appealing). Gleemax, lord of spoiler assignment (and everything else), took note and elected to tease me with an Eldrazi that would be truly inspiring, an Eldrazi so epic it's unforgettable yet not so over-the-top that everyone is watching for it all the time, a twisted combination of Eldrazi awesomeness with a splash of something darkly delightful. *It* hits every one of the things that I love about **Magic** in a tidy twelve-mana package.
 
-Which one? Oh, you haven't seen this one yet?
+<details class="reveal">
+<summary>Which one? Oh, you haven't seen this one yet?</summary>
 
-![](https://i.ormos.uk/14/dd/14dded627e59c7bb0a3258fb8fd446764481a84290f06f34d4ff18892601fe43.jpg) 
+![](https://i.ormos.uk/14/dd/14dded627e59c7bb0a3258fb8fd446764481a84290f06f34d4ff18892601fe43.jpg)
+
+</details>
 
   
  

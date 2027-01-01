@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2021-10-24 17:00:02+00'
   template: drupal
   sha256: abc8a9dd4b0af20b46fd6373843770bde9d68f0af12fcfd9a4d87c488094ab6d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -319,7 +312,8 @@ Good luck working your way through the various puzzles, and feel free to compare
 
 Until then, best of luck!
 
-Think you've got it? Click here to reveal the solution!
+<details class="reveal">
+<summary>Think you've got it? Click here to reveal the solution!</summary>
 
 ### Solutions
 
@@ -484,3 +478,5 @@ Other: Removed From Game / Sideboard:
 *   Discard [Chill](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill), and remove [Chill](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill) and 3 Islands from the game to give [Psychatog](https://web.archive.org/web/20041213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) +3/+3.
 
 *   Whether or not Scott blocks, he will take 4 damage and lose the game. You've done it!
+
+</details>

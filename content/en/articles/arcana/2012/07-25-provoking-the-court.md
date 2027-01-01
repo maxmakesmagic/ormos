@@ -74,14 +74,6 @@ render_recovery:
   labels:
   - Courtly Provocateur
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Next
-  - Previous
-  occurrences: 4
 ---
 <div class="drop-cap">
 
@@ -109,26 +101,38 @@ And here's how the provocateur got from that description to the final art!
 
 * * *
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/01/34/0134d4af337bc8281bf8803bab9e843473d9331a90c39e97cf2ca4b91455b62f.jpg) 
 
 Courtly Provocateur | Sketch by [James Ryman](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james+ryman%22])
 
-Previous | Next
+Previous | <a href="#reveal-div2" data-hide="reveal-div1">Next</a>
 
 **Initial Sketch**: This sketch achieves the goal of "corpse-filled ballroom," but the Creative team asked for the grin to be toned down and for there to be a wider variety in victims.
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/d0/ca/d0ca904272c753cc02f4fd34c79d833b4ba4e0c8222b9fd3ed14e6ddc1cb0dc9.jpg) 
 
 Courtly Provocateur | Sketch by [James Ryman](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james+ryman%22])
 
-Previous | Next
+<a href="#reveal-div1" data-hide="reveal-div2">Previous</a> | <a href="#reveal-div3" data-hide="reveal-div2">Next</a>
 
 **Second Sketch**: This sketch changes the background and turns one of the victims into a man. The Creative team gave the go-ahead.
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 ![](https://i.ormos.uk/ee/07/ee079e5d3c52b02c936b16047bb07c543009b93f8904ee6a0b0dd5d8096bc092.jpg) 
 
 Courtly Provocateur | Sketch by [James Ryman](https://web.archive.org/web/20120725000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james+ryman%22])
 
-Previous | Next
+<a href="#reveal-div2" data-hide="reveal-div3">Previous</a> | Next
 
 **Final Version**: Very nice!
+
+</div>

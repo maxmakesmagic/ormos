@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: bbd629b301000cc96a57af4bf04fd4f58fb2586837a75fae0952eaa8e2346334
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Rhys_the_Exiled')
@@ -127,9 +120,12 @@ Passons aux livres. Comme Doug Beyer l’a déjà mentionné, l’extension *Som
 
 Maintenant, il est temps pour ma carte en avant-première. Comme beaucoup de choses dans Sombrelande, elle va vous paraître familière mais en même temps complètement nouvelle. Bien qu’il lui faudra attendre encore un peu avant de venir sur le devant de la scène, il n’y a pas de raison qu’on ne le fasse pas entrer dans le jeu en attendant.
 
-Cliquez ici pour jeter un coup d’œil par la lorgnette.
+<details class="reveal">
+<summary>Cliquez ici pour jeter un coup d’œil par la lorgnette.</summary>
 
 ![Rhys the Redeemed](https://i.ormos.uk/78/ba/78bacd044070f934ab7efa50a1434fdbb6ac8bd3dbd79ab2b2a4a796dbb645df.jpg "Rhys the Redeemed")
+
+</details>
 
 Naturellement, Rhys n’est ‘affranchi’ que pour ceux d’entre nous qui savent qui il était sur Lorwyn ; sa version dans Sombrelande a toujours été un guerrier hautement respecté. Le fait de vivre dans une société bienveillante et tolérante lui a permis de s’épanouir à un niveau insoupçonné de son ‘autre’ moi. Les premières choses que vous allez remarquer sont les symboles de mana. Allez jeter un coup d’œil sur l’article de Mark Rosewater pour en savoir plus à ce sujet. Il y a cependant beaucoup plus de choses à voir ici. Là où Rhys the Exiled (Rhys l’Exilé) dans *Lèveciel* était un attaquant agressif qui avait tendance à tuer d’autres elfes, le Rhys de *Sombrelande* prend une orientation complètement différente. Il préfère jouer un rôle de support en produisant des jetons elfe à n’en plus finir jusqu’à ce que le jeu en soit plein à craquer. C’est seulement à ce moment-là qu’il fera une Doubling Season (Saison de dédoublement), écrasant votre ennemi avec une avalanche de jetons. Naturellement, les deux Rhys fonctionnent très bien ensemble, mais Rhys l’Affranchi est spécialement efficace avec des cartes qui font de plus grands jetons comme Ajani Goldmane (Ajani Crinièredor) et Dragon Roost (Perchoir du Dragon). Vous feriez mieux de collectionner ces cartes d’insert de jetons ; vous n’en aurez jamais assez !
 

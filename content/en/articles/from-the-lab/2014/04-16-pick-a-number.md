@@ -87,13 +87,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Let's take a look at Disciple of Deceit.
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -145,11 +138,15 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-Welcome back to the lab! We're here in week two of *Journey into Nyx* previews, and I've got a pretty special one to show off today. It takes a new mechanic and combines it with one we haven't seen in nine years. Let's take a look at Disciple of Deceit.
+Welcome back to the lab! We're here in week two of *Journey into Nyx* previews, and I've got a pretty special one to show off today. It takes a new mechanic and combines it with one we haven't seen in nine years. <a href="#reveal-hidden1">Let's take a look at Disciple of Deceit.</a>
 
 </div>
 
-![](https://i.ormos.uk/d9/20/d9207c2578b29262ecb57bf8f1d1febf60d75a5a9fd48cbeae89439397eca54a.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/d9/20/d9207c2578b29262ecb57bf8f1d1febf60d75a5a9fd48cbeae89439397eca54a.jpg)
+
+</div>
 
   
  

@@ -77,13 +77,6 @@ archive_source:
   template: drupal
   sha256: f6f03c6ae5222474aa8b4fd7a141ac51c2327b24fc04fc05e479b80cee4558f6
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - My Pick
-  occurrences: 27
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -112,9 +105,12 @@ I crack open the first pack and am greeted with the following choices:
 
 **Pack One, Pick One**: [Unearthly Blizzard](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unearthly+Blizzard), [Callous Deceiver](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver), [Commune with Nature](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature), [Kami of the Waning Moon](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Waning+Moon), [Devoted Retainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Retainer), [Yamabushi's Storm](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Storm), [Peer Through Depths](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Through+Depths), [Dripping-Tongue Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera), [Deathcurse Ogre](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathcurse+Ogre), [Kodama's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul), [Akki Coalflinger](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Coalflinger), [Lure](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lure), [Soratami Savant](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Savant), [Moonring Mirror](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonring+Mirror)
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul)
+
+</details>
 
 There are only two real options here: [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) and [Soratami Savant](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Savant). I think the power level of these two cards is quite close although the Savant probably edges it. Sometimes the Savant is just okay as a four-mana 2/2 flyer and sometimes it's amazing as it really stunts your opponent's development. [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) is almost always better than just okay as it'll always take out an opposing threat against all but the heavy black decks, but it doesn't win games by itself.
 
@@ -122,17 +118,23 @@ I've drafted a lot of blue lately and wanted to try for something different. The
 
 **Pack One, Pick Two**: [Wicked Akuba](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba), [Blessed Breath](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath), [Sokenzan Bruiser](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sokenzan+Bruiser), [Hisoka's Guard](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Guard), [Serpent Skin](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Skin), [Nezumi Ronin](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Ronin), [Jukai Messenger](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jukai+Messenger), [Midnight Covenant](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Covenant), [Ethereal Haze](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Soratami Rainshaper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Rainshaper), [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+Shadows), [Hankyu](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hankyu), [Orbweaver Kumo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orbweaver+Kumo), [Minamo, School at Water's Edge](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo%2C+School+at+Water%27s+Edge).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+Shadows)
+
+</details>
 
 My favourite colour to pair with black is green. In your average green-black deck, [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+Shadows) is a true bomb as it allows your huge men to happily swing past 80% of opposing blockers and when it is cast it'll usually end the game. The next best card I'd be passing up is the Rainshaper and that continues my signal of “draft blue” to the player on my left. I'm happy to take the Dance as it's a powerful card and keeps me on colour.
 
 **Pack One, Pick Three**: [Soratami Cloudskater](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloudskater), [Orochi Sustainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer), [Distress](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), Kami of the Painter Road, [Soul of Magma](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Magma), [Hisoka's Defiance](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance), [Soulless Revival](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival), [Silent-Chant Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent-Chant+Zubera), [Ember-Fist Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember-Fist+Zubera), [Kami of Ancient Law](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law), [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach), [Konda's Hatamoto](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%27s+Hatamoto). [Myojin of Life's Web](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Life%27s+Web).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach)
+
+</details>
 
 The choices here are basically [Orochi Sustainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer), [Kami of Ancient Law](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) and [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach). I'm thinking I want to go green but I've no need to start drafting green cards yet. Now that this format has slowed down and there are a lot of cards that have a dependency on hand size the Honden is a lot more powerful. I'll happily run just a single black Honden in a deck, which I might not have done before *Saviors* hit. It's another nice on-colour pick and hopefully the [Kami of Ancient Law](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) will urge my neighbour towards blue-white.
 
@@ -140,9 +142,12 @@ At this point it's difficult to read any signals coming from the player to my ri
 
 **Pack One, Pick Four**: [Venerable Kumo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerable+Kumo), [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami), [Kami of the Painted Road](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Painted+Road), [Akki Avalanchers](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Avalanchers), [Hisoka's Defiance](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance), [Sakura-Tribe Elder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), [Akki Rockspeaker](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Rockspeaker), [Psychic Puppetry](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Puppetry), [Orochi Leafcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Leafcaller), [Kitsune Riftwalker](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Riftwalker), [Frostwielder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder), [Nezumi Bone-Reader](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Bone-Reader).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami)
+
+</details>
 
 Once again I'm faced with a choice of three: [Sakura-Tribe Elder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), [Frostwielder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) and [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami). The black-green colour combination is a lot more preferable to the black-red one. Black-red decks tend to have to get quite lucky to win usually whereas black-green tends to be a little slower but more consistent with a higher power level of spells in this block now.
 
@@ -150,9 +155,12 @@ It's for this reason I initially discount [Frostwielder](https://web.archive.org
 
 **Pack One, Pick Five**: [Harsh Deceiver](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Deceiver), [Unearthly Blizzard](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unearthly+Blizzard), [River Kaijin](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Kaijin), [Commune with Nature](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature), [Kitsune Healer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Healer), [Ethereal Haze](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Akki Rockspeaker](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Rockspeaker), [Field of Reality](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+of+Reality), [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell), [Kami of the Palace Fields](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Palace+Fields), [Thousand-legged Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-legged+Kami)
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell)
+
+</details>
 
 Ok this is the time to move into green. With a bunch of mediocre cards in the other colours [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell) is clearly the best card in the pack. It does make me wish I had have taken that Tribe Elder in the last pack now but having the [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami) instead won't hurt too much. 
 
@@ -160,9 +168,12 @@ When someone passes you a pack for your fifth pack and there's a clear ‘best c
 
 **Pack One, Pick Six**: [Kitsune Diviner](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Diviner), [Counsel of the Soratami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counsel+of+the+Soratami), [Pious Kitsune](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Kitsune), [Desperate Ritual](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual), [Lifted by Clouds](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifted+by+Clouds), [Mystic Restraints](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints), [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami), [Gale Force](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gale+Force), [Blood Rites](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Rites), [Iname, Death Aspect](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect)
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami)
+
+</details>
 
 There are no good black cards getting passed my way now; this is a little worrying but not overly so. If green is open (as it appears to be) then I can focus on black in *Betrayers* where it is strong and where I've cut that colour off hard, and then focus on green in *Saviors* where that colour is at its strongest. Recognising which colours are the most powerful in each set is important in a draft containing three different sets as it can make the difference between getting passed lots of quality picks from a deep colour or getting a lot of mediocre stuff from a weaker one.
 
@@ -170,25 +181,34 @@ The [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wiza
 
 **Pack One, Pick Seven**: [Call to Glory](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Glory), [Floating-Dream Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating-Dream+Zubera), [Kashi-Tribe Warriors](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Warriors), [Cursed Ronin](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Ronin), [Orochi Leafcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Leafcaller), [Ragged Veins](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ragged+Veins), [Terashi's Cry](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Cry), [Sensei's Divining Top](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), [Myojin of Seeing Winds](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Sensei's Divining Top](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+
+</details>
 
 There's nothing outstanding here, but I think the Divining Top may end up making the cut for the main deck here. Really wishing I had that Elder now though as the shuffle effect would be a nice synergy with the Top. There's a good chance I might pick up an [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai) or two in *Saviors* though and the Top works really well with those so it's the correct pick here. 
 
 **Pack One, Pick Eight**: [Vine Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Kami), [Waking Nightmare](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare), [Devoted Retainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Retainer), [Devouring Rage](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Rage), [Callous Deceiver](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver), [Ashen-Skin Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen-Skin+Zubera), [Quiet Purity](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Purity), [Crushing Pain](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crushing+Pain).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Ashen-Skin Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen-Skin+Zubera)
+
+</details>
 
 Two mediocre black cards to choose from as an eighth pick makes me feel better about drafting black. I think the [Waking Nightmare](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare) is the better card but I'm very aware of mana curve issues already and I think I want the two-drop here. As a spirit it may well come in useful for Soulshift purposes, as these colours are typically strong in that area. [Ashen-Skin Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen-Skin+Zubera) gets chosen ahead of [Waking Nightmare](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare) because I feel I may need the early creature to slow an opponent down a little.
 
 **Pack One, Pick Nine**: [Unearthly Blizzard](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unearthly+Blizzard), [Commune with Nature](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature), [Yamabushi's Storm](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Storm), [Peer Through Depths](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Through+Depths), [Dripping-Tongue Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera), [Deathcurse Ogre](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathcurse+Ogre), [Moonring Mirror](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonring+Mirror).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Dripping-Tongue Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera)
+
+</details>
 
 The [Dripping-Tongue Zubera](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera) laps the table from the original pack. There was only a [Kodama's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) in there as the other playable green card so it's quite possible I'm in a draft with only two green drafters at the table. If that is in fact the case then I'm going to be doing very well in *Saviors*.
 
@@ -215,73 +235,100 @@ At this point I suspect that the [Kodama's Reach](https://web.archive.org/web/20
 
 **Pack Two, Pick One**: [Shimmering Glasskite](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Glasskite), [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Springcaller), [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder), [Kami of False Hope](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope), [Torrent of Stone](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone), [Quillmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillmane+Baku), Akki-Blizzard Herder, [Veil of Secrecy](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veil+of+Secrecy), [Vital Surge](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vital+Surge), [Bile Urchin](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Urchin), [Mending Hands](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mending+Hands), [Callow Jushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callow+Jushi), [Mark of the Oni](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Oni), [Walker of Secret Ways](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walker+of+Secret+Ways), [Shining Shoal](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder)
+
+</details>
 
 Well, it's not the greatest of packs here but there are a few playable cards. The best cards are unfortunately not in my colours and I think I want to stick to my colours this time as I've drafted a lot of playable cards in both of them. [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder) is the better choice over [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Springcaller). The Springcaller is a fine man, but 3/3s for three are excellent in this sort of deck and will help me deal some early damage and set up the [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+Shadows) as a finisher.
 
 **Pack Two, Pick Two**: [Kami of Tattered Shoji](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Tattered+Shoji), [Frostling](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling), [Ribbons of the Reikai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+the+Reikai), [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Springcaller), [Horobi's Whisper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper), [Moonlit Strider](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider), [Ire of Kaminari](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ire+of+Kaminari), [Toils of Night and Day](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toils+of+Night+and+Day), [Traproot Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traproot+Kami), [Call for Blood](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+for+Blood), [Terashi's Grasp](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Grasp), [Sosuke's Summons](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%27s+Summons), [Indebted Samurai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indebted+Samurai), [Nourishing Shoal](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nourishing+Shoal).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Horobi's Whisper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper)
+
+</details>
 
 A Whisper second pick is nice and is easily the best card in the pack. This is the first indication that cutting the black in pack one worked as expected.
 
 **Pack Two, Pick Three**: [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder), [Hundred-Talon Strike](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Strike), [Shinka Gatekeeper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper), [Call for Blood](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+for+Blood), [Child of Thorns](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns), [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi), [First Volley](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=First+Volley), [Vital Surge](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vital+Surge), [Crawling Filth](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crawling+Filth), [Silverstorm Samurai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverstorm+Samurai), [Splinter](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter), [Nezumi Shadow-Watcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shadow-Watcher), [Aura Barbs](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+Barbs).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi)
+
+</details>
 
 The Shinobi is a better pick than the Bleeder in the vast majority of circumstances and is definitely the preferred pick here. Having both it and the Bleeder in the pack again indicates that black might be open for two seats to my left. I still haven't seen a playable blue card yet as well which is exactly what I'd expect given the blue guy on my left.
 
 **Pack Two, Pick Four**: [Kami of Tattered Shoji](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Tattered+Shoji), [Ninja of the Deep Hours](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), [Child of Thorns](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns), [Moonlit Strider](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider), [Kumano's Blessing](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%27s+Blessing), [Veil of Secrecy](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veil+of+Secrecy), [Matsu-Tribe Sniper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper), [Stir the Grave](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave), [Mending Hands](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mending+Hands), God's Eye, Gate to the Reikai, [Quash](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quash).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Matsu-Tribe Sniper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper)
+
+</details>
 
 A choice of two decent green picks in this pack and it's the Sniper for me. I underrated this guy initially but he often just wins a game for you. And even when your opponent doesn't have any flyers, he may well still trade for a random 2/1 dork. I'd be happy with a [Child of Thorns](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) for the deck as it makes early blocking decisions tricky for an opponent, which increases the chances that an [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) will hit them. Overall though the Sniper is the better pick.
 
 **Pack Two, Pick Five**: [Frostling](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling), [Ribbons of the Reikai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+the+Reikai), [Call for Blood](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+for+Blood), [Moonlit Strider](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider), [Ire of Kaminari](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ire+of+Kaminari), [Uproot](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uproot), [Blessing of Leeches](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessing+of+Leeches), [Sowing Salt](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sowing+Salt), [Kitsune Palliator](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Palliator), [Baku Altar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baku+Altar).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Baku Altar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baku+Altar)
+
+</details>
 
 A disappointing pack here with absolutely nothing playable in my colours. I already have two Soulshift creatures and if the deck has a heavy Spirit theme I might want to play the [Baku Altar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baku+Altar), or at the very least maybe board it in. As it's the only card I might vaguely play, it gets my vote.
 
 **Pack Two, Pick Six**: [Shinka Gatekeeper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper), [Skullmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku), [Goblin Cohort](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cohort), [Crack the Earth](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crack+the+Earth), [Floodbringer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floodbringer), [Petalmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku), [Blessing of Leeches](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessing+of+Leeches), [Heart of Light](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Light), [Akki Raider](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Raider).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Skullmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku)
+
+</details>
 
 I already have a few 1/2 guys for two mana and without any colour to splash I don't anticipate the need for a [Petalmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku). The [Skullmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku) therefore gets my pick and may even get played if I have the Spirits and Arcane cards to warrant it.
 
 **Pack Two, Pick Seven**: [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher), [Mistblade Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi), [Psychic Spear](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Spear), [Floodbringer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floodbringer), [Uproot](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uproot), [Call for Blood](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+for+Blood), [Takeno's Cavalry](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takeno%27s+Cavalry), [Empty-Shrine Kannushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty-Shrine+Kannushi)
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher)
+
+</details>
 
 Another respectable late(ish) pick here. [Psychic Spear](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Spear) would make a nice sideboard card but the two-power [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher) will almost certainly make the main deck and is the correct choice as a result.
 
 **Pack Two, Pick Eight**: [Frost Ogre](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre), [Ribbons of the Reikai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+the+Reikai), [Skullmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku), [Ire of Kaminari](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ire+of+Kaminari), [Petalmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku), [Crawling Filth](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crawling+Filth), [Kaijin of the Vanishing Touch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaijin+of+the+Vanishing+Touch), [Sakiko, Mother of Summer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakiko%2C+Mother+of+Summer).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Petalmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku)
+
+</details>
 
 There's a very late [Frost Ogre](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre) here; that's surprising, but it's not something I would want. While I might play one [Skullmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku) I probably wouldn't play two unless I had a ridiculous amount of Spirits and that isn't going to happen. The pick here doesn't make too much difference; none of the cards are going to be played. I eventually decide on the [Petalmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku) just to have a variety of choices when it comes to deckbuilding.
 
 **Pack Two, Pick Nine**: [Kami of False Hope](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope), [Quillmane Baku](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillmane+Baku), [Akki Blizzard-Herder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Blizzard-Herder), [Veil of Secrecy](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veil+of+Secrecy), [Vital Surge](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vital+Surge), [Mending Hands](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mending+Hands), [Walker of Secret Ways](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walker+of+Secret+Ways).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Kami of False Hope](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope)
+
+</details>
 
 As there's nothing here I would want to either play or sideboard I take the best card in the pack: [Kami of False Hope](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope).
 
@@ -306,17 +353,23 @@ This is still a very solid deck at this point but I'm optimistic it'll improve f
 
 **Pack Three, Pick One**: [Torii Watchward](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward), [Shinen of Fury's Fire](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Fury%27s+Fire), [Moonbow Illusionist](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonbow+Illusionist), [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar), [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%27s+Clutch), Shinen of Star's Light, [Plow Through Reito](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito), [Glitterfang](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glitterfang), [Cut the Earthly Bond](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cut+the+Earthly+Bond), [Promised Kannushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi), [Deathknell Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathknell+Kami), [Measure of Wickedness](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness), [Oboro Envoy](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Envoy), [Presence of the Wise](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Presence+of+the+Wise), [Ayumi, the Last Visitor](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayumi%2C+the+Last+Visitor).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%27s+Clutch)
+
+</details>
 
 There's an [Oboro Envoy](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Envoy) in the pack that is a little annoying to pass up on, but I think this deck doesn't need to splash it to be powerful. The Clutch is a fine pick and another removal spell, which this deck only has two of so far. This deck is more aggressive than controlling and the Envoy doesn't have as big a place in this deck as it might in others. Staying on colour with the Clutch is the best plan here.
 
 **Pack Three, Pick Two**: [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsoil+Kami), [Deathmask Nezumi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmask+Nezumi), [Cowed by Wisdom](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowed+by+Wisdom), [Akki Underling](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling), [Shinen of Flight's Wings](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Flight%27s+Wings), [Fiddlehead Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiddlehead+Kami), [Into the Fray](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Fray), [Murmurs from Beyond](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmurs+from+Beyond), [Dosan's Oldest Chant](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant), [Gnat Miser](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnat+Miser), [Araba Mothrider](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Araba+Mothrider), [Footsteps of the Goryo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo), [Inner-Chamber Guard](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner-Chamber+Guard), [Mikokoro, Center of the Sea](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikokoro%2C+Center+of+the+Sea).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Mikokoro, Center of the Sea](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikokoro%2C+Center+of+the+Sea)
+
+</details>
 
 A horrible second pack. There are some playable spells but nothing exciting. I'd expect to get [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsoil+Kami)s and [Deathmask Nezumi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmask+Nezumi)s much later than this and don't feel the need to draft one here. 
 
@@ -324,57 +377,78 @@ After some thought I realise I have a very nice interaction between Mikokoro and
 
 **Pack Three, Pick Three**: [Inner Calm, Outer Strength](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Calm%2C+Outer+Strength), [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%27s+Clutch), [Kitsune LoReweave](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+LoReweave)r, [Shinen of Fury's Fire](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Fury%27s+Fire), [Descendant of Soramaro](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Soramaro), [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai), [Glitterfang](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glitterfang), [Ideas Unbound](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ideas+Unbound), [Matsu-Tribe Birdstalker](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Birdstalker), [Death of a Thousand Stings](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+of+a+Thousand+Stings), [Curtain of Light](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curtain+of+Light), [Gaze of Adamaro](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+Adamaro), [Measure of Wickedness](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kagemaro%27s+Clutch)
+
+</details>
 
 Another pack, another removal spell. With both the [Inner Calm, Outer Strength](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Calm%2C+Outer+Strength) and Elder Pine here it's a shame to have to go with the removal spell but in this deck that fourth removal spell really increases the likelihood of drawing one consistently.
 
 **Pack Three, Pick Four**: [Barrel Down Sokenzan](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrel+Down+Sokenzan), [Descendant of Soramaro](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Soramaro), [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar), [Death Denied](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Denied), [Moonwing Moth](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonwing+Moth), [Akki Drillmaster](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Drillmaster), [Cut the Earthly Bond](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cut+the+Earthly+Bond), [Sakura-Tribe Scout](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Scout), [Kuro's Taken](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken), [Kitsune Bonesetter](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Bonesetter), [Stampeding Serow](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow), [Yuki-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yuki-Onna).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar)
+
+</details>
 
 A fourth pick and still a choice of two great green cards. [Stampeding Serow](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow) can be very powerful and although I have a few early drops in green I won't necessarily be playing all of them. I also have plenty of four-drops already and would prefer the quality two-drop. I actually think the Shinen is better than the Serow too, and that makes it an easy decision for me.
 
 **Pack Three, Pick Five**: [Cowed by Wisdom](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowed+by+Wisdom), [Akki Drillmaster](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Drillmaster), [Oppressive Will](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oppressive+Will), [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai), [Kami of Empty Graves](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Empty+Graves), [Torii Watchward](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward), [Path of Anger's Flame](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+of+Anger%27s+Flame), [Dreamcatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher), [Matsu-Tribe Birdstalker](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Birdstalker), [Plow Through Reito](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito), [Trusted Advisor](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trusted+Advisor)
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai)
+
+</details>
 
 Well if I can't take Elder Pine third, I guess I'll have to get one fifth! A great card to get late and the first real benefit of picking up the signals from the first pack.
 
 **Pack Three, Pick Six**: [Minamo Scrollkeeper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Scrollkeeper), [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsoil+Kami), [Sink into Takenuma](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sink+into+Takenuma), [Spiritual Visit](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritual+Visit), [Inner Fire](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Fire), [Dosan's Oldest Chant](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant), [Promised Kannushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi), [Shinen of Fear's Chill](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Fear%27s+Chill), [Haru-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna), [Locust Miser](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Locust+Miser).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Haru-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna)
+
+</details>
 
 Another 1st-3rd pick green card coming around sixth. This is great card to have in any deck and a solid addition to mine. No real decision to make here.
 
 **Pack Three, Pick Seven**: [Oppressive Will](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oppressive+Will), [Fiddlehead Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiddlehead+Kami), [Moonbow Illusionist](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonbow+Illusionist), [Curtain of Light](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curtain+of+Light), [Into the Fray](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Fray), [Dreamcatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher), [Dosan's Oldest Chant](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dosan%27s+Oldest+Chant), [Deathknell Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathknell+Kami), [AEther Shockwave](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Shockwave).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Moonbow Illusionist](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonbow+Illusionist)
+
+</details>
 
 There are no cards in this pack I'm ever going to play – I have too many decent creatures already to cause [Fiddlehead Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiddlehead+Kami) to ever make it in. The best choice is to take the best remaining card from the blue guy on my left and I take the Illusionist. Sorry blue guy, but there's no need for you to get a great flyer 8th pick and nothing for me here.
 
 **Pack Three, Pick Eight**: [Sink into Takenuma](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sink+into+Takenuma), [Kitsune Dawnblade](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Dawnblade), [Oboro Breezecaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Breezecaller), [Rending Vines](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rending+Vines), [Shinen of Fear's Chill](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Fear%27s+Chill), [Spiritual Visit](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritual+Visit), [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briarknit+Kami), [Sunder from Within](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunder+from+Within).
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briarknit+Kami)
+
+</details>
 
 Here's another really solid addition to the deck in the [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briarknit+Kami). Although Spirits and Arcane cards aren't a huge theme in this deck there will still probably be one or two cast making him a nice flexible card to have in the deck.
 
 **Pack Three, Pick Nine**: [Torii Watchward](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torii+Watchward), [Plow Through Reito](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito), [Cut the Earthly Bond](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cut+the+Earthly+Bond), [Promised Kannushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi), [Deathknell Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathknell+Kami), [Presence of the Wise](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Presence+of+the+Wise)
 
- **My Pick**: 
+ <details class="reveal">
+<summary><strong>My Pick</strong>:</summary>
 
 [Promised Kannushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi)
+
+</details>
 
 Although a late [Plow Through Reito](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito) is a nice gift for someone I still want the [Promised Kannushi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi) here. He's a potential sideboard card against some decks and is useful to have around for that reason.
 

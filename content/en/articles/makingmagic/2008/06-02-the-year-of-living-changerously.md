@@ -98,15 +98,7 @@ archive_source:
   captured_at: '2024-05-18 04:10:38+00'
   template: contentful
   sha256: 80062e558922029fd05bfbbabcacd745225b17ce08087f6631069ae3a3d21a8e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - Click here
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -138,11 +130,19 @@ What kind of change are we talking here? Well, let's take a look at how many car
 
 (Some quick technical notes on this chart because I know I'm already going to get enough email on this article as it is: Yes, I'm counting *Homelands* as part of the *Ice Age* year for this tally, I'm not counting basic lands for any of these, I am counting the "Starter" rarity from *Eighth* and *Ninth Edition*, and I'm not counting *Un*\- sets or the various beginner sets like *Portal*. Finally, I *am* counting the basic snow lands from *Coldsnap* but not from *Ice Age*. Why? Because the *Coldsnap* snow lands showed up in the common slot for booster packs.)
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/af/8e/af8ecb46d035d76106b0a9e5894158df75b7fa0a9a254f39b61d08348cb53db3.gif)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/d5/63/d563aba7ec040114cf6a0aa1b8eb053d6a3a30545bda66e4cc0082374ec81605.gif)
 
-Now let's take a look at next year. Click here to add it to the image above.
+</div>
+
+Now let's take a look at next year. Click <a href="#reveal-div2" data-hide="reveal-div1">here</a> to add it to the image above.
 
 Not counting the core set, we will print fewer cards during the *Shards of Alara* year than we have ever printed before in any **Magic** year – 519. Even counting the core set, it is over one hundred cards fewer than the previous year. The reasons behind this change are twofold. First, as we examined the barriers for entry to the game, we realized that the speed of release of new cards was front and center. If new players quickly get overwhelmed they tend to walk away, never to return. A new player today trying to get into the game has the same hurdles that all new players have had historically, but one entering this July, for instance, faces a Standard environment of over 2,100 cards. One of the easiest ways of simplifying things was to just print fewer cards.
 
@@ -243,11 +243,14 @@ Now, it's your turn. We would like to hear what you think about all these change
 
 Join me next week when I talk about something a little less substantial.
 
-Wait a minute... I have a nagging feeling like I forgot something. Oh, yes. Click here to see what the new mythic rare expansion symbol will look like.
+<details class="reveal">
+<summary>Wait a minute... I have a nagging feeling like I forgot something. Oh, yes. Click here to see what the new mythic rare expansion symbol will look like.</summary>
 
 ![Sarkhan Vol](https://i.ormos.uk/1d/0f/1d0f2cb56b4d05bef7d842629120cb96460f58c3b0e64a845a3886be40cf0cec.jpg)  
 
 Meet Sarkhan Vol. You'll be getting to know him this fall.
+
+</details>
 
 Okay this time I'm really done.
 

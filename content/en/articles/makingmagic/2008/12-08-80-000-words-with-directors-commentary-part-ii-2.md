@@ -59,13 +59,6 @@ archive_source:
   template: aspx
   sha256: 03015c3593e0ba363d9e468080c16d6fd1b3c02991941619015ca0c194242357
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Goblin_War_Drums')
@@ -99,9 +92,12 @@ This photo was left lacking for several reasons. One, it was hard to get the sho
 
 Before I move on to the next picture, there's a photo that was taken that got cut. As this is the special director's version, I will now show you what you missed.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
-![](https://i.ormos.uk/01/13/01135067e0643b408893e37906aae36de178c3179250a52bd661fcfa3ab37524.jpg) 
+![](https://i.ormos.uk/01/13/01135067e0643b408893e37906aae36de178c3179250a52bd661fcfa3ab37524.jpg)
+
+</details>
 
 Ah, the infamous White Board of Wisdom made famous by the "[Is Gum Food?](https://i.ormos.uk/22/f8/22f8c4b43fa59e2c93b88938d16baad94e206a70fa38ea4b7a12756c93ecbb1b.jpg)" argument. So why did I cut this picture? Because the board was empty. I wrote the question on it right before the photo was taken. When I was cutting photos I realized that the White Board of Wisdom needed lots of comments on it to recapture what you all had seen when last we showed it to you. Thus, I cut the photo.
 
@@ -130,9 +126,12 @@ Flash forward to the new building. R&D had grown very used to the Danger Room, s
 
 I will also point out that this is the only photo that allows you to see what the bottom of my shoes look like.
 
-Next is another picture I cut. Click here.
+<details class="reveal">
+<summary>Next is another picture I cut. Click here.</summary>
 
-![](https://i.ormos.uk/a0/24/a0240dade2c1fd2460f1148e322ff0b85870927ac347fc26e3f92e4db9dba49d.jpg) 
+![](https://i.ormos.uk/a0/24/a0240dade2c1fd2460f1148e322ff0b85870927ac347fc26e3f92e4db9dba49d.jpg)
+
+</details>
 
 I cut this picture because it had little value other than letting that guy making the seating chart understand the location of Bill's office and the Danger Room.
 

@@ -725,13 +725,6 @@ render_recovery:
   labels:
   - Simic Growth Chamber
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Forest')
@@ -820,7 +813,8 @@ Sadin has been a fixture on the New York **Magic** scene since he first wandered
 
 <table><tbody><tr><td>&#10;<p><b>White</b><br> 1 <a>Benediction of Moons</a><br> 1 <a>Benevolent Ancestor</a><br> 1 <a>Conclave's Blessing</a><br> 1 <a>Devouring Light</a><br> 1 <a>Loxodon Gatekeeper</a><br> 1 <a>Shrieking Grotesque</a><br> 1 <a>Steeling Stance</a><br> 1 <a>Valor Made Real</a></p>&#10;</td>&#10;<td>&#10;<p><b>Blue</b><br> 1 <a>Compulsive Research</a><br> 1 <a>Enigma Eidolon</a><br> 1 <a>Gigadrowse</a><br> 1 <a>Grayscaled Gharial</a><br> 1 <a>Quickchange</a><br> 1 <a>Silkwing Scout</a><br> 1 <a>Snapping Drake</a><br> 1 <a>Stasis Cell</a><br> 1 <a>Steamcore Weird</a><br> 1 <a>Surveilling Sprite</a><br> 1 <a>Vedalken Entrancer</a></p>&#10;</td>&#10;<td>&#10;<p><b>Black</b><br> 1 <a>Clinging Darkness</a><br> 1 <a>Cremate</a><br> 1 <a>Drekavac</a><br> 1 <a>Hex</a><br> 1 <a>Last Gasp</a><br> 1 <a>Macabre Waltz</a><br> 1 <a>Necromancer's Magemark</a><br> 1 <a>Roofstalker Wight</a><br> 1 <a>Sewerdreg</a><br> 1 <a>Shred Memory</a><br> 1 <a>Vesper Ghoul</a></p>&#10;</td>&#10;<td>&#10;<p><b>Red</b><br> 1 <a>Fiery Conclusion</a><br> 1 <a>Flash Conscription</a><br> 1 <a>Frenzied Goblin</a><br> 1 <a>Ghor-Clan Bloodscale</a><br> 1 <a>Goblin Spelunkers</a><br> 1 <a>Incite Hysteria</a><br> 1 <a>Seismic Spike</a><br> 1 <a>Viashino Fangtail</a><br> 1 <a>Viashino Slasher</a></p>&#10;</td>&#10;<td>&#10;<p><b>Green</b><br> 1 <a>Aquastrand Spider</a><br> 1 <a>Battering Wurm</a><br> 1 <a>Bramble Elemental</a><br> 1 <a>Greater Mossdog</a><br> 1 <a>Moldervine Cloak</a><br> 1 <a>Nullmage Shepherd</a><br> 1 <a>Scatter the Seeds</a><br> 1 <a>Skarrgan Pit-Skulk</a><br> 1 <a>Stone-Seeder Hierophant</a><br> 1 <a>Transluminant</a></p>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<p><b>Multicolor</b><br> 1 <a>Assault Zeppelid</a><br> 1 <a>Burning-Tree Bloodscale</a><br> 1 <a>Castigate</a><br> 1 <a>Congregation at Dawn</a><br> 1 <a>Dimir Infiltrator</a><br> 1 <a>Flame-Kin Zealot</a><br> 1 <a>Ghost Council of Orzhova</a><br> 1 <a>Gobhobbler Rats</a><br> 1 <a>Golgari Rotwurm</a><br> 1 <a>Mindleech Mass</a><br> 1 <a>Pollenbright Wings</a><br> 1 <a>Schismotivate</a><br> 1 <a>Trygon Predator</a></p>&#10;</td>&#10;<td>&#10;<p><b>Hybrid</b><br> 1 <a>Dimir Guildmage</a><br> 1 <a>Dovescape</a><br> 1 <a>Gaze of the Gorgon</a><br> 1 <a>Shielding Plax</a></p>&#10;</td>&#10;<td>&#10;<p><b>Artifact</b><br> 1 <a>Cyclopean Snare</a><br> 1 <a>Dimir Signet</a><br> 1 <a>Gruul Signet</a><br> 1 <a>Selesnya Signet</a></p>&#10;</td>&#10;<td>&#10;<p><b>Land</b><br> 1 <a>Golgari Rot Farm</a><br> 1 <a>Orzhov Basilica</a><br> 1 <a>Selesnya Sanctuary</a><br> 1 <a>Simic Growth Chamber</a></p>&#10;</td>&#10;<td> </td>&#10;</tr>&#10;</tbody></table>
 
-After you've given that card pool a good look, click here to see the deck Steve ended up building:
+<details class="reveal">
+<summary>After you've given that card pool a good look, click here to see the deck Steve ended up building:</summary>
 
 <section class="archive-deck" data-deck>
 <h2>Steven Sadin - Winner</h2>
@@ -879,6 +873,8 @@ After you've given that card pool a good look, click here to see the deck Steve 
 </div>
 </div>
 </section>
+
+</details>
 
 To check out the Top 8 draft decks from the current season (including Steve's), visit the [Pro Tour-Kobe Qualifier season decklist page](/en/events/2007/kobe06ptq/pro-tourkobe-qualifying-season-top-8-decklists-8).
 

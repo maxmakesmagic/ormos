@@ -79,13 +79,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -144,9 +137,13 @@ Hello and welcome back to the Lab! Here at the official laboratory of crazy comb
 
 </div>
 
-Apparently, the **Magic** gods have a thing for 'fitting', so indeed I do have the honor of unveiling another broken artifact. Kuldotha Forgemaster is a master of many things: Forging, Tinkering, and Not Appearing to Be a Creature At All. To see his (her? its?) likeness, simply click here and be amazed.
+Apparently, the **Magic** gods have a thing for 'fitting', so indeed I do have the honor of unveiling another broken artifact. Kuldotha Forgemaster is a master of many things: Forging, Tinkering, and Not Appearing to Be a Creature At All. To see his (her? its?) likeness, simply click <a href="#reveal-hidden1">here</a> and be amazed.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/dd/64/dd64557035b8eb1899a1f2507a0aee7ca82e8524e9f8bb440333d69aa527b0f7.jpg)
+
+</div>
 
   
  

@@ -77,13 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -155,9 +148,13 @@ While I could wax philosophic about the nature and meaning of these vast array o
 
 **Foreshadow** 
 
-[A few weeks ago](/en/articles/seriousfun/2010/02-23-casually-kicked) I shared that there is a color that I dislike more than the others. This wasn't hyperbole to emphasize a point; I used to utterly despise this color. My natural reaction was flinching and revilement for the player who pulled it out. This isn't to say there aren't things I don't like with other colors, but that most of the things this color does are the things I don't enjoy. Take a moment to ready your guess, then click here to find out.
+[A few weeks ago](/en/articles/seriousfun/2010/02-23-casually-kicked) I shared that there is a color that I dislike more than the others. This wasn't hyperbole to emphasize a point; I used to utterly despise this color. My natural reaction was flinching and revilement for the player who pulled it out. This isn't to say there aren't things I don't like with other colors, but that most of the things this color does are the things I don't enjoy. Take a moment to ready your guess, then <a href="#reveal-hidden1">click here</a> to find out.
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 The color I dislike the most is blue.
+
+</div>
 
 Yet before I hated it, and then (mostly) got over it, I truly loved it above all others.
 

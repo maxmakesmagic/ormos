@@ -105,14 +105,6 @@ render_recovery:
   labels:
   - Phosphorescent Feast
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  - this card
-  occurrences: 4
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shielding_Plax')
@@ -208,9 +200,13 @@ Then came *Time Spiral* block. It was all about nostalgia (no good) and time (no
 
 <figure class="card-frame"><a><img alt="Phosphorescent Feast" src="https://i.ormos.uk/56/8a/568a57e7820d4d5ce0a257008206ce220440eddc20cf4b957ec5819c70ee5c18.jpg"></a></figure>
 
-I wanted to show this card because it had a huge influence on the chroma preview card I'm going to show you today. If you're curious to see the first *Eventide* preview card (of my column and yes, there's one more coming), click here. 
+I wanted to show this card because it had a huge influence on the chroma preview card I'm going to show you today. If you're curious to see the first *Eventide* preview card (of my column and yes, there's one more coming), click <a href="#reveal-1">here</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![Phosphorescent Feast](https://i.ormos.uk/89/f5/89f52b795c9f1dd038d64c6fc809bfb9392d71797ea4081e7d0e55edb69addf0.jpg "Phosphorescent Feast")
+
+</div>
 
 This is why I got two preview cards. The other one is a brand spanking new card you've never seen. 
 
@@ -224,9 +220,13 @@ We started with only one given: if we were going to use chroma, we were most lik
 
 With this division in mind we began playtesting the cards, and you know what happened? The white and red ones were the most fun to play. Why? Because counting mana symbols in play rewards playing cards and players like to play cards, plus it tended to generate the largest numbers. In the end, we shifted most of chroma to counting in play. I say most because a few cards that care about other zones did manage to make it all the way through.
 
-I'm very happy with what we were able to do with chroma. These are definitely cards that you will have to play to get a sense of. For those that might not keep up with all the cards previewed on this site, you can click below to see the chroma cards that are already public knowledge. Please skip this if you don't want to see any *Eventide* cards. Click here.
+I'm very happy with what we were able to do with chroma. These are definitely cards that you will have to play to get a sense of. For those that might not keep up with all the cards previewed on this site, you can click below to see the chroma cards that are already public knowledge. Please skip this if you don't want to see any *Eventide* cards. Click <a href="#reveal-2">here</a>.
+
+<div id="reveal-2" data-reveal="closed">
 
 <table><tbody><tr><td>&#10;<div><img alt="Heartlash Cinder" src="https://i.ormos.uk/b3/7b/b37bddc8ca7093097659930cc5bdffc5aa0fe2a6fb5ddeb52000c5c8ef405ead.jpg" title="Heartlash Cinder"></div>&#10;</td>&#10;<td>&#10;<div><img alt="Light from Within" src="https://i.ormos.uk/75/c6/75c620966bd58c87215aadc61a5ccb4fb7b82fc7e1d886e5f8484b7c1dffef6f.jpg" title="Light from Within"></div>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<div><img alt="Outrage Shaman" src="https://i.ormos.uk/48/05/4805412c3290309cce2278075c8aa9f084ef00ee5cfe65e4ab8e6a033c7ba6c6.jpg" title="Outrage Shaman"></div>&#10;</td>&#10;<td>&#10;<div><img alt="Primalcrux" src="https://i.ormos.uk/5b/3c/5b3c8a55b8ac33a3fcbdce3ad768bcd8b6050a4dff9cee04a50a94bc128fe90a.jpg" title="Primalcrux"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</div>
 
 As you can see, we're doing a lot of fun stuff with chroma. I really feel the team did an excellent job of finding the right space for the mechanic. I hope the delay since *Fifth Dawn* design will be worth the wait (and by wait I mean mine, not yours, as you all just found about this mechanic last week—check out the [Planeswalker's Primer video on chroma](/en/articles/arcana/2008/07-01-eventide-video-2-chroma-2) if you haven't yet).
 
@@ -286,15 +286,22 @@ What if it allowed you to turn land into copies of the spell? This way the game 
 >  Divergence (While CARDNAME is in your graveyard, you play any land card in your hand as a copy of this card.)  
 >  CARDNAME deals 1 damage to target creature or player.
 
-The last big change to the mechanic didn't happen until templating. For reasons I won't go into, mostly because I don't begin to understand them (I've avoided templating for thirteen years, so no reason to stop now), it was easier to allow the spell with retrace to be played out of your graveyard by discarding a land as part of its cost than it was to turn the land into a copy of it. Which is how we ended up with this card (don't click if you're avoiding *Eventide*):
+The last big change to the mechanic didn't happen until templating. For reasons I won't go into, mostly because I don't begin to understand them (I've avoided templating for thirteen years, so no reason to stop now), it was easier to allow the spell with retrace to be played out of your graveyard by discarding a land as part of its cost than it was to turn the land into a copy of it. Which is how we ended up with <a href="#reveal-3">this card</a> (don't click if you're avoiding *Eventide*):
+
+<div id="reveal-3" data-reveal="closed">
 
 ![Flame Jab](https://i.ormos.uk/c1/46/c146437e0898ed55445aa0cd2b085276492e7699517823a862f0b626b95b840f.jpg "Flame Jab")
 
+</div>
+
 Pretty cool card? Yeah, but that isn't the preview card. We previewed it last week. Today's preview card isn't a simple common with retrace. No, it's my favorite retrace card with an effect that pretty much made it have to be rare. If you have the chance to draft this, do. It's lots of fun in Limited. (And Constructed too. I'm not saying it's necessarily tournament quality, because I don't bother to know stuff like that, but it might be.) 
 
-Without further ado, I present my preview card of the day. Click here.
+<details class="reveal">
+<summary>Without further ado, I present my preview card of the day. Click here.</summary>
 
 ![Spitting Image](https://i.ormos.uk/82/73/82739d0ca5ca88efe9d47a46b6fb37f28ac36ac61ca5dca98df37f6828cbc341.jpg "Spitting Image")
+
+</details>
 
 Now that is my kind of card. I hope you all enjoy it as much I did making it.
 

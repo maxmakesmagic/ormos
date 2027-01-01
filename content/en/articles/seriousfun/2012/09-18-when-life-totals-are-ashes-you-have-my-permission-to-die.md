@@ -172,13 +172,6 @@ render_recovery:
   - Liliana of the Dark Realms
   - Kresh the Bloodbraided
   occurrences: 142
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - epic enchantment time
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -206,9 +199,12 @@ Several years ago, I discovered Beacon of Unrest. It's a supercharged predecesso
 
 This is all old hat. Bringing back the dead for another go-around, even if we do it an extra time or two, isn't anything unusual. It's common in Commander. It's a build-around-me idea for multiplayer in general. It's an uncommon printed in three of the last four *Core Set* releases, with cameo appearances in *Duel Decks: Garruk vs. Liliana* and ***Magic: The Gathering** Commander* decks.
 
-*Return to Ravnica* is changing the game. It's epic enchantment time:
+<details class="reveal">
+<summary><em>Return to Ravnica</em> is changing the game. It's epic enchantment time:</summary>
 
-![Grave Betrayal](https://i.ormos.uk/fd/f0/fdf08bb71e1a00f784d10a6529b93f7d1af60d7a4ae5f06bb214d1539fb7a9d3.jpg "Grave Betrayal") 
+![Grave Betrayal](https://i.ormos.uk/fd/f0/fdf08bb71e1a00f784d10a6529b93f7d1af60d7a4ae5f06bb214d1539fb7a9d3.jpg "Grave Betrayal")
+
+</details>
 
   
  

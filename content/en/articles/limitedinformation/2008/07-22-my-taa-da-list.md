@@ -323,13 +323,6 @@ render_recovery:
   labels:
   - Mistmeadow Witch
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
 ---
 * * *
 
@@ -411,8 +404,11 @@ What about you? Did you have any Taa-da moments at the Prerelease? Have any card
 
 Mimic Week is over! Did you guess who wrote this article?
 
-Click here to find out if you're right.
+<details class="reveal">
+<summary>Click here to find out if you're right.</summary>
 
 ![Kenneth Nagle](https://i.ormos.uk/11/d8/11d83670a730084b46b0b8f1b5bef2b4cebac0f58ab43537bda83b934d839695.jpg "Kenneth Nagle")
 
 This article was written by The Week That Was author Brian David-Marshall!
+
+</details>

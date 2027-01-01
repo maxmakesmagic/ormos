@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2009-06-04 07:31:49+00'
   template: aspx
   sha256: c263d72fd757cfe0b19df9aff5ecbb34e50695c7bd84892d602297b469d97288
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 5
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,14 +78,34 @@ Accordingly, their art depicts monstrous, terrifying shapeshifters posing as see
 
 Click on each Mimic’s art to see what sort of humanoid creature it’s mimicking!
 
-<table><tbody><tr><td><a><img alt="Nightsky Mimic" src="https://i.ormos.uk/2b/41/2b41778c579d1939c03e164efb6cf4dd2e3032688e42d69617f94a05c235930f.jpg"></a></td><td><a><img alt="Riverfall Mimic" src="https://i.ormos.uk/4f/28/4f282fee9a07b3140d33c3c6852ae49d209ff489c59b70d4aaa6939c3a679f18.jpg"></a></td></tr><tr><td colspan="2"><a><img alt="Woodlurker Mimic" src="https://i.ormos.uk/61/71/6171fba251f9e0e761690b97e42cb8d0121d178673d90e9084162bc03917abd5.jpg"></a><a><img alt="Battlegate Mimic" src="https://i.ormos.uk/d0/ff/d0ff7495a02519f73aa8317412c674c392d7381e0b6ad3b8ed0166aa08ab54b7.jpg"></a><a><img alt="Shorecrasher Mimic" src="https://i.ormos.uk/60/58/60589022a39acef6ee0fafd5515ef5049be97002c3ea50d9801e2ab892e061dc.jpg"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5"><img alt="Nightsky Mimic" src="https://i.ormos.uk/2b/41/2b41778c579d1939c03e164efb6cf4dd2e3032688e42d69617f94a05c235930f.jpg"></a></td><td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5"><img alt="Riverfall Mimic" src="https://i.ormos.uk/4f/28/4f282fee9a07b3140d33c3c6852ae49d209ff489c59b70d4aaa6939c3a679f18.jpg"></a></td></tr><tr><td colspan="2"><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5"><img alt="Woodlurker Mimic" src="https://i.ormos.uk/61/71/6171fba251f9e0e761690b97e42cb8d0121d178673d90e9084162bc03917abd5.jpg"></a><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5"><img alt="Battlegate Mimic" src="https://i.ormos.uk/d0/ff/d0ff7495a02519f73aa8317412c674c392d7381e0b6ad3b8ed0166aa08ab54b7.jpg"></a><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4"><img alt="Shorecrasher Mimic" src="https://i.ormos.uk/60/58/60589022a39acef6ee0fafd5515ef5049be97002c3ea50d9801e2ab892e061dc.jpg"></a></td></tr></tbody></table>
+
+<div id="reveal-div1" data-reveal="closed">
 
 <table><tbody><tr><td></td><td><h3>Cinder</h3></td></tr></tbody></table>
 
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
 <table><tbody><tr><td></td><td><h3>Boggart</h3></td></tr></tbody></table>
+
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
 
 <table><tbody><tr><td></td><td><h3>Elf</h3></td></tr></tbody></table>
 
+</div>
+
+<div id="reveal-div4" data-reveal="closed">
+
 <table><tbody><tr><td></td><td><h3>Kithkin</h3></td></tr></tbody></table>
 
+</div>
+
+<div id="reveal-div5" data-reveal="closed">
+
 <table><tbody><tr><td></td><td><h3>Merrow</h3></td></tr></tbody></table>
+
+</div>

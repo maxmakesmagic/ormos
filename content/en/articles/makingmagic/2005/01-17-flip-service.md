@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 04:20:34+00'
   template: contentful
   sha256: e4eb0d96dc1a8749b7f4a682d93b7ed365b5241f71a548ce5d2a19e746a4edeb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Cunning Bandit
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/39/f5/39f527a46007458cea99a766a3e8bf9c9c8428992055b2abee07b9f0c37b389e.jpg)
 
@@ -142,9 +135,13 @@ These cards had two problems. One, the time versions weren't very interactive. T
 
 Playtest showed Mike (and Randy, the other member of the design team) that the arcane/spirit triggers were enough. They gave the player the sense of elapsed time that Mike wanted but more organically fit into the set. To sync this new version up to match a similar time frame, the counters (now called ki counters) were dropped from three to two.
 
-And thus we ended up with the cycle (yes, there's one of each color) of *Betrayers* flip cards. Because it would be mean to walk you this far through the mechanic's design and not show you a finished version, I present Cunning Bandit.
+And thus we ended up with the cycle (yes, there's one of each color) of *Betrayers* flip cards. Because it would be mean to walk you this far through the mechanic's design and not show you a finished version, I present <a href="#reveal-card">Cunning Bandit</a>.
+
+<div id="reveal-card" data-reveal="closed">
 
 ![](https://i.ormos.uk/1e/b5/1eb59c805d683ae5ec3c5993aaeb2d3b7938ad79e31e48235c073b221a32d53e.jpg)
+
+</div>
 
 ### Flip Flip Hurray
 

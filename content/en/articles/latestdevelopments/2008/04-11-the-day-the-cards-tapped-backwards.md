@@ -85,13 +85,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -115,9 +108,13 @@ Modern-day **Magic** blocks have benefited hugely from the careful intertwining 
 
 To achieve this "Dark Mirror Image" feeling mechanically, the *Shadowmoor* designers took several mechanics from *Lorwyn* and twisted them into Dark Mirror Images of those mechanics for *Shadowmoor*. For example, *Shadowmoor*'s widespread -1/-1 counter theme is the Dark Mirror Image epitome of *Lorwyn*/Morningtide's widespread theme of +1/+1 counters.
 
-But the *Shadowmoor* design team wanted to take the feeling of a Dark Mirror Image one step further, searching for a mechanic that would stand as the Dark Mirror Image not just to *Lorwyn*, but to **Magic** as a whole. It was Mark Gottlieb (Magic Rules Manager, genius supervillain, and *Shadowmoor* co-designer) who came up with the answer. Click here to reveal it.
+But the *Shadowmoor* design team wanted to take the feeling of a Dark Mirror Image one step further, searching for a mechanic that would stand as the Dark Mirror Image not just to *Lorwyn*, but to **Magic** as a whole. It was Mark Gottlieb (Magic Rules Manager, genius supervillain, and *Shadowmoor* co-designer) who came up with the answer. <a href="#reveal-hidden1">Click here</a> to reveal it.
 
-![Knacksaw Clique](https://i.ormos.uk/e2/c1/e2c1730af4948f715830b672ab94ac249f5156add69c16e1c283718a091e03b7.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![Knacksaw Clique](https://i.ormos.uk/e2/c1/e2c1730af4948f715830b672ab94ac249f5156add69c16e1c283718a091e03b7.jpg)
+
+</div>
 
 *"(![Untap](http://www.wizards.com/images/Symbols/untap.gif) is the untap symbol.)"* 
 

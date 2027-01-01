@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-06-28 05:22:37+00'
   template: drupal
   sha256: 649d5f46b1d488ddc758fe07b433c375badcce506e67a57669411ad2c5a059c9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - sketch
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -139,15 +132,23 @@ I remember when I first picked up a **Magic** card, the first thing I noticed wa
 
 The Art And The Flavor
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/10/46/1046116231222ae800298d1b82e611ba87213b6d0881fc088883343b6c0e777c.jpg)
 
 [Gaddock Teeg](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) | Art by [Greg Staples](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BGreg%5D+%5BStaples%5D)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/4e/47/4e47347cb5bb2336f31d18517a521341b77b73e941520ab63201bdbb1272f285.jpg)
 
 [Gaddock Teeg](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) | Sketch by [Greg Staples](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BGreg%5D+%5BStaples%5D)
 
-The art and flavor also work together to give a sense of the world that we're in and a taste of the intrigue between the factions. The five colors of **Magic** are its backbone and foundation and they create this automatic, built-in flavor right from the get-go, each of the five colors have their own intrinsic goals and motivations independent of each other. When those five colors enter into a brand new plane of the multiverse, we writers and artists get to work stirring the pots, blending them together to create delicious, story-like goo. In this process, art influences writing and writing influences art. I can't remember how many times I have seen an awesome painting and just had the whole story pop into my head about that particular creature. A good example of this was the flavor I wrote for [Gaddock Teeg](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg). I knew before hand that Gaddock was a key character in the Lorwyn set and he was a *cenn* of his tribe. I was kicking around some ideas in my head, but as soon as I saw the sketch from Greg Staples I got this feel from the art that inspired me to write his flavor. Before I saw the art, I was thinking of going in a totally different direction, but the depiction of Gaddock by Greg was of this powerful and serious kithkin, that the first thing I thought was, "This guy may be small, but he looks like he could tear me apart in a second and would command respect no matter who he faced."
+</div>
+
+The art and flavor also work together to give a sense of the world that we're in and a taste of the intrigue between the factions. The five colors of **Magic** are its backbone and foundation and they create this automatic, built-in flavor right from the get-go, each of the five colors have their own intrinsic goals and motivations independent of each other. When those five colors enter into a brand new plane of the multiverse, we writers and artists get to work stirring the pots, blending them together to create delicious, story-like goo. In this process, art influences writing and writing influences art. I can't remember how many times I have seen an awesome painting and just had the whole story pop into my head about that particular creature. A good example of this was the flavor I wrote for [Gaddock Teeg](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg). I knew before hand that Gaddock was a key character in the Lorwyn set and he was a *cenn* of his tribe. I was kicking around some ideas in my head, but as soon as I saw the <a href="#reveal-div2" data-hide="reveal-div1">sketch</a> from Greg Staples I got this feel from the art that inspired me to write his flavor. Before I saw the art, I was thinking of going in a totally different direction, but the depiction of Gaddock by Greg was of this powerful and serious kithkin, that the first thing I thought was, "This guy may be small, but he looks like he could tear me apart in a second and would command respect no matter who he faced."
 
 Us flavor writers sometimes have to press on without a sketch of a creature, land, or spell, and create awesome flavor from only seeing the mechanic of a card. This can be a challenge, because as soon as a sketch comes in, it puts grist in the mill and more often than not, I can come up with something reasonably tasty. There are times however, when the art throws me for a loop because when writing cards, I am attempting to tie in the art, the card mechanic, and weave both of those into the ongoing story of the world. Take [Scapeshift](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) for example. The art concept of this card is abstract—enchantments and sorceries are notorious for doing this—[Scapeshift](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) (whose name and flavor I did not write) is a spell where you swap forests for any other kind of land. Trying to tie those concepts together and make it fit in with the Lorwyn world was a daunting task. It winds up that we are attempting to capture a certain, subtle feeling. Those are the times when I just pick a path and take a stab at it ... in the case of [Scapeshift](https://web.archive.org/web/20100602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), my brain could not hack up the appropriate wordball.
 

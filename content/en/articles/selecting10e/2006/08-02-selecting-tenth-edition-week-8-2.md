@@ -174,13 +174,6 @@ render_recovery:
   labels:
   - Clockwork Dragon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here to reveal your choice.
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Nantuko_Husk')
@@ -242,7 +235,8 @@ We're down to the last three weeks of voting! Over these final weeks we'll have 
 
 This week it's back to a good old fashioned one on one. Both of these cards have a big following, but only one can be printed in *Tenth Edition*. 
 
-Click here to reveal your choice.
+<details class="reveal">
+<summary>Click here to reveal your choice.</summary>
 
 ![](https://i.ormos.uk/22/c3/22c32d0f118b0545a0feccfcda6df826031c3c233128413551350c940e3661cf.jpg)  
   
@@ -256,6 +250,8 @@ Click here to reveal your choice.
 
 > I fully appreciate that the stars are currently aligned just so, and Nantuko Husk is the centerpiece creature in one of the top decks in Standard right now. Congratulations, Senor Husk, but you still aren't anywhere near as cool as Fallen Angel. Fallen Angel was a tremendous hit when it first debuted in *Legends*, and I flipped my lid when I got one out of a *Chronicles* pack. No, it isn't one of the most powerful creatures in the game, but it screams “**Magic: The Gathering**” so much more than some goofy 2/2 Zombie Insect does. Vote for Fallen Angel, and let the next generation of beginners “ooh” and “ahh” at her evil majesty!
 
+</details>
+
 ### Artist Sketches
 
 For last week's sketch vote, it was Aleksi Briclot and Tom Baxa battling it out for the right to illustrate the *Tenth Edition* version of Story Circle. In the end, it was Briclot that cane out on top.
@@ -266,11 +262,14 @@ For last week's sketch vote, it was Aleksi Briclot and Tom Baxa battling it out 
 
 For this week's artist sketch it's Daren Bader against Christopher Moeller, with sketches of the new Nekrataal for your voting pleasure. 
 
-Click here to reveal your choice.
+<details class="reveal">
+<summary>Click here to reveal your choice.</summary>
 
 *Click each image for a larger version.*
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/a0/22/a022fe1e1f3aed85f8151b27a0d3de18661ac1b8cd2a78325deecf2d48938fe5.jpg"><img src="https://i.ormos.uk/71/f7/71f773195c6ee99ede504586f0d0f509f7899d589ca55fb23b017bf08642313d.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="https://i.ormos.uk/a1/11/a1115a00325a76f94cddf14ef4ef239bfc74eb5bf2020a1d6d4ada626b190f04.jpg"><img src="https://i.ormos.uk/df/d5/dfd597ecf3ff0e80927c2e5f9f55aa1ec2b800b2cc1f9944f8e668469a9a8c92.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
+
+</details>
 
 ### Flavor Text Vote #1
 

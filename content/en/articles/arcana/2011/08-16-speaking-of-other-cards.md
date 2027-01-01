@@ -71,14 +71,6 @@ render_recovery:
   - Rohgahh of Kher Keep
   - Gloom
   occurrences: 15
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - click here
-  - Click here
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -100,18 +92,24 @@ This sort of thing has been going on for a long, long time in **Magic**:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Kookus" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Kookus&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Liu Bei, Lord of Shu" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Liu%20Bei,%20Lord%20of%20Shu&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-Now! Can you guess the *very first* card in **Magic** to refer to other cards in its text? Think about your answer and click here.
+<details class="reveal">
+<summary>Now! Can you guess the <em>very first</em> card in <strong>Magic</strong> to refer to other cards in its text? Think about your answer and click here.</summary>
 
 Did you say Rohgahh of Kher Keep from *Legends*?
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="1681" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=1681&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="1583" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=1583&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-If you did, sorry! That is *not* the answer! The actual answer is from *Limited Edition Alpha*, the very first appearance of **Magic** back in 1993. Click here to see it!
+<details class="reveal">
+<summary>If you did, sorry! That is <em>not</em> the answer! The actual answer is from <em>Limited Edition Alpha</em>, the very first appearance of <strong>Magic</strong> back in 1993. Click here to see it!</summary>
 
- ![66](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=66&options=) 
+![66](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=66&options=)
 
   
 
 Yes! The Alpha printing of Gloom called out the Circles of Protection by name! In the *Revised* printing, this was changed.
 
  ![1163](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=1163&options=)
+
+</details>
+
+</details>

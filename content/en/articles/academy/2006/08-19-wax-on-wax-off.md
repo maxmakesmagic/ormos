@@ -107,16 +107,6 @@ render_recovery:
   labels:
   - Scathe Zombies
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - How should Ben block
-  - how do you block this time?
-  - What blocks do you make now?
-  - What blocks do you make then?
-  occurrences: 4
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Lightning_Helix')
@@ -264,11 +254,15 @@ Ben is once again in a pitched battle with Opie for kitchen table supremacy. Thi
 ![](https://i.ormos.uk/40/2c/402ca91631b3d8ccfe4e7ea7bda7dd5a36ab53133c372dbfa310871101105f5d.jpg)  
 **Ben** Untapped in the green zone are: 1 Lumengrid Warden, 1 Fugitive Wizard, 1 Scathe Zombies
 
-The life totals here are 20 for Opie and 13 for Ben. Since this is another basic scenario, I want you to pretend neither player has any cards in hand and just focus on the creatures presented. Again, the question is simple: How should Ben block?
+The life totals here are 20 for Opie and 13 for Ben. Since this is another basic scenario, I want you to pretend neither player has any cards in hand and just focus on the creatures presented. Again, the question is simple: <a href="#reveal-1">How should Ben block</a>?
+
+<div id="reveal-1" data-reveal="closed">
 
 This one is similar to the last question in that it is simple, and designed to challenge your ability to use the resources at hand. Ben has superiority in numbers, but Opie has the biggest creature on the board. While Ben's life total does not dictate that he has to block here, I would still suggest blocking. There are good blocks available to him, he just has to find them.
 
 In this case what Ben should do is not only set up the blocks for this turn, but also think ahead to what he would do next turn if the board remains exactly the same. By blocking the Armodon with Scathe Zombies and Lumengrid Warden while letting the Grizzly Bears through, you trade your 2/2 Zombies for his 3/3. In addition, you also give yourself a chance to kill the Grizzly Bears next turn by blocking with both the Fugitive Wizard and the Warden, if you should want to. Even though Ben's creatures are comparatively smaller than Opie's, he can still find good blocks and efficient trades on defense, something he would not be able to do if he were the attacking player in this scenario.
+
+</div>
 
 ### Scenario 3
 
@@ -284,7 +278,8 @@ The board looks like the following:
 **Ben** Untapped: 1 Soulsworn Jury, 1 Niv-Mizzet, the Firemind  
  Tapped: 3 Island, 2 Mountain, 1 Boros Signet
 
-(Take a second to reread Niv-Mizzet and Train of Thought if you need to.) Knowing that Niv-Mizzet can just dominate games, how do you block this time?
+<details class="reveal">
+<summary>(Take a second to reread Niv-Mizzet and Train of Thought if you need to.) Knowing that Niv-Mizzet can just dominate games, how do you block this time?</summary>
 
 The first question to ask is whether or not we have to block to avoid dying. Our opponent only has 6 points of damage coming at us and we are at 8, so blocking is not required, but knowing he has some burn spells in his deck, it's probably a good idea. If you choose not to block and he has either Pyromatics or Lightning Helix, you've just committed suicide. Doh. Additionally, your creatures aren't going to die to either of his attackers by themselves, so that likely means we should block at least one of them.
 
@@ -294,6 +289,8 @@ Although you could conceivably use Niv-Mizzet to block and kill one of your oppo
 
 With that in mind, I would simply block with the Soulsworn Jury, dropping to 5 life after damage resolves. Yes, this starts to creep into burn range, but Opie would need to hold or draw both Lightning Helix and Pyromatics to kill Ben, while Ben has refilled his hand with Train and has a very fast clock on the board in Niv-Mizzet (“clock” meaning Opie will not have that many turns to live). In the end, this one is close, but I'd do what I could to keep the big dragon alive long enough to get rowdy.
 
+</details>
+
 As you become more experienced with the game, one of the skills you will need to develop is knowing when to risk your best creatures, and when to keep them out of the line of fire so they can dominate on future turns. This is by no means an easy thing to learn, and even the best players don't always get it right, but it gets easier with practice.
 
 ### Variations on a Theme
@@ -302,7 +299,9 @@ As you become more experienced with the game, one of the skills you will need to
 
 ![](https://i.ormos.uk/ea/bf/eabfacc64728995cf1832adf9fa524ee8084516fe8da867c46ea28ccaccfec96.jpg)
 
-Alright, let's take the exact same scenario I introduced last week and change one single variable to see how that affects our thought process. All of the creatures on the board are identical, as are the life totals. The only difference is that this time, Opie has two cards in hand, plenty of untapped mana, and just like in real life, you don't know what those cards are, but your intuition tells you one of them might be a Giant Growth. What blocks do you make now?
+Alright, let's take the exact same scenario I introduced last week and change one single variable to see how that affects our thought process. All of the creatures on the board are identical, as are the life totals. The only difference is that this time, Opie has two cards in hand, plenty of untapped mana, and just like in real life, you don't know what those cards are, but your intuition tells you one of them might be a Giant Growth. <a href="#reveal-3">What blocks do you make now?</a>
+
+<div id="reveal-3" data-reveal="closed">
 
 As some may have noticed last week, this attack seems quite bad for Opie. With no cards in hand it is clearly just a bad attack, but not everyone plays great **Magic**, so it's certainly possible you could see this happen some time. However, as soon as your opponent has a card in hand when he makes this attack, your mind should go all Admiral Ackbar on you and sound the warning. If it looks like a trap, sounds like a trap, and smells like a trap, it just might be a trap.
 
@@ -320,6 +319,8 @@ I can conceive of two different ways that make sense. First, if you absolutely b
 
 However, there's another way to do it that is probably the best choice. If you just want to get the best trade possible in terms of cards, blocking all of your opponent's 2/2s makes the most sense. In this case, you'll take 5 damage, but your opponent will have to use a Giant Growth just to save a 2/2 and kill a single one of your creatures, so you will be left with two Hill Giants and an Armodon to his Crocodile, Grizzly Bears, and Llanowar Elves. From a card for card perspective, you lose one card to three cards going to the graveyard from your opponent, and you are still in a good position to deal with your opponent's creatures again next turn.
 
+</div>
+
 *Variation B*
 
 **Opie** Tapped and Attacking in the red zone: Spined Wurm, Goblin Chariot, 2 Grizzly Bears.  
@@ -327,11 +328,15 @@ However, there's another way to do it that is probably the best choice. If you j
 ![](https://i.ormos.uk/c9/e3/c9e381a1363ca8380e70586c605d5ed2f299ceca4f79d5efd149f7945a7acfc9.jpg)  
 **Ben** Untapped: 2 Trained Armodon, 2 Hill Giant
 
-Now suppose you have the same situation as *Variation A*, except this time Opie has a Spined Wurm in place of Emperor Crocodile, and you have a Dark Banishing in hand and the untapped mana to cast it on the board. What blocks do you make then? (Remember, your opponent now has mana available and also has two cards in hand, one of which you have a strong feeling might be a Giant Growth.)
+Now suppose you have the same situation as *Variation A*, except this time Opie has a Spined Wurm in place of Emperor Crocodile, and you have a Dark Banishing in hand and the untapped mana to cast it on the board. <a href="#reveal-4">What blocks do you make then?</a> (Remember, your opponent now has mana available and also has two cards in hand, one of which you have a strong feeling might be a Giant Growth.)
+
+<div id="reveal-4" data-reveal="closed">
 
 In this case, I'd go back to the exact same way we blocked in the basic scenario, which is double block the Croc and throw one Armodon each at the Grizzly Bears. Why? Because with an answer to Giant Growth in hand, you actually want to bait your opponent into casting his Giant Growth so that you can pounce on it. The best way to do this is by dangling the possibility of killing two of your creatures for one measly Giant Growth in their face, practically forcing them to make the play you want them to. Once they do, you simply cast Dark Banishing in response and wipe out the best parts of their squad, presumably winning the game shortly thereafter.
 
 (*Bonus Forum Question*: Due to the particular foibles of Emperor Croc, there's actually a set of blocks and plays that wipes out your opponent's entire team, but does not get the Giant Growth out of their hand that would not work with a vanilla 5/5 or a 5/4 like Spined Wurm. What is it?)
+
+</div>
 
 These scenarios have gone from simple to somewhat complex, but the point of all of this is to show that blocking can be tricky when there are a lot of variables to take into account. Due to the beginner nature of the column, we occasionally need to create some unrealistic scenarios, but the point isn't so much to toss you into a real game and make you figure out the right action - just by playing **Magic**, you will get a lot of that experience. Instead, the point is to give you the critical thinking skills to work through the limitless situations you will encounter when playing **Magic** and figure out how to best deal with them on your own when they arise.
 

@@ -66,16 +66,7 @@ archive_source:
   captured_at: '2009-02-03 15:16:50+00'
   template: aspx
   sha256: 04dcad4a303b0248d925eaa783029f8278195fb1f3f014e730f79c6b1cc152f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Original art
-  - Detail 1
-  - Detail 2
-  occurrences: 3
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,15 +74,27 @@ The *Lorwyn* artifact Twinning Glass is all about duality. Mechanically, if if a
 
 </div>
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/c6/56/c656238547416bb6dc8a6acbe4d8646cd780b0a35fd54c6747e54ad2dc457aa3.jpg)  
 *Twinning Glass art by Franz Vohwinkel*
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/f8/5f/f85fedb766ea536c11bb119e91a21825912b393f23fc188e3d3343ed46b941e5.jpg)  
 *Twinning Glass art by Franz Vohwinkel*
 
+</div>
+
+<div id="reveal-div3" data-reveal="closed">
+
 ![](https://i.ormos.uk/e4/2d/e42d1d94954a9a0b821cb794f6acdf03a60f05afe933e67ca2f8ee62973f551a.jpg)  
 *Twinning Glass art by Franz Vohwinkel*
 
-<table><tbody><tr><td><a>Original art</a></td><td><a>Detail 1</a></td><td><a>Detail 2</a></td></tr></tbody></table>
+</div>
+
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3">Original art</a></td><td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3">Detail 1</a></td><td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2">Detail 2</a></td></tr></tbody></table>
 
 Depending on how you look at it, you might see one of two different images in the Glass. Do you see the girl, or the creepy skull-face?

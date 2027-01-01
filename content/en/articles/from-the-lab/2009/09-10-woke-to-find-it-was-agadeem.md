@@ -137,13 +137,6 @@ render_recovery:
   - Creakwood Liege
   - Putrid Imp
   occurrences: 100
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -175,9 +168,13 @@ Finally, and probably most significantly, *Zendikar* has made topdecking a land 
 
   
 
-Which brings me to my preview card today. Crypt of Agadeem is another interesting nonbasic land from *Zendikar*. Even the name sounds like a relic-laden place for Indiana to explore. He'd better not hope to defeat any bad guys within it though: The more corpses in this Crypt, the scarier it can become ... for your opponent. Click here to enter the Crypt.
+Which brings me to my preview card today. Crypt of Agadeem is another interesting nonbasic land from *Zendikar*. Even the name sounds like a relic-laden place for Indiana to explore. He'd better not hope to defeat any bad guys within it though: The more corpses in this Crypt, the scarier it can become ... for your opponent. Click <a href="#reveal-hidden1">here</a> to enter the Crypt.
 
-![Crypt of Agadeem](https://i.ormos.uk/57/90/57904272339ea7b7c77d6bba48b0b24a390e02a99f2093b799fd5cb7b87c12f7.jpg "Crypt of Agadeem") 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![Crypt of Agadeem](https://i.ormos.uk/57/90/57904272339ea7b7c77d6bba48b0b24a390e02a99f2093b799fd5cb7b87c12f7.jpg "Crypt of Agadeem")
+
+</div>
 
   
  

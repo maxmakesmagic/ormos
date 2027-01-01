@@ -115,13 +115,6 @@ render_recovery:
   labels:
   - Story Circle
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Brimstone_Dragon')
@@ -386,17 +379,21 @@ The final vote last week was for Might of Oaks, where Jeremy Jarvis' sketch scor
 
 For this week, your artist vote is between Aleksi Briclot and Tom Baxa for the chance to develop their sketch into the final art printed on the *Tenth Edition* version of Story Circle.
 
-Click here to reveal the sketches you'll be choosing from. 
+<details class="reveal">
+<summary>Click here to reveal the sketches you'll be choosing from.</summary>
 
 *Click each image for a larger version.*
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/03/49/03491b31e07a60f3476316eaeb7db16806efde7e66468a9d6adc82f89f8f1505.jpg"><img src="https://i.ormos.uk/33/fd/33fd6746260d591d05e5cf4c352ff32eb727844dbfbc2ec0d4e069f532ea2e31.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="https://i.ormos.uk/90/92/90925dc4b47ff0136ee8f8ea8e5ffc029f2b66dba64b30c76a51d5cb82a16464.jpg"><img src="https://i.ormos.uk/77/90/779082fa3857dff65fe107441cabbe71c649b2c3782ef2276d99f6271fe729ce.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Card Vote #8
 
 For this week's card vote we've got a little something different. Both [Selecting *Eight Edition*](/en/articles/selecting8e/2002/11-25-selecting-eighth-edition-wrapup) and [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) featured a dragon vote, and we'll be doing that this time around too. But this time, we're going to give you a much bigger list to choose from. 
 
-Click here to reveal your choices!
+<details class="reveal">
+<summary>Click here to reveal your choices!</summary>
 
 ![](https://i.ormos.uk/9c/91/9c9177c26a94f3283f980a4ebde5a672292ec4559d6eabc8b009fdd88d324640.jpg)
 
@@ -529,6 +526,8 @@ With so many to choose from, we enlisted extra help from other members of R&D to
 > Volcanic Dragon. That's all you need to know!
 > 
 > Why? Because it already hit you for four while you were reading this. While you read that he was hitting your for four, he burnt a castle and gave each other dragon on this list a wedgie. Now that's speed!
+
+</details>
 
   
 

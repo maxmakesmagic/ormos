@@ -79,13 +79,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Check it out
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -135,9 +128,13 @@ These thoughts led me to my own preview for today. Now, this preview week is a b
 
 Although the core sets are rightly geared toward incoming players, they remain fascinating to me, even though my perspective is, as a long-time player, perched directly within the shade of **Magic**'s influence. Now that new cards are designed for the core set, it's fun to be a spectator and ruminate over the decisions made during the set's construction.
 
-Many of **Magic**'s angles are touched upon in the core set. Creature combat and dazzling instants and sorceries are presented with a flourish. But how about the less flashy but still important aspects of the game? Like, say, milling? My preview card will almost certainly pop out of booster packs and blow the minds of **Magic**al novices. Check it out.
+Many of **Magic**'s angles are touched upon in the core set. Creature combat and dazzling instants and sorceries are presented with a flourish. But how about the less flashy but still important aspects of the game? Like, say, milling? My preview card will almost certainly pop out of booster packs and blow the minds of **Magic**al novices. <a href="#reveal-hidden1">Check it out</a>.
 
-![](https://i.ormos.uk/49/8f/498fd2eed9ed7213ceeb045a7b79a17f3cd961f9c30218f292182197b4da72c1.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/49/8f/498fd2eed9ed7213ceeb045a7b79a17f3cd961f9c30218f292182197b4da72c1.jpg)
+
+</div>
 
   
  

@@ -111,13 +111,6 @@ render_recovery:
   labels:
   - Ivory Mask
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 10
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Battletide_Alchemist')
@@ -391,7 +384,8 @@ Ready to develop *Morningtide*? Then here we go:
 
 <table><tbody><tr><td>Battletide Alchemist #1<br> 3WW<br> Creature - Kithkin Cleric<br> 3/4<br> If a source would deal damage <b>to you</b>, prevent X of that damage, where X is the number of Clerics you control.</td>&#10;<td>Battletide Alchemist #2<br> 3WW<br> Creature - Kithkin Cleric<br> 3/4<br> If a source would deal damage <b>to a player</b>, you may prevent X of that damage, where X is the number of Clerics you control.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 Version #1 would be a fine card to make. But #2 is a better card to make. First of all, version #1 doesn't work at all in Two-Headed Giant (2HG). In 2HG, if I play Version #1, the opposing team can just choose to deal damage my teammate (they attack the whole team, but they choose which player their creatures deal damage to). No damage is prevented, and the Alchemist ends up doing nothing. Version #2 solves that by having the option to protect my teammate as well.
 
@@ -399,21 +393,27 @@ Version #2 is also more fun in free-for-all multiplayer. If you control the Batt
 
 <figure class="card-frame"><a><img alt="Battletide Alchemist" src="https://i.ormos.uk/ba/95/ba95dfb236e86b4cb6889bfd9fd10c3fede037c156fc1cdcd8e1c95b42cedbf7.jpg"></a></figure>
 
+</details>
+
 ### Nightshade Schemers
 
 <table><tbody><tr><td>Nightshade Schemers #1<br> 4B<br> Creature - Faerie Wizard<br> 3/2<br> Flying <br><i>Kinship</i> - At the beginning of your upkeep, you may look at the top card of your library. If it shares a creature type with Nightshade Schemers, you may reveal it. If you do, <b>target opponent</b> loses 2 life.</td>&#10;<td>Nightshade Schemers #2<br> 4B<br> Creature - Faerie Wizard<br> 3/2<br> Flying <br><i>Kinship</i> - At the beginning of your upkeep, you may look at the top card of your library. If it shares a creature type with Nightshade Schemers, you may reveal it. If you do, <b>each opponent</b> loses 2 life.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 This choice is a one word difference that means nothing in two-player **Magic**, but means a lot in multiplayer, whether free-for-all, Emperor, or 2HG. Both wordings are the same length, have the same flavor, and read just as naturally. Since it's a tie on every other measure, and the power-level boost in multiplayer is not broken by any means, just a fun little boost, it's a good idea to take the more fun multiplayer path and let it hit each opponent. We made the same choice on *Morningtide*'s Ink Dissolver and Squeaking Pie Grubfellows.
 
 <figure class="card-frame"><a><img alt="Nightshade Schemers" src="https://i.ormos.uk/5e/5d/5e5deb8cba9bfed3dec23f62eb138e1b6c3a00a63b10aa31fae701eb674353d1.jpg"></a></figure>
 
+</details>
+
 ### Greatbow Doyen
 
 <table><tbody><tr><td>Greatbow Doyen #1<br> 4G<br> Creature - Elf Archer<br> Other Archer creatures you control get +1/+1. <br> Whenever an Archer you control deals damage to a creature, that Archer deals that much damage to <b>target player</b>.</td>&#10;<td>Greatbow Doyen #2<br> 4G<br> Creature - Elf Archer<br> Other Archer creatures you control get +1/+1. <br> Whenever an Archer you control deals damage to a creature, that Archer deals that much damage to <b>that creature's controller</b>.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 Here's another case where the wordings function identically in two-player **Magic**, and they are basically the same length. So should we choose the more powerful-in-multiplayer version (#1) like we did with Nightshade Schemers?
 
@@ -421,31 +421,40 @@ In this case, actually, no. Version #1 is more flexible and open-ended. But #2 i
 
 <figure class="card-frame"><a><img alt="Greatbow Doyen" src="https://i.ormos.uk/97/ba/97ba9ff2f17d7a18a9ae3f7914772a3b386788bfd97a1b5e289d5402c1ce663b.jpg"></a></figure>
 
+</details>
+
 ### Burrenton Shield-Bearers
 
 <table><tbody><tr><td>Burrenton Shield-Bearers #1<br> 4W<br> Creature - Kithkin Soldier<br> 3/3<br> Whenever Burrenton Shield-Bearers attacks, <b>target creature</b> gets +0/+3 until end of turn.</td>&#10;<td>Burrenton Shield-Bearers #2<br> 4W<br> Creature - Kithkin Soldier<br> 3/3<br> Whenever Burrenton Shield-Bearers attacks, <b>target creature you control</b> gets +0/+3 until end of turn.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 In two-player games, these are basically the same. #1 plays a little better in Two-Headed Giant, because you can pump up your teammate's creatures while the two of you are attacking simultaneously. Unlike the relevance of the Battletide Alchemist word choice, This is such a tiny tiny gameplay benefit that it wouldn't be worth it if it took any more words to give the improved 2HG gameplay. Fortunately, #1 is actually shorter in words, and reads very naturally, so it is the better choice to print.
 
 <figure class="card-frame"><a><img alt="Burrenton Shield-Bearers" src="https://i.ormos.uk/e8/73/e87321c605bb6c3e07fc61b57854935b1f19f39a989c5b9af08d358f9ffadf8f.jpg"></a></figure>
 
+</details>
+
 ### Sage of Fables
 
 <table><tbody><tr><td>Sage of Fables #1<br> 2U<br> Creature - Merfolk Wizard<br> 2/2<br><b>Each other Wizard creature you control</b> comes into play with an additional +1/+1 counter on it.<br> 2, Remove a +1/+1 counter from a creature you control: Draw a card.</td>&#10;<td>Sage of Fables #2<br> 2U<br> Creature - Merfolk Wizard<br> 2/2<br><b>Each other Wizard creature</b> comes into play with an additional +1/+1 counter on it.<br> 2, Remove a +1/+1 counter from a creature you control: Draw a card.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 Version #2 would allow your 2HG or Emperor teammate to benefit from your Sage of Fables with his or her Wizards. And that seems like a positive. But be careful: #2 would play much worse in two-player games, because it adds +1/+1 counters to all your *opponent's* Wizards. In [Ask Wizards on January 15](/en/articles/askwizards/2008/01-01-ask-wizards-january-2008#0115), I gave our reasons for why we switched from *Invasion*'s Elvish Champion pumping all Elves to *Lorwyn*'s Imperious Perfect pumping only your own Elves. Those same reasons apply here, and are well worth staying away from pumping your opponents wizards with #2. Version #1 is the better choice.
 
 <figure class="card-frame"><a><img alt="Sage of Fables" src="https://i.ormos.uk/06/56/065620b0de19eb7987180d79bd9335eca540be3e58a1933174b3bce2ffb4c740.jpg"></a></figure>
 
+</details>
+
 ### Cenn's Tactician
 
 <table><tbody><tr><td>Cenn's Tactician #1<br> W<br> Creature - Kithkin Soldier<br> 1/1<br> W, T: Put a +1/+1 counter on <b>target Soldier creature you control</b>.<br> Each creature you control with a +1/+1 counter on it can block an additional creature.</td>&#10;<td>Cenn's Tactician #2<br> W<br> Creature - Kithkin Soldier<br> 1/1<br> W, T: Put a +1/+1 counter on <b>target Soldier creature</b>.<br> Each creature you control with a +1/+1 counter on it can block an additional creature.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 At first, this seems to be the same category as Sage of Fables, which would suggest that Version #1's "you control" is important on the counter-adding ability here. Cenn's Tactician is even part of the same loose cycle of uncommon "class lords" that give +1/+1 counters, along with Sage of Fables, Bramblewood Paragon, Rage Forger, and Oona's Blackguard, all of which use "each other \[creature type\] creature you control" like #1.
 
@@ -455,21 +464,27 @@ As for the multiple-blocking ability (which is coincidentally, on-theme, being t
 
 <figure class="card-frame"><a><img alt="Cenn's Tactician" src="https://i.ormos.uk/5b/55/5b5569f72c6f1c2dcfe8a06fa752b18b6a65af229e0b2831af17e7696b3b6a35.jpg"></a></figure>
 
+</details>
+
 ### Notorious Throng
 
 <table><tbody><tr><td>Notorious Throng #1<br> 3U<br> Tribal Sorcery - Rogue<br> Prowl 5U <i>(You may play this for its prowl cost if you dealt combat damage to a player this turn with a Rogue.)</i> <br> Put X 1/1 black Faerie Rogue creature tokens with flying into play, where X is the damage <b>dealt to target player </b>this turn. If Notorious Throng's prowl cost was paid, take an extra turn after this one.</td>&#10;<td>Notorious Throng #2<br> 3U<br> Tribal Sorcery - Rogue<br> Prowl 5U<i> (You may play this for its prowl cost if you dealt combat damage to a player this turn with a Rogue.)</i> <br> Put X 1/1 black Faerie Rogue creature tokens with flying into play, where X is the damage <b>dealt to your opponents</b> this turn. If Notorious Throng's prowl cost was paid, take an extra turn after this one.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 Here the flavor is the same either way. But the potential combos in multiplayer are way more fun with version #2. Sizzle + Notorious Throng. Mind Bomb + Notorious Throng! It's worth enabling people to build those multiplayer decks. Version #2 is the better choice.
 
 <figure class="card-frame"><a><img alt="Notorious Throng" src="https://i.ormos.uk/63/1e/631e395f352a4a8c83b1822f3df2f924e681d7e26ca1860edb6c8fca39bd63c0.jpg"></a></figure>
 
+</details>
+
 ### Revive the Fallen
 
 <table><tbody><tr><td>Revive the Fallen #1<br> 1B<br> Sorcery<br> Return target creature card <b>from your graveyard to your hand</b>. Clash with an opponent. If you win, return Revive the Fallen to its owner's hand. <i>(Each clashing player reveals the top card of his or her library, then puts that card on the top or bottom. A player wins if his or her card had a higher converted mana cost.)</i></td>&#10;<td>Revive the Fallen #2<br> 1B<br> Sorcery<br> Return target creature card <b>in a graveyard to its owner's hand</b>. Clash with an opponent. If you win, return Revive the Fallen to its owner's hand. <i>(Each clashing player reveals the top card of his or her library, then puts that card on the top or bottom. A player wins if his or her card had a higher converted mana cost.)</i></td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 This choice has its own development story. One of the goals of *Future Sight* was to try out various experiments from hypothetical futures of **Magic**. One such experiment was Grave Scrabbler. Besides his madness trigger, Grave Scrabbler also had the experimental Raise Dead template of being able to return any player's creature card to its owner's hand, not just your own. It's very easy to miss this weird Raise Dead version on Grave Scrabbler, but we got feedback from several Two-Headed Giant and free-for-all players that thought it was cool to be able to help out their teammates or friends.
 
@@ -477,11 +492,14 @@ Since that one worked out, we decided to continue the experiment by bringing a "
 
 <figure class="card-frame"><a><img alt="Revive the Fallen" src="https://i.ormos.uk/de/71/de716a5641a6c22666a486c92e1e484a7bdb737cc04c2e404b1875e36dcd292f.jpg"></a></figure>
 
+</details>
+
 ### Gilt-Leaf Archdruid
 
 <table><tbody><tr><td>Gilt-Leaf Archdruid #1<br> 3GG<br> Creature - Elf Druid<br> 3/3<br> Whenever you play a Druid spell, you may draw a card. <br> Tap seven untapped Druids you control: Gain control of all lands <b>target player controls</b>.</td>&#10;<td>Gilt-Leaf Archdruid #2<br> 3GG<br> Creature - Elf Druid<br> 3/3<br> Whenever you play a Druid spell, you may draw a card. <br> Tap seven untapped Druids you control: Gain control of all lands <b>controlled by other players</b>.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 Combos that kill one person in multiplayer are way more fun than combos that kill all the opponents at once. When a combo suddenly kills one person, it's like, "Holy crap! He's going crazy! Somebody kill that guy before he untaps again!" and you get an exciting struggle to defuse the doomsday device before more players fall. But when the combo is "And now I can do infinite damage to an infinite number of target players, so... I do," then you lose that exciting endgame.
 
@@ -489,11 +507,14 @@ You might give them an awesome surprise the first time, but once other players i
 
 <figure class="card-frame"><a><img alt="Gilt-Leaf Archdruid" src="https://i.ormos.uk/bf/11/bf11fd290da401b00e84896f2972c407dba45ab195cd51d2705613b988ce7893.jpg"></a></figure>
 
+</details>
+
 ### Boldwyr Heavyweights
 
 <table><tbody><tr><td>Boldwyr Heavyweights #1<br> 2RR<br> Creature - Giant Warrior<br> Trample <br> When Boldwyr Heavyweights comes into play, <b>each opponent</b> may search his or her library for a creature card and put it into play. Then each player who searched his or her library this way shuffles it.</td>&#10;<td>Boldwyr Heavyweights #2<br> 2RR<br> Creature - Giant Warrior<br> Trample <br> When Boldwyr Heavyweights comes into play, <b>each other player</b> may search his or her library for a creature card and put it into play. Then each player who searched his or her library this way shuffles it.</td>&#10;</tr>&#10;</tbody></table>
 
-Have you made your choice? Click here.
+<details class="reveal">
+<summary>Have you made your choice? Click here.</summary>
 
 Version #2 would create powerful multiplayer combo, especially in team Constructed multiplayer formats like Emperor or some 2HG games, since your allies would get to tutor for a creature for free too. In general we do like little multiplayer boosts on cards. The problem is that this combo would actually be absurdly powerful, to the point of being stupid. Imagine you are playing casual 2HG Standard Constructed with a friend against another team of two.
 
@@ -506,6 +527,8 @@ Whew! It's a really cool story to think about and talk about. And there are cert
 And there's an appropriate final spokesgiant for Giant Week.
 
 <figure class="card-frame"><a><img alt="Boldwyr Heavyweights" src="https://i.ormos.uk/8b/7b/8b7bd3a9860d67028b6ee487ab3f517fa456cddee95bd4ae5ee87c6fa3666732.jpg"></a></figure>
+
+</details>
 
 * * *
 

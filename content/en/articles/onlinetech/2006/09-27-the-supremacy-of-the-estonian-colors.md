@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 68bdb6323aef786ec8851b691bf62daeb0fdc0535a670683b1ccc2c550b0a1ad
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - The answer is
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Angel_of_Despair')
@@ -1382,9 +1375,12 @@ The column title might make no sense to you, and to make it even more bizarre I 
 > *1\. "I feel in them a sense of duty and commitment, yet I can feel nothing else. It is as if their duty is to an empty void." —Razia  
 >  2. "Four parts molten bronze, yes . . . one part frozen mercury, yes, yes . . . but then what?"*
 
-Do you know what the corresponding **Magic** cards are? The answer is:
+<details class="reveal">
+<summary>Do you know what the corresponding <strong>Magic</strong> cards are? The answer is:</summary>
 
 > The first is printed on Angel of Despair and the second is printed on Compulsive Research
+
+</details>
 
 ![](https://i.ormos.uk/71/43/7143a62a0757d13f788be92575fd0da619ce01739fedf86126622649204981a6.jpg)
 

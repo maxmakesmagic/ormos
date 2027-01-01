@@ -43,24 +43,16 @@ archive_source:
   captured_at: '2008-04-28 23:41:07+00'
   template: classic_asp
   sha256: 244b6fed3af581a96a847a040838ca3edae7310f22ddba8089c020be43c20fa6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - North America
-  - Latin America
-  - Europe
-  - Asia Pacific/Australia/New Zealand
-  occurrences: 4
+render_recovery: []
 ---
 * * *
 
-**CHOOSE YOUR REGION:** **North America** | **Latin America** | **Europe** | **Asia Pacific/Australia/New Zealand**  
+**CHOOSE YOUR REGION:** **<a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4">North America</a>** | **<a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4">Latin America</a>** | **<a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4">Europe</a>** | **<a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3">Asia Pacific/Australia/New Zealand</a>**
   
 
-![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+<div id="reveal-div1" data-reveal="open">
+
+![](https://i.ormos.uk/49/94/49946317953cd2c15fb8b56d034d2fd813eb62e77d2a54c92f18f31ffeac89ba.jpg)
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
@@ -106,9 +98,13 @@ Los jugadores que acudan al **Magic** Game Day en Norteamérica pueden entrar en
 
 Participa en el juego de búsqueda en el **Magic** Game Day de Norteamérica para ganar una fabulosa mochila **Magic**. [Pulsa aquí](/en/events/2007/07gameday-hunt/magic-game-day-scavenger-hunt-official-rules) para saber más y ver las reglas oficiales.
 
+</div>
+
   
 
-![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+<div id="reveal-div2" data-reveal="closed">
+
+![](https://i.ormos.uk/49/94/49946317953cd2c15fb8b56d034d2fd813eb62e77d2a54c92f18f31ffeac89ba.jpg)
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
@@ -144,11 +140,15 @@ El Primer Annual **Magic** Game Day se celebra el 14 de Julio de 2007 en cientos
 
 ### Premios
 
-Los participantes recibirán una carta conmemorativa especial brillante de Reya Dawnbringer mientras duren las existencias. Se pueden conceder premios adicionales a discreción del organizador del torneo y que pueden variar según el torneo. 
+Los participantes recibirán una carta conmemorativa especial brillante de Reya Dawnbringer mientras duren las existencias. Se pueden conceder premios adicionales a discreción del organizador del torneo y que pueden variar según el torneo.
+
+</div>
 
   
 
-![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+<div id="reveal-div3" data-reveal="closed">
+
+![](https://i.ormos.uk/49/94/49946317953cd2c15fb8b56d034d2fd813eb62e77d2a54c92f18f31ffeac89ba.jpg)
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
@@ -192,11 +192,15 @@ Los participantes recibirán una carta conmemorativa especial brillante de Reya 
 
 El Summer of **Magic** empieza la semana del Game Day y dura hasta el 16 de Septiembre. Durante 10 semanas, cada noche se jugará a Magic en las tiendas cerca de donde vivas. Estos torneos de formato Limitado (incluyendo torneos Gateway y de baraja temática) te permitirán ganar de forma fácil y divertida grandes premios basados en tu participación. 
 
-Empezando el día del **Magic** Game Day, cada jugador recibirá una tarjeta de participación. Cuando finalice el Verano de **Magic** los jugadores deberán devolver su tarjeta a la tienda en la que jugaron ¡para recibir sus regalos del Verano **Magic**! Si juegas 10 partidas, recibirás un deckbox de *Décima edición* y un sobre. Si juegas en 20 partidas, tu premio se incrementa a un deckbox de fundas largas y tres sobres de *Décima edición*. Además, los jugadores pueden ganar gafas de sol **Magic** (mientras duren las existencias). 
+Empezando el día del **Magic** Game Day, cada jugador recibirá una tarjeta de participación. Cuando finalice el Verano de **Magic** los jugadores deberán devolver su tarjeta a la tienda en la que jugaron ¡para recibir sus regalos del Verano **Magic**! Si juegas 10 partidas, recibirás un deckbox de *Décima edición* y un sobre. Si juegas en 20 partidas, tu premio se incrementa a un deckbox de fundas largas y tres sobres de *Décima edición*. Además, los jugadores pueden ganar gafas de sol **Magic** (mientras duren las existencias).
+
+</div>
 
   
 
-![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_SP.jpg)
+<div id="reveal-div4" data-reveal="closed">
+
+![](https://i.ormos.uk/49/94/49946317953cd2c15fb8b56d034d2fd813eb62e77d2a54c92f18f31ffeac89ba.jpg)
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
@@ -237,3 +241,5 @@ Los participantes recibirán una carta conmemorativa especial brillante de Reya 
   
 
 <table><tbody><tr><td>&#10;<h3> ¿Qué es la DCI?</h3>&#10;<p> La DCI es la organización a nivel mundial que se encarga de los torneos y del juego organizado de los juegos de Wizards of the Coast y Avalon Hill. Si no eres un miembro de la DCI, puedes conseguir más información sobre los diversos programas de la DCI <a href="https://web.archive.org/web/20080430022108/http://www.wizards.com/default.asp?x=dci/welcome">aquí</a>.</p>&#10;<p> Pertenecer a la DCI es fácil y gratis. Puedes participar en cualquier torneo sancionado por la DCI (como el <b>Magic</b> Game Day) y conseguir tu DCI ahí. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+</div>

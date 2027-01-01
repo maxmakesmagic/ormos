@@ -85,14 +85,6 @@ render_recovery:
   labels:
   - Akroma, Angel of Wrath
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click for hint
-  - Click for answer
-  occurrences: 8
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Akroma[s_Blessing')
@@ -128,49 +120,73 @@ Akroma was such an influential figure in the *Onslaught* Block storyline that sh
 ![](https://i.ormos.uk/12/4b/124bd2eadbb9b8845c0b5c933ca76d8d336b1b1aae331c7380d594302857fdb5.jpg)  
  *Art by Adam Rex* 
 
-Click for hint 
+<details class="reveal">
+<summary>Click for hint</summary>
 
 This piece shows Akroma sheltering a pair of refugee clerics with her wings.
 
-Click for answer 
+</details>
 
- ![Akroma's Blessing](https://i.ormos.uk/d4/50/d45017ee3d6c05260445a536a4d54b624071cb66aba3859a79909d28bb2b5908.jpg) 
+<details class="reveal">
+<summary>Click for answer</summary>
+
+![Akroma's Blessing](https://i.ormos.uk/d4/50/d45017ee3d6c05260445a536a4d54b624071cb66aba3859a79909d28bb2b5908.jpg)
+
+</details>
 
   
 
 ![](https://i.ormos.uk/2e/23/2e236daacd25037e19ccf732819b2507aedd36148eaaca3ff5428e0cca0d04cc.jpg)  
  *Art by Matt Cavotta* 
 
-Click for hint 
+<details class="reveal">
+<summary>Click for hint</summary>
 
 This piece shows Ixidor surrounded by magical images of himself doing things in his future, including pleading with his creation, Akroma.
 
-Click for answer 
+</details>
 
- ![Future Sight](https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg) 
+<details class="reveal">
+<summary>Click for answer</summary>
+
+![Future Sight](https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg)
+
+</details>
 
   
 
 ![](https://i.ormos.uk/5d/79/5d79122fda9aa6c8dc40fdfa31ac72825ca57cec71fa740ee17ab980aa8e73f0.jpg)  
  *Art by Ron Spears* 
 
-Click for hint 
+<details class="reveal">
+<summary>Click for hint</summary>
 
 This piece shows Akroma hanging on a happy dude as they emerge from Nevinyrral's Disco. (Note that Phage the Untouchable is also hanging on the dude—he may not be happy for long.)
 
-Click for answer 
+</details>
 
- ![Ladies' Knight](https://i.ormos.uk/cc/83/cc835776785c46f6763c2989646445bc5875f0951cb9f9eb0977c6fbab11d3f4.jpg) 
+<details class="reveal">
+<summary>Click for answer</summary>
+
+![Ladies' Knight](https://i.ormos.uk/cc/83/cc835776785c46f6763c2989646445bc5875f0951cb9f9eb0977c6fbab11d3f4.jpg)
+
+</details>
 
   
 
 ![](https://i.ormos.uk/19/17/191799d9457e55ae43b45a84ecaac7b06dd89926c427f8b4f1d666896b55a077.jpg)  
  *Art by Matthew D. Wilson* 
 
-Click for hint 
+<details class="reveal">
+<summary>Click for hint</summary>
 
-This piece depicts an awestruck barbarian falling to his knees upon seeing the terrible glory of Akroma. 
+This piece depicts an awestruck barbarian falling to his knees upon seeing the terrible glory of Akroma.
 
-Click for answer 
+</details>
 
- ![](https://i.ormos.uk/a2/8a/a28ad21be6031130ad4134949929d40810708d909cdf27fcf52bd066c386f975.jpg)
+<details class="reveal">
+<summary>Click for answer</summary>
+
+![](https://i.ormos.uk/a2/8a/a28ad21be6031130ad4134949929d40810708d909cdf27fcf52bd066c386f975.jpg)
+
+</details>

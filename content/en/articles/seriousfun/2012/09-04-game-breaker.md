@@ -71,13 +71,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - will be digitized
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -220,7 +213,8 @@ You're here for a *Return to Ravnica* preview card. You're here to get a glimpse
 
 </div>
 
-Welcome. The revolution will be digitized:
+<details class="reveal">
+<summary>Welcome. The revolution will be digitized:</summary>
 
 ![Worldspine Wurm](https://i.ormos.uk/a6/a3/a6a3d412d5a9218454ffa92c326623073cc728b08eacb7d8a99c2f570cdf9786.jpg "Worldspine Wurm") 
 
@@ -229,6 +223,8 @@ Welcome. The revolution will be digitized:
 Yeah. So *that's* happening. But this is for the end of today's story. As much as *Return to Ravnica* is going to be awesome, what this fatty can be used for is something I can share now, for something I'm using today. Let's start at the beginning.
 
 The very beginning; where we've been before.
+
+</details>
 
 ![](https://i.ormos.uk/63/9b/639b599569e24d0aeb45114820544c72ab9fefb137f4098b3c6bd98c2232b754.jpg)
 

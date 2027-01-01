@@ -125,13 +125,6 @@ render_recovery:
   labels:
   - Apocalypse
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 23
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Degavolver')
@@ -995,7 +988,8 @@ That being said, on with the trivia:
 
 What cycle of creatures from *Apocalypse* were nicknamed the "Lego creatures" in design?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 The 'Volvers (Degavolver, Cetavolver, Necravolver, Rakavolver and Anavolver).
 
@@ -1019,11 +1013,14 @@ This cycle, by the way was originally made with ally kickers because I designed 
 
 Both designs were good but it became clear that they were too close to be in the same set. One cycle had to move to *Apocalypse*. We went round and round because each of us really liked our design but it the end it became to clear to me that the Battlemages made more sense in the set with "gating" (this is the nickname for the mechanic that forced you to bounce a card of the same type and color back to your hand—hey, didn't you read Part I?) so I finally conceded the issue.
 
+</details>
+
 ### Question #29 (*Odyssey*)
 
 Two cards in *Odyssey* use art that is cropped from one larger picture. In fact, a small piece of the larger art can be seen in both pieces. What are the two cards?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Repentant Vampire and Gallantry
 
@@ -1031,11 +1028,14 @@ Repentant Vampire and Gallantry
 
 Hmmm, a black Vampire that becomes good and then attacks dark creatures, and a butt-kicking blonde. What so ever could the two of these be doing in the same art? They do make a cute couple though. (Perhaps I should have also reprinted a certain flying firebreather from *Tempest*.)
 
+</details>
+
 ### Question #30 (*Torment*)
 
 One legendary creature in *Torment* is of a creature type not found anywhere else in the *Odyssey* block. What creature is it?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Ambassador Laquatus
 
@@ -1045,11 +1045,14 @@ One of the offbeat things I did in *Odyssey* block was to replace most of the st
 
 The problem was that in the novel, the author had made one character a merfolk not realizing that we were specifically leaving them out of the block. A little rewrite later and Laquatus becomes an ambassador from a place that has merfolk. To match the novel, Laquatus was allowed to be *Odyssey* block's lone Merfolk.
 
+</details>
+
 ### Question #31 (*Judgment*)
 
 To stress the green-white theme of *Judgment*, the design team decided to only put green/white gold cards in the set. One of these cards was a redesign based on an artifact from *Alpha* that I had fond memories of. What is the gold card from *Judgment* and what was its Alpha inspiration?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Mirari's Wake and Gauntlet of Might
 
@@ -1057,23 +1060,29 @@ Mirari's Wake and Gauntlet of Might
 
 One of the great joys of being a designer is taking cards you loved from the past, tweaking them and putting them out for modern audiences to enjoy. Gauntlet of Might was one such card. Then during *Judgment* design it dawned on me that the granting all your creatures +1/+1 felt very white and that making all your lands tap for an extra mana felt very green. Put them together and we'd have an awesome green-white card. I believe history proves I was correct.
 
+</details>
+
 ### Question #32 (*Onslaught*)
 
 The art for the *Onslaught* version of Shock shows the spell hitting a famous tournament-caliber **Magic** creature. What's the creature?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Psychatog
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/98/a3/98a365c934ba6e24f17790765677d82a9dd1a0fa0babc09755969bd85f9b9b89.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-At the time Psychatog was the dominant creature in tournament play and we thought it would be funny to show the Shock taking out a 1/2 Psychatog. Yeah, that trick didn't work quite so well in actual tournaments as the opponent would have to have no cards in hand and one or no cards in the graveyard. 
+At the time Psychatog was the dominant creature in tournament play and we thought it would be funny to show the Shock taking out a 1/2 Psychatog. Yeah, that trick didn't work quite so well in actual tournaments as the opponent would have to have no cards in hand and one or no cards in the graveyard.
+
+</details>
 
 ### Question #33 (*Legions*)
 
 The small sets for many years leading up to *Legions* had 143 cards. *Legions* had 145. Why?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 One of the long-standing rules for **Magic** expansions is that we make the same number of cards for each color. Yes, this is a rule we broke in *Torment* and *Judgment* and yes, there are few sets like *The Dark* that counted multicolored cards as half a card in each color making a different amount of monocolored cards. But all in all, it's one of the big rules we follows. 
 
@@ -1081,11 +1090,14 @@ One of the long-standing rules for **Magic** expansions is that we make the same
 
 This meant the only choice was to change each rarity to an increment of five. Rather than go down, we chose to go up. That's why *Legions* has 145 cards. Uncommon and rare went up from 44 to 45.
 
+</details>
+
 ### Question #34 (*Scourge*)
 
 *Scourge* was the "dragon set." How many Dragons are in *Scourge*? (Note: I'm asking for how many creatures in the set have the word dragon on their card type line.) 
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Four: Bladewing the Risen, Dragon Mage, Dragon Tyrant and Eternal Dragon.
 
@@ -1111,13 +1123,16 @@ Finally, there are five cards with "dragon" showing up solely in their names: Dr
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Dragon Shadow" src="https://i.ormos.uk/fd/96/fd9678685b026296fa8ce8677a8e5b7f6ee349c385294acefbe9ccd5fd5036d0.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Dragon Wings" src="https://i.ormos.uk/20/0d/200d861d3852ff52638211bf6030e4951cea67392d20d0e7372a85d64f164f52.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #35 (*Mirrodin*)
 
 ![Hall of Famer Gary Wise](http://www.wizards.com/images/global/mtgevent_hofplayer_gwise_picMain_en.jpg)
 
 Every year at the **Magic** Invitational all sixteen invitees turn in the card they want to see printed as their prize if they win the event. Each winner has had their card made (or an alternative if R&D rejects their initial card) save Antoine Ruel and Tiago Chan, whose cards have not yet made it to print. Tsuyoshi Fujita had his card (Gemstones Cavern) printed because we ran a promotion one year where the audience got to pick a submitted card they wanted to see get printed. Other than these cards, only one other Invitational submission has ever seen print. This card was in *Mirrodin* and was R&D's tweaked version of the card submitted by Pro Tour Hall of Famer Gary Wise. What is the card?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Chalice of the Void
 
@@ -1132,11 +1147,14 @@ So what happened? Well, at the Invitational in Cape Town (in 2001) Gary just mad
 
 I remembered the card while designing *Mirrodin* and put it in the file. My one change was to limit how cheaply you could lock a certain mana cost out. The trick was that I thought the card might have some use in Vintage if I kept the cost low to stop cheap cards. The ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) cost was my way to make each increasing cost that much harder to stop. This way the card could easily shut down Moxes in Vintage without causing problems in Standard.
 
+</details>
+
 ### Question #36 (*Darksteel*)
 
 A classic cycle from *Alpha* was updated in *Darksteel*. Name the five cards from the cycle.
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Angel's Feather, Kraken's Eye, Demon's Horn, Dragon's Claw, and Wurm's Tooth
 
@@ -1158,21 +1176,27 @@ We updated them because we thought they would work better in the core set if we 
 
 The funny design story behind these cards is how long they took to see print. We'd wanted to do them for a while but it's tough to find a set that has room for a five-card cycle that doesn't connect into the set. Then along came *Mirrodin* block and its heavy artifact theme. The cards were in *Mirrodin* but got pushed off for space reasons. Then in *Darksteel*, Henry Stern (the set's lead developer) tried to kill them on the grounds that *Mirrodin* block was a bad choice for cards that cared about color. While the rest of us were sympathetic, we knew we needed the cards printed so we could advance them to the basic set and nowhere was going to make as much set as the artifact block so Henry sucked it up and kept the cards in the set.
 
+</details>
+
 ### Question #37 (*Fifth Dawn*)
 
 The *Fifth Dawn* was the dawn of the fifth what? For bonus points, what color was it?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 The fifth sun. When the story started each color of mana had its own sun on Mirrodin except green. The fifth dawn was the dawning of the green sun, or lacuna as they called it in the story.
 
 ![All_Suns_Dawn_640](https://i.ormos.uk/aa/e2/aae248ac172f78c344726c11e27d9c4fd933c615b024bf8a916e86677a260540.jpg)
 
+</details>
+
 ### Question #38 (*Champions of Kamigawa*)
 
 This *Champions of Kamigawa* card has reminder text which is fourteen times as long as its rules text. What is the card?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Time Stop. Yes, three words of rules text and forty-two words of reminder text.
 
@@ -1180,11 +1204,14 @@ Time Stop. Yes, three words of rules text and forty-two words of reminder text.
 
 This card reflects a newer attitude we've had towards trying to make templates simpler to grok. (Check out my column [Between a Grok and a Hard Place](/en/articles/makingmagic/2006/10-16-between-a-grok-and-a-hard-place) if you don't know what grok means.) The idea is when we have a card that has a simple concept but complicated execution to try and hide much of the rules ugliness in the reminder text.
 
+</details>
+
 ### Question #39 (*Unhinged*)
 
 Other than their creature type, what mechanical connection did all the donkeys in *Unhinged* share?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 All the donkeys have either a power or toughness with a fraction.
 
@@ -1196,11 +1223,14 @@ All the donkeys have either a power or toughness with a fraction.
 
 Why did I do that? So they'd all be half-assed. No, really.
 
+</details>
+
 ### Question #40 (*Betrayers of Kamigawa*)
 
 We often repeat cards. We much less frequently repeat cycles, especially in expert expansions. What five-card cycle was repeated in *Betrayers of Kamigawa*?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 The "Lobotomy" cycle from *Urza's Destiny* (Scour, Quash, Eradicate, Sowing Salt and Splinter). 
 
@@ -1212,11 +1242,14 @@ The "Lobotomy" cycle from *Urza's Destiny* (Scour, Quash, Eradicate, Sowing Salt
 
 They were chosen for repeats as their ability to remove threats from the game seemed like a good answer to a number of issues in Standard at the time (Eternal Witness, Kokousho, Goblin Charbelcher, Cloudpost, etc.).
 
+</details>
+
 ### Question #41 (*Saviors of Kamigawa*)
 
 An Alpha misprint was the first card to leave this thing off unintentionally. *Saviors of Kamigawa* was the first to do it intentionally. What am I talking about and what *Saviors* card did it?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 The item in question is the mana cost. The Alpha Cyclopean Tomb accidentally left it off. Evermind just didn't need one.
 
@@ -1224,11 +1257,14 @@ The item in question is the mana cost. The Alpha Cyclopean Tomb accidentally lef
 
 The card was created because the *Saviors* design team (Brian Tinsman (lead), Brandon Bozzi, Devon Low and Brian Schneider) thought it would be cool to have a splice card that could only be spliced. Note that the card had to have the line "Evermind is blue" because without a mana cost the card is not blue without the text. (A card's color is defined by the colored mana symbols in its mana cost.)
 
+</details>
+
 ### Question #42 (*Ravnica*)
 
 The frames used for the hybrid cards weren't designed for hybrid. What were they designed for?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 The frames were designed as a new take on the multicolor frames. 
 
@@ -1240,6 +1276,8 @@ The idea for them started when several R&D members pointed out that multicolor f
 
 When it came time to figure out what hybrid cards should look like, the very first suggestion was to try out the alternate multicolor frames. Everyone liked them so much that we never seriously pursued any other frame.
 
+</details>
+
 ### Question #43 (*Guildpact*)
 
 Here's Niv-Mizzet, the Firemind. 
@@ -1248,7 +1286,8 @@ Here's Niv-Mizzet, the Firemind.
 
 When you translate his flavor text, what does it say?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 NIV-MIZZET. Let me walk you through it.
 
@@ -1288,11 +1327,14 @@ This means equal 1 copy of his name.
 
 Put it all together and you get NIV-MIZZET.
 
+</details>
+
 ### Question #44 (*Dissension*)
 
 One of the *Dissension* split cards used a combination of names originally destined for the *Invasion* card Assault // Battery (or as I call it, Assault & Battery). Which split card is it?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Hit // Run (a.k.a. Hit & Run). The creative team in *Invasion* thought it sounded too modern. Wax // Wane, by the way, was also changed. It was going to be called Pride // Prejudice. It was changed for referencing a real-world title.
 
@@ -1300,19 +1342,25 @@ Hit // Run (a.k.a. Hit & Run). The creative team in *Invasion* thought it sounde
 
 Why was the name accepted this time? Either because it was a new creative team or because naming split cards just keeps getting harder and harder.
 
+</details>
+
 ### Question #45 (*Coldsnap*)
 
 In the [original announcement](/en/articles/feature/2005/10-26-coldsnap-q-a) for *Coldsnap* (you know, the one where Randy Buehler explained we found the lost file in one of Richard Garfield's old filing cabinets), Randy put in a lot of clues that something wasn't quite right with the story. One such detail was the codename for *Coldsnap*. What was it?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 "Rock & Roll." The hidden joke in this name is that it's the third part of a three-series sequence. This is a technique we use to name sets in a single block (although at the time of *Ice Age* block we hadn't started that convention—yes, another clue). But if *Coldsnap* was "Rock & Roll," that would make *Ice Age* "Sex" and *Alliances* "Drugs," neither codenames we'd ever use. *Ice* *Age*'s codename, incidentally, was "Ice Age," and *Alliances*' was "Quack." (This was back when we named codenames after Macintosh sound files so that they would make a noise whenever you opened the file.)
+
+</details>
 
 ### Question #46 (*Time Spiral*)
 
 What *Time Spiral* card mashed together a rare *Legends* creature and an uncommon *Mirage* sorcery?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Unyaro Bees. It took *Legend*'s Killer Bees and mated it with *Mirage*'s Unyaro Bee Sting.
 
@@ -1320,11 +1368,14 @@ Unyaro Bees. It took *Legend*'s Killer Bees and mated it with *Mirage*'s Unyaro 
 
 One of the things we tried to do in *Time Spiral* design was to try and see if we could find two old nostalgic cards that overlapped in some creative element. My favorite that didn't manage to make it to print was Pirate Ghost Ship, which combined Alpha's Pirate Ship with *The Dark*'s Ghost Ship. Both cards made it into the timeshifted sheet as a nod to one of design's pet cards.
 
+</details>
+
 ### Question #47 (*Planar Chaos*)
 
 While the cards in *Planar Chaos* show many alternate realities, one alternate reality shows up on multiple cards. What happens in that reality?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Selesnia is struck down in Volrath's Stronghold not by Crovax but by Mirri. This results in Mirri becoming cursed (and turning into a vampire) and Crovax being spared. The two, of course, go on to become very different people.
 
@@ -1334,17 +1385,22 @@ The final card is probably my favorite. Keen Sense is a green version of Curiosi
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/0f/ae/0fae5c3317221dc5b5056f9df804a142e79ea38608c122abd162fb535d691aa1.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Keen Sense" src="https://i.ormos.uk/0f/dc/0fdc377bd79fae8610c7b6e397c674b18425032f86c4ba355c97f9856333279b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #48 (*Future Sight*)
 
 What mechanic in *Future Sight* shows up in a vertical cycle—that is, on a three-card cycle of which one is common, one is uncommon, and one is rare?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 Morph. The vertical cycle consists of Lumithread Field at common, Zoetic Cavern at uncommon, and Whetwheel at rare.
 
 <table><tbody><tr><td><figure class="card-frame"><a><img alt="Lumithread Field" src="https://i.ormos.uk/88/6b/886ba36ca440ab0788e203c5116245ce86ea8d448ece15e4588978e430607835.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Zoetic Cavern" src="https://i.ormos.uk/52/d3/52d33bc0f9a512c4417948f1c68ea4f2862a0c6a34ff2e70fdeb9f622596800a.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Whetwheel" src="https://i.ormos.uk/ab/bf/abbfb47c6b55554b06441cc237ab2b83cb7e62f4ad6e93c9f3713e706f18b28e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-When morph first showed up in *Onlsaught* block it was only used on creatures. The vertical cycle shows morph being used on each of the other permanent types. (Yes, planeswalkers were hinted at on Tarmogoyf, but they didn't exist yet.) 
+When morph first showed up in *Onlsaught* block it was only used on creatures. The vertical cycle shows morph being used on each of the other permanent types. (Yes, planeswalkers were hinted at on Tarmogoyf, but they didn't exist yet.)
+
+</details>
 
 ### Question #49 (*Lorwyn*)
 
@@ -1359,7 +1415,8 @@ White Giant
  Black Faerie  
  Green Kithkin
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 White Treefolk, Black Faeries and Green Kithkin.
 
@@ -1389,15 +1446,20 @@ Black Goblin
 
 <table><tbody><tr><td><figure class="card-frame"><a><img src="https://i.ormos.uk/8c/20/8c202a4efdf1414b693773bf642908f9890fd44c76f742faac93b15f9181f8f1.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Goblin Turncoat" src="https://i.ormos.uk/59/6f/596f642d7aabdcb8b6c912416790ae01762129ee770975bc626b88880774d6d1.jpg"></a></figure>&#10;</td>&#10;<td><figure class="card-frame"><a><img alt="Marsh Goblins" src="https://i.ormos.uk/75/b6/75b615357807c517fa24ee578cdc50ec0b9c7e8af6e839e6c4b89f9ef404285e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+</details>
+
 ### Question #50 (*Morningtide*)
 
 What is the theme of *Morningtide*?
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 *Morningtide* has a class-based tribal theme. Note that this doesn't mean we'll be giving up on the race-based tribal cards—just adding class-based ones to the mix. The idea behind *Morningtide* is that we want to make the "other" card type on all the humanoid creature cards also matter. Expect to see being a Rogue, Shaman, Soldier, Warrior, or Wizard (among others) start to have mechanical relevance. Plus, we have even more goodies for your Elemental, Elf, Faerie, Giant, Goblin, Kithkin, Merfolk and Treefolk decks. And more changelings! Check back in January when we start the previews for one of the "class"iest sets ever.
 
 ![](https://i.ormos.uk/85/6c/856cb9d3d675173de7d8f2c95ec677cd70c24bd7675603e1fa11e71da74311a2.jpg)
+
+</details>
 
 That's all the trivia I have for now. I hope you've enjoyed our little romp through the ins and outs of **Magic** through the years. Let me know if you'd like to see more (or not see more) in the future.
 

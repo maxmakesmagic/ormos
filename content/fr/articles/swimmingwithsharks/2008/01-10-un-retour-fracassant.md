@@ -218,13 +218,6 @@ render_recovery:
   labels:
   - Kuro
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - ici
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mind_Twist')
@@ -435,9 +428,13 @@ Bien sûr, depuis *Spirale Temporelle*, il y a eu *un autre* éphémère pour ![
 
 D’accord, je serais le premier à mettre un tee-shirt Ancient Grudge (Ancienne rancœur), et à agiter une banderole Ancient Grudge (Ancienne rancœur) en l’honneur des monstres de l’Étendu de jadis NO Stick et Affinité… mais je pense aussi que malgré de multiples Top 8 de Pro Tour à son palmarès, il est un peu facile de dénigrer Shatter (Fracasser) comme une carte sub-optimale en la comparant à de simples améliorations du modèle original, ou à des contemporains disponibles dans d’autres couleurs (surtout en considérant la flexibilité offerte par les bases de mana actuelles). Mais vous savez quoi ? Quand il y avait un boulot à faire, et que ce boulot était de détruire l’artefact ciblé, Shatter (Fracasser) s’est acquitté de sa tâche plus souvent qu’à son tour.
 
-Mais nous sommes en 2008 et ces marionnettistes à l’esprit tortueux, là-bas à Renton, dans l’État de Washington, ont encore une fois produit un Shatter (Fracasser) : *Mind* Shatter (Fracassement cérébral), la mise à jour d’un rituel terrifiant d’autrefois, remontant à l’édition Alpha. Cliquez ici.
+Mais nous sommes en 2008 et ces marionnettistes à l’esprit tortueux, là-bas à Renton, dans l’État de Washington, ont encore une fois produit un Shatter (Fracasser) : *Mind* Shatter (Fracassement cérébral), la mise à jour d’un rituel terrifiant d’autrefois, remontant à l’édition Alpha. Cliquez <a href="#reveal-1">ici</a>.
+
+<div id="reveal-1" data-reveal="closed">
 
 ![Mind Shatter](https://i.ormos.uk/8f/31/8f3152acce8fc7e6407549c78b1e2a6bcb2cd303a95070f8723fa9d41f5bf222.jpg)
+
+</div>
 
 Oui, Fracassement cérébral est ‘objectivement moins bon’ que Mind Twist (Convulsion cérébrale)… Mais en pratique, je ne pense pas que cela veuille dire grand-chose. Tout d’abord, Mind Twist (Convulsion cérébrale) ne fait plus partie de la palette d’outils des créateurs de decks depuis au moins dix ans. Et puis, Brainstorm (Remue-méninges) était objectivement moins forte qu’Ancestral Recall (Rappel ancestral), mais elle s’est pourtant avérée être une de ces cartes vraiment exceptionnelles. Fracassement cérébral pourrait bien suivre les traces de Brainstorm (Remue-méninges) ; non, ce n’est pas Mind Twist (Convulsion cérébrale), mais cette dernière était clairement trop puissante. La pièce maîtresse du deck d’Alexander Blumke aux Championnats du Monde de 1995 fut d’ailleurs limitée de la même manière qu’Ancestral Recall (Rappel ancestral) au moment où les tournois de **Magic** eurent trouvé leur rythme.
 

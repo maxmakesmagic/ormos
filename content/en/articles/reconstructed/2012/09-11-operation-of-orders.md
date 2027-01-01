@@ -70,13 +70,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - heed the summons of Jarad
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -177,9 +170,12 @@ What could possibly go wrong?
 
 Jarad, Lich Lord of the Golgari likes to make sure he and his undead pals show up often enough. When he tells members of the Golgari to do something, they listen—whether it involves their life or their death.
 
-Now it's time for you to tap into Jarad's ability to command his legion. It's time for your creatures to learn to heed the summons of Jarad!
+<details class="reveal">
+<summary>Now it's time for you to tap into Jarad's ability to command his legion. It's time for your creatures to learn to heed the summons of Jarad!</summary>
 
-![Jarad's Orders](https://i.ormos.uk/73/d2/73d2c696950eab1de20f737a36d9cbb4db58670f6a82d513bbe14c168e992283.jpg "Jarad's Orders") 
+![Jarad's Orders](https://i.ormos.uk/73/d2/73d2c696950eab1de20f737a36d9cbb4db58670f6a82d513bbe14c168e992283.jpg "Jarad's Orders")
+
+</details>
 
   
  

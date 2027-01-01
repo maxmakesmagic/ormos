@@ -68,14 +68,7 @@ archive_source:
   captured_at: '2022-01-19 00:02:47+00'
   template: drupal
   sha256: 55c31f665dd2da68dea02776999805d28c4615158f21cfb86cfc4d4f2c936f04
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -95,13 +88,19 @@ Here's the art description for [Army of the Damned](https://web.archive.org/web/
 
 The art description doesn't mention how many zombies should be included, but the card makes thirteen at a shot. So, just how many of them *are* coming to get you, Barbara?
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/97/7f/977f324f38bb5568e41d5aa3de43140330ee01b62343446e8a42831bcb1fa223.jpg)
 
 [Army of the Damned](https://web.archive.org/web/20111010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Army+of+the+Damned) | Art by [Ryan Pancoast](https://web.archive.org/web/20111010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Pancoast%22%5D)
 
 Well, there are a lot of zombies in there, so they're kind of hard to count. Let's just count the zombies whose faces (or eyes) we can see.
 
-Click here to count the zombies!
+<a href="#reveal-div2" data-hide="reveal-div1">Click here</a> to count the zombies!
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/3d/13/3d13c2d161dbd17cf79cdfa422de55dd6a4f1ea28363fe3964fbdb9b6f2c4641.jpg)
 
@@ -109,4 +108,6 @@ Click here to count the zombies!
 
 Hey, there's a coincidence! There appear to be exactly thirteen zombie faces in the art for [Army of the Damned](https://web.archive.org/web/20111010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Army+of+the+Damned)!
 
-Click here to erase the circles and start over!
+<a href="#reveal-div1" data-hide="reveal-div2">Click here</a> to erase the circles and start over!
+
+</div>

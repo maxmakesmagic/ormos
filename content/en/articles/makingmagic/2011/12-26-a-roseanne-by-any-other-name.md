@@ -85,14 +85,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click to see inside!
-  - Click to see the front!
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -108,13 +100,21 @@ render_recovery:
 
 *I hope everyone has been enjoying the holidays and you all have a happy New Year. See you next week for **MagicTheGathering.com**'s tenth anniversary!* 
 
-![](https://i.ormos.uk/b6/9e/b69ebe4d0509b0051acfe89b18f71da36a54c7d533c883ad1c7902b2b40aa278.jpg) 
+<div id="reveal-div1" data-reveal="open">
 
-Click to see inside! 
+<a href="#reveal-div2" data-hide="reveal-div1" title="Open the card">![](https://i.ormos.uk/b6/9e/b69ebe4d0509b0051acfe89b18f71da36a54c7d533c883ad1c7902b2b40aa278.jpg)</a>
 
-![](https://i.ormos.uk/08/5a/085a3e4ad2b8ba551edca7c6eab20b8de8741b1ee5a214bb49ea4b31cf73ce3b.jpg) 
+<a href="#reveal-div2" data-hide="reveal-div1">Click to see inside!</a>
 
-Click to see the front! 
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
+
+<a href="#reveal-div1" data-hide="reveal-div2" title="Close the card">![](https://i.ormos.uk/08/5a/085a3e4ad2b8ba551edca7c6eab20b8de8741b1ee5a214bb49ea4b31cf73ce3b.jpg)</a>
+
+<a href="#reveal-div1" data-hide="reveal-div2">Click to see the front!</a>
+
+</div>
 
 * * *
 

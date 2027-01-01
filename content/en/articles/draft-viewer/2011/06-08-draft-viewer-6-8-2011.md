@@ -58,13 +58,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here!
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -327,13 +320,17 @@ Welcome back to the Draft Viewer! Today we've got a *New Phyrexia / Mirrodin Bes
 
 [![](https://i.ormos.uk/3e/62/3e629cecef591ffb961dda10d0a448310788a9df48764d69adf59ff6ea9562d2.jpg)](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo2442998)
 
-Wanna see the bracket? Click here!
+<details class="reveal">
+<summary>Wanna see the bracket? Click here!</summary>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;      </td><td>Quarterfinals </td>&#10;      <td> </td>&#10;      <td>Semifinals </td>&#10;      <td> </td>&#10;      <td>Finals </td>&#10;      <td> </td>&#10;      <td>Champion </td>&#10;    </tr>&#10;    <tr>&#10;      <td>1</td>&#10;      <td>&#10;        goobafish&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        goobafish, 2-0&#10;      </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3"> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>8</td>&#10;      <td>&#10;        Shadow_Prince&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3">&#10;        goobafish, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>4</td>&#10;      <td>&#10;        _megafone_&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        _megafone_, 2-0&#10;      </td>&#10;      <td rowspan="5"> </td>&#10;      <td rowspan="5">&#10;        goobafish, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>5</td>&#10;      <td>&#10;        about2punt&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3"> </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>2</td>&#10;      <td>&#10;        Avantasian&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Avantasian, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>7</td>&#10;      <td>&#10;        Deusex1337&#10;      </td>&#10;      <td rowspan="3"> </td>&#10;      <td rowspan="3">&#10;        Avantasian, 2-1&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>3</td>&#10;      <td>&#10;        Sergeis2007&#10;      </td>&#10;      <td rowspan="2"> </td>&#10;      <td rowspan="2">&#10;        Sergeis2007, 2-0&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>6</td>&#10;      <td>&#10;        angelplayer&#10;      </td>&#10;      <td> </td>&#10;      <td> </td>&#10;    </tr>&#10;  </tbody></table>
 
+</details>
+
   
 
-Wanna see the decks they made? Click here!
+<details class="reveal">
+<summary>Wanna see the decks they made? Click here!</summary>
 
 <section class="archive-deck" data-deck>
 <h2>goobafish (1st Place)</h2>
@@ -963,3 +960,5 @@ Wanna see the decks they made? Click here!
 </div>
 </div>
 </section>
+
+</details>

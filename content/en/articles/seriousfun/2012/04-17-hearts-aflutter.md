@@ -232,13 +232,6 @@ render_recovery:
   - Sword of Vengeance
   - Wrath of God
   occurrences: 175
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Entreat the Angels
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -258,7 +251,8 @@ However, all the miracles so far have been very easy to digest. Thunderous Wrath
 
 The preview I have to share today is a bit different from the miracles seen so far. It isn't simply a clever trick we're pleased to see when it pops up, but a powerful tool we need to plan to use.
 
-And oh how we are entreated to use it! This is Entreat the Angels:
+<details class="reveal">
+<summary>And oh how we are entreated to use it! This is Entreat the Angels:</summary>
 
 ![](https://i.ormos.uk/77/9e/779ed7922e116835ecd7e048582f1864b9aa92088cc5259fa71479f346b74a41.jpg) 
 
@@ -267,6 +261,8 @@ And oh how we are entreated to use it! This is Entreat the Angels:
 ![](https://i.ormos.uk/7b/69/7b691b29231044d1a11d231f124663d1da8eed136579d3ec32aefa0856913120.jpg) 
 
 Entreat the Angels | Art by [Todd Lockwood](https://web.archive.org/web/20120417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Todd+Lockwood%22])
+
+</details>
 
 Are you ready to eat this yet?
 

@@ -90,14 +90,7 @@ archive_source:
   captured_at: '2013-06-30 23:13:34+00'
   template: aspx
   sha256: 11762f8248c7b043d52a865224797583569b61dd8b7133fa12743c9748a8837a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 1
+render_recovery: []
 ---
 *Welcome to Mimic Week! All this week on **magicthegathering.com**, the regular columns will appear as usual… but with a twist. Your eight regular writers, plus at least two guest authors who've written for the site before, are hiding in the ten regular column slots—maybe even their own—under a clever pseudonym: The Mimic! Can you figure out who actually wrote each article? Tune in Monday, July 28 for the answers!* 
 
@@ -109,8 +102,11 @@ render_recovery:
 
 Mimic Week is over! Did you guess who wrote this article?
 
-Click here to find out if you're right.
+<details class="reveal">
+<summary>Click here to find out if you're right.</summary>
 
 ![Chris Millar](https://i.ormos.uk/35/5f/355f77adee82ce3c475fec9f623b66c7cf36641ac6c5ca9ba77838f5ab24c415.jpg)
 
 This article was written by House of Cards columnist Chris Millar!
+
+</details>

@@ -80,14 +80,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - for this one
-  - Crusader of Odric takes full advantage of Odric's popularity
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -125,9 +117,13 @@ Hello and welcome to **Duels of the Planeswalkers** 2013 preview week! **Duels o
 
 **Duels of the Planeswalkers** 2013 introduces a number of brand new cards that are going to be in the ***Magic** 2013* Core Set. Today, I'm going to introduce two exciting creatures that encourage you to have a massive presence on the battlefield.
 
-To start, I'd like to introduce a gentleman by the name of Odric, Master Tactician. Odric is very good at devising battle plans. Give him a reasonable army of Squirrels, Knights, and Clerics and he'll find a way to beat a weyr of dragons. The design team deserves a tip of the hat for this one:
+To start, I'd like to introduce a gentleman by the name of Odric, Master Tactician. Odric is very good at devising battle plans. Give him a reasonable army of Squirrels, Knights, and Clerics and he'll find a way to beat a weyr of dragons. The design team deserves a tip of the hat <a href="#reveal-hidden1">for this one</a>:
 
-![](https://i.ormos.uk/2d/5c/2d5ce0ba83a4ab09cbb74616252a019a0844c465a37d39b46a40849d004a5e16.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![](https://i.ormos.uk/2d/5c/2d5ce0ba83a4ab09cbb74616252a019a0844c465a37d39b46a40849d004a5e16.jpg)
+
+</div>
 
   
  
@@ -140,7 +136,9 @@ Odric, Master Tactician | Art by [Michael Komarck](https://web.archive.org/web/2
 
 So let's think about decks that could best take advantage of Odric, Master Tactician. We're going to want a deck that has a very healthy board presence. Token production is very good with Odric. We want to be able to satisfy Odric's trigger without being forced to commit too many cards into a big Day of Judgment or other board-sweeping effect. (Yes, it's terrible to lose three cards for one card, but it's better than losing four.) There's a problem with playing *all* tokens, though. Odric, Master Tactician's trigger is at its best when you're able to kill your opponent's team every turn with your attack. If our opponent has a Primeval Titan in play, then we're going to need a pretty big creature to stand toe to toe and battle.
 
-Luckily, Odric has some friends. Let me introduce Crusader of Odric. Odric rolls deep, bringing huge armies to the table ready to lay waste to the enemy's defenses. Crusader of Odric takes full advantage of Odric's popularity.
+Luckily, Odric has some friends. Let me introduce Crusader of Odric. Odric rolls deep, bringing huge armies to the table ready to lay waste to the enemy's defenses. <a href="#reveal-hidden2">Crusader of Odric takes full advantage of Odric's popularity</a>.
+
+<div id="reveal-hidden2" data-reveal="closed">
 
 ![](https://i.ormos.uk/26/9b/269bcdc4323c01080ab55160fb30a2050a8e6824111a1c57940c5a3d693a1b10.jpg) 
 
@@ -149,6 +147,8 @@ Luckily, Odric has some friends. Let me introduce Crusader of Odric. Odric rolls
 ![](https://i.ormos.uk/c1/cb/c1cbe694e41120771e3e27eee4c70ea7b66b136d366201380c5b9adce6677123.jpg) 
 
 Crusader of Odric | Art by [Michael Komarck](https://web.archive.org/web/20120613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Michael+Komarck%22])
+
+</div>
 
 Now it's time to build a deck. We've got to make a lot of guys. We're going to be playing a white deck, so it's pretty obvious that Honor of the Pure should make an appearance here. Honor of the Pure translates into a lot of damage and defense when you've got a reasonable amount of white token production.
 

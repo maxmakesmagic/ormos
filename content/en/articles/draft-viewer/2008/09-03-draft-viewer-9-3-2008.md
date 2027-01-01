@@ -55,14 +55,7 @@ archive_source:
   captured_at: '2011-09-16 04:28:10+00'
   template: aspx
   sha256: f665b39f59886fa711433de5a8bad419f9ec2177d08638c9c3bb7f73c8b7ffeb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here!
-  occurrences: 1
+render_recovery: []
 ---
 The **magicthegathering.com** Draft Viewer is back, and this time there's a new twist: we can pull drafts from **Magic Online**! This week we've got the Top 8 *Shadowmoor* / *Shadowmoor* / *Eventide* draft from one of the recent Premier Events, and thanks to the Draft Viewer you'll get to see every aspect of the draft. Want to watch a single pack as it flies around the table or stick with one player to see what they picked? The Draft Viewer lets you see everything exactly as it went down. 
 
@@ -70,6 +63,9 @@ Click the screenshot below to launch the viewer, and then use the message board 
 
 [![](https://i.ormos.uk/71/8d/718da51d5b1e92375c8c55350b6416d278b1ecbfd998689148a4a3d4fa35924c.jpg)](https://web.archive.org/web/20080903000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=20080903_sse56439) 
 
-(Want to see how the matches turned out? Click here!)
+<details class="reveal">
+<summary>(Want to see how the matches turned out? Click here!)</summary>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;        </td><td>Quarterfinals </td>&#10;        <td> </td>&#10;        <td>Semifinals </td>&#10;        <td> </td>&#10;        <td>Finals </td>&#10;        <td> </td>&#10;        <td>Champion </td>&#10;      </tr>&#10;      <tr>&#10;        <td>1</td>&#10;        <td>&#10;          Dolbert&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          Dolbert, 2-0&#10;        </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3"> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>8</td>&#10;        <td>&#10;          PreciousGrl08&#10;        </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3">&#10;          Silver_Bullet, 2-0&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>4</td>&#10;        <td>&#10;          Emoticon&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          Silver_Bullet, 2-0&#10;        </td>&#10;        <td rowspan="5"> </td>&#10;        <td rowspan="5">&#10;          Emoticon, 2-0&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td>5</td>&#10;        <td>&#10;          Maxx&#10;        </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3"> </td>&#10;      </tr>&#10;      <tr>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>2</td>&#10;        <td>&#10;          Silver_Bullet&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          jomset_by_David J., 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td>7</td>&#10;        <td>&#10;          loutrax&#10;        </td>&#10;        <td rowspan="3"> </td>&#10;        <td rowspan="3">&#10;          Emoticon, 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;      <tr>&#10;        <td>3</td>&#10;        <td>&#10;          jomsey_by_David J.&#10;        </td>&#10;        <td rowspan="2"> </td>&#10;        <td rowspan="2">&#10;          Emoticon, 2-1&#10;        </td>&#10;      </tr>&#10;      <tr>&#10;        <td>6</td>&#10;        <td>&#10;          Lotusin&#10;        </td>&#10;        <td> </td>&#10;        <td> </td>&#10;      </tr>&#10;    </tbody></table>
+
+</details>

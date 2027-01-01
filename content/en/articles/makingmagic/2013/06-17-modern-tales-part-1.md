@@ -94,13 +94,6 @@ render_recovery:
   - Ghost Ship
   - Pirate Ship
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - we didn't find a home for
-  occurrences: 1
 ---
 Welcome to Modern Week. This week, we're going to be talking all about the Modern format. I thought about various articles I could write about the Modern format but I didn't hit upon anything that really made sense for a design column. Then it dawned on me that Modern is as much about the blocks as it is about the format. And as I was intimately involved in every block in some capacity, I thought today (and next week) would be a good time to tell some stories.
 
@@ -186,7 +179,9 @@ One of our favorite kinds of design was the one where we would take two differen
 
 The *Time Spiral* block is filled with cards like these, but not all of them made it into the set. The reasons for their exclusion were all over the map. Some broke rules we'd changed and didn't want to change back just for this block, some were a poor fit creatively, some just lost out to numbers as they got crowded out of the file. 
 
-Be aware that every set has a card or two that I really liked that didn't make it. Sometimes I'm able to reuse the card later (there are a handful of cards that took me years and many attempts to finally get into sets—perhaps I'll do an article one day) but today's example was one that only made sense in *Time Spiral*. So without further ado, here's the card I'm saddest that we didn't find a home for: 
+Be aware that every set has a card or two that I really liked that didn't make it. Sometimes I'm able to reuse the card later (there are a handful of cards that took me years and many attempts to finally get into sets—perhaps I'll do an article one day) but today's example was one that only made sense in *Time Spiral*. So without further ado, here's the card I'm saddest that <a href="#reveal-hidden1">we didn't find a home for</a>:
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 ![](https://i.ormos.uk/98/35/9835b8d80980a024eb13d731f85bf88224334c4afb4a464f06bfd34a464f6328.jpg) 
 
@@ -195,6 +190,8 @@ Be aware that every set has a card or two that I really liked that didn't make i
 Aaron also felt bad about us having to cut it so as a little tribute he put both Ghost Ship and Pirate Ship onto the *Time Spiral* timeshifted sheet. 
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="107294" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=107294&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="108925" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=108925&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+
+</div>
 
   
  

@@ -59,15 +59,7 @@ archive_source:
   captured_at: '2008-07-02 04:07:03+00'
   template: classic_asp
   sha256: 096e81b3cee8349e3edbe78036316a2bc8879f25689f604c42cc0c404eb696f5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - hier
-  - Klickt hier
-  occurrences: 2
+render_recovery: []
 ---
 * * *
 
@@ -101,11 +93,19 @@ Um was für eine Veränderung handelt es sich hier? Dafür schauen wir uns einfa
 
 (Ein paar kurze technische Hinweise zu dieser Graphik, da ich weiß, dass ich eh schon genügend eMails zu diesem Artikel bekommen werde: Ja, ich zähle *Heimatländer* für diese Übersicht als Teil des *Eiszeit*-Jahres, ich zähle Standardländer gar nicht mit. Ich zähle die „Starter"-Seltenheit der *Achten* und *Neunten Edition* mit, aber nicht die *Un*-Sets oder die verschiedensten Anfänger-Sets wie *Portal*. Und *schließlich* rechne ich die verschneiten Länder von *Kälteeinbruch* mit, aber nicht die von *Eiszeit*. Warum? Weil die verschneiten Länder von *Kälteeinbruch* an Stelle einer häufigen Karte in den Boosterpackungen eingemischt waren.)
 
+<div id="reveal-div1" data-reveal="open">
+
 ![](https://i.ormos.uk/af/8e/af8ecb46d035d76106b0a9e5894158df75b7fa0a9a254f39b61d08348cb53db3.gif)
+
+</div>
+
+<div id="reveal-div2" data-reveal="closed">
 
 ![](https://i.ormos.uk/d5/63/d563aba7ec040114cf6a0aa1b8eb053d6a3a30545bda66e4cc0082374ec81605.gif)
 
-Und jetzt schauen wir uns mal das kommende Jahr an. Wenn ihr hier klickt, wird es in das Bild oben eingeblendet.
+</div>
+
+Und jetzt schauen wir uns mal das kommende Jahr an. Wenn ihr <a href="#reveal-div2" data-hide="reveal-div1">hier</a> klickt, wird es in das Bild oben eingeblendet.
 
 Wenn man das Hauptset nicht mitzählt, werden wir im *Fragmente von Alara*-Jahr weniger Karten drucken als in jedem anderen **Magic**-Jahr zuvor – nämlich nur 519. Selbst wenn man das Hauptset mitrechnet, sind das über einhundert Karten weniger als im Vorjahr. Es gibt zwei Gründe, die für diese Änderung sprachen. Als wir die Hindernisse untersucht haben, die einem Spieler den Einstieg ins Spiel erschweren, erkannten wir schnell, wie wichtig es uns war, in relativ kurzen Abständen viele neue interessante Karten zu veröffentlichen. Doch wenn neue Spieler sich überfordert fühlen, suchen sie sich meist schon bald ein neues Spiel und kommen nur selten zurück. Ein neuer Spieler, der heutzutage versucht, in Magic einzusteigen, steht nicht nur den normalen Hürden gegenüber, die jeder Spieler seit Beginn bewältigen musste. Wer zum Beispiel diesen Juli neu dazustößt, muss sich mit einer Standard-Umgebung von über 2100 Karten herumschlagen. Und eine der einfachsten Methoden, das alles zu vereinfachen, ist die Reduzierung der Karten, die wir drucken.
 
@@ -205,9 +205,13 @@ Und jetzt seid ihr dran. Wir würden gerne hören, was ihr über diese ganzen Ä
 
 Nächste Woche werde ich dann über etwas weniger Grundlegendes schreiben.
 
-Wartet mal kurz... ich habe da das ungute Gefühl, noch etwas vergessen zu haben. Ach ja, stimmt. Klickt hier, wenn ihr sehen wollt, wie das Erweiterungssymbol für sagenhafte Karten aussieht. 
+Wartet mal kurz... ich habe da das ungute Gefühl, noch etwas vergessen zu haben. Ach ja, stimmt. <a href="#reveal-div6">Klickt hier</a>, wenn ihr sehen wollt, wie das Erweiterungssymbol für sagenhafte Karten aussieht.
+
+<div id="reveal-div6" data-reveal="closed">
 
 ![Sarkhan Vol](https://i.ormos.uk/1d/0f/1d0f2cb56b4d05bef7d842629120cb96460f58c3b0e64a845a3886be40cf0cec.jpg "Sarkhan Vol")
+
+</div>
 
 Und jetzt bin ich wirklich fertig.
 

@@ -59,12 +59,7 @@ archive_source:
   captured_at: '2008-09-27 02:39:01+00'
   template: aspx
   sha256: ccea00982217d4d2e81186548cff99fdcbb6b1a5e8fd84683a64fe7ad9ac6364
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  occurrences: 8
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -78,11 +73,19 @@ In *Lorwyn*, the Kinsbaile Balloonist flies around, cheerfully giving other crea
 
 Here's the Kinsbaile Balloonist. Click on the "Darken" button to *Shadowmoor* it up.
 
+<div id="reveal-div1a" data-reveal="open">
+
 ![](https://i.ormos.uk/a6/9d/a69d8806c2af27ffe1c70966f62c062e6026d4ee1a5db0a969c4d6664804987c.jpg)  
-![Click to Darken!](https://i.ormos.uk/5c/d7/5cd775bdeacb0d4fd3612756d8f38298c54a3afc553c9adff939e41adfdcd20c.gif)
+<a href="#reveal-div1b" data-hide="reveal-div1a">![Click to Darken!](https://i.ormos.uk/5c/d7/5cd775bdeacb0d4fd3612756d8f38298c54a3afc553c9adff939e41adfdcd20c.gif)</a>
+
+</div>
+
+<div id="reveal-div1b" data-reveal="closed">
 
 ![](https://i.ormos.uk/e0/ee/e0eea610694aeb3c0d3dacb5deb97692e381b23b2c0304a2918ba3fe9f0f5e1e.jpg)  
-![Click to Lighten!](https://i.ormos.uk/5a/48/5a480b495f5d328ab0f0248f221a41a8b997f563ab273d62b3daa0a3447d75e3.gif)
+<a href="#reveal-div1a" data-hide="reveal-div1b">![Click to Lighten!](https://i.ormos.uk/5a/48/5a480b495f5d328ab0f0248f221a41a8b997f563ab273d62b3daa0a3447d75e3.gif)</a>
+
+</div>
 
 ### Rhys
 
@@ -90,28 +93,52 @@ Not all of the "mirror" cards are strict mechanical flip-flops. Rhys, the legend
 
 This time, since Rhys isn't "redeemed" until Shadowmoor, we're starting with the darker one.
 
+<div id="reveal-div2a" data-reveal="open">
+
 ![](https://i.ormos.uk/d2/f2/d2f29243a1d2e0fcf52149e60db6fe2c517da59fc998be2d3bbf1f0289ec8a23.jpg)  
-![Click to Lighten!](https://i.ormos.uk/5a/48/5a480b495f5d328ab0f0248f221a41a8b997f563ab273d62b3daa0a3447d75e3.gif)
+<a href="#reveal-div2b" data-hide="reveal-div2a">![Click to Lighten!](https://i.ormos.uk/5a/48/5a480b495f5d328ab0f0248f221a41a8b997f563ab273d62b3daa0a3447d75e3.gif)</a>
+
+</div>
+
+<div id="reveal-div2b" data-reveal="closed">
 
 ![](https://i.ormos.uk/49/c4/49c4fa9428ad83b0c7a2b2fcca369be362ab9796c3ef70d31fd4d667c8f4b1da.jpg)  
-![Click to Darken!](https://i.ormos.uk/5c/d7/5cd775bdeacb0d4fd3612756d8f38298c54a3afc553c9adff939e41adfdcd20c.gif)
+<a href="#reveal-div2a" data-hide="reveal-div2b">![Click to Darken!](https://i.ormos.uk/5c/d7/5cd775bdeacb0d4fd3612756d8f38298c54a3afc553c9adff939e41adfdcd20c.gif)</a>
+
+</div>
 
 ### Incremental Reflections
 
 Probably the purest reflection is between *Lorwyn*'s Incremental Growth and *Shadowmoor*'s Incremental Blight:
 
+<div id="reveal-div3a" data-reveal="open">
+
 ![](https://i.ormos.uk/40/00/4000663a74e1e4dc9bd4e74341a295205d5dc9a6ade899e3ef9993d99e3e20d1.jpg)  
-![Click to Darken!](https://i.ormos.uk/5c/d7/5cd775bdeacb0d4fd3612756d8f38298c54a3afc553c9adff939e41adfdcd20c.gif)
+<a href="#reveal-div3b" data-hide="reveal-div3a">![Click to Darken!](https://i.ormos.uk/5c/d7/5cd775bdeacb0d4fd3612756d8f38298c54a3afc553c9adff939e41adfdcd20c.gif)</a>
+
+</div>
+
+<div id="reveal-div3b" data-reveal="closed">
 
 ![](https://i.ormos.uk/16/46/1646f154085642b1aee50ee38e8677104c9878d83d7697ad7ff9b6217c7e56ef.jpg)  
-![Click to Lighten!](https://i.ormos.uk/5a/48/5a480b495f5d328ab0f0248f221a41a8b997f563ab273d62b3daa0a3447d75e3.gif)
+<a href="#reveal-div3a" data-hide="reveal-div3b">![Click to Lighten!](https://i.ormos.uk/5a/48/5a480b495f5d328ab0f0248f221a41a8b997f563ab273d62b3daa0a3447d75e3.gif)</a>
+
+</div>
 
 ### Another Way to Darken
 
 While we're on the subject of "dark reflections", we thought we'd mention that from time to time, cards get new art that can change the mood of the card dramatically. Consider the case of the Bog Wraith:
 
+<div id="reveal-div4a" data-reveal="open">
+
 ![](https://i.ormos.uk/8e/af/8eaf8f3ac37638d7cecef5261abce4063b9dca2b92895c463eb6311b2c29fa96.jpg)  
-![Click to Daarken!](https://i.ormos.uk/5e/99/5e9923e1fad4fbc0ed8ace242cb84e7255b3f1ee1eaa1320255192f479e1d913.gif)
+<a href="#reveal-div4b" data-hide="reveal-div4a">![Click to Daarken!](https://i.ormos.uk/5e/99/5e9923e1fad4fbc0ed8ace242cb84e7255b3f1ee1eaa1320255192f479e1d913.gif)</a>
+
+</div>
+
+<div id="reveal-div4b" data-reveal="closed">
 
 ![](https://i.ormos.uk/28/ba/28ba08773c5ad63ee7b76214243f7bc68b22289406e5608f4b60adf2d919b47c.jpg)  
-![Click to Menges!](https://i.ormos.uk/40/42/4042b72702ae5b007e9e21cb2b8bdd631ae5b032881e01c4818f6d21727cbf3f.gif)
+<a href="#reveal-div4a" data-hide="reveal-div4b">![Click to Menges!](https://i.ormos.uk/40/42/4042b72702ae5b007e9e21cb2b8bdd631ae5b032881e01c4818f6d21727cbf3f.gif)</a>
+
+</div>

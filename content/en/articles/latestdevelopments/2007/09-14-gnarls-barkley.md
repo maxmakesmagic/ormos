@@ -108,13 +108,6 @@ render_recovery:
   - Fatal Frenzy
   - Terror
   occurrences: 18
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -159,9 +152,13 @@ That design is just okay. It plays a lot like the *Fourth* and *Fifth Edition* c
 
 The good parts about this early design are that it's a fairly unique ability, he feels appropriately three colors, he helps all your Treefolk fight better, and in particular he lets all your 1/3, 2/4, 3/4 and 5/7 Treefolk fight a little better because he lets them trade in their toughness (which they have in abundance) for more power. A card as ho-hum as this does not pass muster for a three-color rare gold legend. The card was also too similar to a monoblack Treefolk in the set at the time. We flagged Baobab Thornton for replacement on September 22, 2006, a whopping three hundred fifty-seven days ago today.
 
-By November 16th, *Lorwyn* development had been moving merrily along, and that monoblack treefolk witch had changed into something more awesome that wasn't very close to Baobab Thornton design anymore. No one wanted to go back to the original Baobab design, and we still hadn't found a good replacement design yet. In a memorable departure from normal hole-filling procedures, *Lorwyn* lead designer Aaron Forsythe, notorious designer / rules manager Mark Gottlieb, and I went down to the first floor cafe to fill this and a couple of other holes. What new rare gold Treefolk legend could we come up with that captured all the upsides of the old design, in some cleaner, more awesome way? What kind of power level could we put on a card that was rare, three colors and a legend? Once someone said it out loud, we knew we had our winner. Click here to show the three-color Treefolk legend that's actually printed in the set.
+By November 16th, *Lorwyn* development had been moving merrily along, and that monoblack treefolk witch had changed into something more awesome that wasn't very close to Baobab Thornton design anymore. No one wanted to go back to the original Baobab design, and we still hadn't found a good replacement design yet. In a memorable departure from normal hole-filling procedures, *Lorwyn* lead designer Aaron Forsythe, notorious designer / rules manager Mark Gottlieb, and I went down to the first floor cafe to fill this and a couple of other holes. What new rare gold Treefolk legend could we come up with that captured all the upsides of the old design, in some cleaner, more awesome way? What kind of power level could we put on a card that was rare, three colors and a legend? Once someone said it out loud, we knew we had our winner. Click <a href="#reveal-hidden1">here</a> to show the three-color Treefolk legend that's actually printed in the set.
 
-![Doran, the Siege Tower](https://i.ormos.uk/fc/03/fc0372fc752d1bca3ee7c108c2b8a87d44bb1aae3604c097f07d64d60980ec80.jpg) 
+<div id="reveal-hidden1" data-reveal="closed">
+
+![Doran, the Siege Tower](https://i.ormos.uk/fc/03/fc0372fc752d1bca3ee7c108c2b8a87d44bb1aae3604c097f07d64d60980ec80.jpg)
+
+</div>
 
 What a beautiful line of text. What sick numbers. It deals 5 damage in combat. It takes 5 damage to kill it. It costs three mana. Yup, this is as much of a three-mana 5/5 as you are ever likely to see in your life. What's the closest point of comparison? It's hard to even know where to begin to find something in **Magic**'s history that compares to a three-mana 5/5. Remember Standard and Extended powerhouses Ravenous Baloth and Loxodon Hierarch? On top of the lifegain, a lot of Baloth and Hierarch's value was their being fat 4/4s for four mana. If Doran the Siege Tower were solely fatter than Baloth and Hierarch (like being effectively 5/5 for four mana) or solely cheaper than Baloth and Hierarch (like effectively 4/4 for three mana), then Doran would definitely be a very attractive alternative choice to Baloth and Hierarch in ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) decks. In Constructed, dealing extra damage or having a significantly cheaper mana cost is usually more powerful than lifegain. But the thing is, Doran isn't solely cheaper than Baloth / Hierarch or solely fatter than Baloth / Hierarch. He's both cheaper *and* fatter than those two linebackers. Burning-Tree Shaman beat a lot of people up as a three-mana gold 3/4 with a symmetrical damage-dealing ability. How much more damage do you think you can deal with a three-mana 5/5? Jade Leech popularized fatty beatdown across *Invasion* as a four-mana 5/5 with a drawback. Doran the Siege Tower is a whole turn faster and doesn't have that drawback. What can you do with the extra turn you get from the cheaper mana cost? Hey, I've got an idea: How about 5 more damage?
 

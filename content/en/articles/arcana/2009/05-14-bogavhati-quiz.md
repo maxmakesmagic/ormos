@@ -67,13 +67,6 @@ archive_source:
   template: aspx
   sha256: 5aa67d82bdb4dbab9fa822a5efbdf9022aab87fd075826fcb68761f671db22e2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here
-  occurrences: 4
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Cursed_Scroll')
@@ -114,9 +107,12 @@ So what we're going to do today is show you a few of the Boghavati cards, then s
  Artifact  
  2,T: Name a card. Have target opponent pick a card at random from your hand. If he or she picks the card you name, do 2 damage to target creature or player.
 
-Click here to see what this became!
+<details class="reveal">
+<summary>Click here to see what this became!</summary>
 
- ![Cursed Scroll](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg) 
+![Cursed Scroll](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg)
+
+</details>
 
   
  
@@ -129,9 +125,12 @@ Click here to see what this became!
  T, Remove a counter: Add one mana of any color to your mana pool.  
  Bury Gold Deposit if there are no mining counters on it.
 
-Click here to see what this became!
+<details class="reveal">
+<summary>Click here to see what this became!</summary>
 
- ![Gemstone Mine](https://i.ormos.uk/7d/06/7d06b4d43cfe5fb0dac470c378858092d79694f405d59e1b1e92eefdae1ef181.jpg) 
+![Gemstone Mine](https://i.ormos.uk/7d/06/7d06b4d43cfe5fb0dac470c378858092d79694f405d59e1b1e92eefdae1ef181.jpg)
+
+</details>
 
   
  
@@ -143,9 +142,12 @@ Click here to see what this became!
  Instant  
  Skip your next turn: Draw 3 cards
 
-Click here to see what this became!
+<details class="reveal">
+<summary>Click here to see what this became!</summary>
 
- ![Meditate](https://i.ormos.uk/ec/9a/ec9a9cf3cf5e6e2aaae06cf97a9bf0650364eb0a323b56b50aa3b117c2c35374.jpg) 
+![Meditate](https://i.ormos.uk/ec/9a/ec9a9cf3cf5e6e2aaae06cf97a9bf0650364eb0a323b56b50aa3b117c2c35374.jpg)
+
+</details>
 
   
  
@@ -157,6 +159,9 @@ Click here to see what this became!
  Artifact  
  When Everlasting Gobstopper is put into play, name a creature type and color. 5,T: Put a 2/2 token creature into play. Treat this as a 2/2 creature of the creature type and color named.
 
-Click here to see what this became!
+<details class="reveal">
+<summary>Click here to see what this became!</summary>
 
- ![Volrath's Laboratory](https://i.ormos.uk/04/3a/043ac67f1aef38f47dc363b584624cff270f45a49511cce7c4f56219c573e4a5.jpg)
+![Volrath's Laboratory](https://i.ormos.uk/04/3a/043ac67f1aef38f47dc363b584624cff270f45a49511cce7c4f56219c573e4a5.jpg)
+
+</details>

@@ -133,13 +133,6 @@ render_recovery:
   - Remand
   - Scryb Ranger
   occurrences: 57
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -185,9 +178,12 @@ How could we encourage people to play two-color weenie creature decks, when the 
 
 Unfortunately, no land in history since Alpha's original Bayou does all of that. Sad. Fortunately, a card appears in *Lorwyn* that does.
 
-Click here.
+<details class="reveal">
+<summary>Click here.</summary>
 
-![Gilt-Leaf Palace](https://i.ormos.uk/6d/ac/6dace37ecd78eac659ec00628d708e15f2910f8235b87e027c929678d60e9cf2.jpg) 
+![Gilt-Leaf Palace](https://i.ormos.uk/6d/ac/6dace37ecd78eac659ec00628d708e15f2910f8235b87e027c929678d60e9cf2.jpg)
+
+</details>
 
 This is the land that two-enemy-color weenie creature tribes have been dreaming of for years. For black-green decks with Elves, it comes into play untapped, it provides both colors right away, it never dries up, and it never causes you a single point of damage. In black-green Elf tribal decks, it will always come into play untapped and is literally as good as the original Legacy-legal Bayou... except that opponents' Mire Boas can't landwalk on your Gilt-Leaf Palace. Go ahead and put in some non-Elves like Slaughter Pact, Tarmogoyf, Doran, the Siege Tower, or old classics like Pernicious Deed, and Gilt-Leaf Palace still works just fine, coming into play untapped from your other elves and helping play the non-Elf spells as well.
 

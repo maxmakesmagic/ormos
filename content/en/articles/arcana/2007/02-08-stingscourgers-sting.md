@@ -93,13 +93,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - scyphozoan
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindow2('man_o_war','VI')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
@@ -114,11 +107,15 @@ With all the color-shifting going on, it's easy to miss *Planar Chaos's Time-Spi
 
 The [Magus cycle](https://web.archive.org/web/20070208000000/http://ww2.wizards.com/gatherer/index.aspx?term=magus&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Planar%20Chaos) recalls powerful lands from the past. Ana Battlemage and Auramancer's Guise add new cards to cycles that have gone before. Slivers recreate the effects of powerful enemy-colored gold cards of old.
 
-The powerful red creature Stingscourger shows off red's alternate-reality "bounce opponents' creatures" theme, alongside Dead // Gone. Note that its art gives a nod to the 2/2's scyphozoan heritage.
+The powerful red creature Stingscourger shows off red's alternate-reality "bounce opponents' creatures" theme, alongside Dead // Gone. Note that its art gives a nod to the 2/2's <a href="#reveal-a1">scyphozoan</a> heritage.
 
 ![](https://i.ormos.uk/b1/b5/b1b513737d2fa3c6544b227c37ab989617b8676b2099dc1ea64cb014803a0aad.jpg)
 
   
 *Stingscourger art by Wayne Reynolds*
 
+<div id="reveal-a1" data-reveal="closed">
+
 <figure class="card-frame"><a><img src="https://i.ormos.uk/62/58/6258482f89426e972e65c6a9cef5ee4dd525113c2fcc70529a1f064157814db6.jpg"></a></figure>
+
+</div>

@@ -78,13 +78,6 @@ render_recovery:
   labels:
   - Dragonsoul Knight
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Want a hint?
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -108,6 +101,9 @@ Looks great, right? But it needed a small visual cue to represent the ![White Ma
 
 
 
-Can you spot it? Want a hint?
+<details class="reveal">
+<summary>Can you spot it? Want a hint?</summary>
 
 Check out the shield around the mount's neck!
+
+</details>

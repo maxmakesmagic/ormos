@@ -77,13 +77,6 @@ archive_source:
   template: drupal
   sha256: 6119a54db5ab2b0efbe1a91348d29112c9e422cd120f8f775ef0c9d39c128a59
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Rules Rundown
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,7 +97,8 @@ In addition to all the cool stuff going on officially, big **Magic** events are 
 
 **In Brief:** Type 4 is a ridiculous format, most often drafted off a specially prepared stack, in which all the biggest spells in **Magic**, no matter how mana-intensive, can come out to play. 
 
-**Rules Rundown**
+<details class="reveal">
+<summary><strong>Rules Rundown</strong></summary>
 
 In Type 4, each player has access to an infinite amount of mana of all five colors (plus colorless and snow mana if needed) at all times. Aaron and his friends use an optional rule that every player has an infinite number of lands of all five basic land types for the purposes of cards like [Mutilate](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) or [Gush](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush). These "phantom lands" aren't permanents, can't be destroyed, etc.
 
@@ -115,6 +109,8 @@ Each player draws five cards at the start of the game, although the maximum hand
 When two abilities conflict—"Tap your creature with [Crowd Favorites](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd+Favorites)." "Counter that with [Azorius Guildmage](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Guildmage)."—the defensive ability wins.
 
 There's a similar format called DC10; the difference, as far as I can tell, is that DC10 is played using whatever stack of cards you happen to have lying around. I might be wrong on that; if so, and you know better, drop me a line.
+
+</details>
 
 I met up with Aaron and his friends in the hotel restaurant, and after some introductions, Aaron started showing me his Type 4 stack and telling me about its history. He got turned on to Type 4 in 2004 by [an article](https://web.archive.org/web/20090728000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtgcom/feature/198) on this very web site by Stephen Menendian (with input from the format's creator, Paul Mastriano). Since then, he's been tinkering and tuning, updating his stack as sets are released, and making a special effort to trick it out with foils and signed cards. At this point, more than three quarters of the cards are foil.
 

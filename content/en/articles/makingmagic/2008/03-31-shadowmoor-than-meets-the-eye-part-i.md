@@ -121,13 +121,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:void(0);
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - here
-  occurrences: 1
 display_title: <i>Shadowmoor</i> than Meets The Eye, Part I
 ---
 * * *
@@ -250,9 +243,12 @@ So we had a theme that wanted a mechanical hook and a mechanic that wanted to ex
 
 And it does, but that's a story for future weeks. (The "Part I" in the title should have been a little warning that this was going to happen.) Before I go, I promised you a preview card so let's get to it. First I'll show you the card and then I say a few things about it.
 
-Click here to see something cool.
+<details class="reveal">
+<summary>Click here to see something cool.</summary>
 
 ![Godhead of Awe](https://i.ormos.uk/d5/bf/d5bf2b3674dfc47cb2267aeb47c924cfdf1dc688c0e973285e3a292b333f70ed.jpg "Godhead of Awe")
+
+</details>
 
 Hopefully this card is worthy of having "Awe" in its title. Let me start by explaining that this is white-blue's "demigod"—that is, this is part of a five hybrid mana cost creature cycle at rare. The first preview card Demigod of Revenge is also in the cycle. Yes, that means there's three more for you to see. Why are there so many of the hybrid mana symbols? As you'll see when I start explaining the theory behind a hybrid block that there's method to our madness.
 

@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Necromantic Thirst
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Click here for the answer.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Macabre_Waltz')
@@ -105,10 +98,13 @@ In *Dissension*, they chose to return—artistically speaking—to that necroman
 >  Focus: the vile spell that raises the dead (two of them, to be precise)  
 >  Mood: An unholy, after-death baptism*
 
-Click here for the answer.
+<details class="reveal">
+<summary>Click here for the answer.</summary>
 
 ![Macabre_Waltz_640](https://i.ormos.uk/7d/c6/7dc6845f6fdfe3a8b12820577a3e43058a554707d1292b9c756fca7e1bb02b84.jpg)  
 *Macabre Waltz art by Jim Murray*  
   
 
 <figure class="card-frame"><a><img alt="Macabre Waltz" src="https://i.ormos.uk/65/22/652258e2ed41838d4633a6f471db7fca70535432c6000f255681192f7f25db73.jpg"></a></figure>
+
+</details>

@@ -85,13 +85,6 @@ render_recovery:
   - Serum Visions
   - Supreme Verdict
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - the scry lands
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -119,7 +112,9 @@ One of the things we discovered early on is that [scry 1](https://web.archive.or
 
   
 
-The other benefit of adding scry to the set was that we didn't have a plan yet for what the ten dual lands would look like in the block. We knew that we wanted ten, and that we wanted them to not play so well with the [Ravnica dual lands](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Return+to+Ravnica+Block%22]&type=+[%22Land%22]&text=+[or]&name=+![Promenade]+![Maze%27s]) that decks would be three colors by default. We needed duals that you would be able to run twelve of if you really wanted to force a twenty-four-dual-land mana base like *Return to Ravnica* Standard, but that would have enough of a downside that it was a well thought-out decision rather than something with little to no opportunity cost. I think we discovered a pretty good balance of those goals and creates a cycle of lands that incorporate a lot of the feel of the block into their design. Introducing... the scry lands: 
+The other benefit of adding scry to the set was that we didn't have a plan yet for what the ten dual lands would look like in the block. We knew that we wanted ten, and that we wanted them to not play so well with the [Ravnica dual lands](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+[%22Return+to+Ravnica+Block%22]&type=+[%22Land%22]&text=+[or]&name=+![Promenade]+![Maze%27s]) that decks would be three colors by default. We needed duals that you would be able to run twelve of if you really wanted to force a twenty-four-dual-land mana base like *Return to Ravnica* Standard, but that would have enough of a downside that it was a well thought-out decision rather than something with little to no opportunity cost. I think we discovered a pretty good balance of those goals and creates a cycle of lands that incorporate a lot of the feel of the block into their design. Introducing... <a href="#reveal-hidden1">the scry lands</a>:
+
+<div id="reveal-hidden1" data-reveal="closed">
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a5/b2/a5b22efd60f8090f51614c5ab81198999cc902fc309b68c61264bb11e9a44bdf.jpg">&#10;      </td>&#10;      <td>&#10;        <img src="https://i.ormos.uk/3d/87/3d87df8c81c6207f785451dcbdb3d5591e6a61596a03abe25a811967f9a04a2f.jpg">&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -129,7 +124,9 @@ The other benefit of adding scry to the set was that we didn't have a plan yet f
 
   
 
-Since we knew we would have all ten in the block, we went ahead right away and commissioned all ten pieces of art, which let us hold off on the decision on which duals to include in *Theros* until we'd had time to playtest Standard. We tried all the allieds, all of the enemies, and a few random mashups. [Tom LaPille](https://web.archive.org/web/20140309095604/http://www.wizards.com/magic/magazine/archive.aspx?author=Tom%20LaPille) made a strong argument, though, that the previous year in Standard had extra time with the [*Return to Ravnica* shocklands](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+[%22Return+to+Ravnica%22]&type=+[%22Land%22]&text=+[life]), and that the [*Gatecrash* color pairs](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+[%22Gatecrash%22]&type=+[%22Land%22]&text=+[life]) could use some extra time in the spotlight, so that is the model we went with. This left us with five more for the rest of the block. What will the order be for their release? You'll have to wait and see. 
+Since we knew we would have all ten in the block, we went ahead right away and commissioned all ten pieces of art, which let us hold off on the decision on which duals to include in *Theros* until we'd had time to playtest Standard. We tried all the allieds, all of the enemies, and a few random mashups. [Tom LaPille](https://web.archive.org/web/20140309095604/http://www.wizards.com/magic/magazine/archive.aspx?author=Tom%20LaPille) made a strong argument, though, that the previous year in Standard had extra time with the [*Return to Ravnica* shocklands](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+[%22Return+to+Ravnica%22]&type=+[%22Land%22]&text=+[life]), and that the [*Gatecrash* color pairs](https://web.archive.org/web/20130906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+[%22Gatecrash%22]&type=+[%22Land%22]&text=+[life]) could use some extra time in the spotlight, so that is the model we went with. This left us with five more for the rest of the block. What will the order be for their release? You'll have to wait and see.
+
+</div>
 
 ### Visions of Topdecks
 

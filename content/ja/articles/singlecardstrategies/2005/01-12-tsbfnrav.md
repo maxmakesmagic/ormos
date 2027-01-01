@@ -62,13 +62,6 @@ archive_source:
   template: classic_asp
   sha256: 79cf27fed8cbfeeeb7f5f2710fc78a724baf2b2890b19ded9101b14e2e773247
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void(0)
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - そのカードがどんなものなのか
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Yawgmoth[s_Will')
@@ -90,9 +83,13 @@ render_recovery:
 ---
 * * *
 
-　今回のプレビューカードはものすごく面白い。その名は《梅澤俊郎/Toshiro Umezawa》と言い、信じがたい力を持つ伝説の悪者だ。今週のレイ・ナカザワの[特集記事](/ja/articles/feature/2005/01-10-the-sting-of-betrayal)を読んでるんなら、この人物がどうして特別なのかはわかってもらえるだろう。実際にそのカードがどんなものなのかを見れば、この人物がどれだけ尊敬に値するかをより理解してもらえるだろう。
+　今回のプレビューカードはものすごく面白い。その名は《梅澤俊郎/Toshiro Umezawa》と言い、信じがたい力を持つ伝説の悪者だ。今週のレイ・ナカザワの[特集記事](/ja/articles/feature/2005/01-10-the-sting-of-betrayal)を読んでるんなら、この人物がどうして特別なのかはわかってもらえるだろう。実際に<a href="#reveal-card">そのカードがどんなものなのか</a>を見れば、この人物がどれだけ尊敬に値するかをより理解してもらえるだろう。
+
+<div id="reveal-card" data-reveal="closed">
 
 ![](https://i.ormos.uk/df/68/df68d9fc6c22bf6f48fbd8d1b601d180c25377c3560d67744a8005636125c9b1.jpg)
+
+</div>
 
 　今まで magicthegathering.com のコラムニストが受け取ってきた様々なプレビューカードの中でも、こいつは最高にぶっ飛んでいる。どうしてこのプレビューカードの担当が私になったのかはよくわからないが、そんな予感はしていた。スコット･ジョンズは私のことをよくわかっているし、彼は私がこれまでに、《梅澤俊郎》によく似たとあるカードでいくつものデッキを作ってきたことを知っているのだ。
 
