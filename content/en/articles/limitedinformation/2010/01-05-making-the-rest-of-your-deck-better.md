@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-12 11:09:17+00'
   template: drupal
   sha256: 75d837321d9d4551914101434a13143f604a1bc7a397666a36376c888a223d60
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Have you ever gone into the third pack of a draft and still needed to get something to make your deck complete? 
 

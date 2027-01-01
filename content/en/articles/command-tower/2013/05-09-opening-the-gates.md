@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-24 21:34:27+00'
   template: drupal
   sha256: 04083eb36fbe5fae52e92f093943455fc0e0a8db16623720885ce7a117dda515
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 What makes a card exciting for you? Which cards will delight you when you play them? Questions like these are deceptively simple and are answered by each of us in wildly different ways. *Dragon's Maze* is our last chance (for now, at least) to see the guilds of Ravnica at work, so it's no surprise there is plenty of excitement to go around. 
 

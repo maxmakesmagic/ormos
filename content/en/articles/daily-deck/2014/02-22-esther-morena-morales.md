@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-07-05 01:45:54+00'
   template: drupal
   sha256: b1b34cc382e998067fafb0afbe76cb6c75bae1d31427212e7b734d2dc9c62182
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Esther Moreno Morales is a 67-year-old **Magic: The Gathering** fan. She lives in Valencia and dropped by her hometown's Pro Tour on Saturday morning. Morales was looking for the cards that she needs for an entire set of *Born of the Gods*. While she had an impact on the players and visitors with her presence and story (she was a very energetic personality when she arrived), she still found some time to share with me her story of **Magic**. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 15:20:09+00'
   template: drupal
   sha256: 2382d74f1918ad94aecc5abe211f3decb5f6c654bc804a28e54d12ea4c7c1a88
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *It's no surprise that **MagicTheGathering.com** is an especially popular place during card previews. People are itching to see the new cards, and they will wade thigh-deep through any style of writing to get to that precious, relief-inducing tidbit of information. I'm always excited for preview season and all those additional eyeballs, because it's a chance to reach out to readers who perhaps weren't fully aware that they're flavor fans. Goobing out over the details of worlds and characters and stories is not a sin. It can actually—prepare to gasp—be fun. Sometimes it just takes inoculating those card-preview-seeking optic nerves with a little taste, and you can grow a whole new Vorthos.*
 

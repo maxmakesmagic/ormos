@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-02 21:59:50+00'
   template: drupal
   sha256: 3d2290ae228eccc954ebefeab50c8233ed17d1efd13981b2fea937854a089d85
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 What's the opposite of a theme? Explosives, maybe. Instead of a unifying element to draw all the parts of a column together, today I set a bunch of trinitrotoluene in the middle of Savor the Flavor and elbow the plunger. Put on your safety goggles and step behind the explosion-proof screen, friends, because here come a bunch of random flavor-related stories from *Shards of Alara* and beyond.
 

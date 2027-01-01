@@ -81,11 +81,6 @@ archive_source:
   captured_at: '2015-02-03 05:02:47+00'
   template: drupal
   sha256: cdab9ffc8679daa992480f3063fccefddb646941f170fc30ea0f8d43b0db80b7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's no secret the Selesnya are the top of the token-making food chain. While [Call of the Conclave](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Conclave) and [Coursers' Accord](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coursers%27+Accord) are potent and demonstrative in their own right, the new toys for the Selesnya Conclave in *Dragon's Maze* crank this to eleven. 
 

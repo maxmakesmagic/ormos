@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-05 22:31:51+00'
   template: drupal
   sha256: 81b285266a6c35d6c8ce116ed9e57815a9b38717297cf9f092618b8c5ddfe1b6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week's [return to Horde **Magic**](https://web.archive.org/web/20120228000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/183) was awesome. The email inbox, Twitter mentions, and forum responses were loaded with ideas, critiques, and feedback. Everyone has a slightly different view of having fun with the Horde, and it's in mixing and matching these perspectives that you can craft your local pile of Zombies into exactly what you need.
 

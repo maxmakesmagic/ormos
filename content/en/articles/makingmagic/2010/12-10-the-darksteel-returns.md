@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2015-09-10 07:45:53+00'
   template: drupal
   sha256: 39b0fc4f904c188c4ff84708f3dfd0c1f3a19dfbf0449f781e36f640df7d146c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Darksteel Week! Note that this is Darksteel Week not *Darksteel* Week (the italics makes all the difference) so we're going to be talking about the indestructible metal and not the expansion that broke **Magic** in half. Okay, I'm going to be talking about the indestructible metal and not the expansion. I'm not sure if all the other columnists are up on the italics tech. 
 

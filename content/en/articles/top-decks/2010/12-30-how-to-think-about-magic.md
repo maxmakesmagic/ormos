@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-04 15:08:45+00'
   template: drupal
   sha256: efd07ec633ad1ec0bf1a5cbc91ad3d20e25c86bab77548f242e85c48909619b4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *I was actually going to write the [Survival of the Fittest](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) article I published the following week, but I put it out to my indomitable Twitter army, and they overwhelmingly voted I write "How to Think About **Magic**." I was actually terrified to write this one as it was a not-very-Top Decks episode of Top Decks, if you take my meaning. The day it was supposed to come out there was unscheduled server maintenance going on so I was like, "Was my article so bad they didn't update the site at all?" (Doubly terrifying.) But in the end, it came out well, and I think this will go down as one of the most memorable columns I ever produce. I hope you like it (again).*
 

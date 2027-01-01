@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-05-28 20:59:00+00'
   template: drupal
   sha256: 8d8a0935a4c6b6a3fba647d24f23aafd51e524b4d8f4f4e9b045164b1a6017f9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Whenever a new set releases I spend a lot of time looking at the cards. I mean, a lot. So when I have something pointed out to me about the art on cards I get legitimately excited. In this case, let's look at the [Returned Phalanx](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Phalanx).
 

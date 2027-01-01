@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-21 04:29:09+00'
   template: drupal
   sha256: f70677f58578d4f10ae270ace3c18756fb0ea170528b318c9c0dee8ea781b4af
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Whether you prefer your Grand Prix winners to be [relative unknowns](/en/events/2014/gpkl14/lis-stars-shine-in-kuala-lumpur) in Top 8 brackets with storied pros or [Top 25 regulars](/en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months) with multiple pro-level trophies, last weekend had the Grand Prix victor for you! Congratulations go to GP Kuala Lumpur champion Fabien Li and Grand Prix Vancouver champion Alexander Hayne! Like Grand Prix Vancouver, this season's PTQ format is Standard, so be sure to check out the decks there. But don't forget: *Born of the Gods* releases next Friday, which will almost certainly shake up Standard. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140131000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou). Good luck; have fun! 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-13 17:42:48+00'
   template: drupal
   sha256: d03c9b58a55f93a53399151217bf55b9694195bcdf003ba80513db73cb07de2c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Remember the Nacatl? We caught a glimpse of these ferocious cat warriors in *Future Sight*. Blades drawn and fangs bared, the members of the Nacatl War-Pride prowled through an unknown jungle. Their origins remained mysterious—until now. In *Shards of Alara* we get to meet this proud and divided race, starting with Wild Nacatl:
 

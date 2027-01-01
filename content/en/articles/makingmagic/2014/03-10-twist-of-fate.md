@@ -106,11 +106,6 @@ archive_source:
   captured_at: '2024-05-18 03:37:48+00'
   template: contentful
   sha256: 2788dad2597173ae4ab90fd6b96add5e32851b731738fb10524fd38aafb4d879
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Fated Week. This week, we are going to be talking about Fate and [the Fated cycle](https://web.archive.org/web/20140310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;set=%20%5B%22Born%20of%20the%20Gods%22%5Damp;name=%20%5BFated%5D) from *Born of the Gods*. I'll be honest, I wasn't quite sure what to write about when I sat down to make this column. The Fated cycle doesn't exactly have the most elaborate design story. In fact, the design team didn't even make it. Tom LaPille had [his team](/en/articles/feature/2014/01-13-devign-inspiration) make it during development, so there wasn't a lot of story to tell. But then, something hit me.
 

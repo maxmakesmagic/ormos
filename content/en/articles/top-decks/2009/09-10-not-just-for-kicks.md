@@ -75,11 +75,6 @@ archive_source:
   captured_at: '2021-12-02 02:54:16+00'
   template: drupal
   sha256: 0f1779349d5e7c9199f0bd4400df7d5cbf65f3111deea8b2f55bdc52ff1b8d55
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Remember [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan)?
 

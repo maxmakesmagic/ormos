@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 06:01:57+00'
   template: drupal
   sha256: fc680586090f21e28ef1d62c1f1c0b19ff5f1bc72f7177d3b883a4beb3d4a6a8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Like a shockwave pouring over the land, this past weekend was a flurry of stripped and crumpled packaging strewn across local game stores, kitchen tables, and computer desks. ***Magic: The Gathering** Commander* has been released, and it's *awesome*.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 06:51:15+00'
   template: drupal
   sha256: 21e68fc4bdd15a824569f48cf0eaf94d8b247e8ed2986b06bc8172dd6e18417a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The [***Magic** 2013* Prerelease](https://web.archive.org/web/20120627000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) is about a week and a half away, and I've got some pretty exciting preview cards to show you.
 

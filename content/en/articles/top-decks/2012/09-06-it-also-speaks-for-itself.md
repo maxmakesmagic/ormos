@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-01-22 00:38:39+00'
   template: drupal
   sha256: 7c0621b73669b43221140facd7d796c3efbeb579ed8a0705bdce20e12cac5f41
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Seven years ago, almost to the day, Zvi Mowshowitz previewed a multicolor green two-drop from the original *Ravnica: City of Guilds*. He entitled his preview "[It Speaks for Itself](https://web.archive.org/web/20120906000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/zm10)." Why? Because the card was so obviously good on its face, Zvi—considered by many of his peers as the greatest deck designer of all time, as well as one of the best-regarded strategy authors and ambassadors of the game—found the card [Watchwolf](https://web.archive.org/web/20120906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) obvious almost to a fault (at least for purposes of a preview article).
 

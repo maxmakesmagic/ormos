@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-06-30 13:58:28+00'
   template: drupal
   sha256: 8f000910c17f62707c2571c97a13bf2e354cbd5d0b8086436fa4822aa913f724
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Serious Fun has a great history and 20th Anniversary Week was too good an opportunity to hear from all the past writers to pass up. Getting a chance to work with people whose work I've admired for so many years was one of the highlights of my year.*
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-17 13:06:12+00'
   template: drupal
   sha256: 9c28aa935a023bc3c357f24719fb278f4cf572b3f001a8982bad075217f6a304
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today we talk about living large—not in terms of a lifestyle of fame and bling, but in terms of *living creatures who are large*. 
 

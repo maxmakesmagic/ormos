@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-07 09:15:31+00'
   template: drupal
   sha256: a8b33ecc1785480b740b5a9ef1176324742fe71e0dc18af65dddc0cb8466ec9e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This summer, **Magic** celebrates a special anniversary (its 20th, if you might not already know) but that's not the only important **Magic**-related anniversary happening this season. Just a few weeks ago, [Richard Garfield](https://web.archive.org/web/20130719000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Richard%20Garfield) celebrated his 50th anniversary (of birth) and I was honored to be able to join him at his surprise birthday party. While I have talked about Richard a number of times over the last six hundred articles, I realized that I have never written an article specifically about Richard. As he has such a big impact on me and my career, I felt today was the day I rectified that situation. 
 

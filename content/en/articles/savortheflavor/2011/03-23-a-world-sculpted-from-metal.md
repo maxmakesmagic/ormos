@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 07:50:09+00'
   template: drupal
   sha256: 9fe48733152ebb02f18c5cd63cb1a79fceaba534821774a89aa22b0d6f9d21b3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's Mirrodin Week, which for this flavor-oriented writer means it's time to set my crosshairs on the cultures, history, and art of the plane of Mirrodin as a whole, beyond the temporal boundaries of set or block. Of course, there's plenty to read on the flavor of this world already. You might, for example, want to check out these articles dedicated to this metallic plane:
 

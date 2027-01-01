@@ -49,11 +49,6 @@ archive_source:
   captured_at: '2022-01-19 08:51:23+00'
   template: drupal
   sha256: 1fac6cbe92dd05caf6ffa4090480b9b6339baae74fa22c9a7af2fb09dd3c52a3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Momir Basic is a casual Magic Online format that is based on the “Momir Vig” Vanguard avatar.
 

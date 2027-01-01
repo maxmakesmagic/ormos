@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 05:10:18+00'
   template: drupal
   sha256: 5d90e704320723cc532f17d45c3426b6e9efa47e5bfc62c4c65a5018c569dc83
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 How complex can a **Magic** set be? Here's a shocker: I believe the answer depends on the flavor.
 

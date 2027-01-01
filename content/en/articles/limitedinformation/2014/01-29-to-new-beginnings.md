@@ -76,11 +76,6 @@ archive_source:
   captured_at: '2021-10-21 04:17:38+00'
   template: drupal
   sha256: 6e918e06d04c4b4f6670a8624ab475f3d022409de1cfa78ae3aa2d8d0107867b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Born of the Gods* is here. Sort of. We have previewed ten cards—two full cycles—here in this column over [the last](/en/articles/limitedinformation/2014/01-22-the-nyxborn-five)[two weeks](/en/articles/limitedinformation/2014/01-15-divine-inspiration). For us Limited aficionados (whenever I write "aficionados" I really mean "junkies"), it's that time of the year. It's cold outside here in Seattle, and in many areas of the northern hemisphere. We have drafted the heck out of *Theros* and our eye has begun that familiar wander toward the future. Well kids, the future is revealing itself, and it looks darn sunny. 
 

@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:53:12+00'
   template: contentful
   sha256: d65a08878f255bcfb59958e2331f4c36927bf5008ee60eb1babb88f6eecf6b43
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week, [I started telling stories](/en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1) about individual *Avacyn Restored* cards and cycles. I only got to F, which means I have more stories to tell. Gee. No, G. Get to it.
 

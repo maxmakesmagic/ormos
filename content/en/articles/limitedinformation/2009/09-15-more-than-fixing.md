@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-11-28 17:35:11+00'
   template: drupal
   sha256: 0804b97d35758c82fddcb8c5f0ad5fba78ace52576940d6b7c0b4d507192cd2e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you pick up a mana fixer in ***Magic** 2010*, such as [Terramorphic Expanse](https://web.archive.org/web/20090915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) or [Rampant Growth](https://web.archive.org/web/20090915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), that means that you will have a slightly easier time casting your splashed [Doom Blade](https://web.archive.org/web/20090915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), [Pacifism](https://web.archive.org/web/20090915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), or [Fireball](https://web.archive.org/web/20090915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). It will rarely mean that your deck is going to function all that much better than it would have without that mana fixer.
 

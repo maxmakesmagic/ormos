@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-07-02 23:42:01+00'
   template: drupal
   sha256: 26a6409bdfa345d4630826306fc8bcbe72086c5ca01aa97694b31b925bae000d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Here comes your first look at the promos for *Born of the Gods* from the Prerelease promos (February 1-2, 2014) to the Release promo (Feb. 7-9) to the Game Day promos (March 1-2, 2014).
 

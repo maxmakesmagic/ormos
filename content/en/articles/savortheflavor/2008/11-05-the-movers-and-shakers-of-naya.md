@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-17 14:21:26+00'
   template: drupal
   sha256: 90797ce2fd5ef51401372d3e034eb9b4f34541b226e7fe35b30e9b9c5de19092
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Why am I happy it's Naya Week? I'll tell you.
 

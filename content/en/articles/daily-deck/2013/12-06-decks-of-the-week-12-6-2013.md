@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-21 17:53:45+00'
   template: drupal
   sha256: a801099e6b03b1d0bcd09c8c90a7e78bd8b2f757411045594771f4f736a35232
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The office was closed last Friday so we didn't get to share in the excitement here at Decks of the Week of Owen Turtenwald winning [his second GP in a row](/en/events/2013/gpabq13/owen-runs-it-back)! Congratulations, Owen! Although Owen tried for a three-peat last weekend in Toronto, Ari Lax had other plans, and drafted his way to victory in Canada's [largest-ever Grand Prix](/en/events/2013/gptor13/lax-wins-canadas-largest-gp). At the same time, across the Atlantic, Polish player Marcin Staciwa piloted Mono-Blue Devotion to victory at [Grand Prix Vienna](/en/events/2013/gpvie13/staciwa-wins-grand-prix-vienna). Congratulations Ari and Marcin for your victories! The Grand Prix in Toronto and Vienna mark the end of the Pro Tour *Born of the Gods* qualifier season, but worry not! PTQs start up for Pro Tour *Journey into Nyx* this weekend, so find one near you with [this handy link](https://web.archive.org/web/20131206000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou)! Good luck; have fun! 
 

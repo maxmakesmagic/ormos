@@ -49,11 +49,6 @@ archive_source:
   captured_at: '2022-01-24 10:53:39+00'
   template: drupal
   sha256: f735c988f4407372e713eed97a9e05a4526903207a117fee61a6109e8050f2a7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Classic is an official **Magic Online** format that allows all sets and promotional cards. Normal deckbuilding rules do apply: decks must be a minimum of 60 cards and contain no more than 4 copies of any card, excluding basic land. The following cards are **restricted** in Classic (meaning you can play no more than one copy each of these cards):
 

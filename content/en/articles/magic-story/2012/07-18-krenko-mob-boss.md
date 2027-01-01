@@ -122,11 +122,6 @@ archive_source:
   captured_at: '2024-06-02 09:09:39+00'
   template: contentful
   sha256: 701fc02147ceb098a80f0a2e7a81329b40f49de6a9374530dedf454823352570
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krenko%2C+Mob+Boss)](https://web.archive.org/web/20120718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss)
 

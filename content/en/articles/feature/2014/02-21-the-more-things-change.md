@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-07-07 18:03:02+00'
   template: drupal
   sha256: 0dcbacda5b9fd94dfd456f7a7e825242d43d50aa1f660e275195f20bac0a46a0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 "It's evolution, not revolution."
 

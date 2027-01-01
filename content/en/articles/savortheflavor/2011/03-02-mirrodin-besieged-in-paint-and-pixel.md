@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-06 09:47:26+00'
   template: drupal
   sha256: 7e8ec3328dbf3028a47545eb3a623804b15b9e6bdebde9f559cc80bf43fd5611
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Stop whatever you were doing and strap on your Art Appreciation Lens! (That's like an [Infiltration Lens](https://web.archive.org/web/20110302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltration+Lens), except instead of looking a few seconds into the future, it looks a few levels deeper into a piece of **Magic** art.) It's high time we had an ARTicle to delve into that wordless space tucked between the name bar and the card type. So today we direct our eyeballs onto the art of *Mirrodin Besieged.*
 

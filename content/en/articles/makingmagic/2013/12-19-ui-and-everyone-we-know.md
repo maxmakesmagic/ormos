@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-07-02 16:47:34+00'
   template: drupal
   sha256: 8695acd8b96cb161a72baaea0bd9b130c0b29fa8e7981eb10299fd88979ee32e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Oh, hello there; I didn't see you come in. My name's James Sooy and I'm a wizard. In fact, everyone here at Wizards of the Coast is a wizard, which comes in handy when we're cleaning out [Conjurer's Closet](https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet)s, bug databases, or sweeping up the stray homunculus. I'm here today to tell you a little about something we at Wizards like to call **Magic Online** (but, please, her friends call her **MTGO**). 
 

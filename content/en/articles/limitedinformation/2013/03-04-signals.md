@@ -49,11 +49,6 @@ archive_source:
   captured_at: '2014-12-09 07:04:24+00'
   template: drupal
   sha256: 81a493c9d3e36034b3d16027a2643cb176d539f0fd92c2f27944e636c7a818de
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I am just getting home after two awesome weeks in Canada covering [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and [Grand Prix Quebec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city). Both events featured high-level play and excitement, to boot. Still, all I want to do when I get home is draft. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-20 05:52:35+00'
   template: drupal
   sha256: c4bfbda2e9f47dd83bde1c270939e532bd0f50527fd1aaa106da2ca1a31cf016
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Playing a Limited format is a constantly evolving, ongoing experience. The lessons that you learn from your first draft in a format will not all apply when you're starting your tenth.
 

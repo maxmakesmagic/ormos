@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 04:09:20+00'
   template: contentful
   sha256: 2a2865ef56a1c3ea7a5edb3f782ec6740a4bc2bb7acb3916b751055cbc2f4783
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Hi, it's Jenna. Ryan Miller is writing our story for the week. Ryan was a member of the* **Magic** 2013 *design team and [Chronomaton](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronomaton) is one of his card designs. Ryan is also the lead on the* [***Kaijudo** TCG*](http://www.kaijudo.com/)*. He's got a great eye for story and I'm excited to feature him in Uncharted Realms. Thanks for reading!*
 

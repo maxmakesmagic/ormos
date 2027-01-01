@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-13 21:34:48+00'
   template: drupal
   sha256: 30b034eaa13fd4d35cbba83bf11599c1b78c11e7debb8bed5cc317d8d54ea30f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 As of *Scars of Mirrodin*, there are only eighteen imprint cards in **Magic**. That's not so many cards, but imprint cards are hard to make. I know this because I was on the development teams of two sets that included imprint—*Mirrodin Besieged* and "Action"—and we had to look hard to find designs that were fun, interesting, and balanced. You might have been able to guess that based on looking at *Scars of Mirrodin* and seeing that there are only five imprint cards in the set!
 

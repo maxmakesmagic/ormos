@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 16:02:48+00'
   template: drupal
   sha256: 2da3acc0fc45384221c8cbbbf229a887afb73d8ad128c7836f93909917cb3bbc
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Imprint Week. This week we'll be talking about one of my all-time favorite mechanics. Interestingly, even though this is the second block (making it the fourth set) to feature imprint, we've yet to have an Imprint Week! Well, that all gets fixed today.
 

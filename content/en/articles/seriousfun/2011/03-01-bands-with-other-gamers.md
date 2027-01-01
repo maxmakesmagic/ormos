@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-19 08:05:15+00'
   template: drupal
   sha256: 7c07f743a71c812cd5850ee4cd60c4456a0fe3720abbb87956932444de22859a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two weeks ago, I shared [some personal stories](/en/articles/seriousfun/2011/02-15-this-is-an-arms-race) about the escalation of power in gaming: the idea that there is a natural tendency for each of us to increase the potency of our decks, often in response to the powerful things *other* decks are doing.
 

@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-01-28 16:00:17+00'
   template: drupal
   sha256: b94f4021ce7f253d168f061485714c85beaa4d926a1ed9f77bfddd8ff86c7a2a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Bartek heaved the last of the heavy wooden crates into the cart with a grunt. He leaned against the wall of the warehouse, breathing heavily, sweat running down his face. The sun was up, higher than he’d hoped, and it was already getting hot.
 

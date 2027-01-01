@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 19:20:39+00'
   template: drupal
   sha256: ede1b2c5df328ba5cec8e5cf097be3800008026e0b3c29cce09d9c6e5e5f6661
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's been a while since I've done a Multiverse article. Conveniently, it's also been a while since I knew a Multiverse file as well as I know the file for ***Magic** 2012*, as I was the set's lead developer. Let's do this.
 

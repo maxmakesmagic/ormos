@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-30 02:29:08+00'
   template: drupal
   sha256: e95fe0ccc43c5966905b1bb080dcc0c758d68852764320606c83d0da5dc290fa
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 While the professional **Magic** community is grinding away at the new Extended format that has been given birth by the arrival of *Shards*—not to mention the jettisoning of a whole slew of cards from *Invasion* Block through *Odyssey*—the aspiring Pro community is turning their attention to the 2009 season. This past Saturday marked the first chance—and only PTQ that weekend—to qualify for Pro Tour–Kyoto. Over 120 players chose Mike Guptil's aptly named Professional Events for their Launch Party weekend. The Top 8 of the tournament featured Pro Tour–Hollywood "Top 9" competitor Adam Yurchick and one of the game's most exciting new writers, Gerry Thompson.
 

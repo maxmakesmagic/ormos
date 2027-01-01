@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2015-12-19 22:28:38+00'
   template: drupal
   sha256: 5794879e6c380fbb8e76abd8f6872005334e560512ee6244e4ec7c607d9aaacd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 6
 ---
 *In the US this week we're celebrating a day of Thanksgiving. So that the DailyMTG staff can spend more time with their families (and eating), we're bringing you a repeat of last week's column.  
   

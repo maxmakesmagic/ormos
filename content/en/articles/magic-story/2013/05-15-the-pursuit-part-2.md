@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-01-26 18:52:45+00'
   template: drupal
   sha256: 162a37dbb4abdb4bc272859664ea7f6973f31de7f5ddac577e3dd5a3ba12b2e8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *(See [Part 1](/en/articles/feature/2013/05-01-the-pursuit-part-1).)*
 

@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2016-05-07 12:12:06+00'
   template: drupal
   sha256: 6e37bbbc1aeef7f71dea670729541a271911a3d79b847a5ceb379dd82f0b520f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hi everyone, and happy holidays. In what's become a December tradition here at Wizards, I am happy to help kick off **Magic Online** Week on DailyMTG.com. For those of you who don't know me, I am the executive producer for **Magic Online**, and up until very recently I was in charge of all our *Duels of the Planeswalkers* efforts and some other unannounced digital **Magic** stuff. My role at Wizards has changed a bit recently; as we embraced the enormous opportunity to enhance **Magic Online**, it quickly became apparent that the product required a full-time executive producer who was dedicated just to **Magic Online**. We all know it needs as many dedicated resources as possible to be the great experience you all deserve. 
 

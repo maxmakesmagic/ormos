@@ -76,10 +76,6 @@ archive_source:
   template: drupal
   sha256: 00c93a679ea1faf9652fd72df2500697cc678afb90ffcd3566e6ba5a86573d39
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may

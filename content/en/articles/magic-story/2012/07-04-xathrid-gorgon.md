@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:52:54+00'
   template: contentful
   sha256: caf54fe1270310715d2b3ea95281b4060e8d19fffdae83884fe415d333d5d359
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Hey, it's Jenna. In general, our plan is to explore a new card and a new story each week. We got a lot of feedback from people who want to hear more about Garruk, so we'll continue his story soon. But today, we're putting the scope on the mountains at the border of Thune in Shandalar. Thanks for reading!*
 

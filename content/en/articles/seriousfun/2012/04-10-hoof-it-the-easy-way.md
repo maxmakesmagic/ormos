@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 13:31:49+00'
   template: drupal
   sha256: 624f7dfc9abf993ee65e7e5bcde6591e0e5016ab149ffbf0c86f2e593f2268c0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Angels! Demons! The torrent of hope and battle sweeps Innistrad!
 

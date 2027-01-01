@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-29 22:08:42+00'
   template: drupal
   sha256: 9aa66ba4b88ef8e01964615b1ae9776af3d48f820428cb4f5cb85ffbff796ebb
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Over the past several years, as the columnist behind first Swimming with Sharks, and now Top Decks, I have had the privilege of previewing some of the finest, most exciting tournament cards in essentially every set. I have gotten to share [Cryptic Command](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) and [Lightning Helix](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix); two-drops like [Lotus Cobra](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) and [Fauna Shaman](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) and big 'walkers like [Koth of the Hammer](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer). And especially as the guy who got to spoil that four-mana red planeswalker, it is without reservation that I say that Chandra, the Firebrand is one of the most spectacularly interesting and wheels-turning four-mana *possibilities* I have ever had the opportunity to preview.
 

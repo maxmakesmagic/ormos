@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 05:00:44+00'
   template: drupal
   sha256: d0ab92e6527514a39a557174a12bb07c77cffee42bff8d645d21f3bcddb11ea2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Quick. What color is this card?
 

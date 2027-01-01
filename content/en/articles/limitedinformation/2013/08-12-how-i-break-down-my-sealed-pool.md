@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-19 17:42:29+00'
   template: drupal
   sha256: 9b9d464faa10d11ce07c5c1e710eec6b8fe46f0cb98b3fa12ab3507eb0cbb158
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 While at Worlds Week in Amsterdam, I had the opportunity to watch [seventy-one different national teams](/en/events/2013/wmc13/levy-du-soleil-en-france) break down their Sealed Deck card pools in both ***Magic** 2014* Core Set Team Sealed and *Return to Ravnica* Block Team Sealed. 
 

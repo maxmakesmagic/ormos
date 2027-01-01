@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-09 04:33:40+00'
   template: drupal
   sha256: 26bcfccd121566c69580a19d8364ad05c5772930274ef12f79833609737120dd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Yesterday, the front page featured Tim Willoughby's [***Magic** 2010* Prerelease Primer](https://web.archive.org/web/20090707000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/46). Even if you have been to a bunch of tournaments before, I would recommend reading Tim's article. In addition to a general overview of the Prerelease experience, he approaches the rules changes from a very clear, fundamentally sound way, which is something that we can all benefit from.
 

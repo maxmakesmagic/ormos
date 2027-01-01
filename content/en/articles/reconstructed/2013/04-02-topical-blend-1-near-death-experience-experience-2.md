@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-01-18 02:46:20+00'
   template: drupal
   sha256: f8579cef73a5e1be2ef42f549bb7bf51b954774b4684dea846831968e001eb0d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two weeks ago, [I put up two polls](/en/articles/reconstructed/2013/03-19-this-article-doesnt-exist), one with ten options for a **Magic** deck-building topic, and another with ten options for an entirely non-**Magic** topic. The end result? I'm going to take the top voted topic in each category—then find a way to talk about both of them in one article. 
 

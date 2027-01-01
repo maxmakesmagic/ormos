@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-26 02:56:54+00'
   template: drupal
   sha256: b472e21c5f489ff0dec84da373be445bd58ec72311161c39f918e586bdc8eb9b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week was Graveyard Week, so I decided to start talking about the design of some graveyard cards, mechanics and sets I've done. Turns out that I'm kind of fond of the graveyard and have done more than my share of graveyard cards, enough that I wasn't able to fit it all into one column. Today I'll talk about some more contributions I've made to graveyard-based strategies.
 

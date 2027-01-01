@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 01:34:26+00'
   template: drupal
   sha256: b5661df4b167c5d89243a0d114680728cf770ac71740eedab911081956b4f893
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Black is unambiguously the weakest color in *Avacyn Restored* Limited. But that little fact shouldn't stop you from winning with it.
 

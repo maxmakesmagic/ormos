@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 23:12:17+00'
   template: drupal
   sha256: ec554ad80882cc14bc8f1eb28f24d350bc20433bbd542b5bb8efef452e5df4a7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Burn Week. In honor of the release of The Premium Deck Series' [Fire and Lightning](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo), we're spending this week talking about damage of a very direct kind. Today I'm going to examine the design of direct damage to demonstrate there is a lot more going on than one might realize at first glance.
 

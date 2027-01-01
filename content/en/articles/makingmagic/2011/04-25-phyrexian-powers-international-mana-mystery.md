@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 07:35:00+00'
   template: drupal
   sha256: 2d3130157ca4a09059667a9a2ed9689c44891e4ac8250961d56cc93f8a7e7b01
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to the first *New Phyrexia* Preview Week! I have some fun stories to share and cool cards to show you, so let's not waste time on my thesis paragraph. Phyrexia, ho!
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-26 04:15:51+00'
   template: drupal
   sha256: 2cc5e660c93a6fd293936955c2b516e55d13fd10f30b01ebb33bf18360a72cc8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Graveyard Week. This week we'll be talking about one of my all-time favorite zones: the graveyard. In fact, it turns out that I'm such a fan of the graveyard that over the years I have made a lot of graveyard cards, mechanics, and even sets. A lot. A *lot!* It's kind of scary actually. Today and next week I'll be walking you through many of those designs for a firsthand account of how the cards were designed.
 

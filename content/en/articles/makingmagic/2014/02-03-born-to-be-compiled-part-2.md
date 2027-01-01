@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:38:35+00'
   template: contentful
   sha256: 859c0f052009ea5ac9552b5f473dd2a8298eec6e59ce99ad88f2a03f318a0371
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week, [I started sharing some card-by-card design stories](/en/articles/makingmagic/2014/01-27-born-to-be-compiled-part-1) from *Born of the Gods*. As I only made it to M (and well, called it "Part 1"), today will be the second part. But enough exposition, let's continue with the stories.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-19 00:27:48+00'
   template: drupal
   sha256: ca137f503c3f917fac6793d2e4dc9a39a4627e5ce3099650c94d6dbe8dde028c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The "stack" is the magical zone where spells and abilities reside, in order, while waiting to be resolved (or countered, bounced, or "fizzled") and is not a part of the rules I'm particularly adept at. What also makes the stack interesting is that it is a shared place between players. Everyone has their spells and whatnot going in and out, being revealed, and making their announcement before what it's trying to do happens. However, while I'm sure there is [an excellent exposé on how interesting and fun the stack is](https://web.archive.org/web/20091124000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mr255), I'm not going to talk about *that* stack.
 

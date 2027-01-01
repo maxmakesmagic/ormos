@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-11 21:08:14+00'
   template: drupal
   sha256: e1ae519faa4f2bc23366bf226aacc696b04b234fdb3c09cce3ab79f188e028c9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Phyrexian-mana cards let you do some funky things with your mana. When you only have a handful of cards that require mana of a specific color, you can safely splash in ways you ordinarily wouldn't.
 

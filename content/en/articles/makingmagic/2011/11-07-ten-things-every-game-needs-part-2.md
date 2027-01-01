@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 03:26:23+00'
   template: drupal
   sha256: 217e10ecae7509e4776fe5a9828dd7d1e04fcec57a69f07fbc22b0894b511ed4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Previously on Making Magic...
 

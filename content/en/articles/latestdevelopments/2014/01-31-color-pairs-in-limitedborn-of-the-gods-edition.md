@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-07-06 09:18:20+00'
   template: drupal
   sha256: e51b41dab87e2e6705d7345ffbf23f1611c123528b29699482fc0b3b8d62f0c7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last year, I wrote two articles ([Part 1](/en/articles/latestdevelopments/2013/09-27-color-pairs-in-limited-part-1) and [Part 2](/en/articles/latestdevelopments/2013/10-04-color-pairs-in-limited-part-2)) on the color pairs of *Theros*, and how we used many different cards of all rarities to try and push those color-type archetypes in *Theros*. You can read up on those if you want (and I would recommend it), but it isn't really required to understand this article. The tl;dr version is this—we put cards in our sets that are better in specific color pairs to focus Limited strategies, to make drafting more interesting over the long haul. Okay, with that out of the way, on to the new content. 
 

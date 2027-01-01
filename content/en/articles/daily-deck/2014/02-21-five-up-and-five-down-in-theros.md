@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2021-10-19 04:43:25+00'
   template: drupal
   sha256: 2dc2e62058908a30584dfdf1848f53e6c3732f98a75ae524847c6ecd10dc3fa6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Sometimes second sets provide seismic shifts for draft formats, upending everything and rewriting the way the limited format functions.
 

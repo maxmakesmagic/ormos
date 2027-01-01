@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 14:39:33+00'
   template: drupal
   sha256: 2fee91add892af32ef1aa6635f3ea424f77b408e8bf4e29468cbaa7e56537745
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Tens of thousands of dead skin cells fall off of you every hour of every day. The dead cells of your outermost skin layers are replaced by new cells that are continuously generated on layers deeper down. The [average age](http://www.nytimes.com/2005/08/02/science/02cell.html) of the cells in your body may be between seven and ten years. You want transformation? There you go. You still bear the same name as when you were born, but in some sense [you're not the same ship](http://en.wikipedia.org/wiki/Ship_of_Theseus) you were when you left port.
 

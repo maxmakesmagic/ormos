@@ -61,10 +61,6 @@ archive_source:
   template: drupal
   sha256: aced78c069f98c9819f9a746e4cb9776733338bb84ac44a1111fd9c545499bbc
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://www.youtube.com/embed/LF7l4gkOekY

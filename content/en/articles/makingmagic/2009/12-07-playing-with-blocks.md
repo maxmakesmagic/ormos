@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 04:04:31+00'
   template: contentful
   sha256: dee27b5f041a9175b828c5807821e1c12729ceaef655349e6cfae11add734c59
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 One of the tricks to writing a column week in and week out is having a lot of tricks. There are a number of different techniques I use both to generate content and to keep you all coming back. One such trick is known as the "throw forward." When I know I have plans to write about something in the future, I'll work in, months (and sometimes years) ahead of time, a spot to say, "One day, I'll tell you about Topic X." Then months (or years) later, I get to write the "follow through" column where I touch upon the thing I promised many columns ago. Today is one such column.
 

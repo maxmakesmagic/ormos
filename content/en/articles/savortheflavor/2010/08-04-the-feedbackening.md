@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 11:27:01+00'
   template: drupal
   sha256: 2aa4a14ba791fa5249494d047571bb653bef9131e00d0a1e2df7d94f445d8cc0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The time has come. It's Feedback Week, ladies and gentlemen. We finally break our silence. You're finally being allowed to bear witness to members of Wizards Ramp;D, the professional creators of **Magic: The Gathering**, opening up about the game and responding to your questions. 
 

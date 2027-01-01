@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-01 14:38:53+00'
   template: drupal
   sha256: 3e64481132b966d799c1e101b3c891ee03345610a842eb872c2bb03cd5a52aa8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Doug's on vacation currently, so I'm your guest writer this week. Art director Jeremy Jarvis and I decided it would be pretty fun to take you on a little guided tour through M12 art so we could show off art we particularly like, point out stuff you may not have noticed, and give an anecdote or two.
 

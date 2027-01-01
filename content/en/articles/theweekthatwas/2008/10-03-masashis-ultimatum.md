@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-29 17:41:45+00'
   template: drupal
   sha256: fd067110b68130d607415799006477c092caa9aed65247a17401a5043f071e65
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It was a pretty exciting Nationals season with France's freshly minted Hall of Famer Olivier Ruel, American juggernaut Paul Cheon, and the Netherlands 2006 World Team Champion Robert Van Medevoort all earning spots on their National teams. Despite these impressive players racking up Pro Points and opportunities to fight for national pride at Worlds no team is more exciting than the one fielded by Japan and captained by certain future Hall of Famer Masashi Oiso. 
 

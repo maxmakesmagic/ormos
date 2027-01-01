@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-26 03:58:29+00'
   template: drupal
   sha256: 7833f6531fd30e63b3bc62a21f1d6bc2cde47a1b3731fc5f2f8234e292e1a1ca
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to *Planechase 2012* Preview Week. This week we'll be talking about the new *Planechase* set. Our [feature today](/en/articles/feature/2012/05-21-inside-planechase) by [Mark Gottlieb](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb) is going to be talking about how the set got put together, so I thought I'd take a different tack with my column today. I'm going to explore why **Magic** as a game needs so many different worlds. Don't worry, I'm still going to introduce the design team and get in a few preview cards before I'm through.
 

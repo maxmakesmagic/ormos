@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-03 15:06:01+00'
   template: drupal
   sha256: 5cb608ba6fe0749e979fac1e47f56ef35f31e76ed133d19167955347dbd9db32
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It has been a year of change for the **Magic** Organized Play programs as resources have been shifted around to create the Wizards Play Network, a new grassroots Organized Play program designed to acquire a broader player base. The changing tournament scene has also led to an entrepreneurial surge on the part of North American tournament organizers, bringing about the return of State and Provincial Championships in North America, spawning abundant tournaments with prize pools up to $5,000, and christening a cruise concept that will set sail just in time for the *Conflux* release. 
 

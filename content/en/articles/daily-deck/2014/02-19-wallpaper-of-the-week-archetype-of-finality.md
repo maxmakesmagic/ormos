@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-06-26 12:22:47+00'
   template: drupal
   sha256: 128020735734b424ea9dfdd25d38e25b155f21d2165f4447a1760f875138aed7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's Archetype of Finality, from *Born of the Gods*. Enjoy. 
 

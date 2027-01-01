@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-01 12:03:06+00'
   template: drupal
   sha256: b34ba41b82c1fe86b1e5db23d1707e100626692fecd678b4f62e9786287b6208
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Wizards of the Coast offices are closed for the Memorial Day holiday here in the United States. We'll be back with new articles beginning on Tuesday, 5/31. Here, in case you missed it, is Mark Rosewater's article from last week, which discusses the many benefits of the mana system that sits at the heart of **Magic**. It's definitely worth a read or re-read—oh, except for that part about next Monday being Memorial Day. That's confusing at best, and causality-violating at worst. So go ahead and ignore that part.*
 

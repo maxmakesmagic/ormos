@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-19 15:04:21+00'
   template: drupal
   sha256: 0871883e7aa3cd1852e293a9d4fcb710449bd1ee10dd5d3ae4b9801568a285d1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I keep changing my mind. I wanted to write about some reevaluations I had for *Gatecrash*. Then I had some idea for a general strategy article I wanted to explore. While these are all topics worthy of their own article, I remain distracted. 
 

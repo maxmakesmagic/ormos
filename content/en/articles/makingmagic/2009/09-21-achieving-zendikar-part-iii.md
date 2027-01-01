@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 19:39:34+00'
   template: drupal
   sha256: be23ef607476daf2147d954e4711837c73f09843ec6f3f8a91069d1ce8ad59ec
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 **If you're interested in working for Wizards of the Coast, make sure you check out the end of this article.**
 

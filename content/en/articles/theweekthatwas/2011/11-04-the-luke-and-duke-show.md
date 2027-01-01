@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-09 02:26:00+00'
   template: drupal
   sha256: 682558d9a94e7614b30b20cb09035b41e54b09ab45b12d65a5f892c6b62ce932
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 For the past few weeks we have been looking at the various components of the upcoming [**Magic** Weekend in San Francisco](https://web.archive.org/web/20111104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/worlds) that will see the races for Rookie and Player of the Year, the Team World Championship, and the individual World Championship all play out. If that wasn't already more than enough drama, there is also the matter of the **Magic Online** Championship to settle up, with twelve players coming to the city by the bay to compete in something approaching thirty rounds of **Magic** between Worlds and the **Magic Online** Championship.
 

@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-06-30 12:30:20+00'
   template: drupal
   sha256: 8d19173feb450a4083b2cb4ee95c1d491fb9abb6813b5938ab8a22b33497d102
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's a quiet week here at the home of the **Magic** Top 25 Pro Rankings. And that's good, because if you listen very carefully, you might just hear the feverish scratchings of pen on paper, the whisper of cards being sleeved up, and the incessant tapping of keyboards deep into the night. The biggest names in the game have mostly gone into seclusion with their nearest and dearest (also known as their teammates) to work day and night on the Modern format for Pro Tour *Born of the Gods*, now just over two weeks away. 
 

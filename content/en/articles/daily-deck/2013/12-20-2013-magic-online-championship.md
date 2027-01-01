@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-06-26 04:40:52+00'
   template: drupal
   sha256: 4ee53ab054d11c01b9f4ddc5c6e5712ac02e28da9d94800ddcf835c972ca735e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The **Magic Online** Championship is an in-person event where some of the best players **Magic Online** has to offer battle in person over **Magic Online**. The 2013 Magic Online Championship is being held March 28–30, 2014, in San Francisco! 
 

@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:48:30+00'
   template: contentful
   sha256: 7046e42e0a40086db79a40522bbfeb91d0572d38e4e7102256c11ac73d7a1894
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Sarusin sat in a dimly lit room far beneath the cobbled streets of Ravnica. He knew by the air that he was underground—the smell and sounds were different underground. Where he was exactly he had no idea, which was strange, as Sarusin knew the tunnels under the Seventh District quite well. He should; he grew up in them.
 

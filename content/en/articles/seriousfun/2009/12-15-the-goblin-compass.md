@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 07:55:26+00'
   template: drupal
   sha256: 58d43d80caa06ff610e1b2913b1119daebd60c90e46debd471a125f088f67959
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Nort glanced around rapidly. All he could see was that his brethren were being killed. The honed, practiced, and disciplined ranks of the kor didn't scatter when the warren charged out from the cliffs. The archers didn't flinch as a mob broke off and stormed in from the other side of the camp, a tactical flanking maneuver that had been effective on smaller groups before. And while the torchslingers had surely burned several humans in the initial fray, fervent chanting now rang out from the clerics behind the thin lines of men-at-arms who no longer seemed to mind the errant flame licking their feet.*
 

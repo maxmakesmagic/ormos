@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-26 20:01:39+00'
   template: drupal
   sha256: 665193873882d464791f48b7c1979bd2dbe096ba5737187bbc1749bb50cd554c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 From time to time, I like to do mailbag columns where I answer all of your questions. For the last few years, I've been shaking up the mailbag columns by adding themes to them. As ***Magic** 2013* just came out, I thought I'd restrict this mailbag column to questions about the design of ***Magic** 2013*.
 

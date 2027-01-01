@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-29 09:22:30+00'
   template: drupal
   sha256: 0eabcb779ea0bd97795ba5cf50263d952acf1d8d8852d31874970aa4c2d93ac9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Being a planeswalker is pretty sweet, right? We travel the planes, under our own agenda, playing with power beyond most mortals' comprehension. Thanks to [*Planechase*](/en/articles/feature/2009/08-10-planechase-rules-revealed) we've been able to see more planes than ever before. While I think I'll be avoiding [the plane of Wildfire](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=the+plane+of+Wildfire) for the foreseeable future, exploring the nooks of the multiverse is what **Magic** is all about (aside from all the *other* stuff it's all about).
 

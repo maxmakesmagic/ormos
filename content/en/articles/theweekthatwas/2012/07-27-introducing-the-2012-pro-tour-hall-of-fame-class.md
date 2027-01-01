@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 17:00:14+00'
   template: drupal
   sha256: 523d59bcb9d65ab1db4b65ac803c5323933a3152b65cc05b245cd231efd32e10
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/dd/1c/dd1c3cf8cb5ba3fc2cbc7740944f01c7a1eb2c49e36f2d40d5708d1e625e55a2.jpg)](https://web.archive.org/web/20120727000000/https://magic.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome)
 

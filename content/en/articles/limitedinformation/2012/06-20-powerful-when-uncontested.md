@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 11:17:23+00'
   template: drupal
   sha256: 676cae95c62efa5e479b3f3a6c0a055c99d3b9360cc856a9400a86be013130e8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Not every draft goes exactly according to plan, but there are still plenty of things you can do to improve your chances of winning when the packs haven't been particularly kind to you. In order to take advantage of these odd opportunities, you're going to have to be willing to throw a lot of your preconceived notions about which cards are good—and which cards are bad—completely out the window.
 

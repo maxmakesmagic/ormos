@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:53:41+00'
   template: contentful
   sha256: 732bbb2ffccc504ff350d8b79a25c43cb4abe99780860db27d319438617fb662
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Hey, it's Jenna. Here's one of my favorite columns. It's also my last for a while. I've been tasked with some other writing projects (exciting!) that you'll hear more about soon. Beginning next year, the awesome Mr. [Adam Lee](https://web.archive.org/web/20121226000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Adam%20Lee) will be holding the reins. I've sincerely enjoyed writing these stories and populating the streets of* Ravnica *with the likes of [Ruzi, Kuma](/en/articles/magic-story/2012/10-09-in-praise-of-the-worldsoul-part-3), [Javy](/en/articles/seriousfun/2012/09-05-the-shadows-of-prahv-part-2), and [Mr. Taz](/en/articles/magic-story/2012/07-18-krenko-mob-boss). You've been a wonderful audience, and I thank you for how much you crave the stories of the Multiverse.*
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-11-28 15:11:35+00'
   template: drupal
   sha256: 66e71492191ab5aae5583e57469d2774d3128051bae51448caa46dd5f9798783
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Listen up, troops. You are **Magic**'s elite force of fighting Vorthoses. You've survived **Magic**'s not-quite-one-year intensive training course, the Alara Elite Flavor Officer Trials—or "Shard Camp" as some of you planestompers call it—and you've become the world's experts on the flora, fauna, and folklore of those five collided dirt-sacks we call the plane of Alara. Through careful study of the cards of the *Shards of Alara* block, *A Planeswalker's Guide to Alara*, [Savor the Flavor](https://web.archive.org/web/20090610000000/https://magic.wizards.com/magic/magazine/Archive.aspx?tag=SavortheFlavoramp;description=Taste%20the%20Magic), [Magic Arcana](https://web.archive.org/web/20090610000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=arcanaamp;description=Arcana), and other voluminous venues of Vorthosian verse, *and* through your own plane-traipsing journeys and imaginations, you have attained an unsurpassed level of excellence in flavor knowledge and planeswalking preparedness.
 

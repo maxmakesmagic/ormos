@@ -56,11 +56,6 @@ archive_source:
   captured_at: '2022-07-03 10:56:21+00'
   template: drupal
   sha256: aabc0413ae21ead24fa71c016aaa8475dad5aa37295eb9eb3899c9c3902e78de
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)  
 [![Open the Theros Sealed Deck Builder](https://i.ormos.uk/95/77/957759261be5ab7b031c7d13f1c8d8a1f25e195fe3fe1df87b66ffcfba7131b2.jpg)](/sealed-deck-builder/2014-01-16)

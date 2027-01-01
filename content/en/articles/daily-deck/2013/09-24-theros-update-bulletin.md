@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-08-08 20:46:27+00'
   template: drupal
   sha256: 7cfde7e9b2745937e8350d3c1a2dde1b7429c772d9d729de777c0c432e4a69a6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome, dear readers, to a small look behind the curtain, under the hood, and betwixt the metaphors. With every new expansion, the Oracle team and I spend some time working on perfecting the wordings of older cards and tweaking the Comprehensive Rules. After the more substantial update that took place with the ***Magic** 2014* core set, I knew the *Theros* update would be a little lighter. 
 

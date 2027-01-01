@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 08:50:59+00'
   template: drupal
   sha256: a9178dfae5ee359e5f86092f52d5891af5f7f1bbeda6fb7828583b3fc5cbe520
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The 2010 Pro Tour season is coming to its close. Only Grand Prix–Nashville, Grand Prix–Florence, and The World Championships are all that remain on the schedule before the Player of the Year standings are written in permanent ink. With a 15-point lead, and Level 8 benefits wrapped up for next season, there will be plenty of attention paid to Brad Nelson at every event between now and the moment the Player of the Year hardware gets handed out in Chiba. For now let us look at some of the players hoping to level up over the next three weekends of action.
 

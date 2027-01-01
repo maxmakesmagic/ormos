@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-08 13:57:27+00'
   template: drupal
   sha256: 630bea5784a9a732213efda1ffab102064cc0bfa5402025b632d07106fde89e4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I've never run someone through with a broadsword, feeling their lifeblood pouring hot over the hand-guard.
 

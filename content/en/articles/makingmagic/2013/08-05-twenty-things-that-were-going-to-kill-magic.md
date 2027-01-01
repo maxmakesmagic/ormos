@@ -91,10 +91,6 @@ archive_source:
   template: contentful
   sha256: dfc9fd2e46735accaca0ee13adbc6b34e399fac00edd2282bd4cfcad3c6d7d71
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://archive.wizards.com/magic/flipcards/flipcard.html?ca=recklesswaifamp;cb=mercilesspredatoramp;lang=en

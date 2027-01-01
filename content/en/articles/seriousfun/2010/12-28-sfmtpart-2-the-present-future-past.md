@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-24 23:55:32+00'
   template: drupal
   sha256: ed9dec64c650b607659ba0e0dfdf6ce293031a5bb6c5501fe8fe128975a45095
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *While the holiday season is winding down it's still "dark" here at **magicthegathering.com** as we enter the second week of reruns. Last week's repeat dove into our personal experiences and potential interactions around the game. This week I'd like to reach out a bit wider.*
 

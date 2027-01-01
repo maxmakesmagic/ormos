@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 14:49:40+00'
   template: drupal
   sha256: 69156a2bb2eea316eeda3b09a64e8df5d081065fc16094d487cd9baec65e317e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's Feedback Week, the week where we **DailyMTG.com** columnists respond to your feedback! It's... sort of like every week in this column. Except cranked up and mass-distributed to the rest of the columnists!
 

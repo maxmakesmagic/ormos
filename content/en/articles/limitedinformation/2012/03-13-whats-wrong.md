@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 12:41:22+00'
   template: drupal
   sha256: 0a4ed13f3bf3c524c49296297a49f328c0267a4f0fb4bef12c19b39d6c95c6a6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 What happens when you go into a draft looking to play Werewolves and things are going according to plans through the first pack, but you don't get that critical mass of Werewolves and Wolves necessary to get value out of your [Moonmist](https://web.archive.org/web/20120313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonmist)?
 

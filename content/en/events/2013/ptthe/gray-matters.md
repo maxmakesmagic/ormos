@@ -49,11 +49,6 @@ archive_source:
   captured_at: '2021-10-19 04:03:04+00'
   template: drupal
   sha256: b6d6880b0ed19c76028884a410afd2bdc7c0cbebde17444a1cb2a8654bd4e982
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Now that *Theros* is fully released, including [**Magic Online**](https://web.archive.org/web/20131009000000/https://accounts.onlinegaming.wizards.com/) (where I play the majority of my **Magic**). I have found **Magic Online** to be the best tool with which to help me improve my game over the years. The simple ease at which you can join a draft, combined with the rigid eye of rules enforcement looking on, creates an environment conducive to improvement. I never really feel like I've started to dive into a format until it's released on **Magic Online**.
 

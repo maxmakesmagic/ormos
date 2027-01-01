@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 13:40:35+00'
   template: drupal
   sha256: 37db991552763c08c0912f21b2402dfa4cdc39973232d0a1bf5989a47606466b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 There are ways for writers to work around bad things they've written. Historically, one needed very specific information to find a very specific work. Paper has a way of being unmanageable when you start stacking up into the thousands of pages without an index.
 

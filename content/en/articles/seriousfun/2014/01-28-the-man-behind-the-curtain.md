@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-07-06 16:24:20+00'
   template: drupal
   sha256: 304b103bffb8786c594404e964b525fff584981acb1d538101fa34815c403767
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you are anything like me, you are already giddy about this weekend's Prerelease. The *Born of the Gods* cards [have been revealed](https://web.archive.org/web/20140128000000/https://archive.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig) and in only a few days you'll be giving your allegiance to one of *Theros*'s minor gods, cracking open your event pack, and battling for prizes with others who are excited to get their hands on the cards for the first time. 
 

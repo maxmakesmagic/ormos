@@ -74,10 +74,6 @@ archive_source:
   template: drupal
   sha256: f4354c7984128dcf05ac01a1adc90da9ea24c1f7b7c24d2307e9c452d56fcf88
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: /magic/flipcards/flipcard.html?ca=suiefvbimorwuertju3iamp;cb=nbwtuyebrhniuweyrj23amp;lang=en

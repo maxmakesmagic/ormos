@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 21:45:08+00'
   template: drupal
   sha256: 1a78c35117385526a568d750311a97ea41eec64a32f8565e88ae6c576afdee2b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Card art can provide snapshots of the visual aspects of a setting, *but*. Card names and flavor text can let you in on the language of a world, *but*. Articles can explore the design stories behind the creation of the set, *but.* There's always a "but," because there are always limits to the world detail that rectangular pieces of cardstock are able to communicate, even with the aid of web columnists filling you in every week.
 

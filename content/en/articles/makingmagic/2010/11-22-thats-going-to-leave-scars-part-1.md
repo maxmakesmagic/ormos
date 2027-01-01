@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 21:40:53+00'
   template: drupal
   sha256: 76be18fa4999d109ecc7efcc28f2008c2639f5be3e6aa82811dc8385655c3ab1
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Traditionally the first non-theme week after previews, I write my "cards" article where I go through the latest set and tell a whole bunch of little stories about individual cards. Due to the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-17-gds2-episode-1-contestants-submissions-2), I haven't had the chance to write this article yet for *Scars of Mirrodin*. Today I will right that wrong (or is that write that wrong?).
 

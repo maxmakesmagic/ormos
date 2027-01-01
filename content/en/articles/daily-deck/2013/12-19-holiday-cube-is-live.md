@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-06-28 02:26:30+00'
   template: drupal
   sha256: 93173e27b082c8c9f372451d915e73eb53db182e892f9b61bc4af901117802ff
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Just in case you somehow didn't see the news elsewhere, the **Magic Online** Holiday Cube 2013 is up and running, RIGHT NOW! (Through Wednesday, January 8!) 
 

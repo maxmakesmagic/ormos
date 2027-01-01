@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-14 00:06:04+00'
   template: drupal
   sha256: 79e4aff792cf2f7425fa9765dfe798ecc33f424223be7369465641c79f3f0789
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Last week, I solicited questions through both email and my Twitter account. This week, I'll be answering them, as it's the end of Feedback Week! I've done this two times before, which you can find [here](/en/articles/latestdevelopments/2010/08-06-twitstorm) and [here](/en/articles/latestdevelopments/2010/10-01-twitstorm-part-2-scars-of-twitstorm).
 

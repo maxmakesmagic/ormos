@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-25 02:48:58+00'
   template: drupal
   sha256: 7a54e778589e4e92763064e43d964aeb73625a8048f585910ec76ddc1f7ae6f8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I know that it is Level Up Week here on the mothership, but I am going to be presenting an opposing viewpoint this week—at least from the perspective of the draft table. Since the *Rise of the Eldrazi* Prerelease I have done a lot of drafting and piled up stacks of [Knight of Cliffhaven](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Cliffhaven), [Venerated Teacher](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher), and [Enclave Cryptologist](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enclave+Cryptologist). I have already mentioned in a previous column how much I like the white-blue leveler deck, but in light of a couple of big events—and the increased popularity of the archetype—I may have to look at a different wedge of the color pie for my draft desserts. Over this past weekend Germany's Florian Koch won Grand Prix Lyon and Brazil's Carlos Romao won the fourth seat at the **Magic Online** Championship Series in Chiba. Both players had to draft to win the final three rounds of their *Rise of the Eldrazi* Limited events and both players looked to black-red removal strategies and the rebound mechanic to get them there. I was able to talk with both players about their events, their approach to Limited, and the future. 
 

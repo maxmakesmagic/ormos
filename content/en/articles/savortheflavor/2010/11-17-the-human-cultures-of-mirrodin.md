@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-04 23:33:56+00'
   template: drupal
   sha256: 19c21d59b7d14be77c0a99a63958d8b02f59c5f86ebc62d18d9cfd254cfa0ea9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Mirrodin simmers with conflict. More of the foul Phyrexians emerge every day, boiling out of the hidden spaces of the world, gathering their forces for a major offensive that will carve their unequivocal mark on the surface of the plane. Mirrodin teeters on the brink of a history-scarring battle; scant hours separating it from the impact of a full-scale Mirran-Phyrexian war.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-18 17:16:34+00'
   template: drupal
   sha256: fff55657b01ff0e050f6d89cc24a8f335643e5b94537cd5d01331176bbf4bdc6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Rise of the Eldrazi*, the third and final set of *Zendikar* block is coming out in just a few short weeks. While you will play cards from *Zendikar*, *Worldwake*, and *Rise of the Eldrazi* together in *Zendikar* Block Constructed, *Rise of the Eldrazi* is a stand-alone set for Limited (similarly to the way *Shadowmoor* was separate from *Lorwyn / Morningtide*, but with no fourth set). That means that your drafts are going to use three packs of *Rise of the Eldrazi*, and your sealed decks are going to use six packs of this large stand-alone set. 
 

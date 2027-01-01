@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-08 13:49:59+00'
   template: drupal
   sha256: 1b04154e964bbb5ec48f14180b048f7b1fe9dff5c04169fed85c6b12189f54a7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today we're going to take an in-depth look at [last week](/en/articles/limitedinformation/2010/02-23-the-true-costs-of-multikicker)'s bonus exercise. You're playing in Pro Tour–San Diego and you open up your first pack in a *Zendikar / Zendikar / Worldwake* draft and it contains:
 

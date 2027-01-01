@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2015-01-26 06:56:41+00'
   template: drupal
   sha256: 2046788c8a8ca3b4f2573da06b16a4644700fd3867ca8a863658ffc038a01b93
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Core set Limited has a tendency to shine light on subjects that remain hidden in more complex formats. It's easy for fundamental Limited concepts to get lost in the fray of color fixing, power, and complex interactions. Core set liberates us a bit and lets us concentrate on some basics for a while.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-17 14:08:37+00'
   template: drupal
   sha256: 8b955a4323e0862180179d99046ded9d5e264b95bbb8084ce4b43f1de5ea670e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 My inbox is buzzing like a hive of self-satisfied bees. I feel a little bit like someone overloaded the Compliment Cannon and fired it right at my eardrums. The reason? Simple, my friend! The reports are coming in from the four corners of the earth (and bare with me on that turn of phrase, as I realize that the earth is not the kind of thing that has corners, nor is it the kind of thing that, even if it had corners, would have four of them, which frankly makes little sense three-dimensionally) that *Shards of Alara* is a hit!
 

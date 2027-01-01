@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-25 23:07:23+00'
   template: drupal
   sha256: 74cbe8c62e102c2a961e32eef8cb8d550d57eac155c84a5406b8f1cd6835603b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When you write an article that involves a preview card, you know that most of the people aren't coming to read what you're writing, they just want to see the card. I picture most of those people chanting, "Preview card!" like old-school zombies chant, "Brains!" They just keep chanting, unwilling to listen to anything.
 

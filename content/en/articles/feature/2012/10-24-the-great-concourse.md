@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:50:38+00'
   template: contentful
   sha256: ba6df7cc3613513fa355ae77fe62f4f1a69e93344cfd215848d35d3c456afb5f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *"Are you there, Sister?"
 

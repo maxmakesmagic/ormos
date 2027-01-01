@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-18 14:42:55+00'
   template: drupal
   sha256: 74b7b66e05f7bac8e99b70d5113be4f29576ddc68fee31138e67e5f8aa42bf28
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20220927070236/https://magic.wizards.com/en/articles/archive/week-was/mtgevent/hof/welcome)
 

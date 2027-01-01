@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2014-08-30 07:03:00+00'
   template: drupal
   sha256: eed73936160d0ab344c3ce455c2a64242a2572c0545a2b71178aaef1c7d68e56
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This weekend players around the world will take part in the [*Born of the Gods* Game Day](https://web.archive.org/web/20140227000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts). Not only will they be able to compete in the Standard tournament at the heart of the Game Day events, but also they'll have the chance to complete the sixth step on the [Hero's Path](http://www.mtgherospath.com/).
 

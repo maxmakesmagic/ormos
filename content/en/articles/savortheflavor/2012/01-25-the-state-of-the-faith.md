@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 14:40:58+00'
   template: drupal
   sha256: 23c6d1311cb627082ca88e38c7b63f6c5b0bc57beb6416ba31002cdac4c174e7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The [Helvault](/en/articles/savortheflavor/2012/01-18-the-prison-of-silver) is locked up tight with Avacyn imprisoned within. The silver prison was *intended* to restrain all those diabolical creatures that could not be destroyed, but her own weapon was used against her. The demon Griselbrand challenged Avacyn and turned the tables at the last moment, causing the Helvault's power to trap her in the same magical holding cell and leaving Innistrad without a protector.
 

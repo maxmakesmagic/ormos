@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-06-30 14:37:35+00'
   template: drupal
   sha256: 9703dc45136365d3aea89067729f871c7a25bd40bdf52c243806bf7cf0f4622c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This past weekend, Tom Martell won his second Grand Prix, [in Sacramento](/en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento), by drafting a cool white-black deck. Congratulations, Tom! If you'd like to face Tom Martell at Pro Tour *Journey into Nyx* in Atlanta this May, one way to do it is to win a Pro Tour Qualifier (PTQ). This season's PTQ format is Standard, so be sure to check out the [*Born of the Gods* Card Image Gallery](https://web.archive.org/web/20140124000000/https://archive.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig) (which today contains the full set!) to get an early view of how Standard might change come February! Find a PTQ near you with [this handy link](https://web.archive.org/web/20140124000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou). Good luck; have fun! 
 

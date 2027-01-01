@@ -74,10 +74,6 @@ archive_source:
   template: drupal
   sha256: b4d832bee997bcaaeb928c2d6fabb62a7c018ef66a18e55ebb187441624cfba6
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://archive.wizards.com/magic/flipcards/flipcard.html?ca=delverofsecretsamp;cb=insectileaberrationamp;lang=en

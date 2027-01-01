@@ -76,11 +76,6 @@ archive_source:
   captured_at: '2022-08-09 00:52:03+00'
   template: drupal
   sha256: 7207ebc0b2c388e852a6c1a6b544c383b96a5adf281699e4786e80b33f3234de
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's with giddy, heart-pounding joy that I eagerly wring my hands for this Friday's release of ***Magic: The Gathering** Commander* decks. These decks look like a boatload of fun, and picking up one for yourself is perhaps the next easiest thing to borrowing a Commander format deck from a friend.
 

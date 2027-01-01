@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-01 13:38:44+00'
   template: drupal
   sha256: 94fe97caa575e819603893fb1d1f4b511cb17425a536e116ed63391e3841e3aa
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The plane of Mirrodin is embroiled in war, and everywhere mighty cries of battle arise from warriors' lips. A goblin has selected his favorite weapon—anything—and screams forth from his rusted-iron warren to slam into a squad of Phyrexians. A giant hoists an axe as big as the goblin and utters his war-bellow, cleaving a Phyrexian exarch into two messy pieces, inspiring screeches of support from his fellow warriors. A paladin of the Accorders yells the name of his fallen sister loud enough that the entire battleground can hear, using the name as a rallying call, letting its echo give meaning to the blood under his army's feet.
 

@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:50:44+00'
   template: contentful
   sha256: 0ffe8bd392ca6b087d045b945b68ec6993d9e220531a99759015c62fcde8d42e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The entrance to the lab was an unassuming hatch set in a dank, moss-covered wall. Liana had to double back twice to find it, and when she knocked on the door it swung open with a creak.
 

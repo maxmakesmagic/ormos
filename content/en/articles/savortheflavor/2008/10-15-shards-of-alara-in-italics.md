@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-06 12:10:27+00'
   template: drupal
   sha256: d3ac35b2c1bed7002e157e90ee85b4a581f1910fc453b664bc32d0cf56ba39db
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The name, art, and game-play feel of a card's mechanics do plenty of work to communicate the world behind the card. But nothing opens the door to that other world like a well-written piece of flavor text. While I write a lot of the flavor text that ends up on **Magic** cards these days, my main role when it comes to creative text is a thrilling one: to sit back, let others submit inspired flavor text, and cherry-pick the very best ones to go on the cards. Today I'd like to saunter down the flavor-strewn path of *Shards of Alara* with you at my side, and point out just a few of my favorites. First up is the shard of Bant.
 

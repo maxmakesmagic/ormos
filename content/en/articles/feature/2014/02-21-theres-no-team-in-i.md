@@ -66,11 +66,6 @@ archive_source:
   captured_at: '2022-07-06 10:55:50+00'
   template: drupal
   sha256: 7ff2f3e83c19d64cb3f4ad772e3fe907af3b1c9624c949b00c705f1506c34aa7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The big focus this weekend, outside the cards and decks themselves, have been the rise of the super teams, the large testing groups that bring varieties of expertise to bear and share. 
 

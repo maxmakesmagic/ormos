@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-07 13:59:14+00'
   template: drupal
   sha256: 58bdf41f6a73c14e33e0972db9009201d593aa052bd3fc54c1573925f1eb4f20
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 This week was Johnny Week on Daily MTG, but it's also my last chance to tell you about the development of this year's installment of the *From the Vault* series, *From the Vault: Exiled*, before its presale at Gen Con. To give you a proper introduction to *From the Vault: Exiled*, I arranged to swap theme weeks with the upcoming Exiled Week (which, although it is about more than just *From the Vault: Exiled*, is when I would normally talk about this boxed set). My article about developing for Johnny is on its way!
 

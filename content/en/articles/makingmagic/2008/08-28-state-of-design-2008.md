@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-04-05 05:48:19+00'
   template: drupal
   sha256: 21cc9e6e26c32be014ed544d7b85e977e1d4f01a9933bac62723d45c062c47b2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's that time again. Each summer, I like to take a column to reflect on the **Magic** year gone by. This column, modeled after the U.S. president's State of the Union speech, is my chance to let all of you know how I, as Head Designer, feel **Magic** design is currently doing. This is my fourth State of Design column (following those in [2005](https://web.archive.org/web/20080828000000/http://magic.wizards.com/en/articles/archive/making-magic/mtgcom/daily/mr191), [2006](https://web.archive.org/web/20080828000000/http://magic.wizards.com/en/articles/archive/making-magic/mtgcom/daily/mr242) amp; [2007](https://web.archive.org/web/20080828000000/http://magic.wizards.com/en/articles/archive/making-magic/mtgcom/daily/mr292)).
 

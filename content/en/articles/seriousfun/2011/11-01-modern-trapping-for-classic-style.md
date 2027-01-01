@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 12:24:51+00'
   template: drupal
   sha256: fe572036cc63bb0049b15ed8e76ee5d630556d905c89c68291d5b94863657aa5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Everything old is new again.* It's the refrain to a song that is old, yet probably new to you. Consider it a piece of the poetic justice that's Modern Week; without a past, the moniker "modern" means little.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-28 23:55:26+00'
   template: drupal
   sha256: 9cd1d45f3d375e5f0e7f99ec32ef9c3828bf23e0f012ba7d0b72589ea4ba2b9b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 > *"**Magic**: The Gathering's organized play offerings will be undergoing some changes in 2012. These modifications will affect programs at Wizards Play Network locations all the way up to the Pro Tour, providing more opportunities to play at many levels."*
 

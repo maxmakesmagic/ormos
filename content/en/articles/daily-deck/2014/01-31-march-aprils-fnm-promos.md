@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-06-26 20:57:27+00'
   template: drupal
   sha256: 35974c8377d9990772e2ad14486851d49bd4d36aedd0eaeca1e7364c9e6b95d0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Well because of the holidays I've fallen a little behind on showing you all the upcoming Friday Night **Magic** promos, so it's high time I catch up! As always, here's what you already should have known:
 

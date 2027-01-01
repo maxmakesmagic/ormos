@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2021-10-22 10:55:34+00'
   template: drupal
   sha256: be3c507cbdd1bdb9a22e0f10c1dfe489f1e5e11f289db7016da540962fa457d5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](http://wizards.com//mtg/images/daily/events/gpbar14/d2_opening.jpg)  
 

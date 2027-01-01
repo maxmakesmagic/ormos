@@ -67,11 +67,6 @@ archive_source:
   captured_at: '2021-10-26 11:28:38+00'
   template: drupal
   sha256: b1af92e70bec5f66eaf5870811e405f9492db9a363af851052e18d7f827c21b3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I love wackiness in **Magic**—big decks full of different cards, awesomely improbable interactions in multiplayer games, and, of course, variant formats and *other* ways to play. [Two weeks ago](/en/articles/seriousfun/2010/10-12-van-guarding-in-the-future) I showed off some *Vanguard* love, and I've certainly managed to mention [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) often enough. But there's got to be more out there, right?
 

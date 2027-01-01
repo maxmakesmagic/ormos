@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 09:51:18+00'
   template: drupal
   sha256: 261ae74b5cd2e878558e8d1ddb7fb234f7564d03393d21583c69cc81a0810d5d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Why let nature control the living destiny of your planewide civilization? You let the vagaries of natural evolution run the show, and all that results for your living empire is a smattering of confused evolutionary dead ends. To become a truly dominant realm-culture, you need to hand-craft the development of your component species for maximum predatory advantage. You need a tiered system of developmental stages by which you can create dread biomechanical warriors from humble pupae. What you need is a *life cycle*.
 

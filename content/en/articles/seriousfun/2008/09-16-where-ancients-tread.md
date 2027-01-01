@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-01-17 19:26:27+00'
   template: drupal
   sha256: 4fa52d70184c7713b9e2f39cb763f749da09271b07bf279018cc81359ed50168
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Maybe I'm showing my age here, but today's preview card makes me think of *Jurassic Park.* No, it's not because it's a dinosaur, although my extra bonus preview card kind of looks like one.
 

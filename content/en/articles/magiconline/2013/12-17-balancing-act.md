@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2022-06-26 22:45:17+00'
   template: drupal
   sha256: 701df833446a4a17da50c04a4167a9e03b4a5f70c183093e826359b8bdf328ac
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I'm Mike Turian, the digital product manager for **Magic Online**. My role consists of running the live operations of **Magic Online**, including the communications ([www.mtgo.com](http://www.mtgo.com/)), and working closely with our technology team and our business team. While Chris Kiritz focuses on future projects for **Magic Online**, one of the responsibilities I have in my new role is to determine the event offerings that are on **Magic Online** on a weekly basis. I will be discussing the **Magic Online** events and how each of our event offerings contributes toward the suite of **Magic Online** event offerings. 
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-16 10:09:06+00'
   template: drupal
   sha256: 19acc52502b1ee9520320d49c5aeccdb0c3edb383f8f718e5a0eb6aab629ebac
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 You sit down for a draft and open up your *Mirrodin Besieged* pack. There's a [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) and a [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp) staring back at you.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-23 09:17:15+00'
   template: drupal
   sha256: 7cbbb57781d1a9ae3a8ddd0a0e204a08332e66a5c94ec68b937ed8f6892e7e14
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When I build Commander decks, I always start with the commander.
 

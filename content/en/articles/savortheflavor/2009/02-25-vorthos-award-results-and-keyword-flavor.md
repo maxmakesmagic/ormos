@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 00:52:55+00'
   template: drupal
   sha256: 87bda26cd5fc2c79778b338250793e5d39fff8e41f8b2339bb1b5006fc24d8c0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 > Ned Flanders: Who's up for a big bowl of nonfat ice milk?  
 >  Rod: I want wintergreen!  

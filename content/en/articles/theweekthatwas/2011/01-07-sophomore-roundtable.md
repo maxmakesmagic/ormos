@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-24 21:54:50+00'
   template: drupal
   sha256: 047a7f509a1b4239a87cb69c8ec17907270143a3ab4c11f523f1580c373d86a5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 One of the most exciting stories from 2010 was the addition of **Magic Online** Pro Tour Qualifiers to the existing ways to qualify for the Pro Tour. The **Magic Online** Championship had previously offered invites to Worlds in 2009 but with the addition of PTQs for Pro Tour–San Diego it meant that **Magic Online** sharks would get a chance to swim at every event on the 2010 schedule. To kick off the New Year I caught up with a handful of players who gained entry to the Pro Tour in 2010 with a digital blue envelope. 
 

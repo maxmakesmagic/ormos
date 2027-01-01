@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2022-07-02 08:41:00+00'
   template: drupal
   sha256: 10f140920b57962dbd7a5aeae53c6db7deb69091457a4aa52446df9ce7d78afd
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The game has been going for more turns than you can remember. Life totals are still high and everyone is in the thick of the action, but you haven't had the greatest night so far. Whether you didn't find enough mana sources earlier or just aren't finding the tools you want later, you fell behind everyone else.
 

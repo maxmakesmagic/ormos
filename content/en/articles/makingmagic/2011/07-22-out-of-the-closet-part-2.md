@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2015-01-23 03:57:20+00'
   template: drupal
   sha256: 078ca98ecfe69ec675e40f38c25ef09c3dfd4d5d5aa5adb781bcafece4487ee2
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Two weeks ago I wrote [a column about T-shirts](/en/articles/makingmagic/2011/07-10-out-of-the-closet-part-1). It wasn't really about T-shirts. It was about **Magic** history using a personal filter as a connecting device. I expected it to be well received, enough so that I made it a two-parter, but then something interesting happened. It became one of my most divisive columns ever. By divisive, I mean that some people really liked it and others hated it.
 

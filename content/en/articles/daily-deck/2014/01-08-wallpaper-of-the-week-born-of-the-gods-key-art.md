@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-06-25 14:23:37+00'
   template: drupal
   sha256: 702c457442fb189085af71597d7248b101b97cbc8a8d4a53ccfc132c249f5a3c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features art from *Born of the Gods* by Peter Mohrbacher. Enjoy. 
 

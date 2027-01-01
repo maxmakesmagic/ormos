@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:51:38+00'
   template: contentful
   sha256: d17919ba82152c94ca695ffcddd7d446f2dd3deeea4c6dfbf578440e36ed0852
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Week 3 of *Return to Ravnica* previews. [Two weeks ago](https://web.archive.org/web/20120917000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/211), I explained how we came up with the overall block plan of large/large/small and the guild breakdown of 5/5/10, as well as how we decided what guilds went into what sets. [Last week](https://web.archive.org/web/20120917000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/212), I talked about how we designed the keyword for each guild. This is the week I talk about some of the stuff I haven't gotten to yet. Note that the card-by-card column is next week, so for today I'll be talking about larger aspects of the set rather than the stories of individual cards. With that out of the way, let's get to it.
 

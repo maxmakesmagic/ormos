@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 01:18:31+00'
   template: drupal
   sha256: 38e428c5ae1268320d5c872c53f563e87ee6814360f7513acaa736027774da01
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Conflict is the motor of story, and conflict happens when people get in each other's faces.
 

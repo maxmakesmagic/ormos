@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-01-19 06:01:48+00'
   template: drupal
   sha256: f07d9d0c78a7a96b259e9e8f841c8df1cec5214955d306a9440152c02844651f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](http://archive.wizards.com/mtg/images/digital/magiconline/logo_bng_transparent_250.png)  
 

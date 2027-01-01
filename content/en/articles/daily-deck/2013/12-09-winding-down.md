@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2021-10-20 11:07:33+00'
   template: drupal
   sha256: 6e420df858467d9ab28f5319a54712453d5f69c9f142af65dd2c6a5f85c15a91
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 With our arrival in December, it's time that we here at DailyMTG begin winding down and preparing to roll into the holiday break.
 

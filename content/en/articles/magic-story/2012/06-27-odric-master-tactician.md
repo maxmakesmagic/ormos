@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:52:34+00'
   template: contentful
   sha256: f9afe2e198f93682be78d97b99c85b5a6c4d1aec807483a1cd5dec2c0a850a6e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/2d/5c/2d5ce0ba83a4ab09cbb74616252a019a0844c465a37d39b46a40849d004a5e16.jpg)
 

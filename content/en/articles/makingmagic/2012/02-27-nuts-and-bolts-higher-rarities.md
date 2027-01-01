@@ -100,11 +100,6 @@ archive_source:
   captured_at: '2017-08-08 03:53:36+00'
   template: drupal
   sha256: 29395616d420b83f6012e84be17a8010fb3e8ee67d39f85433bc74c35d37b4e7
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Three years ago, I wrote a little column called "[Nuts & Bolts](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes)," where I intended to show off smaller technical issues the designers have to deal with every day. I started with card codes to explain how designers label and keep track of a file. Certain readers were very fascinated by the idea of a card file, so the following year I wrote an article explaining [the concept of the design skeleton](/en/articles/makingmagic/2010/02-15-nuts-bolts-design-skeleton), a tool used by designers to create the initial file.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-11-30 16:30:10+00'
   template: drupal
   sha256: 234e0895a1f94dae62e18a0c7621194b8fe9cf1286a477f760fc9e8d24e9bf5e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/66/5d/665dea9d62fa0b56f866b26dae1cdd18b741e35d0882300bfe973a9c4e28e288.jpg)](https://web.archive.org/web/20091027000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/60)
 

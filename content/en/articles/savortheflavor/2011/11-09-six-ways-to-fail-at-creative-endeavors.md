@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-03 12:15:27+00'
   template: drupal
   sha256: 95b1fb22eda0bb01aaebc29455bce6e3d890bb3c19602e9080e6a7603233de10
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Are you succeeding at too many creative endeavors? Do you keep dashing off absurdly excellent novels in your spare time? Do you wake up to find yourself surrounded by genius-level sculptures, format-altering decklists, and functional ornithopters? Good news! Today I'm going to tell you how to grind that overflowing creative impulse to a halt and get your procrastination back on track. Get ready to return to the halcyon days of wistfully hoping that someday you would get up the gumption to accomplish what you've dreamed, because today we're talking about *failing*.
 

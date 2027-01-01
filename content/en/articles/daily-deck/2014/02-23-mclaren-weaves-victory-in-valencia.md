@@ -59,10 +59,6 @@ render_recovery:
   target: //www.youtube.com/embed/Fz9OiX052RQ
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=311f6de8d5/width=610/height=350/entryLoc=bottom/titlePage=off

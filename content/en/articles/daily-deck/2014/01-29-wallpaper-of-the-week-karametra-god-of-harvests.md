@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-07-03 06:06:42+00'
   template: drupal
   sha256: 45eeba3e753ba54b08ecfc8a2f631a8237d0225a3554744c94c2fc8e8c9baf8e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamps's Karametra, God of Harvests, from *Born of the Gods*. Enjoy. 
 

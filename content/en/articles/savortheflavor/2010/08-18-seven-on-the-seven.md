@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-26 01:19:53+00'
   template: drupal
   sha256: a9e10b8eedac5458311329e8d06ded5e9c7e38f272bf63e3d85755ab19d77503
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 I shuffled my brain for a while, and now I am fanning out seven things before me, the seven things I have to tell you about opening hands.
 

@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 22:17:41+00'
   template: drupal
   sha256: 5efc7ac32a7a27515d89d77f1e4751748d88d69451ba0a9bc8437d5befad410a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to the first *Mirrodin Besieged* Preview Week. It's time to take the Mirrodin/Phyrexia conflict to the next level. That level, for those not paying attention, is war. Phyrexia has been spending years (and I mean *years*) slowly advancing its plans to take over Mirrodin. Well, the Mirrans were bound to figure it out eventually. The big question is: Do the Mirrans have what it takes to stop the Phyrexians? *Mirrodin Besieged* is the war over the future of the world. "Action", the spring 2011 set, will answer the question of who wins. (The third set will be called *Mirrodin Pure* if the Mirrans win, and *New Phyrexia* if the Phyrexians win.)
 

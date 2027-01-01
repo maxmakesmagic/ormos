@@ -75,11 +75,6 @@ archive_source:
   captured_at: '2022-07-07 04:33:16+00'
   template: drupal
   sha256: f6a32b8b41313379674ca89b4257e5a38c9d95c888bf59098eb19cf292baea4b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hello all and welcome back to the Lab. This week carries no theme for me to dive into, so I've got to do some quick riffing off the top of my head. It's not like I'm short of material lately. The unprecendented three-month stretch of new **Magic** cards that just wrapped up has provided a comfy pile of cards to fall back on for a while. My brain was addicted to this constant exposure to new cards for a while there; guess I've got to go cold turkey until [*Innistrad*](https://web.archive.org/web/20110728000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/innistrad/productinfo) shows up this September. (And what's this about [*Dark Ascension*](/en/articles/arcana/2011/07-25-announcing-dark-ascension) early next year? Looks like this upcoming year of **Magic** will be, let's say, tainted. In a good way, I hope.)
 

@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2015-12-20 03:38:03+00'
   template: drupal
   sha256: c2587a7bb0ab4a4d73570902bb284aeb5c1e3c129f1d9fc615046e42c97070fc
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 6
 ---
 During the holiday rerun weeks, we are presenting some of the year's most popular Arcana articles. It was a challenge to narrow down to just ten, so we hope you enjoy this look back into 2013!
 

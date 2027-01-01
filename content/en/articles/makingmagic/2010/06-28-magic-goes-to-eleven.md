@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 08:00:01+00'
   template: drupal
   sha256: c9b1d54b12d8ff9def5a8dd7256ec21a0f14a83586ac85d0c15ef0a85d7078a6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to the first week (of two) of ***Magic** 2011* Previews. This week and next, I'll give you a little insight into how the latest core set was whipped into shape. And if you're extra nice, I might even throw in a preview card or two. Sound good? Well then, let's get going.
 

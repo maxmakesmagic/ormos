@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 23:28:03+00'
   template: drupal
   sha256: bcdd658b21d751dd05d29eaab30ba57a10a5fc625d03853a9e95c97337f7170d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Artifice has a negative connotation in our culture. People associate the word *artifice* with naughty stuff like deception, cunning, and trickery. For that matter, *cunning* has a negative connotation. So does *craft*, even. If you are a crafty person, you are *up* to something. Creators are to be feared, for they are mysterious and smarter than us, and so let us throw rocks at their heads. 
 

@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-03 23:25:19+00'
   template: drupal
   sha256: 14ad6a26f131be6956c67e4b70af42e332eab10638b10aeaf6d45c630ff4de4f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 From time to time I like to do letter columns where I answer questions sent to me. Today I've decided to do something in this area but a little different. I've chosen to do a letter style column but one that was themed. Today's theme is "how." I am going to answer questions about how we do things in design and in Ramp;D. 
 

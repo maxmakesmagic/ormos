@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-27 03:38:23+00'
   template: drupal
   sha256: 8642569a28bfd326ed77b409b14d77abd80e17d53ad46adc2e564de5ab786ad0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Pop quiz time everyone, get out your number 2 pencils, write your name on the top of the page, and put away all other materials—and of course, no talking! 
 

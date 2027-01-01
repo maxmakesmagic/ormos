@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:51:47+00'
   template: contentful
   sha256: eab3fca6d5e656e58dd01b490d876d1c19c87bf9870acff22bcfaef35eb79e03
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Author's Note: Hey, it's Jenna. We'll be doing another Planeswalker's Guide next week. Today, we wanted to share flavor from the new Ravnica. A Boros officer investigates a series of murders that are linked with a Golgari riot that happened years before. The story culminates with a preview card in part 2. Thanks for reading!*
 

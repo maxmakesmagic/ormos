@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-04 11:20:22+00'
   template: drupal
   sha256: 62f78285210b5e31a5c25109af63f230dc05aa3ef1e3eba7f054d116916cf35c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 The **Magic** Top 25 Pro Rankings are back in full swing here in 2014, and another Pro-packed weekend has seen plenty of movement in the table, so let's get to it. 
 

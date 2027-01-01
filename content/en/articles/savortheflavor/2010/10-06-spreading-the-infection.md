@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-14 01:30:06+00'
   template: drupal
   sha256: b494b5c558432941c9cefa9bfa81d8918ef7e4f4bb223a5f47a014492ac22a20
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If there's one thing to understand when you're on Mirrodin, it's the importance of footwear. Five suns, and the ground is made of metal? Those Mirrans must have some wicked heel calluses. Big, clanky heel calluses.
 

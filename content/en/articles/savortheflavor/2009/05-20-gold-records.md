@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-13 17:38:21+00'
   template: drupal
   sha256: f67e7c19838fb95356049f803509d02b838dcc7485c00f8d45dda4e49f333cad
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Every world has its criminals, its lowlifes, its cruel and vindictive scum, who prey on the innocent and flout the law of the land, spreading violence and exploitation. Alara has *five* worlds of these wanted beings, and now that the shards have converged into one massive, multicolored plane, the instances of solid-gold sin are on the rise. Today we get a peek at the case files of seven of Alara's most wanted. Before you go planeswalking to Alara's gilded realms, study this intelligence well, and take it as fair warning.
 

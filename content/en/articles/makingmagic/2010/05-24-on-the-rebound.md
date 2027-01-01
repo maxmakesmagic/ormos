@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 14:56:47+00'
   template: drupal
   sha256: 226198ca050bcfc731d55cdb7b67941f769de74337cc6f0f8e50a692559783ab
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Rebound Week. This week we'll be writing about the rebound mechanic from *Rise of the Eldrazi*. Then next week we'll write another article about rebound. I kid, I kid. It's not like anyone made a [level up article actually level up](https://web.archive.org/web/20100524000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/90). No, today I am going to tell you the glorious story about the creation of the rebound mechanic. Well, at least I'll tell you the glorious story of my search to find out the story of the rebound mechanic. Okay, I'll admit, not a lot of glory in either story, but an important lesson is learned and I'll give you a chance to take a look at part of the design process that I don't spend a lot of time talking about. And if you call now, I'll throw in a promise of no rebound article next week. Sound good? Let's move it along then.
 

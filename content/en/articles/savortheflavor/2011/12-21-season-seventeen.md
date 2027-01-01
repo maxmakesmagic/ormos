@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-16 09:48:48+00'
   template: drupal
   sha256: 661092fcf13e672e7b9c64a0a4c12967c14a31e986b693c5a12fefef61392e4c
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Naming is a topic dangerously near to my heart—near enough that if it moved slightly to the right I would sustain cardiac damage—so at the risk of clutching my chest and keeling over, I'm selecting this article I wrote about naming to be regifted during our holiday hiatus. This article ran just before* Mirrodin Besieged *previews, but it takes on issues of nomenclature and creative sustainability that will be relevant to any time in **Magic**'s future. I wanted to single it out so that it might help generations of card namers to come, or at least to aid my own Future Self as he tracks it down for reference. (Hi, Future Doug! Now this article comes up twice in Google! Or in whatever replaces Google in 2024, when **Duels of the Planeswalkers** becomes self-aware.)*
 

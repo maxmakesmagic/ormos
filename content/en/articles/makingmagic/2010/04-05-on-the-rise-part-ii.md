@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-15 04:52:15+00'
   template: drupal
   sha256: 4e5b14ba7c552f5dcac677ddead99416e501a1ec536d0015e863c05e456a5e9a
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Previously on [Making **Magic**](/en/articles/makingmagic/2010/03-29-on-the-rise-part-i):
 

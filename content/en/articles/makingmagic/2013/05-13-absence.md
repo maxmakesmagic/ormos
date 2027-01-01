@@ -90,11 +90,6 @@ archive_source:
   captured_at: '2024-05-18 03:47:44+00'
   template: contentful
   sha256: f456df6e805a263309b0788f9d9ea5d9626e753bb1e20b6b09d1b31719be2630
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Most weeks, I write about how things in sets came to be. Today, I'm going to flip it over and talk about something I seldom talk about: How do some things not come to be? Why do certain things not make it to print? In particular, I am going to talk about some of the things players expected to be in *Dragon's Maze* that weren't there.
 

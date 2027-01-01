@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-27 20:47:32+00'
   template: drupal
   sha256: 1c276ad8b9b1f79ad41050df89a28386ea08a01f305bcaa0b04b3cba46bda5e8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to the last day of Proliferate Week. Before I begin, a warning: if you've got any -1/-1 counters or are getting close to ten poison counters, I suggest that you click on your back button before anything bad happens to you. You're not safe here.
 

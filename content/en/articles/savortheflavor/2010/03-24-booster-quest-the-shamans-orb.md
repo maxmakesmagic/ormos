@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-09 13:12:18+00'
   template: drupal
   sha256: 8ec62aae7d9ce3a97511e40890c8057fb4a846484a812427141d25d362526543
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If there was a knock at your private study door, you failed to hear it. You had been on Zendikar for months, studying the runes of a strange stone hedron, and the artifact's ancient gouges had just begun playing at the borders of legible. The minotaur's kick, regardless of its prior announcement status, tears the hinges and splinters the iron-reinforced oak as if the door had been nothing but a decrepit kitesail.
 

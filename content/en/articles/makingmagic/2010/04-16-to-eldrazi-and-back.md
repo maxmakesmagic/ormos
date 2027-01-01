@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-05-01 12:43:18+00'
   template: drupal
   sha256: 86ec981ade65384705516e056387abe17825008a4abe12f043353ec2cfad6ed5
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today I'm going to walk through some *Rise of Eldrazi* cards and share design and development stories with you. Development? Isn't this the design column? It is but I have to let you in on a little secret (okay, not exactly a secret since I [told you last week](/en/articles/feature/2010/04-12-on-the-rise-part-iii)): I wasn't on the *Rise of Eldrazi* design team, I was on the *Rise of Eldrazi* development team.
 

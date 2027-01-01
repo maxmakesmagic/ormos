@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 03:41:26+00'
   template: contentful
   sha256: d0bff24bbfc1102b29b755f6fe9bdeda7b0807b3ca5f3bfb55c4d4c1d2366ac9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Devotion Week. This week, we'll be talking all about the devotion mechanic from *Theros* block. By the time you finish this article you will know a lot about the devotion mechanic. How it came to be. How it got to print. How it came to see print again but with a new name and flavor. Devotion (kind of formerly known as chroma)—this is your life.
 

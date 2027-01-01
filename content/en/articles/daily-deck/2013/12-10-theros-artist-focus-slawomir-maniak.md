@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2016-05-10 23:21:28+00'
   template: drupal
   sha256: 2adf0be40d1129980ef45dca1489c93eaa7f8e561624d6d477ffd0de64264b42
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When I did the [Adam Paquette artist focus](/en/articles/arcana/2013/12-02-theros-artist-focus-adam-paquette-2) a few weeks ago, people loved it. Who knew fans loved **Magic**'s awesome art? Today I want to take a look at another awesome **Magic** artist: [Slawomir Maniak](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Slawomir%20Maniak%22%5D).
 

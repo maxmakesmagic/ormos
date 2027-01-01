@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-20 20:49:14+00'
   template: drupal
   sha256: a5124b93ec02b33066bda7a4c6aed644d422116bdabda148810702bcf01b1053
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Four weeks ago, I showed you some behind-the-scenes discussions from the making of ***Magic** 2010* that happened in Multiverse, the database that we use to make **Magic** cards. I also promised that there would be more, and this week I will deliver on that promise. Let's jump right in!
 

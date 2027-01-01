@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 01:29:08+00'
   template: drupal
   sha256: 4276aa5f87842fa75011375ca73216eb6a60bb64f00487ad5262f273954aee27
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Arch Enemy Week! I'm not sure why we're dedicating an entire week to talking about Mark Gottlieb, but ... oh, it's *Archenemy* Week. We're dedicating the week to talk about our latest product release, *Archenemy*, a multiplayer format where many players take on one. That makes a lot more sense. Well, I guess I'll have to leave the shocking stories and incriminating photos for another column. 
 

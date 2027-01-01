@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-04 14:50:39+00'
   template: drupal
   sha256: 4b52b8eb32ac64aa55382ecee14502d8db0a11010c55d5e93df9dbfaad496c6f
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 It's weird, but in a way I feel like I've hardly talked about *Conflux* at all. Last week I told you all about my experiences at the Prerelease, which means I got to spend lots of time talking about the cards I opened (or got smashed by) and not much time talking about all the other cards in the set. The two weeks before that were week 1 and week 2 of *Conflux* previews, which, while they're obviously about *Conflux*, were focused on two particular cards. I didn't make it to a Launch Party this past weekend, but I did play some Limited with *Conflux* in the mix.
 

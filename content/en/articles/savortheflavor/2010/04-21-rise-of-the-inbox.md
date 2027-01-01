@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-10-12 04:00:56+00'
   template: drupal
   sha256: f5132a8c3837c44d489c42006002e2040996500d522fc9e559cd186175173cf9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Rise of the Eldrazi* is just days from hitting the shelves, and frankly I'm not certain that the shelves are structurally capable of handling it. Here's hoping.
 

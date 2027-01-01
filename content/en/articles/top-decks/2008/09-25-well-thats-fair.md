@@ -73,11 +73,6 @@ archive_source:
   captured_at: '2021-12-07 11:53:16+00'
   template: drupal
   sha256: 932f5a42307633455a11d5caec90b433ed102e564475fd6b2c8340d29aa29ee3
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)
 

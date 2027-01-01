@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-10 08:10:35+00'
   template: drupal
   sha256: add8853aeae560e24e141fa8dd4181dec999f7fd2c555d7e7b3f9cb3f9b711f6
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Since I started playing **Magic** over a decade ago, pretty much every time a new set has come out, people have complained that all the games in the new Limited format are determined by mana screw or who plays their bomb first. I can tell you right now, thinking that way is a great way to not improve at **Magic**. If you try to blame your losses on luck or on the format being "bomb-dependent," then you're really missing the big picture.
 

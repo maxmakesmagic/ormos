@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2016-05-08 11:28:25+00'
   template: drupal
   sha256: 1bda8067898fa361e8d74a0680c769c1a6f727a45c1dee366b1ce118accf0dab
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Today we unveiled the complete *Born of the Gods* set over on the [Card Image Gallery](https://web.archive.org/web/20140123000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/bornofthegods/cig), so go check it out and see what all the set has to offer. Below, I am going to take a look at four pieces done by one artist for the set.
 

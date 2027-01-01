@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-22 02:39:11+00'
   template: drupal
   sha256: 4d12c0d9f28d67c49f5e36ce76afe54b00e0cfc168c828a928a060ef17b9ee07
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hey, y'all. Welcome back to part two of my crawl through ***Magic** 2013*, where I very scientifically select cards in the file that stand out to me for whatever reason and start talking about them. You can find part one [here](/en/articles/latestdevelopments/2012/07-06-the-cards-of-magic-2013-part-1).
 

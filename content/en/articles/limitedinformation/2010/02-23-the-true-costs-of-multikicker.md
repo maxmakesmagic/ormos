@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-20 05:06:07+00'
   template: drupal
   sha256: 76402f409c0c42434063b308154017c2cb095b6b5d7525db143f82d46ead1ab9
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 When do you cast a card with multikicker now, and when do you wait to power it up further?
 

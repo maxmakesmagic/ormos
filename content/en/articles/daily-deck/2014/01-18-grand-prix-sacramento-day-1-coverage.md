@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-07-05 18:04:11+00'
   template: drupal
   sha256: d31510a7a0fc4dce271980bfc589368d9059e3a219e2006acc4fab4d7e359ced
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](http://wizards.com//mtg/images/daily/events/gpsac14/day1_closing.jpg)  
 

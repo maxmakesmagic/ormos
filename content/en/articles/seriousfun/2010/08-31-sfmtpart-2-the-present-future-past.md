@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-07-07 14:44:43+00'
   template: drupal
   sha256: b4996904a31745f8ab018e5711458d44528d7748bdd1703989e75d019ad2261b
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 You didn't really think it would be over *that* quickly, did you? That, somehow, an entire weekend of some of the best **Magic** I could get my greedy eyes onto would be summarily shared via a singular event—and a few dozen pictures?
 

@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-06-26 12:17:43+00'
   template: drupal
   sha256: 07aa56b6c0f894e566b4dbddc28de9449ad40c14e6a14c39bf9b22d55678bb9e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 amp;amp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
 -->![](http://wizards.com//mtg/images/daily/events/gpshi13/opening2.jpg)  

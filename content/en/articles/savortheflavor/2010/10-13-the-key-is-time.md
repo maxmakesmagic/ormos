@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-08-17 09:34:42+00'
   template: drupal
   sha256: a7ce3cd141378a175e13c2b151f9f6d055ebc5ff5c6c25d2e396a02788d4b9f8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In the spirit of a great game called [*You Have to Burn the Rope*](http://en.wikipedia.org/wiki/You_Have_to_Burn_the_Rope), I'm going to tell you right now the key to this article:
 

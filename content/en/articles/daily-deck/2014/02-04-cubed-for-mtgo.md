@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-06-27 05:48:06+00'
   template: drupal
   sha256: de0af0895825f1946758210b13ca84c4bd7d52567e69ac07c7b79e62bdbb1bc0
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 [![](https://i.ormos.uk/7b/4d/7b4dd8c13d52367e43a57812eba469a60ef08c8087691006e66ba65d1d59c921.jpg)](https://web.archive.org/web/20140204000000/https://accounts.onlinegaming.wizards.com/)  
 

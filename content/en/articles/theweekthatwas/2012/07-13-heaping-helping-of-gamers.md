@@ -75,10 +75,6 @@ archive_source:
   template: drupal
   sha256: 654f1954352c03f81a799c52349b9e8ae0eea725e0024b8f27da1751cf658f39
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:info@gamershelpinggamers.org

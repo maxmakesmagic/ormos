@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-10-21 11:32:21+00'
   template: drupal
   sha256: 7129fedfcea77f45ae46964bb6292d9b08b89dd9da04346031b106e976c7bb27
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hey, y'all. It's the first week of "***Magic** 2013* being on public display for all to feast their eyes upon"—the official title—so I wanted to carry forward the tradition of a card-by-card development crawl through the set a'la Rosewater. What rhyme or reason is there to the cards I choose to talk about? None whatsoever! Yay! First, though, I promised last week I'd talk a little more about the M13 development team, since without it the set wouldn't... well, be a set at all. Without further ado, then:
 

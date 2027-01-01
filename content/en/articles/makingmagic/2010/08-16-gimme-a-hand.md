@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 04:01:28+00'
   template: contentful
   sha256: 0ee53d09084fc13679e9a867a06dd205861d7b694cee86956514ac593f81dfc4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Opening Hand Week! This week we'll be exploring the first thing you see each game, your opening hand of seven cards. When I first started to think about what to write for this topic, I realized that I didn't have one big thing but rather a number of small things. As luck would have it—seven small things. Perhaps you can see where this is going. This week I'm going to talk about seven different topics, all tied to the opening hand. It is a sort of random gathering of material drawn from my "deck" of inspiration. Let's hope I don't have to mulligan. (Yeah, I'll be covering mulligans before the column is over.)
 

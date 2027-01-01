@@ -57,11 +57,6 @@ archive_source:
   captured_at: '2022-06-27 08:43:09+00'
   template: drupal
   sha256: 66234948b9f2c832249dec58c98765f5dedc3d4e0f65245c9a4a3c53345e37ac
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 M**agic** is a great game at any level. Whether it's around the kitchen table, at the local store, at Prereleases or Game Day, your local Pro Tour Qualifier, or a trip abroad for a Grand Prix... whatever the level, we play. And if we're not playing, we're watching. It turns out that the desire to watch **Magic** is pretty much insatiable, and there's no shortage of options for our devouring eyeballs (Note to Ramp;D: Devouring Eyeballs, card in future set please.) From daily streamers of **Magic Online**, through enthusiasts setting up feature match areas at Friday Night **Magic**, independent tournament series, the Community Cup and Sunday Super Series, all the way up to the high-level competition of Grand Prix, we sit and watch our favorites battle it out for pride, packs, trophies, glory, and cold hard cash.
 

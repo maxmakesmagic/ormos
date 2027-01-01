@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-09-05 20:25:32+00'
   template: drupal
   sha256: f345c53e7a76698d56a082550ad3f57a2b1e35001053bc15998c8c0da6f13b4e
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 *Here in the United States we're observing the national holiday of Memorial Day, and the office at Wizards of the Coast is closed. We'll be back with new columns tomorrow, Tuesday, May 29. In the meantime, since* Planechase *(2012 Edition) releases this coming Friday (June 1), we went back into the archives to share Mark Rosewater's article about the original* Planechase *published in 2009.* 
 

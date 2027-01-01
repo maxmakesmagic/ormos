@@ -65,11 +65,6 @@ archive_source:
   captured_at: '2022-07-03 11:56:22+00'
   template: drupal
   sha256: 42a3e7da5f911ce5c740f49854786a85c53e4b62085db07626af96dc1e682e81
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Like every new set, *Born of the Gods* brings with it plenty of new cards and abilities to spice up your **Magic** games. For us here at Rules Central, it's also a fine time make some improvements to the Comprehensive Rules and revisit some Oracle wordings that may not be all they can be. Most of these changes are fairly deep down the rules minutiae rabbit hole. I don't expect them to affect most of the games you play. But, it's nice when the rules and Oracle databases are operating at peak efficiency. An acronym we use a lot in Ramp;D is CQI: Continuous Quality Improvement. It's not an original concept, but it pretty accurately describes how we feel about **Magic**. 
 

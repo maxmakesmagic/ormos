@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-01-21 23:15:52+00'
   template: drupal
   sha256: fe26c4b4b7b3c892a92ae0d88653d80b2a1e244af21a4a56f2e4c345b9b3a956
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 

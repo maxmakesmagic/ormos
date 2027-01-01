@@ -48,11 +48,6 @@ archive_source:
   captured_at: '2022-07-07 10:14:10+00'
   template: drupal
   sha256: 1a0917a6bed06a6fd8ddb9a5f6154210f439f628e02b8a6749990d36debca35d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jason Chan's Xenagos, God of Revels, from *Born of the Gods*. Enjoy. 
 

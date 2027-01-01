@@ -82,11 +82,6 @@ archive_source:
   captured_at: '2024-05-18 04:00:24+00'
   template: contentful
   sha256: 38fe3993901f54c9b8fd173785114f0e20ebf474b9a5a6586f9bb41cd365b40d
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to Pick a Side Week. We've asked all of you to pick a side in the Mirran-Phyrexian conflict, so this week all the columnists are going to do the same (or talk about how they went about making their choices). I'm been the most vocal advocate of the Phyrexians, so it's pretty clear I've already chosen my side. I choose Phyrexia.
 

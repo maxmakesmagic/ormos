@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2021-12-06 02:49:17+00'
   template: drupal
   sha256: 01bc33254675367a9a781bee9429d87e918ac3604890a846c64e7b3f135206b8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Hello all! I'm back from Berlin and settling in back at home. I've got more **Magic** tales from the road to share, but for this week, I wanted to tackle an issue raised in a letter I received a few months ago, after I mentioned that I consider myself a cook: **Magic** food.
 

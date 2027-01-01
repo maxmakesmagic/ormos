@@ -74,11 +74,6 @@ archive_source:
   captured_at: '2022-06-30 14:48:25+00'
   template: drupal
   sha256: 19491248163acbade6042876f0ea602748eb9da135253a79f5056bd0288ae307
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Welcome to ***Magic** 2012* Core Set previews! This week I'll be talking about the design of the latest core set. I'll introduce you to the design team. I'll explain how a core set gets designed I'll even show off a brand-new card. So sit right back and let's get this column started.
 

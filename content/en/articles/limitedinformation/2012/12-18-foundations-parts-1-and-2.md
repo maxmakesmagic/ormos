@@ -58,11 +58,6 @@ archive_source:
   captured_at: '2016-04-16 17:39:05+00'
   template: drupal
   sha256: 93984b3d79bdde36b509dbb30791ff6682ba6fa87cc19a7f485608aeac4487f8
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 ---
 Steve Sadin wrote Limited Information for nearly five years before stepping down from the column (but not coverage!) earlier this month. His final two articles create something of a retrospective of his work while pointing out the fundamentals of Limited formats. Steve leaves on a high note with these articles, which we feel are themselves excellent examples of his finest works. We therefore hope you also enjoy "Foundations." 
 
