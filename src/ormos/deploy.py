@@ -6,17 +6,18 @@ import os
 import re
 from base64 import b64encode
 from collections import deque
-from collections.abc import Callable, Collection, Iterable, Iterator
+from collections.abc import Callable, Collection, Generator, Iterable, Iterator
 from concurrent.futures import Future, ThreadPoolExecutor
 from contextlib import closing
 from dataclasses import dataclass
 from hashlib import md5, sha256
 from heapq import merge
-from itertools import islice
+from itertools import chain, groupby, islice
 from operator import attrgetter
 from pathlib import Path
 from shutil import copyfileobj
 from tempfile import TemporaryDirectory
+from time import perf_counter
 from typing import TYPE_CHECKING, Any, TypeVar
 from zipfile import ZIP_DEFLATED, BadZipFile, ZipFile
 
@@ -157,6 +158,7 @@ class R2Deployment:
     site_bucket: str
     workers: int = DEFAULT_WORKERS
     listing: R2ObjectListing | None = None
+    upload_workers: int | None = None
 
     def _get_state(self, directory: Path) -> DeploymentState:
         try:
@@ -460,9 +462,11 @@ class R2Deployment:
             return result
 
         uploaded = 0
+        workers = self.upload_workers or self.workers
         pending: dict[str, UploadResult] = {}
+        start = perf_counter()
         for completed, result in enumerate(
-            _parallel(publish, _objects(upload), workers=self.workers), 1
+            _parallel(publish, _objects(upload), workers=workers), 1
         ):
             if result is not None:
                 uploaded += 1
@@ -470,7 +474,14 @@ class R2Deployment:
                     pending[result.record.key] = result
             if completed % 10_000 == 0:
                 logger.info("Processed %s planned uploads", f"{completed:,}")
-        logger.info("Uploaded %s files", f"{uploaded:,}")
+        elapsed = perf_counter() - start
+        logger.info(
+            "Uploaded %s files in %.1fs (%.1f files/s, up to %d workers)",
+            f"{uploaded:,}",
+            elapsed,
+            uploaded / elapsed if elapsed else 0,
+            workers,
+        )
         if listing is not None and pending:
             self._verify_uploads(listing, pending)
 
@@ -488,39 +499,115 @@ class R2Deployment:
         if self._head(key) is not None:
             raise ValueError(f"R2 still has the object after deletion: {key}")
 
-    def _remove(self, records: Iterator[SiteObject]) -> None:
+    def _removal_metadata(
+        self, prefix: str
+    ) -> Generator[tuple[str, "R2ListedObject"], None, None]:
+        if not prefix or self.listing is None:
+            return
+        try:
+            with closing(self.listing.objects(prefix=prefix)) as rows:
+                yield from rows
+        except R2ListingError as error:
+            logger.warning("Checking remaining removals with S3 HEAD: %s", error)
+
+    def _delete_batch(self, keys: list[str]) -> None:
         # R2 deletes are unconditional. The production workflow serializes writes.
+        response = self.client.delete_objects(
+            Bucket=self.site_bucket,
+            Delete={"Objects": [{"Key": key} for key in keys], "Quiet": True},
+        )
+        if errors := response.get("Errors"):
+            first = errors[0]
+            raise ValueError(
+                f"R2 failed to delete {len(errors):,} objects. "
+                f"{first.get('Key')} returned {first.get('Code')}"
+            )
+
+    def _verify_removals(self, prefix: str, deleted: set[str]) -> None:
+        # Unlike the metadata listing, this scan must prove absence.
+        paginator = self.client.get_paginator("list_objects_v2")
+        for page in paginator.paginate(Bucket=self.site_bucket, Prefix=prefix):
+            contents = page.get("Contents", [])
+            if page.get("KeyCount", len(contents)) != len(contents):
+                break
+            for item in contents:
+                if item["Key"] in deleted:
+                    raise ValueError(
+                        f"R2 still has the object after deletion: {item['Key']}"
+                    )
+            if page.get("IsTruncated") is False:
+                return
+        raise ValueError(f"Incomplete R2 listing after deletion: {prefix}")
+
+    def _removal_groups(
+        self, records: Iterator[SiteObject]
+    ) -> Iterator[tuple[str, Iterator[SiteObject]]]:
+        """Keep small directories in shared delete batches without listing them."""
+        if self.listing is None:
+            yield "", records
+            return
+
+        def directory(record: SiteObject) -> str:
+            name, slash, _ = record.key.partition("/")
+            return name + slash if slash else ""
+
+        small: list[SiteObject] = []
+        for prefix, group in groupby(records, directory):
+            source = iter(group)
+            first = list(islice(source, DELETE_BATCH_SIZE))
+            if prefix and len(first) == DELETE_BATCH_SIZE:
+                yield prefix, chain(first, source)
+                continue
+            for record in chain(first, source):
+                small.append(record)
+                if len(small) == DELETE_BATCH_SIZE:
+                    yield "", iter(small)
+                    small = []
+        if small:
+            yield "", iter(small)
+
+    def _remove_group(
+        self, records: Iterator[SiteObject], prefix: str, pool: ThreadPoolExecutor
+    ) -> int:
+        deleted: set[str] = set()
         removed = 0
-        checked = 0
-        with ThreadPoolExecutor(max_workers=self.workers) as pool:
+        with closing(self._removal_metadata(prefix)) as rows:
+            row = next(rows, None)
             while batch := list(islice(records, DELETE_BATCH_SIZE)):
-                keys = [
-                    record.key
-                    for record, present in zip(
-                        batch, pool.map(self._needs_removal, batch), strict=True
-                    )
-                    if present
-                ]
-                if keys:
-                    response = self.client.delete_objects(
-                        Bucket=self.site_bucket,
-                        Delete={
-                            "Objects": [{"Key": key} for key in keys],
-                            "Quiet": True,
-                        },
-                    )
-                    if errors := response.get("Errors"):
-                        first = errors[0]
-                        raise ValueError(
-                            f"R2 failed to delete {len(errors):,} objects. "
-                            f"{first.get('Key')} returned {first.get('Code')}"
-                        )
+                # Merge two sorted streams. Only the plan supplies keys to delete.
+                verified = set()
+                for record in batch:
+                    while row is not None and row[0] < record.key:
+                        row = next(rows, None)
+                    if row and row[0] == record.key and _matches(row[1], record):
+                        verified.add(record.key)
+                unknown = [r for r in batch if r.key not in verified]
+                for record, present in zip(
+                    unknown, pool.map(self._needs_removal, unknown), strict=True
+                ):
+                    if present:
+                        verified.add(record.key)
+                if not verified:
+                    continue
+                keys = sorted(verified)
+                self._delete_batch(keys)
+                if prefix:
+                    deleted.update(keys)
+                else:
                     for _ in pool.map(self._verify_removal, keys):
                         pass
-                    removed += len(keys)
-                checked += len(batch)
-                if checked % 10_000 == 0:
-                    logger.info("Verified %s planned removals", f"{checked:,}")
+                removed += len(keys)
+                if removed % 10_000 == 0:
+                    logger.info("Deleted %s files", f"{removed:,}")
+        if prefix and deleted:
+            self._verify_removals(prefix, deleted)
+        return removed
+
+    def _remove(self, records: Iterator[SiteObject]) -> None:
+        removed = 0
+        with ThreadPoolExecutor(max_workers=self.workers) as pool:
+            for prefix, group in self._removal_groups(records):
+                removed += self._remove_group(group, prefix, pool)
         logger.info("Deleted %s files", f"{removed:,}")
 
     def _apply(
@@ -578,7 +665,9 @@ def _delete_batch_checksum(params: dict[str, Any], **_kwargs: object) -> None:
     params["headers"]["Content-MD5"] = b64encode(digest).decode("ascii")
 
 
-def _deployment(*, workers: int = DEFAULT_WORKERS) -> R2Deployment:
+def _deployment(
+    *, workers: int = DEFAULT_WORKERS, upload_workers: int | None = None
+) -> R2Deployment:
     account = os.environ.get("ORMOS_R2_ACCOUNT_ID", "")
     state = os.environ.get("ORMOS_R2_STATE_BUCKET", "")
     site = os.environ.get("ORMOS_R2_SITE_BUCKET") or "ormos-site"
@@ -603,7 +692,7 @@ def _deployment(*, workers: int = DEFAULT_WORKERS) -> R2Deployment:
             retries={"mode": "standard", "total_max_attempts": 5},
             connect_timeout=10,
             read_timeout=60,
-            max_pool_connections=workers,
+            max_pool_connections=max(workers, upload_workers or workers),
             request_checksum_calculation="when_required",
             response_checksum_validation="when_required",
         ),
@@ -611,7 +700,14 @@ def _deployment(*, workers: int = DEFAULT_WORKERS) -> R2Deployment:
     client.meta.events.register("before-call.s3.DeleteObjects", _delete_batch_checksum)
     list_token = os.environ.get("ORMOS_R2_LIST_TOKEN")
     listing = R2ObjectListing(account, site, list_token) if list_token else None
-    return R2Deployment(client, state, site, workers=workers, listing=listing)
+    return R2Deployment(
+        client,
+        state,
+        site,
+        workers=workers,
+        listing=listing,
+        upload_workers=upload_workers,
+    )
 
 
 def main() -> int:
@@ -626,7 +722,12 @@ def main() -> int:
         "--workers",
         type=int,
         default=DEFAULT_WORKERS,
-        help="Maximum concurrent R2 requests (default: %(default)s)",
+        help="Default number of concurrent R2 requests (default: %(default)s)",
+    )
+    parser.add_argument(
+        "--upload-workers",
+        type=int,
+        help="Override --workers for site uploads and their inline checks",
     )
     parser.add_argument(
         "--apply",
@@ -640,13 +741,17 @@ def main() -> int:
         parser.error("Provide --site or --inventory")
     if args.workers < 1:
         parser.error("--workers must be at least 1")
+    if args.upload_workers is not None and args.upload_workers < 1:
+        parser.error("--upload-workers must be at least 1")
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
         datefmt="%Y-%m-%dT%H:%M:%S%z",
     )
     try:
-        deployment = _deployment(workers=args.workers)
+        deployment = _deployment(
+            workers=args.workers, upload_workers=args.upload_workers
+        )
         if args.site is None:
             deployment.plan_inventory(args.inventory, args.output)
         else:

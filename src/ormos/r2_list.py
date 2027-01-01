@@ -58,6 +58,10 @@ def _read_page(response: HTTPResponse) -> tuple[list[object], str | None]:
     if not isinstance(data, dict) or data.get("success") is not True:
         raise R2ListingError("R2 object listing reported an API error")
     objects = data.get("result")
+    # R2 can omit result_info on the last page. Callers only trust returned
+    # metadata and use HEAD for any keys they could not verify.
+    if isinstance(objects, list) and "result_info" not in data:
+        return objects, None
     info = data.get("result_info")
     if not isinstance(objects, list) or not isinstance(info, dict):
         raise R2ListingError(
@@ -163,13 +167,15 @@ class R2ObjectListing:
         raise AssertionError("R2 object listing exhausted its retry loop")
 
     def objects(
-        self, *, per_page: int = 1_000
+        self, *, per_page: int = 1_000, prefix: str = ""
     ) -> Generator[tuple[str, R2ListedObject], None, None]:
-        """Yield key and metadata for every object in the bucket."""
+        """Yield key and metadata for objects under the requested prefix."""
         account = quote(self.account, safe="")
         bucket = quote(self.bucket, safe="")
         path = f"/client/v4/accounts/{account}/r2/buckets/{bucket}/objects"
         params = {"per_page": str(per_page)}
+        if prefix:
+            params["prefix"] = prefix
         previous_key = ""
         scanned = 0
         cursors: set[str] = set()

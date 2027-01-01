@@ -65,7 +65,7 @@ jobs:
         run: >-
           uv run --locked --no-sync ormos-deploy
           --site "$RUNNER_TEMP/site" --inventory "$RUNNER_TEMP/inventory.ndjson"
-          --output "$RUNNER_TEMP/upload-plan" --apply
+          --output "$RUNNER_TEMP/upload-plan" --apply --upload-workers 256
       - name: Summarize R2 upload plan
         if: ${{ steps.deploy.outcome == 'success' }}
         run: >-

@@ -93,6 +93,31 @@ def test_lists_and_normalizes_metadata(monkeypatch):
     connection.close.assert_called_once()
 
 
+def test_lists_a_prefix_through_a_final_page_without_result_info(monkeypatch):
+    """Use valid metadata even when R2 omits pagination on the last page."""
+    connection, listing = _listing(
+        monkeypatch,
+        _page("a +/one", truncated=True, cursor="next"),
+        _response(
+            200,
+            {
+                "success": True,
+                "result": [{"key": "a +/two", "size": 12, "etag": "abc"}],
+            },
+        ),
+    )
+    assert [key for key, _ in listing.objects(prefix="a +/")] == ["a +/one", "a +/two"]
+    first, last = connection.request.call_args_list
+    assert first.args[1].endswith("?per_page=1000&prefix=a+%2B%2F")
+    assert last.args[1] == first.args[1] + "&cursor=next"
+
+
+def test_empty_listing_without_result_info(monkeypatch):
+    """R2 also omits pagination when there are no objects under the prefix."""
+    _, listing = _listing(monkeypatch, _response(200, {"success": True, "result": []}))
+    assert list(listing.objects(prefix="absent/")) == []
+
+
 def test_retries_rate_limit_and_network_failure(monkeypatch):
     """Use Retry-After and reconnect before another attempt."""
     delay = MagicMock()
@@ -143,7 +168,10 @@ def test_rejects_incomplete_pagination(monkeypatch, second_cursor, error):
 @pytest.mark.parametrize(
     "fields,detail",
     [
-        ({"result": [{"key": "private-key"}]}, "result=list[1], result_info=missing"),
+        (
+            {"result": [{"key": "private-key"}], "result_info": None},
+            "result=list[1], result_info=null",
+        ),
         ({"result": None, "result_info": {}}, "result=null, result_info=dict"),
         (
             {"result": [], "result_info": {"cursor": "private-cursor"}},
