@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:11:33+00'
   template: contentful
   sha256: 91ca7ea4593eccdce114bbfd96989f74bfe69b18130174859286f84d84aba50b
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/1366x768_woe_pack_opening.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 Storybook adventures, enchanting tales, and of course ... beautifully wicked basic land art. *Wilds of Eldraine*'s twisted fairy tales reopen the book to explore the alluring plane of Eldraine. Enchant your characters with Roles, strike bargains for a leg up, and celebrate with us as we open the book (digitally) of this wildly wonderful set.
 
@@ -172,6 +167,8 @@ In the many years since we originally implemented our duplicate protection repri
 ## Open the Packs!
 
 Speaking of opening packs …
+
+<video src="https://media.ormos.uk/12/57/1257b338ab195d712f284dd30a415f0933152a6d6c6cf1a8b1178d98c9cd1a5b.mp4" width="100%" controls playsinline preload="metadata" aria-label="Opening Wilds of Eldraine packs in MTG Arena"></video>
 
 We might have to do that again. You know, for science. Or something. Okay, this change is straightforward. We like opening packs. Sometimes, we like opening lots of packs *at the same time*, and when we open a lot of packs, we want to *feel* it. We want to see *all* the cards we received. That's it. That's the change. This is just a fun quality-of-life change to make opening packs upon packs both a fun and more informative experience.
 

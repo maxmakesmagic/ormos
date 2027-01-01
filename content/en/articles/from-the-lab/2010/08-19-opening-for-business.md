@@ -88,11 +88,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_embedded_media
-  element: embed
-  target: http://media.wizards.com/images/magic/daily/features/weekZeroPreview.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Hello all, and welcome back to the Lab. Today I will follow my fellow columnists in discussing what may be the most overlooked aspect of the game of **Magic**: The opening hand. Oh, sure, the actual cards in that hand are scrutinized, but many players, myself included, often casually toss off the general concept of the "opening hand". It's only in the forefront when you add the whopping eleven possible cards in the whole game that the opening hand can be manipulated by. And, as a Johnny, manipulation of little-known rules can be quite fun.
 
@@ -333,3 +328,5 @@ If you wanted to further customize the deck (since it's so wacky I'm not even su
 Until next week!
 
 * * *
+
+![Scars of Mirrodin preview: Infect](/flash/abfbe4892f546366d6d4cdf5c85ef5724670baca780f09d6e0026d1ac9d2f6d2)

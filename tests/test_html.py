@@ -7,6 +7,32 @@ from ormos.content import ArticleSource, Document, render_body
 from ormos.html import PUBLIC_ARCHIVE_ORIGIN, render_page
 
 
+def test_article_audio_player() -> None:
+    """Allow native playback controls without reintroducing the old iframe."""
+    document = Document.read(
+        {
+            "id": "commentary",
+            "kind": "article",
+            "path": "/en/articles/feature/2015/commentary",
+            "title": "Commentary",
+        }
+    )
+    url = "https://media.ormos.uk/clip.mp3"
+    body = (
+        f'<audio src="{url}" controls preload="metadata" aria-label="Commentary" '
+        'autoplay onplay="discard()"></audio>\n\n'
+        f'<iframe src="{url}"></iframe>'
+    )
+    page = ArticleSource(document, body).render()
+
+    assert f'<audio src="{url}"' in page
+    assert 'aria-label="Commentary"' in page and 'preload="metadata"' in page
+    assert "controls" in page
+    assert "autoplay" not in page and "onplay" not in page and "<iframe" not in page
+    assert "media-src 'self' https://media.ormos.uk" in page
+    assert "media-src" not in ArticleSource(document, "Text only").render()
+
+
 def test_card_frame_keeps_the_original_link_and_caption() -> None:
     """Keep the card frame class through HTML sanitization."""
     html = render_body(

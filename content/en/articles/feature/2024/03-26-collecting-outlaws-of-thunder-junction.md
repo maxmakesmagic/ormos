@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2024-05-18 01:08:50+00'
   template: contentful
   sha256: b44c82ac633c2144b454c943618106802366a4f8f3132d8eb781ed342d6863cb
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/HSMG4002000.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/HSMG4008000.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 ## *Outlaws of Thunder Junction* Key Details
 
@@ -158,6 +148,8 @@ As mentioned above, each *Outlaws of Thunder Junction* Play Booster contains [a 
 
 ### Textured Foils
 
+<video src="https://media.ormos.uk/b8/bf/b8bf4d6ff70338bf3197cedcfc1bf4beeac4280489ee24d5c310f9a600f89e9d.mp4" width="400" controls playsinline preload="metadata" aria-label="Textured foils from Breaking News"></video>
+
 0070\_MTGOTJ\_EclCrime: Thoughtseize 0075\_MTGOTJ\_EclCrime: Crime // Punishment 
 
 There are also [textured foil versions](https://web.archive.org/web/20240326000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products&cigtreatment=textured-foil) of each of the 15 mythic rare Breaking News cards. You may recall the textured foil treatment from *Double Masters 2022* and *Commander Masters*—it adds a unique flair to foils to make them extra-blingy. *Outlaws of Thunder Junction*'s textured foils are exclusive to Collector Boosters.
@@ -171,6 +163,8 @@ There are also [textured foil versions](https://web.archive.org/web/202403260000
 ### Vault Frame and Raised Foil
 
 The 30 mythic rares from The Big Score also have a special Booster Fun treatment: [the vault frame treatment](https://web.archive.org/web/20240326000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products&cigset=BIG&cigtreatment=showcase).
+
+<video src="https://media.ormos.uk/cf/48/cf480c3e151787e5eee010053f0f290c3bfe36270b195878d1f7f83cf4f3bfb8.mp4" width="400" controls playsinline preload="metadata" aria-label="Sword of Wealth and Power in raised foil"></video>
 
 0064\_MTGOTJ\_EpilEclp: Sword of Wealth and Power 
 

@@ -170,6 +170,8 @@ Open the file before you decide where to record it. A Wayback capture can return
 
 The `media-review` artifact lists other downloads that still need review, such as Word documents and deck files on `www.wizards.com`. Each row gives the original URL, an example link and the Markdown file that contains it. These links do not block a build.
 
+To embed an audio clip, use an `<audio>` element with `controls preload="metadata"` and an `aria-label` that describes the clip. Point `src` at the file on `media.ormos.uk`. See the [Drive to Work sample](../content/en/articles/feature/2015/04-01-announcing-drive-to-work-the-box-set.md).
+
 For videos, link to the original MP4 on `media.ormos.uk`. In `data/videos.json`, list each referring article ID in `article_ids`. The builder links those articles to the video page. Explicit downloads and links to a playback time still open the file. If a browser needs a converted copy, put its address in `playback_url` and keep the original MP4 in `url`.
 
 Add a matching record to `data/video-transcripts.json` for each video. Use `transcribed` for timed captions and searchable text, `no_speech` for clips without dialogue, and `unavailable` when the speech is unclear. For clips without captions, set both checksums to `null`. If you cannot identify the language, set `locale` to `null`.

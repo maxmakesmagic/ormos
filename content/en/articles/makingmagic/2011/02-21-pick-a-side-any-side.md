@@ -87,11 +87,6 @@ render_recovery:
   element: img
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://media.wizards.com/images/magic/daily/features/feature112_Jig.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Welcome to Pick a Side Week. We've asked all of you to pick a side in the Mirran-Phyrexian conflict, so this week all the columnists are going to do the same (or talk about how they went about making their choices). I'm been the most vocal advocate of the Phyrexians, so it's pretty clear I've already chosen my side. I choose Phyrexia.
 
@@ -105,7 +100,7 @@ Mechanics
 
 I'm a game designer, so the place I'm going to start is with the game mechanics of each side. Phyrexia has infect and proliferate. Mirrodin has metalcraft and imprint. If you want to include non-keyword, non-ability-word mechanics, Mirrodin also has indestructible (a.k.a darksteel) and charge counters. Let's examine each of these one at a time.
 
-  
+![The jig from Pick a Side, Any Side](/flash/4b25c6f15d1119a692fbed11510107b15ed4f249f8bfc134d965f18633218e6c)
 
 **Infect –** This examination is a subjective one and not an objective one. I'm talking about what I personally like. There is little in the game of **Magic** that excites me more than poison. Probably this is extremely tainted by my fifteen-year quest to make poison a major component of a set or block, but when I play any form of *Scars of Mirrodin* block Limited, I will play poison in every deck I can. For playtest purposes, I spent a lot of time in design playing other strategies to make sure I understood what else you can do with the set. My playing poison is not about being unaware what else I could do, but rather about doing what I enjoy.
 

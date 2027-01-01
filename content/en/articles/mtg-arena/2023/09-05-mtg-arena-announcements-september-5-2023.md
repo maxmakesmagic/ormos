@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:12:01+00'
   template: contentful
   sha256: b915371dd7d646c027145aa130ddf234ee0b0faba288a3d602ef509237343d92
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/1366x768_woe_pack_opening.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -82,6 +77,8 @@ render_recovery:
 The fairy tale begins today! Start spinning your own tales with *Wilds of Eldraine* in *MTG Arena* with new store items, new events, and Renewal! Log in after this morning's update to see what's new, play with the new cards, and enjoy the opening of your Renewal Egg!
 
 ## *Wilds of Eldraine* Release Notes
+
+<video src="https://media.ormos.uk/12/57/1257b338ab195d712f284dd30a415f0933152a6d6c6cf1a8b1178d98c9cd1a5b.mp4" width="100%" controls playsinline preload="metadata" aria-label="Opening Wilds of Eldraine packs in MTG Arena"></video>
 
 In case you missed it, get an overview of the new set in [the *Wilds of Eldraine* Release Notes](/en/articles/mtg-arena/2023/08-31-mtg-arena-release-notes-wilds-of-eldraine). It covers collecting the new set on *MTG Arena*, set mechanics, duplicate protection details, improvements for advanced filters, that cool new multiple pack opening animation in the video above, and more.
 

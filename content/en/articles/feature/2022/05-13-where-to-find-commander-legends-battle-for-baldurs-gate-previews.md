@@ -74,16 +74,13 @@ archive_source:
   captured_at: '2022-05-17 19:54:53+00'
   template: drupal
   sha256: c82d296665be5817453038bdc5d9be7ab472edf3d0c2252166f4829f8750aba9
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2022/images/daily/823nsdyWWE.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*Commander Legends: Battle for Baldur's Gate*](https://web.archive.org/web/20220513000000/https://magic.wizards.com/en/products/commander-legends-battle-baldurs-gate) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 May 17 at 9 a.m. PT is when everything begins. Be sure to tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) to get your first deep dive into the cards, mechanics, and big reveals of *Commander Legends: Battle for Baldur's Gate* ahead of the global release June 10!
+
+<video src="https://media.ormos.uk/52/c4/52c490ed4be34ae04138a5d9da6d22424d51b8cfd6ebab2559bb2496685c02c8.mp4" width="90%" controls playsinline preload="metadata" aria-label="Commander Legends: Battle for Baldur’s Gate preview"></video>
 
 Then we'll show you even more to come right here on DailyMTG—and beyond—with new cards being shared across the *Magic* world.
 

@@ -60,22 +60,7 @@ archive_source:
   captured_at: '2024-06-28 18:06:49+00'
   template: contentful
   sha256: 60c3a34a24951dd608d354bfabcbb6a52c0643e3be7a48bbae0e880f76beabb7
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/z9mLUbrdUNgz.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/9z14g9ZJwITp.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/GgCkjRL4If.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 With a murderous conspiracy gripping Ravnica and its guilds, it's up to you (and the best of the Ravnican Agency of Magicological Investigations) to unravel the mystery before it's too late. This is [*Murders at Karlov Manor*](https://web.archive.org/web/20240116000000/https://magic.wizards.com/en/products/murders-at-karlov-manor), arriving in stores worldwide February 9.
 
@@ -198,6 +183,8 @@ Ravnica is a plane covered by its namesake city—an ecumenopolis. Streets lead 
 
 Profiling suspects and interviewing witnesses means you're building a dossier on folks, and everyone has their own place in the mystery. The dossier treatment brings the skeuomorphic whimsy of a physical dossier to characters you'll see across *Murders at Karlov Manor*. There are 10 uncommons, 17 rares, and 14 mythic rares with the showcase dossier treatment, available in both Play Boosters and Collector Boosters.
 
+<video src="https://media.ormos.uk/93/6d/936db13b616054231672f370c33924f8a50680b424941e3df39af47b07c71841.mp4" width="400" controls playsinline preload="metadata" aria-label="Invisible ink on Alquist Proft, Master Sleuth"></video>
+
 ![Alquist Proft, Master Sleuth (Invisible Ink)](https://i.ormos.uk/a2/02/a20210fc605e8eb8bd8bf042449136729a699e8cb4f52983c1f5a12a9dc5ffe5.png)
 
 **Alquist Proft, Master Sleuth (Invisible Ink)**
@@ -211,6 +198,8 @@ Additionally, you will find invisible ink dossier cards slightly less frequently
 **Teysa, Opulent Oligarch (Ravnica City)**
 
 Ravnica isn't just known as a massive city, it's known as a massive city under the purview, protection, and presence of guilds, each representing the two-color pairs in *Magic*. The guilds on Ravnica have leaders, of course, and for guild leader cards found in *Murders at Karlov Manor*, we wanted to celebrate their status with the Ravnica City treatment. It's *their* city, after all. There are 4 rares and 3 mythic rares featuring this treatment, available in both Play Boosters and Collector Boosters.
+
+<video src="https://media.ormos.uk/a3/ec/a3ec124a9446e159b34b84fea13aa2068c44fbbaa5df7f96bbb4fee3bcddfda1.mp4" width="400" controls playsinline preload="metadata" aria-label="Serialized Aurelia, the Law Above"></video>
 
 ![Aurelia, the Law Above (Serialized)](https://media.wizards.com/2024/images/daily/en_9z14g9ZJwITp.png)
 
@@ -247,6 +236,8 @@ Cards from *The List* are direct reprints featuring existing artwork and treatme
 (Note that due to a printing issue, [*Special Guests* cards appear in English in French, German, Italian, Spanish, and Portuguese Play Boosters](/en/articles/announcements/2024/01-04-murders-at-karlov-manor-special-guests-localization-issue).)
 
 ## Play Boosters
+
+<video src="https://media.ormos.uk/ae/c0/aec0bd835977f5f79726609981ab96b67e50e35a91a91e657337571dff881af9.mp4" width="100%" controls playsinline preload="metadata" aria-label="Introducing Play Boosters"></video>
 
 ![Murders at Karlov Manor Play Booster Display](https://i.ormos.uk/b6/97/b697c7936bcfd97f8f8f6135592023c892fec4cc84dc0441464d8605fbc9f2d5.png)
 

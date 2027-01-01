@@ -77,11 +77,6 @@ archive_source:
   template: drupal
   sha256: 7591a2f4481f6f08c982f4eef584b007d11de3c33229d19d71cf8b622a3b3b2a
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/ftl/ftl106_vitality2.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,16 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/ftl/ftl106_anticipation.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/ftl/ftl106_sanctity.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Hey there, and welcome to the latest addition in the From the Lab series! I guess that would technically make this a sequel, right? I mean, one of about five hundred, but still. Actually, since columns usually have nothing specifically in common with each other, they're more like installments. Kind of like the James Bond movies ... minus the last two. (Okay, I loved *Casino Royale*, but *Quantum*? Not so much.)
 
@@ -115,6 +100,8 @@ Ultimately, the answer came in the form of three different emails that begged fo
 ### Leylines: The New Batch!
 
 Name that movie.
+
+![Leyline of Vitality](/flash/267e5b6e9a442e7a3f0de0ae908092073764b3b2a0dabe2cb9a06f24cbd65529)
 
 We'll start today with [Leyline of Vitality](https://web.archive.org/web/20100902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Vitality), a card I ranked as low as number nine on my Top Ten Opening Hand Card list a [couple weeks ago](/en/articles/from-the-lab/2010/08-19-opening-for-business). I mean, I could get behind the quasi-[Essence Warden](https://web.archive.org/web/20100902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) effect (even if it only worked with my own creatures), but a global +0/+1 just didn't seem Leyline-y enough to me. "Why would I want to buff only toughness in the early game?" I pondered.
 
@@ -192,6 +179,8 @@ Indeed.
 ### Anticipation: This Time, it's Personal
 
 Giving all your spells flash before the game has even begun is, as I have expressed, absurdly powerful. It also makes for an open-faced sandwich of combo opportunities, as anything even remotely useful gets amplified under a [Leyline of Anticipation](https://web.archive.org/web/20100902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation).
+
+![Leyline of Anticipation](/flash/576c0b7a70bdd67993311de6dd5a812dcbe8bd8eee6594c47cc368502ce406a5)
 
 Biting into this sandwich was reader Chris Woodiel, who discovered a neat way to shut off your opponent's combat phase: The long forgotten [Arboria](https://web.archive.org/web/20100902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arboria). Chris explains,
 
@@ -271,6 +260,8 @@ Sweet! The goal is to land both enchantments on the battlefield, and then do not
 ### The Burn Sanctity
 
 Speaking of [Leyline of Sanctity](https://web.archive.org/web/20100902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), let's breeze right into our next section, which is focused on the Johnny capabilities of the new and improved [Ivory Mask](https://web.archive.org/web/20100902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Mask). And after a day of thinking about it, I concluded that there aren't any combolicious things to be done with such a narrow card. Sure, it hoses burn decks (as I said before) and is generally useful, but not as an offensive weapon.
+
+![Leyline of Sanctity](/flash/6245fb92725e908aa7b90f45bdb84f3467a3f98a84791f9755849e74301273a0)
 
 Or so I thought.
 

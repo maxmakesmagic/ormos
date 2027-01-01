@@ -59,11 +59,6 @@ archive_source:
   sha256: 90d2ae949ac452ed8ea6dd86016f92e281c46c416f5d4cdb48b8ede3cb136d50
 render_recovery:
 - code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2024/images/daily/Tinybones_Cointrick_Black_jkj6eta3kogf_2.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: iframe
   target: https://www.youtube.com/embed/XklXwyyLEeo?si=Aoqj2UaFrnYqDC2O
   reason: The preview omitted the iframe that loads this separate page.
@@ -116,6 +111,8 @@ $24.99 USD
 ![Vraska Outlaws of Thunder Junction preorder sleeve](https://i.ormos.uk/61/5e/615e76adf72180b206579eeb5cd4be01dced2434420f40a74ca1d6b454688950.webp)
 
 ![Vraska, the Silencer card](https://media.wizards.com/2024/otj/en_00b909c6b1.png) 
+
+<video src="https://media.ormos.uk/09/09/09096386c4e0c0bc3680251079c55304cdd713367e42d81ab724d1bf0ab69d18.mp4" width="70%" controls playsinline preload="metadata" aria-label="Tinybones performs a coin trick"></video>
 
 ***Available at purchase**:* 
 

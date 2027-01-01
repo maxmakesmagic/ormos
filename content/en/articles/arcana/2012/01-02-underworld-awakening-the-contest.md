@@ -81,11 +81,6 @@ render_recovery:
   labels:
   - mymagic@wizards.com
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/arcana/876_UnderworldSlideshow.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 There are a lot of Vampires and Werewolves in *Innistrad*. You know what else has both of those things? The *Underworld* movies! Well, it has Lycans instead of Werewolves, but that's close enough. The important part here is that we've got a contest that involves the movie *[Underworld Awakening](http://www.entertheunderworld.com/)*, which will hit movie theatres on January 20, 2012. Here's a trailer!
 
@@ -111,6 +106,8 @@ So! How do you get in on this? All you have to do is write a brief essay about w
 Winners will be notified on or about January 18, 2012. It's just that simple!
 
 [Official Rules](https://media.ormos.uk/bc/df/bcdf9872592520ab712f3d5cd7dff8db50529b844a3fe118291e11666c9101b2.pdf) | [Entry Form](https://media.ormos.uk/47/7e/477ec0045456c43c5b573ad97ea48413bd28478a2601e5e362b7483d91f945e8.pdf)
+
+![Underworld Awakening slideshow](/flash/da9f343174d7c13052d8d6214fcadc1b4eaa9026fb5ee3e93406a1325316adfa)
 
 Copyright © 2011 Lakeshore Entertainment Group LLC
 

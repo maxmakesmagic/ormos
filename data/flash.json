@@ -1311,6 +1311,126 @@
       "image_sha256": "121e2fb2db11332bae124accc14b7811854b2cd2817810b16d5656d25c456445",
       "wallpaper_url": "https://i.ormos.uk/70/98/7098e28321d73245f7f7196db5e59bbd6c23318da73a25f1196f4999a263ffdd.jpg",
       "wallpaper_archive_url": "https://web.archive.org/web/20130905221539/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/zendikar/wallpaper4"
+    },
+    {
+      "sha256": "090f9353ef1b97b76cf6b95dafb8f0309dc8abf9d1322821e27203784fc4eddc",
+      "title": "Mass Polymorph by Christopher Moeller",
+      "filename": "massPolymorph.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/massPolymorph.swf"
+      ]
+    },
+    {
+      "sha256": "abfbe4892f546366d6d4cdf5c85ef5724670baca780f09d6e0026d1ac9d2f6d2",
+      "title": "Scars of Mirrodin preview: Infect",
+      "filename": "weekZeroPreview.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/features/weekZeroPreview.swf"
+      ]
+    },
+    {
+      "sha256": "1ee71a926aa5674aee2a73e137be7316b7c6fbd5d916b749f05b10d80aa42775",
+      "title": "Know Your Flavor: Magic 2011, part 1",
+      "filename": "523_1.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/523_1.swf"
+      ]
+    },
+    {
+      "sha256": "dec914a9656f00473366829dbe203a869156e0ae3f7b907cf00014ad838bd6ee",
+      "title": "Know Your Flavor: Magic 2011, part 2",
+      "filename": "523_2a.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/523_2a.swf"
+      ]
+    },
+    {
+      "sha256": "5d1175e46290fe9fbc7eefa4e4fb9cd28122b24d73c2296456f9b0a3650a9cf6",
+      "title": "Know Your Flavor: Magic 2011, part 3",
+      "filename": "523_3.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/523_3.swf"
+      ]
+    },
+    {
+      "sha256": "e3fc96498c593803cede98d37c47df969f5d1a49ca69516c059cee3cecd8b1a6",
+      "title": "Translate Elesh Norn, Grand Cenobite from Phyrexian",
+      "filename": "2yriqmed04.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/2yriqmed04.swf"
+      ]
+    },
+    {
+      "sha256": "14684acb79bb95c7e3680fa5d812160a77e83d5ca1f4175a95a1eefc9f70dddf",
+      "title": "Poison counters from the Scars of Mirrodin block",
+      "filename": "693_poisonCounters.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/693_poisonCounters.swf"
+      ]
+    },
+    {
+      "sha256": "2029ce8f03ae4128aacddbc4a84d507b231e97e0b63e4de9261f313513a648bd",
+      "title": "Riku of Two Reflections by Izzy",
+      "filename": "riku.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/riku.swf"
+      ]
+    },
+    {
+      "sha256": "da9f343174d7c13052d8d6214fcadc1b4eaa9026fb5ee3e93406a1325316adfa",
+      "title": "Underworld Awakening slideshow",
+      "filename": "876_UnderworldSlideshow.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/arcana/876_UnderworldSlideshow.swf"
+      ]
+    },
+    {
+      "sha256": "1ce4818a51ffd3f0c3c181e4153ad69bb2cd16b2328237ddabd017cf6b4c67b0",
+      "title": "Duels of the Planeswalkers 2012 screenshots",
+      "filename": "Duels2012Slideshow.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/digital/d12/Duels2012Slideshow.swf"
+      ]
+    },
+    {
+      "sha256": "267e5b6e9a442e7a3f0de0ae908092073764b3b2a0dabe2cb9a06f24cbd65529",
+      "title": "Leyline of Vitality",
+      "filename": "ftl106_vitality2.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/ftl/ftl106_vitality2.swf"
+      ]
+    },
+    {
+      "sha256": "576c0b7a70bdd67993311de6dd5a812dcbe8bd8eee6594c47cc368502ce406a5",
+      "title": "Leyline of Anticipation",
+      "filename": "ftl106_anticipation.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/ftl/ftl106_anticipation.swf"
+      ]
+    },
+    {
+      "sha256": "6245fb92725e908aa7b90f45bdb84f3467a3f98a84791f9755849e74301273a0",
+      "title": "Leyline of Sanctity",
+      "filename": "ftl106_sanctity.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/ftl/ftl106_sanctity.swf"
+      ]
+    },
+    {
+      "sha256": "4b25c6f15d1119a692fbed11510107b15ed4f249f8bfc134d965f18633218e6c",
+      "title": "The jig from Pick a Side, Any Side",
+      "filename": "feature112_Jig.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/features/feature112_Jig.swf"
+      ]
+    },
+    {
+      "sha256": "c66ca52c408a2e1b6c26473c85763612a245ff2771c9d8b9d9b72875fa9388f0",
+      "title": "Liliana of the Veil by Steve Argyle",
+      "filename": "lilianaZoom.swf",
+      "original_urls": [
+        "http://media.wizards.com/images/magic/daily/stf/lilianaZoom.swf"
+      ]
     }
   ]
 }

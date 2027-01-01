@@ -50,12 +50,7 @@ archive_source:
   captured_at: '2021-10-25 10:05:40+00'
   template: drupal
   sha256: b7980813ca545ccdbf4cc6323537d52c6d53fe53300cd28b5d4660ed91e72b01
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/arcana/876_UnderworldSlideshow.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 There are a lot of Vampires and Werewolves in *Innistrad*. You know what else has both of those things? The *Underworld* movies! Well, it has Lycans instead of Werewolves, but that's close enough. The important part here is that we've got a contest that involves the movie *[Underworld Awakening](http://www.entertheunderworld.com/)*, which will hit movie theatres on January 20, 2012. Here's a trailer!
 
@@ -66,6 +61,8 @@ There are a lot of Vampires and Werewolves in *Innistrad*. You know what else ha
 [.](https://www.youtube.com/watch?v=HicrCZlSRAM)
 
 We've got a little contest that's going to run from January 3, 2012 through January 15, 2012. It's only open to residents of the United States and Canada, except for residents of Quebec. Sorry, Quebec!
+
+![Underworld Awakening slideshow](/flash/da9f343174d7c13052d8d6214fcadc1b4eaa9026fb5ee3e93406a1325316adfa)
 
 ![](https://i.ormos.uk/f9/f6/f9f67ebb9831d76f5c06feed9765a6306d331d5c4f1bcbb847749d5f0011184a.jpg)
 

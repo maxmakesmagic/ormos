@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-05-01 11:43:28+00'
   template: drupal
   sha256: 6e92166cd0f6ef6dde6f7c7a03c09aa8df3f1810c8cddda4b4aa31d6e0f114cf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://media.wizards.com/2015/images/daily/directorscommentarygag.mp3
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Appreciate one of the great geniuses of our time on his time during drive time with the box set release of Drive to Work, the podcast for the *Magic* designer in all of us.
 
@@ -76,5 +71,7 @@ More than 200 Podcasts are available in this collected work of tortured, and at 
 As a bonus, Mark Rosewater himself has recorded a special, exclusive commentary track to let the reader hear into the mind while hearing into his mind. The commentary on Rosewater's commentary can only come from the man himself: Mark Rosewater.
 
 You can listen to a sample clip from the special commentary track here:
+
+<audio src="https://media.ormos.uk/5e/6c/5e6cfe92a2fc59e092dee9e93990ca2eac65e2171089209b8423027846538d23.mp3" controls preload="metadata" aria-label="Mark Rosewater’s commentary on Drive to Work"></audio>
 
 All of this is available in Sam Goody and Tower Record stores everywhere for the low price of $99.98! Get yours today.

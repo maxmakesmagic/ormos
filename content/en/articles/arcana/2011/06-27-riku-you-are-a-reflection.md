@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2022-07-06 18:54:37+00'
   template: drupal
   sha256: 6f993080c75029d32d8872864a10c87c88ac18d7873e524aa9428940aac4ac01
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://media.wizards.com/images/magic/daily/arcana/riku.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The first ***Magic: the Gathering** Commander* deck I played was "Mirror Mastery." It has [three](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riku+of+Two+Reflections)[Legendary](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animar%2C+Soul+of+Elements)[creatures](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intet%2C+the+Dreamer) I could choose as the commander for the deck, but it never was really a choice; I always picked [Riku of Two Reflections](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riku+of+Two+Reflections).
 
@@ -80,5 +75,7 @@ I mean, he copies stuff! On the cheap! And the art is stunning. What exactly is 
 Some of the details turned out differently, but the art is, in fact, an exact mirror image split down the middle! Even the signature is repeated and flipped.
 
 Check out the mirror effect and the details that were added to make each side unique by hovering over either side of this image:
+
+![Riku of Two Reflections by Izzy](/flash/2029ce8f03ae4128aacddbc4a84d507b231e97e0b63e4de9261f313513a648bd)
 
 [Riku of Two Reflections](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riku+of+Two+Reflections) | Illustration by [Izzy](https://web.archive.org/web/20110627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Izzy%22%5D)

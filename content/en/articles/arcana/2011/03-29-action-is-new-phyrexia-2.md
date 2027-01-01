@@ -61,20 +61,13 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: object
-  target: http://media.wizards.com/images/magic/daily/arcana/2yriqmed04.swf
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
   target: http://www.youtube.com/v/LdDXMG9jvwg?fs=1&amp;hl=en_US&amp;rel=0
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
 The wait is over: "Action" is *New Phyrexia*.
 
-  
-
-  
+![Translate Elesh Norn, Grand Cenobite from Phyrexian](/flash/e3fc96498c593803cede98d37c47df969f5d1a49ca69516c059cee3cecd8b1a6)
 
 ![New Phyrexia logo](https://i.ormos.uk/e7/13/e7133d33050b10236d44d5642df6fe62f31be0cb4b14b60c7167299b326dca92.jpg "New Phyrexia logo") 
 

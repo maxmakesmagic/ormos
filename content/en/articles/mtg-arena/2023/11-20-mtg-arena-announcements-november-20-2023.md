@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:09:29+00'
   template: contentful
   sha256: 0eb94e600b02808cd961ba726a37889b9ec99e80e38c2882237427d9f1540e58
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/WOTC_C6 LCI Sticker Bundle_720p_Video.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -85,6 +80,8 @@ There's not better way to enjoy the set than to start playing some Draft and Sea
 *   **Sealed events**: Learn new set mechanics, card interactions, and build your collection of *The Lost Caverns of Ixalan* cards!
 
 Be sure to stop by the *MTG Arena* Store to pick up new cosmetics, too, like stickers and sleeves!
+
+<video src="https://media.ormos.uk/bf/db/bfdb9324d9d5698178a96ecfa4bec53d986a5f901e3f514744300781ac54b7a8.mp4" width="100%" controls playsinline preload="metadata" aria-label="The Lost Caverns of Ixalan stickers in MTG Arena"></video>
 
 * * *
 

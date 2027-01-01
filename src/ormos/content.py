@@ -80,6 +80,7 @@ _BODY_CLEANER = nh3.Cleaner(
     tags={
         "a",
         "abbr",
+        "audio",
         "b",
         "blockquote",
         "br",
@@ -131,6 +132,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "*": {"id", "lang"},
         "a": {"data-random-branch", "download", "href", "name", "title"},
         "abbr": {"title"},
+        "audio": {"aria-label", "controls", "src"},
         "details": {"name"},
         "div": {"data-deck-main"},
         "img": {"src", "alt", "title", "width", "height"},
@@ -143,6 +145,7 @@ _BODY_CLEANER = nh3.Cleaner(
     },
     tag_attribute_values={
         "a": {"class": {"archive-deck-card-name"}},
+        "audio": {"preload": {"none", "metadata"}},
         "details": {"class": {"picture-puzzle"}},
         "div": {
             "class": {
@@ -266,7 +269,7 @@ def render_content_page(
         if 'data-deck="' in body
         else "",
         flash_after_body=Markup(extra),
-        video_player="<video " in body,
+        media_player="<video " in body or "<audio " in body,
         flash_player=bool(embeds),
         flash_puzzle=any(item.image_digest for item in embeds),
         table_sort=sortable and "<table" in body,

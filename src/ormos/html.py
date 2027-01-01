@@ -67,7 +67,7 @@ def render_page(
     *,
     lang: str = "en",
     script: str = "",
-    video_player: bool = False,
+    media_player: bool = False,
     flash_player: bool = False,
     flash_puzzle: bool = False,
     **context: object,
@@ -84,7 +84,7 @@ def render_page(
             "connect-src 'self'",
             f"connect-src 'self' {_CONFIG['site']['search_origin']}",
         )
-    if video_player or path.startswith((f"{VIDEO_ROUTE}/", f"{PODCAST_ROUTE}/")):
+    if media_player or path.startswith((f"{VIDEO_ROUTE}/", f"{PODCAST_ROUTE}/")):
         policy += f"; media-src 'self' {MEDIA_ORIGIN}"
     if flash_player:
         # Ruffle fetches movies and injects its own shadow styles and icons.

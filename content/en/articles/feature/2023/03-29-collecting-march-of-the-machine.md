@@ -60,22 +60,7 @@ archive_source:
   captured_at: '2024-05-18 01:19:29+00'
   template: contentful
   sha256: c1219c8634c25fa1b67787b95c2a1f70ae7b9453e1cf04fda89dc30cd45f2c5b
-render_recovery:
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/i28NYwey2_halo_foil_atraxa.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/i2n28SDnYw_serialized_atraxa.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: video
-  target: https://media.wizards.com/2023/images/daily/2msnwyeweE_serialized_jin gitaxias.mp4
-  reason: The preview omitted the embedded video player.
-  occurrences: 1
+render_recovery: []
 ---
 The battle for the Multiverse is here. Face Phyrexians on every front across the planes and fight to end the threat once and for all—before they end you. With legendary team-ups to take on the invaders, Planeswalkers faced with their Phyrexianized friends-turned-foes, and the future of the Multiverse forever changed, [*March of the Machine*](https://web.archive.org/web/20230329000000/https://magic.wizards.com/products/march-of-the-machine) is the action-packed one last stand against Phyrexia.
 
@@ -224,19 +209,19 @@ Approximately 4% of Set Boosters contain a foil-etched Multiverse Legends card i
 
 The Multiverse Legends have extra-special versions in Collector Boosters. Each Multiverse Legends card also appears in Halo foil:
 
- 
+<video src="https://media.ormos.uk/a3/16/a316ac9f4e6a9e691a2359ae40416812e4aba33d96cbf0ff820119e1fa8349c7.mp4" width="100%" controls playsinline preload="metadata" aria-label="Atraxa, Praetors’ Voice in Halo foil"></video>
 
 Halo foils are exclusive to Collector Boosters. A Halo foil rare or mythic rare will appear in 10% of Collector Boosters. A Halo foil uncommon will appear in 24% of Collector Boosters. Halo foils always have a planar frame treatment.
 
 Each Multiverse Legends card also has 500 serialized versions. Each serialized card is numbered from 1 to 500 and appears on a double rainbow version of our traditional foil:
 
- 
+<video src="https://media.ormos.uk/35/93/35933befd19dd6c11556ba275c22a51f4a06438864b70b4342c442d18f048acb.mp4" width="100%" controls playsinline preload="metadata" aria-label="Serialized Atraxa, Praetors’ Voice"></video>
 
 These are quite the collectible to find: less than 1% of Collector Boosters contain a serialized Multiverse Legends card.
 
 Additionally, each of the five Praetors found in *March of the Machine* also appear with serialized versions. Unlike the Multiverse Legends, the serialized versions of the Praetors have art that is unique to the serialized version:
 
- 
+<video src="https://media.ormos.uk/f6/ea/f6ea50b6daefd57d36b52ca578b8ae781bfa2eac3d88173abfe188abba0ee93e.mp4" width="100%" controls playsinline preload="metadata" aria-label="Serialized Jin-Gitaxias"></video>
 
 Like the serialized Multiverse Legends, the serialized Praetors appear exclusively in Collector Boosters, and exclusively in double rainbow foil. Less than 1% of Collector Boosters contain a serialized Praetor.
 
