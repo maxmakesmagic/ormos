@@ -33,6 +33,33 @@ def test_article_audio_player() -> None:
     assert "media-src" not in ArticleSource(document, "Text only").render()
 
 
+def test_image_map_keeps_links_and_labels_without_archived_scripts() -> None:
+    """Keep the map usable as a list of links before the artwork loads."""
+    document = Document.read(
+        {
+            "id": "champs",
+            "kind": "article",
+            "path": "/en/articles/champs",
+            "title": "Champs",
+        }
+    )
+    body = (
+        '<div class="image-map-pair"><span class="image-map" data-list-label="Results">'
+        '<img src="/map.jpg" alt="Champs">'
+        '<a href="/decks" data-coords="1,2,3,4,5,6" onclick="discard()">Ohio</a>'
+        '<span data-coords="6,7,8,9">Kansas</span>'
+        '<a href="javascript:discard()">Old link</a></span></div>'
+    )
+    page = ArticleSource(document, body).render()
+    assert 'class="image-map-pair"' in page
+    assert 'class="image-map" data-list-label="Results"' in page
+    assert 'href="/decks" data-coords="1,2,3,4,5,6">Ohio</a>' in page
+    assert '<span data-coords="6,7,8,9">Kansas</span>' in page
+    assert "discard()" not in page
+    assert '<script type="module" src="/assets/image-map.js"></script>' in page
+    assert "image-map.js" not in ArticleSource(document, "Text only").render()
+
+
 def test_card_frame_keeps_the_original_link_and_caption() -> None:
     """Keep the card frame class through HTML sanitization."""
     html = render_body(

@@ -50,21 +50,26 @@ archive_source:
   captured_at: '2022-06-27 18:41:16+00'
   template: drupal
   sha256: 9d71efe3ad55fc446dc5f54e940d7a32b2a199a98ee2eb979f5538656e07175b
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#puzzle'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  reason: The preview omitted the clickable image map.
-  occurrences: 1
+render_recovery: []
 ---
 ### "About Face" - by Mark L. Gottlieb
 
 You're playing British Prime Minister Tony Blair in a game following an *Onslaught* two-person draft. This turn, Tony drew and played a [Mistform Skyreaver](https://web.archive.org/web/20021015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver). It is now Tony's combat phase, and he's attacking you with a [Slipstream Eel](https://web.archive.org/web/20021015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Eel). You have nothing but a face-down creature in play and a [Biorhythm](https://web.archive.org/web/20021015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) in your hand. You have only 2 life left, while Tony is at a robust 17. Thanks to an earlier [Information Dealer](https://web.archive.org/web/20021015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Information+Dealer), you know that the top card of your library is a swamp. But don't be discouraged by the situation--you're going to win the game on your next turn! **Figure out what your face-down card must be.**
 
-![](https://i.ormos.uk/13/d2/13d28ef20de6c6ccfa735eb8fff8aabea2ccabd4e1d90ea82b4d8382ee19c56c.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/13/d2/13d28ef20de6c6ccfa735eb8fff8aabea2ccabd4e1d90ea82b4d8382ee19c56c.jpg" alt="Magic: The Puzzling" width="575" height="815">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island" data-coords="48,4,207,143">Island</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp" data-coords="214,13,358,141">Swamp</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains" data-coords="366,139,505,15">Plains</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Skyreaver" data-coords="83,276,207,144">Mistform Skyreaver</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer" data-coords="223,275,319,143">Daru Healer</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Eel" data-coords="337,158,461,282">Slipstream Eel</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm" data-coords="109,658,198,796">Biorhythm</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp" data-coords="377,657,464,798">Swamp</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest" data-coords="15,446,108,593">Forest</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain" data-coords="108,593,205,446">Mountain</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp" data-coords="209,462,292,598">Swamp</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island" data-coords="298,462,380,597">Island</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains" data-coords="387,463,468,597">Plains</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Coliseum" data-coords="476,462,558,611">Grand Coliseum</a></span>
 
 Check back for the answer tomorrow!

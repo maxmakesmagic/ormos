@@ -35,18 +35,6 @@ archive_source:
   template: aspx
   sha256: 26e0e21826888d60b94a56f510bb05c8337253bcd51634d9607dfff1b911caca
 render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#FNM_dotp'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: FNM_dotp
-  reason: The preview omitted the clickable image map.
-  labels:
-  - FNM_dotp
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: "\n\t\t\t\t\t\tmailto:wizards@hasbro.co.uk"
@@ -81,7 +69,12 @@ Are you looking for a way to play **Magic** while meeting new friends and winnin
 
   
 
-![](https://i.ormos.uk/6b/4d/6b4d0f6762d913b40883472dd285a39f31e16107f7d7cc1bfb9145539a26e291.jpg) 
+<span class="image-map"><img src="https://i.ormos.uk/6b/4d/6b4d0f6762d913b40883472dd285a39f31e16107f7d7cc1bfb9145539a26e291.jpg" alt="Duels of the Planeswalkers" width="307" height="236">
+<a href="/en/articles/feature/2011/03-10-duels-of-the-planeswalkers-2012" data-coords="0,0,307,198">Duels of the Planeswalkers 2012</a>
+<a href="https://www.xbox.com/" data-coords="0,198,82,236">Xbox</a>
+<a href="https://store.steampowered.com/" data-coords="82,198,151,236">Steam</a>
+<a href="https://www.stainlessgames.com/" data-coords="151,198,216,236">Stainless Games</a>
+<a href="https://www.playstation.com/" data-coords="216,198,307,236">PlayStation</a></span>
 
   
  

@@ -78,18 +78,6 @@ render_recovery:
   labels:
   - Day of Destiny
   occurrences: 2
-- code: image_map_requires_review
-  element: img
-  target: '#map'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: map
-  reason: The preview omitted the clickable image map.
-  labels:
-  - map
-  occurrences: 1
 ---
 * * *
 
@@ -101,4 +89,6 @@ Can you recognize the two legends? Click around on the larger image below to fin
 
   
 
-![](https://i.ormos.uk/fb/11/fb11541324824815f537e93972f6237150b09b9dd80c0d56d0ad579b0f1b305c.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/fb/11/fb11541324824815f537e93972f6237150b09b9dd80c0d56d0ad579b0f1b305c.jpg" alt="Day of Destiny" width="575" height="424">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda" data-coords="302,316,325,316,341,309,357,311,375,318,389,319,404,317,408,322,403,328,415,339,411,353,398,353,371,360,363,378,367,401,360,407,306,404,274,373,250,372,251,347,232,348,254,314,272,316">Isamaru, Hound of Konda</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takeno%2C+Samurai+General" data-coords="111,115,153,108,163,114,207,78,223,83,241,82,280,86,275,101,356,60,352,79,289,116,291,125,330,129,331,178,322,191,315,223,300,228,299,264,321,287,306,313,253,311,188,315,171,340,156,359,163,379,138,376,110,346,109,320,72,298,69,274,78,262,95,259,114,243,133,227,155,224,162,212,173,212,151,176,118,189,108,163,143,147,145,127,109,129">Takeno, Samurai General</a></span>

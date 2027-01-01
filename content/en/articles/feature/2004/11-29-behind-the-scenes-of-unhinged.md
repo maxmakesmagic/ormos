@@ -152,18 +152,9 @@ render_recovery:
   - Bad Ass
   occurrences: 1
 - code: image_map_requires_review
-  element: img
-  target: '#skam'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  labels:
-  - Click each text box to see a larger image
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: skam
-  reason: The preview omitted the clickable image map.
-  labels:
-  - skam
+  element: area
+  target: /magic/images/mtgcom/fcpics/features/UNHBTS_skam2.jpg
+  reason: The close-up of the ingredients panel is missing.
   occurrences: 1
 ---
 * * *
@@ -248,7 +239,12 @@ There are also some 'reviews' of previous books by this author:
 
 The name SKAM had multiple meanings, it was based on the well-known brand, and was an acronym for Some Kind of Assembled Met, which implied business practices that weren't exactly what people would call "above board." It was also called Met since legally the contents couldn't be labelled as meat. Therefore a proprietary "brand name" was invented to circumvent this snag saddling SKAM with "SKAM brand meatlike substance" as the full name. A wraparound label was designed for the can which included a product description, an ingredients list and nutrition information, most of which weren't visible in the resulting product shot on the actual Unhinged packaging. The back of the can was blank but did include the ubiquitous key for opening the can. The Met image on the front was a scan of a chunk of pressboard sheeting used for subflooring in houses.
 
-![Click each text box to see a larger image](https://i.ormos.uk/59/ae/59ae650e5fad11a0978e3086d1662a6ffa9bc091fb9f7ce379a6dc7fc9f91e54.jpg)  
+<span class="image-map" id="skam"><img src="https://i.ormos.uk/59/ae/59ae650e5fad11a0978e3086d1662a6ffa9bc091fb9f7ce379a6dc7fc9f91e54.jpg" alt="SKAM can and label" width="500" height="398">
+<a href="https://i.ormos.uk/26/82/2682727b6d4e0c44c34c9255db954b8247d188489fe816363b387fdb0485bc28.jpg" data-coords="8,2,202,177">SKAM label</a>
+<a href="https://i.ormos.uk/15/fd/15fdb3f1224709a6a62dab03e81e070ef43a4ab484bdf72f545716c7fa8a0422.jpg" data-coords="270,10,253,22,241,61,227,146,230,166,284,197,298,199,361,189,373,177,378,155,357,41,335,20">SKAM can</a>
+<span data-coords="307,218,497,391">Ingredients (close-up missing)</span>
+<a href="https://i.ormos.uk/c0/23/c023a9b80ea8796507416e29276dc0242162fe92fa80557c8983883096f844d5.jpg" data-coords="11,219,201,391">Nutrition facts</a></span>
+
 *Click the image to zoom on a particular section*
 
 And that's my promised 15 minutes of fame. Time for you to get on with your life and for me to get back to work doing whatever it is I do.

@@ -65,20 +65,10 @@ archive_source:
   captured_at: '2013-07-06 05:14:37+00'
   template: aspx
   sha256: 44ca06ae6bab089cbc94f12de3cd49e27750e9f776db885dddeaa87e5d1d4e04
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#champsmap'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: champsmap
-  reason: The preview omitted the clickable image map.
-  labels:
-  - champsmap
-  occurrences: 1
+render_recovery: []
 ---
  Mouse over the map to see the States / Champs winners in your state or province, and then click on a state or province to see the Top 4 Two-Headed Giant decklists.
 
-![](https://i.ormos.uk/6a/5b/6a5bfa85f88cef75e4991e2b1ba6b0de73f5b8a14da0867424046af8c3686cb1.jpg)
+<span class="image-map" data-list-label="Available results by region"><img src="https://i.ormos.uk/6a/5b/6a5bfa85f88cef75e4991e2b1ba6b0de73f5b8a14da0867424046af8c3686cb1.jpg" alt="2007 States/Champs" width="910" height="836">
+<a href="/en/events/2007/states07/2007-states-champs-two-headed-giant" data-coords="149,232,279,269,263,366,302,421,304,437,226,424,195,389,184,334,192,307,178,291,165,247">British Columbia · Ian Kerr &amp; Seb Denno · Decklists</a>
+<a href="/en/events/2007/states07/2007-states-champs-two-headed-giant-2" data-coords="627,703,626,695,694,683,732,736,733,754,729,758,715,749,695,730,689,706,665,696,654,706">Florida · Alex Oliveras &amp; Matt Kennedy · Decklists</a></span>

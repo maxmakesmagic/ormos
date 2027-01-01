@@ -77,16 +77,7 @@ archive_source:
   captured_at: '2022-09-27 08:15:23+00'
   template: drupal
   sha256: c7ba7a06674a0a1441c377545c4e05c4999b0f78ceedb9b7ea87961bd9bef426
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#3eyes'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  reason: The preview omitted the clickable image map.
-  occurrences: 1
+render_recovery: []
 ---
 > ***oni** (OH-nee) Demon. An oni is a kind of kami, bloodthirsty and bent on destruction.*
 > 
@@ -96,4 +87,13 @@ You can recognize Oni and their demonic influence in Kamigawa by the presence of
 
 *Click each smaller image for the answer.*
 
-![](https://i.ormos.uk/9b/ea/9bea50f7821bdcc434a2e98f0da205169f9abb15e5f691fc430c5da6f3839a3e.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/9b/ea/9bea50f7821bdcc434a2e98f0da205169f9abb15e5f691fc430c5da6f3839a3e.jpg" alt="Third Eye of the Oni" width="535" height="554">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%2C+Pitlord" data-coords="193,7,299,93">Kuro, Pitlord</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni" data-coords="335,46,450,163">Gutwrencher Oni</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Oni" data-coords="83,97,170,185">Mark of the Oni</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painwracker+Oni" data-coords="5,206,126,323">Painwracker Oni</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Speaker" data-coords="194,203,343,352">Blood Speaker</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimatsu+the+Bloodcloaked" data-coords="397,186,522,300">Shimatsu the Bloodcloaked</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+numai" data-coords="59,364,176,476">Scourge of Numai</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth" data-coords="225,439,330,542">Seizan, Perverter of Truth</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oni+Possession" data-coords="365,343,484,459">Oni Possession</a></span>

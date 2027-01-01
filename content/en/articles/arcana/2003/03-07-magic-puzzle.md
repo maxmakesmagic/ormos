@@ -69,19 +69,7 @@ archive_source:
   captured_at: '2022-06-26 01:38:05+00'
   template: drupal
   sha256: dbc791f530d3d60a30311dbf9caabea1f1bbbfb9f9a7a9b4deebb7228b5c53ad
-render_recovery:
-- code: image_map_requires_review
-  element: map
-  target: 302puzzle
-  reason: The preview omitted the clickable image map.
-  labels:
-  - 302puzzle
-  occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#302puzzle'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
+render_recovery: []
 ---
 ### Plight of the Living Dead
 
@@ -93,4 +81,21 @@ You can click on each card to bring up a window with the card text.
 
 The answer will appear on Monday.
 
-![](https://i.ormos.uk/e1/0e/e10e4b26d4580e805506cd7c366e399e8d642d02bea77bd2e187417ec73ea972.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/e1/0e/e10e4b26d4580e805506cd7c366e399e8d642d02bea77bd2e187417ec73ea972.jpg" alt="Magic puzzle" width="575" height="1196">
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glowering+Rogon" data-coords="38,73,129,204">Glowering Rogon</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needleshot+Gourna" data-coords="149,70,243,205">Needleshot Gourna</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium" data-coords="265,70,356,205">Brontotherium</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn" data-coords="445,69,539,203">Crested Craghorn</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Crawler" data-coords="13,443,106,578">Canopy Crawler</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prowling+Pangolin" data-coords="122,444,218,579">Prowling Pangolin</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna" data-coords="237,441,331,577">Spitting Gourna</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian" data-coords="351,443,444,578">Treespring Lorian</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid" data-coords="465,443,561,577">Wretched Anurid</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk" data-coords="32,653,128,790">Nantuko Husk</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravespawn+Sovereign" data-coords="238,652,333,789">Gravespawn Sovereign</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin" data-coords="435,652,531,788">Festering Goblin</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker" data-coords="34,823,130,958">Smokespew Invoker</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Vulture" data-coords="238,825,333,962">Aphetto Vulture</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul" data-coords="436,824,530,962">Noxious Ghoul</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival" data-coords="179,1020,275,1156">Cruel Revival</a>
+<a href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest" data-coords="62,1019,156,1155">Infest</a></span>

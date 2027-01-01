@@ -50,11 +50,9 @@ archive_source:
   captured_at: '2021-12-02 18:46:51+00'
   template: drupal
   sha256: ec2e60d3b8cc900909a0bd8c8f9b083194a2e4cbb964e70a671d07b89cef4101
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#enjoymagicmap'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
+render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/resources/enjoymagic.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/07/0e/070e84833eed6859872b830122e41cf320bfd27566d3a089571f8fb001e8280f.jpg" alt="Enjoy Magic" width="800" height="537">
+<a href="/en/articles/feature/2011/01-11-magic-the-gathering-tactics" data-coords="545,21,720,96">Magic: The Gathering Tactics</a>
+<a href="https://web.archive.org/web/20110629000000/http://www.ultrapro.com/index.php?cPath=33_58_75" data-coords="305,21,500,80">UltraPro</a>
+<a href="/en/articles/feature/2011/03-10-duels-of-the-planeswalkers-2012" data-coords="48,21,260,121">Duels of the Planeswalkers 2012</a></span>

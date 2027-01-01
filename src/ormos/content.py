@@ -130,7 +130,7 @@ _BODY_CLEANER = nh3.Cleaner(
     clean_content_tags={"script", "style", "iframe", "object", "svg", "template"},
     attributes={
         "*": {"id", "lang"},
-        "a": {"data-random-branch", "download", "href", "name", "title"},
+        "a": {"data-coords", "data-random-branch", "download", "href", "name", "title"},
         "abbr": {"title"},
         "audio": {"aria-label", "controls", "src"},
         "details": {"name"},
@@ -139,6 +139,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "li": {"data-quantity"},
         "ol": {"start"},
         "section": {"data-deck"},
+        "span": {"data-coords", "data-list-label"},
         "td": {"colspan", "rowspan"},
         "th": {"colspan", "rowspan", "scope"},
         "video": {"aria-label", "controls", "playsinline", "poster", "src", "width"},
@@ -160,6 +161,7 @@ _BODY_CLEANER = nh3.Cleaner(
                 "archive-deck-main",
                 "archive-deck-section",
                 "illustrated-story",
+                "image-map-pair",
                 "image-reveals",
                 "story-art",
             }
@@ -170,7 +172,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "img": {"class": {"archive-float-left", "archive-float-right"}},
         "p": {"class": {"archive-deck-subtitle"}},
         "section": {"class": {"archive-deck", "crossword", "acrostic"}},
-        "span": {"class": {"archive-deck-quantity"}},
+        "span": {"class": {"archive-deck-quantity", "image-map"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
         "video": {"preload": {"none", "metadata"}},

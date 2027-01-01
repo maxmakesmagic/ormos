@@ -65,20 +65,17 @@ archive_source:
   captured_at: '2013-06-29 19:23:20+00'
   template: aspx
   sha256: 3fa9106d5adb7f1470196fc93858b99951c68630858daed80b6a26740ea37799
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#champsmap'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  target: champsmap
-  reason: The preview omitted the clickable image map.
-  labels:
-  - champsmap
-  occurrences: 1
+render_recovery: []
 ---
  Mouse over the map to see the Champs winners in your state or province, and then click on a state or province to see the Top 4 Two-Headed Giant decklists.
 
-![](https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg)
+<span class="image-map" data-list-label="Available results by region"><img src="https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg" alt="2006 Champs: Two-Headed Giant Limited Map" width="910" height="836">
+<span data-coords="285,271,358,279,348,438,309,435,308,416,269,360">Alberta · Shaun McLaren &amp; Dean McLaren</span>
+<span data-coords="208,470,189,523,264,537,274,484,232,481">Oregon · Aron Moore &amp; Michael Lew</span>
+<span data-coords="191,530,230,538,224,581,279,649,272,677,246,677,208,642,198,605,185,564,182,545">California · John Balla &amp; Greg Hatch</span>
+<span data-coords="282,442,277,479,283,489,273,502,270,538,329,545,332,511,317,511,304,492,300,494,302,476,287,455">Idaho · Daniel Arehart &amp; Tristan Enright</span>
+<span data-coords="293,444,292,456,306,476,304,487,317,504,329,507,337,500,406,503,405,452">Montana · Aaron Benner &amp; Verna Benner</span>
+<span data-coords="235,537,296,547,287,625,279,638,228,576">Nevada · Zac Lindler &amp; Matt Viviani</span>
+<span data-coords="412,453,415,488,484,488,473,448">North Dakota · Trever Reis &amp; Kevin Moos</span>
+<a href="/en/events/2006/champs06/2006-champs-two-headed-giant-limited-2" data-coords="385,702,426,702,423,634,453,633,459,662,475,668,503,674,520,668,530,673,532,693,541,710,538,723,503,746,496,762,498,782,478,778,471,764,441,728,424,730,420,741,403,732">Texas · Billy Moreno &amp; Kyle Sanchez · Decklists</a>
+<a href="/en/events/2006/champs06/2006-champs-two-headed-giant-limited" data-coords="606,639,629,634,649,685,617,694,621,702,612,701">Alabama · John DeAngelo &amp; Brian Grimmer · Decklists</a></span>

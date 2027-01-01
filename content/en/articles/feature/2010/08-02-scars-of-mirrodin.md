@@ -58,19 +58,9 @@ archive_source:
   captured_at: '2021-12-07 10:04:20+00'
   template: drupal
   sha256: 5738b4517d61e1895738e649e8af389f1187399c5e0249047fc169f720a74239
-render_recovery:
-- code: image_map_requires_review
-  element: img
-  target: '#splash'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  labels:
-  - Scars of Mirrodin
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  reason: The preview omitted the clickable image map.
-  occurrences: 1
+render_recovery: []
 ---
-![Scars of Mirrodin](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/scarsofmirrodin/splash_zyo2yll5em_en.png)
+<span class="image-map"><img src="https://i.ormos.uk/f1/d9/f1d919dc5b5c9e457d0a8b0b14568fa8220bff1c8a7dcd063aa6c727ff5858c5.png" alt="Scars of Mirrodin" width="800" height="380">
+<a href="/sets/scars-of-mirrodin/minisite" data-coords="471,285,513,264,544,242,583,217,621,193,651,176,680,166,699,162,716,162,736,166,748,179,764,210,764,242,761,296,471,285">Explore Mirrodin</a></span>
 
 ![Scars of Mirrodin](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/scarsofmirrodin/1_play_yuwyjv1il2_en.png)[![Scars of Mirrodin Mechanics](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/scarsofmirrodin/2_play_yuwyjv1il2_en.png)](https://web.archive.org/web/20100802000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/scarsofmirrodin/mechanics)[![Scars of Mirrodin Visual Spoiler](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/scarsofmirrodin/3_yuwyjv1il2_en.png)](https://web.archive.org/web/20100802000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler)[![Scars of Mirrodin Product Information](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/scarsofmirrodin/4_yuwyjv1il2_en.png)](https://web.archive.org/web/20100802000000/http://archive.wizards.com/Magic/TCG/productarticle.aspx?x=mtg/tcg/scarsofmirrodin/productinfo)

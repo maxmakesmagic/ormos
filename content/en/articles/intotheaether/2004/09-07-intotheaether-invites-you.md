@@ -76,15 +76,6 @@ render_recovery:
   labels:
   - here
   occurrences: 1
-- code: image_map_requires_review
-  element: img
-  target: '#invite'
-  reason: The preview kept the image and omitted the links to its clickable areas.
-  occurrences: 1
-- code: image_map_requires_review
-  element: map
-  reason: The preview omitted the clickable image map.
-  occurrences: 1
 ---
 Today marks the final day of my *Mirrodin* Block Sealed League journey. As you'll recall from the previous two weeks, I opened a fairly abusive set of initial cards, followed by an absolutely ridiculous pack of *Mirrodin*. The booster pack of *Darksteel* brought me back to a sense of reality, and I ended the third week in eighth place out of two-hundred-fifty-six.
 
@@ -601,7 +592,9 @@ The reason it's so easy to keep Online Emperor locked into 1-1-1 using an Extend
 
 I want you to pretend for a moment that you just received this e-mail in your inbox:
 
-![](https://i.ormos.uk/45/14/4514cd3109bc2717d0c4a13e0f09bda479531f2526ea5b51f41766936cea3ad5.jpg)
+<span class="image-map"><img src="https://i.ormos.uk/45/14/4514cd3109bc2717d0c4a13e0f09bda479531f2526ea5b51f41766936cea3ad5.jpg" alt="Invitation to play Emperor" width="570" height="400">
+<a href="/en/articles/seriousfun/2003/11-25-emperor-imperatives" data-coords="375,316,402,301">Emperor Imperatives</a>
+<a href="/en/articles/seriousfun/2003/12-02-bands-with-lieutenants" data-coords="421,315,444,300">Bands With Lieutenants</a></span>
 
 Don't like the 2-2-3 or Standard cardpool? No problem! Show up and advertise your own variant of Emperor for others to join. I may even try out your variant if I'm having a hard time populating my own. Whatever the case, the hope is for me to find enough non-1-1-1 games to write about next week. Come and join me. Let's stuff the Multiplayer room with Emperor wackiness, if only for a few days.
 
