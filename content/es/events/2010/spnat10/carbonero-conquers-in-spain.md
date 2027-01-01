@@ -187,16 +187,6 @@ render_recovery:
   - Scald
   - Overrun
   occurrences: 486
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fgIyGkHm4Dk&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/nzZQ-vR4mxI&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/96/8c/968cb2e99fa912a4e036b030494fb793c0d3d999c64b0898ee23a626dc47b49b.jpg) 
 
@@ -727,11 +717,13 @@ render_recovery:
 
   **Video Deck Tech: MonoRed de Jaime Marrero y Azul/Blanca/Verde de Fidel Vázquez**
 
-*By Event Coverage Staff* 
+*By Event Coverage Staff*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fgIyGkHm4Dk">Spain Nationals Deck Tech: MonoRed de Jaime Marrero</a>
 
-El jugador canario nos cuenta cómo es su baraja de Estándar, la monocolor roja con la que ha estado dando caña todo el fin de semana. Una baraja muy rápida y con mejor juego a largo plazo de lo que parece. 
+El jugador canario nos cuenta cómo es su baraja de Estándar, la monocolor roja con la que ha estado dando caña todo el fin de semana. Una baraja muy rápida y con mejor juego a largo plazo de lo que parece.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nzZQ-vR4mxI">Spain Nationals Deck Tech: Azul/Blanca/Verde de Fidel Vázquez</a>
 
 El jugador barcelonés Fidel Vázquez pilotó una baraja azul/blanca/verde con enormes criaturas y algunos elementos de control, logrando un gran resultado al permanecer invicto en la porción de suizo. 
 

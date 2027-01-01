@@ -57,21 +57,6 @@ render_recovery:
   labels:
   - Gray Merchant of Asphodel
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/TvN9D_-lzBQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/TnsVfCFRVQI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/k9fjceHt3rU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/9f/36/9f3632ef1a59938f9fbb9df4139356ee480e3fae1bb009e884076d4587d4f981.jpg) 
 
@@ -98,14 +83,11 @@ Dam defeated the defending **Magic Online** Champion Dmitriy Butakov in the semi
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#mtgochamp">Tweets about #mtgochamp</a></div><div><a href="http://twitter.com/#search?q=%23mtgochamp"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TvN9D_-lzBQ">2013 Magic Online Championship Final: Lars Dam vs. Cory Lack (Standard)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TnsVfCFRVQI">2013 Magic Online Championship Semifinal: Cory Lack vs. Tamas Glied (Standard)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k9fjceHt3rU">2013 Magic Online Championship Semifinal: Lars Dam vs. Dmitriy Butakov (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of the <b>Magic Online</b> Championship provided by Marshall Sutcliffe, Brian David-Marshall, and Hall of Famers Randy Buehler and Luis Scott-Vargas. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PL3rP64NRtmbhifgr_6aUmWh1SKgifS8si">wizardsmtg's YouTube page</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -75,16 +75,10 @@ render_recovery:
   - Naturalize
   - Tajuru Preserver
   occurrences: 24
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/md5GpKZyhPA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-An expert in Block Constructed events throughout the years, Pro Tour Hall of Famer Zvi Mowshowitz shares his fast-mana deckbuilding theory for how he approached assembling his green Eldrazi Monument/Beastmaster Ascension deck. 
+An expert in Block Constructed events throughout the years, Pro Tour Hall of Famer Zvi Mowshowitz shares his fast-mana deckbuilding theory for how he approached assembling his green Eldrazi Monument/Beastmaster Ascension deck.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=md5GpKZyhPA">Pro Tour-San Juan Deck Tech: Beastmaster/Monument Green with Zvi Mowshowitz</a>
 
 <section class="archive-deck" data-deck>
 <h2>Zvi Mowshowitz</h2>

@@ -59,11 +59,6 @@ archive_source:
   template: aspx
   sha256: bd230915419db8122da3d4e4d85c968f7f34080ff78b64e5bf84ae91afd0d076
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/KmouDgc9hD8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -145,7 +140,7 @@ If you enjoy the episode be sure to let Geek & Sundry know! Subscribe to [their 
 
 They'll be back next week with another episode featuring NASA's Mohawk guy: [Bobak Ferdowsi](http://twitter.com/tweetsoutloud)!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KmouDgc9hD8">Day[9] vs. Rob Simpson in Magic: The Gathering: Spellslingers Episode 1</a>
 
 <section class="archive-deck" data-deck>
 <h2>Sean's White-Black Orzhov</h2>

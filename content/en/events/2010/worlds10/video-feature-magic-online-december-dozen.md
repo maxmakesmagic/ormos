@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 09:34:41+00'
   template: aspx
   sha256: e7a94643ac9961efcfee9902e40a81eb2f553caa8f4fb3c195181bfcf751d95b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-1jPpq1ezPk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The 2010 Worlds was also the backdrop for the top 12 **Magic Online** players, battling for a $100,000 prize purse. While some are hardened Pro Tour players, others like Christopher O' Bryant are making their Pro Tour debut.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-1jPpq1ezPk">2010 Worlds: Magic Online December Dozen</a>

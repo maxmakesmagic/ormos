@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2008-10-09 17:12:51+00'
   template: aspx
   sha256: 5cfb5893e1098a3fc0d06e45c74b16bc318a8370a67b8747eba606d37d0c235b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aqSnsyXp_FA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aqSnsyXp_FA">The End</a>
+
 With Tony defeated, we were free to escape his dark arena and return home. But the memories of this dark event would haunt us for years to come. Someday I pray, with time and the support of our loved ones, we may yet heal.
 
 [Next page](https://web.archive.org/web/20081009014632/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/7&page=12)

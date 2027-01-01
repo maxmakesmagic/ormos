@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 6aaffe0b13a7327175df4c24e0ecbecfbb1df69e41bf6f3be66de1197f9fb6a8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0VK9D1ti-Yg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Q6aUeTn-DYY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/o1oiMFo8j8s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,6 +74,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 
 The best line of flavor text in the game? Maybe. But Sam uses that bit of flavor text from [Rancor](https://web.archive.org/web/20170823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) as a way to answer the question "What makes good flavor text?"
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0VK9D1ti-Yg">Hatred Outlives the Hateful | Magic's Best Flavor Text</a>
+
 # After That, Read, Watch, or Listen to These
 
 1.  [Tolarian Tutor: Mulligans – A *Magic: The Gathering* Study Guide](https://www.youtube.com/watch?v=Q6aUeTn-DYY) | Tolarian Community College | The Professor
@@ -97,6 +84,8 @@ Prof is kicking off a new series that teaches skills for *Magic* players—like 
 
 And there isn't a person on the planet who couldn't get better at mulligans. Myself for example; my creed is "Never mulligan, but if you have to, maybe don't?" That doesn't always work out.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q6aUeTn-DYY">Tolarian Tutor: Mulligans - A Magic: The Gathering Study Guide</a>
+
 1.  [7 Keys to Leveling Up Your Sideboarding](https://www.channelfireball.com/articles/7-keys-to-leveling-up-your-sideboarding/) | ChannelFireball | Frank Karsten
 
 While we're learning things, why not learn how to sideboard better. Some of these tips are eye-openers that make a ton of sense but have rarely been presented so simply and clearly.
@@ -104,6 +93,8 @@ While we're learning things, why not learn how to sideboard better. Some of thes
 1.  [Mairsil the Pretender](https://www.youtube.com/watch?v=o1oiMFo8j8s) | Commanders Brew | Sean Tabares and Andy Hull
 
 Ignore the Canadian economics banter at the beginning and skip right to the part where they start brewing with the most intriguing commander from *Commander (2017 Edition)*—Mairsil the Pretender.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o1oiMFo8j8s">E109 - Mairsil the Pretender | Commander's Brew | Magic the Gathering</a>
 
 1.  [A Fraction of the Colors](https://www.hipstersofthecoast.com/2017/08/fraction-colors-commander/) | Hipsters of the Coast | Levi Byrne
 

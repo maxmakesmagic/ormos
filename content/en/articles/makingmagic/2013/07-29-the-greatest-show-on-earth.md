@@ -86,11 +86,6 @@ render_recovery:
   - Living End
   - Bonfire of the Damned
   occurrences: 7
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SucqREmvwJE=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 > *"It's big. Really, really big. No, bigger than that. Even bigger. Keep going. More. No, more. Look, we're talking Grand Prix and Invitationals for jewelry. It's big!"*
 > 
@@ -232,9 +227,9 @@ Don't be Him, and don't make that mistake. You owe it to yourself to make Sunday
 
 Sunday is where the **Magic** happens. 
 
-We'll begin with the quarterfinals of the World **Magic** Cup. With so many nations competing, I thought it might be useful if I gave you a little guide to the teams. Along the way, I thoughtfully reference Josh Utter-Leyton's Mom, explain why the team you've never heard of doing brilliantly this year probably won't be Guatemala, and handily tell you exactly who is going to beat who in the final. All this, and in less than fifteen minutes. Go watch: 
+We'll begin with the quarterfinals of the World **Magic** Cup. With so many nations competing, I thought it might be useful if I gave you a little guide to the teams. Along the way, I thoughtfully reference Josh Utter-Leyton's Mom, explain why the team you've never heard of doing brilliantly this year probably won't be Guatemala, and handily tell you exactly who is going to beat who in the final. All this, and in less than fifteen minutes. Go watch:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SucqREmvwJE">World Magic Cup Parade of Nations</a>
 
 Of course, it's *theoretically possible* that I've got one, or maybe even more, teams wrong in my analysis, so you better keep watching just in case. The teams duke it out using Unified Standard, but they can switch their players around between decks, or bring in their Saturday coach to play when it really counts. You'll see the quarterfinals, the semifinals, and then we'll bring you the last two nations standing, one revelatory moment away from standing atop the pile of global **Magic**. What a fitting end to an incredible week of... you're kidding, seriously? 
 

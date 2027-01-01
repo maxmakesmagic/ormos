@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: ea9a4dbda425449da755e813316f3814faad9ffac4ca63d5d83f2f8290bd9cdf
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/FEB0jrKKdas&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -94,7 +89,7 @@ render_recovery:
 ---
 Brian David-Marshall talks with Ben Stark from Team ChannelFireball about his Standard deck that earned him the top seed in the Pro Tour Gatecrash Top 8.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FEB0jrKKdas">Pro Tour Gatecrash Deck Tech: Esper Control with Ben Stark</a>
 
 <section class="archive-deck" data-deck>
 <h2>Ben Stark</h2>

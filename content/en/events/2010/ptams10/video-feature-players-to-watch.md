@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:01:39+00'
   template: aspx
   sha256: 9cf9a888761ed0e718a4f560469ff6f511e6dbc0bc0e7cff920d2f4e2cc7e48e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IZPFMrfXetU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Historian Brian David-Marshall and Statistician Rich Hagon take a look at the key players taking on the new Extended format this weekend in Amsterdam.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IZPFMrfXetU">Pro Tour-Amsterdam: Preview</a>

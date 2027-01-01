@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-01 07:09:03+00'
   template: drupal
   sha256: 176d13de29033647c49e2fcccc8609688ad4b8d1c5921c44eca8eb364cb9a2e1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZVTYaa0gn4g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 LoadingReadyRun is building a Cube! And it will even have good cards in it! Also, we observe the Standard Player in their natural habitat. They truly are enchanting in the wild.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZVTYaa0gn4g">Friday Nights: Six Sides</a>

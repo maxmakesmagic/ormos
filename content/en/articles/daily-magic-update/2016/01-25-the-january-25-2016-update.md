@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 5d1378029d7673d266a82580073fbb1a5618f3a7b5149cce26e1f32935d46b29
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YZs2wY0X6_w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sl7_WblWwDk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2qtlFRxxB-8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +75,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know from
 First up, the Super Sunday Series Championship took place this weekend at Wizards of the Coast's headquarters in Renton. Since that's the place where I put this message in the internet tube machine, I actually got to hang out with some of the crew over the weekend. On Saturday night, while we ate and played games and made merry, I asked Sam how he was doing.
 
 "First," was all he replied. He had that look in his eye. So it wasn't terribly surprising when he walked away with the trophy the next day. You can see [all of the coverage here](/en/articles/event-coverage/undated/2016-super-sunday-series-championship) or view the two-minute recap video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YZs2wY0X6_w">Magic: The Gathering 2016 Super Sunday Series Championship Recap</a>
 
 1.  [StarCityGames.com Atlanta Open Weekend](http://www.starcitygames.com/events/230116_atlanta.html) | StarCityGames.com
 
@@ -133,9 +120,13 @@ At any rate, the Canadians responsible for this format hold a year-end Top 8 tou
 
 The Professor and Christine Sprankle team up to hold office hours for the one and only Chandra Nalaar. Well, kind of one and only.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sl7_WblWwDk">Magic: The Gathering Office Hours - Chandra Nalaar</a>
+
 1.  [Top 10 *Oath of the Gatewatch* Cards for CUBE](https://www.youtube.com/watch?v=2qtlFRxxB-8) | Milo: The Gathering
 
 Milo: The Gathering? You had me at the pun in your channel's name. Then I stayed because it was a fun discussion of both powered and a beginner-focused cube.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2qtlFRxxB-8">Top 10 Oath of the Gatewatch cards for CUBE</a>
 
 # Deck of the Day
 

@@ -76,15 +76,10 @@ render_recovery:
   - Mutagenic Growth
   - Revoke Existence
   occurrences: 21
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QNLuXLsh850&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Luis Scott-Vargas talks through his deck choice for this Block Constructed Pro Tour: Tempered Steel. Projected to be the boogeyman of the format, the deck uses cheap artifacts to race out to explosive starts. 
+Luis Scott-Vargas talks through his deck choice for this Block Constructed Pro Tour: Tempered Steel. Projected to be the boogeyman of the format, the deck uses cheap artifacts to race out to explosive starts.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QNLuXLsh850">Pro Tour Nagoya Deck Tech: Tempered Steel with Luis Scott-Vargas</a>
 
 <section class="archive-deck" data-deck>
 <h2>Luis Scott-Vargas - 28 points</h2>

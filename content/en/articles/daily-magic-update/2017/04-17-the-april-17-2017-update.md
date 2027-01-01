@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 8ab0af859929b7d7de44413e41928403db93cf2da263036e312f133fa24d7c8c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fLCOGj3sm50
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qblqF-CDzE0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VqLyndWWnJw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,13 +74,19 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 
 Nothing will prepare you more for your own Prerelease than 8 hours of hot, hot Pre-Prerelease action. I mean, it's not the 10 hours that my turn on the *Kaladesh* Pre-Prerelease clocked in at, but that's probably the best for your productivity this week.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fLCOGj3sm50">Magic: The Gathering — Amonkhet Pre PreRelease</a>
+
 1.  [The *Magic* Art of John Avon: Perspective](https://www.youtube.com/watch?v=qblqF-CDzE0&feature=youtu.be) | TheMagicManSam
 
 As always, if you love art—particularly if you love the art of John Avon—you should watch this 9-minute video from YouTube's pre-eminent *Magic* art video making guy.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qblqF-CDzE0">The Magic Art of John Avon: Perspective</a>
+
 1.  [Top 15 Cards from the Last Day of *Amonkhet* Previews!](https://www.youtube.com/watch?v=VqLyndWWnJw) | Strictly Better MTG | Dev
 
 Still digesting the last few previews from Friday? Dev too. So he takes a look at the final day of previews and ranks the 15 best of the rest.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VqLyndWWnJw">Mtg: Top 15 Cards from the Last Day of Amonkhet Previews!</a>
 
 # After Those, Read, Watch, or Listen to These
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-17 20:10:21+00'
   template: aspx
   sha256: 197bf6a577ee32f28c871f4c120adbdeb5a58a00b8661b60fb8da7e9913b06d0
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/eNCfzHr2k7A&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,6 +67,8 @@ Pro Tour *Dragon's Maze* is this weekend in San Diego, California. Hundreds of t
 </div>
 
 Nate Holt and Shawn Kornhauser of [Walking the Planes](https://www.youtube.com/playlist?list=PL3rP64NRtmbg0g-A_fwwpfaTpkmmwcwYl) put together this short trailer to get you excited for what's coming up. And if you missed it, read [Monday's preview](/en/articles/feature/2013/05-13-mazes-end-a-pro-tour-dragons-maze-preview) to this weekend's tournament by Rich Hagon.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eNCfzHr2k7A">Pro Tour Dragon's Maze Trailer</a>
 
 ### Live Video Streaming Schedule
 

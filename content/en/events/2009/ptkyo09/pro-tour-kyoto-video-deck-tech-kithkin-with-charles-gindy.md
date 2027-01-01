@@ -57,15 +57,10 @@ archive_source:
   captured_at: '2013-07-06 07:01:41+00'
   template: aspx
   sha256: a83fd5ccfa1217c957177336d3cd7f92632422f1aa05c4e15e44193041254155
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7LcGC-46cDQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-Hollywood 2008 champion Charles Gindy shows off his Standard choice here in Kyoto: Kithkin.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7LcGC-46cDQ">Pro Tour-Kyoto Deck Tech: Kithkin</a>
 
 A deck list will be posted after the event.

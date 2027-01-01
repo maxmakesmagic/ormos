@@ -77,11 +77,6 @@ archive_source:
   template: drupal
   sha256: bc584732034acebe67fa950d147c04810da2c1d19d196bbdfce20e3d16ec9fff
 render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/fn0sCCx5BeMamp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,21 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/tXMxKeD1dksamp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/Wu7sFmr81WYamp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/DWc_H_9ynB4amp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/6a/89/6a89c5f04314b35b91050cac9dfe5b438005262235b63f08090910c7a4482f46.jpg)
 
@@ -125,8 +105,7 @@ I was very impressed with Simon. When I had the chance to speak with him over th
 
 Sure, it is easy to write off the Finals as merely another Jund-on-Jund battle in the end but lets not take anything away from two players having breakout perfomances, making tough decisions, and tuning their lists to adjust to the new *Worldwake*-infused metagame. Besides there were plenty of other decks to take away from the event, not the least of which was the Boss Naya build played by Luis Scott-Vargas to the best record in the Swiss. Luis would go 11-1 with the deck that was designed by Tom Ross (who would go 9-1 with the deck himself) and came close to giving us Naya/Jund showdowns in the Finals of the last two Pro Tour events. If you want to get a close up look at the Boss Naya deck you should check out the Deck Tech we did with Tom "The Boss" Ross.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fn0sCCx5BeM">Pro Tour-San Diego 2010 Deck Tech: Boss Naya with Tom Ross</a>
 
 <section class="archive-deck" data-deck id="tom_rosss_boss_naya_deck">
 <h2>Tom Ross's Boss Naya Deck</h2>
@@ -214,8 +193,7 @@ Sure, it is easy to write off the Finals as merely another Jund-on-Jund battle i
 
 Craig Wescoe's tricked-out take on White Weenie was certainly a deck worthy of closer examination. At the time we did a video Deck Tech with him, an extremely nervous Craig did not know whether it was a Top 8 deck or a Top 16 deck. As it turned out, the deck was a Top 4 deck that defied the traditional job description for White Weenie. [Day of Judgment](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and no creature-boosting enchantments meant that Craig could play a more controlling game that revolved around fetching up key Equipment thanks to [Stoneforge Mystic](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) without spending a card to boost his creatures like you might with a [Crusade](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade).
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tXMxKeD1dks">Pro Tour-San Diego 2010 Deck Tech: Tricked-out White Weenie with Craig Wescoe</a>
 
 <section class="archive-deck" data-deck id="craig_wescoe_usa">
 <h2>Craig Wescoe (USA)</h2>
@@ -295,10 +273,9 @@ Craig Wescoe's tricked-out take on White Weenie was certainly a deck worthy of c
 
   
 
-At 8-1-1 in Standard, Patrick Chapin's new twist on an old classic may be overshadowed by decks that got paired with better draft records in San Diego. Patrick has made no secret of his love for [Jace, the Mind Sculptor](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), and claimed that the Ultimate ability on Jace was his most frequent method of winning throughout the Standard rounds. It is not as though the deck has many other ways to win, with only four [Celestial Colonnade](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) and a lone [Iona, Shield of Emeria](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) to get him there via dealing 20. For those of you lamenting the demise of blue, I suggest giving this deck a whirl at your local Friday Night **Magic** (although you should probably bring a snack, since you might be there a while). 
+At 8-1-1 in Standard, Patrick Chapin's new twist on an old classic may be overshadowed by decks that got paired with better draft records in San Diego. Patrick has made no secret of his love for [Jace, the Mind Sculptor](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), and claimed that the Ultimate ability on Jace was his most frequent method of winning throughout the Standard rounds. It is not as though the deck has many other ways to win, with only four [Celestial Colonnade](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) and a lone [Iona, Shield of Emeria](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) to get him there via dealing 20. For those of you lamenting the demise of blue, I suggest giving this deck a whirl at your local Friday Night **Magic** (although you should probably bring a snack, since you might be there a while).
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Wu7sFmr81WY">Pro Tour-San Diego 2010 Deck Tech: Blue-white Control with Patrick Chapin</a>
 
 <section class="archive-deck" data-deck id="patrick_chapins_blue-white_control_deck">
 <h2>Patrick Chapin's Blue-White Control Deck</h2>
@@ -384,10 +361,9 @@ At 8-1-1 in Standard, Patrick Chapin's new twist on an old classic may be oversh
 </div>
 </section>
 
-While Zvi Mowshowitz failed to advance to Day Two his deck creation put both Sam Black and Gaudenis Vidugiris into the Top 32 of the event. Sam went 7-3 with the Bant deck known simply as Mythic, while Gaudenis went 9-1. The deck takes full advantage of the new creature lands in *Worldwake* while dusting off [Finest Hour](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finest+Hour) and [Rafiq of the Many](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many) for a deck that Zvi likened to his My Fires deck from Pro Tour–Chicago. Maybe he should have called it My-Thic instead. Zvi did a Deck Tech about Mythic and was encouraged by the deck's success enough so that he has declared that he will be testing for San Juan's Block Constructed format—a format he has had the most success in of any versions of Constructed over the years. 
+While Zvi Mowshowitz failed to advance to Day Two his deck creation put both Sam Black and Gaudenis Vidugiris into the Top 32 of the event. Sam went 7-3 with the Bant deck known simply as Mythic, while Gaudenis went 9-1. The deck takes full advantage of the new creature lands in *Worldwake* while dusting off [Finest Hour](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finest+Hour) and [Rafiq of the Many](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many) for a deck that Zvi likened to his My Fires deck from Pro Tour–Chicago. Maybe he should have called it My-Thic instead. Zvi did a Deck Tech about Mythic and was encouraged by the deck's success enough so that he has declared that he will be testing for San Juan's Block Constructed format—a format he has had the most success in of any versions of Constructed over the years.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DWc_H_9ynB4">Pro Tour-San Diego 2010 Deck Tech: Mythic with Zvi Mowshowitz</a>
 
 <section class="archive-deck" data-deck id="zvi_mowshowitzs_mythic_deck">
 <h2>Zvi Mowshowitz's Mythic Deck</h2>

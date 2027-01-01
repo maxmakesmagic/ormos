@@ -57,17 +57,7 @@ archive_source:
   captured_at: '2022-01-24 10:30:48+00'
   template: drupal
   sha256: 3dfb6f90a24c1eb2cfbc6ce963ca1c8004194299356181fc7950ee5659b2a1ce
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/bjFftI15WQU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/YH1K8b3uRGA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 "Honey, can I call you back? I am in a meeting."
 
@@ -129,4 +119,8 @@ That's all I really have time for, though. We are about to shoot our preview pie
 
 ### World Magic Cup Preview: Cards to Watch
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bjFftI15WQU">World Magic Cup 2012 Preview: Cards to Watch</a>
+
 ### World Magic Cup Preview: Players to Watch
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YH1K8b3uRGA">World Magic Cup 2012 Preview: Players to Watch</a>

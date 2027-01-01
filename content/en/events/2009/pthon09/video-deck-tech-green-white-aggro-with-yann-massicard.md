@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 03:24:15+00'
   template: aspx
   sha256: bac727367e3feb675cac0ef675827bcff57019c030a954894e033b0f6a842833
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/nj5BqpWoGHU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Grand Prix-Seattle champion Yann Massicard shares his Green-white Aggro deck that performed well through the first five Block Constructed rounds at Pro Tour-Honolulu.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nj5BqpWoGHU">Pro Tour-Honolulu Deck Tech: Green-white Aggro</a>

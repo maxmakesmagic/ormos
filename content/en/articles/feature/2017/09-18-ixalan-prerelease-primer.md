@@ -66,27 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:38+00'
   template: contentful
   sha256: b2f8753e6de39b1b946c3bba4340b58e59597388759c80d1ad57c7c19f0db0a4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/t3k2xzBPIZ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HPorR7D0m3Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/r7l8zD51XLM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/teAKtQmn9dQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Avast, matey! Hold on tight, because a world of Dinosaurs, Pirates, Merfolk, and Vampires is fresh on the horizon!
 
@@ -241,6 +221,14 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 # *Ixalan* Mechanics
 
 There's plenty for you to explore out there on the high seas of *Ixalan*! You should definitely check out [the mechanics article](/en/articles/feature/2017/08-28-ixalan-mechanics) to get a full sense of what's going on—or, for a shorter bite-sized version, check out these videos that cover them in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=t3k2xzBPIZ0">Ixalan Spotlight: Enrage</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HPorR7D0m3Q">Ixalan Spotlight: Raid</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r7l8zD51XLM">Ixalan Spotlight: Explore</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=teAKtQmn9dQ">Ixalan Spotlight: Double-Faced Cards</a>
 
 # *Ixalan* Is Calling
 

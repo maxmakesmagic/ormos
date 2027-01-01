@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2022-08-10 14:38:03+00'
   template: drupal
   sha256: 7f34b29502d3ed547799eed70a38163533a1f7f8eb7a344fcbc47950460c8c58
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/MEaZUSXIDmY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon break down the top cards and players to watch at Pro Tour Gatecrash. With 10 rounds of Standard and six rounds of Booster Draft taking place before the Top 8, expect lots of metagame development and new draft strategies!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MEaZUSXIDmY">Pro Tour Gatecrash Preview</a>

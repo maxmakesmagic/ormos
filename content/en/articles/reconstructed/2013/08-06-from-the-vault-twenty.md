@@ -509,16 +509,6 @@ render_recovery:
   - Naturalize
   - Unholy Strength
   occurrences: 696
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/ju_LZGBN5qU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -1651,7 +1641,7 @@ Char is not only iconic as a burn spell—it's part of the infamous Lightning He
 
 There are some events you witness in life that are so strong, so poignant that you remember exactly where you were as you watched them unravel. This was one of them. I remember I was sitting at my kitchen table in Phoeni watching the live Honolulu webcast. There was a green apple to my right, half eaten. In the background, my mom was watching television. And then, I saw this:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 I still get shivers down my spine, even to this day, when I hear the players react and Randy Buehler scream. What a moment.
 
@@ -1901,9 +1891,9 @@ There are some cards in **Magic** that are particularly fun to hand to people an
 
 It's like a cheesy infomercial: every line comes with, "but wait, there's more!" It's just so over the top, so ridiculous, that it grabs your attention and doesn't let go. It can completely swing a game back in your favor. Coming back from a Cruel Ultimatum takes a *lot* of work. 
 
-And, as if that wasn't enough, it also led to another incredible moment. At Pro Tour Kyoto, Hall of Famer Gabriel Nassif played a five-color control deck sporting Cruel Ultimatum as a major card. With his back up against the wall, he realizes he still has a small chance left... 
+And, as if that wasn't enough, it also led to another incredible moment. At Pro Tour Kyoto, Hall of Famer Gabriel Nassif played a five-color control deck sporting Cruel Ultimatum as a major card. With his back up against the wall, he realizes he still has a small chance left...
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
 
 Boom. Nassif calls up Cruel Ultimatum and it's there—swinging the game back in his favor. He then goes on to defeat Luis Scott-Vargas in the finals, taking down the Pro Tour and cementing Cruel Ultimatum in history. 
 

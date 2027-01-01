@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:01:03+00'
   template: aspx
   sha256: 42b8e19620e688ae7a362dbe9d1464f1c1fab72e9f362fc670a52f32bb3de5c1
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Nq1H2QUBdW8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Is there any surprise noted control player Guillaume Wafo-Tapa is playing Mystical Teachings in the new Extended? He talks about the deck that got him into the Top 8. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Nq1H2QUBdW8">Pro Tour-Amsterdam Deck Tech: Teachings with Guillaume Wafo-Tapa</a>

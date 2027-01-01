@@ -35,11 +35,6 @@ archive_source:
   template: aspx
   sha256: 3accca8ed6fa117e56857fd2d3016a426fe66baf90452f5e9cadcba980759395
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/iB3dhBbHJu8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Garruk_Wildspeaker')
@@ -80,7 +75,7 @@ render_recovery:
   
  ![](https://i.ormos.uk/29/8c/298c7950293e48174ae5365082f1a6f22c07a4ca7c7bceb4395a64b41059598e.jpg)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>Day Three Wrap</b>&#10;      </div>&#10;      <li>&#10;        <a href="http://www.youtube.com/profile?user=wizardsmtg">Magic Pro Tour on YouTube.com</a>&#10;      </li>&#10;      <hr>&#10;      <div>&#10;        <b>TOP 8 DOWNLOADS</b>&#10;      </div>&#10;      <li>&#10;        <a href="https://media.ormos.uk/7a/53/7a53a42aff86826800e0ca2c65a7be631960699e385c31dbaa457ba44a3249f5.mp4">Finals</a> (52.6 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/86/21/862113ba4947fb1ed9e2aef0e3adb0a03e459a930eeb314b8e4f5d3e7691a369.mp4">Semifinals</a> (89.7 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/42/29/422932e6c67cb9bd96d23bdd67bc188913072d1e62ca17a12e5115a0b832341e.mp4">Quarterfinals</a> (77.8 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/57/2e/572e4d55ba04bb4710939f42363c8a100661056bcf9ee9268bd336e8061289a7.mp4">Prelude to the Top 8</a> (17.9 MB zip)</li>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>VIDEO: TOURNAMENT CENTER</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=iB3dhBbHJu8">Pro Tour-Hollywood 8: Day Three Wrap</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>Day Three Wrap</b>&#10;      </div>&#10;      <li>&#10;        <a href="http://www.youtube.com/profile?user=wizardsmtg">Magic Pro Tour on YouTube.com</a>&#10;      </li>&#10;      <hr>&#10;      <div>&#10;        <b>TOP 8 DOWNLOADS</b>&#10;      </div>&#10;      <li>&#10;        <a href="https://media.ormos.uk/7a/53/7a53a42aff86826800e0ca2c65a7be631960699e385c31dbaa457ba44a3249f5.mp4">Finals</a> (52.6 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/86/21/862113ba4947fb1ed9e2aef0e3adb0a03e459a930eeb314b8e4f5d3e7691a369.mp4">Semifinals</a> (89.7 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/42/29/422932e6c67cb9bd96d23bdd67bc188913072d1e62ca17a12e5115a0b832341e.mp4">Quarterfinals</a> (77.8 MB zip)</li>&#10;      <li>&#10;        <a href="https://media.ormos.uk/57/2e/572e4d55ba04bb4710939f42363c8a100661056bcf9ee9268bd336e8061289a7.mp4">Prelude to the Top 8</a> (17.9 MB zip)</li>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

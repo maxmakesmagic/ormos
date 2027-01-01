@@ -43,11 +43,6 @@ archive_source:
   template: classic_asp
   sha256: 22fb0f1969cf8407a5295c583b14acb5c2bd135cb35e78927cc8c2fb8ea47dee
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lO-DBKJMeA4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Reya_Dawnbringer')
@@ -60,6 +55,8 @@ render_recovery:
 * * *
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10e_FR.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Jouez avec la *Dixième édition* dès qu'elle sort !
 

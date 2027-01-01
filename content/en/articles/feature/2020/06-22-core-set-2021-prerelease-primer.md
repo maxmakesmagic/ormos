@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: 0c3aa7e7351df9c97e784481c49d61b3fa8a8c4f934aa3b1a58833b392b3b288
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/r_xjcTq7UMc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -93,6 +88,8 @@ The Prerelease of course!
 The Prerelease is your first chance at getting your hands on the new cards. What can you expect, and how can you participate?
 
 If you'd prefer watching to reading, you can find me walking through a lot of this in video form here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r_xjcTq7UMc">What's Inside a Core Set 2021 Prerelease Pack? | Good Morning Magic | Prerelease Primer</a>
 
 Or, if you're a reader, keep on scrolling
 

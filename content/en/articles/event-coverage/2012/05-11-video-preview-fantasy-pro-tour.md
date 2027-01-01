@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-14 22:42:53+00'
   template: drupal
   sha256: 2397480663b0df1315552a7ec61d6557bdaaaee8729fc2769546d386ae93a7d8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/UfGwxygejWw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon discuss top cards to consider for your Fantasy Pro Tour roster here at Pro Tour *Avacyn Restored*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UfGwxygejWw">Pro Tour Avacyn Restored Preview: Fantasy Pro Tour</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 409eb690a8935c1270eb5cfda730cae0946d0e6a6d4eda8ec353519749131e96
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/O_jFOZ7YPjo?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -98,6 +93,8 @@ Emma is currently in the soon-to-not-be-so-exclusive club of people who have alr
 1.  [*Ixalan* Prerelease Guide: Everything You Need to Know and Best Cards to Look For!](https://youtu.be/O_jFOZ7YPjo) | TheManaSource | Wedge
 
 You can never have too many general Prerelease guides! And apparently "bring some granola or an apple" is more common advice than I would have ever thought. I'd recommend just bringing a hot plate or camping stove, cast iron pan, clarified butter, and grass-fed New York strip steak (make sure you salt it ahead of time!), but I guess I like to keep things simpler than some people.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O_jFOZ7YPjo">MTG – Ixalan Prerelease Guide: Everything You Need to Know and Best Cards to Look For!</a>
 
 1.  [Top 8 Mistakes at a Prerelease](https://youtu.be/WZG7redad-M) | MTG: Young Mage | Rhino
 

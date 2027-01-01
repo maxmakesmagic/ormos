@@ -57,87 +57,7 @@ archive_source:
   captured_at: '2013-06-30 17:38:11+00'
   template: aspx
   sha256: f4e8d89f8bfde3c94561271756bec0a750e84b770e16fe409df527b838d3de0b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LDb924V9bQ4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RkL_VYNb9c4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SJULVKiogu4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/RjQHjzcmg5Q
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/t7eURuq9b0E
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sThNCoDaIU8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qFyjePDRZXQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/gXUatUxfIJc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/StxNN_dJcus
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bkjEGOxBO14
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/e7K9howo_PI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VvZH-CnpvzI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/elq0Br6tR1A
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sOfqmPhmHkA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DrD_VFFn8vA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7z3CxB3DPAM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Experience Pro Tour-Valencia as if you were here by watching all the Tournament Center video clips. 
 
@@ -149,32 +69,32 @@ Experience Pro Tour-Valencia as if you were here by watching all the Tournament 
 
 ### Game 1: Remi Fortier vs. Andre Mueller
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LDb924V9bQ4">Pro Tour-Valencia Finals: Game 1</a>
+
 Edited by Evan Erwin
 
 ### Game 2: Remi Fortier vs. Andre Mueller
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RkL_VYNb9c4">Pro Tour-Valencia Finals: Game 2</a>
+
 Edited by Evan Erwin
 
 ### Game 3: Remi Fortier vs. Andre Mueller
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SJULVKiogu4">Pro Tour-Valencia Finals: Game 3</a>
+
 Edited by Evan Erwin
 
 ### Game 4: Remi Fortier vs. Andre Mueller
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RjQHjzcmg5Q">Pro Tour-Valencia Finals: Game 4</a>
+
 Edited by Evan Erwin
 
 ### Game 5 and Awards Ceremony
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=t7eURuq9b0E">Pro Tour-Valencia Finals: Game 5 and Awards Ceremony</a>
+
 Edited by Evan Erwin
 
  
@@ -183,65 +103,52 @@ Edited by Evan Erwin
 
 ### Episode 1: Preview, Part 1
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sThNCoDaIU8">Pro Tour-Valencia: Preview, Part 1</a>
 
 ### Episode 2: Preview, Part 2
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qFyjePDRZXQ">Pro Tour-Valencia: Preview Part 2</a>
 
 ### Episode 3: Update on Flood Delay
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gXUatUxfIJc">Pro Tour-Valencia 1: Rain Delay</a>
 
 ### Saturday
 
 ### Episode 4: Day One is Here!
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=StxNN_dJcus">Pro Tour-Valencia 2: Day One is Here!</a>
 
 ### Episode 5: Getting a Leg Up
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bkjEGOxBO14">Pro Tour-Valencia 3: Getting a Leg Up</a>
 
 ### Episode 6: Telling a Story
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e7K9howo_PI">Pro Tour-Valencia 4: Telling a Story</a>
 
 ### Episode 7: Photo Slideshow
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VvZH-CnpvzI">Pro Tour-Valencia 5: Photo Slideshow</a>
 
 ### Episode 8: Day One Wrap-up
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=elq0Br6tR1A">Pro Tour-Valencia 6: Day One Wrap</a>
 
 ### Episode 8: Day One Wrap-up
 
-  
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=elq0Br6tR1A">Pro Tour-Valencia 6: Day One Wrap</a>
 
 ### Deck Tech
 
 ### Enduring Ideal with Andre Mueller
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sOfqmPhmHkA">Valencia Deck Tech: Enduring Ideal</a>
 
 ### Cephalid Life with Thomas Refsdal
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DrD_VFFn8vA">Valencia Deck Tech: Cephalid Life</a>
 
 ### Rock and Nail with Zac Hill
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7z3CxB3DPAM">Valencia Deck Tech: Rock and Nail</a>

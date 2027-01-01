@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: fc30b30a73e2da91c48497639259b54c9062a2ffd29d9d83fbcd804fb6a400c7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yqqjcjT2jGI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ This is rare—a rebuttal to a rebuttal *and* the original piece. Jess Stirba we
 1.  [*Magic: The Gathering* Gameshow—Windmillionaire #6](https://www.youtube.com/watch?v=yqqjcjT2jGI) | Windmill Slam
 
 Part game-show, part multiplayer *Magic*, Windmillionaire is quickly becoming one of the most fun video series produced on *Magic*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yqqjcjT2jGI">Magic: The Gathering Gameshow - Windmillionaire #6</a>
 
 # What to Watch TODAY
 

@@ -60,17 +60,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/Mwr3HimyrJU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.kr%2Fposts%2F1217731381617979%3A0&width=500
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZEOeAGQDeFM
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 - code: deck_widget_requires_review
@@ -89,6 +79,8 @@ Each day I'll collect the day's previews (both already previewed and yet to come
 
 1.  [Official *Commander 2016* Spoiler—kaBOOM!](https://www.youtube.com/watch?v=Mwr3HimyrJU) | Loading Ready Run
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Mwr3HimyrJU">Official Commander '16 Spoiler - kaBOOM!</a>
+
 1.  [Armory Automation](https://www.facebook.com/Magiccorporation.boutique/videos/10157618511360092/) | MagicCorporation
 
 It's in French, and it's a video, so Google Translate can't save you now. But [here's a helpful Reddit poster](https://www.reddit.com/r/magicTCG/comments/59n4j9/c16_automate_de_larmurie/d99rnka/) with a translation. Thanks, helpful Reddit poster!
@@ -106,6 +98,8 @@ Every set, the Korean *Magic: The Gathering* Facebook page has a preview card, a
 1.  [Commander with Commanders: "Cantankerous Reunion" (Spoiler / Preview Card for *Magic: The Gathering*)](https://www.youtube.com/watch?v=ZEOeAGQDeFM) | Tolarian Community College | The Professor
 
 The video is hilarious. Watch it. That is all.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZEOeAGQDeFM">Commander With Commanders: "Cantankerous Reunion" (Spoiler / Preview Card for Magic: The Gathering)</a>
 
 1.  [New Spaces, Old Friends](http://www.hipstersofthecoast.com/2016/10/new-spaces-old-friends/) | Hipsters of the Coast | Jess Stirba
 

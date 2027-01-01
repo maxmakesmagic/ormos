@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: af8c67625a13c352d5c2025c14ce6d69b8a91ca923794aba9c175ac90ad93708
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DhMu1Ue4Xs4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/E7COhWHHkDQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +98,8 @@ Hey, at least people are excited about Modern again.
 
 Take one part discussion of the Modern banned list changes, one part talk of *Shadows over Innistrad*, and you have a perfect intersection of topics to be the most topical of topics.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DhMu1Ue4Xs4">MTG - Top 5 Cards from Shadows Over Innistrad BEST for Modern for Magic: The Gathering</a>
+
 1.  [Against the Odds: The Pingining](http://www.mtggoldfish.com/articles/against-the-odds-the-pingining) | MTGGoldfish | Saffron Olive
 
 This Against the Odds holds a dear place in my heart, as I once actually took a [Hidetsugu's Second Rite](https://web.archive.org/web/20160407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidetsugu%27s+Second+Rite) deck to Regionals (back in the day you could qualify for Nationals by doing well in Regional tournaments. Also, we had Nationals tournaments.) and did moderately well with it. That was also my introduction to Sam Black, as he beat me in one of the later rounds.
@@ -119,6 +111,8 @@ Anyway, Mr. Olive put together a deck that carefully pings an opponent down to 1
 So you know what to take when your rare is [Harness the Storm](https://web.archive.org/web/20160407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harness+the+Storm)!
 
 (Um, Wedge, the answer is take [Harness the Storm](https://web.archive.org/web/20160407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harness+the+Storm) and go really deep.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E7COhWHHkDQ">MTG – Shadows Over Innistrad Draft Guide: Best Commons and Uncommons in Each Color!</a>
 
 1.  [SEB!](http://www.gatheringmagic.com/snacktimewithmikeandant-040716-snack-time-28-seb/) | Snack Time with Mike and Ant | Mike Linnemann and Ant Tessitore
 

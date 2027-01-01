@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2014-03-17 04:40:45+00'
   template: aspx
   sha256: f13e1e5730b675b64c8200d8e62584a28bfee581ddb1fb40f8a9f56f3e294970
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ArEvrCnYQz0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -76,7 +71,7 @@ Before you make a play, how much do you think about it? How do you know it's the
 
 Follow Walking the Planes on Twitter! - [@WalkThePlanes](http://www.twitter.com/walktheplanes)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ArEvrCnYQz0">Walking the Planes, Episode 22 at Pro Tour Born of the Gods: "Play Correctly"</a>
 
 ![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 

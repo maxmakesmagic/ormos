@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 04:49:02+00'
   template: aspx
   sha256: fc726bd5b967072388c307b8024fcd681535958c8f7d33afe21c42af923ed76c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5oNGRLOZR8Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Historian Brian David-Marshall and Statistician Rich Hagon conclude the first Pro Tour of the 2010 season, which saw Germany's Simon Görtzen defeat Kyle Boggemes in the final. Görtzen also defeated Luis Scott-Vargas, ending LSV's hopes of becoming the first undefeated champion in Pro Tour history.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5oNGRLOZR8Q">Pro Tour-San Diego 2010: Day Three Wrap</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 778dba2235c5bba93ef980a911f2b0caaafa5fe7ec3ffbcfcdeea142805b4d05
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qCRwCzQ93JU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ This didn't make it into *Forbes* Forbes, but online Forbes is pretty cool too. 
 1.  [MtG Force of Will—*Eternal Masters*](https://www.youtube.com/watch?v=qCRwCzQ93JU) | Terese Nielsen
 
 Terese Nielsen herself shows the steps in creating the [new art for Force of Will in *Eternal Masters*](/en/articles/feature/2016/02-15-announcing-eternal-masters), from sketch to final painting, complete with soothing music. It's the first video she's put on her channel in three years, so this is really a treat.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qCRwCzQ93JU">MtG Force of Will - Eternal Masters</a>
 
 1.  Happy Marshall Sutcliffe Day!
 

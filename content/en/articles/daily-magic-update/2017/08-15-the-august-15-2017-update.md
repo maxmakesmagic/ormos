@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c874751980c0dc1cc50ec1c5b2d58a1394cdacff55c647ad49cd4a3f169aa928
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NeK7bfVbFjA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ The Brothers War podcast is, appropriately, two brothers who focus on Commander.
 1.  [Krenko vs Sram vs Sakashima vs Ezuri EDH / CMDR Gameplay for *Magic: The Gathering*](https://www.youtube.com/watch?v=NeK7bfVbFjA) | MTG Muddstah
 
 If the impending release of *Commander (2017 Edition)* has you itching to watch some Commander play, MTG Muddstah has a unique approach to showing games on YouTube that makes them pretty easy to follow.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NeK7bfVbFjA">Krenko vs Sram vs Sakashima vs Ezuri EDH / CMDR game play for Magic: The Gathering</a>
 
 1.  [This is 31](http://www.hipstersofthecoast.com/2017/08/this-is-31-birthday-memories/) | Hipsters of the Coast | Zach Barash
 

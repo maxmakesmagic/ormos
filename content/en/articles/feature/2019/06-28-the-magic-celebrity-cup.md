@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: 27a906d5075164e352d0f2d4185d1b18be5e5b84a1bf65d5d42a57f4d92de6d6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3ow-DKkY_DQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -77,6 +72,8 @@ render_recovery:
 The *Magic* Celebrity Cup will pit 36 influencer celebrities and *Magic* experts from France, Germany, and the United Kingdom head to head in intense (but very friendly) competition on behalf of their countries! There's no prize on the line, just sweet, sweet pride and glory.
 
 We're pairing each celebrity with a *Magic* expert to form six two-person teams representing each country. The celebrities will have only a limited amount of time to learn how to play from the masters. Will they be ready to compete on the big stage, or will they crack under the pressure?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3ow-DKkY_DQ">Announcing the Magic Celebrity Cup</a>
 
 **Interested in playing *Magic: The Gathering Arena*?**
 

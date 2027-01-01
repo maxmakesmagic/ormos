@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6dd12c2bb8f9ce4ed25ad51343720c3bdf1713bb5e6225dc20f72b968e68147e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/h5wwXZo55P4?list=PLxg8UAfS2YJYQzHXNlB2B75JqBk86oOlC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ Braun-Duin follows up [his proposal to make draws worth 0 points](http://www.cha
 1.  [*Shadows over Innistrad* Set Review—White, Artifacts, and Lands (Videos](http://magic.tcgplayer.com/db/article.asp?ID=13188&writer=Conley+Woods&articledate=3-29-2016)) | TCGPlayer | Conley Woods
 
 Another entrance in the set review party, this time Conley Woods is up to bat sporting a [series of videos](https://www.youtube.com/playlist?list=PLxg8UAfS2YJYQzHXNlB2B75JqBk86oOlC) that will focus on deck building, using *Magic Online* to show off the shells of a few decks the brew-master is eying.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h5wwXZo55P4&amp;list=PLxg8UAfS2YJYQzHXNlB2B75JqBk86oOlC">[MTG] Shadows over Innistrad Set Review | White</a>
 
 1.  [Why Mishra's Workshop, Lodestone Golem, and the Status Quo in Vintage are Necessary](http://www.eternalcentral.com/why-mishras-workshop-lodestone-golem-and-the-status-quo-in-vintage-are-necessary/) | Jaco | Eternal Central
 

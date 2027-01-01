@@ -59,16 +59,13 @@ archive_source:
   captured_at: '2024-05-18 01:30:18+00'
   template: contentful
   sha256: e2b0e8e51e8c8c82cf10da611e25a8e5ddd5c99fb3fde7e9ec89c9124d78c603
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7DknxcWFTLw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Phyrexian will is ascendant. Its enlightenment seeps through the corpus of the Multiverse, touching, cleansing, *compleating* all places. You will know rapture in obeisance. Like all fragile things, you will bend to it but will not break—becoming something greater—and you will welcome it.
 
 Welcome to *Phyrexia: All Will Be One*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7DknxcWFTLw">WeeklyMTG | First Look at Phyrexia: All Will Be One</a>
 
 ![New Phyrexia Landscape](https://i.ormos.uk/28/fb/28fb4659ba90f27e2e67c60ea25d4bf9a52401bacc62473d57c809c378bb6aff.png)
 

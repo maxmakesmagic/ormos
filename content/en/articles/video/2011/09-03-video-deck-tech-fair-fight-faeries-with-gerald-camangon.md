@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 7bb215b87b2920b0f47b0c85cdc654a4321e4ba7e974caa5561d97244dbd4bd4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/U7qBBRwOV_M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Gerald Camangon of the Philippines shows off his Faeries deck for the Modern format, focusing on blue-green instead of the traditional blue-black.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U7qBBRwOV_M">Pro Tour Philadelphia Deck Tech: Fair-fight Faeries with Gerald Camangon</a>
 
 <section class="archive-deck" data-deck id="gerald_camangon">
 <h2>Gerald Camangon</h2>

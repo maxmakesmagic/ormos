@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-15 07:53:55+00'
   template: drupal
   sha256: 5e27996c0639947a6ba7be9d3524345ebb6329694e1c2b07b06346bbd9e5756b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/TAWfBBkZ3AY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall talks with Australian powerhouse Jeremy Neeman about his deck for Worlds built by his friend Daniel Unwin. A decklist will be posted at the end of the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TAWfBBkZ3AY">2011 Worlds Deck Tech: Blue-white-black Control with Jeremy Neeman (Standard)</a>

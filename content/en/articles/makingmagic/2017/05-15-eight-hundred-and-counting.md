@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: d65b1a8481f0189c9d5b658cb5b50d45e9a619f30b9088c8e96d85828f264e62
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QHHg99hwQGY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -531,6 +526,8 @@ It was *Eternal Masters* Preview Week, so I introduced the *Eternal Masters* des
 ![](https://i.ormos.uk/5e/9b/5e9b75ebd6d240e2cf0e4556c48f560716f0b9363482211244e0946fd26dfdad.png)
 
 In March of 2016, I attended the Games Developers Conference, the largest convention for game creators, and gave a design talk called "Twenty Years, Twenty Lessons" where I talked about many of the lessons I'd learned spending 20 years designing the same game.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QHHg99hwQGY">'Magic: the Gathering': 20 Years, 20 Lessons Learned</a>
 
 The speech went really well (I ended up having the highest-rated speech of the event), so I decided to turn it into a column. It turns out 60 minutes of content took three columns to tell. This is part one.
 

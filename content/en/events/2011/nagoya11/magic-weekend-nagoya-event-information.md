@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: c03365dc43f7c99402f7a02cdbc53a906f9c5c903656e2c0065f57dc22332502
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -96,7 +91,7 @@ Thursday: 13:00 - 23:00
 
 ### Pro Tour Tournament Format and Schedule
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Pro Tour Nagoya is a three-day invitation-only *Scars of Mirrodin* Block Constructed and *Scars of Mirrodin / Mirrodin Besieged / New Phyrexia* Booster Draft format event with a Booster Draft Top 8. The Standard-format Last-Chance Qualifier will be held Thursday, June 9 on-site starting at 2 p.m. (LCQ registration begins at 1 p.m.).
 

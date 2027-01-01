@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 5c0824deb6778ae863072814ef1b9161b518f6feb616e2838882fb3989bd8b76
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/T1aMQ9HrLio
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GjQwxDujipo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -81,6 +71,8 @@ It's Week 2 of the Core Split in the MPL, meaning the Emerald Division is front 
 **Seth Manfield – USA (5-2)**
 
 Along with Yasooka, Manfield had Esper Control as his metagame choice for round-robin matches. An opening loss to Jůza's Mono-Red was soon forgotten, with four wins on the bounce. Against Salvatto's Jeskai Planeswalkers, the victory was fairly routine, but his win over Damo da Rosa was certainly not. If you get the chance, go see multiple [Experimental Frenzy](https://web.archive.org/web/20190815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Frenzy) somehow *not* get the job done, and I know you'll hear more from Maria Bartholdi on this one during Saturday's show.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T1aMQ9HrLio">Manfield vs Da Rosa</a>
 
 Seth improved to 3-1 over Froehlich, and a Top 4 slot was all but assured with a 2-0 win over Hayne on Esper Hero. A loss to Estephan followed, but he wrapped up the top slot by winning the Esper Control mirror against Yasooka. After a tremendous 6-1 record in the Core Split (where his only loss was to teammate Brad Nelson), Manfield did himself one place better this split.
 
@@ -101,6 +93,8 @@ Yasooka's story, with Esper Control, has four acts. Act 1 saw him lose twice to 
 # One to Watch
 
 It's a great lineup for Saturday, but, in the meantime, that da Rosa versus Froehlich match is really, really good. You can skip Game 1, but Games 2 and 3 are monsters.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GjQwxDujipo">Da Rosa vs Froehlich</a>
 
 # The Race for Worlds
 

@@ -58,18 +58,15 @@ archive_source:
   captured_at: '2016-05-07 13:52:44+00'
   template: drupal
   sha256: 8f8b67b5a862ebe744a2fd4406e2e110ced81c9ecbf61d7413e403b02bb99894
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hwuU7yG7lWc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Five Planeswalkers, five origin stories. *Magic Origins* chronicles the growth of five iconic Planeswalkers through the cards, and this edition of Inside R&D dives into the stories of the set, the Planeswalkers, and designing the cards that tell their tales.
 
 * * *
 
 Today, we delve into the origins of Jace Beleren, Vryn's Prodigy. Where did Jace come from, and what led him to the famous plane of Ravnica?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hwuU7yG7lWc">Magic: The Gathering - Inside R&amp;D Magic Origins: Jace</a>
 
 * * *
 

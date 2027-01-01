@@ -258,11 +258,6 @@ render_recovery:
   labels:
   - Squadron Hawk
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7ctnm_bGz-U?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Brian Kibler's Caw-Go, 18 points</h2>
@@ -334,3 +329,5 @@ render_recovery:
   
 
 Worlds 2010 in Chiba, Japan started off very well for Brian Kibler. He was one of three players inducted into the Pro Tour Hall of Fame, and he started 9-0 on the weekend. The Standard deck that allowed him to ace the first day of competition was what he called "Caw-Go," a white-blue control deck that prominently features Squadron Hawk as a means of providing card advantage and stalling the ground. In a pinch, the 1/1 is even a win condition! Read full coverage of the World Championships in the [here](/en/events/2010/worlds10/theres-no-jace-like-guillaume).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7ctnm_bGz-U">Worlds 2010 Deck Tech: Caw-Go with Brian Kibler</a>

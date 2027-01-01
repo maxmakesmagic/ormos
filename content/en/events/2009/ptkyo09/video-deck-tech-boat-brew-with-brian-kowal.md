@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2013-07-06 03:06:23+00'
   template: aspx
   sha256: 7256798e81004c543189c0864d9dde5467b3b95f05d5946aec3207259325b34d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kq0JlU9Szx0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian Kowal, the designer of the Boat Brew (Red-white Reveillark) deck, shares his thoughts on the impact of the deck and how it got him back into **Magic**.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kq0JlU9Szx0">Pro Tour-Kyoto Deck Tech: Boat Brew</a>

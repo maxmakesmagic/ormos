@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ed9030897a70c529853e31c6a317f17105027a4b5b0b3d5b4df7490ea3fbc7d6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JIJl3LeyleM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ So this Prerelease Primer is more like a primer for people who have been to Prer
 If you like your Prerelease primers in video form, then this one is for you! Why read all those words when you can listen to all those words. And there are moving pictures!
 
 And if you want more than one video for your Prerelease prep, Gaby Spartz shared [6 Things to Know Before Your First MTG Prerelease](https://www.youtube.com/watch?v=VyLDVOMB7PU).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JIJl3LeyleM">MTG – Kaladesh Prerelease Guide: Everything You Need to Know!</a>
 
 1.  [*Kaladesh* Removal List](https://www.mtggoldfish.com/articles/kaladesh-removal-list) | MTGGoldfish | Sameer Merchant
 

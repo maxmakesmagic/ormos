@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2014-09-10 16:12:48+00'
   template: drupal
   sha256: 41b3cfa59b69d01746426c59a880e579908a0b241dd9891fd1535553113328e2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wHouiR3LnSU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This past weekend, we debuted the *Khans of Tarkir* teaser trailer to an eager audience at San Diego Comic-Con. Today, we debut it to the world.
 
 We'll be putting up a video of the rest of the *Magic: The Gathering* panel later. In the meantime, enjoy this glimpse into the world of Tarkir and start counting down the days until the first preview week, which begins September 1, 2014.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wHouiR3LnSU">Khans of Tarkir Teaser from SDCC</a>

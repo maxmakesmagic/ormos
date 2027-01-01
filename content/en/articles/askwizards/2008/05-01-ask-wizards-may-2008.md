@@ -151,11 +151,6 @@ render_recovery:
   - Stonehewer Giant
   - Maralen of the Mornsong
   occurrences: 119
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-M-GGdPxmhE
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:kenneth.nagle@wizards.com
@@ -215,7 +210,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>May 13, 2008</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q: </b>How do people in R&amp;D pronounce the hybrid mana symbols?<br> –Will, New Haven, CT</p>&#10;                  <p>&#10;                    <b>A: </b>From <b>Monty Ashley</b>, <b>Magic</b> Web Team:</p>&#10;                  <p>Will, that's an excellent question. As it turns out, not everyone in R&amp;D pronounces them the same way. We made up some cue cards of hybrid mana symbols and showed them to R&amp;D members to see how they'd pronounce them. Enjoy!</p>&#10;                  <div>&#10;                    &#10;                  </div>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>May 13, 2008</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q: </b>How do people in R&amp;D pronounce the hybrid mana symbols?<br> –Will, New Haven, CT</p>&#10;                  <p>&#10;                    <b>A: </b>From <b>Monty Ashley</b>, <b>Magic</b> Web Team:</p>&#10;                  <p>Will, that's an excellent question. As it turns out, not everyone in R&amp;D pronounces them the same way. We made up some cue cards of hybrid mana symbols and showed them to R&amp;D members to see how they'd pronounce them. Enjoy!</p>&#10;                  <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=-M-GGdPxmhE">How Do R&amp;D Members Pronounce Hybrid Mana Symbols?</a>                    &#10;                  </div>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

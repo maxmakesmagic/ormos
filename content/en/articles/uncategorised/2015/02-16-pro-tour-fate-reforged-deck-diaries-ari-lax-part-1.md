@@ -49,11 +49,6 @@ archive_source:
   template: drupal
   sha256: c2c9f5bb0cced010bfac390170dd79e5eaa70b18a23fc723c145de5478aed8d0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QxqLZTpTtN0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -67,6 +62,8 @@ render_recovery:
 *We asked these pros who to submit a journal entry to us every few days with what's in their Pro Tour deck box for that day. This included one (or sometimes more) decklists, along with some notes that highlight why the deck was currently their pick for the Pro Tour.*
 
 *One of these candidates—eighth-ranked Ari Lax—was highlighted in a video segment that aired on Saturday of Pro Tour* Fate Reforged*. You can watch that segment below:*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QxqLZTpTtN0">Pro Tour Fate Reforged Deck Diary with Ari Lax</a>
 
 *This week, we'll highlight one of the pros approached for the Deck Diary segment, leading up to Grand Prix Vancouver this weekend, which will feature the Pro Tour* Fate Reforged *Constructed format: Modern.*
 

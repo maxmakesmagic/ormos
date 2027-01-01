@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 8d3e3eb6c1ea160684baa36c6f7d598bb92827fbf8c56b4625019b54df96e09f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/T3uIk1E8fEM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/W7mlt_3GdPU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +78,8 @@ Nationals comes back! Everyone cheers! There are some other things in the announ
 
 Also, for more on the announcement, check out the interview Hélène Bergeot did with Magic Mics on this very topic, also out this morning:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T3uIk1E8fEM">Magic Mics Special Edition: Helene Bergeot Interview!</a>
+
 1.  > I'm very pleased to be able to say that Plane Shift: Kaladesh is coming on 2/16! [#mtgaer](https://twitter.com/hashtag/mtgaer?src=hash) [#wotcstaff](https://twitter.com/hashtag/wotcstaff?src=hash) [#kaladesh](https://twitter.com/hashtag/kaladesh?src=hash) [#dnd](https://twitter.com/hashtag/dnd?src=hash)
     >
     > — James Wyatt (@aquelajames) [February 6, 2017](https://twitter.com/aquelajames/status/828687342508519424)
@@ -103,6 +95,8 @@ Is it any surprise that Duke finds a black-green-based deck appealing? In this c
 1.  [The Entire *Kaladesh*/*Aether Revolt* Story/Lore Summary for *Magic: The Gathering*: Part 1!](https://www.youtube.com/watch?v=W7mlt_3GdPU) | The Mana Source | Wedge
 
 Wedge catches you up on the *Kaladesh* story arch, or at least a good portion of it. It does say Part 1, after all.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=W7mlt_3GdPU">MTG – The Entire Kaladesh/Aether Revolt Story/Lore Summary for Magic: The Gathering: Part 1!</a>
 
 1.  [The New Draft Metagame](http://www.hipstersofthecoast.com/2017/02/new-draft-metagame/) | Hipsters of the Coast | Brendan McNamara
 

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 69995ae1c3adfc8e73d978513166d3d75a4488aefdd079fbb67b82c3b752ed8f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NvY8DBmf6WA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BqEBfmfVcb8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -101,9 +91,13 @@ As you can probably tell, this is a cycle! Each color has a legend and a corresp
 
 Check out the Command Zone's video, well, right here.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NvY8DBmf6WA">RISHKAR'S EXPERTISE + Vial Smasher &amp; Thrasios Deck Tech | The Command Zone 140 | Magic Podcast</a>
+
 1.  Release the Gremlins | [LoadingReadyRun](https://www.youtube.com/watch?v=BqEBfmfVcb8&t=18s)
 
 Well, at least we'll be able to restart civilization in a few years...
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BqEBfmfVcb8">Official Aether Revolt Spoiler Card - Gremlin Time!</a>
 
 1.  Everything else to check out that had been published by the time the Daily Update was published.
 

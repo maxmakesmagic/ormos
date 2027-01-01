@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c793726a8087939e5441b86dfd9fbe8ddcfc2cdfa2476ae4c05e6d9792cc11db
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7kmNRFiaAkU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ I probably missed a few, but these will get you started toward discovering plent
 1.  [Mtg: Your Questions Answered! The 40K Q&A](https://www.youtube.com/watch?v=7kmNRFiaAkU) | Strictly Better MTG
 
 What's up, his 40,000 wizards? Strictly Better MTG just hit 40,000 subscribers on his growing channel, and he celebrated with a Q&A. I would celebrate with fancy hats. But that's just me.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7kmNRFiaAkU">Mtg: Your Questions Answered! The 40K Q&amp;A</a>
 
 1.  [*Commander 2016* & Ben Hayes](http://www.commanderinmtg.com/2016/11/18/e072-commander-2016-ben-hayes.html) | Commanderin' | Phil DeLuca, Nate Burgess, and Sean Whatson
 

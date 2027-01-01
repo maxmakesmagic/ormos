@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 4e120f12cdf59fee675a1955d5547bc9c33cb1343592fdaa03f523797d31b61e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4N2XTYIQF2I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JVF4G0lJ_QY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Vgj_SgSBmb8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -91,6 +76,8 @@ Continuing yesterday's discussion on FNM promos, we have two pieces of content t
 
 1.  [Fail Night Magic](https://www.youtube.com/watch?v=4N2XTYIQF2I) | Tolarian Community College | The Professor
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4N2XTYIQF2I">Fail Night Magic</a>
+
 # What You Might Have Missed This Weekend
 
 1.  [Standard: Do What You Want To](https://www.channelfireball.com/articles/standard-do-what-you-want-to/) | ChannelFireball | Brian DeMars
@@ -101,11 +88,15 @@ After reviewing the results of this past weekend's StarCityGames.com Open, DeMar
 
 Dev rewinds and reviews the Top 8 decks from this past weekend's StarCityGames.com Open. His constant surprise over the first-place deck is worth watching alone.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JVF4G0lJ_QY">Mtg: Top 8 Decks from the First Tournament of Hour of Devastation Standard!</a>
+
 1.  [My Roommate Is a Planeswalker: Sweet Dreams | SSN 2, Ep. 3 | *Magic the Gathering* & MtG Comedy](https://www.youtube.com/watch?v=Vgj_SgSBmb8) | Magic the Amateuring | Meghan Wolff and Maria Bartholdi
 
 And now for your daily dose of *Magic*-themed comedy.
 
 Okay, it's a bit less than a daily dose. So savor it when you can.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vgj_SgSBmb8">My Roommate is a Planeswalker: Sweet Dreams | SSN 2, Ep. 3 | Magic the Gathering &amp; MtG Comedy</a>
 
 1.  [The How and Where for Sightseeing in Kyoto](http://www.hareruyamtg.com/article/en/category/detail/150) | Hareruya English | Shuhei Nakamura
 

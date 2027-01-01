@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 5d787bc84a07719fe78fa7d6b5833e8cbd533982247ee4f8ae7a0415d539a8d3
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/k3yLuBsuwzk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -91,8 +86,7 @@ render_recovery:
 ---
 Pro Tour Philadelphia Top 8 member Sam Black shows off his Mono-Blue Infect deck in the new Modern format.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k3yLuBsuwzk">Pro Tour Philadelphia Deck Tech: Mono-Blue Infect with Sam Black</a>
 
 <section class="archive-deck" data-deck>
 <h2>Samuel Black</h2>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5262d262eab707bda0bba6dab94ef0e2da64e53b48322ba25ddc472429fec46e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Fhl4rt6S8vQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on J
 1.  [Top 10: Sphinx](https://www.youtube.com/watch?v=Fhl4rt6S8vQ)| Aether Hub | Nizzahon Magic
 
 Sphinxes are one of blue's most iconic creatures. Nizzahon takes an objective look at the ten greatest Sphinxes of all time based solely on competitive performance.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Fhl4rt6S8vQ">AMAZING Sphinx - MAGIC: THE GATHERING</a>
 
 1.  [The Viewer's Guide to Pro Tour *Hour of Devastation*](http://www.starcitygames.com/article/35520_The-Viewers-Guide-To-Pro-Tour-Hour-Of-Devastation.html) | StarCityGames.com | Jadine Klomparens
 

@@ -66,13 +66,10 @@ archive_source:
   captured_at: '2016-08-25 20:38:55+00'
   template: drupal
   sha256: 5df6066e7d5949997dd42eed23b1c856ebe3a8e2774783b360e4b9ec5b1ee585
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7TN0b8ik0B8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7TN0b8ik0B8">Access Magic: Eldritch Moon, Episode 1</a>
+
 ## Click to reveal
 
 ![](http://media.wizards.com/2016/ouhtebrpjwxcnw5_EMN/en_Z2nLZiWA1l.png)

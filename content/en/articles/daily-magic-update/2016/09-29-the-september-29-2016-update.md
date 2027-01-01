@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/9N1FF-xzheA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/UuCLvSAMNkM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on September 29, 2016. Today's Update is brought to you by a certified math doctor.
 
@@ -98,6 +93,8 @@ Sure, Prereleases are the best when you [open ridiculous pools.](https://twitter
 1.  [Magic Mics! New Rules, B&R Changes, and More!](https://www.youtube.com/watch?v=UuCLvSAMNkM&feature=youtu.be&a) | Magic Mics | Evan Erwin, Reuben Bresler, and Erin Campbell
 
 If you missed the show last night, then you missed *Magic*'s premier Wednesday-night talking heads show. In it, they discuss—well, you can read the title.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UuCLvSAMNkM">Pile On! New Rules, B&amp;R Changes, &amp; More!</a>
 
 1.  [Against the Odds: Braid of Fire](https://www.mtggoldfish.com/articles/against-the-odds-braid-of-fire) | MTGGoldfish | SaffronOlive
 

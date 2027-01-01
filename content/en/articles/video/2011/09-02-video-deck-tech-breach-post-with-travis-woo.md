@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b94fca3a70024c2c08fd40080137099b5e94b5829e33191cfff5875b3318d3c2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/gir2XLsuZO8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Brian David-Marshal talks with Travis Woo on his creative Twelvepost deck for the new Modern format that features Through the Breach trying to get a third-turn Emrakul, the Aeons Torn.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gir2XLsuZO8">Pro Tour Philadelphia Deck Tech: Breach-Post with Travis Woo</a>
 
 <section class="archive-deck" data-deck id="travis_woo">
 <h2>Travis Woo</h2>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 3fb17c0733a917f1a20dd22e04b3eb350792afc0f8971b89bf56f6f5acc47604
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ao0Z5RRxw4k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ But why only listen to one thing with Marshall's soothing voice? *Magic Online* 
 1.  [*Amonkhet* Draft Guide: Best Commons and Uncommons in Each Color for *Magic: The Gathering*!](https://www.youtube.com/watch?v=Ao0Z5RRxw4k&feature=youtu.be&a) | The Mana Source | Wedge
 
 Clocking in at just 10 minutes, this is a succinct list of the very best of the commons and uncommons you'll see once you start drafting. So if you only have time for a quick refresher before you start cracking packs, make it this 10-minute video.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ao0Z5RRxw4k">MTG – Amonkhet Draft Guide: Best Commons and Uncommons in Each Color for Magic: The Gathering!</a>
 
 1.  [Designing *Amonkhet* with Ethan Fleischer pt 1](http://www.commanderinmtg.com/2017/04/26/e091-designing-amonkhet-with-ethan-fleischer-pt-1-commanderin-mtg-podcast.html) | Commanderin' | Phil DeLuca, Sean Whatson, and Nate Burgess
 

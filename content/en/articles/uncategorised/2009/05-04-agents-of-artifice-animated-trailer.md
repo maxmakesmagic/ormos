@@ -50,11 +50,8 @@ archive_source:
   captured_at: '2013-02-20 11:53:37+00'
   template: aspx
   sha256: 2f44832290ebd12d71af95b96981ef13473f75f7f7bf844981ccc14a6e0aae5b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ap22337HqqU&hl=en&fs=1&rel=0&hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ap22337HqqU">Trailer for Agents of Artifice: A Planeswalker Novel</a>
+
 *   [More Information on *Agents of Artifice* by Ari Marmell](https://web.archive.org/web/20130120095344/http://www.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/agentsofartifice)

@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2017-08-16 17:47:53+00'
   template: drupal
   sha256: 4a9aad117f8e04aff55617aaef514748bedcde5ab8d0b4ef64ee7b9d788baadd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XGhek3IXAtM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XGhek3IXAtM">What I Love About Magic: The Art</a>
+
 * * *
 
 Love Magic art? Want to see more? Then check out [T*he Art of Magic The Gathering - Zendikar*](https://www.amazon.com/Art-Magic-Gathering-Zendikar/dp/142158249X/ref=pd_sbs_14_t_1?_encoding=UTF8&psc=1&refRID=3NQRY2J8KEGPVKTQCT5S), [*The Art of Magic The Gathering - Innistrad*](https://www.amazon.com/Art-Magic-Gathering-Innistrad/dp/1421587807/ref=pd_sbs_14_t_0?_encoding=UTF8&psc=1&refRID=3NQRY2J8KEGPVKTQCT5S), and [*The Art of Magic: The Gathering - Kaladesh*](https://www.amazon.com/Art-Magic-Gathering-Kaladesh/dp/1421590506).

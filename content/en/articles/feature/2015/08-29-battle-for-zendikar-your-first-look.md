@@ -66,16 +66,13 @@ archive_source:
   captured_at: '2016-06-08 18:43:50+00'
   template: drupal
   sha256: 8e22b1fe9f1fa118344851e5db2d1e75d554cda73c99c680126aac4056964f02
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1DTOBIGYV-Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/23/7d/237d2c7502a5c340f03b6ea1b0e5b177bacb318f391ee848a1f0c792cdacc170.png)
 
 Ahead of the set's October 2 release and September 26–27 Prerelease events, this weekend we hosted a spectacular *Battle for Zendikar* event at PAX Prime. Special guests Wil Wheaton and Ashly Burch (ably assisted by *Magic* R&D's Mark Rosewater and friends) unveiled a range of tantalizing titbits of information about the set. This included storyline details; a look at the set's mechanics and key cards; the return of Gideon, Ulamog, and full-art basic lands; plus an *extremely* special inclusion you'll find in some *Battle for Zendikar* boosters.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1DTOBIGYV-Y">Battle for Zendikar Trailer</a>
 
 Are you ready to face unnatural disaster and save Zendikar from the Eldrazi?
 

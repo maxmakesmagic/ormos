@@ -58,31 +58,16 @@ archive_source:
   captured_at: '2016-03-23 15:16:31+00'
   template: drupal
   sha256: a8af2817a4c480a80f19b9cdb531da82105a37b49cf38af3b9bab0f65931cae2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/noVYvdSqNEY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/h3SttY6kIoE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vQszfCSH1_A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4KbQPQj4xD8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HoX-UCk9ZQI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 All the stats you didn’t know you wanted to know about *Modern Masters* Weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=noVYvdSqNEY">Modern Masters Weekend: Inside the Numbers, Part 1</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h3SttY6kIoE">Modern Masters Weekend: Inside the Numbers Part 2</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vQszfCSH1_A">Modern Masters Weekend: Inside the Numbers Part 3</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4KbQPQj4xD8">Modern Masters Weekend: Inside the Numbers Part 4</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HoX-UCk9ZQI">Modern Masters Weekend: Inside the Numbers, Part 5</a>

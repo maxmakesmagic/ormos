@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: ed477e9aa6b9123be1ef9e0620020b8eb1f6b5f7d9b9dd204ed925cebd11289b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kH1jgswi2sk?list=PLyLzs6vB3Xk7u8L3xGBsM5wo8Ms5jUIxh
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ilboQtPOHgU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k0zCsBUV-j0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -91,6 +76,8 @@ If the Daily *Magic* Update is about anything, it's about highlighting cool thin
 
 Plus, they cover the Daily *Magic* Update and *Magic Story* Podcast, and I'm a sucker for people talking about me.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kH1jgswi2sk&amp;list=PLyLzs6vB3Xk7u8L3xGBsM5wo8Ms5jUIxh">Magic Community SPOTLIGHT! | The Command Zone 157 | Magic: the Gathering Commander/EDH Podcast</a>
+
 # After That, Read, Watch, or Listen to These
 
 1.  [1v1 Commander on *Magic Online*](http://puremtgo.com/articles/1v1-commander-magic-online) | PureMTGO | Jaroslava Stefankova
@@ -100,6 +87,8 @@ Plus, they cover the Daily *Magic* Update and *Magic Story* Podcast, and I'm a s
 1.  [MTG - The New Player's Guide To Planeswalker Decks for *Magic: The Gathering*](https://www.youtube.com/watch?v=ilboQtPOHgU) | Tolarian Community College | The Professor
 
 The Prof ([on his way to 300,000 subscribers, maybe?](#8)) reviews and explains Planeswalker Decks for the newer player, examining them as a starting point for building up a collection after learning to play. This video is most useful for players new to our world (and if that's you, hi! My name is Blake.), but if that's not you, it's a good video to pass on to your friends looking for on-ramps for the game.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ilboQtPOHgU">MTG - The New Player's Guide To Planeswalker Decks for Magic: The Gathering</a>
 
 1.  Rich Stein Continues to Do the Work of 12 People | Hipsters of the Coast
 
@@ -112,6 +101,8 @@ Keep it up, Rich. You can rest on Friday.
 I'm really enjoying these Top 10 videos from Nizzahon. The clear-cut criteria for the rankings makes it less about arguing which goes where and just sitting back and enjoying reliving the memories or discovering something new.
 
 Also, shout-out to Linvala for getting two versions of herself on the Top 10. Not even Avacyn could do that.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k0zCsBUV-j0">MTG Top 10: Angels</a>
 
 1.  [*Magic* Comes to Dreamhack](http://magic.tcgplayer.com/db/article.asp?ID=13945&writer=Corbin+Hosler&articledate=5-10-2017) | TCGPlayer | Corbin Hosler
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 18:36:46+00'
   template: aspx
   sha256: 58a6be51d69d39da92e974d2203d88ff46cb4886087bc99c98056900adf88aa7
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/v_KH4mRqgzc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 **Magic Online** Champion Reid Duke discusses his approach to *Dark Ascension/Innistrad* Booster Draft.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v_KH4mRqgzc">Pro Tour Dark Ascension: Drafting with Reid Duke</a>

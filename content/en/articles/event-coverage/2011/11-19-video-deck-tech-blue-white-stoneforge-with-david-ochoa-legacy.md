@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-17 22:04:48+00'
   template: drupal
   sha256: 91afcba672a13973d1026678f7304c36920054726435fe0c089c7c623e5ecf17
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/aNYO6ori5Jo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 US National Team member David Ochoa shows off his Legacy deck used in the three-person team rounds at Worlds. With such a huge card selection to pick from, Ochoa focused on the best blue and white cards throughout the history of the game.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aNYO6ori5Jo">2011 Worlds Deck Tech: Blue-white Stoneforge with David Ochoa (Legacy)</a>

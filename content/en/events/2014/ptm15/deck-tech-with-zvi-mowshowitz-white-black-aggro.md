@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2016-05-07 09:51:46+00'
   template: drupal
   sha256: fc52628e2515e59eef047bfdbc20ba108814af22301a9661886dbb0974b9bfc0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/CofpCQvO8nY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Follow along as Zvi Mowshowitz breaks down his White/Black Aggro standard constructed deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CofpCQvO8nY">Pro Tour Magic 2015: Deck Tech with Zvi Mowshowitz - "White/Black Aggro"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

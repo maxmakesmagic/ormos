@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 300fb95a304a3548c33c46c28751ac321c84b692a6cd09db1957fb5799cb521a
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LPSBGhalqug&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,9 +79,9 @@ render_recovery:
   - Wolfir Avenger
   occurrences: 22
 ---
-Zac Hill interviews Sam Black, the deck designer for Team StarCityGames Black's deck that performed extremely well in the Block Constructed rounds at Pro Tour *Avacyn Restored*. 
+Zac Hill interviews Sam Black, the deck designer for Team StarCityGames Black's deck that performed extremely well in the Block Constructed rounds at Pro Tour *Avacyn Restored*.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LPSBGhalqug">Pro Tour Avacyn Restored Deck Tech: Spirits with Sam Black</a>
 
 <section class="archive-deck" data-deck>
 <h2>Sam Black</h2>

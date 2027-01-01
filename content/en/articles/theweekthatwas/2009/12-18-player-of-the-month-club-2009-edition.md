@@ -272,11 +272,6 @@ render_recovery:
   - Vampire Nighthawk
   - Ninja of the Deep Hours
   occurrences: 282
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ju_LZGBN5qU&hl=en_US&fs=1&rel=0&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -371,7 +366,7 @@ Luis's success would continue at the next Pro Tour—he would get as far as the 
 
 It was the most amazing moment I have ever had the opportunity to witness from the vantage of the webcast booth. Gabriel Nassif was [looking down the barrel](/en/events/2009/ptkyo09/quarterfinals-ridiculous) of a Quarterfinal exit against Matteo Orsini-Jones. He drew his card and placed it face down in front of him without looking at it. He proceeded to fiddle around with his lands and announced, "I'm preparing my Cruel Ultimatum mana."
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
 
 It was worth a chuckle as he said it, but that chuckle quickly gave way to raw-throated screams of amazement as the card Gab had drawn turned out to be the one he predicted. It was **Magic**'s version of The Called Shot. I think it is more amazing than Craig Jones' Lightning Helix simply because he came back from the brink of elimination, not only to win the match but to hoist the trophy and win $40,000 in the process. To do so he had to best none other than LSV—easily the hottest **Magic** player on the planet at the time they played—to do it. Gab must have taken a little of Luis Scott-Vargas' mojo in the process, because he promptly turned around and won [Grand Prix–Chicago](/en/events/2009/gpchi09/two-victories-in-a-row-for-gabriel-nassif)—triumphing over a 1200-person Legacy field—just one week later and surged into an early lead for the Player of the Year title. 
 

@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2014-04-13 14:24:59+00'
   template: aspx
   sha256: 303a1269c6a64fae411170bfc0f4cf49c4a5c539006ba63534976fb53d41b4ec
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/EgGur-uwA_A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,9 +69,9 @@ Brace yourself for a trip to the largest **Magic: The Gathering** tournament of 
 
 </div>
 
-Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
+Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)).
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EgGur-uwA_A">Walking the Planes, Episode 15: "Vegas Baby"</a>
 
 * * *
 

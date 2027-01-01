@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: e72e7645186290c4c195f0c9fd5b5fb07532178c579f8fe828305ff7b5e36460
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/axPPHurTKj8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -81,9 +76,9 @@ render_recovery:
   - Spellskite
   occurrences: 22
 ---
-Croatia National Team member Stjepan Sučić shares his Standard deck with Brian David-Marshall that ended up being an excellent metagame choice, powering them to a No. 1 seed after Day One and Day Two. 
+Croatia National Team member Stjepan Sučić shares his Standard deck with Brian David-Marshall that ended up being an excellent metagame choice, powering them to a No. 1 seed after Day One and Day Two.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=axPPHurTKj8">World Magic Cup 2012 Deck Tech: Mono-Green Infect with Stjepan Sučić</a>
 
 <section class="archive-deck" data-deck>
 <h2>Stjepan Sučić – Standard</h2>

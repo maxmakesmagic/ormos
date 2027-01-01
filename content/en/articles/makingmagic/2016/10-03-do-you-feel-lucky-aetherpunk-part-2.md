@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: ffad7872c272ceab09e66adc3d1d5f00559dc0df9d830270b2325d896d1cd6ab
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/o6y3dypBGPg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -95,6 +90,8 @@ In *Shadows over Innistrad*, we tried out a new evasive ability called skulk (cr
 ![](https://i.ormos.uk/4c/84/4c842e4d5e06f0003b25dd42c3cabb1ab3233e22577bb16998213cdd38afeb3b.png)
 
 Originally, all energy cards both gave and used energy. As we played around with Limited, we realized that we needed to provide a little more access to energy. These cards are the few cards in the set that give you energy without also having a way for you to spend it. These cards all have a basic effect that is useful even if you don't care about the energy and are all geared toward Limited play. For those curious, we have no cards with a way to spend energy without a way to acquire it. (Well, the audience at "[PAX Invents the Card](https://www.youtube.com/watch?v=o6y3dypBGPg)" at PAX West made one, but that's it.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o6y3dypBGPg">Magic at PAX - Pax Invents the Card</a>
 
 # Glint-Nest Crane
 

@@ -58,22 +58,7 @@ archive_source:
   captured_at: '2021-11-29 06:45:02+00'
   template: drupal
   sha256: efad3a635d788e59cc2556e5663df45d99c2e4c42f3577e4873f532706cf3fba
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/xJUh0xBtjsA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/uI9J4dufaGk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/TqekZ82q3ic
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Last year at the [Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) , sixteen of the game's best players battled it out for big prizes, eternal glory, and a much-coveted trophy. Just like this year, the players got to play six rounds of Booster Draft and six rounds of Constructed, followed by a Top 4 playoff. With sixteen of the game's best players packed into a single tournament, we saw top-level *Magic* in every single match. We witnessed incredible bluffs, full usage of all available information, impressive timing, creative uses of cards, and many more reasons why they were considered the sixteen greatest players of that year.
 
@@ -83,22 +68,19 @@ Enjoy!
 
 ### Juza tries to bluff Finkel (M13 draft)
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xJUh0xBtjsA">2012 Players Championship: Round 7</a>
 
 In this match, Juza attacked with a 1/1 token (which grew into 2/2 due to [Duty-Bound Dead](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duty-Bound+Dead)) right into Finkel's 2/3 flying creature. This is a play that could only happen at a top-level event. Finkel knows that Juza wouldn't just throw away his creature for no reason. Indeed, Juza could have [Crippling Blight](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Blight), [Kindled Fury](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindled+Fury), or [Flames of the Firebrand](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Firebrand) to punish Finkel for blocking. Nevertheless, Finkel, being the master that he is, recognized that Juza had a great opportunity to bluff those cards, as Juza would only risk losing a 1/1 that wouldn't affect the game anyway due to Finkel's fliers. Finkel, being the master that he is, saw right through Juza's ploy, took the 1/1's attack, and won that game.
 
 ### Finkel Mana Leaks into three untapped lands (Modern)
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uI9J4dufaGk">2012 Players Championship: Round 10</a>
 
 In this video, Iyanaga cast [Lightning Bolt](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) with [Temple Garden](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden), [Stomping Ground](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground), and [Arid Mesa](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) untapped. Finkel had a [Mana Leak](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) in hand. Typically, [Mana Leak](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) wouldn't do much in that position. However, all players had access to each other's Modern decklists beforehand (and the same will be true for the players this weekend). This full information allowed an incredible play that wouldn't be possible otherwise: Finkel, armed with knowledge of Iyanaga's decklist, knew that Iyanaga didn't have a land left in his deck to get with [Arid Mesa](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa), and recognized that this turned his [Mana Leak](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) into a viable counter. It was truly a case of full information pushed to the extreme.
 
 ### Juza and Kibler give a masterclass in timing and all the possible uses for their cards (Modern)
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TqekZ82q3ic">2012 Players Championship Round 11</a>
 
 Game 3 of this match between Juza and Kibler was possibly one of the best games at the entire tournament last year. Watching the entire game is wholeheartedly recommended if you have the time. But for the sake of brevity, let's stick to turns one through five, during which both Juza and Kibler made excellent decision after excellent decision. Specifically, they went against established timings and card uses.
 

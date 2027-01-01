@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-18 01:37:46+00'
   template: contentful
   sha256: ab332649e5ad9e721e456862f2022103becb4ea74da38dd9183d9fd52b5a36a4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SDhmRwPpd_c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We're excited to announce the soft launch of *Spellslingers*, a digital collectible card game taken right from the *Magic: The Gathering* multiverse.
 
@@ -88,6 +83,8 @@ We're excited to announce the soft launch of *Spellslingers*, a digital collecti
 ## Pick Your Hero. Win Your Way.
 
 *Spellslingers* shines the spotlight on some of *Magic*'s most iconic characters, bringing them to life in a new visual style all their own.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SDhmRwPpd_c">Magic Spellslingers Official Trailer</a>
 
 Decks are built around one of sixteen playable Spellslinger characters (with more to come in future updates), each with their own personality, playstyle, and unique abilities. When you unlock a new Spellslinger, you'll immediately gain access to their 30-card starter deck and can jump into matches right away. When you're ready, customize your deck or build a new one from the ground up using cards from your collection. Once you've got your deck tuned up, form or join a team to share your list with friends, or trade for materials to craft new cards.
 

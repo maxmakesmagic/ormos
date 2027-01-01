@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2022-01-17 08:13:41+00'
   template: drupal
   sha256: f4f1df677ee7f39f7b063c9e5806044daa75136862676a0dc70cd18cdbbc24f3
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/QTdXnhpzSyYamp;hl=en_USamp;fs=1amp;
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <table><tbody><tr><td></td></tr><tr><td><b>UPCOMING SEASON</b></td></tr></tbody></table>
 
@@ -83,9 +78,9 @@ Pro Tour ***Magic** 2015* in Portland
 
   
 
-Qualifier tournaments are where the game really gets serious. The excitement level is high and the stakes are even higher. Players the world over converge with a common goal in mind -- an invitation to the Pro Tour, which could include an airplane ticket to the next Pro Tour location. 
+Qualifier tournaments are where the game really gets serious. The excitement level is high and the stakes are even higher. Players the world over converge with a common goal in mind -- an invitation to the Pro Tour, which could include an airplane ticket to the next Pro Tour location.
 
-amp;hl=en\_USamp;fs=1amp;">-->
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>
 
 Pro Tour Qualifiers are one-day tournaments offering invitations to the next Pro Tour stop. Formats are varied at Pro Tour Qualifiers, with Constructed and Limited formats seeing action during different seasons. The format is roughly associated with the upcoming Pro Tour. There are also a limited number of Pro Tour Qualifier tournaments run on **Magic Online**. 
 

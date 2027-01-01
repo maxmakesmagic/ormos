@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2022-06-28 06:01:54+00'
   template: drupal
   sha256: 1c0c673c18dec678b4236ee94699f2bee9599cc153c2fd2ac3704c5dcbc250e2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/JUw548TUbX0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,3 +69,5 @@ Hey there, Planeswalkers! It's me, Mr. The Wizard. Welcome to my neighborhood! T
 </div>
 
 Follow Walking the Planes on Twitter! - [@WalkThePlanes](http://www.twitter.com/walktheplanes)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JUw548TUbX0">Walking the Planes, Episode 23 at GP Philadelphia: "Mr. The Wizard's Neighborhood"</a>

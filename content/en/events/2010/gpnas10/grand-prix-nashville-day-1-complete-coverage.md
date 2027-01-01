@@ -223,11 +223,6 @@ render_recovery:
   - Horizon Spellbomb
   - Etched Oracle
   occurrences: 805
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/d9SqhPzruMI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <ul>&#10;        <br>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#140">Feature Match Round 10</a>: <div>Larry Waymon vs. Brian Kibler</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#130">Feature Match Round 9</a>: The Quick and the Dead <div>Sam Stoddard vs. Conley Woods</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#120">Feature Match Round 8</a>: <div>Josh Ravitz vs. Luis Scott-Vargas</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#115">Saturday, 8:15 p.m.</a>&#10;          <div>An Eye on Worlds</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#110">Feature Match Round 7</a>: <div>Martin Juza vs. Caleb Durward</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#100">Feature Match Round 6</a>: <div>Patrick Chapin vs Kyle Boggemes</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#90">Sunday, 7:36 p.m.</a>: <div>The Magic Mom, Megan Holland</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#80">Feature Match Round 5</a>: Flashing the Blast <div> Tom Martell vs. Kazuya Mitamura</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#70">Photo Essay</a>: <div>Faces in the Crowd</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#60">Video Feature</a>: <div>Who Will Win POTY?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#50">Feature Match Round 4</a>: <div>Sam Black vs. Gerry Thompson</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#40">Saturday, 2:00p.m.</a>: <div>Corrupting America's Youth: An Interview with Zac Hill</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#30">Feature Match Round 3</a>: &quot;It's not a misplay if it's illegal.&quot; <div>Osyp Lebedowicz vs. Jon Sieber</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#20">Saturday, 11:00a.m.</a>: <div>Scars of Mirrodin Limited with Brad Nelson</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Marc Calderaro</i>&#10;          </div>&#10;          <a href="#10">Feature </a>: <div>Learn to Weather the Coming Storm</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/nashville10/grand-prixnashville-event-information"> Info </a> : Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1156,6 +1151,8 @@ The Engine proved to be too much. Though Thompson worked on sneaking attacks thr
 *   ### Video Feature – Who Will Win POTY?
 
      *by Bill Stark*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d9SqhPzruMI">Grand Prix Nashville - Who Will Win POTY?</a>
 
 * * *
 

@@ -67,26 +67,6 @@ archive_source:
   template: contentful
   sha256: 1ab1ba3c4f15ca64229fd0a649b23fbc97a5ce68bdaeee20d4b87839a2c67fca
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/E-XOEWFQamI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8T8hrORB1ws
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QtYWZ6yxJeo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SZp1orxuWfk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -102,6 +82,8 @@ Welcome to Strixhaven University. It's a new setting for *Magic*, full of tests,
 And in *Magic* terms, that of course means tons of brand-new cards! And Prerelease weekend is the first place you can get your hands on them. What can you expect from Prerelease weekend, and how can you be a part of it? Let me tell you all about it!
 
 If you prefer watching to reading, you can find out more by watching this video on my YouTube channel, Good Morning *Magic*, here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E-XOEWFQamI">Strixhaven Prerelease Primer: A Guide to Building Your Sealed Deck! | Good Morning Magic</a>
 
 Otherwise, continue to peruse the pages of this guide for all the tips you're looking for. Study up!
 
@@ -258,6 +240,12 @@ While you're at your store to pick up Prerelease Packs, you can also buy other t
 # The Mechanics of *Strixhaven*
 
 *Strixhaven* has plenty of mechanics, like pulling cards from outside the game with Lessons and the new keyword magecraft. How do they work? Check out these mechanics videos created by Matt Tabak!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8T8hrORB1ws">Strixhaven First Look: Learn and Lesson</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QtYWZ6yxJeo">Strixhaven First Look: Magecraft</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SZp1orxuWfk">Strixhaven First Look: Modal Double-Faced Cards</a>
 
 # The Final Exam
 

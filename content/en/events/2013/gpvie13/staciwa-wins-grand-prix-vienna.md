@@ -186,21 +186,6 @@ render_recovery:
   - Johan
   - Whip of Erebos
   occurrences: 618
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LJL_HSsmxvk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cOwl3oCpRQ8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/e6Fl6iIVmwY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/2c/ac/2cac02cb42cc28473652ae548dca01b27dfdf54d528ed6c5003945d947b478b3.jpg) 
 
@@ -245,10 +230,11 @@ Until next time, we say good bye and ... Congratulations to Marcin Staciwa, cham
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpvienna">Tweets about #gpvienna</a></div><div><a href="http://twitter.com/#search?q=%23gpvienna"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LJL_HSsmxvk">Grand Prix Vienna Final: Robin Dolar vs. Marcin Staciwa (Standard)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cOwl3oCpRQ8">Grand Prix Vienna Semifinals (Standard)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e6Fl6iIVmwY">Grand Prix Vienna Quarterfinals (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.twitch.tv/magic/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Vienna provided by Tim Willoughby, Raphael Levy, Rich Hagon, and Steven Leeming at <a href="http://www.twitch.tv/magic/">twitch.tv/magic</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

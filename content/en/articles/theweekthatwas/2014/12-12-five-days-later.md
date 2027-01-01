@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-06-28 13:12:59+00'
   template: drupal
   sha256: 70f31e3ff2a1a7b5fab13c41010b1bf6e0188ce15c6c17750acab5d365d8e52f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/EGTG2hVNNp4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There was no result from the Top 4 of the [World Championship](/en/events/2014/legacy-daily-2014-11-22/legacy-daily) that wasn't going to be stupendous. The last two winners of the title were facing off in one bracket while a Pro Tour Hall of Famer squared off with one of the least known players, in the midst of a breakout finish, in the other. Patrick Chapin had declared that winning [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) was his PTQ for Worlds and he was out in front of the field from the crack of the first packs.
 
@@ -121,3 +116,5 @@ As we waited to go live with the results from the match, we had graphics ready f
 *Denmark*
 
 Both Rich and I were able to do the wrap for the tournament without wearing a horse head and tutu by virtue of both of our personal rooting interests getting knocked out in the semifinals of the event, but we did both agree that England and the US put up performances that we could take great national pride in. Watching David Inglis realize he had qualified for the first Pro Tour of his career was certainly an emotional moment, and I am excited to renew the discussion of doing the wrap with a horse head from Washington, DC, in February.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EGTG2hVNNp4">Worlds Week 2014: Looking Back</a>

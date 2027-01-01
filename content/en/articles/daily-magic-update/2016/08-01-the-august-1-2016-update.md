@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 09b06f2766603b3670c6bd862d88295b9090d687e296bc833c14e82416788f53
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3IKvp2gEEmk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -116,6 +111,8 @@ New sets mean new cards for cubes, Commander decks, and the like. Abe covers all
 1.  [Black-Green Delirium Standard Deck Tech for *Magic: The Gathering*!](https://www.youtube.com/watch?v=3IKvp2gEEmk) | The Mana Source | Wedge
 
 Looking for a list to make delirium hum? Want your [Grim Flayer](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer)s to always be 4/4s and your opponents to be nervously looking at your graveyard? Check out this primer and decklist from Wedge.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3IKvp2gEEmk">MTG – G/B Delirium Standard Deck Tech for Magic: The Gathering!</a>
 
 1.  [Much Abrew about Nothing: Thing Ascension (Modern)](http://www.mtggoldfish.com/articles/much-abrew-about-nothing-thing-ascension-modern) | MTGGoldfish | SaffronOlive
 

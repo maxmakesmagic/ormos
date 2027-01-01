@@ -57,16 +57,13 @@ archive_source:
   captured_at: '2022-04-14 15:07:05+00'
   template: drupal
   sha256: 83cd8c9e49b03725a4b708c993cf9ed111e4039aaea67d54c61109f60656b725
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tpOySUK3Vdc?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Magic: The Gathering* *Arena* is throwing open its doors—and you're invited.
 
 Starting next week on September 27, anyone who would like to play *MTG Arena* can simply [download](https://web.archive.org/web/20180919000000/https://magic.wizards.com/en/mtgarena) the game and battle. As we move into Open Beta, we have a host of updates, including *Guilds of Ravnica*, codes in tabletop product, and play improvements.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tpOySUK3Vdc">Magic: The Gathering Arena - Open Beta Announce Trailer (Official)</a>
 
 Here's what's going to happen over the next few days:
 

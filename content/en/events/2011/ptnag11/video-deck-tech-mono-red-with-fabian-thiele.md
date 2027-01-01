@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: f956d995310f8603fb970ab611b5b009cb8fc4305a315560d3b3ab6ecb7e8655
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tlemmG3YurE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -78,9 +73,9 @@ render_recovery:
   - Vulshok Refugee
   occurrences: 16
 ---
-Germany's Fabian Thiele shows off his Mono-Red Block Constructed deck that helped him to the top of the Day One standings. This is Thiele's second Pro Tour, his first being a 20th-place finish at Paris in February. 
+Germany's Fabian Thiele shows off his Mono-Red Block Constructed deck that helped him to the top of the Day One standings. This is Thiele's second Pro Tour, his first being a 20th-place finish at Paris in February.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tlemmG3YurE">Pro Tour Nagoya Deck Tech: Mono-Red with Fabian Thiele</a>
 
 <section class="archive-deck" data-deck>
 <h2>Fabian Thiele - 21 points</h2>

@@ -89,11 +89,6 @@ render_recovery:
   - Sword of Fire and Ice
   - Sword of Light and Shadow
   occurrences: 27
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1T1s47zizNI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -143,10 +138,9 @@ That was it for my main event. Fortunately, there were plenty of old friends in 
 
 After our eight-person draft, in which I went 2–1 with Red-Green Storm, we played a couple of five-player games of Commander. We tried out their variant called Bang Commander for one of those games and it was interesting enough that it warranted mentioning here. The variant is reminiscent of popular party games [Mafia](http://en.wikipedia.org/wiki/Mafia_%28party_game%29) or Werewolf. One player is randomly selected as The Sheriff and that is revealed to all players. The other roles are all played in secret. There is a deputy who has to keep the Sheriff protected, two outlaws who need to kill the Sheriff to win, and a renegade who wins if he or she is the last player standing. My recollection is a little less than crystal clear of all the subtleties of the rules, but it was [a fun variant](/en/articles/seriousfun/2013/03-12-battle-prowess-2) to try and I am eager to try it out in an established Commander environment in need of a political shakeup. 
 
-Check out this slideshow from the event if you want to get a real sense of just how big this tournament was. Pro Tour photographer extraordinaire [Craig Gibson](https://web.archive.org/web/20130723202511/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Craig%20Gibson) does not normally ply his trade at a Grand Prix, but when he does it is for the largest card game tournament of all time. 
+Check out this slideshow from the event if you want to get a real sense of just how big this tournament was. Pro Tour photographer extraordinaire [Craig Gibson](https://web.archive.org/web/20130723202511/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Craig%20Gibson) does not normally ply his trade at a Grand Prix, but when he does it is for the largest card game tournament of all time.
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1T1s47zizNI">Grand Prix Las Vegas: A Look Back</a>
 
 ### Hall of Fame Season
 

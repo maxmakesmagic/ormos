@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 16:42:48+00'
   template: aspx
   sha256: 834f36fd6d7b3d7ba58d92657d0adf656b9357b510b58988253d71bb4a28cc07
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SG0HVmZAbjc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Richard Bland of England shares his Modern deck from Day Three at the **Magic** World Championships that helped him rally from a slow start to be in Top 8 contention. Bland's Zoo build attacks other Zoo decks with a deck that harkens back to Brian Kibler's Pro Tour Austin-winning creation. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SG0HVmZAbjc">2011 Worlds Deck Tech: Bigger Zoo with Richard Bland (Modern)</a>

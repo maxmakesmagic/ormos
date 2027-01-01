@@ -57,15 +57,10 @@ archive_source:
   captured_at: '2024-05-18 01:24:52+00'
   template: contentful
   sha256: 5e2443ccd9e181048b8de772263395f8d1bdfe6ca72096b5b4779ce9dcbcf72b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vPQD3hWDnGM
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vPQD3hWDnGM">Alchemy: Phyrexia Full Set Preview with Amazonian | #MTGPhyrexia | MTG Arena</a>
+
 The Phyrexians are coming, and more of the Great Work is delivered unto *MTG Arena* on Tuesday, February 28.
 
 ![Alchemy: Phyrexia logo](https://i.ormos.uk/9e/52/9e52d93612a9180b2bd6249b08b8cd87a37c75ec632246fdfa66dff058f53894.png)

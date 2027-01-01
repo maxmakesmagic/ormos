@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2017-10-30 13:36:04+00'
   template: drupal
   sha256: 413253ed285c2f187461928f073c00bd038539b8b38c482d82e9079d0619574b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/C9ew4czgd-A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 After ten rounds, there was one team left at undefeated. Matt Sperling, Dave Williams, and fourth-ranked Paul Rietzl. These three are no strangers to success individually, and as a team has finished in both first and second place in only three outings.
 
 Learn a bit more about these three, and what the “Scottsdale Foundation” thing even means. The trio also waxes about their love of Team Draft—which they’re hoping to do in the Top 4 this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=C9ew4czgd-A">Spotlight on Team Scottsdale Foundation</a>

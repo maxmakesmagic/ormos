@@ -91,11 +91,6 @@ render_recovery:
   labels:
   - here
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/VcraRnFtWLE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -182,7 +177,7 @@ In typical little brother fashion Cory brought Brad down to earth the other day 
 
 "Me? *Zero*," confessed Brad before adding his brother's results: "Him? *Two*!"
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VcraRnFtWLE">Worlds 2009: Magic Brothers in Arms</a>
 
 With all of that on his plate in the coming weeks he couldn't possibly find time for any more Grand Prix beyond the two in North America that he has circled in indelible markers on his calendar ... right?
 

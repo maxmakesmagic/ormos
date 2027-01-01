@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-11 08:58:33+00'
   template: drupal
   sha256: 3604546fff10047d3a7b1779e3bd75613d6a5104d264472809b3cfb1c645fc86
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/UiyMsFcCbTk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The *Magic Online* 2014 Community Cup is coming up quickly. On September 12–14, the Community Team will face off against Team Wizards in a futile attempt battle to keep the Erik "Hamtastic" Friborg Memorial Trophy for itself.
 
@@ -94,6 +89,8 @@ Five cards, the ingredients for the Ironroot Chef format, will be selected by *M
 In addition to playing three rounds of Swiss with these decks, teams will also receive points from a judge panel for deck creativity and the use of the ingredients. Each deck will receive 0–5 points from each of three judges, and these additional points will be added to each team's score. Match wins are 3 points, but a flavor home-run also matters a ton, since there's a maximum of 15 points that each deck earns through the judges—so teams will need to find the right balance between creative use of the ingredients and power level!
 
 You can see a sample of how these decks will be graded in last year's Ironroot Chef coverage.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UiyMsFcCbTk">Magic Online Community Cup 2013: Ironroot Chef Judgment</a>
 
 # Eight-Booster Sealed (Saturday)
 

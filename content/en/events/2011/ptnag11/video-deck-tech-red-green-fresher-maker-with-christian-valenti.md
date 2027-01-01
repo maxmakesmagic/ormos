@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 76f01993a33963a9bea1d01731810eb492953770d8f03a4a8d7e2fa70acc06bb
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/e1p5ZgdqCxc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -85,9 +80,9 @@ render_recovery:
   - Vulshok Refugee
   occurrences: 25
 ---
-Calling back to the original *Mirrodin* block, Christian Valenti discusses his deck choice with Brian David-Marshall that for the *Scars of Mirrodin* Block Constructed rounds at Pro Tour Nagoya. 
+Calling back to the original *Mirrodin* block, Christian Valenti discusses his deck choice with Brian David-Marshall that for the *Scars of Mirrodin* Block Constructed rounds at Pro Tour Nagoya.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e1p5ZgdqCxc">Pro Tour Nagoya Deck Tech: Red-green Fresher-maker with Christian Valenti</a>
 
 <section class="archive-deck" data-deck>
 <h2>Christian Valenti</h2>

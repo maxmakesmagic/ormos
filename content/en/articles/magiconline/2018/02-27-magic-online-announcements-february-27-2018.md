@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2021-10-25 08:19:31+00'
   template: drupal
   sha256: 8c3b8d729b3558c207ddd71771088f32aa152bad469d64ce212a16feafb434b7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -144,6 +139,8 @@ Legacy Cube runs February 28 through March 16, and can be found in the Limited L
 Tonight (Tuesday, February 27) brings another episode of Team Modern Super League! Watch some of your favorite streamers and *Magic* personalities battle it out with a delightful array of Modern decks to see which team truly is the most super.
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 * * *
 

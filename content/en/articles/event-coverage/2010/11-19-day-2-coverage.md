@@ -49,11 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 14
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/HvcYfDMB4uk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
   
 
@@ -347,6 +342,8 @@ He just shrugged, turned everything sideways and said, "I lose; it's not enough.
 *   ### Video Feature – "The End of a Japanese Era?"
 
     *by Bill Stark*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HvcYfDMB4uk">Grand Prix-Nashville: What does it mean a non-Japanese player may win POY?</a>
 
 * * *
 

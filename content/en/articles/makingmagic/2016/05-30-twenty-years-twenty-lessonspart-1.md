@@ -75,11 +75,6 @@ archive_source:
   template: contentful
   sha256: 0d8284d6164c6b8147c9dcf0ec30e98b140f23be27f1574a7ba1306e0ac4419d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QHHg99hwQGY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -89,6 +84,8 @@ render_recovery:
   occurrences: 1
 ---
 There's a convention held once a year called the Game Developers Conference, which is the largest convention in the world on the creation of games. True, it tends to focus on video games, but analog games get a little representation. In fact, this year I was one of those representatives. I gave a speech about the many lessons I've learned during the 20 years I've spent designing the same game. If you would like to see my speech in actual speech form, you can click on the video below and watch it (it's about an hour long), but if you're the kind of person who prefers reading over listening (or you just don't have an hour to spare), I'm going to turn my speech into a three-part column. I hope you enjoy it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QHHg99hwQGY">'Magic: the Gathering': 20 Years, 20 Lessons Learned</a>
 
 # Twenty Years, Twenty Lessons
 

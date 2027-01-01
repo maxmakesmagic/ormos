@@ -66,32 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:41:29+00'
   template: contentful
   sha256: 52e3ca68fcacfb4c13bf9bf1f78fa4b45afb23a26273ea8408f07b6aa0701962
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ex4ClzZ3oBM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z-iK2uSjqhA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fACL7SkHSyU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cg7yAO241TM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qWBi94kKrUE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 After years away, we're finally home.
 
@@ -100,6 +75,8 @@ A world of heroes. A world of legends. A world of history.
 Dominaria.
 
 Welcome back.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ex4ClzZ3oBM">Dominaria Trailer</a>
 
 Dominaria is where the majority of *Magic* took place during its first several years. Since then, we've spent a ton of time plane-hopping and visiting wonderful new worlds. And while there's plenty of wonder out there in the Multiverse, there's nothing quite like coming back to where *Magic* all began and seeing what's changed—and for our 25th anniversary, no less!
 
@@ -241,6 +218,14 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 *Dominaria* has its own mix of mechanics, some new, some returning, and some crazy. (I'm looking at you, Sagas!)
 
 Fortunately, we have you covered. Here are some videos that walk you through how all these mechanics work:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z-iK2uSjqhA">Dominaria Spotlight: Sagas</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fACL7SkHSyU">Dominaria Spotlight: Historic</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cg7yAO241TM">Dominaria Spotlight: Kicker</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qWBi94kKrUE">Dominaria Spotlight: Legendary Sorcery</a>
 
 # Welcome to Dominaria
 

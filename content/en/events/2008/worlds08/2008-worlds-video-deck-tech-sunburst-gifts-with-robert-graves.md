@@ -42,11 +42,8 @@ archive_source:
   captured_at: '2013-07-23 21:12:20+00'
   template: aspx
   sha256: 9b25df0281c64548d241986e76d816a1a37c37990c03ab8b0b1db375c0d1c124
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WN1oDvakoS8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Fresh of his second-place finish at the Winter King Extended tournament, Robert Graves shows off his Sunburst Gifts concoction.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WN1oDvakoS8">2008 Worlds Deck Tech: Sunburst Gifts in Extended</a>

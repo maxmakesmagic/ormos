@@ -66,11 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JYKLeJjToYM?start=2485
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 I hope you enjoyed the webcast of [Pro Tour *Fate Reforged*](/en/articles/event-coverage/undated/pro-tour-fate-reforged) as much as we enjoyed bringing it to you. It's three days of wall-to-wall action, with sixteen rounds of Swiss play culminating in an eight-player elimination bracket for one of the rarest titles in all of *Magic*—Pro Tour Champion. Even making the Top 8 is a huge accomplishment, as you can see when people start racking up a handful of such finishes inspires talk of Hall of Fame legacies.
 
@@ -612,6 +607,8 @@ Yam (who qualified via PTQ in China) was the reverse of Huang, with a spectacula
 # 16th Place—Austin Bursavich (USA)
 
 Bursavich was one of the overnight leaders after Day One with a perfect 8-0 record, but he only won three matches on Day Two, drew one, and lost four. Bursavich won an online PTQ to earn his spot and I spoke to him about his Day One in the comfortable chairs of the Tournament Center. We discussed the Infect deck that he played, his friendship with Tom Ross that led to him playing the Pantheon's deck, and about him being an MTGDad and the challenges that brings when preparing for events.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JYKLeJjToYM&amp;t=2485">Pro Tour Fate Reforged Round 8 (Modern): Frank Karsten vs. Osman Ozguney</a>
 
 <section class="archive-deck" data-deck id="austin_bursavichs_infect_deck">
 <h2>Austin Bursavich's Infect Deck</h2>

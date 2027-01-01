@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2015-12-20 03:38:08+00'
   template: drupal
   sha256: bea0c5def64a45dbabfcb510f14c3eb7cd6d8e7a613696b24aff5d8091c6994e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Z7l0pRm-VRU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,7 +67,7 @@ The Alex Initiative seeks support as the Loading Ready Run crew do battle with C
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z7l0pRm-VRU">Friday Nights - Politics</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

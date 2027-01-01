@@ -57,17 +57,7 @@ archive_source:
   captured_at: '2022-05-26 18:51:34+00'
   template: drupal
   sha256: 3ca1d1134d9bb8ab1e5cc69eea73e580bc3686b2154736de3edb819a430c55ac
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cYVx2N_N2kA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EgeLprM039o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 When Netmarble started development for *Magic: ManaStrike*, the team knew what their first priority had to be.
 
@@ -89,6 +79,8 @@ The biggest challenge, however, was bringing to life those iconic characters who
 
 At G-Star last November, the world got its first look at the animated Planeswalkers in *Magic: ManaStrike*.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cYVx2N_N2kA">Magic: ManaStrike - Liliana Animation</a>
+
 Part of bringing these iconic characters to life was making sure that their animations reflected their personalities. In the example above, Liliana's movements are graceful and confident, as expected from someone who is very self-assured and egocentric. She is in direct contrast to someone like Chandra, who, while also confident, is full of fiery energy and a more volatile temper. The character designs and animations capture these personality quirks and make these characters feel alive.
 
 But this animated art extends to how they appear and move on the battlefield as well. Liliana materializes and strides confidently across the board, her undead minions in tow. Chandra's arrival is heralded by an explosion and a large firebird projectile that flies across the battlefield. This reflects their personalities and their mana colors.
@@ -98,3 +90,5 @@ These characters and their personalities are an important part of *Magic: The Ga
 *Magic: ManaStrike* is available for download now on the [Apple App Store](https://itunes.apple.com/app/id1433875462) and [Google Play](https://play.google.com/store/apps/details?id=com.netmarble.mana).
 
 The Planeswalkers are waiting.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EgeLprM039o">Magic: ManaStrike Full Trailer</a>

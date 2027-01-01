@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: c801e253e50ef4e663fe9f08feb31bce2d991c0ea22f2644be7100f0886c7d94
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OeY-hcq2t9w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -90,10 +85,9 @@ render_recovery:
   - Vapor Snare
   occurrences: 31
 ---
-Top 8 San Juan competitor Josh Utter-Leyton shows off his red-blue-green Block Constucted deck that has been successful since its debut in the **Magic Online** Championship Series back in April won by Brad Nelson. Better known as wrapter on **Magic Online**, Josh earned his invitation to San Juan by winning an online qualifier. 
+Top 8 San Juan competitor Josh Utter-Leyton shows off his red-blue-green Block Constucted deck that has been successful since its debut in the **Magic Online** Championship Series back in April won by Brad Nelson. Better known as wrapter on **Magic Online**, Josh earned his invitation to San Juan by winning an online qualifier.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OeY-hcq2t9w">Pro Tour-San Juan Deck Tech: RUG with Josh Utter-Leyton</a>
 
 <section class="archive-deck" data-deck>
 <h2>Josh Utter-Leyton</h2>

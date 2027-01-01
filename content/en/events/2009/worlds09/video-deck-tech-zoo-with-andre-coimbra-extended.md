@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 1affb2f95d38447ea04c942813696aacb16ef5309f374f5df37a72d365fdbae8
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jKGyXoCPeBI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -88,9 +83,9 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 26
 ---
-In the midst of a run to the Top 8, Andre Coimbra discusses the Tomoharu Saito-built Zoo deck he used in the Extended rounds at Worlds in Rome. 
+In the midst of a run to the Top 8, Andre Coimbra discusses the Tomoharu Saito-built Zoo deck he used in the Extended rounds at Worlds in Rome.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jKGyXoCPeBI">Worlds 2009 Deck Tech: Zoo with Andre Coimbra (Extended)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Andre Coimbra</h2>

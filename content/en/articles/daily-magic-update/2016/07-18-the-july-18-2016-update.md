@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 21d351323537c7d8fa07be3f6f8a8e99b6dd4748d3388451c007c487b8b3927c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fbQR1cEdysk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +95,8 @@ This was the tweet I enjoyed the most about the Prerelease, though when one memb
 1.  [MTG Lore: Order of Saint Traft](https://www.youtube.com/watch?v=fbQR1cEdysk&feature=youtu.be&a) | Seibenlore
 
 The Order of Saint Traft has gotten a lot of press time lately, and Seiben is here to give you the download on just who they are and what they're all about.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fbQR1cEdysk">MTG Lore: Order of Saint Traft</a>
 
 1.  [*Eldritch Moon* Set Review](http://www.crcast.com/podcasts/constructed-resources-53-eldritch-moon-set-review/) | Constructed Resources | Marshall Sutcliffe and Eric Froehlich
 

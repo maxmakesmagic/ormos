@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 8b892e4df6f20a7b3e3dc6edea27fefdb16797c8ce73561c657ca24aa2ea46e2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QgvhEDS06mg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0Nx-57NZZeM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +86,8 @@ Additionally, if you happen to have a StarCityGames.com premium subscription, Pa
 
 Josh Lee Kwai from [The Command Zone](http://www.rocketjump.com/podcasts#thecommandzone) joins the Professor to talk about—nothing? It's a *Magic* sendup of that other show about nothing, and it made me giggle at 7:30 a.m., so it's gotta be more than a little funny if you have your wits completely about you.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QgvhEDS06mg">If Seinfeld Played Magic: The Gathering</a>
+
 1.  [Eternal Warrior #55: *Shadows over Innistrad* Eternal Set Review](http://www.mtgoacademy.com/eternal-warrior-55-shadows-over-innistrad-eternal-set-review/) | MTGOAcademy | RexDart
 
 There's not a ton of wild speculation or "ifs" in this article. RexDart identifies a few potentially powerful cards in Modern and Legacy and lays out the conditions for them seeing play. It's a tight, informative article worth a look for any Modern or Legacy players.
@@ -113,6 +105,8 @@ Reid Duke, all-world player and all-star hair inspiration, was first on the scen
 1.  [Important Modern and Vintage Banned and Restricted Announcement—*Magic: The Gathering* News!](https://www.youtube.com/watch?v=0Nx-57NZZeM) | The Mana Source | Wedge
 
 If reading isn't your thing—well, first, what are you doing reading this? Second and more pertinent is that Wedge walks through what happened with the [B&R announcement](/en/articles/daily-magic-update/2016/04-04-the-april-4-2016-update). With moving pictures!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0Nx-57NZZeM">Important Modern and Vintage Banned and Restricted Announcement – Magic: The Gathering News!</a>
 
 1.  [Fact or Fiction—Unpacking the April 2016 B&R Announcement (Video)](http://magic.tcgplayer.com/db/article.asp?ID=13200&writer=TCGplayer+Staff&articledate=4-4-2016) | TCGPlayer | Ryan Gomez and Jon Corpora
 

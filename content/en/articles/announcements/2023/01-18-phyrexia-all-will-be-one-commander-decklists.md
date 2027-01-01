@@ -58,21 +58,11 @@ archive_source:
   template: contentful
   sha256: ad99e6fcf8997d723d2b67b1abba23edeac112f9800078862d6f6ccf05e0d635
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YreZouGlA4I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/80xv4ZP1k-E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [*Phyrexia: All Will Be One*](https://web.archive.org/web/20230118000000/https://magic.wizards.com/en/products/phyrexia-all-will-be-one) hits stores worldwide on February 10, and for Commander fans, we have two new Commander decks featuring awesome legends, reprints, and all-new cards.
 
@@ -99,6 +89,8 @@ Look for *Phyrexia: All Will Be One* Commander decks at [your local game store](
 ![Ixhel, Scion of Atraxa](https://media.wizards.com/2023/one/en_9773f0d531.png) ![Vishgraz, the Doomhive](https://media.wizards.com/2023/one/en_9670b0fe71.png)
 
 Ixhel, Scion of Atraxa and Vishgraz, the Doomhive are traditional foil cards.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YreZouGlA4I">“Corrupting Influence” Full Deck Reveal - All Will Be One | The Command Zone 509 | MTG Commander</a>
 
 <section class="archive-deck" data-deck>
 <h2>Corrupting Influence</h2>
@@ -234,6 +226,8 @@ Ixhel, Scion of Atraxa and Vishgraz, the Doomhive are traditional foil cards.
 ![Neyali, Suns' Vanguard](https://media.wizards.com/2023/one/en_4ae328add2.png) ![Otharri, Suns' Glory](https://media.wizards.com/2023/one/en_556b5dcb82.png)
 
 Neyali, Suns' Vanguard and Otharri, Suns' Glory are traditional foil cards.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=80xv4ZP1k-E">Phyrexia: All Will Be One Rebellion Rising Deck Reveal!</a>
 
 <section class="archive-deck" data-deck>
 <h2>Rebellion Rising</h2>

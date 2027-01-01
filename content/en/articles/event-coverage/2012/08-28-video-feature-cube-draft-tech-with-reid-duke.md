@@ -41,13 +41,10 @@ archive_source:
   captured_at: '2015-11-20 20:50:13+00'
   template: drupal
   sha256: e55339b9abc4f95319f2e223a7a24696ff07e41182b3595fca8865dbbedf008f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/GrBYzlBraHQ?feature=player_embedded
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rashad Miller talks with Reid Duke about his top picks in the Cube Draft at the **Magic** Players Championship.
 
 You can see the [complete draft here](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=8_29_2012_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GrBYzlBraHQ">2012 Players Championship Draft Tech: Cube Draft with Reid Duke</a>

@@ -63,11 +63,6 @@ render_recovery:
   target: http://player.twitch.tv/?video=v53488788&!autoplay
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OlmkijO1F0s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -122,6 +117,8 @@ But then they do some living in the now and talk cards that have already been pr
 Soothing music plays in the background as The Professor waxes philosophically before jumping into how to build a [Kaseto, Orochi Archmage](https://web.archive.org/web/20160310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaseto%2C+Orochi+Archmage) Commander deck—and the deck's plan *isn't* just to jam a bunch of Snakes.
 
 Snake Jam. Awesome band name. I call it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OlmkijO1F0s">MTG - A Guide To Kaseto EDH / Commander for Magic: The Gathering</a>
 
 1.  [Against the Odds: Eon Hub](http://www.mtggoldfish.com/articles/against-the-odds-eon-hub) | MTGGoldfish | Saffron Olive
 

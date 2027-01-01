@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e3d90453c1ee7f58c65631d763a5ee587d71f8266206a51b751941d269fffed5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5fqC3Wh2Lyg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ Over the weekend, Ars Technica published an excerpt from a book by James Hsu. Th
 1.  [Top 5 *Eldritch Moon* Cards Best for Modern for *Magic: The Gathering*](https://www.youtube.com/watch?v=5fqC3Wh2Lyg) | Tolarian Community College | The Professor
 
 If Modern is your thing, as it certainly is for The Professor, then check out the *Eldritch Moon* cards he thinks will make an impact.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5fqC3Wh2Lyg">MTG - Top 5 Eldritch Moon Cards Best For Modern For Magic: The Gathering</a>
 
 # Today's Must
 

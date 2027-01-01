@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 2c613f46a1aa847137bbb1c97ff870c06c7a004b676e4df8dc0354a82875e66a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CL-WbUOTRxE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/98dVSAfowOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +86,8 @@ Once again, Wedge cranked out a ton of content on new cards for *Shadows over In
 
 You can check out the [full playlist here](https://www.youtube.com/playlist?list=PLGsoeNcK9QA89LtitGX1bRGJsZ7lFI7u0), or just start watching videos below.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CL-WbUOTRxE">Shadows Over Innistrad Spoilers: Best of the Rest – Part 1: White!</a>
+
 1.  Charts!
 
 [*Shadows over Innistrad* Removal](http://www.mtggoldfish.com/articles/shadows-over-innistrad-removal) | MTGGoldfish | Sameer Merchant
@@ -117,6 +109,8 @@ One of the best, most out-there brewers in the game takes a crack at two of the 
 1.  [A Fourth Eldrazi Titan?](https://www.youtube.com/watch?v=98dVSAfowOc) | Seibenlore
 
 Seibenlore goes over the Marit Lage theory and whether the giant, frozen monster could possibly be an Eldrazi—or the cause of the madness on Innistrad.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=98dVSAfowOc">A Fourth Eldrazi Titan?</a>
 
 # Top 25
 

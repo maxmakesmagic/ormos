@@ -63,14 +63,9 @@ render_recovery:
   target: https://share.transistor.fm/e/69e2b639?color=065F46&background=A7F3D0
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/6Sq1a2Zice0?si=nbGQmtRN_oVmqD2-
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6Sq1a2Zice0">Episode 4: Soothsaying and Stormcalling | Bloomburrow Story</a>
+
 **Helga**
 
 Bruised and exhausted from being tossed about in the Long River, then crawling ashore to find a temporary refuge in a cavern full of bones, Helga could only stare blankly at the circle of weapons and ratfolk surrounding her and the others. She'd nearly died for the third time in as many days, and now she was being threatened yet again. Any spark of defiance or fear had been snuffed out, leaving only ashes.

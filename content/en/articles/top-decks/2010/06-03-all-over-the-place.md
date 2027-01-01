@@ -67,12 +67,7 @@ archive_source:
   captured_at: '2022-05-24 15:38:46+00'
   template: drupal
   sha256: 676d634a156b10dd140cdc7ec6edc1170ad9e389062eea8c41dd686cbe422c12
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/s4V2-riTyMM&hl=en_US&fs=1&border=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -659,6 +654,8 @@ This is kind of a prequel to one of the sections we will look at below. Hung Ngu
 Of the decks that earned Last Chance Qualifications in San Juan, only Next Level Bant hasn't been discussed—in some cases to death, and others in this very article.
 
 Next Level Bant is a [Vengevine](https://web.archive.org/web/20100603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)-centered give-and-take of a deck originally designed by Patrick Chapin and Matt Sperling; this version was modified from the Grand Prix–DC build by Martell himself. You can check out a video of Tom talking about his changes here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=s4V2-riTyMM">Pro Tour-San Juan Deck Tech: Next Level Bant with Tom Martell (Standard)</a>
 
 So how does this deck work?
 

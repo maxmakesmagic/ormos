@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/O31OW5xD0Ks
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SeOjOafHmkk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -115,6 +110,8 @@ We've reached that part of the format where things get weird. People have had en
 1.  [Cumulative Upkeep](https://www.youtube.com/watch?v=SeOjOafHmkk) | Booster Tutor and Lady Janey J
 
 It's a long video podcast, but an enjoyable one, as Mr. Tutor (can I call you Booster?) and co-host Lady Janey J are both charming, fun personalities. The podcast has a more casual/fun/intermediate-level bent, and is definitely enjoyable for anyone at that level. Below you can find the fifth episode, released just over the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SeOjOafHmkk">Cumulative Upkeep #5 - Top 5 Planeswalkers</a>
 
 # What People Are Talking About
 

@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2016-08-12 04:39:02+00'
   template: drupal
   sha256: df20b7e87235ead49663c9580d766e9595a4c46b8bbf9073e158648b6b4705f8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XZ46OQRIykM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 8, 2016. Today's Update is brought to you by the full [*Eldritch Moon* Card Image Gallery](/en/articles/card-image-gallery/2016/07-08-eldritch-moon). Though, who are we kidding? You've already read it top to bottom.
 
@@ -111,6 +106,8 @@ This week's topic for the most adult of *Magic* podcasts (not like that!) is wha
 1.  [*Eldritch Moon*—Become a Zombie in Four Steps!](https://www.youtube.com/watch?v=XZ46OQRIykM) | Wizards of the Coast
 
 Hey, that's us! Actually, our European offices put this together and I thought it was cool. Zombies step up in a big way in *Eldritch Moon*, so if you want to dress up as one for your Prerelease—or, you know, just to freak people out in everyday life—check out this how-to video.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XZ46OQRIykM">Eldritch Moon - Become a Zombie in 4 Steps!</a>
 
 # What (Else) To Watch This Weekend
 

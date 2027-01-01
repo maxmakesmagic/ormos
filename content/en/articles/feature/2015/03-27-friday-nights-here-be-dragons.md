@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-06 04:43:54+00'
   template: drupal
   sha256: 9cf78e98ae8e078406375746c667577b9b96cd6a740b74e3e93505dcfa9e28fd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KSiG-24VPII
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Do dragons take coffee breaks? Does a darkest timeline involve dragons, or not? How do the Dromoka get scales? How often do you take your corpses out? These questions and more in this week’s Friday Nights, dedicated to Mike McArtor.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KSiG-24VPII">Friday Nights: Here Be Dragons</a>

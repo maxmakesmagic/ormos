@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-15 10:17:53+00'
   template: drupal
   sha256: b7b3888bd156466052505c2dee966248864762cade15e8a0b75a4a54d3df5cc1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/sdGoO-m0XCU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon go over the major stories from Saturday at the Pro Tour, including Jon Finkel's amazing run to yet another Top 8.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sdGoO-m0XCU">Pro Tour Avacyn Restored Day Two Wrap-up</a>

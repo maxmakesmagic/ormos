@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: 6646f1b90d722a80381e6d628e8d006a8f9216bcd4e01721b9a1425abbad7f3e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RVn_GC8XUQE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -77,6 +72,8 @@ LoadingReadyRun gathered a bunch of community members together this past weekend
 Not that we would condone watching hours of Prerelease footage at work.
 
 But you could.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RVn_GC8XUQE">Magic: The Gathering – Shadows Over Innistrad Pre-Prerelease</a>
 
 The decklists for each participant—including the deck Kenji Egashira used to win the whole thing—can be found below.
 

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-08-17 13:50:49+00'
   template: drupal
   sha256: bf96c52054ab085d8a514ec48c419104472f3369c403d639e423b67ce7d06d83
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pCQGSTUZAds
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on April 14, 2017. Today's Update is brought to you by [the full *Amonkhet* Card Image Gallery](/en/articles/card-image-gallery/2017/04-14-amonkhet), which is now available!
 
@@ -89,6 +84,8 @@ If you're able to watch more than one stream at once, at the same time as the Lo
 Here's the deal with *Magic* Open House—it's an event for players new to the game, returning to the game, or for experienced players who want to get their friends into the game. Show up, get a Welcome Deck, and start learning! Or teaching! (If you're reading this, you're probably on the teaching end of things). For more details or a way to find a store near you, check out [this helpful web page](https://web.archive.org/web/20170414000000/http://magic.wizards.com/en/event-types/magic-open-house).
 
 And if you or a friend are partaking, you can send them the link to this video to get them started:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pCQGSTUZAds">How to Play Magic: The Gathering</a>
 
 # After Those, Read, Watch, or Listen to These
 

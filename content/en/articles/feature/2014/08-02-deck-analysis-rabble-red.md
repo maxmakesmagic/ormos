@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2022-10-03 18:27:18+00'
   template: drupal
   sha256: 9bf6c6a45cb24cc634057b367e3f995c739b7466019a2cb7127ac56ca770ef5b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/q6xogxpiDEQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Marshall Sutcliffe and Zac Hill discuss Rabble Red, one of the breakout decks of *Magic 2015*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=q6xogxpiDEQ">Pro Tour Magic 2015: Deck Analysis- "Rabble Red"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

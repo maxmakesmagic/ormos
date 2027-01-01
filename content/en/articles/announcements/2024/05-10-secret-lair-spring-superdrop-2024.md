@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2024-05-22 13:33:54+00'
   template: contentful
   sha256: 7a985bec56d32a85225c488acd1d9cef4f52d15c073c8e3b0978be5fe3b0ecfc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3zhn-nFnaOM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![Secret Lair Spring Superdrop 2024 featuring one goblin affectionately kissing a second on the cheek, Tezzeret in Thunder Junction wearing a cowboy hat and holding a glowing white crystal in his mechanical hand, a barbarian with an axe hefted above his head and ready to strike, and Karona in a winged hat that covers the eyes pointing a glaive downward imperiously](https://i.ormos.uk/aa/6d/aa6d46f044e3930d105f14e7191f2a80aef1f6ed626a553acb456756ef9738c1.webp)
 
@@ -77,6 +72,8 @@ Plus, get an exclusive foil Seedborn Muse promo card for every $200 spent in a s
 ## *Secret Lair x Hatsune Miku: Sakura Superstar*
 
 For seventeen years, Hatsune Miku has been thrilling fans with her digital performances as a virtual singer. And now the world-famous digital superstar has added *Secret Lair* to her world tour! In the first of four amazing drops, Hatsune Miku brings her undeniable electricity to a set of cards featuring stunning art from Miku fans from around the world. Inspired by the cherry blossoms and lightning of a Japanese spring, these cards will stun your table in English or Japanese.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3zhn-nFnaOM">【MV】Harmonize by Manbo-P feat. Hatsune Miku【Secret Lair Collab - Spring】</a>
 
 Art by Jehan Choo, Justyna Dura, Mandy Jurgens, Dani Pendergast, Yuko Shimizu, 出利/SYUTSURI
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f0768fb6f040c01951f4163a1a1deb2dba5ec2b189d6a69e29d744e4b53256b4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XZBND5XOe1U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +85,8 @@ Karsten gets ahead of his normal cadence and releases his pick order for *Kalade
 1.  [NEW Red-White Vehicles Standard Deck Tech for *Magic: The Gathering*—*Kaladesh*!](https://www.youtube.com/watch?v=XZBND5XOe1U&feature=youtu.be&a) | The Mana Source | Wedge
 
 The hottest deck in Standard right now is Red-White Vehicles (see the [Deck of the Day](#item10) below), and Wedge has a primer for the deck queued up and ready for your vrooming.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XZBND5XOe1U">MTG – NEW W/R Vehicles Standard Deck Tech for Magic: The Gathering – Kaladesh!</a>
 
 1.  [The 25 Best Decks in Modern: #25–14](http://www.channelfireball.com/articles/the-25-best-decks-in-modern-25-14/) | ChannelFireball | Brian DeMars
 

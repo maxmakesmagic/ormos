@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-10 15:05:53+00'
   template: drupal
   sha256: 76878f6c379048c0d36e79beaf853c45ab0ffbaa64a674a887742737c04a4f94
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k45EflBBLl4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Want to attack your opponent for 40 damage on turn 4? This deck can do it. Hall of Fame Pro Willy Edel shows off his Red-Green based Pummeler deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k45EflBBLl4">Pro Tour Kaladesh Deck Tech with Willy Edel: Red-Green Energy</a>

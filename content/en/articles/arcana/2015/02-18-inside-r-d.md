@@ -58,30 +58,18 @@ archive_source:
   captured_at: '2016-05-01 12:29:32+00'
   template: drupal
   sha256: 07d4507c20381dcbca8bb30319d3ca8b5081d7fec431587865e11c485ea4d98f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GNz-f401c04
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/E08KN0Xq_hM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DfyS2mnx570
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xF1bfgVSJEs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tours aren't just about the best players in the world battling for a chunk of money, although they are certainly about that as well. These tournaments are also about throwing open the doors on the latest set to celebrate it and giving you, the players, insight into exactly what R&D was aiming for when they created the Pro Tour's namesake set.
 
 Pro Tour *Fate Reforged* was no exception, and the Inside R&D segments offer insight into not only the cards of *Fate Reforged*, but the story, the art, and the journey to making the set a reality.
 
 So for more on the set, the legendary creatures, the mechanics, and the crossroads theme, check out the videos below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GNz-f401c04">Inside R&amp;D: An Introduction to Fate Reforged</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E08KN0Xq_hM">Inside R&amp;D: The Legendary Creatures of Fate Reforged</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DfyS2mnx570">Inside R&amp;D: The Mechanics of Fate Reforged</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xF1bfgVSJEs">Inside R&amp;D: The Crossroads of Fate Reforged</a>

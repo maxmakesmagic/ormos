@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-16 03:30:53+00'
   template: aspx
   sha256: 9ca5d9e7fa182509392cd4a590be7780bc2b9dd1d7a8adb6509e1ccda0be187e
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/77hT7oDdvtk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 John Larkin talks with Zac Hill about his deck for the Standard rounds of the Pro Tour *Theros*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=77hT7oDdvtk">Pro Tour Theros - Deck Tech Mono Red Devotion with John Larkin</a>

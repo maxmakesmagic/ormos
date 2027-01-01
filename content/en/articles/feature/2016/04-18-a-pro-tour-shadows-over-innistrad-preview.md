@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-05-25 14:38:47+00'
   template: drupal
   sha256: da4a4232ac958be8f41be02a75e380c1496885f9d7a6db3594eddd9b7bd20e0d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pIf_AgHtQCI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Transformation. In one word, that beautifully sums up the forthcoming [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad).
 
@@ -80,6 +75,8 @@ Right, I'll be off then.
 Or not, since there are probably a few more blanks I should fill in before packing the suitcase for a three-week *Magic* trek around the globe.
 
 So, yeah, transformation—nothing changes the Pro Tour season like the third, and penultimate, leg of the *Magic*al grand slam, and that's taking place this weekend in Madrid, the capital of Spain. For three days, that vaunted city will be the center of the Multiverse, as close to 400 players from every corner of the world converge in their collective quest for glory, Pro Points, and many thousands of dollars. What happens over nineteen rounds of fierce but fair competition will determine the plans for the remainder of the season for many of the world's best players. Is Player of the Year a real possibility? Will they have to settle for Gold, or is Platinum coming their way? Will they get to lead their country at the World *Magic* Cup later this year? Or will they be back in the scrum for PPTQ and RPTQ slots, before they get another chance on the biggest stage?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pIf_AgHtQCI">Pro Tour Shadows over Innistrad Trailer</a>
 
 Despite all the tumultuous change afoot, some things remain blessedly the same. Take the schedule, for example. It looks something like this:
 

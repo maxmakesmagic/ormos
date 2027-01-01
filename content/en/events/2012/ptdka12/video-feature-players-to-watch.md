@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 07:44:35+00'
   template: aspx
   sha256: fc3e73a7aceb1ed49371251617a8902c56295acb96252ab551317c30379114f4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oT0hHKAUNZE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall discuss the players who could make a name for themselves at Pro Tour Dark Ascension.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oT0hHKAUNZE">Pro Tour Dark Ascension: Players to Watch</a>

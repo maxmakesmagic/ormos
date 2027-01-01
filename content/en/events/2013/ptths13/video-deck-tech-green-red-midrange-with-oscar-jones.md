@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-16 03:30:58+00'
   template: aspx
   sha256: c296fd7e5db33db53cc2cbe3aa88a9a46ddfc3836a8d26568c5aef4f0a55751a
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/jp1eq56_kLU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Oscar Jones talks with Zac Hill about his Green / Red Midrange deck for the Standard rounds of the Pro Tour *Theros*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jp1eq56_kLU">Pro Tour Theros - Deck Tech Green / Red Midrange with Oscar Jones</a>

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-03 21:44:14+00'
   template: aspx
   sha256: 8255f0e0ef946dbe21b5a74b7167e1e337809d9890918747978eee4ea9e4fdea
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/i7K2mu9SGKQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshll close out Day One at Pro Tour Gatecrash in Montreal, where Melissa DeTora paced the field with an 8-0 record.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i7K2mu9SGKQ">Pro Tour Gatecrash: Day One Wrap-Up</a>

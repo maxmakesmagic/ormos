@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2021-12-09 05:29:44+00'
   template: drupal
   sha256: a9e6d54b5a3c2b243c3396d780dc69ff8444f7824d67535fb3ed72cbe60427d6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lGv8ZNeQqlc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Ixalan*, *Unstable*, *Iconic Masters*. What do they all have in common?
 
@@ -92,6 +87,8 @@ If you're new to *Magic*, drafting might look a little daunting. But that's why 
 First up is a video that shows you the process of how drafting works, if you learn better that way.
 
 (Note that the "ingredients" for the draft in the video are *Kaladesh* boosters, but you could just as easily use "ingredients" from any other set, like *Ixalan*, *Iconic Masters*, and so on.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lGv8ZNeQqlc">How to Make a Draft Deck</a>
 
 Don't forget that our new Year-End Draft Promotion started on the October 28. When you draft six times in one store between now and the end of the year (December 31) you'll receive two Standard Showdown boosters.
 

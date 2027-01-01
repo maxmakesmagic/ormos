@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: f8f1f694fd341deed5a620c02006a3ba54db2f5f8cbbb5ab9591218f7538a904
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Rzg8WiKqSdA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 Marijn Lybaert describes his deck choice for the Block Constructed rounds at Pro Tour Nagoya, a Mono-White Control build going against the expected metagame of White Weenie and Mono-Red.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rzg8WiKqSdA">Pro Tour Nagoya Deck Tech: Mono-White Control with Marijn Lybaert</a>
 
 <section class="archive-deck" data-deck id="marijn_lybaert">
 <h2>Marijn Lybaert</h2>

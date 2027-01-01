@@ -61,11 +61,6 @@ archive_source:
   template: drupal
   sha256: a61f7bd5965c7d06a2a732edcb58a9da8f1c2466cdf7406894b0fb0ba6bd932f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/3wmyEczDtQk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -74,7 +69,9 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Rich Hagon and Zac Hill break down the deckbuilding majesty of Japanese star Shouta Yasooka, looking at his Tezzeret build that he has modified over the last several months as new cards have entered the Standard environment. 
+Rich Hagon and Zac Hill break down the deckbuilding majesty of Japanese star Shouta Yasooka, looking at his Tezzeret build that he has modified over the last several months as new cards have entered the Standard environment.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3wmyEczDtQk">Pro Tour Dark Ascension Deck Tech: Tezzeret with Shouta Yasooka</a>
 
 <section class="archive-deck" data-deck id="shouta_yasooka">
 <h2>Shouta Yasooka</h2>

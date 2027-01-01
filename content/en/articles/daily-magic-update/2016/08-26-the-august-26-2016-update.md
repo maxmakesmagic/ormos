@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: d995fe40d57b52015c775f99fc70f0cc27928bdb580326fb40a45816f8cff6cc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hhX8cEQ0WGE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,6 +100,8 @@ Watch the *Conspiracy: Take the Crown* story page for the full eBook of all stor
 1.  [A Guide to Experiment Kraj Commander / EDH for *Magic: The Gathering*](https://www.youtube.com/watch?v=hhX8cEQ0WGE) | Tolarian Community College | The Professor
 
 [Experiment Kraj](https://web.archive.org/web/20160826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj) can do a lot of crazy things in Commander. Now you too can do crazy things with a giant purple Ooze Mutant.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hhX8cEQ0WGE">MTG - A Guide to Experiment Kraj Commander / EDH for Magic: The Gathering</a>
 
 1.  MTGGoldfish does *Conspiracy: Take the Crown*
 

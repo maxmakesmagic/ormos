@@ -74,16 +74,13 @@ archive_source:
   captured_at: '2024-05-18 01:37:49+00'
   template: contentful
   sha256: 0a1d4b0711197e75ba8596661577066d162ef3572e6aeeca7d0ce1b7c85c3bd1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PJwy1AFeDHY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [*The Brothers' War*](https://web.archive.org/web/20220929000000/https://magic.wizards.com/en/products/the-brothers-war) is the epic retelling of the most consequential event in the Multiverse. This far-reaching epic event sets in motion nearly all that *Magic* is today, including being the catalyst for unleashing the greatest evil *Magic* has ever known—the Phyrexians.
 
 After the events of *Dominaria United*, our heroes must peer into the past to save their future, and in doing so, they reveal the true story of the clash between the brothers Urza and Mishra. Prepare yourself for an unprecedented clash that decided the fate of all living things—and may do so yet again.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PJwy1AFeDHY">WeeklyMTG | Monthly Announcement Day Featuring The Brothers' War First Look</a>
 
 # The Timeline We Know
 

@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-03 06:30:11+00'
   template: drupal
   sha256: 90acf5c4d9d789de150719ce20ac34ad604648d36fae5de6b55bf2db66b52a32
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ea_TBdqzo5c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 What's the deal with Mono-Red? And *Khans* Block Rotisserie Draft? And what's the deal with Gred and Reen?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ea_TBdqzo5c">Friday Nights: A Fine Rotisserie</a>

@@ -62,11 +62,6 @@ archive_source:
   template: classic_asp
   sha256: 588cab049af4f2094487b5ad445d8ab595abbd6b2efdf7d2dfebaafb088e88a7
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oRjbzYvPzTc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Adder-staff_Boggart')
@@ -74,11 +69,6 @@ render_recovery:
     card text.
   labels:
   - Adder-staff Boggart
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qfUcPaf3MDg
-  reason: The preview omitted this legacy embedded object.
   occurrences: 1
 - code: legacy_card_link
   element: a
@@ -88,11 +78,6 @@ render_recovery:
   labels:
   - Pestermite
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/S9ij4Z2uEpg
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Giant[s_Ire')
@@ -101,11 +86,6 @@ render_recovery:
   labels:
   - Giant's Ire
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/obvLLJLOXhc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Wren[s_Run_Packmaster')
@@ -113,11 +93,6 @@ render_recovery:
     card text.
   labels:
   - Wren's Run Packmaster
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LgjPeidwvTU
-  reason: The preview omitted this legacy embedded object.
   occurrences: 1
 - code: legacy_card_link
   element: a
@@ -136,19 +111,24 @@ Another day, another batch of TV spots for the [*Lorwyn* release events](/en/art
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oRjbzYvPzTc">Lorwyn: Adder-Staff Boggart</a>
+
 *[Adder-staff Boggart](https://web.archive.org/web/20071009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adder-staff+Boggart)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qfUcPaf3MDg">Lorwyn: Pestermite</a>
+
 *[Pestermite](https://web.archive.org/web/20071009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S9ij4Z2uEpg">Lorwyn: Giant's Ire</a>
+
 *[Giant's Ire](https://web.archive.org/web/20071009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant%27s+Ire)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=obvLLJLOXhc">Lorwyn: Wren's Run Packmaster</a>
+
 *[Wren's Run Packmaster](https://web.archive.org/web/20071009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Packmaster)*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LgjPeidwvTU">Lorwyn: Goldmeadow Stalwart</a>
+
 *[Goldmeadow Stalwart](https://web.archive.org/web/20071009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Stalwart)*
 
 In conclusion, *[Lorwyn release events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are this weekend at a store near you!*

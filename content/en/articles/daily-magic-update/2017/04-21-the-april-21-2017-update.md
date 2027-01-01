@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 15cad76dee4b83649c311730ff9c382c36c537daae20c7e598098db92d1579f3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vqalJabqJsA?list=PLyLzs6vB3Xk75kjIm45DQLrR8oT63_OvD
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Sure, brews are on the menu, but it's time to get down to business—what decks 
 1.  [New *Amonkhet* Commander Gameplay with NFL Player Cassius Marsh & Mel Li—Game Knights 6](https://www.youtube.com/watch?list=PLyLzs6vB3Xk75kjIm45DQLrR8oT63_OvD&v=vqalJabqJsA) | The Command Zone | Josh Lee Kwai and Jimmy Wong
 
 I feel like I've been hearing about and anticipating this episode of Game Knights for a while. Mel Li is a former member of *Magic*'s creative team and Cassius Marsh is a player for the Seattle Seahawks and a big fan of Commander. The four of them tried out some commanders new to the game in *Amonkhet*, which made for some interesting deck choices. These are some of the best edited and most entertaining gameplay videos around—who else could make an entire Commander video last just 50 minutes?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vqalJabqJsA&amp;list=PLyLzs6vB3Xk75kjIm45DQLrR8oT63_OvD">New AMONKHET Commander Gameplay with NFL Player Cassius Marsh &amp; Mel Li | Game Knights 6 | MtG</a>
 
 1.  [If They Tap Out for Drake Haven . . . Kill 'Em!](http://www.toplevelpodcast.com/drake-haven/) | Top Level Podcast | Mike Flores and Patrick Chapin
 

@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2022-10-04 11:07:03+00'
   template: drupal
   sha256: ba2de73140709df0ce61e6cd562665c61605d87993a167bca9fb52b69b274d11
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/xOsH1pLie_M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
-Follow along as Craig Wescoe breaks down his G/W Midrange standard constructed deck. 
+Follow along as Craig Wescoe breaks down his G/W Midrange standard constructed deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xOsH1pLie_M">Pro Tour Magic 2015: Deck Tech with Craig Wescoe - "Green/White Midrange"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

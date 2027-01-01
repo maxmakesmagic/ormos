@@ -84,18 +84,15 @@ archive_source:
   captured_at: '2024-05-18 01:36:31+00'
   template: contentful
   sha256: 684051d04394a9152527a2294fa7444de866511e0b682431cd95b3bf1ce9e456
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KybMoTSxnIc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 A long time ago—1994 to be exact—in a warehouse just far enough away, *Legends* were . . . lost. Case after case of the beloved *Legends* set sat on shelves waiting to be rediscovered, waiting to be, well, found. Waiting, as it would turn out, for *Magic: The Gathering*'s 30th Anniversary Celebration.
 
 And now, you can own a piece of history as honest-to-goodness [*Legends* cards](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5b%22Legends%22%5d) straight out of 1994 will be coming to *Dominaria United* Collector Boosters. These are not reprints. These are not cards that have been sitting in a binder for 28 years. These are cards that were pulled straight from their original packs, randomized, and inserted into *Dominaria United* Collector Boosters as part of a special promotion. Very carefully.
 
 Does that sound a bit farfetched? A bit, of a tall tale? It did to us as well. Which is why we taped ourselves opening these packs. Because otherwise, who would believe such a, well, legend?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KybMoTSxnIc">Uncovering Lost Legends – Dominaria United – Magic: The Gathering</a>
 
 That's right. You could open a *Dominaria United* Collector Booster and find yourself staring at one of these.
 

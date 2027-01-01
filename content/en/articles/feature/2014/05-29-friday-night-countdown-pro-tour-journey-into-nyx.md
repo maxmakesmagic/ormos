@@ -72,12 +72,7 @@ archive_source:
   captured_at: '2014-06-04 01:27:04+00'
   template: aspx
   sha256: f79be6d17dac93fc567a0b9502fda1cf803415cfeef6a78054edba50c1198349
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/a6epWduIraU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -85,9 +80,7 @@ Rich Hagon and Brian David-Marshall run through the major lessons learned at [Pr
 
 </div>
 
-
-
-
+<a class="youtube-video" href="https://www.youtube.com/watch?v=a6epWduIraU">Friday Night Countdown: Pro Tour Journey into Nyx</a>
 
 ![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 

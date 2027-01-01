@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/di1uAF_T_d0?list=PLxg8UAfS2YJaQH0ko2Jo1AKJe1Fj7iHX-
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/BJyzcFCxc7g
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -103,6 +98,8 @@ Plus, it's a new feature on the Card Kingdom Blog. It's like two reasons to read
 1.  [\[MTG\] Karador, Ghost Chieftain—1v1 Commander Deck Tech](https://www.youtube.com/watch?v=di1uAF_T_d0&list=PLxg8UAfS2YJaQH0ko2Jo1AKJe1Fj7iHX-&index=1) | TCGPlayer | Corbin Hosler
 
 1v1 Commander is, as the kids these days say, so hot right now (does 2001 count as "these days"?). Check out these gameplay videos as Hosler explores playing with [Karador, Ghost Chieftain](https://web.archive.org/web/20170531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karador%2C+Ghost+Chieftain) through a blue- and green-infested metagame. There are six videos in total, so there's plenty for you to discretely watch between alt-tabing to a spreadsheet.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=di1uAF_T_d0&amp;list=PLxg8UAfS2YJaQH0ko2Jo1AKJe1Fj7iHX-">[MTG] Karador, Ghost Chieftain | 1v1 Commander Deck Tech</a>
 
 1.  [The Netdecking Dilemma with Stybs](https://collected.company/2017/05/30/netdecking-dilemma-stybs-160/) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 

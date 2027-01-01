@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 19:46:38+00'
   template: aspx
   sha256: 74057299b103eccf3ebd0ff04df66b513a71fbc7dd437049ac49ea0120aaf28c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SXDQs4K-uKE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Battling among the top tables in Austin, Martin Juza discusses his picks from the second draft and how he decided on red-white rather than his preferred color, black.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SXDQs4K-uKE">Pro Tour-Austin Draft Tech: Red-white with Martin Juza</a>

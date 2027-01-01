@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-11-02 20:39:10+00'
   template: drupal
   sha256: 3a8f2196ee3ecc734d58f8339c7228430ac8a73cdd7a3723ba66e5900bab178c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ywI5p7PP6jI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Kathleen subscribes Cameron to Servo Facts while Graham tries to put on an Inventors' Fair. Meanwhile, was it the Thopter that crashed and burned, or the one that burned and then crashed?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ywI5p7PP6jI">Friday Nights: Inventors' Unfair</a>

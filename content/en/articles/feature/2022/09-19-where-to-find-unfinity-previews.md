@@ -76,16 +76,13 @@ archive_source:
   captured_at: '2022-10-09 15:26:54+00'
   template: drupal
   sha256: e4f3bf6e1a19c2af04743c5162699b93d5dcacd6227801ec05accdc557179021
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FLRBfk7B77Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*Unfinity*](https://web.archive.org/web/20220919000000/https://magic.wizards.com/products/unfinity) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 Be sure to tune in for our [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) at 9 a.m. Tuesday, September 20, to get your first deep dive into the cards, mechanics, and big reveals for the *Unfinity* ahead of the global release October 7!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FLRBfk7B77Q">Weekly MTG | Unfinity First Look</a>
 
 Plus, we'll share even more right here on DailyMTG—and beyond—with new cards being revealed across the *Magic* world.
 

@@ -85,37 +85,7 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/mSt0S8qniSU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CtuQJSCpvpw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/SaX-sCyWwGo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/drBh_-HxKBQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iJUoZQ-gSm0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SnS09LMCWLE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VkrbaTnVsyw
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
@@ -161,6 +131,8 @@ For the *Magic Online* code, you'll receive one (1) non-foil copy of the Decembe
 
 Check out an unboxing of Bitterblossom Dreams from Kenji Egashira here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mSt0S8qniSU">Secret Lair Unboxing | Bitterblossom Dreams | Magic: The Gathering</a>
+
 # Eldraine Wonderland
 
 ![Eldraine Wonderland card images](https://i.ormos.uk/67/dd/67dde74cfd44010b5ae972831c25798eda6a3d7d19149246f3612d898b093f61.jpg)
@@ -184,6 +156,8 @@ Check out an unboxing of Bitterblossom Dreams from Kenji Egashira here:
 Snow falls softly on the enchanting plane of Eldraine. Blanketed in white, this world of tales and adventure feels just a little more magical than before. Inject a little happily ever after into your deck with these unique snow lands by beloved Seattle artist Alayna Danner. We're giving you a sneak peek into a piece of the world you would never have been able to see in the regular set. The fairy tales finally get their [Happily Ever After](https://web.archive.org/web/20191126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Happily+Ever+After) in this drop.
 
 Check out an unboxing of Eldraine Wonderland from Amy the Amazonian here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CtuQJSCpvpw">Secret Lair - Eldraine Wonderland Reveal and Unboxing with Amy the Amazonian</a>
 
 # Restless in Peace
 
@@ -233,6 +207,8 @@ Kristina Collantes is known for otherworldly art.
 
 Check out an unboxing of Seeing Visions from The Asian Avenger here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=drBh_-HxKBQ">Secret Lair: Seeing Visions Unboxing!</a>
+
 # \<explosion sounds>
 
 ![<explosion sounds> images](https://i.ormos.uk/a6/e5/a6e56e67a4d42895dd7b49bff2e6e930cdadd8d4499f802fc6111b84602504b2.jpg)
@@ -259,6 +235,8 @@ King. Sniper. Soldier. Brawler. Baby. If you have a problem. . .if explosions wi
 
 Check out an unboxing of \<explosion sounds> from PleasantKenobi here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iJUoZQ-gSm0">Secret Lair - EXPLOSION SOUNDS - Whats in the Box?</a>
+
 # Kaleidoscope Killers
 
 ![Kaleidoscope Killers card images](https://i.ormos.uk/0c/f8/0cf864ee48bed50e232cf911f78773bdf09578b364be24db30787fe47eed6b6c.jpg)
@@ -278,6 +256,8 @@ Check out an unboxing of \<explosion sounds> from PleasantKenobi here:
 Update your deck with a throwback design, featuring these quinto-chromatic champions of Commander. For the *Magic* player whose favorite color is "All of the Above," comic book artist Justine Jones has created a full spectrum of gorgeous art, sure to make your friends' jaws drop as their life drops to 0.
 
 Check out an unboxing of Kaleidoscope Killers from The Command Zone here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SnS09LMCWLE">Building a Commander Cube I The Command Zone 298 I Magic: the Gathering EDH</a>
 
 # OMG KITTIES!
 
@@ -306,6 +286,8 @@ Meow meow meow meow meow meow. Meow meow, meow meow meow meow meow. Meow meow An
 (For the *Magic Online* code, you'll receive one (1) unique code to redeem for one (1) copy of each of the December 2019 *Secret Lair* drops [Regal Caracal](https://web.archive.org/web/20191126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Caracal); [Leonin Warleader](https://web.archive.org/web/20191126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Warleader); [Qasali Slingers](https://web.archive.org/web/20191126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Slingers); [Arahbo, Roar of the World](https://web.archive.org/web/20191126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arahbo%2C+Roar+of+the+World); and [Mirri, Weatherlight Duelist](https://web.archive.org/web/20191126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirri%2C+Weatherlight%C2%A0Duelist) cards and one (1) copy of each of the two (2) OMG KITTIES! avatars for use in *Magic Online*. All are non-foil. )
 
 Check out an unboxing of OMG KITTIES! from AliasV here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VkrbaTnVsyw">OMG KITTIES! | Secret Lair Drop Series Unboxing!</a>
 
 # The Full Bundle
 

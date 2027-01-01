@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 95e2c8927421c2242db429c009cc96266f97bbd87dadf084c9c11fff5bb7b5f5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/G31XbLvoY2E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ Yes, I'm a big [Panharmonicon](https://web.archive.org/web/20161207000000/http:/
 1.  [The *Magic* Art of Jesper Ejsing](https://www.youtube.com/watch?v=G31XbLvoY2E) | The Magic Man Sam
 
 The Magic Man Sam doesn't publish new videos very often, but when he does he knocks it out of the park. This is a deep look at the art of one of *Magic*'s most interesting artists, [Jesper Ejsing](https://web.archive.org/web/20161207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Ejsing%22%5d). This is the best art-centric video you'll watch today, and probably for a while after that. Certainly a must for art lovers.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=G31XbLvoY2E">The Magic Art of Jesper Ejsing</a>
 
 # After Those, Read, Watch, or Listen to These
 

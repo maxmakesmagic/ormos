@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-18 16:16:05+00'
   template: drupal
   sha256: 856661dc52524482d8851fdaa41bb1bf8008b160bf8b0c450677d64a4692ac92
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/HWaPimt7hhQ?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall talks with Hall of Famer Raphael Levy about his UB Inspired deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HWaPimt7hhQ">Pro Tour Journey into Nyx Deck Tech - Raphael Levy with GTA</a>

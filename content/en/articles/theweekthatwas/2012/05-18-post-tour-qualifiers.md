@@ -75,12 +75,7 @@ archive_source:
   captured_at: '2021-10-22 23:58:15+00'
   template: drupal
   sha256: d71dd44f33ffac7aae97c92c3db89e97db49c5bb8df48455e5d913c55c0f0dfd
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/dwOhhoclEnoamp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -224,9 +219,9 @@ All of this came after Hayne got his tournament off to a 1–3 start. He stayed 
 
 Friday Night Countdown from Pro Tour Avacyn Restored
 
-If you're heading to Friday Night **Magic**, it'd be a good idea to check out this video first. After spending three days up to our eyeballs in amazing **Magic** featuring the new set, Rich Hagon and I take a look at the highlights from the Pro Tour. The show includes an interview with winner Alexander Hayne immediately after his victory, a deck tech on his Blue-white Miracles deck, highlights of other key Block Constructed decks, an overview of three *Avacyn Restored* draft strategies, and a showcase of the top cards from the Fantasy Pro Tour. We also take a look at the 16 players invited to this year's Players Championship and spotlight Jon Finkel's 14th career Pro Tour Top 8. 
+If you're heading to Friday Night **Magic**, it'd be a good idea to check out this video first. After spending three days up to our eyeballs in amazing **Magic** featuring the new set, Rich Hagon and I take a look at the highlights from the Pro Tour. The show includes an interview with winner Alexander Hayne immediately after his victory, a deck tech on his Blue-white Miracles deck, highlights of other key Block Constructed decks, an overview of three *Avacyn Restored* draft strategies, and a showcase of the top cards from the Fantasy Pro Tour. We also take a look at the 16 players invited to this year's Players Championship and spotlight Jon Finkel's 14th career Pro Tour Top 8.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dwOhhoclEno">Friday Night Countdown from Pro Tour Avacyn Restored</a>
 
 Live Video from Grand Prix Malmo
 

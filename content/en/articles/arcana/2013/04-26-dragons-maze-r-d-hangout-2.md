@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-17 12:17:12+00'
   template: aspx
   sha256: d119c99a097d7675b2e97972d0b589f479bbad30e279d6a8daa9c19e38633445
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/m3fCiZCRyK4?version=3&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -71,8 +66,7 @@ Yesterday, the community got a chance to ask R&D's Mark Globus and Lead Designer
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m3fCiZCRyK4">Live chat w/ Dragon's Maze R&amp;D</a>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 

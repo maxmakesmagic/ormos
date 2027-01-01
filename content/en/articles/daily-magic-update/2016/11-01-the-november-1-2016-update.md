@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6ffca4dadf043256f7d7c512ca61dc16d29a56fcf7cdf13cf5bc7d90e1cbe142
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/AKK-9FchB68
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Sargent knows Commander, having written about casual formats for basically forev
 1.  [*Magic the Gathering* Gameshow—Windmillionaire Halloween Special](https://www.youtube.com/watch?v=AKK-9FchB68&feature=share) | Windmill Slam
 
 A final little touch of Halloween for anyone holding on desperately to the holiday, Windmill Slam held their Halloween special gameshow episode and, as usual, the introduction is awesome.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AKK-9FchB68">Magic the Gathering Gameshow - Windmillionaire Halloween Special</a>
 
 1.  [Magic the PROthering: Andrew Brown](http://www.magictheamateuring.com/magic-the-prothering-andrew-brown/) | Magic the Amateuring | Maria Bartholdi and Meghan Wolff
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2021-10-27 11:15:15+00'
   template: drupal
   sha256: ecd0a0f7ff027c9668351b817d3e22f1e46755da78facd0ef7271e2e967e35a6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/BvawVo7Swyw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,3 +69,5 @@ You might remember watching the **Magic** panel from San Diego Comic-Con when [F
 Well, the wait is nearly over. It is launching this Wednesday, September 18, 2013, on [the Geek & Sundry YouTube channel](http://www.youtube.com/user/geekandsundry/featured)!
 
 Here's a look at the trailer we were running in our booth at PAX Prime, it's what those in the *biz* call a "sizzle trailer" because it's short and splashy.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BvawVo7Swyw">Geek &amp; Sundry - Spellslingers Trailer</a>

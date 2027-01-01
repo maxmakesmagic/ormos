@@ -267,11 +267,6 @@ render_recovery:
   target: javascript:togglepage('multimedia')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oQo69nqo4r8?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/a9/eb/a9eb4f55b37d417b168d015674a5dd9571bf5cd724534181cd9052e946778890.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Brian Kibler</b>&#10;      </td>&#10;      <td rowspan="7">Began Pro Tour career at the age of 15 in the Junior division of the very first Pro Tour in New York ... Known as The Dragonmaster for famously <a>Armadillo Cloak</a>-ing up <a>Rith, the Awakener </a> in his first Pro Tour Top 8 ... Came back to the Pro Tour in 2009 and posted three Top 8s in six events, including a win in Austin ... Prolific writer, commentator, and socially networked personality for Magic for his entire career.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2010</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Oceanside, California</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour–Chicago 1998</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>248</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -963,7 +958,7 @@ Listed below are notable decklists from Brian Kibler's Pro Tour career.
 
 ### Video
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oQo69nqo4r8">Hall of Fame Profile: Brian Kibler</a>
 
 *   [Pro Tour–Honolulu 2009 Top 8 Booster Draft](https://media.ormos.uk/c1/97/c197938a56333bf078c7d5c5079bee806a2e1a720bdc4b191feade059420b31c.mp4) (34 MB)
 *   [Pro Tour–Honolulu 2009 Quarterfinals](https://media.ormos.uk/aa/00/aa00a7cdc821347dcbb8a3a3a171889ca700ba80a8bb25d50bb1a26725637d3d.mp4) (118 MB)

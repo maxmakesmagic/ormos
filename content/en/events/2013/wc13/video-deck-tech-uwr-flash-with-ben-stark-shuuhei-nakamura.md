@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 7302d32ffaac6395f307141209ddba9b0cfa201f2e4dfabafc183f5b6aeb9f36
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ojzi2JQn7gg&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -94,8 +89,7 @@ render_recovery:
 ---
 Pro Tour Hall of Famer Elect Ben Stark and Hall of Famer Shuuhei Nakamura talk with Brian David-Marshall about their deck for the Standard rounds of the 2013 World Championship.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ojzi2JQn7gg">2013 World Championship Deck Tech: UWR Flash with Ben Stark &amp; Shuuhei Nakamura (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Ben Stark and Shuuhei Nakamura UWR Flash</h2>

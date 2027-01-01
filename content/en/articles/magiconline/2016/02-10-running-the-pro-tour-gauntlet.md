@@ -57,34 +57,11 @@ archive_source:
   captured_at: '2016-06-02 12:32:59+00'
   template: drupal
   sha256: 13449bb43c324dd69de6229b6d7857c9b698fbed42dbbbc6c2a51899c8f09b1c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/6yFjaY6lX44
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1pUispIkYkI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dVpWYP8OuJw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HdPnFA2PjcU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bl48cW6O-aE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Hello friends! My name is Kenji Egashira, perhaps some of you may know me as [NumotTheNummy](http://www.twitch.tv/numotthenummy/profile), and I'm here for my very first official article here on DailyMTG. I'm excited to say that I am debuting a new experience for people interested in playing with the decks from [Pro Tour *Oath of the Gatewatch*](/en/articles/event-coverage/undated/pro-tour-oath-of-the-gatewatch)—the Pro Tour Gauntlet. It should come as no surprise to anyone familiar with me that I've created this article in video segments to show what you can expect from the Pro Tour Gauntlet. This video should help clarify what you can expect from the experience.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6yFjaY6lX44">Intro to Pro Tour Gauntlet with Kenji Egashira</a>
 
 If that wasn't clear enough, let me further explain. I've compiled a handful of decklists from the pros who went at least 7-3 and will be playing them, card for card, against other Modern decks. On *Magic Online*, YOU will be given the opportunity to play with some of these decks in this new queue called the Pro Tour Gauntlet. Even though the Gauntlet wasn't out when I recorded these videos (it starts today!), I tried to replicate the experience as closely as possible just to see how fun it might be.
 
@@ -96,11 +73,19 @@ Even if you didn't get to watch the Pro Tour or don't know anything about the de
 
 First up, Luis Scott-Vargas's Colorless Eldrazi:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1pUispIkYkI">Pro Tour Gauntlet with Kenji Egashira: Luis Scott-Vargas' Colorless Eldrazi</a>
+
 Next, Joel Larsson's [Death's Shadow](https://web.archive.org/web/20160210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Aggro:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dVpWYP8OuJw">Pro Tour Gauntlet with Kenji Egashira: Joel Larsson's Death's Shadow Aggro</a>
 
 Patrick Dickmann's take on the classic Affinity:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HdPnFA2PjcU">Pro Tour Gauntlet with Kenji Egashira: Patrick Dickmann's Affinity</a>
+
 And finally, the Pro Tour–winning Blue-Red Eldrazi deck from Jiachen Tao:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bl48cW6O-aE">Pro Tour Gauntlet with Kenji Egashira: Jiachen Tao's Blue-Red Eldrazi</a>
 
 I am not a player of the same caliber as those who were piloting these decks at Pro Tour *Oath of the Gatewatch*, but WOW! Being able to play a variety of the very best decks from a Modern Pro Tour is exciting and provides for a variety of new play styles I assume many players haven't had the chance to experience. The Pro Tour Gauntlet is going to allow people interested in *Magic* to get a taste of what some of the brilliant minds are brewing and playing, in an event that only happens a few times a year.
 

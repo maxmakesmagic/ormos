@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2021-09-03 19:07:19+00'
   template: drupal
   sha256: 25dc45d902deb8d117cf131b96bd83502dda3b9226bae83b579ea722bf2e0bc6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5vrt0W6rJFs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Fear can be fun—at least with *Magic* and *Innistrad: Midnight Hunt*'s Booster Fun variants. As the bright Summer of Legend wanes, hideous things begin to claw their infernal ways from the deepening shadows of ancient forests, forsaken mansions, and isolated villages. For *Magic*'s latest set, the artistic teams have plumbed the inky abyss to reveal the nightmares that will haunt your collections and vex your opponents!
 
@@ -176,3 +171,5 @@ You're also going to find five rare borderless dual lands with awesome artwork!
 ![Rockfall Vale dual land borderless card treatment](https://media.wizards.com/2021/mid/en_NUH4hBG3vx.png)![Overgrown Farmland dual land borderless card treatment](https://media.wizards.com/2021/mid/en_DF9IGs54nA.png)
 
 So, now that you know what you can find in *Innistrad: Midnight Hunt*, you'll want to jump over to Mike Turian's article to [learn where you can find these Booster Fun cards](/en/articles/feature/2021/09-02-collecting-innistrad-midnight-hunt)! You can also watch Gavin Verhey's Good Morning *Magic* video covering Booster Fun below:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5vrt0W6rJFs">INNISTRAD SNEAK PEEK: Midnight Hunt Booster Fun! What Can you Open Where? | Good Morning Magic</a>

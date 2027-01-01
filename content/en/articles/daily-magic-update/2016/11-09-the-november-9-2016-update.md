@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 849f32bb4b7ea9cee28bb4f74381e5cef171443a3dcaa90c038c429b10d9c379
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5DSddyFCqPk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +89,8 @@ If you want more of this type of thing, Commanders Brew also is on the upgrade t
 1.  [How to Build a Four-Color EDH / Commander Mana Base for *Magic: The Gathering*](https://www.youtube.com/watch?v=5DSddyFCqPk) | Tolarian Community College | The Professor
 
 Let's stick with Commander, shall we? Josh Lee Kwai and Jimmy Wong guest-star and also do all the work for The Professor.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5DSddyFCqPk">MTG - How To Build A 4 Color EDH / Commander Mana Base For Magic: The Gathering</a>
 
 1.  [Fringe Decks](http://www.channelfireball.com/articles/the-fringe-decks/) | ChannelFireball | Josh Silvestri
 

@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-07-18 02:03:16+00'
   template: contentful
   sha256: 499de5b100ad1e88c4465b981380462dde6e4844d6bda609b63dca710ca21f4c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wGUAB7ORw64
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Choose your adventure:
 
@@ -241,5 +236,7 @@ Last—and most certainly not least—The Walking Dead is coming to *Secret Lair
 # Happy Announcement Day!
 
 That's it! Our quick adventure through everything we announced is done! But if for some reason you still want more, check out the announcement video, featuring Jimmy Wong, Becca Scott, and a host of folks from Wizards of the Coast!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wGUAB7ORw64">The Zendikar Adventuring Party</a>
 
 *[Weekly MTG, September 1, 2020: ZNR Debut Aftershow (audio and transcript)](/podcasts/fef0f672de8109ae6bac662cec27c22ba63d0cb7905929eaa3def40e178442bb).*

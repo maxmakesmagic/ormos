@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: 8440994a11c77c073f0fa0c94fda51482e3a884e253eb69feb51b82a92fd2c01
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JUxK8rbkqiY?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -97,7 +92,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=SZDaM4VpSBk">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ts7ba5Sbxwo">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ud1AdB5u9Tw">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=JUxK8rbkqiY">Pro Tour Return to Ravnica: Day Three Wrap</a>                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=SZDaM4VpSBk">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ts7ba5Sbxwo">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ud1AdB5u9Tw">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Stanislav Cifka finished off a near-flawless weekend with his Second Breakfast deck, defeating Player of the Year Yuuya Watanabe in an epic five-game finals of Pro Tour *Return to Ravnica*. Cifka’s combo deck was the story of the weekend as he lost just one match across 19 grueling rounds. In the fifth game of the finals, Cifka kept a no-land, two Lotus Bloom hand and found a way to victory over Watanabe's Jund deck. 
 

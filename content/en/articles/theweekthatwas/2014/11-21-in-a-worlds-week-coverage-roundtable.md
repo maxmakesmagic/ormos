@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2021-12-06 01:06:21+00'
   template: drupal
   sha256: 9cb8fdcf1ee04d447cb0f653c7dc2ae519271ccc5efbaeae456400d2b6124a15
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/qejRWGrFChA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 I just realized that 20 years ago this month I organized my first ever *Magic* tournament. There had been a couple of small tournaments around NYC but this was the first one with a big prize, judging staff, and "internet email" that you could use to register. We had several hundred people show up and learned pretty quickly about everything we did not know about running events. Just take a look at the prizes for our single-elimination event that went all the way down to third place.
 
@@ -71,6 +66,8 @@ I just realized that 20 years ago this month I organized my first ever *Magic* t
 When you compare that long-ago event to today's tournaments, it's like comparing an old silent film to today's blockbuster IMAX extravaganzas. We didn't know if we'd even get enough turnout to run another event, much less that there was something called a [World Championship](/en/articles/feature/2004/08-23-magics-first-world-championships) that had already taken place for the game. Higher production values than what we put together in New York, but still a far cry from what Worlds looks like 20 years later.
 
 As we teeter on the brink of the release of this 20th tournament anniversary blockbuster, which will feature full video coverage of every draft, every round, and every single match on Sunday, I'm pleased to unveil the trailer for this year's competition by the incomparable Nathaniel Holt and Shawn Kornhuaser.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qejRWGrFChA">Worlds Week 2014 Trailer</a>
 
 I sat down with a small sampling of the vast army that will be bringing you the wall-to-wall coverage of this amazing event to get into what we can expect to see in terms of formats, players, and who we expect to playing on Sunday. Joining me at the table to discuss streaming the best players in the world playing *Magic* on a Tuesday (!!!) were Organized Play columnist Mike Rosenberg, Limited Information columnist Marshall Sutcliffe, primer of Prereleases Tim Willoughby, my Sunday wingman Rich Hagon; and Pro Tour Champion Simon Goertzen, who will be making his Worlds coverage debut (and carrying all our bags as is the fate of all rookie team members).
 

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 299c2f93c75b2503efc01608651e54f1f97b30378a7789fbea4c51324aa1b397
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3dTFKKBnkKQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9k64XRzOJnA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +80,8 @@ This is an enlightening read for anyone looking at the state of Standard right n
 
 No bannings means it's time to get to work cracking through an established Standard metagame. Seth Manfield thinks Temur Tower has strong matchups against the big two, and walks you through what makes the deck tick in this deck tech.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3dTFKKBnkKQ">[MTG] Standard Temur Tower | Deck Tech</a>
+
 1.  [Saheeli Sisters in Modern](http://www.hareruyamtg.com/article/en/category/detail/96) | Hareruya English | Pierre Dagen
 
 Combos on combos on combos on combos on life gain is a pretty apt description of this new Modern deck Dagen is touting today. He's somehow matched a Soul Sisters (super-duper life gain) deck with the Copy Cat combo, plus about three other combos, to form the basis for a new Modern deck—one with a strong [Death's Shadow](https://web.archive.org/web/20170315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) matchup.
@@ -101,6 +93,8 @@ With *Amonkhet* just around the corner, Linnemann visits with an actual Egyptolo
 1.  [Return to Dominaria?](https://www.youtube.com/watch?v=9k64XRzOJnA) | Aether Hub | Seiben
 
 Seiben looks deep into the *Magic* Story to dig up evidence that we'll be returning to Dominaria sometime soon. And, no, I will neither confirm nor deny any such speculation. But, hey, story speculation is fun.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9k64XRzOJnA">Return to Dominaria??</a>
 
 1.  [Tasigur, the Golden Fang with Jeremy Noell](https://collected.company/2017/03/14/tasigur-golden-fang-jeremy-noell-150/) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 

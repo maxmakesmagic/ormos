@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 95a4df10b69a730fb1273cd2ec8fa2684bc5448bc871245ff8a6b7ddaa6a98ee
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S7tWnN12byQ?list=PLLx_Nt-I7Vir9GkL0tRQuYJ06Ii0eMmAC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/F4vLd9cZW2o?list=PLLx_Nt-I7Vir9GkL0tRQuYJ06Ii0eMmAC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -85,6 +75,10 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 D.I.C.E Summit—D.I.C.E stands for Design, Innovate, Communicate, Entertain—is a gathering of mostly video game industry folk for a large conference and award show. The show is even put on by the Academy of Interactive Arts & Sciences. I say "mostly" video game folk because Wizards of the Coast was there again and was highlighted in two presentations, as this year's theme was "World Building," something we know a thing or five about.
 
 You can view the talks and presentations on, of all places, *Variety*'s YouTube [playlist of the event](https://www.youtube.com/playlist?list=PLLx_Nt-I7Vir9GkL0tRQuYJ06Ii0eMmAC). Or just check out the two videos below:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S7tWnN12byQ&amp;list=PLLx_Nt-I7Vir9GkL0tRQuYJ06Ii0eMmAC">"Windows Into Worlds" with Wizards of the Coast, Bonfire Studios</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=F4vLd9cZW2o&amp;list=PLLx_Nt-I7Vir9GkL0tRQuYJ06Ii0eMmAC">"Turning The Tables" with Gearbox Software, Wizards of the Coast, Green Ronin, Bonfire Studios</a>
 
 # After Those, Read, Watch, or Listen to These
 

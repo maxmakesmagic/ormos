@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-03 21:44:04+00'
   template: aspx
   sha256: 5d3f370befd188f3fa77787ddac4c86897e7e3b047d40a1241edebb17f7fc097
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/N9YpSMoKnmQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Watch Pro Tour leader Melissa DeTora draft Gatecrash at the open of Day 2 for Pro Tour Gatecrash.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=N9YpSMoKnmQ">Pro Tour Gatecrash - Day 2 Draft with Melissa DeTora</a>

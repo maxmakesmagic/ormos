@@ -57,15 +57,10 @@ archive_source:
   captured_at: '2013-07-06 09:58:14+00'
   template: aspx
   sha256: be69c7fd2093fd5af973a4a82af5649e350a0c55f5cfdb68e42da50f3a47cb52
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Gn1zKAlR7S0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 While much of the field moved away from Faeries for Kyoto, Sam Black stayed with the deck after piloting it to success at the 2008 World Championships.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Gn1zKAlR7S0">Pro Tour-Kyoto Deck Tech: Faeries</a>
 
 A deck list will be posted after the event.

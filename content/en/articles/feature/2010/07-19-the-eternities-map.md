@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2022-10-05 21:50:28+00'
   template: drupal
   sha256: b20344b2988754fa29b3cd3baf9688b8e949f9704751867186314b0e60a76751
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IxuEk2hcF7o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -135,7 +130,9 @@ Rule #5 was introduced because we found the ability to go back to the same plane
 
 ### 
 
-### 
+###
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IxuEk2hcF7o">The Eternities Map in Action</a>
 
 ### Conclusion
 

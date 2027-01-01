@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-03 21:46:48+00'
   template: aspx
   sha256: a993781cdf9c8736f26991b37ed8e97bf509672ca67523ff7c5384b2256c0412
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mmm_aS92O1I&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill looks back to the limited rounds from Day 1 of Pro Tour Gatecrash to examine some of the top plays he saw during coverage.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mmm_aS92O1I">Pro Tour Gatecrash - Game Time with Zac Hill</a>

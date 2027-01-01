@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 29792c8e357f17b337bddd774ecfe91fd3331a093c230b0016d5a94c60d74af8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/m8Jy5xx7JBQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ This also serves as your occasional reminder that *Shadows over Innistrad* start
 1.  [Crapshots Ep327—The New Formats](https://www.youtube.com/watch?v=m8Jy5xx7JBQ) | LoadingReadyRun
 
 I'd listen to Sensei's Divining Talk, possibly the most National Public Radio name possible for a *Magic* show (though I'm willing to accept other suggestions). Crapshots are quick, funny shorts from LoadingReadyRun, and this one is certainly worth your 43 seconds.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m8Jy5xx7JBQ">Crapshots Ep327 - The New Formats</a>
 
 1.  [The Commander Summit #99](http://www.rocketjump.com/listen/11329) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 

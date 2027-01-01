@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: be2bd03d735ee76873149687c1b954c0cd80223d13a52ac72465fc5edc8f249f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/izOcwwoR3-M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4_UOqSNMKEU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +74,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on J
 
 *Everything* I need to know? All right, everyone, wrap it up. We're done here. You can go home now.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=izOcwwoR3-M">MTG – Hour of Devastation Prerelease Guide: Everything You Need to Know!</a>
+
 1.  [The *Hour of Devastation* Prerelease Primer](https://www.channelfireball.com/articles/the-hour-of-devastation-prerelease-primer/) | Channel Fireball | Paulo Vitor Damo da Rosa
 
 Paulo's made a habit of these, and he only gets better with each one. Skip at your peril—your Prerelease opponent may very well have read it and soaked up all the knowledge found within.
@@ -97,6 +89,8 @@ Except overrated.
 1.  [The Comprehensive *Hour of Devastation* Prerelease Guide!](https://www.youtube.com/watch?v=4_UOqSNMKEU) | Strictly Better MTG | Dev
 
 Dev covers each color, the cards you should look for, and the ones you'd be lucky to open.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4_UOqSNMKEU">Mtg: The Comprehensive Hour of Devastation Prerelease Guide!</a>
 
 # After Those, Read, Watch, or Listen to These
 

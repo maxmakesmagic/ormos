@@ -89,12 +89,7 @@ archive_source:
   captured_at: '2022-01-17 00:23:19+00'
   template: drupal
   sha256: 5253d805c3c9a1c0ca605fdbb9fab7f04efdcb31b9fdf06598eda3a1c76e596e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/oNewZZPKH-U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Hi again! Usually I'm pretty manic when I write Prerelease Primers, but the start of a new block requires more information and less excitability. It's gonna be hard, though...
 
@@ -102,7 +97,9 @@ Because Elspeth.
 
 ![](https://i.ormos.uk/8d/4e/8d4ec732b2fe6b5a6e4eafbe67ccdec2f4eddb9c204c141c1502bfb4f1e3a78c.jpg)  
 
-After watching her two previous adopted homes fall to evil, Elspeth Tirel, Planeswalker and knight-errant, sought a quiet place to rest, escape from constant conflict, and confer with the wisdom of the living gods of Theros. Unfortunately for her, Elspeth has been thrown into the role of hero once more... a role this time she shares with you... 
+After watching her two previous adopted homes fall to evil, Elspeth Tirel, Planeswalker and knight-errant, sought a quiet place to rest, escape from constant conflict, and confer with the wisdom of the living gods of Theros. Unfortunately for her, Elspeth has been thrown into the role of hero once more... a role this time she shares with you...
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oNewZZPKH-U">Theros Trailer - English</a>
 
 ### Point Alpha: Seeded Deck and Prereleases
 

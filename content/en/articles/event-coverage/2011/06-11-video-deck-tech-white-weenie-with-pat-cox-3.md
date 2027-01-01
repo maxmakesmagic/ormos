@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-12 17:58:18+00'
   template: drupal
   sha256: 58f8673225b8dd2007de6e04f96edbe8d1fe4faca531bfe0b0d65ca577c88d5c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/M31nB3EwadM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Fresh off his victory at the Star City Games Invitational, Pat Cox shares his deck choice for Pro Tour Nagoya: White Weenie featuring [Puresteel Paladin](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin). Designed by PT champion Mark Herberholz, Cox aims to equip a [Sword of War and Peace](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace+) as soon as possible.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M31nB3EwadM">Pro Tour Nagoya Deck Tech: White Weenie with Pat Cox</a>

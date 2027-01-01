@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2016-05-03 17:20:43+00'
   template: drupal
   sha256: ce9f819864dfdc16649c8c6748e0fd1d350a12bc8be68760c13d13eae5df313c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aQjei67Jm5M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Walking the Planes went to the World *Magic* Cup! In this episode, we learn about the unusual interests of Hong Kong *Magic* players, which countries can rage like a Goblin, and what pure joy looks like when a team brings home victory for a nation. Bringing a lighthearted spin on serious competition, WTP and the World *Magic* Cup honor players from all over the globe!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aQjei67Jm5M">Walking the Planes at the World Magic Cup, Episode 37: "All for One"</a>

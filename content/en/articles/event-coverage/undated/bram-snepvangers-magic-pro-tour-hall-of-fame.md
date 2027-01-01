@@ -253,11 +253,6 @@ render_recovery:
   - Swords to Plowshares
   - Teferi's Response
   occurrences: 228
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/wUtSKfLX8UY?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/17/f1/17f16c77ec0a1564646abf5dd865798c62e14e8a30b9b10dafef01f22d0efd5d.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Bram Snepvangers</b>&#10;      </td>&#10;      <td rowspan="7">The cornerstone of the Dutch <b>Magic </b> community as a player, judge, and tournament organizer ... Four lifetime Pro Tour Top 8s and eight Grand Prix Top 8s ... Since qualifying in 1999, has attended 62 out of a possible 64 Pro Tours ... Became the first player to defeat Kai Budde on a Pro Tour Sunday ... Runs the Bramvitational each year, an invite-only tournament for the Dutch <b>Magic </b> community.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2010</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Houten, Netherlands</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>1997 World Championships</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>317</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -860,7 +855,7 @@ Listed below are notable decklists from Bram Snepvangers' Pro Tour career.
 
 ### Video
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wUtSKfLX8UY">Hall of Fame Profile: Bram Snepvangers</a>
 
 *   [Pro Tour–Kobe 2006 Quarterfinals](https://media.ormos.uk/14/8a/148a23c2309d29548d303d21c716329564eb1e661080feb5c23457465b6103e1.mp4) (110 MB)
 *   [2009 World Championships Quarterfinals](https://media.ormos.uk/07/45/0745f5aa7250e16b565f6d4f03bcfa41f9b61333a8033a55599635aef33e4039.mp4) (296 MB)

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 58246d59d1db5e42721dc6443d55669e88a962fa531f2cdd07d33a6f5ea80cfa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Z3CCNaWj6t4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ Huang weighs in on the top five deck archetypes that have been dominating Standa
 1.  [LSV Streams a *Kaladesh* Draft](https://www.youtube.com/watch?v=Z3CCNaWj6t4)
 
 Luis Scott-Vargas joined a *Magic Online* draft yesterday and, being the generous soul that he is, streamed the whole thing for us to enjoy. Will his [Angel of Invention](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) and [Wispweaver Angel](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wispweaver+Angel) destroy the competition? Probably.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z3CCNaWj6t4">LSV Streams a Kaladesh Draft (Drafting)</a>
 
 1.  [Drafting Green +1/+1 in *Kaladesh*](http://www.channelfireball.com/articles/drafting-green-11-in-kaladesh/) | ChannelFireball | Brian DeMars
 

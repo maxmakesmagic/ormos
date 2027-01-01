@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-09 09:06:14+00'
   template: aspx
   sha256: cd798b388bcf1d74115cfa464f96972df44aa419c193dfe33d2b3cc3e67fd38f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/eL9W1pUisMw&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Sheldon Menery explores the Maze Runners in *Dragon's Maze* during his segment, The Command Zone, at Pro Tour *Dragon's Maze*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eL9W1pUisMw">Pro Tour Dragon's Maze - The Command Zone</a>

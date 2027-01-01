@@ -274,11 +274,6 @@ render_recovery:
   - Etched Oracle
   occurrences: 868
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ISAWFzTuMFc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -308,8 +303,7 @@ So congratulations to Willy Edel and all of the other Top 8 competitors at Grand
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Alon Chitiz&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Alon Chitiz <br> 2-0&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Dan Jordan&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Sam Pardee <br> 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Jon Stern&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Sam Pardee <br> 2-1&#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;      Willy Edel&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Sam Pardee&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      James Vance&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Willy Edel <br> 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      Willy Edel&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Willy Edel <br> 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Collin Morton&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Alex Majlaton <br> 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Alex Majlaton&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ISAWFzTuMFc">Grand Prix Toronto Finals: Willy Edel vs. Sam Pardee (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Toronto provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Rich Hagon, Sheldon Menery, and Rusty Kubis. </td>&#10;  </tr>&#10;</tbody></table>
 

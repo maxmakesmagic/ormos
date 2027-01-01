@@ -82,12 +82,7 @@ archive_source:
   captured_at: '2024-05-18 03:59:21+00'
   template: contentful
   sha256: 768727b4e241450d72a10b395df500c1f9e9370f2a39c45bb45633af82e6ac70
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/LdDXMG9jvwg?fs=1amp;amp;hl=en_USamp;amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -95,9 +90,7 @@ Before I begin today's column, you need to watch the video below. (You might hav
 
 </div>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LdDXMG9jvwg">New Phyrexia</a>
 
 Now that you've seen that, we can begin.
 

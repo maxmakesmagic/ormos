@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 10:06:55+00'
   template: aspx
   sha256: f56bfbd1f5546eda74304ed872ab301339408131c9b22b42201e4c7e408e3ec5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tzfhbpWB6aM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The sixth time was the charm for Paulo Vitor Damo da Rosa. Playing in his sixth Pro Tour Top 8, the Brazilian superstar defeated Guillaume Matignon of France for his first PT victory. Pro Tour Historian Brian David-Marshall and Statistician Rich Hagon bring Pro Tour-San Juan to a close with a recap of the event and an interview with Damo da Rosa moments after his historic victory.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tzfhbpWB6aM">Pro Tour-San Juan: Day Three Wrap</a>

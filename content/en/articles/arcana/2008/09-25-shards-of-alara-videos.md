@@ -58,22 +58,7 @@ archive_source:
   captured_at: '2009-06-04 07:39:20+00'
   template: aspx
   sha256: 9682982d4f5c8792104db718eaf8205d91dcfdab16beed31125153933d63ed35
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/rua4kKSjy00&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/NAIPoUQ1HK0&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/iQ-PE602cI8&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -81,15 +66,14 @@ Did you see the Bant, Esper, and Cycling videos that went up in the [*Shards of 
 
 </div>
 
-  
- **Grixis** 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rua4kKSjy00">A Planeswalker's Primer for Grixis</a>
 
-  
+**Grixis**
 
-  
- **Jund** 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NAIPoUQ1HK0">A Planeswalker's Primer for Jund</a>
 
-  
+**Jund**
 
-  
- **Naya**
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iQ-PE602cI8">A Planeswalker's Primer for Naya</a>
+
+**Naya**

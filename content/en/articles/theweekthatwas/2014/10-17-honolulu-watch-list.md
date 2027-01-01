@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 8ce9a513fc771bc4493095e95b7ec54a2e369a7fc2f8b4c9a594d6988ebead7f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/cpn2fc4GLzs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -70,16 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/S5oH78ZvMGM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/plwl8oUPbUA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 I can vividly remember researching the 9th- through 16th-place finishers at the first Pro Tour in Honolulu eight years ago. I had heard about Guillaume Wafo-Tapa when Pierre Canali credited him as one of the co-designers of his Pro Tour Columbus–winning Affinity list, but Makihito Mihara was a new name that I had not been previously aware of.
 
@@ -90,6 +75,8 @@ The nascent idea behind that long-ago column was to shine some more light on pla
 # Greg Orange
 
 Greg Orange has quickly made himself a fixture at the top tables after just two events. At [Pro Tour *Magic 2015*](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events) he occupied the King of the Hill seat for several rounds with his take on White-Blue Control but ended up in 18th place—which qualified him to play this past weekend. In a deck tech at Pro Tour *Khans of Tarkir*, Orange explained that he always plays control, which led him to build his Esper Control deck that eschewed countermagic for pinpoint removal and mopped up the board with [End Hostilities](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cpn2fc4GLzs">Pro Tour Khans of Tarkir Deck Tech: Esper Control with Greg Orange</a>
 
 Orange veered from the blueprint of his previous deck and actually played main-deck creatures this time—a trio of Nyx Fleece Rams—but was once again relying on Planeswalkers to finish off his opponent. It seems to be working for him, as he finished 9th in a tie for the record needed for Top 8. Orange played in one Pro Tour earlier in his career with nothing to show for it, but he will now be playing in his third straight event at Pro Tour *Fate Reforged*, and you can pencil him in to be playing something similar. In just two events, he has managed to join Andrew Cuneo, Ivan Floch, and Guillaume Wafo-Tapa as the most stubborn champions for the archetype in the game.
 
@@ -254,6 +241,8 @@ Watching Turtenwald play these last few seasons has been a rare opportunity to w
 # Denniz Rachid
 
 Sweden's Denniz Rachid made every (aka both) Pro Tour Top 8 during the truncated 2012 season, but had the misfortune to do so in the shadow of Hall of Famer Jon Finkel doing the same thing. The next two seasons were relatively quiet for Rachid, with just a pair of Grand Prix Top 8s for notable finishes. He joined up with Team Revolution for this event and ended up playing the same Red-White Tokens deck that was featured in a deck tech with his teammate Brad Nelson.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S5oH78ZvMGM">Pro Tour Khans of Tarkir Deck Tech: White Red Tokens with Brad Nelson</a>
 
 Nelson used the suffix "MAC" on his deck registration sheet to describe his Boros build. The acronym stood for "Midrange/Aggro/Control" which were all the speeds the deck could be played at based on adjusting the sideboard dial. The deck, which was capable of attacking on turn one in its starting configuration, could add land, Planeswalkers, and [End Hostilities](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) to become an actual control deck. I am looking forward to seeing much more of Nelson and Rachid, two of the newest members of the successful Team Revolution, over the remainder of the season.
 
@@ -431,3 +420,5 @@ While many players were lamenting the death of control and the dearth of board s
 I know I was excited to see the Whidisi—and no, I did not name that deck—deck that used [Sidisi, Brood Tyrant](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) and [Whip of Erebos](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), and will be tuning that up for my [FNM](/en/articles/event-coverage/undated/friday-night-magic-event-types-events-2) forays. What decks and players were you most excited about last weekend?
 
 As in the past, the coverage team put together a slideshow of images taken by Pro Tour Photographer Craig Gibson at Pro Tour *Khans of Tarkir*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=plwl8oUPbUA">Pro Tour Khans of Tarkir: Looking Back</a>

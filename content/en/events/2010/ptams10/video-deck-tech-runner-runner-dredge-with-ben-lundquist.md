@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:05:09+00'
   template: aspx
   sha256: 6ed562ddf45e82e986364cf8367739338d6912d36ed8703bfee051a233472bb9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/B2kaxyhYr94&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Ben Lundquist shows off his Dredge build for the new Extended format at Pro Tour-Amsterdam. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=B2kaxyhYr94">Pro Tour-Amsterdam Deck Tech: Runner Runner Dredge with Ben Lundquist</a>

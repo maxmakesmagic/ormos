@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-05-03 02:18:59+00'
   template: drupal
   sha256: 77d473b77d2ca578c559e3611bb5454ac2f23ac8771857df1f06c93558ece72a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pG98weIT7-I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 With the trophies for 25 Grand Prix, the World Championship, the World *Magic* Cup, and two Pro Tours all handed out, we find ourselves in the back half of the 2014–15 Pro Tour season. It seems like a perfect time to check in on the various year-end titles and what we have to look forward to in terms of the ensuing races over the course of the next two set releases.
 
@@ -71,6 +66,8 @@ With the trophies for 25 Grand Prix, the World Championship, the World *Magic* C
 Justin Cohen has propelled himself into a commanding lead for Rookie of the Year with his finals appearance at Pro Tour *Fate Reforged* with the crazy Amulet Bloom deck. Cohen, who is Sam Black's roommate, was hoping to get qualified for the remainder of the season to spend more time with his friend. The recent Organized Play changes announced at the Pro Tour stated that there is no longer an invitation to the World Championship for the Rookie winner, but they now get granted Gold membership in the Pro Player's Club. That status would allow Cohen to play all next year as well. Cohen is already qualified for the next two Pro Tours this season—and at least one next year—by virtue of his Top 25 finish earning him one invitation to PT *Dragons of Tarkir* and another for hitting Silver, which also gets him one invitation next year.
 
 Of course, Cohen is in pretty good shape to hit Gold regardless of the Rookie race. He will get 6 points minimum from his next two PTs, and just needs to pick up 2 more at either of those events or the remaining GPs this year. This very weekend there is a Modern Grand Prix in Vancouver and I would not be surprised to see Cohen and his Amulet-buddy Sam Black playing their trusty—and sometimes bewildering—deck in the hunt for those points.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pG98weIT7-I">Pro Tour Fate Reforged Deck Tech: Amulet Bloom with Justin Cohen and Sam Black</a>
 
 There are a handful of players chasing Cohen for the Rookie of the Year title, including US National Team member Isaac Sears, Grand Prix Portland finalist Ben Weitz, Pro Tour *Fate Reforged* Top 16 finisher Tyler Hill, and Grand Prix Orlando Champion Eugene Hwang. You get the feeling that it is going to take a deep run at a Pro Tour for any of these players to catch Cohen, though, with 9 points between him and his closest rival.
 

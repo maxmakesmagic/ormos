@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-05-17 02:38:00+00'
   template: drupal
   sha256: b4d1d4481d863e90ca717e0a2c8e70060b5a7278aa0acca3f45f7afa5edd4c96
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/AxG0tZaNk-I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon look back over the event and the exciting events in the Top 8 at Pro Tour *Journey into Nyx*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AxG0tZaNk-I">Pro Tour Journey into Nyx - Day 3 Wrap-up</a>

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 15:23:38+00'
   template: aspx
   sha256: 1a20aba47124871d53c8c838c7cfefa8dfabe80d510f5fabc853ba7c20fd7f3f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fedoRnO7EBc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall preview the 483-player field at Pro Tour Paris, taking a long look at Brad Nelson and Guillaume Matignon as we head toward the Player of the Year Showdown on Saturday.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fedoRnO7EBc">Pro Tour Paris 2011: Players to Watch</a>

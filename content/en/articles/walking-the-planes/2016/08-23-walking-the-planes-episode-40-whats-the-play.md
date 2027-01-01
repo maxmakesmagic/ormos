@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-12-25 06:46:34+00'
   template: drupal
   sha256: c006f338608e24388eda18142d8c226ab5f92603aa152d80afb6398723a8b534
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xp2WENSOvRY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 What's it like to play at the Pro Tour? Walking the Planes puts *you* to the test at [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon). Good luck and have fun!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xp2WENSOvRY">Walking the Planes at Pro Tour Eldritch Moon, Episode 40: "What's the Play?"</a>

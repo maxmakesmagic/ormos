@@ -175,16 +175,6 @@ render_recovery:
   - Jace Beleren
   - Wall of Denial
   occurrences: 524
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mlgenDjeTKI&hl=en_US&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/avhr0X1T1CQ&hl=en_US&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>EVENT COVERAGE</b>&#10;    </td>&#10;    <td>&#10;      <b>TWITTER</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <ul>&#10;        <br>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#18">Day 1</a>: <div>Undefeated Deck Lists</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Sam Feeley</i>&#10;          </div>&#10;          <a href="#17">Saturday, 10:58 p.m.</a>: <div>Photo Essay – Day One at Grand Prix Washington</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#16">Feature Match Round 9</a>: <div> Brett Blackman v Brian Kibler</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#15">Saturday, 8:58 p.m.</a>: <div>It's Weird, but Will it Work?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#14">Saturday, 8:46 p.m.</a>: <div>Friends in Magic Places</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#13">Feature Match Round 8</a>: <div>Brad Nelson VS Gabriel Nassif</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#12">Saturday, 8:45 p.m.</a>: <div>Deck Tech - Brilliant Ultimatum with Alex Viksnins</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#11">Feature Match Round 7</a>: <div>Mike Jacob vs Conley Woods</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Sam Feeley</i>&#10;          </div>&#10;          <a href="#10">Saturday, 6:45 p.m.</a>: <div>Photo Essay: I Went to a Magic Tournament and a Fashion Show Broke Out</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#9">Saturday, 6:35 p.m.</a>: <div>Quick Hits: What is the best deck in Standard?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#8">Feature Match Round 6</a>: <div>Sebastian Thaler VS Wu Tong</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#7">Saturday, 6:05 p.m.</a>: <div>Gone but not Forgotten</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#6">Feature Match Round 5</a>: <div>Osyp Lebedowicz vs Luis Scott-Vargas</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#5">Saturday, 3:50 p.m.</a>: <div>Change of Address</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#4">Feature Match Round 4</a>: <div>Patrick Chapin vs. Adam Koska</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#3">Saturday, 12:47 p.m.</a>: <div>Enemies Foreign (but not Domestic)</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#2">Feature Match Round 3</a>: <div>Brock Parker vs. Guillaume Wafo-Tapa </div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#1">Saturday, 11:52 a.m.</a>: <div>The Grinders</div><br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -600,8 +590,8 @@ Sebastian Thaler 1, Wu Tong 1
 *   **Saturday, 6:45 p.m. – Quick Hits: What is the best deck in Standard?**
 
     *by Bill Stark*
-   
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mlgenDjeTKI">Grand Prix Washington D.C. - Quick Hits "Best Deck in Standard"</a>
 
 *   **Saturday, 6:45 p.m. – Photo Essay: I Went to a Magic Tournament and a Fashion Show Broke Out**
 
@@ -696,8 +686,8 @@ It's 2-0 Conley Woods.
 *   **Saturday, 8:45 p.m. – Deck Tech: Brilliant Ultimatum with Alex Viksnins**
 
     *by Bill Stark*
-   
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=avhr0X1T1CQ">Grand Prix-Washington D.C. - Brilliant Ultimatum</a>
 
 *   **Feature Match: Round 8 – Brad Nelson VS Gabriel Nassif**
 

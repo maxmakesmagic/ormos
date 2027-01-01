@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 07:42:16+00'
   template: aspx
   sha256: 6be289167dadd3373fd4e047fe078e5ca88def736bd51c541e9b02caaafc0b18
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-D09RqotkFU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Hall of Famer Randy Buehler and Pro Tour Historian Brian David-Marshall set the stage for the 2009 World Championships from Rome.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-D09RqotkFU">2009 World Championships: Preview</a>

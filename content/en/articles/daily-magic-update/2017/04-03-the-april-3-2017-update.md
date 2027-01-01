@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f46a308f33e146e508956fcf3bf2874a5da7099014e21c0fbb93ee3f70f7d517
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z-hVm9_O6BI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on April 3, 2017. Today's Update is brought to you by the start of *Amonkhet* previews! Perhaps I can interest you in this fantastic trailer? I've seen it a few times, and it still gives me chills.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z-hVm9_O6BI">Amonkhet Trailer</a>
 
 # Today's Tomorrow's Previews
 

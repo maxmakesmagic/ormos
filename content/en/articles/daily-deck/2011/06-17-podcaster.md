@@ -89,11 +89,6 @@ render_recovery:
   - Stoic Rebuttal
   - Hero of Bladehold
   occurrences: 28
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/YubY-IMgkvg?version=3&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Kenny Öberg's Podcaster</h2>
@@ -159,3 +154,5 @@ render_recovery:
   
 
 Pro Tour Nagoya has concluded, and European standout Kenny Öberg demonstrated yet again his prowess for building innovative decks. This is his red-blue build from the event, designed in part to take advantage of all of the mono-white decks he anticipated. Does your opponent have Hero of Bladehold? Why not play your own in the form of Phyrexian Metamorph? Or simply use Silver Myr to accelerate into Birthing Pod, starting a chain to find your best threats at a moment's notice. Watch Kenny explain how his deck works in this deck tech:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YubY-IMgkvg">Pro Tour Nagoya Deck Tech: Podcaster with Kenny Öberg</a>

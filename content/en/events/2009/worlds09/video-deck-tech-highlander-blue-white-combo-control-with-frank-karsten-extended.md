@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 05:45:32+00'
   template: aspx
   sha256: 4379fac3aebd3fbfe93a47b4911bdf976e572a45eb222e294eea6c04bd43fcb4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tJ9VRO2GT-Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Hall of Famer Frank Karsten shows off his Extended deck list that could only come from the brain of The Fanatic. Described as a new challenge, the noted deck designer is clearly enjoying his Hall of Fame status.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tJ9VRO2GT-Q">Worlds 2009 Deck Tech: Highlander Blue-white Control Combo with Frank Karsten (Extended)</a>

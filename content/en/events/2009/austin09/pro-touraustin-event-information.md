@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: db058852c191dc91dbb820bd182cb940e57f05bdb0f9f1f05ae2583531e52253
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:scott.larabee@wizards.com
@@ -75,7 +70,7 @@ render_recovery:
 
 ### Austin Convention Center
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/79/2279c5b22888627e487aa43e51dfeeb3cda2a3ddadf433f51f98b354a975fbf3.jpg">&#10;      </div>&#10;      <br> Get a full rundown of all the happenings at Pro Tour–Austin by downloading The Gazetteer! This full-color handout contains public event details, nearby Wizards Play Network locations, site activities, and much more. <ul><li><a href="https://media.ormos.uk/37/bf/37bf1c316ca376bb35b59f9175ea6075a28e06d9955d02dc48bb4ee024802446.pdf">View the Gazetteer!</a> (2.3 MB pdf) </li></ul></td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/79/2279c5b22888627e487aa43e51dfeeb3cda2a3ddadf433f51f98b354a975fbf3.jpg">&#10;      </div>&#10;      <br> Get a full rundown of all the happenings at Pro Tour–Austin by downloading The Gazetteer! This full-color handout contains public event details, nearby Wizards Play Network locations, site activities, and much more. <ul><li><a href="https://media.ormos.uk/37/bf/37bf1c316ca376bb35b59f9175ea6075a28e06d9955d02dc48bb4ee024802446.pdf">View the Gazetteer!</a> (2.3 MB pdf) </li></ul></td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [**Complete Coverage of Pro Tour–Austin**](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory)
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2008-05-03 18:49:13+00'
   template: classic_asp
   sha256: e14da4845a2478cb89b146dbfbf6b1f737ae375131c65caccf50fe6f07c96df8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UQoDQUJIq9o&rel=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -74,5 +69,7 @@ Over the last 14 years of Magic's history, many **Magic** decks have met cruel a
 </div>
 
 Today, we have something very special...a minty, clean ball of **Magic** cards. After a 0-2 record, this FFL Land Destruction deck was left in the jacket pocket of Magic Creative Manager Jake Theis. Not only did it fail at destroying its opponent's lands, it failed at surviving its washing machine's saving throw. Tossed into the drink by Jake's wife, this deck not only marinated in the washer; it also was forged in the crucible of the dryer. The result: a card pie.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UQoDQUJIq9o">Magic Cards vs. Washing Machine</a>
 
 Have a favorite deck destruction story? Share it in the forums.

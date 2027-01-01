@@ -58,26 +58,6 @@ archive_source:
   template: drupal
   sha256: 03bd316bc4d066ba3f81ad38362b4e4fa4369381db5459f63539272b70d4f360
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/f75kUb0ZaBA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/UxHRlQ8WuP8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUiUNxjyP6M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/06yY2YTdtE0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +90,8 @@ So about that pizza joke partway through yesterday's announcement. The joke stem
 
 The hottest of takes likely belongs to a pair of live shows last night, including Magic Mics who just happened to have their regular show on the night of the big news. These three know how to talk, so listen to them set the scene and then dive deep into this announcement. Like, deep, deep.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f75kUb0ZaBA">Bans Make Her Dance - Standard Bannings, MTGO Problems &amp; More!</a>
+
 1.  [Emergency Felidar Guardian Ban!](https://www.youtube.com/watch?v=rl0pOhu7384) | ManaDeprived | Kar Yung Tom, Robert Lombardi, and Bryan Gottlieb
 
 The second such live show, the First Strike podcast, jumped online for a 30-ish minute reaction to the news. They called it Double Strike, which I thought was clever.
@@ -117,6 +99,8 @@ The second such live show, the First Strike podcast, jumped online for a 30-ish 
 1.  [HUGE NEWS—FELIDAR GUARDIAN GONE!!! Cat Combo BANNED](https://www.youtube.com/watch?v=UxHRlQ8WuP8) | Aether Hub | Seibenlore
 
 And Seiben gets a trophy for one of the first produced videos to hit the web, topped with the triumphant "Ladies and gentlemen, we got 'em!"
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UxHRlQ8WuP8">HUGE NEWS - FELIDAR GUARDIAN GONE!!! Cat Combo BANNED</a>
 
 1.  [Felidar Guardian Is Banned](https://www.channelfireball.com/articles/felidar-guardian-is-banned/) | ChannelFireball | Matt Sperling
 
@@ -132,9 +116,13 @@ This hot take is a bit more newsy, letting you know what happened (we banned [Fe
 
 In part one of two, Wedge looks at what it takes to have one of the *Amonkhet* Gods lead the charge in your Commander deck. Just be careful having Oketra lead your Cat deck. [She's only like, half Cat, or a quarter Cat—whatever percentage of your body your head is, that's how much Cat she is](https://web.archive.org/web/20170427000000/http://magic.wizards.com/en/articles/archive/feature/amon-cats-2017-04-27).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUiUNxjyP6M">MTG – Amonkhet Gods EDH/Commander Deck Tech Spotlight for Magic: The Gathering!</a>
+
 1.  [What Is *Magic* League](https://www.youtube.com/watch?v=06yY2YTdtE0&feature=youtu.be) | MTG: Young Mage | The Rhino
 
 The exasperated sigh and fall onto his bed is awesome and basically how I came home every day at that age, but I'm also a fan of the giant visage of Chris Tulach, our program specialist here at Wizards. He's the one primarily responsible for things like Standard Showdown, Open House, and, yes, *Magic* League. But, mostly, this video is actually super informative about [*Magic* League](https://web.archive.org/web/20170427000000/http://magic.wizards.com/en/event-types/magic-league), a quick-and-easy in-store program that starts soon for *Amonkhet*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=06yY2YTdtE0">What is Magic League</a>
 
 1.  [*Amonkhet* Constructed Set Review: White](https://www.channelfireball.com/articles/amonkhet-constructed-set-review-white/) | ChannelFireball | Luis Scott-Vargas
 

@@ -82,26 +82,13 @@ archive_source:
   captured_at: '2024-05-18 02:14:44+00'
   template: contentful
   sha256: f576ccfc70d31e32b4ca43077f8c74e5fad0f08893c078970239758c00350ff1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-S3q0KtnBEA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hhPjubmoUb8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4AOvU1GINDg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Kaldheim* brings our continuing adventure to a world named, appropriately enough, Kaldheim. Inspired by Norse mythology, Kaldheim encompasses ten distinct realms, each with its own inhabitants, cultures, and magic waiting to be discovered. Throw in a pantheon that's a little more hands-on than most and a giant World Tree, and we have ourselves a party. Let's take a look at the major mechanics that await you.
 
 # Foretell
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-S3q0KtnBEA">Kaldheim First Look: Foretell</a>
 
 With all the major events going on around Kaldheim—war, conquest, entire realms crashing into one another—you just know someone saw some of it coming. Perhaps predictably, a mechanic based on seeing the events of the future appears here: foretell. And just because you see what's going to happen, it doesn't mean your opponents will.
 
@@ -119,6 +106,8 @@ If you've played with morph and face-down permanents, you'll be familiar with th
 
 # Boast
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hhPjubmoUb8">Kaldheim First Look: Boast</a>
+
 Great, heroic deeds are one thing, but getting to brag to your friends, enemies, worshippers, and what have you? That's where it's at. Introducing boast abilities. A boast ability is an activated ability that can be activated once a turn, but only if the creature that has the ability has attacked that turn. This is no time for defense!
 
 ![Varragoth, Bloodsky Sire](https://media.wizards.com/2020/khm/en_R8KM8xLNmR.png)
@@ -126,6 +115,8 @@ Great, heroic deeds are one thing, but getting to brag to your friends, enemies,
 Boast abilities can be activated during combat or even after combat—any time in the turn after the creature was declared as an attacker. Unfortunately, this means a creature entering the battlefield attacking won't allow it to boast . . . but if it is worthy enough, it will survive to attack in a future combat, and then you can sing of its deeds!
 
 # Modal Double-Faced Cards
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4AOvU1GINDg">Kaldheim First Look: Modal Double-Faced Cards</a>
 
 Modal double-faced cards were introduced in *Zendikar Rising*, and they're back for another go. They're a no-longer-actually-new-but-still-kinda-new twist on double-faced cards—rather than transform, these cards let you play either of their two faces.
 

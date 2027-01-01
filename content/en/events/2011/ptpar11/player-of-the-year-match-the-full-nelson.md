@@ -65,37 +65,7 @@ archive_source:
   captured_at: '2022-05-27 19:06:24+00'
   template: drupal
   sha256: 95053ce58333edb28caef61531cf0814619b9a57cc50f8c334d96d97c75c5891
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/M6qiezIHRgA &hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oxs0VWOt-5s&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/4oih_h4iYso&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ue2beT7mUGM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UJksWRvJMVw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1CjNcA1eFDE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 ### Guillaume Matignon vs. Brad Nelson
 
@@ -118,6 +88,8 @@ When the players got the go-ahead to begin, Matignon's happy-go-lucky attitude w
 Nelson was short on options. He hit Tezzeret for one in the air, then played a second Hawk and a [Celestial Colonnade](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade). Matignon was ready with [Pyroclasm](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), and Tezzeret animated the [Sphere of the Suns](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns), which then attacked for 5. Nelson had a fourth land, but had nothing better to do than play out the last two Hawks. Matignon showed a second [Pyroclasm](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), and Nelson scooped up his cards.
 
 Matignon 1, Nelson 0
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M6qiezIHRgA">Pro Tour Paris 2011: Player of the Year Showdown, Game 1</a>
 
 Matignon happily flashed the thumbs up to his family seated behind him. They seemed caught offguard that he had won so quickly, but they were all smiles. Nelson's cheering section, now including Eric Froehlich and Paul Rietzl, made their presence known, calling for a rally from Nelson.
 
@@ -144,6 +116,8 @@ Nelson drew his card and exhaled deeply, leaning back in his chair and furrowing
 At first, Nelson was using an empty sleeve for his token. Suddenly Brian Kibler, having ducked the crowd barrier, leaned in to the table, saying "Here's the Wolf token!" in a loud stage whisper. He handed Nelson a folded-up "Team Brad" sticker, with a cartoon of Nelson as a Jacob-style Werewolf. The crowd erupted in laughter. With the Sword active, it wasn't long before Nelson had evened the score.
 
 Matignon 1, Nelson 1
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oxs0VWOt-5s">Pro Tour Paris 2011: Player of the Year Showdown, Game 2</a>
 
 ![](https://i.ormos.uk/4a/8c/4a8c1daef925d79162d18ecaaa124792bc80a6bfe82f80d316813fd6588a26d9.jpg)*Brad Wolf tokens.*
 
@@ -185,6 +159,8 @@ Nelson Proliferated, then untapped and recurred again. Matignon finally hit a se
 
 Nelson 2, Matignon 1
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4oih_h4iYso">Pro Tour Paris 2011: Player of the Year Showdown, Game 3</a>
+
 As the scoreboard changed, Nelson turned back and asked his family, "You guys having fun?"
 
 His father was beaming with pride. "We're having a ball!"
@@ -201,6 +177,8 @@ Matignon took to the air, first with [Argent Sphinx](https://web.archive.org/web
 
 Nelson 3, Matignon 1
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ue2beT7mUGM">Pro Tour Paris 2011: Player of the Year Showdown, Game 4</a>
+
 True to his word, Matignon said, "Alright, I'll play the fun one." He drew up his opening hand and grinned. "Perfect." Not so much for Nelson, who quickly went down to six cards. He kept his six.
 
 This time, Matignon was [Plains](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Mountain](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), and [Sunspear Shikari](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspear+Shikari). Nelson played out lands and a [Culling Dais](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Dais). With a twinkle in his eye, Matignon said "Let's go for it," and played [Training Drone](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Training+Drone). Nelson was unwilling to let this get out of hand, so he dropped an [Arrest](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) on it in case of Equipment. Matignon cheered and pumped the fist.
@@ -210,6 +188,8 @@ He hit for 2 and cast [Spin Engine](https://web.archive.org/web/20110212000000/h
 Nelson drew, then cast [Spread the Sickness](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spread+the+Sickness) on the Shikari, getting another counter on his Dais. Matignon wasn't out of gas yet. He had [Pierce Strider](https://web.archive.org/web/20110212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pierce+Strider) to take Nelson down to just 2 life. Nelson drew and frowned. He cracked his Dais for two more cards, but neither were any help.
 
 Nelson 3, Matignon 2
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UJksWRvJMVw">Pro Tour Paris 2011: Player of the Year Showdown, Game 5</a>
 
 By now, those in the Grand Prix were finished with deck registration, so the audience quickly grew to capacity.
 
@@ -252,5 +232,7 @@ Immediately the crowd roared with applause. Corey Baumeister jumped up and ran t
 ![](https://i.ormos.uk/49/00/49005ebcd1e983c048dfecf7752b2d755f72bf064c3075cfedf0d74332ae076a.jpg)
 
 Brad Nelson defeats Guillaume Matignon 4-2, and is the 2010 Player of the Year!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1CjNcA1eFDE">Pro Tour Paris 2011: Player of the Year Showdown, Game 6</a>
 
 ![](https://i.ormos.uk/dc/b2/dcb2262863be982c9be6d0b9537d4d0e1b07b93cef9017dcef42ad4ce356a30b.jpg)

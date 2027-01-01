@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-03 21:46:46+00'
   template: aspx
   sha256: 8cdf1b70895c987ce6408ec36b6685445ffcde14bad640e73991c8bd22e32054
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/NCwb3Co9AAs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Zac Hill look at the draft viewer from Pro Tour Gatecrash's featured Gatecrash draft pod from Day 1.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NCwb3Co9AAs">Pro Tour Gatecrash - Draft Recap</a>

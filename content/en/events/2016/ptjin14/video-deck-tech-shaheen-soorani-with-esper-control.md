@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: 7ae7a0f9934db0de82d0ac1f7fe662dbef4a702a9dccb8b5cf80ddb5afcca798
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/iqM1l3kMMDI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 Shaheen Soorani talks to Brian David-Marshall about his Esper Control deck for Theros Block Constructed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iqM1l3kMMDI">Pro Tour Journey into Nyx Deck Tech - Esper Control with Shaheen Soorani</a>
 
 <section class="archive-deck" data-deck id="shaheen_soorani_-_esper_control">
 <h2>Shaheen Soorani - Esper Control</h2>

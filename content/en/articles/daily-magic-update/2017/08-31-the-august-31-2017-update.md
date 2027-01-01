@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5e5276e0312a86212a0006490ce620b12fad92cf7deff0183093392eaf9b6cac
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nOS0taxitfw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +89,8 @@ You have questions, they have puns. Also answers. Probably.
 1.  [Vraska, Nicol Bolas – PIRATES! – *Ixalan* Spoilers/Lore Speculation](https://www.youtube.com/watch?v=nOS0taxitfw) | Aether Hub | Seiben
 
 Seiben starts guessing what the *Ixalan* story might have, um, in store. He is exactly 47.3% correct. Or I made that number up. You decide.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nOS0taxitfw">Vraska, Nicol Bolas - PIRATES! - Ixalan Spoilers/Lore Speculation</a>
 
 1.  [Draft Digest: Ixnay on the *Ixalan*-Ay](http://www.starcitygames.com/article/35741_Draft-Digest-Ixnay-On-The-Ixalan-Ay.html) | StarCityGames.com | Ryan Saxe
 

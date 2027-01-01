@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-03 23:26:33+00'
   template: aspx
   sha256: 3332e1c5a232e77f0407b31cafe96441b72010ad8b7e472283d7b61a3ffc9308
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KyV_sU7gNsI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the thrilling conclusion to Pro Tour Gatecrash in Montreal, where Tom Martell defeated Joel Larsson in a four-game final match.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KyV_sU7gNsI">Pro Tour Gatecrash: Day Three Wrap-up</a>

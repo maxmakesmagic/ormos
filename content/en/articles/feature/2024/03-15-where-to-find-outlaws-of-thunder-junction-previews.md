@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2024-05-18 00:58:27+00'
   template: contentful
   sha256: 598f977da591aa2a279518206527eade79dcdad0a2baa40f2f930761d3d8161b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8LBCNBzy99Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [*Outlaws of Thunder Junction*](https://web.archive.org/web/20240315000000/https://magic.wizards.com/products/outlaws-of-thunder-junction) card previews are just on the horizon, and the dust has yet to settle for Oko's rag-tag crew and our familiar *Magic* friends [in the *Outlaws of Thunder Junction* story](https://web.archive.org/web/20240315000000/https://magic.wizards.com/en/story). So, saddle up. Prep your posse. Cue tumbleweed. This handy guide to preview season has you covered.
 
 On March 26, 2024, beginning at 9 a.m. PT (12 p.m. ET), debut for *Outlaws of Thunder Junction* kicks off on the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) and [twitch.tv/Magic](https://www.twitch.tv/magic), where you'll get a rip-roarin' look at the mechanics, artwork, and designs from this new set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8LBCNBzy99Y">Welcome to the Outlaw's Paradise | Outlaws of Thunder Junction Debut | Magic: The Gathering</a>
 
 For the most up-to-date list of preview outlets, bookmark this page and check back each day during *Outlaws of Thunder Junction* preview season! The set releases on April 19, 2024, and you can preorder *Outlaws of Thunder Junction* products now through your [local game store](https://web.archive.org/web/20240315000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/Q0IT0FBOU), and elsewhere *Magic* is sold.
 

@@ -66,16 +66,6 @@ archive_source:
   template: drupal
   sha256: ac33907a80137bd632bd04dc78ee2a6c7b4e1aeee38c01b5b640fcafadac62fd
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/u0hjXI5yUwM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CMf-SPes9Pc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +100,8 @@ This lengthy post dives into the interplay between story and design, and how the
 
 Add this one to the pile of *Eldritch Moon* theories—will we get a new Avacyn? Or something very much like her? Seiben thinks so.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u0hjXI5yUwM">Our New Avacyn?</a>
+
 1.  [*Battle for Zendikar*—A Retrospective Review](http://www.gatheringmagic.com/nealetalbot-06162016-battle-for-zendikar-a-retrospective-review/) | Gathering Magic | Neale Talbot
 
 Before we move on to *Eldritch Moon*, Talbot takes a moment to review *Battle for Zendikar* with the wisdom of hindsight and actually having all of the information. Wait, isn't this the internet? I don't think measured, considered opinions belong here. Where are my snap judgments?
@@ -131,6 +123,8 @@ Yesterday, Pro Tour Champion and all-around stellar *Magic* player Craig Wescoe 
 1.  [Community Super League does Canadian Highlander](https://communitysuperleague.com/)
 
 I've been told there is at least one [Mulldrifter](https://web.archive.org/web/20160616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) in tonight's decklists for Canadian Highlander, so I can get properly hyped. You can too by watching the video below and checking out [some of the online resources for the format](https://canadianhighlander.wordpress.com/). Canadian Highlander really is a blast to play, but if you don't believe me, just tune in this evening at 5 p.m. PT/8 p.m. ET on [twitch.tv/magic](https://www.twitch.tv/magic) and watch what the CSL does with it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CMf-SPes9Pc">CSL Canadian Highlander Intro Video</a>
 
 # Deck of the Day
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 9dbf0fab191a862ffc9bff4b76ad05093dacf7b587282e1a8a9642f4d3331cb6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8taftd1bzX4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ What cards should you be looking to build around at your Prerelease this weekend
 1.  [MTG—The Top 5 Cards from *Shadows over Innistrad* BEST for Pauper for *Magic: The Gathering*](https://www.youtube.com/watch?v=8taftd1bzX4) | Tolarian Community College | The Professor
 
 Pauper keeps getting some love as The Professor runs through his top cards from *Shadows over Innistrad*. He's on point with this contextualized review, even if none of these cards go in my pet Temur Tron deck. But for fans of Pauper, this is a solid place to start when looking for upgrades from Innistrad.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8taftd1bzX4">MTG - The Top 5 Cards from Shadows Over Innistrad BEST for Pauper for Magic: The Gathering</a>
 
 1.  [Magic the PROthering: Brad Nelson](http://www.magictheamateuring.com/magic-the-prothering-brad-nelson/) | Magic the Amateuring | Maria Bartholdi and Meghan Wolff
 

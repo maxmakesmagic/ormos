@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-07 19:41:16+00'
   template: aspx
   sha256: 239701b1e5c4c841716fd733c599c7e8cb780bbdabf8f690d236db85f5320ee3
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5PQat5s3R5o&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon preview the key cards in Innistrad-Avacyn Restored Block Constructed and Avacyn Restored Booster Draft on the eve of Pro Tour *Avacyn Restored* in Barcelona.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5PQat5s3R5o">Pro Tour Avacyn Restored Preview: Cards to Watch</a>

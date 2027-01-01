@@ -252,31 +252,6 @@ render_recovery:
   - Revelation
   - Delver
   occurrences: 813
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/lSKskFiNv-g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/DyOb-1Qv6PQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Y9aszuMW2vQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Jks74X1J3t0?list=PLXvWVmmqyaqgjL9zAcv6c59To8HrV5rvd
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/DyOb-1Qv6PQ?list=PLXvWVmmqyaqgjL9zAcv6c59To8HrV5rvd
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/c2/66/c266aa584ad203d5e582a75fb4ba36aada231595568371908ba942d51eafa0ae.jpg) 
 
@@ -320,15 +295,13 @@ Congratulations to Jun Young Park, Grand Prix Minneapolis 2014 Champion!
 
   
   
- [![](https://i.ormos.uk/a2/62/a262c89503e458dc63f4bdfa8509e5361e5b40f7bd6f84a7dd320c99110a1e6f.png)](https://twitter.com/search?q=%23gpminn) 
+ [![](https://i.ormos.uk/a2/62/a262c89503e458dc63f4bdfa8509e5361e5b40f7bd6f84a7dd320c99110a1e6f.png)](https://twitter.com/search?q=%23gpminn)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lSKskFiNv-g">Grand Prix Minneapolis 2014 Finals: Jun Young Park vs. Andrew Huska (Modern)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DyOb-1Qv6PQ">Grand Prix Minneapolis 2014 Semifinals (Modern)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y9aszuMW2vQ">Grand Prix Minneapolis 2014 Quarterfinals (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Minneapolis provided by Marshall Sutcliffe, Hall of Famer Randy Buehler, Jacob van Lunen, Rashad Miller, and Shawn Kornhauser. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqgjL9zAcv6c59To8HrV5rvd">ggslive's YouTube page</a>. </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1884,10 +1857,8 @@ Orange almost managed to lock the game up with a massive Sphinx's Revelation, bu
 *   ### Quarterfinals - Brian Braun-Duin vs. (19) Shaun McLaren
 
     *by Event Coverage Staff*
-  
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Jks74X1J3t0&amp;list=PLXvWVmmqyaqgjL9zAcv6c59To8HrV5rvd">GP Minneapolis QF</a>
 
 * * *
 
@@ -1999,10 +1970,8 @@ Scapeshift resolved, the stoicism lifted, and Orange extended the hand as team M
 *   ### Semifinals - (19) Shaun McLaren vs. Andrew Huska
 
     *by Event Coverage Staff*
-  
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DyOb-1Qv6PQ&amp;list=PLXvWVmmqyaqgjL9zAcv6c59To8HrV5rvd">Grand Prix Minneapolis 2014 Semifinals (Modern)</a>
 
 * * *
 

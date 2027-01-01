@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2016-05-06 01:11:27+00'
   template: drupal
   sha256: 0d1e476ddb5d83a169fee1559cecb371d3b1e4406975c8c71c8b36ee44d7ca1a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3xZyTuqbGTA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This time next week, there'll be another name added to the list of Pro Tour Champions. This time next week, the best in the world will have completed two morning masterclasses in the intricacies of *Dragons of Tarkir* / *Fate Reforged* Draft. This time next week, the finest deck builders will have unveiled the true trendsetters of the new Standard format. This time next week, four hundred will have become one. And this time next week—using your undoubted taste and refinement—you'll have watched, read, perused, debated, and otherwise plain enjoyed upwards of 30 hours of live event coverage coming to you direct from the tournament floor. In short, this time next week we'll *know*. Right now, however, it's time to speculate, and we don't even need to be quiet about it:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3xZyTuqbGTA">Pro Tour Dragons of Tarkir Trailer</a>
 
 # IT'S PRO TOUR TIME!
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 11:55:03+00'
   template: aspx
   sha256: 17cc0303d4a6ff2f9560c56b83eecbb267819444b2eac73404ab46bb1a7e5a2f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/O35ATpS_LHI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian Kibler shows off his 5-0 deck -- and his fancy suit -- at Pro Tour-Honolulu.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O35ATpS_LHI">Pro Tour-Honolulu Deck Tech: Esper Beatdown</a>

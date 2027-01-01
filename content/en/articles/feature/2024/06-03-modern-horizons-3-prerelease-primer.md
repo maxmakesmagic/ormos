@@ -59,11 +59,6 @@ archive_source:
   template: contentful
   sha256: 339059b326e6729b22f0ec142dfe79c7b6c183bae9cd13b787a221b5b71ad6af
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tj-X86gAm5Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -93,6 +88,8 @@ Additionally, if you're looking for a store to play in, I always recommend [our 
 Once you've found a spot, be sure to contact them about preregistering. Prereleases are popular events, and you'll want to make sure you have a seat at the table!
 
 Now, if you prefer to hear about some of this in a video, I have a companion video to this article you can check out over on *Good Morning Magic*:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tj-X86gAm5Y">Draft Archetypes of Modern Horizons 3! Prerelease Primer | Magic: The Gathering MTG</a>
 
 But what makes a Prerelease such a great time? And what can you expect out of one? Let's take a look!
 

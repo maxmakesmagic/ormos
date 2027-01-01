@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6d2cb9d5c31cb9e1a6654f46c9fdf2423ccf07d481018fb53cd072c8cf6421c5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TBk-8n3r11g
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Last weekend, at least one player chose "beat 'em," and came away with a Grand P
 1.  [*Modern Masters 2017* Draft Guide: Archetype/Strategy Review for *Magic: The Gathering*!](https://www.youtube.com/watch?v=TBk-8n3r11g) | The Mana Source | Wedge
 
 If there weren't enough Draft guides from you in [yesterday's update](/en/articles/daily-magic-update/2017/03-16-the-march-16-2017-update), well, here's more!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TBk-8n3r11g">MTG – Modern Masters 2017 Draft Guide: Archetype/Strategy Review for Magic: The Gathering!</a>
 
 1.  [Signals](http://www.constructedcriticism.com/podcasts/limited-time-only-54-signals/) | Limited Time Only | Spencer Howland and Danny Cathro
 

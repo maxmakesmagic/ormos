@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/E6VxteEFa4o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/EbLFQNFS_kA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -119,6 +114,8 @@ Terrifying.
 1.  [A Guide to Building the Best Bant Company Deck in Standard for *Magic: The Gathering*!](https://www.youtube.com/watch?v=E6VxteEFa4o) | The Mana Source | Wedge
 
 This seems particularly relevant right before a Pro Tour where Bant Company is likely to be one of the most played decks on the weekend. Learn all you can about the deck, then watch for it in action at that thing this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E6VxteEFa4o">MTG – A Guide to Building the Best Bant Company Deck in Standard for Magic: The Gathering!</a>
 
 # What People Are Talking About
 

@@ -206,11 +206,6 @@ render_recovery:
   - Moment of Heroism
   - Lingering Souls
   occurrences: 270
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/clNSkzMkwV8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
   
   
@@ -548,10 +543,8 @@ Mateusz Kopec wins 2 – 0!
 *   ### Pro Challenge 1 - Speed Deck Building
 
      *by Tim Willoughby*
-  
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=clNSkzMkwV8">Deck Building in 3 Minutes with Joel Calafell</a>
 
 ![](https://i.ormos.uk/57/7b/577b14cb673dfadd42109c974342e63d2c3698cac7b7090b2218b5f0bcbda6b0.png) 
 

@@ -244,11 +244,6 @@ render_recovery:
   - Through the Breach
   occurrences: 645
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GnjeT4kV0vY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -262,9 +257,7 @@ The weekend will also be remembered as the first Modern Grand Prix, the first Gr
 
 But it was Magnan's Life from the Loam's that are heralding a shift in the format in the midst of a PTQ season, showing just how unexplored and wide open Modern can be.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GnjeT4kV0vY">Grand Prix Lincoln Final: Bronson Magnan vs. Andrew Cuneo</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals</td>&#10;    <td>&#10;    </td><td>Semifinals</td>&#10;    <td>&#10;    </td><td>Finals</td>&#10;    <td>&#10;    </td><td>Champion</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Mary Jacobson</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Samuel Friedman, 2-0</td>&#10;    <td>&#10;    </td><td>&#10;    </td><td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Samuel Friedman</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Bronson Magnan, 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Samuel Karls</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Bronson Magnan, 2-0</td>&#10;    <td rowspan="5">&#10;    </td><td rowspan="5">Bronson Magnan, 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Bronson Magnan</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Luis Scott-Vargas</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Luis Scott-Vargas, 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Mat Mercier</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Andrew Cuneo, 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Derrick Rutledge</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Andrew Cuneo, 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Andrew Cuneo</td>&#10;    <td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 

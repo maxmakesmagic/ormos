@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 89317bae1c9b0618b7aeea40e328684ae89a89af51b54eaf03b90e4a4cafbb1d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fIkc88b4vBM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +95,8 @@ I mean, I don't ever remember [Arboria](https://web.archive.org/web/201605170000
 1.  [HUGE MTG News: *Kaladesh* Set Announcement, *Aether Revolt*, *Commander (2016 Edition)*, and more!](https://www.youtube.com/watch?v=fIkc88b4vBM) | The Mana Source | Wedge
 
 One of the hardest-working content producers in *Magic*, Wedge cranked out a video to cover all of the [many announcements](/en/articles/feature/2016/05-16-announcement-day) we unleashed upon the internet yesterday. Wedge might have nearly passed out from excitement—but it's excitement we can all get behind. (True story: people around Wizards of the Coast were actually walking around wishing each other "Happy Announcement Day" yesterday, like it was Thanksgiving or something.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fIkc88b4vBM">HUGE MTG News: Kaladesh Set Announcement, Aether Revolt, Commander 2016, and more!</a>
 
 1.  [Fact or Fiction: Unpacking the May 2016 Release Announcements](http://magic.tcgplayer.com/db/article.asp?ID=13274&writer=TCGplayer+Staff&articledate=5-16-2016) | TCGPlayer
 

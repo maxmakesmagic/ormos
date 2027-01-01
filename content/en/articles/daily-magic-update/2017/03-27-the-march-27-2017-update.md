@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: d394a4caa433c48f2c7e12b3c7574dcd2caf12ff569cf8a6dcc6d9953fc41122
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/R2Ch58yaJHo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,6 +77,8 @@ Didn't have time this weekend to keep up with [Grand Prix Orlando](/en/articles/
 1.  [Battle to Bolas—Lore Lesson](https://www.youtube.com/watch?v=R2Ch58yaJHo) | Aether Hub | Seiben
 
 Just before we enter *Amonkhet* (the first *Magic Story* is Wednesday!), Seiben takes us through the end of the *Aether Revolt* story and reminds us all just how dangerous Nicol Bolas is.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=R2Ch58yaJHo">Battle to Bolas - Lore Lesson</a>
 
 1.  [Behind the Scenes of Grand Prix Porto Alegre](http://www.channelfireball.com/articles/behind-the-scenes-of-grand-prix-porto-alegre/) | ChannelFireball | Paulo Vitor Damo da Rosa
 

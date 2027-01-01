@@ -77,11 +77,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/GHtKpHlujOA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/e5nuFEeGNsA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -99,6 +94,8 @@ Wizards Presents is packed with way more than we can recap here, but if you're l
 You've arrived back at *Magic*'s home: Dominaria.
 
 And so have the Phyrexians. The plane faces an ages-old enemy, and every ally makes a difference.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GHtKpHlujOA">Dominaria United - Official Teaser</a>
 
 ![Dominaria United artwork](https://i.ormos.uk/26/38/2638265c7e530cedd6bd1f75d41f317c6fa341d811191d2ae4d42cac69f74dda.jpg)
 

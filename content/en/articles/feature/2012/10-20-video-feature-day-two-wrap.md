@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2022-01-26 00:07:27+00'
   template: drupal
   sha256: 24902a82ce75754f57e67b27b4491ded4605707b26137390136a444a4e07e565
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/99bx4G61J8E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the exciting run that Stanislav Cifka made on Saturday, narrowly missing a 16-0 record in the Swiss.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=99bx4G61J8E">Pro Tour Return to Ravnica: Day Two Wrap</a>

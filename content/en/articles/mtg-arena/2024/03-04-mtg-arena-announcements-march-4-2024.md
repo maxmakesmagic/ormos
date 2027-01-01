@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 00:58:36+00'
   template: contentful
   sha256: 2db68fd9e4dd4b9880dfb68de5b4913c987c5999a9fb16d67703ab7b1cc04b8d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bI7n_T34780?si=jIf00ts9pz840hl2
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -120,6 +113,8 @@ Geological Appraiser has proven it's a bit too aggressive for our current Alchem
 * * *
 
 ## *Murders at Karlov Manor* Store Championship
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bI7n_T34780">Rise to the Top in the Store Championships | March 2-10</a>
 
 [*Murders at Karlov Manor* Store Championship](https://web.archive.org/web/20240304000000/https://magic.wizards.com/en/play-events/store-championship) is a chance for you to show your *Magic* skill and earn promo cards while having fun at [a WPN game store near you](https://web.archive.org/web/20240304000000/https://locator.wizards.com/). All rounds of this event feature [Standard Constructed](https://web.archive.org/web/20240304000000/https://magic.wizards.com/en/formats/standard).
 

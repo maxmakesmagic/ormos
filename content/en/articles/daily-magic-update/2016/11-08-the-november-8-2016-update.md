@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5e7473c7e444b70b29fd6e387ebc0df82c70b03500f185dd1dfdd5f81b106f15
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VtyeVHt_S0c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ The Professor picks out the best five cards for *Commander (2016 Edition)*, whic
 1.  [Knowledge of Gods—Kydele, Chosen of Kruphix](https://www.youtube.com/watch?v=VtyeVHt_S0c&feature=youtu.be&a) | Seibenlore
 
 It's been a while since we've featured a Seibenlore video, which is a minor tragedy. But a good way to get hyped for the impending release of *Commander (2016 Edition)* is to listen to some of the lore behind the new characters. Today is Kydele, but Seiben has highlighted several of the new legends over the past few weeks. Check 'em out before the purge.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VtyeVHt_S0c">Knowledge of Gods - Kydele, Chosen of Kruphix</a>
 
 1.  [Drake Fall and a Mailbag](http://www.gatheringmagic.com/alexullman-11082016-drake-fall-and-a-mailbag/) | Gathering Magic | Alex Ullman
 

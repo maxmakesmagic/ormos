@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-01-24 06:16:23+00'
   template: drupal
   sha256: 249105a984f21147b8c78b54192da213d7e602b1fdb1b9928f8a3b31903c68d6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://youtube.com/embed/8BaSJwy6bJk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Are you excited for *Magic 2015—Duels of the Planeswalkers*? Can you hardly wait until it comes out? Do you like free extras for early purchases?
 
@@ -84,3 +79,5 @@ Starting today, July 1, Steam players can pre-purchase *Magic 2015—Duels of th
 But we're going to sweeten the pot a little bit. Anyone who participates in the program will be awarded a Premium Booster Pack, which contains ten cards for your *Magic 2015—Duels of the Planeswalkers* collection, suitable in both single-player campaign and in multiplayer.
 
 So reserve your copy early and get free cards for use on *Magic 2015—Duels of the Planeswalkers*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8BaSJwy6bJk">Magic 2015—Duels of the Planeswalkers Trailer (English ESRB)</a>

@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: 08009b440b4479cede27c60d503e4ed0355c2e4e1b664773b57f56a12ea9354b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ckDFiQA14eQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 U.S. national team member Paul Cheon shows off his Dreadstill deck for the Legacy portion of the National Team competition.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ckDFiQA14eQ">2008 Worlds Legacy Deck Tech: Dreadstill</a>
 
 <section class="archive-deck" data-deck id="frank_karsten_-__worlds_shards_of_alara_draft_">
 <h2>Frank Karsten - 2008 Worlds, Shards of Alara Draft 2</h2>

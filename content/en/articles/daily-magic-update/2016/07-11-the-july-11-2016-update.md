@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 8dec792b1bfbe15311598ccab85a7b3a053772215b6d62ee9b97708c18f7758f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k1QCUtBcWUg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -103,6 +98,8 @@ For anyone curious about the older stories of *Magic*, these are always a treat.
 1.  [*Magic Duels* Developer Insights: *Eldritch Moon*](https://www.youtube.com/watch?v=k1QCUtBcWUg)
 
 We've got some news from the team that brings you *Magic Duels*. Watch and learn!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k1QCUtBcWUg">Magic Duels Developer Insights: Eldritch Moon</a>
 
 # Today's Must
 

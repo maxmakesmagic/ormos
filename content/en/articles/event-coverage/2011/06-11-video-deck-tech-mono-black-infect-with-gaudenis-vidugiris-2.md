@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-17 00:30:38+00'
   template: drupal
   sha256: 9fb45aa739e9218c41ff728bc72e66da88d85747c401f2799107888794ecc95c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/g_Bv3FHqiNA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Off a great week of practice on *Magic Online*, Gaudenis Vidugiris shows off his *Scars of Mirrodin* Block Constructed deck loaded with Infect creatures.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g_Bv3FHqiNA">Pro Tour Nagoya Deck Tech: Mono-Black Infect with Gaudenis Vidugiris</a>

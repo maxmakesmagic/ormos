@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: 8064ceb786468a92b26d1bd6618ab451083f6b8d98e2b71093c108c1d17b88ec
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z-hVm9_O6BI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -80,6 +75,8 @@ render_recovery:
   - send me an email
   occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z-hVm9_O6BI">Amonkhet Trailer</a>
+
 Welcome to the first week of *Amonkhet* previews. Today, I'm going to begin explaining how the set came about, introduce you to the design team, and reveal a pretty sweet preview card. Hopefully, that sounds like fun.
 
 # In the Beginning

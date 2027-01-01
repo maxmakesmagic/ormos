@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2c48e02fbd4d7ad6f0187442f3c1089c874103a2aa3e4d938007d374b88b641b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YBYDd4A0SWU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ Let's stick with *Modern Masters* a little bit longer and listen to Sam Stoddard
 1.  [STACK EM UP—MTG Gameshow Windmillionaire](https://www.youtube.com/watch?v=YBYDd4A0SWU) | Windmill Slam
 
 It's been a bit since we've had the Windmillionaire game show in its non–special edition form, so revel in the absurdity and in Denis's flavor text prowess. Which is also absurd.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YBYDd4A0SWU">STACK EM UP - MTG Gameshow Windmillionaire</a>
 
 1.  [Against the Odds: Zur-an (Modern)](https://www.mtggoldfish.com/articles/against-the-odds-zur-an-modern?src=wizards) | MTG Goldfish | SaffronOlive
 

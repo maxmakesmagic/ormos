@@ -57,16 +57,13 @@ archive_source:
   captured_at: '2024-05-18 01:12:36+00'
   template: contentful
   sha256: cc6abeee55c56bd15ff5106ba7f8cd7cfc8b20acd4fa9abbfbc4b33f34fdba9a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Y5YsggzwCxI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![Magic: The Gathering® – Doctor Who™ Key Art](https://i.ormos.uk/6e/1b/6e1bda7a91da40e58d3de6ca6060a7c717f6eb9531a78bc177b40c285323217e.jpg)
 
 For decades, *Doctor Who™* has taken us on adventures through time and space. Now, in the year of the series's 60th anniversary, *Doctor Who™* comes to *Magic*. We're bringing the Doctor, their companions, their foes, and more to you in the form of four Commander decks. These all feature new-to-*Magic* cards, as well as reprints with new *Doctor Who™*–themed art, allowing you to immerse your deck in the world of the Doctor.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y5YsggzwCxI">The Preview Panel at MagicCon: Barcelona</a>
 
 ![TARDIS](https://media.wizards.com/2023/images/daily/en_lemVhEkAmX.png)
 

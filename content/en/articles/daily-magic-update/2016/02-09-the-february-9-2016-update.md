@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b74d9e894d8f79e90754ed3de9383c61b6b34e1e757dc016fde04be10f565740
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zc0I6wG6O1c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -78,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on F
 1.  [MTG—Intermediate Cube Construction—A Guide For Developing *Magic: The Gathering* Cubes](https://www.youtube.com/watch?v=zc0I6wG6O1c) | Tolarian Community College | The Professor
 
 The Professor moves on to the intermediate level of Cube construction. If you've ever had an interest in building a cube, the Professor can show you how. But if you're not familiar with cubes or want to start from the beginning, check out his other videos on [what Cube is](https://www.youtube.com/watch?v=rNDBTRG6keM&feature=youtu.be) and [how to build your first cube](https://www.youtube.com/watch?v=xoL9dKWcwG8&feature=youtu.be).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zc0I6wG6O1c">MTG - Intermediate Cube Construction - A Guide For Developing Magic: The Gathering Cubes</a>
 
 # After That, Read, Watch, or Listen to These
 

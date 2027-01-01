@@ -263,11 +263,6 @@ render_recovery:
   - Kaijin of the Vanishing Touch
   - Twincast
   occurrences: 261
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/H7fYchFqjZA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/5d/78/5d78701794557675d4d1f899bf5575e69fb6a018f0ad4a226362153581a02d5d.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Masashi Oiso</b>&#10;      </td>&#10;      <td rowspan="7">Six Pro Tour Top 8 appearances ... First Japanese player to record multiple Pro Tour Top 8s ... Won the Rookie of the Year title in 2002-03 ... Ten Grand Prix Top 8 finishes, highlighted by his win at Grand Prix Boston 2005 ... Won the World Team Championship in 2005 as a member of Team Japan.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2012</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Hiroshima, Japan</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour Boston 2002-03</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>257</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -943,7 +938,7 @@ Listed below are notable decklists from Masashi Oiso's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=H7fYchFqjZA">Pro Tour Hall of Fame 2012: Masashi Oiso</a>
 
 *   [Pro Tour San Diego 2004 Quarterfinals Part 1](https://media.ormos.uk/50/ff/50ff06e40253aabdae51de0bb146e9105010f1ec66118315a27720168ce1f6f9.mp4): Masahi Oiso vs. Anton Jonsson (51.0 MB Quicktime/Zip)
 *   [Pro Tour San Diego 2004 Quarterfinals Part 2](https://media.ormos.uk/3d/0a/3d0aac90eaa86e91ada9eb4c43b311046d829f7ca87ee3bf57019c9d09ff3e45.mp4): Masashi Oiso vs. Anton Jonsson (38.7 MB Quicktime/Zip)

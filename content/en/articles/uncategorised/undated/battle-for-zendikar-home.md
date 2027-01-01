@@ -35,16 +35,13 @@ archive_source:
   template: drupal
   sha256: 926b91f123ddb9c729897e7ab01c2cfdbe0ba4c9c7ad95fb2aa897d6cc95515b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1DTOBIGYV-Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Battle for Zendikar Trailer
 
 Return to the wild plane of Zendikar, where the monstrous Eldrazi threaten the entire world with destruction. Watch the trailer below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1DTOBIGYV-Y">Battle for Zendikar Trailer</a>
 
 Battle for Zendikar’s second set is [Oath of the Gatewatch](/sets/oath-of-the-gatewatch).
 

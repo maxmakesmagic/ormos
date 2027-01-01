@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:02:54+00'
   template: aspx
   sha256: 68ca4b765ef8bc2f2a5e4e8122d20b8e83fb5720ce796e0fd2246bf14a0b715c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8aV_ekJfJxQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Historian Brian David-Marshall and Pro Tour Statistician Rich Hagon announce the inductees in the Magic Pro Tour Hall of Fame Class of 2010: Gabriel Nassif, Brian Kibler, and Tomoharu Saito. After the event, Bram Snepvangers was also included in this class due to an inconsistency between the official rules and the formula used to calculate the weighted ballots which was discovered. The adjusted formula put him over the necessary threshold for induction.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8aV_ekJfJxQ">Pro Tour-Amsterdam: Pro Tour Hall of Fame Class of 2010</a>

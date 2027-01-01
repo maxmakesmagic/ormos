@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-07 06:45:58+00'
   template: aspx
   sha256: 1c0fb9f2999eeebff0c72f0db2a279d0fa7a068f90dfa8fcde5bf0210de8762b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QohxSrkPJ-Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The best Magic players in the world have gathered in Seattle for Pro Tour Return to Ravnica. Rich and Brian run through top names to follow over the next three days.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QohxSrkPJ-Q">Pro Tour Return to Ravnica Preview: Players to Watch</a>

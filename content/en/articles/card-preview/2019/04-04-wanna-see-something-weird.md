@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-09-01 14:20:54+00'
   template: drupal
   sha256: 89fe074897708bec6cf323d6cdce49f542be9b86a07fa1297dc969d409c252f4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/liDRTIqWE78
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [![](https://i.ormos.uk/14/14/14146600771cdd2e942734c75f8c68ec3130cbf277e3b2423faf01c3e5586a6d.jpg)![](https://i.ormos.uk/90/1e/901e7132d27b71a483e21edeaeae733ba8024dba13608defc9ed8408ff31fb5d.jpg)![](https://i.ormos.uk/d1/7f/d17f5ef5bad8173055dbc96f02c397218cd783191fe583f1c2af77f7dfe3102c.jpg)](https://web.archive.org/web/20190404000000/https://magic.wizards.com/en/mtgarena?inline) 
 
@@ -131,6 +126,8 @@ Wait . . . Elemental?!
 Why, that's no Weird at all! What gives? Did the Izzet not have another elemental on hand they could fuse with this one before it escaped?
 
 The purpose of [Nivmagus Elemental](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivmagus+Elemental)'s non-Weirdness has haunted me for years. My only solace comes from the fact that [Nivmagus Elemental](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nivmagus+Elemental)'s Elemental-ness did actually matter when, later that year, Team StarCityGames tutored it up with [Flamekin Harbinger](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin+Harbinger) in the Modern Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=liDRTIqWE78">Pro Tour Return to Ravnica Deck Tech: Elemental Combo with Gerry Thompson</a>
 
 * * *
 

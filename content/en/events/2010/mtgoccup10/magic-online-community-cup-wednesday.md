@@ -50,21 +50,6 @@ archive_source:
   template: aspx
   sha256: b4e5f5bf6671f3ed054b5b43194c8f17f7842c813d65232598aea36ceabdce73
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pO6EIPF1teM&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WXl8UA_xlwA&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fTDMTLlSYRk&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Furnace_Dragon')
@@ -158,7 +143,11 @@ Here's how the scoring works: For the two Limited formats and Standard, there wi
 
 I took a moment before the MD5 draft began to talk to the Community team, hoping to glean some insight into their preparation and plan for defeating the Wizards team.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pO6EIPF1teM">Magic Online Community Cup: Community Team Prepares for Battle</a>
+
 I believe introductions are in order, of the Wizards team, that is. The eight-member home team for the MD5 draft takes a minute to tell you who they are, what they do, and how they're going to crush the poor visitors into an unrecognizable paste.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WXl8UA_xlwA">Magic Online Community Cup: Scheming with the Wizards Team</a>
 
 * * *
 
@@ -170,6 +159,8 @@ I believe introductions are in order, of the Wizards team, that is. The eight-me
     *by Mike Gills*
 
 Mike Gills prowled behind the scenes during the *Mirrodin* Booster Draft at the 2010 Magic Online Community Cup.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fTDMTLlSYRk">Magic Online Community Cup: Mirrodin Booster Draft</a>
 
 * * *
 

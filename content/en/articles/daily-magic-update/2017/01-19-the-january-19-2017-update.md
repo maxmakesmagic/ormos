@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c214372db26bbb60c832034ffc779f4adf34bc144e1ee402d99ed51c98c5d4de
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wOhqya8L4c8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ Nielsen does something rare in the world of *Magic* pros—he shares his initial
 1.  [What We Learned: World Champions Review *Aether Revolt*—Black](https://www.youtube.com/watch?v=wOhqya8L4c8) | TCGPlayer | Ryan Gomez and Jon Corpora
 
 Right now, TCGPlayer is running a World Champions review of *Aether Revolt* featuring, naturally, two World Champions—Brian Braun-Duin and Seth Manfield. Then, on top of that, they have a video series that summarizes the highlights of those articles. Today's version, seen below, covers the black cards of *Aether Revolt*. Shocker, [Fatal Push](https://web.archive.org/web/20170119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) gets high marks.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wOhqya8L4c8">[MTG] What We Learned: World Champions Review Aether Revolt | Black</a>
 
 1.  [Standard Brewing Ideas from the Prerelease](http://www.starcitygames.com/article/34415_Standard-Brewing-Ideas-From-The-Prerelease.html) | StarCityGames.com | Chris Lansdell
 

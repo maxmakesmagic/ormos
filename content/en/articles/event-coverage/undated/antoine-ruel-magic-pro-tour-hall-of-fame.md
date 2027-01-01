@@ -243,11 +243,6 @@ render_recovery:
   labels:
   - Worlds 2001
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/NoyUFN4f9Ho&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/00/cc/00cc7917efc9c7b5ab807a67a738692c8456df725307dc967d3985b04dabea1a.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Antoine Ruel</b>&#10;      </td>&#10;      <td rowspan="7">Antoine and his brother Olivier are the first siblings to be in the Hall of Fame ... No. 6 in lifetime Pro Points ... Along with Olivier, made first impression on Pro Tour as part of Black Ops ... Four Pro Tour Top 8s including win at Los Angeles 2005 ... 18 Grand Prix Top 8s, including two wins ... Won 2006 <b>Magic</b> Invitational, crafting <a>Ranger of Eos</a> as his prize.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2009</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Aubervilliers, France</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour–Washington D.C. 1999</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>367</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -848,7 +843,8 @@ Listed below are notable decklists from Antoine Ruel's Pro Tour career.
 
 ### Video
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NoyUFN4f9Ho">Worlds 2009: Hall of Fame Profile of Antoine Ruel</a>
+
  [Pro Tour–Los Angeles 2005 Finals](https://media.ormos.uk/29/8f/298fcdd45021bb316378e8f2cc4447327651372d7ce425a230dccd140a7b2fd4.mp4): Antoine Ruel vs. Billy Moreno (101 MB WMP zip)  
 [Pro Tour–Los Angeles 2005 Semfinals, Part I](https://media.ormos.uk/59/10/591072d42ca496d2d1e45877f24155a6e261d5ae14d54d5f54f77a361b111701.mp4) (75 MB WMP zip)  
 [Pro Tour–Los Angeles 2005 Semifinals, Part II](https://media.ormos.uk/b1/a0/b1a0146d83309b80f7d78fc9d73a2940131e5dba5c54a87e57a366223160cb74.mp4) (84 MB WMP zip)  

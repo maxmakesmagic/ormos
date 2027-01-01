@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: b207e0c2439eb85aecf8b499e649ed92f53234b30fad3a5a01ad9310705f5f42
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/x9hdlNX_zJM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eR-bBs-xs9A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,9 +98,13 @@ A new episode of Flavor Text Theater, Magical Christmas Land and How to Stop Liv
 
 Dev and his cat hang out and tell you about Blue-Black Control. It was the cat's idea, but Dev really perfected the list.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=x9hdlNX_zJM">Mtg Deck Tech: U/B Control in Aether Revolt Standard!</a>
+
 1.  [Top 10 BEST Cards to Draft in the *Legacy Cube*](https://www.youtube.com/watch?v=eR-bBs-xs9A) | Magic the Amateuring | Judge April
 
 The *Legacy Cube* is going on right now on *Magic Online* (much to my free time's chagrin), and Judge April, Cube connoisseur, is here to clue you in on the best cards in the cube.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eR-bBs-xs9A">Top 10 BEST Cards to Draft in the Legacy Cube | Magic the Gathering</a>
 
 # What to Watch Tonight
 

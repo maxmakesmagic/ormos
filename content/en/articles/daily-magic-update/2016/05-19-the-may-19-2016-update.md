@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/PbpFOBClGsM
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/AnY6wPzmlaA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -112,6 +107,8 @@ Let's be clear, this week's deck—a [Zada, Hedron Grinder](https://web.archive.
 1.  [MTG Lore: Dack Fayden](https://www.youtube.com/watch?v=AnY6wPzmlaA) | SeibenMTG
 
 Just ahead of *Eternal Masters* previews, Seiben takes a break from *Shadows over Innistrad* story to talk about one of Vintage's most powerful Planeswalkers—[Dack Fayden](https://web.archive.org/web/20160519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dack+Fayden). The greatest thief in the Multiverse (or is it Greatest Thief in the Multiverse?) has the gift of psychometry. What is psychometry? Well, that's what this video is for.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AnY6wPzmlaA">MTG Lore: Dack Fayden</a>
 
 1.  [Limited Resources 337—*Shadows over Innistrad* Sealed Deck](http://lrcast.com/episodes/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 

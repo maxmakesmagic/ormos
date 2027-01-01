@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5405af660e5e5af373d985c3218e7b440ec39eb0b160b77b5c3761d288966480
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SlHzqBVYLK0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Grand Prix Atlanta is going to be our first look at the *Kaladesh* Limited forma
 SaffronOlive and Tomer talk Commander, as they figure out the ten best cards for Commander to come out of *Kaladesh*. And maybe some other alliteration.
 
 Want more *Kaladesh* Commander? The Mana Source also published a video yesterday showing off some sweet, sweet *Kaladesh* Commander action, which you can see below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SlHzqBVYLK0">MTG – Kaladesh EDH/Commander Deck Tech Spotlight for Magic: The Gathering!</a>
 
 1.  [No Copter, No Copter, No Copter!](http://www.mtgmintcard.com/articles/writers/lee-shi-tian/no-copter-no-copter-no-copter) | MTGMintCard | Lee Shi Tian
 

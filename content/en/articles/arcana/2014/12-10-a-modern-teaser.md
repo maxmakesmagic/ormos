@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-06 01:00:03+00'
   template: drupal
   sha256: 5256b881f319c1dbf2610d2cd4529be778da25b3c0b9cde4819bfa692cb6926d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/F1Kl8cIWjpU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 You've probably heard about [*Modern Masters* (2015 Edition)](/en/articles/arcana/2014/12-08-announcing-modern-masters-2015-edition) by now. But lost in all the excitement of both Worlds Week and the well-publicized announcement was a cool little teaser trailer created by our video editor, Garth. Check it out!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=F1Kl8cIWjpU">Modern Masters 2015 Edition Teaser</a>

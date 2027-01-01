@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-09-28 22:53:40+00'
   template: drupal
   sha256: 6136c20d514dd1de8e2f62079b4e6d6699c8cf99d8b68b06657683787742e824
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/L0qQoWdjnms?list=UU8ZGymAvfP97qJabgqUkz4A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 When Graham is struck suddenly hoarse, his friends gather around to "help" him play a match against Cam. Includes a special guest.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=L0qQoWdjnms&amp;list=UU8ZGymAvfP97qJabgqUkz4A">Friday Nights - Speechless</a>

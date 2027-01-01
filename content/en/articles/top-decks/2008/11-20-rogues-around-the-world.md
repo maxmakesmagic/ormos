@@ -83,16 +83,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 15
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/i4sOMMRgTRIamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/lvsOKdh9BbMamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -191,6 +181,8 @@ Brian feels that [Ajani Vengeant](https://web.archive.org/web/20081120000000/htt
 All together, this deck attacks from several different angles: early pressure, [Ranger of Eos](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) card advantage, [Reveillark](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) card advantage, and sticking a planeswalker whenever the opportunity arises. Combined with the massive number of 1/1 and 2/X dorks that can muck up the Red Zone and block potential threats to Ajani's wellbeing, it can be a difficult deck to overcome, especially if you are not prepared for it. Few opponents will be.
 
 Here is a short video I made on the topic of Brian's new deck:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i4sOMMRgTRI">Five With Flores - Brian Kowal's Boat-Brew</a>
 
 Now speaking of [Ajani Vengeant](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant)... Let's take a look at Nathan Braymore's Planeswalker deck.
 
@@ -847,6 +839,8 @@ Having played Ian's deck a couple of times, I would respectfully suggest some tu
 Still ... a very synergistic and enjoyable deck to play. There are a good number of games when you have the initiative where a beatdown player can simply never keep up with all your life gain. [Stoic Angel](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Angel) herself is quite the asset in my experience, a solitary attacker even without the true exalted stamp.
 
 For the more visually inclined, here is a short video I made on Ian's Bant beatdown (ish) deck:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lvsOKdh9BbM">Five With Flores - The New Girl From Champs</a>
 
 For a couple of Five-Color Control decks, three looks at the Red Deck, and a pair of tribes, here are the remaining decks from the Gravesend Top 8:
 

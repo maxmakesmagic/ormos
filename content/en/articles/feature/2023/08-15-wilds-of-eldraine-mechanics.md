@@ -58,17 +58,7 @@ archive_source:
   captured_at: '2024-07-17 01:48:26+00'
   template: contentful
   sha256: 715b5da28a30f4487d486bd8c23e03e369c37d0b9080a056842815dfa3c868a1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YMVJFDfWpyw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YMVJFDfWpyw?start=59
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The people of Eldraine may have triumphed over the invading Phyrexian forces, but now the plane has awakened to a new problem. The Wicked Slumber, they call it: a curse spreading throughout Eldraine unchecked. While the new high king tries to bring order to what's left of the realm, his twin follows her heart in search of a magical cure to bring back the Eldraine they all once knew so everyone can live happily ever after, once and for all, in [the story of *Wilds of Eldraine*](/en/articles/magic-story/2023/08-08-wilds-of-eldraine-episode-1-pure-of-heart). You can also follow along with previews and see all the cards as they're revealed in our new and improved [Card Image Gallery](https://web.archive.org/web/20230815000000/https://magic.wizards.com/en/products/wilds-of-eldraine/card-image-gallery).
 
@@ -87,6 +77,8 @@ If you open one in a sealed deck event, it's part of your card pool and you abso
 [*Wilds of Eldraine*](https://web.archive.org/web/20230815000000/https://magic.wizards.com/products/wilds-of-eldraine) also has new cards, and those new cards have mechanics. First up, it's time to know your role.
 
 ## Role Tokens
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YMVJFDfWpyw">Mechanics Spotlight | Wilds of Eldraine | Magic: The Gathering</a>
 
 In this grand tale, we all have our roles to play. Role tokens are seven new predefined tokens, each one an Aura with enchant creature. Six of them are created by cards in the main set. One card in the Commander decks adds the seventh. The bonuses (or drawbacks, in one case) each Role gives are as follows:
 
@@ -111,6 +103,8 @@ Any time a creature has more than one Role controlled by the same player attache
 **Example 3**: Pickles (I named the little Monster from the previous example) then gets a Royal Role attached to it. This takes the place of the Monster Role, so the Monster Role token heads to the graveyard. The Cursed Role token is controlled by a different player, though, so it sticks around. Prince Pickles the Cursed has been through a lot and needs a nap.
 
 ## Bargain
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YMVJFDfWpyw&amp;t=59">Mechanics Spotlight | Wilds of Eldraine | Magic: The Gathering</a>
 
 Eldraine can be a strange plane, and sometimes you must come ready to bargain. Bargain is a new ability that allows you to sacrifice an artifact, enchantment, or token as an additional cost to cast a spell. Exciting! You do get something for doing so, of course.
 

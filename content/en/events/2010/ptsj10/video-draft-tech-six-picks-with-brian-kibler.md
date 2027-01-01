@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 02:02:46+00'
   template: aspx
   sha256: 8fa78fa10445be65aa889955d8ebdd0e33b3e81f0fd74b953aa7988c0b65abfd
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2BBd8HLDD6g&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-Austin champion Brian Kibler walks through some of his key picks in the first Rise of the Eldrazi Booster Draft here at Pro Tour-San Juan. Check out his full draft in the [Draft Viewer](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=5_28_2010_1&player=2&pack=1&pick=1&showpick=false&alwaysshowpick=false).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2BBd8HLDD6g">Pro Tour-San Juan Draft Tech: Six Picks with Brian Kibler</a>

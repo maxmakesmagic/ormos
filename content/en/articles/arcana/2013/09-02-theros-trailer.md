@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-01-13 11:38:29+00'
   template: aspx
   sha256: 1db49f976f4cab1262e5a49f2d4d34375014f6da583357f29e9d24a19a229bc4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oNewZZPKH-U?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -71,7 +66,7 @@ For those of you who didn't see it yet, here is the *Theros* trailer we revealed
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oNewZZPKH-U">Theros Trailer - English</a>
 
 Foreign Language trailers:
 

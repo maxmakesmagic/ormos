@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 0f682a4c0effd39f1f31bb4c4c5f5177a8ddcec1bb1442142bf5309ea1e532fb
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/kWIUabf7Lo8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -85,10 +80,9 @@ render_recovery:
   - Slagstorm
   occurrences: 23
 ---
-Antonio Fedon of Venezuela discusses his Through the Breach combo deck. Eschewing Emrkaul for Blightsteel Colossus, Fedon is capable of a first-turn kill. 
+Antonio Fedon of Venezuela discusses his Through the Breach combo deck. Eschewing Emrkaul for Blightsteel Colossus, Fedon is capable of a first-turn kill.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kWIUabf7Lo8">Pro Tour Philadelphia Deck Tech: Through the Breach with Antonio Fedon</a>
 
 <section class="archive-deck" data-deck>
 <h2>Antonio Jesus Fedon Sarmiento</h2>

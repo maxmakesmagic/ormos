@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2021-10-28 11:22:45+00'
   template: drupal
   sha256: 16098ef3f5a6b5a7783d625e63ba9feb3fef9534e10cc187ea4312d1cf335888
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: ' http://www.youtube.com/v/7kJjAfMF32g'
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 ### 8 & 9 September 2007
 
@@ -81,7 +76,7 @@ Grand Prix are the most exciting events the DCI offers. They're high-energy and 
   
  The main event is all about competition, but there are also plenty of other reasons to come. Grand Prix’s in Europe are true **Magic** events. Besides the main tournaments, there’s plenty of excitement throughout the weekend that you can enjoy… Side events, **Magic** artists on site to sign your **Magic** cards, gunslinging against the pro’s, and lots more…  
 
-<table><tbody><tr><td><b>Magic Impressions</b></td>&#10;			</tr><tr><td>&#10;					<ul><li><a href="https://web.archive.org/web/20070627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=%20http://www.wizards.com/magic/images/ads/MagicImpressions.zip">Download now!</a> (13.5 MB zip WMP)</li>&#10;					</ul></td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td><b>Magic Impressions</b></td>&#10;			</tr><tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a>&#10;					<ul><li><a href="https://web.archive.org/web/20070627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=%20http://www.wizards.com/magic/images/ads/MagicImpressions.zip">Download now!</a> (13.5 MB zip WMP)</li>&#10;					</ul></td>&#10;			</tr></tbody></table>
 
 ### Tournament Format And Schedule
 

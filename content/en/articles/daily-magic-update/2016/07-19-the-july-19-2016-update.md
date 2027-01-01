@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 151c953157efe19e36b4d333892ed6fdfb6707efadeb80611cf452dd5135624e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/L-q0oLZmj8Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ This one is worth it just to hear tales of Maria's busted Sealed pool at the *El
 1.  [*Magic: The Gathering* Office Hours: Sorin Markov](https://www.youtube.com/watch?v=L-q0oLZmj8Y&feature=youtu.be) | Tolarian Community College | The Professor
 
 There's a lot of staring in this one. And Sorin goes positively metal. But with hair like that, why wouldn't he?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=L-q0oLZmj8Y">Magic: The Gathering Office Hours: Sorin Markov</a>
 
 1.  [The BUG with Twelve Legs](http://www.hipstersofthecoast.com/2016/07/bug-twelve-legs/) | Hipsters of the Coast | Jerry Mee
 

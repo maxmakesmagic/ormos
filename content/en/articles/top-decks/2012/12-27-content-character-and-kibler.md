@@ -198,56 +198,6 @@ render_recovery:
   target: ' /magic/flipcards/flipcard.html?ca=jhfghionlmfhtytghdf777&cb=jcdbfuyugtehvursertrere&lang=en'
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/BVEHspU2iLE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/2y-XwS8K5jI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/3wmyEczDtQk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/7w-dbXMu9q8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ms4W-SobFAs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/LhkS7JiQGUI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/CDzmSSz8yOs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/SqMmoPUgVuA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8mnb7MAjU9c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Sv4uSQc9FSo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *Mike Flores wrote a lot of entertaining and insightful articles in 2012, but this was the one he submitted as his favorite of the year, and we can't argue the choice! Here's to another informative year in 2013! 
 
@@ -845,6 +795,8 @@ Oh, and all your Spirits are like 8/8s or whatever. Attack, you.
 
 Here is Jon’s Deck Tech video:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BVEHspU2iLE">Pro Tour Dark Ascension Deck Tech: Spirit Delver with Jon Finkel</a>
+
 Denniz Rachid played a white-blue deck that isn't precisely "Delver," although it does play four copies of Delver of Secrets: 
 
 <section class="archive-deck" data-deck>
@@ -1033,20 +985,38 @@ I leave you with a variety of these from Honolulu. Of particular note would be R
 
 Soul Control with Orrin Beasley
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2y-XwS8K5jI">Pro Tour Dark Ascension Deck Tech: Soul Control with Orrin Beasley</a>
+
 Tezzeret with Shouta Yasooka
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3wmyEczDtQk">Pro Tour Dark Ascension Deck Tech: Tezzeret with Shouta Yasooka</a>
 
 Frites with Raphael Levy
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7w-dbXMu9q8">Pro Tour Dark Ascension Deck Tech: Frites with Raphael Levy</a>
+
 HippoBlade with Caleb Durward
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ms4W-SobFAs">Pro Tour Dark Ascension Deck Tech: HippoBlade with Caleb Durward</a>
 
 Mono-Black with Jasper Johnson-Epstein
 
-Birthing Pod with Gaudenis Vidugiris 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LhkS7JiQGUI">Pro Tour Dark Ascension Deck Tech: Mono-Black with Jasper Johnson-Epstein</a>
+
+Birthing Pod with Gaudenis Vidugiris
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CDzmSSz8yOs">Pro Tour Dark Ascension Deck Tech: Birthing Pod with Gaudenis Vidugiris</a>
 
 Mono-Green with Todd Anderson
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SqMmoPUgVuA">Pro Tour Dark Ascension Deck Tech: Mono-Green with Todd Anderson</a>
+
 Black-White Tokens with Rob Dougherty
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8mnb7MAjU9c">Pro Tour Dark Ascension Deck Tech: Black-white Tokens with Rob Dougherty</a>
+
 Wolf Run Ramp with Eric Froehlich
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sv4uSQc9FSo">Pro Tour Dark Ascension Deck Tech: Wolf-Run Ramp with Eric Froehlich</a>
 
 * * *

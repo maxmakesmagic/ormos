@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 06:53:34+00'
   template: aspx
   sha256: 7549190b7f9abd4d3a3ad0afded2657ec591fa4e898e52cc98eea7bd8c7c1ccb
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ypbeYqtLCdk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 There's a lot more going on at a Pro Tour than just the main event. From retail and single-card sales, trading, **Duels of the Planeswalkers**, artist signings, non-invitation public events, Massive **Magic**, Champions Challenge, the **Magic Online** play area, there's something for every **Magic** player to have a great time at the Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ypbeYqtLCdk">Pro Tour-San Juan: A Festival of Magic</a>

@@ -58,37 +58,7 @@ archive_source:
   captured_at: '2015-12-31 08:03:27+00'
   template: drupal
   sha256: e48b7e3101e2806096d741676d98a6d072ae0d973ec1e2fad953817e49c2a835
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OnHEgavqIDI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/nIfYcQkx_tw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/tID1ZvGr6N8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/KW9-sG4n1zo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/GHn29qUc5Hg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/-889P4ZhvJs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In case you hadn't heard, this past weekend was [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events)! First off, congratulations to Ari Lax for his victory over a really tough Top 8!
 
@@ -96,12 +66,24 @@ There's a lot of great coverage at the link above, but for this Arcana we're goi
 
 # "Inside R&D: An Introduction to Khans of Tarkir"
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OnHEgavqIDI">Inside R&amp;D: An Introduction to Khans of Tarkir</a>
+
 # "Inside R&D: Khans of Tarkir—Abzan"
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nIfYcQkx_tw">Inside R&amp;D: Khans of Tarkir - Abzan</a>
 
 # "Inside R&D: Khans of Tarkir—Jeskai"
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tID1ZvGr6N8">Inside R&amp;D: Khans of Tarkir - Jeskai</a>
+
 # "Inside R&D: Khans of Tarkir—Sultai"
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KW9-sG4n1zo">Inside R&amp;D: Khans of Tarkir - Sultai</a>
 
 # "Inside R&D: Khans of Tarkir—Mardu"
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GHn29qUc5Hg">Inside R&amp;D: Khans of Tarkir - Mardu</a>
+
 # "Inside R&D: Khans of Tarkir—Temur"
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-889P4ZhvJs">Inside R&amp;D: Khans of Tarkir - Temur</a>

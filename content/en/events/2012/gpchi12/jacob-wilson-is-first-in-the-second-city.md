@@ -59,11 +59,6 @@ archive_source:
   sha256: 0e1185619df62d17f57a8a2d94648ada56c130714117ca517de0b2a6770d8e59
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bm6HZDTYNHc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -294,8 +289,7 @@ While it's hard to ignore the fact that two Jund decks made the finals, or that 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Shane McDermott&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Josh Utter-Leyton, 2-1&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Josh Utter-Leyton&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Josh Utter-Leyton, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Ryan Hovis&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Alex Majlaton, 2-0&#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;      Jacob Wilson, 2-1&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Alex Majlaton&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      Jacob Wilson&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Jacob Wilson, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      David Gleicher&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;      Jacob Wilson, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Edgar Flores&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;      Edgar Flores, 2-0&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Michael Simon&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bm6HZDTYNHc">Grand Prix Chicago Finals: Jacob Wilson vs. Josh Utter-Leyton (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Chicago provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Brian David-Marshall, Jacob van Lunen, and Rusty Kubis. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqjj0qxW_zQCbPnbiMVmMARK">ggslive's YouTube channel</a>. </td>&#10;  </tr>&#10;</tbody></table>
 

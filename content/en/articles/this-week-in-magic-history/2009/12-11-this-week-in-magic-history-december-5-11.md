@@ -57,11 +57,6 @@ render_recovery:
   labels:
   - Ignite Memories
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ### December 6-9, 2005: Historic Wins for Peleg, Swiss at Worlds
 
@@ -80,3 +75,5 @@ Peleg advanced to the finals with a win over Kotaro Otsuka, ending Japan's hopes
   
 
 *   [Read More Coverage](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>

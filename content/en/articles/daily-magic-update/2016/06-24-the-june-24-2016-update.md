@@ -66,16 +66,6 @@ archive_source:
   template: drupal
   sha256: 9f1365e1b0230a75a9a119faf67d938eabe3f78a8d696d80e586a4f17fe0c30c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KEh4EOzJcAE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gMPQM3eJ9AA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -112,6 +102,8 @@ Read about these three accomplished players and scholars by clicking above.
 
 The Professor looks a little GQ as he makes five predictions about *Eldritch Moon*, of which he got \[censored\] correct. Way to go! Or maybe not! Find out over the next few weeks.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KEh4EOzJcAE">MTG - Top 5 Eldritch Moon Predictions For Magic: The Gathering</a>
+
 1.  [Vintage 101: Eternally Extravagant](http://www.mtggoldfish.com/articles/vintage-101-eternally-extravagant) | MTGGoldfish | Islandswamp
 
 It has happened. The Eldrazi have infected every format, now even taking over Vintage. And not, like, one Eldrazi is seeing some kind of semi-fruitful play. Full-on, unpowered Eldrazi decks that are close to Legacy legal, are actually winning. Those that do deign to play Moxen are doing well as well.
@@ -125,6 +117,8 @@ Patrick Chapin and Mike Flores start churning their brewing gears with Emrakul, 
 1.  [*Shadows over Innistrad* EDH/Commander Deck Tech Spotlight for *Magic: The Gathering*!](https://www.youtube.com/watch?v=gMPQM3eJ9AA) | The Mana Source | Wedge
 
 Hey everyone, check out this Commander spotlight, looking at how to best use *Shadows over Innistrad* Legends. And the answer is not "feed them to Emrakul, who we all worship now."
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gMPQM3eJ9AA">MTG - Shadows Over Innistrad EDH/Commander Deck Tech Spotlight for Magic: The Gathering!</a>
 
 1.  [Oh Snap](http://www.gatheringmagic.com/thegirlfriendbracket-06242016-the-girlfriend-bracket-60-oh-snap/) | The Girlfriend Bracket | Erin Campbell, Hallie Santo, Katie Neal, and Kriz Schultz
 

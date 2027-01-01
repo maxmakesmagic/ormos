@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2009-06-04 07:30:12+00'
   template: aspx
   sha256: 8f17597fb2ba46d3bed4256540d5615626fb2e658becf102c558c45d5c8369a2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Jbg38nW--sI&hl=en
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -80,6 +75,8 @@ Previews of *Eventide* continue today with our final video! In order to be ready
 </div>
 
 ### A Planeswalker’s Primer for *Eventide*: Retrace
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Jbg38nW--sI">A Planeswalker's Primer for Eventide 3: Retrace</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Deutsch</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=zswr2rmc_e0">Zurückverfolgen</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Español</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=dx7tr80exqm">Desandar</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Français</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=l8olv_zegii">Pistage</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Italiano</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=zgxlpfwz-fo">Rievocare</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>日本語</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=ecveebgnngo">回顧</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

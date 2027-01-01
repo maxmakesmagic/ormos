@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2022-09-28 02:09:18+00'
   template: drupal
   sha256: 72dc230f2e90fd94cbfa1b01a7136d0fd484198ff41e6dcb531a2c56b00a7a7e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TdQ9AdxY54M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 After the dust had settled and the sun had set, Day 1 of Grand Prix Kyoto 2018 is in the books. What were the most compelling stories of the day? Let's check out the highlights in a matter of minutes!
 
@@ -155,6 +150,8 @@ Matsuda said, “especially in Standard, the board state can get more complicate
 To this day, Matsuda remained an avid grinder who was well-known within the *Magic* community, not for his impairment, but for his unwavering will and passionate outlook towards life. “I’m delighted I learned how to play *Magic*. Due to my lack of sight, I cannot always engage in other activities such as sports. Through this game, I’ve met a lot of friends and my life is much more interesting."
 
 Majoring in algebraic number theory in college, he got interested in *Magic* after reading one of Richard Garfield’s books on mathematics. If you’d like to learn more about Matsuda and how he overcomes his challenges, check out this Enter the Battlefield: Tokyo clip if you haven’t done so yet. The story is not only interesting, but immensely inspiring.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TdQ9AdxY54M">Enter the Battlefield: Tokyo</a>
 
 # Two Trios Lead The Way
 

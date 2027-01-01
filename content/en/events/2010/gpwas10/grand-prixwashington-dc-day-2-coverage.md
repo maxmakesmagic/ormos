@@ -159,21 +159,6 @@ render_recovery:
   - Sphinx of Lost Truths
   - Open the Vaults
   occurrences: 612
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Bii9WpwUSbk&hl=en_US&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qoPlMLB8EzU&hl=en_US&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/AoYl9wJxo88&hl=en_US&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>EVENT COVERAGE</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <ul>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#22">Video</a>: <div>Deck Tech - Deck Tech with Billy Moreno</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#21">Sunday, 5:40 p.m.</a>: <div>So About These Other Fifteen...</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Sam Feeley</i>&#10;          </div>&#10;          <a href="#20">Feature Match Round 17</a>: <div>Billy Postlethwait vs. Brad Nelson</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Sam Feeley</i>&#10;          </div>&#10;          <a href="#19">Photo Essay</a>: <div>Day Two at GP Washington</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#18">Feature Match Round 16</a>: <div>Andrew Noworaj VS Joshua Wagoner</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#17">Video</a>: <div>Deck Tech - Next Level Bant with Brian Kibler</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#16">Feature Match Round 15</a>: <div>Kyle Boggemes vs. Gaudenis Vidugiris</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#15">Sunday, 4:58 p.m.</a>: <div>Storylines that Might</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#14">Feature Match Round 14</a>: <div>Brian Kibler vs. Owen Turtenwald</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Jared Sylva and Rich Hagon</i>&#10;          </div>&#10;          <a href="#11">Sunday, 2:35 p.m.</a>: <div>Metagame Breakdown</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Sam Feeley</i>&#10;          </div>&#10;          <a href="#13">Feature Match Round 13</a>: <div>Luis Scott-Vargas vs. Tomharu Saito</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#10">Video</a>: <div>Deck Tech with Conley Woods</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#12">Feature Match Round 12</a>: <div>Gabriel Carleton-Barnes vs. Gerard Fabiano</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#5">Sunday, 12:55 p.m.</a>: <div>The Lord of Casual Magic</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#3">Feature Match Round 11</a>: <div>Carlos Romao vs. Brian Kibler</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Rich Hagon</i>&#10;          </div>&#10;          <a href="#2">Sunday, 10:15 a.m.</a>: <div> The Global Challenge Update</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Bill Stark</i>&#10;          </div>&#10;          <a href="#1">Feature Match Round 10</a>: <div>Brett Blackman vs. Eric Froehlich</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Sam Feeley</i>&#10;          </div>&#10;          <a href="#4">Sunday, 8:45 a.m.</a>: <div>Photo Essay: Back to the Grind</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#6">Day 1 Deck Lists</a>: <div>Day 1 Undefeated Decks</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/gpwas10/grand-prixwashington-dc-day-1-coverage">Day 1 Coverage</a>: <div>Complete Coverage from Grand Prix - Washington DC, Day 1</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/washingtondc10/grand-prixwashington-d-c-event-information"> Info</a>: Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -750,8 +735,8 @@ Gabe Carleton-Barnes 2, Gerard Fabiano 0
 *   **Video: Deck Tech with Conley Woods**
 
     *by Bill Stark*
-   
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Bii9WpwUSbk">Grand Prix-Washington D.C. - Deck Tech with Conley Woods</a>
 
 *   **Round 13 Feature Match – Luis Scott-Vargas vs. Tomharu Saito**
 
@@ -951,8 +936,8 @@ Kyle Boggemes 2 0 Gaudenis Vidugiris.
 *   **Video: Deck Tech - Next Level Bant with Brian Kibler**
 
     *by Bill Stark*
-   
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qoPlMLB8EzU">Grand Prix-Washington D.C. - Next Level Bant with Brian Kibler</a>
 
 *   **Feature Match: Round 16 – Andrew Noworaj VS Joshua Wagoner**
 
@@ -1119,3 +1104,5 @@ That makes sense. So what would his number one piece of advice be to players jus
 *   **Video: Deck Tech with Billy Moreno**
 
     *by Bill Stark*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AoYl9wJxo88">Grand Prix-Washington D.C. - Deck Tech with Billy Moreno</a>

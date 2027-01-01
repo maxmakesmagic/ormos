@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 18:12:56+00'
   template: aspx
   sha256: 9f803c98766a633e344c11be4228f5708efd417315ea89333ab41de4cee26fb2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/T332Fn7KQ2k&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon close out the 2010 season at the World Championships, capped by an amazing victory by Guillaume Matignon. From the Hall of Fame inductions through to Sunday's stunning individual, team, and **Magic Online** World Championships.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T332Fn7KQ2k">Worlds 2010: Day 4 Wrap-up</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5ffeefa85403147e18b6a8ad684b0bcdede14e983ed9e565f75884a91ca4834f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dfdC9q30bCs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +85,8 @@ Normally, one of these Frank Karsten specials would be the must read, but the en
 1.  [Commanding LORE: Mirri, Weatherlight Duelist](https://www.youtube.com/watch?v=dfdC9q30bCs) | Aether Hub | Nicole
 
 Mirri's return in *Commander 2017* was an exciting callback to a much-loved *Weatherlight* crew member. There's so much to her back story that this 5-minute summary is a welcome refresher as to why we all loved her in the first place.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dfdC9q30bCs">Commanding LORE: Mirri, Weatherlight Duelist</a>
 
 1.  [Are Wizards Underpowered? C17 Arcane Wizardry Review](https://collected.company/2017/08/16/wizards-underpowered-c17-arcane-wizardry-review-172/) | The Command Zone | Josh Lee Kwai and Jimmy Wong
 

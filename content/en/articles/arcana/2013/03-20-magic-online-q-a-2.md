@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-17 23:26:28+00'
   template: aspx
   sha256: 9f2fc0591f38bee4aaff90774ca37a633c6b3cfc0a0ec09211195771a1ea1ae9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/mr3jHuDNHHk?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -78,8 +73,7 @@ Last week we held a live Q&A about the new **Magic Online** client via our [Twit
 
 They showed the client, highlighting some of the newest changes and talking about where the client is going in the future. Check it out below!
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mr3jHuDNHHk">Magic Online Wide Beta Q&amp;A #2</a>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 

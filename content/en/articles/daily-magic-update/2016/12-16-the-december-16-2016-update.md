@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 9c1d188ae7176d90fe54358f02dcf06d48b885723929cb324188a94e5bba9518
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/boYiYBMlVTc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -118,6 +113,8 @@ For a Constructed-centric podcast, they sure do Limited podcasts pretty often. 4
 1.  ["The Return of Dan and Nels" A *Magic: The Gathering* Video Podcast](https://www.youtube.com/watch?v=boYiYBMlVTc) | Magic the Amateuring | Maria Bartholdi and Meghan Wolff Dan and Nels
 
 You're not going to get any strategy content in this one. You won't get serious discussions of hot topics. But what you will get is nearly an hour of funny, *Magic*-related talk as Dan and Nels, barely *Magic* players, sub in for Meghan and get quizzed on a metric ton of cards they don't know. The show is light and fun and just what the weekend calls for if you're not focused on winning a StarCityGames.com Players' Championship.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=boYiYBMlVTc">MtA Episode 203 - "The Return Of Dan And Nels" A Magic The Gathering Video Podcast</a>
 
 1.  [LSV's Play: Red-Black Aggro Mirror](http://www.channelfireball.com/articles/lsvs-play-red-black-aggro-mirror/) | ChannelFireball | Luis Scott-Vargas
 

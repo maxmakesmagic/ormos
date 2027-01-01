@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: c9c6642846050e41100fe1839e95944870cd22e2c07b1d5a52558c80924510c4
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:scott.larabee@wizards.com
@@ -82,7 +77,7 @@ render_recovery:
 
 ### Puerto Rico Convention Center
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [**Complete Coverage of Pro Tour–San Juan**](/en/events/2010/ptsj10/paulo-celebrates-six-on-the-beach-in-san-juan)
 

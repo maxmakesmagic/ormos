@@ -71,14 +71,9 @@ render_recovery:
   target: https://share.transistor.fm/e/2ba60286?color=065F46&background=A7F3D0
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PCqhd3C0SSk?si=oqKCm5YHKbUrrPGF
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PCqhd3C0SSk">Episode 1: Calamity Comes to Valley | Bloomburrow Story</a>
+
 **Helga**
 
 Helga stared at the midmorning sunlight glinting on the rippling surface of the water, its patterns and portents as inscrutable as its darker depths. Cattails and long grasses swayed above her, and a bright dragonfly chased a cloud of gnats. Warm muck and growing things scented the air, comforting her uneasy heart. The pencil she gripped seemed to move of its own accord as her other hand balanced her leaf-bound journal on her lap.

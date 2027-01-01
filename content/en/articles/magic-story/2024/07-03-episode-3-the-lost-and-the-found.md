@@ -63,14 +63,9 @@ render_recovery:
   target: https://share.transistor.fm/e/49c094fd?color=065F46&background=A7F3D0
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/O8WGmDKMf7M?si=AdGfhiO9yMY90SsS
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O8WGmDKMf7M">Episode 3: The Lost and the Found | Bloomburrow Story</a>
+
 **Helga**
 
 Amid great fanfare, sorrowful farewells, and yet another speech by Oliver about heroes embarking on a brave mission, the party departed for Pondside.

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-09-11 13:55:57+00'
   template: drupal
   sha256: 47095570342a63f31ae22d03e5000a7ff49bb0b82b906ee717c2921f022a17de
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RiMpignhjNU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Mark travels through time. Yichao tries to track down some answers. Squirrels are involved.
 
@@ -72,3 +67,5 @@ Wondering what this is about? View the first two episodes here:
 [Episode 1](https://youtu.be/74p3OsyjLC8)
 
 [Episode 2](https://youtu.be/do0SSzir9Io)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RiMpignhjNU">Question Marks, Episode 3: Shadows over WOTC over Innistrad!</a>

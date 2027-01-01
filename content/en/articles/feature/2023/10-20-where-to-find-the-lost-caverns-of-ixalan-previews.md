@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2023-12-10 13:24:03+00'
   template: contentful
   sha256: 96caf8e5a9ba0bebf074b7c93105da7d878e4e2476955cadc223f86a2c4fb092
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Szm0yzSUUm0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 A new journey awaits those brave enough to venture into the depths of Ixalan. Start your adventure here as we prepare for [*The Lost Caverns of Ixalan*](https://web.archive.org/web/20231020000000/https://magic.wizards.com/en/products/the-lost-caverns-of-ixalan) preview season. We've created this handy guide to help you find all the exciting cards from this amazing set.
 
 On October 24, 2023, beginning at 9 a.m. PT (12 p.m. ET), you'll be able to tune in to the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/Magic](https://www.twitch.tv/magic) to watch the official debut of *The Lost Caverns of Ixalan.* You'll get your first glimpse at the mechanics, artwork, and designs from this new set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Szm0yzSUUm0">Adventure At The Core | The Lost Caverns of Ixalan Debut | Magic: The Gathering</a>
 
 This page is your guide to when and who is previewing cards from this set, acting as a day-to-day guide to preview season. This will help you find the previews you're looking for and avoid engaging with previews if you choose.
 

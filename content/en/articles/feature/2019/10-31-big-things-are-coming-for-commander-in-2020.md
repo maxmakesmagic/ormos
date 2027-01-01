@@ -67,11 +67,6 @@ archive_source:
   template: contentful
   sha256: d09ccc6684a506d1586c35d2cab5e3627da55ea08c829410d7b3e416726c3199
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/T1ncWcr7Pks
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:Beyondbasicsmagic@gmail.com
@@ -144,6 +139,8 @@ Instead of leaning away from starting through Commander, which is fighting how p
 2020 will be the biggest year in Commander's history—and our product lineup is going to be a huge piece of this.
 
 You might have seen the video I did with Jimmy Wong and Josh Lee Kwai over on the Game Knights set to talk about all of these changes. If not, take a look!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T1ncWcr7Pks">Big Commander Announcement! l Wizards of the Coast official l Magic: The Gathering</a>
 
 If you'd prefer to see it written out, well, let's walk through it.
 

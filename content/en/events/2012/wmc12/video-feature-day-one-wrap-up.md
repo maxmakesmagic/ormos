@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-07 21:23:17+00'
   template: aspx
   sha256: 849855f9dd9dab05cf8483e99bbe296eff0b6873ee36cf04a2174d4f1e7e197a
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/S9TKVm1WeFw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap an amazing first day from the World Magic Cup. Which 32 national teams advanced to Day Two, and which teams are playing in the toughest pools? Check it out now!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S9TKVm1WeFw">World Magic Cup 2012: Day One Wrap-up</a>

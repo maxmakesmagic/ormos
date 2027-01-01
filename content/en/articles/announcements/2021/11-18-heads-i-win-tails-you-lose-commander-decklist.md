@@ -63,11 +63,6 @@ render_recovery:
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/K_LtRB3m0vY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The [second Secretversary party is in full swing](/en/articles/feature/2021/11-18-your-superdrop-super-invite-for-secret-lairs-second-secretversary-party), and this year we pulled out all the stops by including an entire Commander deck as a *Secret Lair* drop! [![Secret Lair Second Secretversary](https://i.ormos.uk/89/fa/89fa0edf92e07e0cf7e04ee38e9a578f009c1f122aa10001b2756254a547ca67.jpg)](https://web.archive.org/web/20211118000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=secretversary-2021) Behold *Heads I Win, Tails You Lose*, a deck dedicated to having a flipping good time.
 
@@ -203,7 +198,11 @@ The [second Secretversary party is in full swing](/en/articles/feature/2021/11-1
 </div>
 </section>
 
-But don't take our word for it—here's what designer Gavin Verhey had to say about it. "I've loved Zndrsplt and Okaun ever since I made them in *Battlebond*—and this Commander deck out of my personal collection puts them center stage! It looks so lovable and innocent . . . and then by the time you've started attacking people for lethal, it's too late to stop your coin-flipping reign of terror. "You'll want to spend the early turns building up your mana rocks and Equipment and playing some silly coin-flip cards. Then, start deploying your Commanders! Usually, I suggest starting with Zndrsplt so you can start flipping coins and drawing cards. Your opponents will think it's so cute and laugh. 'Look at the funny coin-flip deck! Haha.' "And that's when you know you've got them. Deploy Okaun—the way this deck normally kills. If you have some Equipment, suit him up! You just need to win three coin flips to kill with Okaun using Commander damage—and maybe less with the right Equipment. I've attacked for over 10,000 damage with a single Okaun before! They'll try to remove it, but that's what your counterspells are for. If there are creatures in the way, you can sneak it through with cards that grant unblockability. Or if you really want the table to flip out, use Chandra's Ignition so your 10,000 power (or similar) Okaun kills the table at once! "If you have any questions about how the deck plays, you can hit me up on Twitter [@gavinverhey](https://twitter.com/GavinVerhey). Enjoy!"
+But don't take our word for it—here's what designer Gavin Verhey had to say about it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K_LtRB3m0vY">Coin Flip Commander Deck Tech! Inside Secret Lair Heads I Win, Tails You Lose | Okaun/Zndrsplt Magic</a>
+
+"I've loved Zndrsplt and Okaun ever since I made them in *Battlebond*—and this Commander deck out of my personal collection puts them center stage! It looks so lovable and innocent . . . and then by the time you've started attacking people for lethal, it's too late to stop your coin-flipping reign of terror. "You'll want to spend the early turns building up your mana rocks and Equipment and playing some silly coin-flip cards. Then, start deploying your Commanders! Usually, I suggest starting with Zndrsplt so you can start flipping coins and drawing cards. Your opponents will think it's so cute and laugh. 'Look at the funny coin-flip deck! Haha.' "And that's when you know you've got them. Deploy Okaun—the way this deck normally kills. If you have some Equipment, suit him up! You just need to win three coin flips to kill with Okaun using Commander damage—and maybe less with the right Equipment. I've attacked for over 10,000 damage with a single Okaun before! They'll try to remove it, but that's what your counterspells are for. If there are creatures in the way, you can sneak it through with cards that grant unblockability. Or if you really want the table to flip out, use Chandra's Ignition so your 10,000 power (or similar) Okaun kills the table at once! "If you have any questions about how the deck plays, you can hit me up on Twitter [@gavinverhey](https://twitter.com/GavinVerhey). Enjoy!"
 
 # Additional Details
 

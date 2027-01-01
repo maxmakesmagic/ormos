@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:12:24+00'
   template: contentful
   sha256: bdf7c2a01093aa627a20ab2042c974276ebbfbd6a98f4a8ebe80cc9d9518dc6b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7TN0b8ik0B8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Creatures are summoned.
 
@@ -184,6 +179,8 @@ Whoa...spoiler alert. You know what feels sketchy? Playing a twelve-mana creatur
 # Creatures that cost thirteen mana:
 
 You saw this, right?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7TN0b8ik0B8">Access Magic: Eldritch Moon, Episode 1</a>
 
 # Creatures that cost fourteen mana—none yet!
 

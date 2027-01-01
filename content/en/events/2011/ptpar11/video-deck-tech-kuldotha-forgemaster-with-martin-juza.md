@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 15:25:51+00'
   template: aspx
   sha256: 380fb76a8c153a9f870ce581acbc37a36300f01327dc63dc2f0092fd95680e12
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/i8Pde6UeQ7I&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Martin Juza shares his Standard deck from Pro Tour Paris that led him to a 5-0 record. This blue-black control deck uses Kuldotha Forgemaster to find key answers to virtually any threat, backed up by Tezzeret, Agent of Bolas. A deck list will be posted later this weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i8Pde6UeQ7I">Pro Tour Paris 2011 Deck Tech: Kuldotha Forgemaster with Martin Juza</a>

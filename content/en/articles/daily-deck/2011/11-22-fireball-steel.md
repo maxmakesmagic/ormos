@@ -86,11 +86,6 @@ render_recovery:
   - Spellskite
   - Timely Reinforcements
   occurrences: 22
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/xHB5TnUEEMg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Team Channelfireball.com spent days working on Standard for the World Championships, and their hard work paid off when they rediscovered an underlooked archetype – Tempered Steel! A whopping four players from the team made the Top 8 on the back of the archetype. Could this become the dominant force in Standard, or is its success just a flash in the plan that will quickly be undermined by a slew of sideboard cards? Whether you're looking to play or beat the artifact menace, head on over to the [full coverage page](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) to read up on how the best players in the game approached it!
 
@@ -150,3 +145,5 @@ Team Channelfireball.com spent days working on Standard for the World Championsh
 </div>
 <p><a href="http://www.wizards.com/magic/mtgdailydeck847x1.dek?x=mtg/daily/deck/847&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xHB5TnUEEMg">2011 Worlds Deck Tech: Tempered Steel with Conley Woods (Standard)</a>

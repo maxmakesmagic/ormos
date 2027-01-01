@@ -59,11 +59,6 @@ archive_source:
   template: contentful
   sha256: b1683cc1af90c189e521fcf9b874e179bb671d176bf385036693074ad21c505c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kOXvk9JjClo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -71,11 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DliVsku3kJE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *[Dominaria United](https://web.archive.org/web/20220819000000/https://magic.wizards.com/products/dominaria-united)* hits stores worldwide on September 9, and for Commander fans, we have two new Commander decks featuring powerful legends, reprints, and all-new cards.
 
@@ -94,6 +84,8 @@ Look for the *Dominaria United* Commander decks at [your local game store](https
 * * *
 
 # Legends' Legacy
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kOXvk9JjClo">Legends' Legacy [Commander VS] | Magic: the Gathering Commander Deck Reveal</a>
 
 ![Dihada, Binder of Wills](https://media.wizards.com/2022/dmu/en_EyCUhtX9e6.png)![Shanid, Sleepers' Scourge](https://media.wizards.com/2022/dmu/en_hozLjfgevN.png)
 
@@ -235,6 +227,8 @@ Dihada, Binder of Wills and Shanid, Sleepers' Scourge are traditional foil cards
 </section>
 
 # Painbow
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DliVsku3kJE">“Painbow” Full Deck Reveal - Dominaria United | The Command Zone 481 | Magic: The Gathering EDH</a>
 
 ![Jared Carthalion](https://media.wizards.com/2022/dmu/en_ggoPq6hJEe.png)![Jenson Carthalion, Druid Exile](https://media.wizards.com/2022/dmu/en_d3ZXB3PScg.png)
 

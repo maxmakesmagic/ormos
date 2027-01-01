@@ -101,11 +101,6 @@ archive_source:
   template: contentful
   sha256: a0703842a6666f3564e66560e0af376cf1ab813904d1f48da5ff17e5cd398e07
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KFW71Td8nok
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -121,6 +116,8 @@ Arriving April 2, the latest Challenger Decks release brings updated approaches 
 Four different 75-card decks—each featuring a different strategy—are ready to play out of the box wherever the Standard challenge awaits. Each Challenger Deck comes with a complete 60-card main deck and a 15-card sideboard, plus five double-sided tokens that you'll want to have on hand when you head into battle.
 
 These decks are intended to be playable and competitive at a local level, ready to challenge friends and foes alike. All cards will have been previously printed in Standard and are Standard-legal.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KFW71Td8nok">REVEALING: The 2021 Challenger Decks! What's Inside?! | Good Morning Magic | Kaldheim | Standard</a>
 
 These decks will be available worldwide in English, with Japanese available in Japan.
 

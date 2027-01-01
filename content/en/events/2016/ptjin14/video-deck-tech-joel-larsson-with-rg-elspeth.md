@@ -50,11 +50,6 @@ archive_source:
   template: drupal
   sha256: 856ee116ad6bff13bbb139a6bccfec18d970a484b83b5a6f1006e48e945b1add
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/3ow88pHcf9U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -64,6 +59,8 @@ render_recovery:
   occurrences: 1
 ---
 Swedish competitor Joel Larsson discusses RG Elspeth with Zac Hill for Pro Tour Journey into Nyx.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3ow88pHcf9U">Pro Tour Journey into Nyx Deck Tech - Joel Larsson with RG Elspeth</a>
 
 <section class="archive-deck" data-deck id="joel_larsson_-_rg_elspeth">
 <h2>Joel Larsson - RG Elspeth</h2>

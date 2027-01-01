@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2017-04-27 10:34:26+00'
   template: drupal
   sha256: d76e9ffd096d8c81aeb057943887f13a98eafdeb5d9759818fa53f367ca2fc6f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/W__yxEAACQs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Happy Announcement Day!
 
@@ -72,6 +67,8 @@ Today we'll be announcing a slate of new sets and products coming out in the nex
 As these sets don't release until next year, expect some of the information—primarily images, logos, and the like—to be filled in in the coming months.
 
 Now the exciting part—what's coming up between now and mid-2017! Watch the video below for more information, then click on the links further down to get all of the details.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=W__yxEAACQs">Magic's 2016 Fall Announcements from PAX!</a>
 
 *   "Rise Among the Worthy" on the plane of [*Amonkhet*](https://web.archive.org/web/20160831000000/http://magic.wizards.com/en/content/amonkhet-info). Discover a world ruled by Nicol Bolas when the first set of the *Amonkhet* block releases April 28, 2017.
 *   Nicol Bolas is among the most powerful beings in the Multiverse—don't face him alone! Much like the original *Archenemy* release, [*Archenemy: Nicol Bolas*](https://web.archive.org/web/20160831000000/http://magic.wizards.com/en/content/archenemy-nicol-bolas-info) pits you and two friends against a single powerful foe where you must work together to survive—or fall to Nicol Bolas himself.

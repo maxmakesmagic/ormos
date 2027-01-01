@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-16 04:20:54+00'
   template: aspx
   sha256: 2dc505f543fdcb38787459381222c244fb5de4222bd0a1d8ace49a80d9da44ac
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/n5Uh61lsfzc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 (T-25) Sam Black talks with Zac Hill about his Day 1 Draft deck for the *Theros* draft rounds of the Pro Tour *Theros*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=n5Uh61lsfzc">Pro Tour Theros - Draft Tech - Sam Black</a>

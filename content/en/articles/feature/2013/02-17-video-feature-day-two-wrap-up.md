@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2022-08-17 02:09:07+00'
   template: drupal
   sha256: 196d4dabb0d0cf4673b5ad7b36f44ade54d78f412c60754093aa9ec00ddb16c1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/2q13ZaXq6Jg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall reveal the Top 8 from Pro Tour *Gatecrash*, a loaded field whose winner will be etched in the history of Magic.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2q13ZaXq6Jg">Pro Tour Gatecrash: Day Two Wrap-Up</a>

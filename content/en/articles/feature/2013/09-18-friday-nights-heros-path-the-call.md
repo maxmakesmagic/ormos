@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2013-09-22 17:24:29+00'
   template: aspx
   sha256: 6560190ea67aee6e4b15041e87f442a70f52ef78feff85031f23fd5f228bebdf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/sfpKSAWO9jE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;        </td></tr>&#10;      </tbody></table>&#10;      <h3>September 21–22, 2013</h3>&#10;      &#10;      &#10;      &#10;      <div>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bc/2d/bc2ded367cc1926e4485ad14f7e45bd656d801dcbf6ba82a39aacc78459f9b7c.png">&#10;          <p>Find a Prerelease Near You!</p>&#10;        </div>&#10;        &#10;        <img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png">&#10;      </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -75,7 +70,7 @@ The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their first ep
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sfpKSAWO9jE">Friday Nights: Hero's Path - The Calling</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

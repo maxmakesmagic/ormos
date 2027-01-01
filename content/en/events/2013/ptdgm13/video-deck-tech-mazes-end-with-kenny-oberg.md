@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 6b439bb4aa5f1306b168ef9cc8130f783cfba25034a985d7e80490052a00ec37
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aGuoPaPLpcw&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -94,8 +89,7 @@ render_recovery:
 ---
 Brian David-Marshall talks with Kenny Öberg about his risky deck choice for Pro Tour *Dragon's Maze* centered on Maze's End.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aGuoPaPLpcw">Pro Tour Dragon's Maze Deck Tech: Maze's End with Kenny Öberg</a>
 
 <section class="archive-deck" data-deck>
 <h2>Maze's End</h2>

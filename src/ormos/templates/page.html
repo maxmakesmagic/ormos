@@ -7,6 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="{{ policy }}">
 <title>{{ browser_title | escape_html }}</title>
 <link rel="canonical" href="{{ path | escape_html }}">
+{% if youtube_player %}<script type="module" src="/assets/youtube.js"></script>{% endif -%}
 {% if card_script is defined %}
 {% if card_script %}<script type="module" src="{{ card_script | escape_html }}"></script>{% endif -%}
 {% if sample_hand_script %}<script defer src="{{ sample_hand_script | escape_html }}"></script>

@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:00:06+00'
   template: contentful
   sha256: cdd3454a8b00aa9c908e27eee0cc39361a74468115795ebde58f833cb881673f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/M4EBetH9r40?si=GN9ZgbbqFBIxCOS-
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/K86eVHH82cg?si=AFnygZc1r2FEWf3l
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -95,7 +81,11 @@ We have a pair of videos to help you get acquainted with the new set!
 
 Check out this preview of some of *Murders at Karlov Manor*'s best commons and cool cards to build around in Limited:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M4EBetH9r40">#MTGKarlov Draft Preview | Hot Cards for Limited | MTG Arena | #MTGKarlov</a>
+
 Prepare to update your Standard deck for *Murders at Karlov Manor* with this preview:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K86eVHH82cg">#MTGKarlov Standard Preview | Hot Cards for Standard | MTG Arena | #MTGKarlov</a>
 
 You can get your first opportunity to [play with the new set during Prerelease events](https://magic.gg/news/where-and-how-to-play-murders-at-karlov-manor) hosted at [local WPN game stores](https://web.archive.org/web/20240129000000/https://locator.wizards.com/) worldwide beginning this Friday, February 2, and running through February 8. Open Play Boosters, create decks, and play in a fun, relaxed, and welcoming local setting with other *Magic* players!
 

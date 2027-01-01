@@ -68,17 +68,7 @@ archive_source:
   captured_at: '2022-01-23 03:53:09+00'
   template: drupal
   sha256: 6a0d4a02bad68442fee67860bfa0c8d68fd93b31b7a8d17c07bc00fd6634d8fd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/J2rlb917s9o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qInq33gqhfk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Through the story of *Shadows over Innistrad*, we can see how the madness of Innistrad has affected its most prominent residents, but how are the average citizens of Innistrad affected by the creep of delirium? How does one town in particular cope with the changes in the world around them?
 
@@ -155,6 +145,8 @@ Upon review of the sheer number of violent angel attacks in the last few months,
 Yours truly wishes to note that after the Council had concluded their minutes, a brief discussion was held as to whether to leave the symbol of Avacyn above our church. The Bishop asserted it must stay, citing Avacyn's will as a star our moral compasses must always point towards. Councilwoman Seikes disagreed, marking that it made little sense to continue praising a being that has turned so violently on those she is meant to protect. The bygone Bishop refused to recant his position, and the symbol was decided to remain as a reminder of what once was.
 
 # March 8:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J2rlb917s9o">Das mysteriöse Paket wird ausgepackt #HanweirChronicle</a>
 
 A lone vampire was spotted outside the wall last evening. She called to be let inside, but guards warned her to turn around lest she face impalement. The vampire was disheveled and travel-worn—not rabid as others have been, but clearly losing grip on maintaining her composure. She stood still in the cold rain awaiting entrance for quite some time. When she offered to trade her jewelry over the wall out of desperate thirst, it became clear she was not accustomed to the life of more nomadic vampires.
 
@@ -282,6 +274,8 @@ Horseshoes
  Magnifying glass (singular)
 
 # April 1:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qInq33gqhfk">Recebi uma caixa misteriosa da Wizards of the Coast!! #HANWEIRCHRONICLE #MTGSOI</a>
 
 Rem Karolus,
 

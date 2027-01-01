@@ -66,21 +66,13 @@ archive_source:
   captured_at: '2024-05-18 02:52:33+00'
   template: contentful
   sha256: 32bfb4da8066d1718a0e0fd4113b1c36aaf5573355c9837e36f8e627394f27bf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/w_qXFqniPaY#t=07s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0wSIJvUIYus
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In case the name of the set wasn't clear about this, there's a revolt happening on Kaladesh. One on side, we have the Consulate, who have confiscated inventions, restricted aether access, and generally made life more difficult for the citizens of Ghirapur. On the other side are renegades, who have had their inventions confiscated, their aether access restricted, and their lives made more difficult. But this brewing conflict is great, especially if you're a fan of new *Magic* cards and new abilities. Let's look at what awaits us.
 
 # Revolt
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w_qXFqniPaY&amp;t=7">Aether Revolt Spotlight: Revolt</a>
 
 As the people see their ingenuity, hard work, and even loved ones disappearing under the oppression of the Consulate, tensions are rising. *Revolt* is a new ability word that appears in front of abilities that depend on a permanent you control leaving the battlefield.
 
@@ -101,6 +93,8 @@ Aether continues to play a major role in the situation on Kaladesh. Not only is 
 Remember that energy counters don't go away as turns and phases end. The only way to lose an energy counter is to spend it. If you cast Shipwreck Moray, but it tragically dies before you get the chance to activate its last ability, you'll keep those four energy counters to spend on the abilities of other cards.
 
 # Improvise
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0wSIJvUIYus">Aether Revolt Spotlight: Improvise</a>
 
 It's no longer about inventing as an art. It's now about cobbling together the tools of revolution. Spells with the new ability *improvise* let you use your artifacts to help cast them.
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 858cf4fbae57ebe9c7bf86aa6e821ef2d79b1fce26f7ed40d88bb378a0e0e5e5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/dx8YFZJNU_E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Brian David-Marshall is joined by Canadian National Team member Lucas Siow to discuss his Standard deck featuring the ubiquitous Delver of Secrets backed up with Quirion Dryad.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dx8YFZJNU_E">World Magic Cup 2012 Deck Tech: Blue-Green Delver with Lucas Siow</a>
 
 <section class="archive-deck" data-deck id="lucas_siow">
 <h2>Lucas Siow</h2>

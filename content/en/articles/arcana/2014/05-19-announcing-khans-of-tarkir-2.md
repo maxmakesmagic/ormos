@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2014-06-10 03:41:23+00'
   template: aspx
   sha256: b047c4daf483aadeb19b562b059a53c157e883fa0dc92d14840c1d259d54fee1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/zpXwpmm8GXQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![Khans of Tarkir Logo](https://i.ormos.uk/42/d9/42d9b0b9824b29da6f433f0ac86477fd6735aba98513e351190bfbb3edc9f102.jpg "Khans of Tarkir Logo") 
 
@@ -103,3 +98,5 @@ Art by [Jason Chan](https://web.archive.org/web/20140519000000/http://gatherer.w
 ![](https://i.ormos.uk/e2/a5/e2a5285de3f32cc46a090bbf48350da3237bd52e8fe4b5fae4a5a49b760d89e9.jpg) 
 
 Art by [Daarken](https://web.archive.org/web/20140519000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zpXwpmm8GXQ">Announcing Khans of Tarkir</a>

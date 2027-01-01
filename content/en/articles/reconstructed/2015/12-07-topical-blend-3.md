@@ -57,17 +57,7 @@ archive_source:
   captured_at: '2016-04-28 14:17:11+00'
   template: drupal
   sha256: f5e7eed700394272760ecace7867c3a65eed18de7fe168a617af80e10440110b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kfym0LH1R7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/74p3OsyjLC8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *This article was the result of my third Topical Blend poll, where I take a* Magic *topic and a non-*Magic *topic and combine them to create an article. We voted, and* [*the results were revealed last week*](/en/articles/reconstructed/2015/11-30-putting-the-you-in-team-up) *. The two winning topics used to create this article were "*Magic *Deck-Building Myths" and "Friends I've Met in Unusual Ways." Enjoy!*
 
@@ -217,6 +207,8 @@ Thank you so much for joining us—and this deck-building myth has been busted!
 
 Well, thank you for coming out, Taffeta. One down, two to go. Right after this commercial break, that is.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kfym0LH1R7c">2015 World Magic Cup Trailer</a>
+
 Are you all ready for the next one? Because it's time for guest—and question—number two. Say it with me: LET'S! GET! BUSTING!
 
 \[*The audience cheers as Gavin snaps his fingers, and in a similar blast of white smoke suddenly a woman about Gavin's age appears. Long brunette hair conceals most of a coloring pencil behind her ear, as her blue shirt and jeans blend in with the blue drawing notebook she is gripping closely.*\]
@@ -304,6 +296,8 @@ Good work, Adrienne!
 You're welcome! Now, if you'll excuse me, I have to get back to working on my web comic.
 
 Absolutely! It's time to bring in our final guest and question. We'll be right back with the end of the show—after this commercial break.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=74p3OsyjLC8">Question Marks - The Pilot</a>
 
 Aaaand we're back on *Magicbusters*! It's the show where everything is matched up and the points do matter.
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-12 11:45:11+00'
   template: drupal
   sha256: 62728d6b5367aa4264514293cc72e36f3f184437e7c3081321c252fb176021b2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OMSKJansKcI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Magic Pro Tour Hall of Famer and noted deck designer Alan Comer shows off his fun creation for the Standard portion that hinges on [Heartless Summoning](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning+) powering out [Myr Superion](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Superion)s. A decklist will be posted at the end of the tournament.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OMSKJansKcI">Worlds 2011 Deck Tech: Grand Heart-chitect with Alan Comer (Standard)</a>

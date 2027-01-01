@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2013-07-01 06:07:38+00'
   template: aspx
   sha256: f723e881ea257c39173f624ac61b45043c7fb5794248106fe746e7f6c0ab24f4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ERUg_Kc3tFo?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -71,8 +66,7 @@ We had a panel at PAX East featuring Adam Colby, Brady Dommermuth, Dave Guskin, 
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ERUg_Kc3tFo">Magic Panel at PAX East 2013</a>
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 

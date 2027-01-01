@@ -82,26 +82,13 @@ archive_source:
   captured_at: '2024-05-18 02:19:41+00'
   template: contentful
   sha256: 58e2fedb4ee2f7b9e9613de99cb59668e893b2a110d8e448555ab631d1b37b04
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/arjKqgx-E1w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uyBNh7uunEI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VOTbJpfbCbY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Zendikar Rising* takes us back to a world known throughout the Multiverse for adventure and daring expeditions into the unknown. That kind of took a back seat with the existential interplanar threat known as the Eldrazi running around. But good news—they're gone! It's like a whole new world. There are unbelievable sights. You'll have indescribable feelings. Get ready for a thrilling chase in this wondrous place. Here are the mechanics, new and old.
 
 # Modal Double-Faced Cards
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=arjKqgx-E1w">Zendikar Rising First Look: Modal Double-Faced Cards</a>
 
 You're braving the unknown, so it's good to have options. Sometimes you need lands. Sometimes you need spells. You can have it all with this new twist on double-faced cards: modal double-faced cards.
 
@@ -120,6 +107,8 @@ When playing with double-faced cards, either the traditional transforming ones o
 This helper card is a substitute for the actual double-faced card, which you must have in your possession. Write down the name of the card you're representing, along with any other information visible on the actual card. You can't use helper cards to jot down sideboarding notes, recipes, or anything not found on the card. During the game, if the card is in a public zone, swap in the real card. If it's in a hidden zone, use the helper card. Helper cards are optional, but you should use them or opaque sleeves, if not both.
 
 # Party
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uyBNh7uunEI">Zendikar Rising First Look: Party</a>
 
 Paaaaaaaaarty! That's it. That's the intro.
 
@@ -140,6 +129,8 @@ As you may expect, *Zendikar Rising* is full of Clerics, Rogues, Warriors, and W
 If you find yourself in a situation where you could count your party different ways to get different numbers, you always get the highest number. There are no choices involved. Big parties > small parties. If Tajuru Paragon is the only creature you control, there's one creature in your party. Get that Elf some friends!
 
 # Kicker
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VOTbJpfbCbY">Zendikar Rising First Look: Kicker &amp; Landfall</a>
 
 The party mechanic will have your whole tribe questing, while you kick it with a fan-favorite returning mechanic: kicker.
 

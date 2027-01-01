@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-06-17 19:31:45+00'
   template: contentful
   sha256: e17178aa8c3b6c602fe28e7050b4319d58582ac603798232125e046a8d695dbe
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/B1qDyvHVJ3Q?si=dGwIdeM_DNh5f4CL
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -87,6 +80,8 @@ Speaking of new, have you tried the [Timeless format](https://web.archive.org/we
 ### Where to Begin?
 
 With lots of events and formats to enjoy, you may be wondering where you should start. We have YouTube videos with drafting guides and deck tech for Timeless, Historic, and Brawl formats that can get going!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=B1qDyvHVJ3Q">Modern Horizons III - CATS!!! | Timeless Deck Tech with Ashlizzlle | #MTGMH3 | MTG Arena</a>
 
 ### *Modern Horizons 3* Quick Draft Opens This Friday
 

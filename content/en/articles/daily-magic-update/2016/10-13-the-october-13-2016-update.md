@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 0c3306bd679d0522649e105692d3adeadfa45ec7cd751b430ec05c1e94a2bc4c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8VK-vO_HuSE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fnTkhx_6gKI?list=PLtLlcD-b2JRGx0F79AhkUZgbXx2g0xPhC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,9 +94,13 @@ Josh offers some deck counsel for those who don't want to wait until the Pro Tou
 
 New cards from *Kaladesh* are encouraging innovation and atypical thinking across the Pauper format. Tired of seeing [Smuggler's Copter](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) everywhere, The Professor brings his top five favorite *Kaladesh* commons for the format to the table, even though that five turns out to be seven (because *Kaladesh* just has too much to talk about).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8VK-vO_HuSE">MTG - The 5 Best Kaladesh Pauper Cards For Magic: The Gathering</a>
+
 1.  [Against the Odds: Five-Color Panharmonicon](https://www.mtggoldfish.com/articles/against-the-odds-five-color-panharmonicon) | MTG Goldfish | SaffronOlive
 
 SaffronOlive brings some ambitious and against-the-grain deck tech with this five-color list. Based entirely around using [Panharmonicon](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon) to amplify and duplicate enters-the-battlefield (ETB) abilities, the deck ended up being the most successful deck in the history of Against the Odd's 50-plus episodes. Intrigued yet?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fnTkhx_6gKI&amp;list=PLtLlcD-b2JRGx0F79AhkUZgbXx2g0xPhC">Against the Odds: Five-Color Panharmonicon (Deck Tech)</a>
 
 1.  [Lessons from Grand Prix Atlanta](http://www.hipstersofthecoast.com/2016/10/lessons-grand-prix-atlanta/) | Hipsters of the Coast | Brendan McNamara
 

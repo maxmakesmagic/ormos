@@ -319,26 +319,6 @@ render_recovery:
   - Shock
   - Tarfire
   occurrences: 719
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/K3DVLZuMzvo&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ckDFiQA14eQ&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yuqM7lKDFBI&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JLLBqIzM2oc&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/f0/bf/f0bf2ca3dda5585f7893ab527c830d6c185892165c98b2683eababb3eaf92c44.jpg)
 
@@ -664,7 +644,7 @@ Mono-Blue Faeries in particular seems like it will grab the reins from Elves mov
 
 Here is a video starring my good buddies—and a pair of Pro Tour Champions—Randy Buehler and Jake Van Lunen, talking about Gabriel Nassif's version of Mono-Blue Faeries. Make sure you pay attention to the part about Spell Snare. It's a hoot.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K3DVLZuMzvo">2008 Worlds Deck Tech: Monoblue Control in Extended</a>
 
 ### Legacy
 
@@ -767,7 +747,7 @@ The first two soft combos generate the card advantage that lets a deck with cond
 
 The guys at the Tournament Center did a great Deck Tech with Paul Cheon of Team USA on-site. Check out BDM and Paul walking through his Dreadstill deck:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ckDFiQA14eQ">2008 Worlds Legacy Deck Tech: Dreadstill</a>
 
 <section class="archive-deck" data-deck>
 <h2>Akihiro Takakuwa - Legacy - Japan</h2>
@@ -1075,7 +1055,7 @@ All-in-all, a strong new deck that is *not* the same-old Fae and Five-Color Cont
 
 I think that Black-White Heights (also called Black-White Tokens) is going to be an emerging strategy in Standard as it is quite good against the Demigod of Revenge-based decks and plays loads of powerful synergies that give it game in many matchups. So I made a video about this new deck, which you can view here:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yuqM7lKDFBI">Five With Flores - B/W Tokens</a>
 
 <section class="archive-deck" data-deck>
 <h2>Yuuya Watanabe - Standard - Japan</h2>
@@ -1376,7 +1356,7 @@ In the Top 4, Jamie absolutely manhandled Tsuyoshi Ikeda's Blightning Beatdown. 
 
 Here is a video I made about Jamie's deck:
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JLLBqIzM2oc">Jamie Parke's Reflecting Pool Control</a>
 
 While the "storyline" of this Top 8—at least from the cheerleading American contingent—was the possibility of not just an American clean sweep of Pro Tours for 2008 *but two wins for Finkel Draft* if Parke had added Worlds to Jon's victory in Kuala Lampur, the Top 8 itself was wall-to-wall Faeries. The First Among Equals took *five* of the Top 8 slots, including your 2008 World Champion Antti Malin:
 

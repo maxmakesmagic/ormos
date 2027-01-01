@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: d08b4a6ca142cacb82b6539c4ee7721f97aaa45e1f9a7941d6b29ab62ba7fa5f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OmyLahl0cPs?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -99,7 +94,7 @@ render_recovery:
 ---
 Patrick Dickmann discusses his Modern deck, Tarmo Twin, with Randy Buehler
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OmyLahl0cPs">Pro Tour Born of the Gods Modern Deck Tech: Tarmo Twin with Patrick Dickmann</a>
 
 <section class="archive-deck" data-deck>
 <h2>Patrick Dickmann</h2>

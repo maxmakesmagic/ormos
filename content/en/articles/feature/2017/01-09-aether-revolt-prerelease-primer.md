@@ -66,17 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:54+00'
   template: contentful
   sha256: 8aeb7e72aa65709eac00f42734d85021411fd0a2e18cbe73339101c684d842ce
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/w_qXFqniPaY#t=07s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0wSIJvUIYus
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Anyone and everyone who can see this: we need your help.
 
@@ -235,6 +225,10 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 # *Aether Revolt* Mechanics
 
 Are you prepared to improvise and revolt your way to victory? You can check out the [mechanics article](https://web.archive.org/web/20170109000000/https://magic.wizards.com/node/1107941) to get a full sense of what's going on. Or, for a shorter bite-sized version, check out these videos that cover them in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w_qXFqniPaY&amp;t=7">Aether Revolt Spotlight: Revolt</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0wSIJvUIYus">Aether Revolt Spotlight: Improvise</a>
 
 # Begin your Revolt
 

@@ -69,15 +69,12 @@ archive_source:
   captured_at: '2022-08-13 09:07:02+00'
   template: drupal
   sha256: 09b9a66ca64858c04c2f66ba120b2d4f3fe1256bfd640fe5e82ee06c59b205c5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/rSMYFrb-oxg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 *Duels of the Planeswalkers 2013* releases **June 20th** depending on your platform and geo-region. With that coming up, check this awesome video out!
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rSMYFrb-oxg">Duels 2013 "Know Your Magic" Trailer</a>

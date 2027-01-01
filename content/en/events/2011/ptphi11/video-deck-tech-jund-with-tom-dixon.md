@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: edeba0ddc70a3f456f9b810a04a7fc4ba30abc1b6eec80d26a5262c549ed08ae
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/4nHLS251TcQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -85,10 +80,9 @@ render_recovery:
   - Sudden Death
   occurrences: 23
 ---
-Playing in his first Pro Tour, longtime player Tom Dixon introduces his Jund build for the Modern format. 
+Playing in his first Pro Tour, longtime player Tom Dixon introduces his Jund build for the Modern format.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4nHLS251TcQ">Pro Tour Philadelphia Deck Tech: Jund with Tom Dixon</a>
 
 <section class="archive-deck" data-deck>
 <h2>Thomas Dixon</h2>

@@ -48,17 +48,7 @@ archive_source:
   captured_at: '2014-12-08 03:19:18+00'
   template: drupal
   sha256: a120b4ae83ced1cc720f755c5ecb7b8b511afa01468d46fa150b58f471ed9ef6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/MRMWnwyf2rE?list=PL3rP64NRtmbhD-bF2CV_XbCirWaeNsmZg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/u7i70OaChZE?list=PL3rP64NRtmbhD-bF2CV_XbCirWaeNsmZg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In four weeks, while you will be reading this column, I'll be deep in the latter half of Day Two for the [2014 World Championship](https://web.archive.org/web/20141105000000/http://magic.wizards.com/en/content/fact-sheet-2014-magic-world-championship) in Nice, France. There, [24 of the world's best players](https://web.archive.org/web/20141105000000/http://magic.wizards.com/en/content/2014-magic-world-championship-competitors) will be wrapping up their final few rounds of Standard Constructed, after having battled in three rounds of *Vintage Masters* —using packs constructed by real cards. And that is after four rounds of Modern the previous day, as well as three rounds of *Khans of Tarkir* Booster Draft earlier in Day Two.
 
@@ -97,9 +87,13 @@ Of course, the gap between December 3 and 7 leaves a convenient opening for perh
 
 The event always brings with it some big surprises, passionate players, and some memorable moments. Such as this one, from the 2012 World *Magic* Cup.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MRMWnwyf2rE&amp;list=PL3rP64NRtmbhD-bF2CV_XbCirWaeNsmZg">Great Moments: TapDeck</a>
+
 Never has a miraculous [Bonfire of the Damned](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) been looked at with such happiness and disdain, depending on which side of the table you were on for this match.
 
 Timely topdecks have become something of a tradition, as witnessed in the 2013 World *Magic* Cup finals.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u7i70OaChZE&amp;list=PL3rP64NRtmbhD-bF2CV_XbCirWaeNsmZg">Great Moments: The Return of the Topdeck</a>
 
 It was a pivotal moment in *Magic* coverage last year and a huge win for France who, as host Rich Hagon shouts in the video, "...they've won everything in the game!" They truly have, in fact, claimed every title at least once with this victory.
 

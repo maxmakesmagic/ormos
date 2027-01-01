@@ -73,17 +73,7 @@ archive_source:
   captured_at: '2024-05-18 01:45:51+00'
   template: contentful
   sha256: 66137b6725e6e92f536df412282efd87ceefc6eccf06e2dd7c789d16f8e28a95
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Pa9oMqMPrbE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0hbF7mioXcg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [*Commander Legends: Battle for Baldur's Gate*](https://web.archive.org/web/20220324000000/https://magic.wizards.com/en/products/commander-legends-battle-baldurs-gate) takes the flair and flavor of *Dungeons & Dragons: Adventures in the Forgotten Realms* and picks up where 2020's *Commander Legends* release left off: a fun-first set packed with legendary creatures, epic additions to your favorite Commander decks, and the return of Commander Draft to bring the battle to your own party of friends.
 
@@ -164,6 +154,8 @@ And if a greater gathering of friends—a convention hall full of adventurers to
 
 If you missed out on 2020's *Commander Legends* release showing off the Commander Draft format, Gavin Verhey's Good Morning *Magic* video covering the format can get you up to speed on what it's all about:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Pa9oMqMPrbE">Why Does Commander Legends Draft Work This Way? (And What You Can Expect!) | Good Morning Magic</a>
+
 # The Digital Beyond
 
 Prefer to play on your PC or mobile device? Fancy one-on-one showdowns over the adventure of multiplayer? Ready to level up with the latest Alchemy and Historic cards only available on *MTG Arena*?
@@ -177,6 +169,8 @@ We'll share more about *Alchemy Horizons: Baldur's Gate* closer to release this 
 # The First Previews
 
 All of the dates, artwork, and first previews for *Commander Legends: Battle for Baldur's Gate* were shared earlier on [Weekly MTG](/podcasts/a1f03a208381f1e2f7167213e385f0681d29a4823e3216bcf15ce051ce4ac648).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0hbF7mioXcg">Weekly MTG | Monthly Announcement Day Featuring Commander Legends</a>
 
 If the video reveal isn't what you're looking for, we've got all the preview cards you missed right here. First, let's look at some of the most exciting options for our mana bases.
 

@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2023-04-11 17:46:14+00'
   template: contentful
   sha256: cb46d13266a976bae147f286484acdb651c9831b06c2f349dc2905a325d6bb79
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vPQD3hWDnGM
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition**:
 
@@ -94,6 +87,8 @@ render_recovery:
 The *MTG Arena* companion set to *Phyrexia: All Will Be One* arrives tomorrow, bringing with it 30 cards and fun events—including an *Alchemy: Phyrexia* Premier Draft!
 
 You can see all the cards in the set by visiting [the *Alchemy: Phyrexia* Card Image Gallery](/en/articles/mtg-arena/2023/02-27-alchemy-phyrexia-card-image-gallery) and by watching the *Alchemy: Phyrexia* Full Set Preview with Amazonian :
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vPQD3hWDnGM">Alchemy: Phyrexia Full Set Preview with Amazonian | #MTGPhyrexia | MTG Arena</a>
 
 ## New Feature: Preferred Printing!
 

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: e91f959811960cc6fc8b28672622c6ac2d414a43a0dc210dae805c4ecb418c86
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Wh-HJLEJ1fI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pIurRnDMGuY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -95,6 +85,8 @@ Those are the big things, but of course, there's plenty more if you want to go d
 
 It’s been a while, In Response. Welcome back.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Wh-HJLEJ1fI">In Response: Homogeneous Art and Planeswalker - A Magic: The Gathering Debate (feat Rhystic Studies)</a>
+
 1.  [Pro Tour *Ixalan* Testing Insider](http://lrcast.com/limited-resources-413-pro-tour-ixalan-testing-insider/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 
 Team ChannelFireball absolutely killed it at the Pro Tour, coming in second only due to Seth Manfield pulling his team across the finish line with a tournament win. This podcast gives you an inside look at how ChannelFireball approached testing for this tournament, what they learned, and how they do that thing they do.
@@ -102,6 +94,8 @@ Team ChannelFireball absolutely killed it at the Pro Tour, coming in second only
 1.  [The Blue Wizard! | *Magic: Shandalar* #35](https://www.youtube.com/watch?v=pIurRnDMGuY) │ ProJared Plays! | Pro Jared
 
 ProJared continues his march through the world of Shandalar. The video is worth the price of admission at the first encounter. I won’t spoil it, but I will say it involves two Black Lotuses and a [Craw Wurm](https://web.archive.org/web/20171106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pIurRnDMGuY">The Blue Wizard!│ Magic: Shandalar #35 │ ProJared Plays!</a>
 
 # Also, Read, Watch, or Listen to These
 

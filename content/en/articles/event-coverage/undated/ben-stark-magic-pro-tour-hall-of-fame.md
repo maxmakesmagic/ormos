@@ -230,11 +230,6 @@ render_recovery:
   - Rest in Peace
   - Witchbane Orb
   occurrences: 176
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/eCxfOqE3ARo=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="http://www.wizards.com/mtg/images/magazine/events/halloffame/2013/stark.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Ben Stark</b>&#10;      </td>&#10;      <td rowspan="7">Four Pro Tour Top 8s, punctuated by a win at Pro Tour Paris 2011 … Twelve Grand Prix Top 8s with one win … Resident draft expert on the ChannelFireball superteam … Fought his way back on to the Pro Tour via PTQs and Grand Prix after a long absence … Cites <b>Magic: The Gathering</b> as the greatest influence on his life after his parents.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2013</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Tamarac, Florida</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour London 1999-2000</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>322</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -716,7 +711,7 @@ Listed below are notable decklists from Ben Stark's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eCxfOqE3ARo">Hall of Fame: Ben Stark</a>
 
 *   [Pro Tour Kobe 2003-04 Quarterfinals, Game 1:](https://media.ormos.uk/64/64/6464a92c7acd521a77ee859d057e83dca04f662f936622f4ddb3a366dbf076c5.mp4) Ben Stark vs. Gabriel Nassif (15.8 MB QT)
 *   [Pro Tour Kobe 2003-04 Quarterfinals, Game 2:](https://media.ormos.uk/5f/4c/5f4c7ab7bd898b8301a0e45454ae744f5653310c5ed7c4ffd28439f4dae9e64f.mp4) Stark vs. Nassif (6.46 MB QT)

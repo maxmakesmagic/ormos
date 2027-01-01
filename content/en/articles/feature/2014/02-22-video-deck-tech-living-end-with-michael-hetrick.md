@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-10-02 07:58:12+00'
   template: drupal
   sha256: d7c96e72c03f9fa496fc7b6b3adacec15c3b3c874b0d1c8d1ce1ed3604e706f9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1gsMJC-BOp8?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Michael Hetrick finished Day 1 undefeated. He discusses his [Living End](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) Modern deck with Brian David-Marshall.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1gsMJC-BOp8">Pro Tour Born of the Gods Modern Deck Tech: Living End with Michael Hetrick</a>

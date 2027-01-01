@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2f3d98d0e443cb9544860a8421327a176aac2bfd237391ba0f60c8c36364a683
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uoEfYuWI92U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ All Mike Flores all the time! The "Who's the Beatdown" author and Fusco discuss,
 1.  [The Entire *Kaladesh*/*Aether Revolt* Story/Lore Summary for *Magic: The Gathering*: Part 2!](https://www.youtube.com/watch?v=uoEfYuWI92U&t=3s) | The Mana Source | Wedge
 
 As we round the final corners to *Amonkhet* (stories pick back up on March 29), now's a good time to catch up on the *Kaladesh*/*Aether Revolt* story. Wedge walks you through all the happenings, with this video picking up where *Kaladesh* left off.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uoEfYuWI92U">MTG – The Entire Kaladesh/Aether Revolt Story/Lore Summary for Magic: The Gathering: Part 2!</a>
 
 1.  [As the Standard World Turns](http://www.gatheringmagic.com/benfriedman-03102017-as-the-standard-world-turns/) | Gathering Magic | Ben Friedman
 

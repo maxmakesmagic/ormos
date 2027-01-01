@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 1606ab68e1871bec7f80290ab67107e559c35ea771a8faa858e9f68469e87703
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HxAeUPTwTNw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +105,8 @@ Sargent examines *Magic*'s hive mind and asks whether we've all become too much 
 1.  [Canadian Highlander *Amonkhet* Set Review](https://www.youtube.com/watch?v=HxAeUPTwTNw) | Canadian Highlander | Jer and Liam
 
 You thought we were done with set reviews? Not hardly. We've already been through the main formats, so now it's time for the ones on the fringes. If you're already a fan of the format, I don't need to convince you. If you're not, maybe 52 minutes of people talking about cards you've already got a bead on will.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HxAeUPTwTNw">Canadian Highlander Amonkhet Set Review</a>
 
 # What People Are Talking About
 

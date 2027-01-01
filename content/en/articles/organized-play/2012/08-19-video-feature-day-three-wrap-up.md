@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2022-08-19 23:23:46+00'
   template: drupal
   sha256: b6f3d59828f2dcc5ed5309a09065c554880e253fdb7f29666e34ba93c0c7b10e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/vSqn2PdjB_0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap all the excitement from the inaugural World Magic Cup, which culminated in an amazing final match between Chinese Taipei and Puerto Rico.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vSqn2PdjB_0">World Magic Cup 2012: Day Three Wrap-up</a>

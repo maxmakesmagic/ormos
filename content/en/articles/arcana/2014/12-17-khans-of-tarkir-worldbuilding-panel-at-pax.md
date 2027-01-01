@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-19 23:22:58+00'
   template: drupal
   sha256: cc11e546aa9559af7b6d02d44d677b4cb7064d64ee48c5e9551c027db8ad312b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/7YrnMYZsnBA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *DailyMTG is catching you up on some of the best articles from the past year while our whole crew enjoys the holidays. We’re replaying some of our authors' most popular works and some of your favorites December 15–26, but don’t be surprised if we have a special present or two for you somewhere during the holidays…*
 
@@ -72,3 +67,5 @@ render_recovery:
 * * *
 
 Over the weekend, we held a Worldbuilding Panel at PAX featuring members of the *Khans of Tarkir* creative team. The panel itself was standing room only, but that doesn't mean you can't get a front-row seat for the presentation, previewed artwork, and question-and-answer session. You can view the entire hour-long session below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7YrnMYZsnBA">Khans of Tarkir Worldbuilding Panel</a>

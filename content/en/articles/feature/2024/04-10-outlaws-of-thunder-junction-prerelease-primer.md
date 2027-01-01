@@ -59,16 +59,6 @@ archive_source:
   template: contentful
   sha256: 05df6b194a0da2ec6cfb95d01c562dc1536188fd8c1b8ebed56b6c32c21d8d3d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/2McuaOFVvuE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GGRLRSTV5hY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -80,6 +70,8 @@ render_recovery:
 Howdy! The release of the newest *Magic* set, *Outlaws of Thunder Junction*, is just around the corner—and it's time to wrangle up your best crew.
 
 Just like you'll see in the set trailer, if you haven't checked it out already:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2McuaOFVvuE">It's Good to be Wanted | Outlaws of Thunder Junction Official Trailer | Magic: The Gathering</a>
 
 The best way to dive into the set and see this mayhem unfold? It all starts at your local Prerelease!
 
@@ -96,6 +88,8 @@ First up, if you want to learn how to play *Magic*, I recommend some of these re
 Additionally, if you're looking for a store to play in, I always recommend [our handy store locator tool](https://web.archive.org/web/20240410000000/https://locator.wizards.com/). Just enter your location, and it'll show any stores near you. Once you've found a spot, be sure to contact them about preregistering. Prereleases are popular events, and you'll want to make sure you have a seat at the table!
 
 Now, if you prefer to hear about some of this in a video, I have a companion video to this article you can check out over on *Good Morning Magic*:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GGRLRSTV5hY">Draft Archetypes of Outlaws of Thunder Junction! Prerelease Primer | Magic: The Gathering MTG</a>
 
 But what makes a Prerelease such a great time? And what can you expect out of one? Let's take a look!
 

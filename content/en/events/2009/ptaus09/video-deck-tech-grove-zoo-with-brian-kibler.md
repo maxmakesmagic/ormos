@@ -84,15 +84,10 @@ render_recovery:
   - Kataki, War's Wage
   - Meddling Mage
   occurrences: 32
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/n7Gs27v_JUo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Fresh off his Pro Tour-Honolulu Top 8, Brian Kibler showcases an Extended Naya Zoo deck created by Hall of Famer Ben Rubin that was designed to combat the expected field. The deck features Grove of the Burnwillows plus Punishing Fire alongside Baneslayer Angel. Both Kibler and Rubin went 5-0 with the deck to kick off Pro Tour-Austin.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=n7Gs27v_JUo">Pro Tour-Austin Deck Tech: Big Naya with Brian Kibler</a>
 
 <section class="archive-deck" data-deck>
 <h2>Brian Kibler - Grove Zoo</h2>

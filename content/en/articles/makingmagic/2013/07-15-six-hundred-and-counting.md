@@ -96,11 +96,6 @@ render_recovery:
   target: /sites/all/modules/custom/wiz_legacy_migration/flipcard/flipcard.html?ca=civilizedscholar&cb=homicidalbrute&lang=en
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/v1iUrzcu9FA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -562,6 +557,10 @@ This is my mailbag article about the design of *Return to Ravnica*.
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 This is another crunchy design article that also talks theory. The key conflict the article discusses is how to meet the needs of both nostalgia and innovation when they often fight one another.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v1iUrzcu9FA">Avacyn Restored Panel at PAX East</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v1iUrzcu9FA">Avacyn Restored Panel at PAX East</a>
 
 ![](https://i.ormos.uk/b2/a8/b2a8252d46fc1cfc87343bc5fd62080f6bfecd0b1dbcacffca1afe20b1949cc6.jpg)
 

@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2014-06-03 00:14:51+00'
   template: aspx
   sha256: 0c76103591e50b690465023cb72891960536a24d0a22b24b4d0d21d982948343
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/4Zl6tfnpfgA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -76,7 +71,7 @@ Have your emotions ever gotten the better of you while playing **Magic**? If so,
 
 Follow Walking the Planes on Twitter! - [@WalkThePlanes](http://www.twitter.com/walktheplanes)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4Zl6tfnpfgA">Walking the Planes, Episode 24 at Pro Tour Journey into Nyx: "Tilt"</a>
 
 ![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 

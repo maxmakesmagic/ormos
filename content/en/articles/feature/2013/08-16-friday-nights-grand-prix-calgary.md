@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2013-08-24 22:50:33+00'
   template: aspx
   sha256: f262037fff621e6b87d85c7bf3fff583530c14e5f88856431410fa270b907bbf
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2VlGmtRbbOU&hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest e
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2VlGmtRbbOU">Friday Nights - Grand Prix Calgary</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

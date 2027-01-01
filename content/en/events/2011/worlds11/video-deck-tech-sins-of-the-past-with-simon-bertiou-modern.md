@@ -58,10 +58,7 @@ render_recovery:
   - Past in Flames
   - Grapeshot
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/MDna5z_d-7s&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Simon Bertiou of the Greece National Team discusses his Modern deck based on Past in Flames and fast red mana to get to a high storm count, finishing it off with a Grapeshot. A deck list will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MDna5z_d-7s">2011 Worlds Deck Tech: Sins of the Past with Simon Bertiou (Modern)</a>

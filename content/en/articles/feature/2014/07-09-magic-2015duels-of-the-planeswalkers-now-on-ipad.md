@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-09-29 23:57:51+00'
   template: drupal
   sha256: e9c9ffe1889935f11698ede1a7777ed1bf7a60a52d9ff6f55fde46c9ee10fea1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://youtube.com/embed/5bhAXuDg7MA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Psst. Come here. Closer. No, closer than that. We have a special announcement just for you, iPad users. A little present just for you being you.
 
@@ -72,6 +67,8 @@ Starting today, July 9, *Magic 2015—Duels of the Planeswalkers* is available o
 ![](https://i.ormos.uk/43/3b/433b2895b09efdbbf608bd67aa0b14541377b9b9f3a9210932632f9c8e7402c9.jpg)
 
 That means that iPad users get an exclusive first-play experience with Duels, allowing them to, ahem, [Hunt Bigger Game](http://www.huntbiggergame.com/). Players play as a Planeswalker attempting to stop Garruk Wildspeaker from hunting new quarry—you.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5bhAXuDg7MA">Magic 2015—Duels of the Planeswalkers Game-Play Trailer</a>
 
 Don't have an iPad? Don't worry. *Magic 2015—Duels of the Planeswalkers* will later launch on PC via Steam®, Xbox 360, Xbox One, Amazon Kindle, and Android on Google Play beginning July 16.
 

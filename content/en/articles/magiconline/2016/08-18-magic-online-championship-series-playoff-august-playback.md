@@ -57,42 +57,7 @@ archive_source:
   captured_at: '2016-08-23 20:16:16+00'
   template: drupal
   sha256: a3eb28ca70e0c1dffda90822c0b737e6bf2953013d69c3c0931575e5922ab75e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_q7WLcq3Pj8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_rA32GeuT80
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yAmGDfL4uEs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jtCQZ2fmuDw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CL-Msfjv12c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pm74zyAfojM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bci-budCfeU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The [*Magic: The Gathering* Online Championship Series](https://web.archive.org/web/20160818000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series), also known as MOCS, is a series of events in which sixteen of the top *Magic Online* players can earn an invitation to the annual in-person *Magic Online* Championship event, where they compete for a prize pool of $116,000. Aside from the defending *Magic Online* Champion and the current *Magic* World Champion, other players can qualify for the *Magic Online* Championship by climbing their way to the Top 6 positions on the MOCS leaderboard or being one of the Top 2 players in a Monthly Playoff Event.
 
@@ -100,14 +65,28 @@ In his latest video, streamer extraordinaire Kenji Egashira gives a play-by-play
 
 # Quarterfinals 1
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_q7WLcq3Pj8">Magic Online Championship Series 2016 August Playoff Quarterfinal 1</a>
+
 # Quarterfinals 2
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_rA32GeuT80">Magic Online Championship Series 2016 August Playoff Quarterfinal 2</a>
 
 # Quarterfinals 3
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yAmGDfL4uEs">Magic Online Championship Series 2016 August Playoff Quarterfinal 3</a>
+
 # Quarterfinals 4
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jtCQZ2fmuDw">Magic Online Championship Series 2016 August Playoff Quarterfinal 4</a>
 
 # Semifinals 1
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CL-Msfjv12c">Magic Online Championship Series 2016 August Playoff Semifinal 1</a>
+
 # Semifinals 2
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pm74zyAfojM">Magic Online Championship Series 2016 August Playoff Semifinal 2</a>
+
 # Finals
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bci-budCfeU">Magic Online Championship Series 2016 August Playoff Final</a>

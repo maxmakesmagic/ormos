@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2022-10-12 02:38:30+00'
   template: drupal
   sha256: 3964c57309f7cce2300f9ef4c56e6160fc32592c1289a6cb1578bc674ebb6b2d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/j_qvw0JrswA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=j_qvw0JrswA">Magic: The Gathering 2018 Spring Announcement Day</a>
+
 Everything has been building up to this.
 
 Nicol Bolas's plans are taking shape, and heroes are converging on Ravnica to stop him—which means we're going back to the world of guilds as well!

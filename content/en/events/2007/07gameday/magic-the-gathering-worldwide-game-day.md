@@ -69,16 +69,13 @@ render_recovery:
   - Europe
   - Asia Pacific/Australia/New Zealand
   occurrences: 4
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lO-DBKJMeA4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 4
 ---
 **CHOOSE YOUR REGION:** **North America** | **Latin America** | **Europe** | **Asia Pacific/Australia/New Zealand**  
   
 
-![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg) 
+![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 [Find a location!](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-nalocations) 
 
@@ -133,7 +130,9 @@ Participate in the **Magic** Game Day Scavenger Hunt at North America locations 
   
  
 
-![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg) 
+![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 [Find a location](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-lalocations)! 
 
@@ -178,7 +177,9 @@ Participants will receive a special commemorative foil card of Reya Dawnbringer,
   
  
 
-![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg) 
+![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Locations: [Europe](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gamedayeu) | [France](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday,,fr) | [Italy](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-italy)
     [Great Britain & Ireland](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-uk) | [Russia](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gamedayeu,,ru)
@@ -234,7 +235,9 @@ For more information about the Summer of **Magic**, [click here](https://web.arc
   
  
 
-![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg) 
+![](https://i.ormos.uk/9a/77/9a77bdaa1b07eea01de9ac3ec0615d1f253815c4c0e31314a0c68305b0d94d42.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Locations: [Asia](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-asialocations) | [Australia & New Zealand](https://web.archive.org/web/20130605171934/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday-aunzlocations)
 

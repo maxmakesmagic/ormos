@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2016-08-06 15:36:06+00'
   template: drupal
   sha256: 2ee5f274d65907b02a98d6662d821ff3f673543ac97933be5e74ec4a8291eb5c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FC17BwG34bA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 6, 2016. Today's Update is brought to you by non-English previews—hoping they're not swearing with every post.
 
@@ -89,6 +84,8 @@ In English, the card is known as Bedlam Reveler—and bedlam is exactly what thi
 Fun fact: There are only three creatures with the word "Chaos" in their titles, and [only 21 cards total](https://web.archive.org/web/20160706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5bchaos%5d). Of those 21, every single one is red, except for three artifacts and, oddly enough, a blue enchantment.
 
 The video below is in Portuguese.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FC17BwG34bA">MTG - Spoiler Exclusivo de Lua Arcana: Folião do Caos #MTGEMN</a>
 
 1.  [Fortune's Favor Is Our *Eldritch Moon* Preview!](http://www.toplevelpodcast.com/fortunes-favor/) | Top Level Podcast | Mike Flores and Patrick Chapin
 

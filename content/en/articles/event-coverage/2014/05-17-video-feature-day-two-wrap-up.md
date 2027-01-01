@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-05-16 22:36:05+00'
   template: drupal
   sha256: ffc34fecbedad7332b44913cd52dea25952ef29e471d0917438c5a216e4cbc52
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/H8WTh0JBuFI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap the day two at Pro Tour *Journey into Nyx*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=H8WTh0JBuFI">Pro Tour Journey into Nyx - Day 2 Wrap-up</a>

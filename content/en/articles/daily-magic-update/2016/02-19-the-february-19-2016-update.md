@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: e2db26058aa7d4acd55de26f2eab35dde3cd380b40f33f707127db6a79a9191a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NxYw6iUlldo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uFeZB1nbvUs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -103,7 +93,11 @@ Two videos for the price of...two videos.
 
 In the first video: Did you miss everything going on about *Eternal Masters* this past week? And I mean all of the official stuff, not all that...other stuff. Wedge has a 5:36-long summary (though the *EMA* information ends around 4:40) of the information that's out there now.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NxYw6iUlldo">Eternal Masters Spoilers: Everything you Need to Know about this Magic: The Gathering Set – MTG!</a>
+
 In the second video, Wedge talks about the ten best rares to reprint in *Eternal Masters*—and gets \[redacted\] of them right! Holy cow! Good job, Wedge! Or maybe bad job, Wedge. Hard to say when I can't read what's under that redaction.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uFeZB1nbvUs">MTG - Top 10 Best Rares to Reprint in Eternal Masters - Part 1!</a>
 
 1.  [An In-Depth Look at the Weird Colors of *Oath of the Gatewatch*](http://lrcast.com/limited-resources-324-an-in-depth-look-at-the-weird-colors-of-oath-of-the-gatewatch/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 

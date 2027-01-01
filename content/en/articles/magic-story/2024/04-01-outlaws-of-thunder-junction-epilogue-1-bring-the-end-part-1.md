@@ -75,16 +75,13 @@ render_recovery:
   occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/9JmpsxjloPY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://share.transistor.fm/e/e46bdfd6?color=FFFFFF&background=30343C
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
 *One Year Prior. The Invasion Tree.*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9JmpsxjloPY">Epilogue 1: Bring the End, Part 1 | Outlaws of Thunder Junction</a>
 
 All that remains at the end of the journey is catastrophe; Jace has his hands on the sylex, Phyrexia will succeed in their invasion, and all that is left is to desperately try to explain to his friends why annihilation is the only path to peace.
 

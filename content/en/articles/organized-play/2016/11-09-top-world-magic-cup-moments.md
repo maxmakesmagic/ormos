@@ -57,22 +57,7 @@ archive_source:
   captured_at: '2022-10-05 15:16:56+00'
   template: drupal
   sha256: 0141d9c40cfff30aea789d5cc2cf1af1d6f3ffd624317a177e62cbf89efbede3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5XGOzitYq9E?t=1h2m36s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SBfEMwXPRjY?t=7m46s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/u7i70OaChZE?t=140
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The 2016 World *Magic* Cup is right around the corner. Players from around the world will gather in Rotterdam to represent their country and try to bring home the World *Magic* Cup championship title. Because the World *Magic* Cup is a team event, it introduces an element of camaraderie and patriotism unlike any other event in the world. Today, we're looking at some of the most memorable moments from previous World *Magic* Cups.
 
@@ -86,6 +71,8 @@ Nielsen untaps, and draws a [Siege Rhino](https://web.archive.org/web/2016110900
 
 This is remarkable, especially when you consider that the team's expectation was to simply make Day Two. They finished Day One with a record of 4-3 and squeaked in on tiebreakers. After winning back-to-back on Saturday, they clinched their spot in the Top 8 and eventually took down the whole tournament.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5XGOzitYq9E&amp;t=3756">World Magic Cup 2014 Finals (Unified Standard): Denmark vs. Greece</a>
+
 ![](https://i.ormos.uk/62/ac/62ac68f73f0ea0e1860248dc8e63073cc51bf1deb09e16f58a720f4b8435a200.jpg)
 
 # 2012 World *Magic* Cup—USA vs. Chinese Taipei
@@ -97,6 +84,8 @@ Brian Kibler had been behind most of the game but was finally able to get an [Ol
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonfire+of+the+Damned)](https://web.archive.org/web/20161109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned)
 
 ![](http://farm9.staticflickr.com/8032/7978765409_43cab37687_o.gif)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SBfEMwXPRjY&amp;t=466">Walking the Planes, Episode 6: "World Magic Cup"</a>
 
 A miracle indeed. The [Bonfire of the Damned](https://web.archive.org/web/20161109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) knocked Team USA out of contention. Team Chinese Taipei, captained by Tzu Ching Kuo went on to win the entire tournament.
 
@@ -121,6 +110,8 @@ In a last desperate attack, France managed to put Hungary down to 1 life. Unfort
 Knowing this was their last draw step, they flip the top card of their deck and...it's [Rakdos's Return](https://web.archive.org/web/20161109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return)! They slam it down, and immediately Korbl reaches out to congratulate the new World Champions.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos%27s+Return)](https://web.archive.org/web/20161109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u7i70OaChZE&amp;t=140">Great Moments: The Return of the Topdeck</a>
 
 # World *Magic* Cup Spirit Awards
 

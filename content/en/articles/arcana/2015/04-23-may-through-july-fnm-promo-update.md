@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2016-09-20 17:44:58+00'
   template: drupal
   sha256: 3f09285d98e99858fbd8bcbc7f8bf400aa5694980a7926c2ff99f594d16abe0f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wa2e-wY9dyY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We're nearing the end of the month, which means it's time for the latest update to the FNM promos list, and this update is certainly a spicy one.
 
 But before we get to that, now seems like a good time to get hyped for Friday Night *Magic* with a little bit of Friday Night Countdown with Richard Hagon and Brian David-Marshall.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wa2e-wY9dyY">Friday Night Countdown: Pro Tour Dragons of Tarkir</a>
 
 * * *
 

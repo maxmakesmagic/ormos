@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2015-01-23 03:39:19+00'
   template: drupal
   sha256: 79aec97c339f93dcceabbac67e6c5a7955371445223ab65cde51109a912e0c9c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Qq0S7S0D33M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [Twitch.TV/Magic](http://www.twitch.tv/Magic)—Grand Prix Los Angeles  
 **Saturday, October 18**  
@@ -96,6 +91,8 @@ Join Marshall Sutcliffe, Hall of Famer Randy Buehler, Hall of Famer Luis Scott-V
 New to *Magic*? Looking to learn some of the deck terms that get thrown around here on DailyMTG.com as well as in the various video streams you can find on Twitch? Sean "Day\[9\]" Plott's got you covered!
 
 [*Spellslingers*](https://www.youtube.com/watch?v=GLjKI6mxmJw&list=PL7atuZxmT956nQczILviEFDLAp9ycXk8R) continues its post-season bonus content with its second Instructo-Pod, as Sean breaks down what an aggro deck is. You can catch the second Instructo-Pod below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Qq0S7S0D33M">Spellslingers Instructo-Pod #2 Bonus: Aggro Deck</a>
 
 ![](https://i.ormos.uk/aa/8f/aa8fd1f6fd285dcfc8f11f5efad026ef7ec8f3e05c3cb2c51ed5ce2d29d44ba1.jpg)
 

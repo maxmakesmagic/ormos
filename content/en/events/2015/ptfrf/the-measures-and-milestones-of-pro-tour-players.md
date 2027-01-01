@@ -49,22 +49,7 @@ archive_source:
   captured_at: '2016-05-03 23:52:32+00'
   template: drupal
   sha256: 7cba877f8690f0182d376b053166f07d2a349c0072ec08ae71cd00f2f06fd946
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/jedseuxEvxk%20
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/IwICuEvSQUg%20
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/DMXKiZtDIhc%20
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Do you remember your first match of *Magic*? Perhaps you went to a local Friday Night *Magic* and first tried your hand at competitive play, or a friend pulled you to a Grand Prix or Pro Tour Qualifier for some fun. Do you remember your 50th match too? What about your 100th, or 200th, or beyond, if you been attending events for years? 
 
@@ -79,7 +64,9 @@ This weekend in particular featured several winning milestones for some of the l
 
 With *Magic* played the world over, what makes a match stand out for someone like Kibler? "I think the memorable games come down to really exciting game-states and top decks," he said. "One that sticks out to me, and people haven't seen or heard of, was the last round of Day One of Pro Tour Chicago where I made my first Top 8. I was playing against Ben Ronaldson who was playing Rebels. At the time he was part of one of the big teams and we were in Game 3 in this huge stalemate. He's thinking for a really long time on his turn and we have a ton of creatures in play." 
 
-"So I said 'You don't need to think about it so hard, Ben. The top of my deck is a really good card.' He passed to me and I drew [Tsabo's Decree](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo%27s+Decree), killed all his creatures, and won," Kibler said. "He was like 'Why didn't my teammates tell me about this card?' His team had me on some red-green monsters things—some things never really change—and it was something I'll never forget. Though my most memorable match for other people is still my quarterfinal against Jon Finkel at Pro Tour *Dark Ascension*." 
+"So I said 'You don't need to think about it so hard, Ben. The top of my deck is a really good card.' He passed to me and I drew [Tsabo's Decree](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo%27s+Decree), killed all his creatures, and won," Kibler said. "He was like 'Why didn't my teammates tell me about this card?' His team had me on some red-green monsters things—some things never really change—and it was something I'll never forget. Though my most memorable match for other people is still my quarterfinal against Jon Finkel at Pro Tour *Dark Ascension*."
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jedseuxEvxk">Pro Tour Dark Ascension: Top 8 Semifinals</a>
 
 Wins aren't the only measures of Pro Tour longevity. Other players have played past milestone numbers of matches. Matthew Sperling played in his 300th match on Day One. Longtime teammate, friend, Pro Tour Hall of Fame player, and 14th-ranked Paul Rietzl racked up his 500th.
 
@@ -91,11 +78,15 @@ Wins aren't the only measures of Pro Tour longevity. Other players have played p
 
 Another player who crossed the 500th Pro Tour match marker was the No. 11 Eric Froehlich, fresh of helping his team win Grand Prix San Jose the weekend before.
 
-"There's not one thing that makes a match memorable for me," Froehlich said. "There's so many over the years. For me it really comes down to what happened in the match. The most memorable match for me was when I top-decked [Mizzium Mortars](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) to make Top 8 of Pro Tour *Gatecrash*. I could hear friends from hundreds of yards away yell when I drew the card. Success is great, but without people to share it with it's *just* a W. It's why I like team tournaments, and seeing \[Grand Prix San Jose teammate Paul\] Cheon qualify for the Pro Tour with that joy. It's nice when it goes beyond you." 
+"There's not one thing that makes a match memorable for me," Froehlich said. "There's so many over the years. For me it really comes down to what happened in the match. The most memorable match for me was when I top-decked [Mizzium Mortars](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) to make Top 8 of Pro Tour *Gatecrash*. I could hear friends from hundreds of yards away yell when I drew the card. Success is great, but without people to share it with it's *just* a W. It's why I like team tournaments, and seeing \[Grand Prix San Jose teammate Paul\] Cheon qualify for the Pro Tour with that joy. It's nice when it goes beyond you."
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IwICuEvSQUg">Pro Tour Gatecrash Round 16: Eric Froehlich vs. Gianluca Spanu (Standard)</a>
 
 No 21. Craig Wescoe blew by his 400th Pro Tour match on Day One as well. Like Froehlich, teammates made the difference for a memorable match.
 
-"My most memorable match was my first Pro Tour win," Wescoe said. "The thing that was most memorable about it was how my teammates were putting forth such an effort to test my Top 8 matchups and help with sideboarding. It felt like if I was carrying the team, and we were winning as a team. Winning a Pro Tour had always been my number one goal in *Magic*, and when I knew I was about to win I just knew. It was kind of like everything was coming together. It was surreal." 
+"My most memorable match was my first Pro Tour win," Wescoe said. "The thing that was most memorable about it was how my teammates were putting forth such an effort to test my Top 8 matchups and help with sideboarding. It felt like if I was carrying the team, and we were winning as a team. Winning a Pro Tour had always been my number one goal in *Magic*, and when I knew I was about to win I just knew. It was kind of like everything was coming together. It was surreal."
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DMXKiZtDIhc">Pro Tour Dragon's Maze Finals: Dusty Ochoa vs. Craig Wescoe</a>
 
 "When my teammate Ari Lax won Pro Tour *Khans of Tarkir* it was awesome to experience all that again but from the side of vigorously testing his matchups and sideboard," Wescoe said. "Hopefully this weekend we can do it all over again for Seth \[Manfield\]," who had run up a perfect 12-0 match record deep in Day Two. 
 

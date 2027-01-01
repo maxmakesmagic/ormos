@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: 75d295208e28bc6c0406ee940747cc56e1bdfbcdfb05df7cf2bdd62cefe21073
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OOYnPwsQNIQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -95,7 +90,7 @@ render_recovery:
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Uz7yA_YhN00">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=IzeLm8aCzxw">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ijo11KIXh2o">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbitahtAE8PTCa34WHTrA1jr">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=OOYnPwsQNIQ">Pro Tour Theros Day Three Recap</a>                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Uz7yA_YhN00">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=IzeLm8aCzxw">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ijo11KIXh2o">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbitahtAE8PTCa34WHTrA1jr">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 <div class="drop-cap">
 

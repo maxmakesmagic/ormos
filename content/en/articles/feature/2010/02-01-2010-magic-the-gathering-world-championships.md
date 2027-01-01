@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: 411bed7e5bbd9b24bcadf5877b53398e28e8c8b6ce23d0a8c20fe46685f5872c
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZJ9Df8UwhJA&hl=en&fs=1&rel=0&hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -91,7 +86,7 @@ The 2010 World Championships will be held December 9-12 at the [Makuhari Messe](
 
   
 
-<table><tbody><tr><td>&#10;						&#10;						<h2>2009 Worlds Opening Ceremonies and Hall of Fame Induction</h2>&#10;					</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=ZJ9Df8UwhJA">2009 World Championships Opening Ceremony</a>						&#10;						<h2>2009 Worlds Opening Ceremonies and Hall of Fame Induction</h2>&#10;					</td></tr></tbody></table>
 
 ### Event Location
 

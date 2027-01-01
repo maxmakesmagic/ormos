@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 03:58:55+00'
   template: aspx
   sha256: 8ec633aab5753abd2d430232bebe6717dcc9406be57a2e9226d77a285719ca81
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/q4EklayYCQw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall discuss the cards to watch in Standard and *Innistrad/Dark Ascension* Booster Draft at Pro Tour Dark Ascension.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=q4EklayYCQw">Pro Tour Dark Ascension: Cards to Watch</a>

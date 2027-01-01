@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2022-01-19 04:18:37+00'
   template: drupal
   sha256: b09b73871a1792eda6b56dcf84f571b2b1c98fa4bf2200f3768bbfc8142a128d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/8S3_oYCnBak
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 You might have heard that we held a panel at San Diego Comic-Con last weekend full of exciting revelations. We also recorded the panel for posterity! If, like most of us, you were unable to attend but want to know what happened—or did attend but want to relive it—here is the video!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8S3_oYCnBak">Magic panel at San Diego Comic Con 2014!</a>

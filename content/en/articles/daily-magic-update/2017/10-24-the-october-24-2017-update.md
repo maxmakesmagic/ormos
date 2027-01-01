@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 7fbff813f11e328a327e86cac11930c6090acb56615e4cf2114f650069e57f65
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tUG7vaw2aSg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oEc-rmQbIyE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -83,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on O
 1.  [LRRMtG — *Ixalan* Standard Scuffle](https://www.youtube.com/watch?v=tUG7vaw2aSg) | LoadingReadyRun
 
 Four tribes, four players, 3 hours of gameplay featuring Pirates, Dinosaurs, Vampires, and Merfolk (oh my?) from the crew at LRR. Whether you missed the stream, just want to get ideas for your next FNM, or really want to see Merfolk vs. Dinosaurs, it's worth checking out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tUG7vaw2aSg">LRRMtG — Ixalan Standard Scuffle</a>
 
 # After That, Read, Watch, or Listen to These
 
@@ -107,6 +99,8 @@ Martin Müller, Oliver Polak-Rottman, Márcio Carvalho, and Shuhei Nakamura—fo
 1.  [*Magic: The Gathering* Is the Greatest Game](https://www.youtube.com/watch?v=oEc-rmQbIyE) | Do Stuff
 
 Am I recommending this video? Honestly, I have no idea. It's a YouTube channel by two women who live in South Korea and, well, do stuff. This video mostly features their friend Brian (I think?) rediscovering *Magic*. It's weird and kind of funny at times and—well—mostly I just had to make sure other people knew this video existed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oEc-rmQbIyE">Re-playing my favorite childhood game</a>
 
 # Top 25
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b17095624a57564d56c20a347681b84fd095d2e89e8953a149ccee051c54c6cc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/M_03PnV1Fu0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -132,6 +127,8 @@ Kenji Egashira has recently started up his own website, Numot Gaming, with video
 1.  [*Oath of the Gatewatch* Spoilers: Best of the Rest – Part 4: Red!](https://www.youtube.com/watch?v=M_03PnV1Fu0) | The Mana Source | Wedge
 
 Far from keeping up with my totally reasonable "every three minutes" pace, Wedge is still cranking out set reviews on a pace pretty much unheard of, so that definitely gets a nod this week. Check out his latest on red.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M_03PnV1Fu0">Oath of the Gatewatch Spoilers: Best of the Rest – Part 4: Red!</a>
 
 # Decks of the Day
 

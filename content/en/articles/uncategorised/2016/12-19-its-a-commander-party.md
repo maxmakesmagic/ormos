@@ -65,11 +65,8 @@ archive_source:
   captured_at: '2022-10-05 12:55:07+00'
   template: drupal
   sha256: ae08dc0e078273eb4db7415021170ec8303cdd1af54cc6d07f52a7867996dec8
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PzOYZll33XA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Maria's new to Commander. The only solution? A Commander Party! Join her as she parties like it's 2016.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PzOYZll33XA">It's a Commander Party for Magic: the Gathering!</a>

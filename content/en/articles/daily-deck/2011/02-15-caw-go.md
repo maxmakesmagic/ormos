@@ -91,11 +91,6 @@ render_recovery:
   - Ratchet Bomb
   - Sword of Body and Mind
   occurrences: 29
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/oNW8BMRqubM?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Brad Nelson's Caw Go</h2>
@@ -165,3 +160,5 @@ render_recovery:
   
 
 Brad Nelson is the 2010 Player of the Year! He beat France's Guillaume Matignon in a playoff at the recent Pro Tour Paris, part of **Magic** Weekend Paris. The Standard deck that helped take him to the title? "Caw Go," a blue and white control strategy that leans heavily on the utility and card advantage gained from Squadron Hawk. Read full event coverage of Pro Tour Paris [here](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oNW8BMRqubM">Pro Tour Paris 2011 Deck Tech: Caw-Go with Brad Nelson</a>

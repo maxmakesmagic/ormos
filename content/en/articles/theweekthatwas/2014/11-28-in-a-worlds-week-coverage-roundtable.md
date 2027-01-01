@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2014-12-01 22:24:03+00'
   template: drupal
   sha256: 2f16942e6ffdecfd334fb4be9dc88e700ec2342d072438d0fcdce3412db53fdf
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/qejRWGrFChA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Here in the United States, Thursday, November 27, is Thanksgiving, a national holiday. As such, DailyMTG is replaying some recent articles while we spend some time with friends and family. We’ll return Monday with our normal schedule.*
 
@@ -66,6 +61,8 @@ I just realized that 20 years ago this month I organized my first ever *Magic* t
 When you compare that long-ago event to today's tournaments, it's like comparing an old silent film to today's blockbuster IMAX extravaganzas. We didn't know if we'd even get enough turnout to run another event, much less that there was something called a [World Championship](/en/articles/feature/2004/08-23-magics-first-world-championships) that had already taken place for the game. Higher production values than what we put together in New York, but still a far cry from what Worlds looks like 20 years later.
 
 As we teeter on the brink of the release of this 20th tournament anniversary blockbuster, which will feature full video coverage of every draft, every round, and every single match on Sunday, I'm pleased to unveil the trailer for this year's competition by the incomparable Nathaniel Holt and Shawn Kornhuaser.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qejRWGrFChA">Worlds Week 2014 Trailer</a>
 
 I sat down with a small sampling of the vast army that will be bringing you the wall-to-wall coverage of this amazing event to get into what we can expect to see in terms of formats, players, and who we expect to playing on Sunday. Joining me at the table to discuss streaming the best players in the world playing *Magic* on a Tuesday (!!!) were Organized Play columnist Mike Rosenberg, Limited Information columnist Marshall Sutcliffe, primer of Prereleases Tim Willoughby, my Sunday wingman Rich Hagon; and Pro Tour Champion Simon Goertzen, who will be making his Worlds coverage debut (and carrying all our bags as is the fate of all rookie team members).
 

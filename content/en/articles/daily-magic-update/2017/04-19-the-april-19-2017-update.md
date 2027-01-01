@@ -60,21 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/UjvO4r2SdZA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BFyz0J5tnEU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/6iCHQr8kTow
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/CgqQMfeCOEo
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -94,6 +79,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 
 Check out this beautiful time-lapse video of Howard Lyon's [Nissa, Steward of Elements](https://web.archive.org/web/20170419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Steward+of+Elements) painting, where he goes from outline to fully finished piece in the span of about 5 minutes. I'm fairly certain it took him longer than that in real life, so this is pretty fun to watch. Mesmerizing, in fact.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UjvO4r2SdZA">Nissa, Steward of Elements</a>
+
 # After Those, Read, Watch, or Listen to These
 
 1.  [*Amonkhet* Limited Set Review: Blue](https://www.channelfireball.com/articles/amonkhet-limited-set-review-blue/) | ChannelFireball | Luis Scott-Vargas
@@ -108,9 +95,13 @@ I'll probably keep reminding everyone about LSV's set reviews now and then as th
 
 My fiancée would probably disown me if I didn't include a *Magic* video about Cats in the update, but this one also just happens to be a fun look at the best Cats in *Magic*'s history. Nizzahon actually based this list on high-level tournament results, so there's a bit of a Spike bent to it. But they're all still fuzzy and adorable. Mostly.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BFyz0J5tnEU">MTG Top 10: Cats</a>
+
 1.  [*Amonkhet* Commander Set Review](https://www.youtube.com/watch?v=6iCHQr8kTow) | Commander's Brew | Sean Tabares and Andy Hull
 
 Two talking heads (that would be Tabares and Hull) review *Amonkhet* for the world of Commander. It clocks in at an astounding 2 hours, so it is quite thorough.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6iCHQr8kTow">Amonkhet Commander Set Review | Commander's Brew | Magic the Gathering</a>
 
 1.  [Commander Review: *Amonkhet* Part 1 (Mechanics, White, Blue, Black)](https://www.mtggoldfish.com/articles/commander-review-amonkhet-part-1-mechanics-white-blue-black?src=wizards) | MTGGoldfish | Tomer Abramovici
 

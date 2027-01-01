@@ -35,11 +35,6 @@ archive_source:
   template: classic_asp
   sha256: 7d2bd0a43b2999708be69c0da7a75a1d3ab34b14968ce6ff283e088993e0200a
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7kJjAfMF32g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Chrome_Mox')
@@ -59,7 +54,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td></td>&#10;</tr>&#10;<tr><td><b>The Grand Prix Experience</b></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a></td>&#10;</tr>&#10;<tr><td><b>The Grand Prix Experience</b></td>&#10;</tr>&#10;</tbody></table>
 
 グランプリは、一般公開の**マジック**トーナメントの内で最大規模の大会と言っていいでしょう。世界各地で開催されるグランプリには、誰でも参加できますーープロツアーのように、参加権利は必要ありませんので、**マジック**をただ楽しみたいプレイヤーでも気軽に参加できます。そして、最終順位１６位のプレイヤーにプロツアーの参加権利、６４位まで賞金が出るので、プロ志向のプレイヤーでもやりがいのあるイベントです。それに、参加者全員がイラスト違い限定版の《金属モックス/Chrome Mox》プロモカードをもれなくもらえる！
 

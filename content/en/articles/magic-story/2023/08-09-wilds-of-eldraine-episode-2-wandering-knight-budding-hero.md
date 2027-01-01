@@ -60,15 +60,12 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/F8C92PlV_PI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://share.transistor.fm/e/276e2b5b?color=FFFFFF&background=30343C
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=F8C92PlV_PI">#MTGEldraine Story - Wandering Knight, Budding Hero</a>
+
 * * *
 
 Across the valleys and into the wilds ventures Rowan Kenrith. Atop a stout horse, with a sharp blade hanging at her hip and sparks dancing from her fingertips, she journeys wherever the winds guide her. Gladly the smallfolk take her into their homes, offering what little they have; gladly does Rowan accept their kindness. In the small hours of the night, when they ask her why she is awake, she asks if they've heard where she might find a cure for the Wicked Slumber.

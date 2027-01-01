@@ -74,37 +74,7 @@ archive_source:
   captured_at: '2009-06-03 19:07:23+00'
   template: aspx
   sha256: 3fa40113cc2fa2b65cd43652650720d69e8d389a5d5794ad4a74ba59a4e4e615
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/p3pqQTqv4mQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IVbmoLXuIOc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9oQOjVR7alM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/r48xVEECeEU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DliATijeMLA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -124,7 +94,7 @@ While not as far-traveled as Lévy, podcaster Richard Hagon has logged his share
 
 The last two months have been a bit of a whirlwind for Evan Erwin. His spot in the **Magic** Invitational brought with it an invitation to Pro Tour-Valencia, plus he trekked up to New York City to lend a hand with video coverage. Evan's been a busy man all that footage, and in between producing episodes of The **Magic** Show from Worlds, he was able to trim the Worlds Finals down to bite-sized highlights. In case you haven't seen it yet, we also threw in the highlights from the Patrick Chapin-Gabriel Nassif semifinal, which is already being called one of the greatest matches in **Magic** history.
 
-<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>WORLDS HIGHLIGHT VIDEOS</h3>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 1: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 2: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 3: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 4: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>World Team Finals: Austria vs. Switzerland</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Instant Classic: Nassif vs. Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>WORLDS HIGHLIGHT VIDEOS</h3>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=p3pqQTqv4mQ">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 1</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 1: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=IVbmoLXuIOc">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 2</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 2: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=9oQOjVR7alM">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 3</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 3: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=r48xVEECeEU">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 4</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Finals Game 4: Uri Peleg vs. Patrick Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=DliATijeMLA">2007 Worlds Team Final: Switzerland vs. Austria</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>World Team Finals: Austria vs. Switzerland</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>        &#10;      </div>&#10;      <br>&#10;      <div>&#10;        <b>Instant Classic: Nassif vs. Chapin</b>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2013-07-01 09:30:26+00'
   template: aspx
   sha256: 215c3a4c68b439286ad91479c402bb43e0562f589cdc29fcb015a733d0863459
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CdrqGv7lY8o&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The Fantasy Pro Tour on Facebook makes its debut this weekend at Pro Tour Dark Ascension. Rich Hagon and Brian David-Marshall discuss how the Fantasy Pro Tour works and their choices for the cards that will earn big points this weekend.
 
 For more about the Fantasy Pro Tour, visit [this page](http://www.facebook.com/MagicTheGathering?sk=app_319401148097860).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CdrqGv7lY8o">Pro Tour Dark Ascension: Fantasy Pro Tour Preview</a>

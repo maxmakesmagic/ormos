@@ -66,34 +66,11 @@ archive_source:
   captured_at: '2024-05-18 02:54:58+00'
   template: contentful
   sha256: 4a0b5b311b8d724b5e0ca52776195cbd7bd73ecbfd5feed3f292782131fc0ded
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cP-2txz0F48
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0TbCT7RJbRY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZzAKPq9qDic#t=01s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hYxTUWkRR18#t=01s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/0ApHYdksDek
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Amonkhet!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cP-2txz0F48">How to Play at a Magic Prerelease</a>
 
 You've never quite seen a world like Amonkhet before. Inspired by ancient Egypt at its height, and showcasing some of the strongest warriors around, Amonkhet is a mix of serenity and brutality; awe-inspiring pyramids sitting right next to stunning blows in battle. Only the strong can succeed here. Are you up to the challenge?
 
@@ -248,6 +225,14 @@ Ask your local store about Open Dueling at the Prerelease, and prepare to battle
 # *Amonkhet* Mechanics
 
 Amonkhet is full of unique and wild tools to put at your disposal. It's a set with a heavy graveyard component, so there's always something to do. You should definitely check out the [mechanics article](/en/articles/feature/2017/04-03-amonkhet-mechanics) to get a full sense of what's going on—or, for a shorter bite-sized version, check out these videos that cover them in depth:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0TbCT7RJbRY">Amonkhet Spotlight: Embalm</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZzAKPq9qDic&amp;t=1">Amonkhet Spotlight: Exert</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hYxTUWkRR18&amp;t=1">Amonkhet Spotlight: Aftermath</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=0ApHYdksDek">Amonkhet Spotlight: Cycling</a>
 
 # Hello *Amonkhet*
 

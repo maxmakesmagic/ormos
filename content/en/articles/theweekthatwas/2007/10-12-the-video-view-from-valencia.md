@@ -94,16 +94,6 @@ render_recovery:
   - Ghostly Prison
   - Delusions of Mediocrity
   occurrences: 3
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sThNCoDaIU8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/qFyjePDRZXQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 *Editor's note: Extreme rain and flooding at the event site have forced the cancellation of Day One of Pro Tour-Valencia and all of Friday's side events. The event will be compressed to two days, starting Saturday at 8:45 a.m.* 
 
@@ -119,13 +109,11 @@ According the Kenji Tsumura, there are eight viable archetypes this weekend: Dre
 
 ### WELCOME TO VALENCIA, PART 1
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sThNCoDaIU8">Pro Tour-Valencia: Preview, Part 1</a>
 
 ### WELCOME TO VALENCIA, PART 2
 
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qFyjePDRZXQ">Pro Tour-Valencia: Preview Part 2</a>
 
 ### Firestarter: Your Questions Answered...
 

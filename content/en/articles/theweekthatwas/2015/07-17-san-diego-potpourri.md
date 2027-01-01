@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 45422faf92a6063f3fa586683f09fde372ec76815513215e8d891e49835b08c8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Rm900nN0IgU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ Once again, there was an alternate art Planeswalker collection exclusively avail
 # SDCC *Magic* Panel Recap
 
 In addition to the Comic-Con exclusive, there was also the now-annual *Magic* panel moderated by Mark Rosewater, with Aaron Forsythe, Jenna Helland, Liz Lamb-Ferro, and Jeremy Jarvis talking about the new story-driven approach to making *Magic* sets. With *Magic Origins* being the last core set and *Magic* moving to a two-block-per-year release schedule, the need for continuity of characters and a single ongoing story has never been greater. Hence the "Origins Five" (as Helland referred to them during the panel)—Jace, Gideon, Lilliana, Chandra, and Nissa—and the unfurling of their origins in the freshly released set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rm900nN0IgU">Magic: The Gathering San Diego Comic-Con Panel 2015</a>
 
 We got to see a glimpse of what Gideon and Nissa will look like as Planeswalkers in the upcoming set, *Battle for Zendikar*, and we learned that the combinations of Planeswalkers appearing on cards will be a key piece in advancing the story as it shifts to Zendikar. No artwork for Liliana was shown, and it was explained that she is still preoccupied with the ramifications of [The Chain Veil](https://web.archive.org/web/20150717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil), but we did see card art featuring other *Magic* team-ups.
 

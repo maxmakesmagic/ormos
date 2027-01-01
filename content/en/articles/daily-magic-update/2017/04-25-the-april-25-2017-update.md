@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: ec8977e981309dacb548665457a3f9f91240628afe4aee79aa0e5e614a08f3f2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pHXX0ln8ep0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KpDoKI59HeY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -114,9 +104,13 @@ ChannelFireball didn't stop there. [Bob Huang thinks Deathrite Shaman is next](
 
 Wedge doesn't stop with just the B&R announcement. He's got *Ixalan*, HASCON, *Iconic Masters*, and more all jammed into a 10-minute video. Basically, if it happened within the past week-ish, it's in here.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pHXX0ln8ep0">HUGE MTG News: B&amp;R Announcement, Ixalan, Iconic Masters, Commander 2017, and more!</a>
+
 1.  [No Bans in Standard, Top Banned in Legacy, Mentor Nerfed in Vintage (Discussion](https://www.youtube.com/watch?v=KpDoKI59HeY)) | Strictly Better MTG | Dev
 
 Dev (and his cat) react to the banned and restricted announcement from yesterday. It's a pretty even-handed discussion of the internet's thoughts around the announcement, and you can count Dev among those who didn't think anything was being banned this time around.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KpDoKI59HeY">MTG: No Bans in Standard, Top Banned in Legacy, Mentor Nerfed in Vintage (Discussion)</a>
 
 1.  [*Amonkhet* Prerelease, B&R Updates, *Iconic Masters*](https://www.mtggoldfish.com/articles/podcast-118-amonkhet-prerelease-b-r-updates-iconic-masters?src=wizards) | MTGGoldfish | SaffronOlive, ChasV, and Richard
 

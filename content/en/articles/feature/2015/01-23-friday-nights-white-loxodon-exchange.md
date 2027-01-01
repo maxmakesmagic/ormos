@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-03 20:18:00+00'
   template: drupal
   sha256: 8e1213c5c15e605dbaa485a0c356c4ec9b6074cbcb7a938ae75d4bcba3e36334
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/XO9OHUGIAhI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It’s Alex’s birthday, and for his party all he wants is a white Loxodon gift exchange. And maybe some nails. #value
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XO9OHUGIAhI">Friday Nights: White Loxodon Exchange</a>

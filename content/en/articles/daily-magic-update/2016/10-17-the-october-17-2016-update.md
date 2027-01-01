@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 9c7b63d844262d377321568eeae8aa4e98f28787e989a886d06875b59c5f2a1d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/P6yRHqoG9EQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kg2TdBGOtcY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Z6TYApKT1Q4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +73,10 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on O
 1.  Enter the Battlefield: Roanoke
 
 Take a trip to Roanoke, Virginia, unassuming home to Pro Tour stars Brad Nelson and Brian Braun-Duin and, of course, the famous StarCityGames.com. Then, follow Brian's journey to Champion at the [2016 *Magic* World Championship](/en/articles/event-coverage/undated/2016-world-championship)!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P6yRHqoG9EQ">Enter the Battlefield: Roanoke (Part 1)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kg2TdBGOtcY">Enter the Battlefield: Roanoke (Part 2)</a>
 
 # What People Are Talking About
 
@@ -112,6 +101,8 @@ Pro Tour *Kaladesh* Champion Shota Yasooka was getting lots of well-earned prais
 > — The Mana Source (@TheManaSource) [October 17, 2016](https://twitter.com/TheManaSource/status/787835601416511488)
 
 If you haven't yet had a chance to watch the finals between Shota Yasooka and Carlos Romão—or if you just want to watch it again—it will always be worth your time. If you want to cut straight to the chase to see what the master brought to the table, you can find Yasooka's decklist [below](#10).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z6TYApKT1Q4">Pro Tour Kaladesh Finals: Shota Yasooka vs. Carlos Romao</a>
 
 # After Those, Read, Watch, or Listen to These
 

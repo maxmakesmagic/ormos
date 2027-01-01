@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 11c97b780e8404123b5634cc92ea8f12433cf10f168576035e09f13df9548ecd
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5EN9rx3MMc4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -88,9 +83,7 @@ render_recovery:
 ---
 Makihito Mihara talks with Brian David-Marshall about his Standard deck for Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5EN9rx3MMc4">Pro Tour Theros - Deck Tech Colossal Gruul with Makihito Mihara</a>
 
 <section class="archive-deck" data-deck>
 <h2>Makahito Mihara</h2>

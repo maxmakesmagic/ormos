@@ -242,11 +242,6 @@ render_recovery:
   - Hokori, Dust Drinker
   - Naturalize
   occurrences: 220
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/UoaKVm_Pf9U?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/e4/5b/e45b1ca17baca12143b67eefee2bf96c8491edc26fcfdaf2b286b185bc363b76.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Shuhei Nakamura</b>&#10;      </td>&#10;      <td rowspan="7">Five Pro Tour Top 8 appearances ... Won 2008 Pro Tour Player of the Year ... 17 Grand Prix Top 8 finishes, including back-to-back wins at St. Louis and Hiroshima in 2006 ... Finished in Top 5 of the Player of the Year race five times since 2005 ... One of six players with more than 400 lifetime Pro Points ... Travels the world for all major tournaments, broadening the Japanese <b>Magic </b> community.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2011</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Tokyo, Japan</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour San Diego 2001-02</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>431</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -890,7 +885,7 @@ Listed below are notable decklists from Shuhei Nakamura's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UoaKVm_Pf9U">Pro Tour Hall of Fame 2011: Shuhei Nakamura</a>
 
 *   [Pro Tour Columbus 2004 Finals: Shuhei Nakamura vs. Pierre Canali](https://media.ormos.uk/6b/12/6b122d5fb56724d7e729f3e22219c6cc40bfd72d0885bcaff9e4a3c219638471.mp4) (59 MB WMP)
 *   [Pro Tour Columbus 2004 Quarterfinals: Shuhei Nakamura vs. Gadiel Szleifer](https://media.ormos.uk/39/db/39dbdabaa26b05125d5f79b1ed559c15f2063a88149b0254e81cea42512f3123.mp4) (44 MB WMP)

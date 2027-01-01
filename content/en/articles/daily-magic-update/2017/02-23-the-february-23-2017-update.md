@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: a546c03ebbee1e88a6efff603efc4c556a63bc7bc4cb30db13d83cdd737612da
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/v8HuTVldPD8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ Saffron's been all over [Inspiring Statuary](https://web.archive.org/web/2017022
 1.  [A Guide to Sigarda, Host of Herons Commander / EDH for *Magic: The Gathering*](https://www.youtube.com/watch?v=v8HuTVldPD8) | Tolarian Community College | The Professor
 
 [Sigarda, Host of Herons](https://web.archive.org/web/20170223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Host+of+Herons) is a bit of a weird bird. Or Angel. The Professor explores what you can do with her for Commander, complete with creepy-sounding opening montage that might haunt your dreams if you listen to it before bed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v8HuTVldPD8">MTG - A Guide To Sigarda, Host Of Herons Commander / EDH for Magic The Gathering</a>
 
 # Community Spotlight
 

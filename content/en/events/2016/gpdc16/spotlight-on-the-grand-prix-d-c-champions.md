@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2017-10-30 11:43:34+00'
   template: drupal
   sha256: dc398103295b11c3465590bdcc788464b0d77f5a6bd7cb9aa43234454fc7762f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oZ3msKLlpYc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Mike Hron, Matt Severa, and Justin Cohen had plenty to celebrate after they won the trophies this weekend. Hron has now won his third Team Grand Prix in a row that he’s attended; Pro Tour finalist and 2015 Rookie of the Year Justin Cohen has now finished in a Grand Prix Top 16; and Matt Severa has hit Silver and got himself qualified for a few more Pro Tours to come.
 
 Check out the post-win interview with the Grand Prix D.C. Champions.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oZ3msKLlpYc">Spotlight on the Grand Prix D.C. Champions</a>

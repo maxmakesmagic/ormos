@@ -57,10 +57,7 @@ render_recovery:
   labels:
   - Zendikar
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vDFWfDfTRw8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Drafting at Table 1 at the start of Day Two at the 2009 World Championships, Marijn Lybaert discusses his pick choices for Zendikar Booster Draft.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vDFWfDfTRw8">Worlds 2009 Draft Tech: Marijn Lybaert</a>

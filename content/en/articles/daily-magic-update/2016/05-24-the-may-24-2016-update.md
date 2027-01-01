@@ -66,16 +66,6 @@ archive_source:
   template: drupal
   sha256: 0873f1925464ffb3ef675f22cf5892cade811ab18c3b1436e484f4cf6d53ee54
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pA-JQ3095oM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tzbiL5Htjic
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -103,6 +93,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 
 Also, check out this [preview video at TCGPlayer](http://magic.tcgplayer.com/db/article.asp?ID=13292&writer=Craig+Wescoe&articledate=5-24-2016) for a very, very spicy preview.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pA-JQ3095oM">[MTG] Exclusive Eternal Masters Preview Card!</a>
+
 Additionally, watch as the day goes on for previews from the [Vintage Super League](https://vintagesuperleague.com/), [The Mana Source](https://www.youtube.com/user/TheManaSource/videos) (for real today), and South American [YouTuber Umotivo](https://www.youtube.com/user/umotivo2/videos) (i.e. not English).
 
 # Today's Must
@@ -116,6 +108,8 @@ There was a lot to digest from Modern Weekend this past, um, weekend. The Monday
 1.  [*Eternal Masters* Spoilers: Jace, the Mind Sculptor, Chrome Mox, Necropotence, and more—MTG!](https://www.youtube.com/watch?v=tzbiL5Htjic) | The Mana Source | Wedge
 
 Get ready, because Wedge likes to crank out preview videos when we start dropping preview bombs all over the internet. I wouldn't be shocked to see a new video comes pretty much every day as we reveal the whole set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tzbiL5Htjic">Eternal Masters Spoilers: Jace, the Mind Sculptor, Chrome Mox, Necropotence, and more – MTG!</a>
 
 1.  [*Time Spiral*-*Planar Chaos*-*Future Sight* Draft (Videos)](http://magic.tcgplayer.com/db/article.asp?ID=13295&writer=Adam+Yurchick&articledate=5-24-2016) | TCGPlayer | Adam Yurchick
 

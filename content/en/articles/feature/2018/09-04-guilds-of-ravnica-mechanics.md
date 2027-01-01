@@ -82,38 +82,15 @@ archive_source:
   captured_at: '2024-06-24 12:28:30+00'
   template: contentful
   sha256: 63b5b6609c79ef1c16672d20b5dc5f49d7b03fb5a41e949f99138fa89ffdb986
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lN0rmFP3Dic
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SWh5awMAhPU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iumWZfwh1TQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OX2of-jWnB8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sMiZ8bvGji4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Good news, Planeswalker! We're headed back to check in on the guilds of Ravnica in the latest *Magic* set, appropriately titled *Guilds of Ravnica*. Five of the ten guilds are featured here: Dimir, Izzet, Golgari, Boros, and Selesnya. If you're a fan of the other five, fret not. There are plenty of goodies in all five colors in this set, and I have it on good authority that we may not be leaving Ravnica for a while.
 
 What's up with the guilds these days? Tension, mostly. A cold unease grips the populace. Guild leaders are turning up dead or missing. Everyone senses something big is coming. No one's sure what, but it's no time to let your guard down. Each guild has a signature mechanic and play style. You'll be able to update your existing guild decks, build new ones, and much more. I hope you're excited about what we've cooked up for your favorite guild in this set. And if you want to experiment with other guilds, that's cool—betrayal is all the rage this season.
 
 # House Dimir and Surveil
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lN0rmFP3Dic">Guilds of Ravnica Spotlight: Surveil</a>
 
 The Dimir maintain their power by seeing everything from the shadows. They know what's going to happen before it does, and they're quick to move if they don't like what they see. The new *surveil* ability gives you a look into—and some control over—the future of your draws.
 
@@ -125,6 +102,8 @@ Surveil is very reminiscent of the scry ability, but don't underestimate the dif
 
 # The Izzet League and Jump-Start
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SWh5awMAhPU">Guilds of Ravnica Spotlight: Jump-Start</a>
+
 No guild is more responsible for building (and occasionally blowing up) Ravnica's infrastructure than the inventors and mad scientists of the Izzet. Their most recent innovation, the new ability *jump-start*, is based on a simple principle: if an experiment succeeds, do it again!
 
 ![Sonic Assault](https://media.wizards.com/2018/grn/en_fp9sQ0YkjS.png)
@@ -135,6 +114,8 @@ Let's talk about the card you discard to enable jump-start. In the late game, th
 
 # The Golgari Swarm and Undergrowth
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iumWZfwh1TQ">Guilds of Ravnica Spotlight: Undergrowth</a>
+
 Life is a circle. And the bottom part of that circle dips into the muck and mire of the dead. The Golgari have an entire plane to feed, and they know that just because something stops breathing, it doesn't mean it stops being useful. The new ability word *undergrowth* is used to highlight abilities that care in some way about the number of creature cards in your graveyard.
 
 ![Moodmark Painter](https://media.wizards.com/2018/grn/en_PeGiNFT3AN.png)
@@ -142,6 +123,8 @@ Life is a circle. And the bottom part of that circle dips into the muck and mire
 Each undergrowth ability is different, so read each carefully to see exactly how all these corpses are going to help you. Golgari decks are highly interested in filling the graveyard. Creature combat is a fantastic way to do that, but discarding cards and dumping cards from the top of your library into your graveyard are just as effective. Undergrowth abilities provide scaling effects that may start small, but they can be dominating in the late game. If the Golgari love anything, it's advantage, so dig through the undergrowth and put the dead to good use.
 
 # The Boros Legion and Mentor
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OX2of-jWnB8">Guilds of Ravnica Spotlight: Mentor</a>
 
 Corruption and infighting threaten the heart of Ravnica, but the militaristic Boros Legion stands ready to fight for justice. In these unsteady times, they can afford no weak links. The new keyword *mentor* ensures a strong fighting force from top to bottom.
 
@@ -154,6 +137,8 @@ Attacking with multiple creatures with mentor may require some coordination to g
 That's not optimal, soldier! By putting Barging Sergeant's ability on the stack second (so it resolves first), the 3/3 will pass its check first and become a 4/4. That 4/4 will then pass the check of Hammer Dropper's mentor ability, earning its second +1/+1 counter and graduating as a stellar 5/5. Well done! If the Boros love anything, it's advantage, so help those beneath you rise up and form an elite squad incapable of failure.
 
 # The Selesnya Conclave and Convoke
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sMiZ8bvGji4">Guilds of Ravnica Spotlight: Convoke</a>
 
 Community and solidarity are everything to the Selesnya. They want nothing more than a unified Ravnica, but in a climate where that seems less and less likely, the Conclave resolves to be prepared for what may come. In this set, they employ a tried-and-true tactic, the returning keyword *convoke*.
 

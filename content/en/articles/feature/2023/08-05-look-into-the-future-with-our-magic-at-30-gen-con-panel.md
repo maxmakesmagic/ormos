@@ -58,18 +58,15 @@ archive_source:
   captured_at: '2024-05-18 01:18:20+00'
   template: contentful
   sha256: a97530d9df614c6d1aa1c8577e5a7586aecbec8b9637bee163a024962024304d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5wlBofOnmg4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We started celebrating *Magic*'s 30th anniversary last year and will continue with our final major event of the year at MagicCon: Las Vegas. But there's one gathering at which we knew we wanted to share in celebrating *Magic*—the largest and longest-running tabletop gaming convention in North America, Gen Con!
 
 Beyond supporting the joy of cosplay and fun of playing with friends, we wanted to show off something spectacular that we rarely do: a long look into the future of *Magic*. We were thrilled to reveal more about the rest of our 2023 line-up to the amazing tabletop fans gathered in Indianapolis and even shared sneak peeks into 2024, 2025, and beyond.
 
 Our *Magic* at 30 panel is something everyone can see now:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5wlBofOnmg4">Magic: The Gathering 30th Anniversary Panel at GenCon – A Recap of MTG's Past, Present &amp; Future</a>
 
 ![Magic in 2024 Timeline Graphic](https://i.ormos.uk/5f/29/5f29a55c7918f09039a8cd121451e2e8fa79f3e9081f066d2a0d8b487bd7ee4c.jpg)
 

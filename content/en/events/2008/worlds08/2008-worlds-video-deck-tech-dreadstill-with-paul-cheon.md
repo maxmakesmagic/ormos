@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: 62ad93ac735afeae33d75356477cb505bec9ae71bd41b3253b881d42dfdcdd39
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ckDFiQA14eQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -83,9 +78,7 @@ render_recovery:
 ---
 U.S. national team member Paul Cheon shows off his Dreadstill deck for the Legacy portion of the National Team competition.
 
-  
-  
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ckDFiQA14eQ">2008 Worlds Legacy Deck Tech: Dreadstill</a>
 
 <section class="archive-deck" data-deck>
 <h2>Paul Cheon - Dreadstill</h2>

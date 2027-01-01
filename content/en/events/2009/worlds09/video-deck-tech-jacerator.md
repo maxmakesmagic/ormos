@@ -77,15 +77,10 @@ render_recovery:
   - Tezzeret the Seeker
   - Wall of Denial
   occurrences: 24
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-JfjcmRwt5U&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Joel Calafell shows off his 6-0 Standard deck sitting at the top of the standings here at 2009 Worlds featuring Jace Beleren, lots of card drawing, and Archive Traps. 
+Joel Calafell shows off his 6-0 Standard deck sitting at the top of the standings here at 2009 Worlds featuring Jace Beleren, lots of card drawing, and Archive Traps.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-JfjcmRwt5U">Worlds 2009 Deck Tech: Jacerator with Joel Calafell (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Joel Calafell</h2>

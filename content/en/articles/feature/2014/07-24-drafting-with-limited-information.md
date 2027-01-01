@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2022-09-29 17:24:00+00'
   template: drupal
   sha256: 2447c3ec7e46b1c125724532e9790db43db4c737b0f3bf256c73693a81335dba
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/aE-BX0NCZ1c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Limited Information ventures into video with a *Vintage Masters* draft, highlighting key picks, plays, and moments in a drafting-with format new to DailyMTG.
 
 Like Marshall's picks? Disagree? Think you saw a play he missed? Sound off on Twitter at [@Marshall\_LR](https://twitter.com/@Marshall_LR).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aE-BX0NCZ1c">Drafting with Limited Information: Vintage Masters</a>

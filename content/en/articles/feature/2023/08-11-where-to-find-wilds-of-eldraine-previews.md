@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2024-05-18 01:12:31+00'
   template: contentful
   sha256: 4f2dc3b59a8da61072174a22e40e0f1d6be353693d80958e3a941c92268c8f02
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IVjQF0jsPnE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Once upon a time, there was a *Magic* set full of faeries, giants, witches, and knights. Now, that time approaches once more as we prepare for [*Wilds of Eldraine*](https://web.archive.org/web/20230811000000/https://magic.wizards.com/products/wilds-of-eldraine)'s preview season. We've created this handy guide to help you find all the exciting cards from this whimsical set.
 
 On August 15, 2023, beginning at 10 a.m. PT (1 p.m. ET), you'll be able to tune in to the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/Magic](https://www.twitch.tv/magic) to watch the official debut of *Wilds of Eldraine.* You'll get your first glimpse at the mechanics, artwork, and designs from this new set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IVjQF0jsPnE">Fairy Tales With a Twist | Wilds of Eldraine Debut | Magic: The Gathering</a>
 
 This page is your day-to-day guide to when and who is previewing cards from this set for the entire preview season. It will help you find the previews you're looking for and avoid engaging with previews if you choose.
 

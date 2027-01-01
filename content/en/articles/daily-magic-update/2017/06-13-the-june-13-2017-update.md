@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: adaaa215828296a9b4608c57e91d0bc65a1d31a51c5ce2096b8f600c18862b5f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uEybveANBLM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +99,8 @@ In which Wedge covers all of Monday's news. Do you think, by the end of the week
 Probably not, because that's physically not how the human body works, but if there were any week to do it . . .
 
 You can watch Wedge's video below, but he wasn't the only YouTuber with a quick take. For example, Dev from Strictly Better MTG had [these things to say](https://www.youtube.com/watch?v=TCZX9mPLAFo) and [Split Second spread the news](https://www.youtube.com/watch?v=5p85Ow_wg5o), among others.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uEybveANBLM">HUGE MTG News: CORE SETS RETURN, No More Small Sets, Block Structure Destroyed, and more!</a>
 
 1.  [Podcast 125: Set Release Changes, MMORPG](https://www.mtggoldfish.com/articles/podcast-125-set-release-changes-mmorpg) | MTGGoldfish | SaffronOlive and ChazV
 

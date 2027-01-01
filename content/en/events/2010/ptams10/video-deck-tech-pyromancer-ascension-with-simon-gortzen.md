@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:05:16+00'
   template: aspx
   sha256: 6ba95ca867b56bf140fe907e0561618057fd92fd98e32419d4455fc5744ff109
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_yAu9iOEH-g&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour-San Diego champ Simon Görtzen shows off his Pyromancer Ascension deck in Extended. A deck list will be posted after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_yAu9iOEH-g">Pro Tour-Amsterdam Deck Tech: Pyromancer Ascension by Simon Görtzen</a>

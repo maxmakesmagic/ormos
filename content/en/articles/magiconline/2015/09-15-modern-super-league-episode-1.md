@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-05-03 22:03:18+00'
   template: drupal
   sha256: 4961413e49a881b192c551ae7155c0d65072052ea6fcdefa911b1b7a7c251bb4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JyaGmEevZZk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Modern Super League makes its debut tonight! You've seen the slate of players, now here is the bracket that will determine a champion over the course of the next three weeks:
 
@@ -84,5 +79,7 @@ Speaking of players who have qualified for the SLC, last week saw Gaby Spartz wi
 Rietzl's deck from last week's SSL playoffs was pretty sweet; he took the opportunity to give [Blue Devotion](/en/articles/magiconline/2015/08-11-standard-super-league-season-2-decklists#Rietzlplayoff) one last spin before *Theros* block rotates out of Standard, and splashed green for [Collected Company](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company).
 
 I also want to call attention to one super sweet match of *Magic*. Lots of last week's games were good, but Josh Utter-Leyton put on a truly world-class performance in his quarterfinal against Owen Turtenwald. I still have no idea how he managed to win Game 2 in particular:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JyaGmEevZZk">SSL S2 W4 Turtenwald v Utter-Leyton</a>
 
 See you tonight at 6 p.m. Pacific Time on [twitch.tv/magic](http://www.twitch.tv/magic) for five more awesome matches of *Magic*! For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

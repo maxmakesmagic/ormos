@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2013-06-24 16:07:59+00'
   template: aspx
   sha256: cb84e0b310164b2ce13f979e427c87844fe136ecb19ebd87546e2f7617a6f6b0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8iL_LIHBGTU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,10 +69,7 @@ Due to Hurricane Sandy, which battered the eastern coast of the United States, B
 
 </div>
 
-  
-
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8iL_LIHBGTU">Walking the Planes, Episode 8: Pro Tour Return to Ravnica</a>
 
 You can follow the creators on Twitter at [@WalkThePlanes](https://twitter.com/walktheplanes). And you can watch the previous installments of Walking the Planes right here:
 

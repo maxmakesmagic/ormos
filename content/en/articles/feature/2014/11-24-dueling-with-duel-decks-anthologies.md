@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2014-12-08 06:52:00+00'
   template: drupal
   sha256: ff449caf2d4e73425fe984a877ab5d28d16d9dfaa62e7c74c7244eb6b44d0f51
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/f7uJUZm35p8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 I have a confession to make: I like to take things apart.
 
@@ -67,6 +62,8 @@ But I think I've found one product I'll never tear apart.
 ![](https://i.ormos.uk/09/7c/097c0a2998678cc90c499f5118bf5457e00da07261d476e44161dc9682782920.png)
 
 *Duel Decks: Anthologies* doesn't release until December 5, but one of the many perks of working here is getting to try out these products ahead of time, and I've been having a blast battling across the four Duel Decks present in this fantastically cool package.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f7uJUZm35p8">Duel Decks Anthologies: Unboxing</a>
 
 But I shouldn't have all the fun. I can't give you a copy of the game (would that I could), but I can let you peek in on some of the sweet games I had battling against a few people you just might recognize.
 

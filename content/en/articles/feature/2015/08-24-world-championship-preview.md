@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-01-23 22:33:51+00'
   template: drupal
   sha256: f805f153de735999520fcf9ef5373279ebe502b1b73fd366eac120f8b3c03f8a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NofGxiuOoQ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Three days.
 
@@ -80,6 +75,8 @@ If you want to know how to tackle *Modern Masters (2015 Edition)* Draft; if you 
 If all the live action doesn't quite line up with your personal biorhythms, don't forget that you can get a full replay of each day's action as soon as we're done in Seattle. Ah yes, Seattle. The home of Wizards of the Coast, and the home of PAX Prime, the incredible gaming convention that has become famous throughout the world. Now PAX and Seattle become the focus of the *Magic* World, as the tournament that began life in 2012 as the Players Championship takes up residence in its new home.
 
 As Shakespeare knew, all great stories need a great structure, and our World Championship production takes place across five distinct acts, with the tension and the stakes ratcheting upwards with each round. Here's the synopsis:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NofGxiuOoQ0">2015 Magic World Championship Trailer</a>
 
 # Dramatis Personae
 

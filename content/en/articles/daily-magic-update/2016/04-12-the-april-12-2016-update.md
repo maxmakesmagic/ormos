@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 4bbbec4fce65c1418ac09707a97b5a57235eec3d05f75102b0269e9034ddb552
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cJPIQQOk-dw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/c7qexzujI7Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +92,8 @@ As far as I can tell, this is the first lengthy analysis posted about the Top 8 
 
 Second place for discussing the weekend's results looks like it goes to Mark Nestico on StarCityGames.com itself, where he runs through [the weekend's winners and losers](http://www.starcitygames.com/article/32747_Week-One-Winners-And-Losers.html).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cJPIQQOk-dw">Mtg: Top 8 Decks from the first Tournament of Shadows over Innistrad Standard!</a>
+
 1.  [PureMTGO's Pauper Day](http://puremtgo.com/)
 
 It's Pauper Day on PureMTGO, with a whopping four articles about the most common of formats. To wit:
@@ -124,6 +116,8 @@ For you Vorthoses out there, Ant looks at what makes Werewolves and other double
 Seiben has a lot of theories about what's corrupting Innistrad, and his latest is—well, it's perfectly reasonable. Could Liliana be behind the corruption? Maybe Nahiri and Liliana are working at cross purposes? Is the Chain Veil involved?
 
 I don't know, I just work here. He's the one with the YouTube channel. Listen to his thoughts.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=c7qexzujI7Y">Liliana Corrupting Avacyn?</a>
 
 # What People Are Talking About
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:04:18+00'
   template: aspx
   sha256: 21a934b95b7d3bae99298bbb11e7cdbc3aa01bdf7c0063b6079b9f7591e982b4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3lWqZoBXg_s&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rashad Miller recaps the action from the Amsterdam version of the Assault on Mirrodin party previewing exclusive Scars of Mirrodin cards.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3lWqZoBXg_s">Assault on Mirrodin: Amsterdam party</a>

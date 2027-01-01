@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2015-08-09 06:02:26+00'
   template: drupal
   sha256: aced78c069f98c9819f9a746e4cb9776733338bb84ac44a1111fd9c545499bbc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/LF7l4gkOekY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,9 +68,9 @@ How far will you go to do what you must? Go on a journey with Walking the Planes
 
 </div>
 
-Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
+Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)).
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LF7l4gkOekY">Walking the Planes, Episode 12: "The Stranger"</a>
 
 * * *
 

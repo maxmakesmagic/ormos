@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 3675598b53deea437d6e6f989ee689a0ef127137d6b478e3d76736b080b8cfe3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cMBM4UNa9MI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +85,8 @@ Someone was bound to do it. There was a ton of talk after Eldritch Evolution was
 1.  [*Magic: The Gathering* Office Hours—Garruk Wildspeaker](https://www.youtube.com/watch?v=cMBM4UNa9MI&feature=youtu.be&a) | Tolarian Community College | The Professor
 
 Graham Stark of LoadingReadyRun guest stars as Garruk and visits The Professor for some office hours. Which is too bad for The Professor—Garruk has never hunted professor before. (It's not that hard.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cMBM4UNa9MI">Magic: The Gathering Office Hours - Garruk Wildspeaker</a>
 
 1.  [*Eldritch Moon* Video Set Review: Black (Part 2)](http://www.mtggoldfish.com/articles/eldritch-moon-video-set-review-black-part-2) | MTGGoldfish | SaffronOlive
 

@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2010-04-18 03:08:14+00'
   template: aspx
   sha256: 062a3506223d35b3ea80630e7dab95b8538429c77f10b66c16decd641e5d13bd
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/O8Wo6cwydvM&hl=en_US&fs=1&
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,6 +67,8 @@ More information is [available here](https://web.archive.org/web/20100416000000/
 On Star City Games, Alexander West shared a story of [Grand Prix–Kuala Lumpur](http://www.starcitygames.com/magic/misc/19148_best_of_the_west_play_the_game_see_the_world_kuala_lumpur.html). Well, really it's just about the many non-**Magic** activities he and his crew got up to during that leg of their swing through the Asian Grand Prix circuit.
 
 We're highlighting this article for two reasons. First, it has a great picture of fish eating dead skin off of feet. Creepy! And second, it gives us an excuse to show our video of the monkey-laden Batu Caves from the Pro Tour in Kuala Lumpur in 2008.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=O8Wo6cwydvM">Pro Tour-Kuala Lumpur: Play the Game, See the Monkeys</a>
 
 ### San Juan 2010
 

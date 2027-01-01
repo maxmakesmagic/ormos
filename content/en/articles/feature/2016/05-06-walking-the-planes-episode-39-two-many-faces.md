@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2022-10-03 05:44:41+00'
   template: drupal
   sha256: 7de3cd03e7f6797de7785f17352be1385413d989d368e8e4fabac1934440cfd1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7C5bNAJu4VE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 WTP goes to Madrid for Pro Tour *Shadows over Innistrad*! We explore the two faces of cards that transform, the many faces of a player who transforms. We talk about *Magic*'s flavorful side with competitive players and celebrate the many famous faces in the Top 8! It all adds up to another fun episode of Walking the Planes! Random warning: this video is not safe for people with a fear of mustaches.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7C5bNAJu4VE">Walking the Planes at Pro Tour Shadows over Innistrad, Episode 39: "Two Many Faces"</a>

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-05-07 14:51:09+00'
   template: drupal
   sha256: 89618900abeba6d811ff50e9e4ac9855a57c25dc42169b6b737a470244eb9684
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rQ5PzYPtbFE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 **In this issue:**
 
@@ -71,6 +66,8 @@ render_recovery:
 * * *
 
 The professional *Magic* community is converging on the state of Wisconsin. This weekend is Grand Prix Madison, our first look at the *Battle for Zendikar* Limited formats from the professional perspective, and then it is on to Milwaukee for the first Pro Tour of the new season. I rounded up a small handful of the people I have the good fortune to work with covering these Pro Tours to get their take on what we can expect to see over the next two weekends and who we should be keeping an eye on.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rQ5PzYPtbFE">Pro Tour Battle for Zendikar Trailer</a>
 
 Joining me for the discussion were Pro Tour Hall of Famer Randy Buehler; your resource for Limited Information, Marshall Sutcliffe; Walking the Planes frontman, Nate Holt; sideline reporter Tim Willoughby; Pro Tour Champion Jacob Van Lunen; the commanding Adam Styborski; and the inimitable Richard Hagon.
 

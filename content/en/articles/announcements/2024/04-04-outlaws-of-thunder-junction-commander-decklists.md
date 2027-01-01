@@ -58,31 +58,11 @@ archive_source:
   template: contentful
   sha256: ebb7abbd7ee991c75d315189ddb7b42a249f4f769801db412aa9ba48e395f6e3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bWXmOgLHOGQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/b1VrT8MdQLQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tOjmrSaezW8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rURePA5zR6M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [*Outlaws of Thunder Junction*](https://web.archive.org/web/20240404000000/https://magic.wizards.com/products/outlaws-of-thunder-junction) rides into town on April 19, and with it some of the toughest bandits this side of the Multiverse. You'll find a passel of them saddled up and ready to take on challengers in these *Outlaws of Thunder Junction* Commander decks!
 
@@ -153,6 +133,8 @@ We have the full decklists for all four of the *Outlaws of Thunder Junction* Com
 * * *
 
 ## Desert Bloom
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bWXmOgLHOGQ">Outlaws of Thunder Junction Precon Deck reveal: DESERT BLOOM</a>
 
 0004\_MTGOTJ\_CommFace: Yuma, Proud Protector 0007\_MTGOTJ\_CmNewFt: Kirri, Talented Sprout 
 
@@ -339,6 +321,8 @@ Bounty Rules**
 
 ## Quick Draw
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=b1VrT8MdQLQ">Quick Draw Deck Reveal - An Izzet Mage's Dream? | Outlaws of Thunder Junction Commander</a>
+
 0003\_MTGOTJ\_CommFace: Stella Lee, Wild Card 0005\_MTGOTJ\_CmNewFt: Eris, Roar of the Storm 
 
 Starting April 5, see all the cards in the [Quick Draw Commander deck in the Card Image Gallery](https://web.archive.org/web/20240404000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery?cigproduct=otj-products-commander-quick-draw&cigset=OTC).
@@ -511,6 +495,8 @@ Bounty Rules**
 * * *
 
 ## Grand Larceny
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tOjmrSaezW8">Grand Larceny Full Deck Reveal | Outlaws of Thunder Junction</a>
 
 0001\_MTGOTJ\_CommFace: Gonti, Canny Acquisitor 0006\_MTGOTJ\_CmNewFt: Felix Five-Boots 
 
@@ -690,6 +676,8 @@ Bounty Rules**
 * * *
 
 ## Most Wanted
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rURePA5zR6M">“Most Wanted” Full Deck Reveal - Outlaws of Thunder Junction | The Command Zone 598 | MTG EDH Magic</a>
 
 0002\_MTGOTJ\_CommFace: Olivia, Opulent Outlaw 0008\_MTGOTJ\_CmNewFt: Vihaan, Goldwaker 
 

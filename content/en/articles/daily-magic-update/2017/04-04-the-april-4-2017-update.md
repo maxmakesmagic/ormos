@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 5178337bb2a56b37c4a241e6cfdfc9288d3e746f3ff7038eed1deac40abef624
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/B1_j6fO50pg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LODjF3ebgbQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -111,6 +101,10 @@ Another powerful discard spell to add to black's arsenal. Let's do the math. The
 When it comes to keeping up with previews, two YouTube channels in particular are prolific, putting out a new video virtually every day of preview season: [The Mana Source](https://www.youtube.com/user/TheManaSource) and [MTGGoldfish](https://www.youtube.com/channel/UCZAZTSd0xnor7hJFmINIBIw). If you want to keep up with everything in video form, those are good channels to follow.
 
 You can check out their videos from yesterday here.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=B1_j6fO50pg">Amonkhet Daily Spoilers - April 3, 2017 | First Amonkhet God, Hazoret!</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LODjF3ebgbQ">Amonkhet Spoilers: Hazoret the Fervent, Trial of Knowledge, Destined/Lead, and more – MTG!</a>
 
 # What to Watch Tonight
 

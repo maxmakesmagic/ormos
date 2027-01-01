@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 16:50:15+00'
   template: aspx
   sha256: 49b74dc7a59c97b95ed9cdb2fdb5267920dfcf0557ede32013a1760c4f305997
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/xHB5TnUEEMg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Conley Woods shows off the Tempered Steel deck played by the ChannelFireball squad in the Standard rounds of Worlds. A deck list will be added at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xHB5TnUEEMg">2011 Worlds Deck Tech: Tempered Steel with Conley Woods (Standard)</a>

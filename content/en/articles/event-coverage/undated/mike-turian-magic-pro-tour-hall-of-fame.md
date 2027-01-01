@@ -169,11 +169,6 @@ render_recovery:
   - Penumbra Wurm
   - Powder Keg
   occurrences: 132
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ho3VzrExcgY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/10/8b/108b71047f092472a5561316bf4e521c0de84784f30c5acd6d1137329ef410fb.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Mike Turian </b>&#10;      </td>&#10;      <td rowspan="7">&quot;The Potato&quot; ... One of the top Limited players in the history of the Pro Tour ... Won Pro Tour-New York with Gary Wise and Scott Johns as Potato Nation ... Retired in 2004 after back-to-back Limited Top 8s, truly the height of his career ... His ever-present smile belied his uncanny ability to attack for 2 ... Five Pro Tour Top 8s ... Left the Pro Tour to work in <b>Magic</b> R&amp;D at Wizards of the Coast.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2008</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Seattle, Washington</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Chicago 1998</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>234</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -612,6 +607,8 @@ Listed below are notable decklists from Mike Turian's Pro Tour career.
  
 
 ### Video
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ho3VzrExcgY">2008 Magic Pro Tour Hall of Fame: Mike Turian</a>
 
 *   [Pro Tour–New York 2000 Finals, Part 1](https://media.ormos.uk/7b/7d/7b7d8d779387abcd871605e18cda3f749807ba0c2a4a58bf31e202ea55dccae3.mp4): Potato Nation vs. Car Acrobatic Team (39 MB zip)
 *   [Pro Tour–New York 2000 Finals, Part II](https://media.ormos.uk/4f/cf/4fcf5ac229d5fea541c12d4154593b3ef59a053b61254411aa9910f8cc94911d.mp4): Potato Nation vs. Car Acrobatic Team (25 MB zip)

@@ -61,26 +61,14 @@ archive_source:
   captured_at: '2021-11-27 05:32:25+00'
   template: drupal
   sha256: fa5d1aaaddae9aa56cee6f4e84db30b630ba5c157b4032e0fd29ba01555bb986
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Yew4BzEkzbQ?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yAMCeVaBVNY?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YrU-CAnxYl8?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7DneENLvDy0?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Which *Ixalan* tribe are you excited about? The Walking the Planes crew visits a local store to ask that very question.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Yew4BzEkzbQ">First Friday: Dinosaurs</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yAMCeVaBVNY">First Friday: Merfolk</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YrU-CAnxYl8">First Friday: Vampires</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7DneENLvDy0">First Friday: Pirates</a>

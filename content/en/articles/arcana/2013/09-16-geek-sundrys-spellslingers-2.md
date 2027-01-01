@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-18 18:19:15+00'
   template: aspx
   sha256: 1f752b2032f39312fbd30b67ee3ddb191035064d96852c431ca7f5729e3775e7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/BvawVo7Swyw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,8 +70,9 @@ Well, the wait is nearly over. It is launching this Wednesday, September 18, 201
 
 Here's a look at the trailer we were running in our booth at PAX Prime, it's what those in the *biz* call a "sizzle trailer" because it's short and splashy.
 
-  
- ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BvawVo7Swyw">Geek &amp; Sundry - Spellslingers Trailer</a>
+
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

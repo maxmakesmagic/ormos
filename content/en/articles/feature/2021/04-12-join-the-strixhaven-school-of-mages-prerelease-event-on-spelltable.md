@@ -74,17 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:06:10+00'
   template: contentful
   sha256: bb1d114c5194c427e2b7c658c2dbb62057260a075d4c34960c3b9de3e43d2592
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CFwRZwqoy3A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The halls of Strixhaven are about to open for its inaugural term, and student orientation begins with the *Strixhaven: School of Mages* Prerelease Event April 16–18.
 
@@ -158,7 +148,11 @@ First, take a look at the videos here from The Professor and our very own Gavin 
 
 On Good Morning *Magic,* Gavin shows viewers how he's been playing Commander through SpellTable during the pandemic:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
+
 And here, The Professor shares his thoughts on SpellTable:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CFwRZwqoy3A">A Guide To Playing Commander Online With Spelltable | Enjoy Magic: The Gathering Via Webcam</a>
 
 ## How to Use Your Mobile Device Camera for SpellTable Beta
 

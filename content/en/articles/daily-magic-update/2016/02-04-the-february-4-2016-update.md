@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 991ea71a7097cbedcf215a05a2c5e730d4057e44f32b4754d0e1d32ca4a1879c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/k0UNCOMN9gc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ Challenge accepted! Saffron Olive goes—ahem—against the odds to try to assem
 She really does keep forgetting to bring a pencil.
 
 Wait, do people still use pencils?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k0UNCOMN9gc">Magic: The Gathering Office Hours - Liliana Vess</a>
 
 # After That, More Pro Tour Content!
 

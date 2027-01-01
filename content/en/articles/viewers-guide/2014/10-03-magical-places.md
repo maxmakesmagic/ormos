@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2014-12-05 15:38:02+00'
   template: drupal
   sha256: 462622fce957c2105c259694b1f3223a99cfed71e7f1d1a292a064cfd43ad46e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/LV2KQ6OPbTk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [Geek & Sundry on YouTube](https://www.youtube.com/watch?v=LV2KQ6OPbTk)  
 *Spellslingers*—Episode 6 Gag Reel
@@ -73,6 +68,8 @@ As a heads-up: the Vintage Super League is taking time off in lieu of next weeke
 ![](https://i.ormos.uk/92/c5/92c5232ca63d0752b571fd266871e956d618bd53d898ab56a736164dc55a264b.jpg)
 
 The *Spellslingers* Season 2 finale aired last week with Sean "Day\[9\]" Plott's battle against Frag Doll Michelle "Esper" Roberson. However, that doesn't mean the fun is over. The gag reel from the season finale is now posted! You can watch all the hilarity below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LV2KQ6OPbTk">Day[9] vs. Michelle "Esper" Roberson Gag Reel: Spellslingers</a>
 
 ![](https://i.ormos.uk/74/57/7457e3d5486c98c8b0ad0cc3cdc82d9336a5245d9ab1348ccd3c0d267912cf84.png)
 

@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2022-08-15 16:55:39+00'
   template: drupal
   sha256: 2c5fc555882579b25d7dbed21e3951c7b52433c25bbfc589282cfd4fd15e416b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/anQDOBLqRp4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the first day of the Pro Tour, which featured the debut of the Modern format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=anQDOBLqRp4">Pro Tour Philadelphia: Day One Wrap-up</a>

@@ -58,15 +58,12 @@ archive_source:
   captured_at: '2012-12-20 10:46:25+00'
   template: aspx
   sha256: 3f6cb107f297edc26835c1c9e44c63d0d3c696af1984d9aa86a7b002424d77b3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/NiaDSWzY9HM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 If you were at the **Magic** PAX Party over the weekend, you might have already seen this video. But what if you weren't? Well, then you're going to see it right now! Behold, the *Return to Ravnica* Trailer!
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NiaDSWzY9HM">Return to Ravnica Trailer</a>

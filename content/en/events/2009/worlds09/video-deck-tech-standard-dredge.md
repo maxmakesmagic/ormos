@@ -80,15 +80,10 @@ render_recovery:
   - Kederekt Leviathan
   - Spreading Seas
   occurrences: 27
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/v9yC8SYmn3M&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Enabled by Tome Scour and Hedron Crab, Michael Jacob shows off his Crypt of Agadeem-powered Unearth deck from the Standard rounds of 2009 Worlds. 
+Enabled by Tome Scour and Hedron Crab, Michael Jacob shows off his Crypt of Agadeem-powered Unearth deck from the Standard rounds of 2009 Worlds.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=v9yC8SYmn3M">Worlds 2009 Deck Tech: Standard Dredge with Michael Jacob (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Michael Jacob</h2>

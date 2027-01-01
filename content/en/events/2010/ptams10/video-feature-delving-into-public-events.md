@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:02:39+00'
   template: aspx
   sha256: d1900738207c9ba8837b71b36d827fc97f7ad8853c7583129274653fb78aa91c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZzoaKQhI1MM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon takes a look at all the rest of the Magic being played over the weekend at the Pro Tour-Amsterdam event site.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZzoaKQhI1MM">Pro Tour-Amsterdam: Delving into Public Events</a>

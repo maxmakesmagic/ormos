@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 1702f8258f2c7115c25d439bae48643114e2a049f168a2f20abe0999a4f37db7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SBu3O5Sazio
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ This is one of the more compact, effective Prerelease primers I've seen so far, 
 1.  [*Magic: The Gathering* Tournament – FINAL](https://www.youtube.com/watch?v=SBu3O5Sazio) | Games Night
 
 The crew from Yogscast has a Games Night channel where they, well, play games. On this particular night, they played *Magic*! Hey! You like *Magic*! That's why you're reading this! Maybe that means you'll like watching *them* play *Magic*. Only one way to find out.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SBu3O5Sazio">Magic: The Gathering Tournament - FINAL</a>
 
 # Top 25
 

@@ -384,11 +384,6 @@ render_recovery:
   - Kataki, War's Wage
   - Naturalize
   occurrences: 442
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/49a_ShyQiZI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/ac/b2/acb2f29c09257fdd1c09b2769fc6d3b675f822c0594c4c77506af3bfcc97b351.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Frank Karsten</b>&#10;      </td>&#10;      <td rowspan="7">Debuted on the Pro Tour as a member of the Dutch National team in 2000, finishing 17th ... Made the Top 8 at the 2005 and 2008 World Championships, a testament to his skill in multiple formats ... Voted as &quot;The Fanatic&quot; for the <b>Magic</b> Invitational in 2006 ans 2007 ... One of the game's foremost analytical minds and writers.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2009</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Eindhoven, Netherlands</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Worlds 2000</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>292</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1464,7 +1459,8 @@ Listed below are notable decklists from Frank Karsten's Pro Tour career.
 
 ### Video
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=49a_ShyQiZI">2009 Worlds: Hall of Fame Profile of Frank Karsten</a>
+
  [2005 World Championship Finals](https://media.ormos.uk/2a/9a/2a9a5ecf642560313713d96d59908265550ce5b03259b608fdb348ce6fd13663.mp4): Frank Karsten vs. Katsuhiro Mori (146 MB zip)  
 [2005 World Championship Semifinals](https://media.ormos.uk/29/c8/29c8f9cb86d9d9cda37276073d9c3799a5d334fd6b275cdde717074a90ef8459.mp4): Frank Karsten vs. Akira Asahara (121 MB zip)  
 [2005 World Championship Quarterfnals](https://media.ormos.uk/7b/bd/7bbd67d8ab75d5a93155d1fa79763924080e9f9e3ee13e06be77832e383ba259.mp4): Frank Karsten vs Ding Leong (208 MB zip)  

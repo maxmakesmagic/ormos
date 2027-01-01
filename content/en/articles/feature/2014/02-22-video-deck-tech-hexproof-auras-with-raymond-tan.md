@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-10-02 06:24:06+00'
   template: drupal
   sha256: 9b6e9b73772976e2d31d4e1b2cf2d0c523975d8c4a7e8f91584249779130debb
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/CWKX6i9khas?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This was Raymond Tan's first Pro Tour and he talks with Brian David-Marshall about his Modern deck: Hexproof Auras.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CWKX6i9khas">Pro Tour Born of the Gods Modern Deck Tech: Hexproof Aurus with Raymond Tan</a>

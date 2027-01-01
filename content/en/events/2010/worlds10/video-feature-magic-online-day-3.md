@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 10:16:29+00'
   template: aspx
   sha256: 0b209eee7dec02845e7b8514ce8326d83ee13ede78bfd99384903f80f080ae06
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8lRH5MQBvno&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon brings you the final Standard game between Carlos Romao and Reid Duke to determine who would make it to the Sunday final of the Magic Online World Championship.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8lRH5MQBvno">Worlds 2010: Magic Online Day 3</a>

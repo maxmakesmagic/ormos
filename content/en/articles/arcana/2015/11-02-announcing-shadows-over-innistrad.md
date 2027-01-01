@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2016-09-06 02:16:44+00'
   template: drupal
   sha256: 6048b2a694a762c3633dd3fba142eac7d7e1f431a753fcc6be00558fbc178a0a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Jm8CdY75K-s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/af/b7/afb713b052a74ee4ee61e02da09d2ebf2eb1794557edcc3d9e8fbaba985da91e.png)
 
@@ -173,3 +168,5 @@ English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japan
 
 Booster Packs, Intro Packs\*, Fat Pack\*, Deck Builder's Toolkit\*, Gift Box\*  
  (\*-Not available in all languages. Not all products available on *Magic Online*.)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Jm8CdY75K-s">Shadows Over Innistrad Teaser Trailer</a>

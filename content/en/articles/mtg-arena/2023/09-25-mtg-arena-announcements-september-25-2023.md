@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:10:24+00'
   template: contentful
   sha256: cdae0837be7fedeaccc0d567d629c1790b3d3a98db1643ed647fcc60989c579f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OJCC1jH45C0?si=NdwiNY0cWcVUVbCd
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -93,6 +86,8 @@ Plus, look for special gifts in your player inbox!
 Check your inbox this Wednesday, September 27, because you'll find an extra special surprise waiting for you! We've been giving away goodies to celebrate five years of *MTG Arena*, so be sure to log in and see what you may have waiting.
 
 ### Dev Diary: Booster Chamber
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OJCC1jH45C0">Dev Diary: Booster Chamber | New Booster Packs with Arena Dev Team | MTG Arena</a>
 
 Do you enjoy opening booster packs? Have you wondered how the *MTG Arena* team created the new fancy animations? Check out the new video from the development team and VFX artists for a behind-the-scenes look at the process!
 

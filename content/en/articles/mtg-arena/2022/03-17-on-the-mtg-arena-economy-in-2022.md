@@ -73,12 +73,7 @@ archive_source:
   captured_at: '2024-05-18 01:45:35+00'
   template: contentful
   sha256: c63222b7af0fb81d7b41e4a95334c1bfd8468b3e0755c3b94d5cec787eadf41a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/x8ZM0HIlJUg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 For several months now, the community has been having a robust conversation about *Magic: The Gathering Arena*'*s* economy. We haven't had much to say in the interim as we listened, collected data, and discussed internally. Throughout that time, more and more players have expressed concerns, shared their issues, and asked us to address it all.
 
@@ -87,6 +82,8 @@ Meanwhile, our silence has probably made things more difficult. This is a tough 
 This is the start of that conversation. This is not a day where we're going to solve every problem the community has raised. We're going to discuss the core vision for *MTG Arena* and how that translates to the economy we have today. We'll discuss some of the issues we've seen, both in our data and from the community. Finally, we'll discuss a few more short-term things we are doing to address some of the feedback.
 
 All of that can be found below, but we also held an open conversation with *MTG Arena* Executive Producer Chris Kiritz on [Weekly MTG](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6), and you can watch the [full video of that economy discussion](https://www.youtube.com/watch?v=x8ZM0HIlJUg). Kiritz spoke to not only what can be found in this document but also answered some additional questions live from fans.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=x8ZM0HIlJUg">Weekly MTG | The MTG Arena Economy Stream</a>
 
 We appreciate you watching, asking questions, and reading through our side of the conversation, and we look forward to reading more of your thoughts.
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2013-12-11 18:23:07+00'
   template: aspx
   sha256: d2ba33d59762aab864633d0f825645eaa4cbcd9a27ef2cb9757241786fd7a7b5
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/LdDXMG9jvwg?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,6 +67,8 @@ The wait is over: "Action" is *New Phyrexia*.
 </div>
 
 ![Translate Elesh Norn, Grand Cenobite from Phyrexian](/flash/e3fc96498c593803cede98d37c47df969f5d1a49ca69516c059cee3cecd8b1a6)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LdDXMG9jvwg">New Phyrexia</a>
 
 ![New Phyrexia logo](https://i.ormos.uk/e7/13/e7133d33050b10236d44d5642df6fe62f31be0cb4b14b60c7167299b326dca92.jpg "New Phyrexia logo") 
 

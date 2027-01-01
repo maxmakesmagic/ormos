@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2013-07-06 08:52:10+00'
   template: aspx
   sha256: 99bde52f39d1a12a5bc303ac4b88a6dff14afc803de527fae89671e9281a1562
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JENAWq2AZZo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Gabriel Nassif shows off the latest version of Five-Color Control for Standard, developed by Patrick Chapin, Guillaume Wafo-Tapa, and Manuel Bucher.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JENAWq2AZZo">Pro Tour-Kyoto Deck Tech: Five-Color Control</a>

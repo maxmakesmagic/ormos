@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 19:47:23+00'
   template: aspx
   sha256: fe4fdd07b7007d1809cf89c394b0ba333586356080512169e63b0be2712fc115
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CzOen8WE2l8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Randy Buehler and Brian David-Marshall set the stage for Sunday's Top 8 in Austin, where a loaded field of Pro Tour legends, Player of the Year candidates, and up-and-coming players will battle with Extended decks for the $40,000 first prize and Pro Tour glory.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CzOen8WE2l8">Pro Tour-Austin: Day Two Wrap-up</a>

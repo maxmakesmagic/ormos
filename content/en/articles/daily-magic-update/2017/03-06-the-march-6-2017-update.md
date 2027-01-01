@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 3b04456d3c293adfc5792af65a9a0d793f653d055da59be01665078965dd9ea0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/X6VYF5qE-Tw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ If you missed any of this unique event, there are a number of ways to get the lo
 1.  [The *Magic* Art of Nils Hamm](https://www.youtube.com/watch?v=X6VYF5qE-Tw) | TheMagicManSam
 
 TheMagicManSam's videos are not to be missed if you love art. So, uh, don't miss this.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X6VYF5qE-Tw">The Magic Art of Nils Hamm</a>
 
 1.  [The Power Level of New Card Types with Patrick Chapin](http://collected.company/2017/03/03/power-level-new-card-types-patrick-chapin-122/) | Masters of Modern | Ben Bateman and Alex Kessler
 

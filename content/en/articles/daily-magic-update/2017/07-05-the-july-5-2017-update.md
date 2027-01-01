@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 164c79da43b59c908f63100f3d6fc89b2b77b52aaa7d55c4353e5940d840dd7a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LYvlbYq0VVM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8NxfPRizX6I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -98,6 +88,8 @@ More set reviews! What's amazing is that Wedge is putting out videos despite [hi
 
 I don't know what a house being figuratively flooded looks like, but I would imagine the cleanup is much easier than what Wedge had to go through to get these videos into your eye holes.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LYvlbYq0VVM">Hour of Devastation Spoilers: Best of the Rest Set Review – Part 2: Blue!</a>
+
 1.  [GP Vegas Art Show Review](http://www.gatheringmagic.com/mikelinnemann-07052017-gp-vegas-art-show-review/) | Gathering Magic | Mike Linnemann
 
 This is a different sort of review, but I'll allow it. The Grand Prix Las Vegas Art Show was unique for the world of *Magic*, and we'd love to see it happen again in some form or fashion.
@@ -113,6 +105,8 @@ Baum shares the story of the all-female judge team at Grand Prix Cleveland. But 
 1.  [Commander Anthology Gameplay w/ NFL Player Cassius Marsh—Game Knights #8](https://www.youtube.com/watch?v=8NxfPRizX6I) | The Command Zone | Josh Lee Kwai and Jimmy Wong
 
 Josh Kim and Cassius Marsh join Jimmy and Josh to try out *Commander Anthology* in another awesome episode. The JLK ratio is at 1:1 for this episode as we double-dip on The Command Zone today, so you know it's worth watching.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8NxfPRizX6I">Commander Anthology Gameplay w/ NFL Player Cassius Marsh l Game Knights 8 l Magic the Gathering</a>
 
 # What People Are Talking About
 

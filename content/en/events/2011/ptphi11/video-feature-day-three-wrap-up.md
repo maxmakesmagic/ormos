@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 09:20:22+00'
   template: aspx
   sha256: 33fcc96820b32386a2be20ec58dbd72ab9c5f6aa70f88e16ccba0e2a4ea577b7
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cvJFYNK_A-4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall put the finishing touches on the first Modern Pro Tour in **Magic** history. What were the top stories from the format? Start with champion Samuele Estratti and his Splinter Twin deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cvJFYNK_A-4">Pro Tour Philadelphia: Day Three Wrap-up</a>

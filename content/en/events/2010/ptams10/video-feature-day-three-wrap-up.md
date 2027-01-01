@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:04:25+00'
   template: aspx
   sha256: 618d6e2ea618158e9e57b251d28e7ce6ceaec08cd8b18089efad2c26007d4f0c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Id916O4hEPw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 An incredible Top 8 could only conclude with this type of historic finish. Paul Rietzl swept through all three rounds of Amsterdam's Top 8 to win the title over Brad Nelson. Paul joins Brian David-Marshall and Rich Hagon to talk about his momentous victory.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Id916O4hEPw">Pro Tour-Amsterdam: Day Three Wrap-up</a>

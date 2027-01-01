@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 26a9be34809250f7234d03c58bebdb516644cbc0c277eca1240cbb54eb4bc04c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zHmsOG9n1QY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Nwwk0iGPtfk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -85,6 +75,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on S
 A bit ago, we sent a few fine Wizards of the Coast folks down to Buzzfeed offices to teach them how to play *Magic*. This is what happened when people stopped being polite and started getting real.
 
 Actually, everyone was very polite. Watch the video, it's great, Buzzfeed-y fun.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zHmsOG9n1QY">People Play Magic: The Gathering For The First Time</a>
 
 # Today's Set Reviews
 
@@ -105,6 +97,8 @@ It's rare that a new card breaks into the Old Cards Club that is Vintage, but th
 1.  [*MTG Arena*: No Trading, Closed Beta Starts in November](https://www.hipstersofthecoast.com/2017/09/mtg-arena-no-trading-closed-beta-starts-november/) | Hipsters of the Coast | David McCoy
 
 If you missed yesterday's *MTG Arena* stream, well, it was the middle of the day on a Wednesday, so that happens. But it's certainly worth checking out if *MTG Arena* interests you. Which it should. Because it's interesting. McCoy has provided a short recap with the highlights of the information that came out of the stream. But to watch the full thing, all you have to do is scroll down slightly and click on this handy-dandy video thing below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Nwwk0iGPtfk">Magic: The Gathering Arena Q&amp;A Stream – Intro</a>
 
 1.  [My Favorite *Ixalan* Limited Archetype](http://www.mtgmintcard.com/articles/writers/martin-dang/my-favorite-ixalan-limited-archetype) | MTG Mint Card | Martin Dang
 

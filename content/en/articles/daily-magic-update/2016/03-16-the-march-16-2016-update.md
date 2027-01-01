@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 8859d86f1238e5e21d99360a0d3d7c7352c94138b881cdbb52fe3d9eaf6994c6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/p7Xmmfrw4QA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_kcdVjgN32s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,6 +95,10 @@ It's blue, it's sort of like Fact or Fiction—of course Patrick and Mike previe
 # Grand Prix D.C. Finals Match and Draft
 
 1.  While we didn't have live video coverage of this weekend, we did actually record the finals draft and match, and those videos are now [available on YouTube](https://www.youtube.com/user/wizardsmtg/videos?view=0&shelf_id=5&sort=dd) for your viewing pleasure. Enjoy!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=p7Xmmfrw4QA">Grand Prix Washington D.C. Finals Draft: Hron and Hoaen</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_kcdVjgN32s">Grand Prix Washington D.C. Finals: Hron vs. Martell</a>
 
 # After Those, Read, Watch, or Listen to These
 

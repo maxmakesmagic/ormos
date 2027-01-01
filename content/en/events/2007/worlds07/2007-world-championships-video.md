@@ -76,151 +76,6 @@ render_recovery:
   - Liliana Vess
   - Spinerock Knoll
   occurrences: 4
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/p3pqQTqv4mQ
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IVbmoLXuIOc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9oQOjVR7alM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/r48xVEECeEU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DliATijeMLA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/07U1ip9vJKY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/_viCSaLJvUA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Z5YEmJvCruU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IgNJUZEiMII
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/izixSmY0_4o
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6E8V07VlpG0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/uQrLVET4UQc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CrSCQ8JFwEI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Kiv4vQrU_HY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DPbz-if749M
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sa-bs560pIw
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/DJzh6E-2Q0Y
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7KQPO6H4Ejk
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/D2gRJnheOlk
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/expDuVxZyBk
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3dLIyAUGuO8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/V3zzQQ5M60Y
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/94MPHqKQWko
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ye27zYKkxZ0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/-ZjWv0X_-8E
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Rix9ElVz82A
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EH-E21L5T-g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/d1CXgvMN3e0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Congratulations to Uri Peleg and the Switzerland National Team, your [2007 **Magic** World Champions](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3). Peleg defeated Patrick Chapin 3-1 in the Individual Final with a green-black Standard deck armed heavy-hitters such as Doran, the Siege Tower, Garruk Wildspeaker, and Liliana Vess, negating Chapin's explosive re-tooled Dragonstorm deck featuring Spinerock Knoll. The Swiss took down Austria in two games of the Two-Headed Giant World Team Final.
 
@@ -239,32 +94,32 @@ If you want insight on how to play these decks from the best players in the worl
 
 ### Game 1: Uri Peleg vs. Patrick Chapin
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=p3pqQTqv4mQ">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 1</a>
+
 Edited by Evan Erwin
 
 ### Game 2: Uri Peleg vs. Patrick Chapin
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IVbmoLXuIOc">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 2</a>
+
 Edited by Evan Erwin
 
 ### Game 3: Uri Peleg vs. Patrick Chapin
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9oQOjVR7alM">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 3</a>
+
 Edited by Evan Erwin
 
 ### Game 4: Uri Peleg vs. Patrick Chapin
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=r48xVEECeEU">2007 Worlds Finals: Uri Peleg vs. Patrick Chapin, Game 4</a>
+
 Edited by Evan Erwin
 
 ### Team Finals: Austria vs. Switzerland
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DliATijeMLA">2007 Worlds Team Final: Switzerland vs. Austria</a>
+
 Edited by Evan Erwin
 
  
@@ -273,25 +128,37 @@ Edited by Evan Erwin
 
 ### Hall of Fame: Kai Budde
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=07U1ip9vJKY">Hall of Fame Class of 2007: Kai Budde</a>
+
 Members of the **Magic** community share their memories of Kai Budde on his induction into the Pro Tour Hall of Fame.
 
 ### Hall of Fame: Zvi Mowshowitz
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_viCSaLJvUA">Hall of Fame Class of 2007: Zvi Mowshowitz</a>
 
 Members of the **Magic** community share their memories of Zvi Mowshowitz on his induction into the Pro Tour Hall of Fame.
 
 ### Hall of Fame: Tsuyoshi Fujita
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z5YEmJvCruU">Hall of Fame Class of 2007: Tsuyoshi Fujita</a>
+
 Members of the **Magic** community share their memories of Tsuyoshi Fujita on his induction into the Pro Tour Hall of Fame.
 
 ### Hall of Fame: Nicolai Herzog
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IgNJUZEiMII">Hall of Fame Class of 2007: Nicolai Herzog</a>
 
 Members of the **Magic** community share their memories of Nicolai Herzog on his induction into the Pro Tour Hall of Fame.
 
 ### Hall of Fame: Randy Buehler
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=izixSmY0_4o">Hall of Fame Class of 2007: Randy Buehler</a>
+
 Members of the **Magic** community share their memories of Randy Buehler on his induction into the Pro Tour Hall of Fame.
 
 ### Hall of Fame: How Does it Feel?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6E8V07VlpG0">2007 Worlds 2: Hall of Fame Reactions</a>
 
 Pro Tour Historian Brian David-Marshall checks in with the five new Hall of Famers minutes after their induction Wednesday night at the 2007 World Championships.
 
@@ -301,17 +168,25 @@ Pro Tour Historian Brian David-Marshall checks in with the five new Hall of Fame
 
 ### Day One: Setting the Stage
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uQrLVET4UQc">2007 Worlds 1: Setting the Stage</a>
+
 Brian David-Marshall and newly inducted Hall of Famer Randy Buehler run down the top storylines of Standard. 
 
 ### Day One: The Standard Scene
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CrSCQ8JFwEI">2007 Worlds 3: The Standard Scene</a>
 
 Brian and Randy recap the first five rounds of Worlds, bringing the curtain down on Standard until Sunday's Top 8. 
 
 ### Standard Deck Tech: A New Storm
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Kiv4vQrU_HY">2007 Worlds Deck Tech: A New Storm</a>
+
 Mark Herbherholz shares his deck, an upgrade of Dragonstorm which several players (including himself) piloted to 4-1 Standard records at Worlds.
 
 ### Day One Wrap-up
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CrSCQ8JFwEI">2007 Worlds 3: The Standard Scene</a>
 
 Randy Buehler and Brian David-Marshall wrap up Day One at Worlds, going in-depth on the strategies that saw players go 3-0 in Thursday's Booster Draft. 
 
@@ -321,25 +196,37 @@ Randy Buehler and Brian David-Marshall wrap up Day One at Worlds, going in-depth
 
 ### Day Two: Value Picks in Lorwyn
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DPbz-if749M">2007 Worlds 5: Value Picks in Lorwyn Draft</a>
+
 Top pros share their observations on underrated Lorwyn cards coming later in drafts than many expected. 
 
 ### Worlds Draft Tech: The Blues
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sa-bs560pIw">2007 Worlds Draft Tech: The Blues</a>
 
 Brian David-Marshall checks in with Switzerland's Christophe Huber after the second draft, getting the lowdown on the strategy that took him to the top of the standings after 11 rounds. 
 
 ### Lorwyn Draft Recap
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DJzh6E-2Q0Y">2007 Worlds 6: Lorywn Draft Recap</a>
+
 Randy Buehler and Brian David-Marshall review the six rounds of Lorwyn Booster Draft, running down the strategies used by the unde Randy Buehler and Brian David-Marshall review the six rounds of Lorwyn Booster Draft, running down the strategies used by the undefeated drafters. 
 
 ### Legacy Deck Tech: Revamped Enchantress
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7KQPO6H4Ejk">2007 Worlds Deck Tech: Legacy's Enchantress</a>
 
 Luis Scott-Vargas brought an updated version of an old favorite, playing an Enchantress deck in the Legacy portion of Worlds. 
 
 ### Day Two Wrap-up
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=D2gRJnheOlk">2007 Worlds 7: Day Two Wrap-up</a>
+
 Randy and Brian take you through the end of the 16 Swiss rounds, setting up a Top 8 with some big names and new faces. 
 
 ### Standings Roundup
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=expDuVxZyBk">2007 Worlds 8: Standings Roundup</a>
 
 With the individual Swiss in the books, Randy and Brian check up on the names who finished just outside the Top 8. Included in tha With the individual Swiss in the books, Randy and Brian check up on the names who finished just outside the Top 8. Included in that is Hall of Famer Raphael Levy, who locked up Pro Club Level 6 for next season. 
 
@@ -349,13 +236,19 @@ With the individual Swiss in the books, Randy and Brian check up on the names wh
 
 ### Day Three: Welcome to Team Day
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3dLIyAUGuO8">2007 Worlds 9: Welcome to Team Day</a>
+
 Randy and Brian run down the new Two-Headed Giant National Team competition, a new wrinkle in the history of National Team play at the World Championships.
 
 ### Top 8 Preview
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=V3zzQQ5M60Y">2007 Worlds 10: Top 8 Preview</a>
+
 After taking time to test a few of the matchups on Magic Online, Brian and Randy break down the Top 8 of the 2007 World Championsh After taking time to test a few of the matchups on Magic Online, Brian and Randy break down the Top 8 of the 2007 World Championships.
 
 ### Day Three Wrap-up
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=94MPHqKQWko">2007 Worlds 12: Day Three Wrap-up</a>
 
 National Team day is over at the World Championships. Nothing stood in the way of a steamrolling Switzerland, which will face Aust National Team day is over at the World Championships. Nothing stood in the way of a steamrolling Switzerland, which will face Austria in Sunday's World Team Final.
 
@@ -365,24 +258,36 @@ National Team day is over at the World Championships. Nothing stood in the way o
 
 ### Quarterfinal Recap: Nassif vs. van Heeswijk
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ye27zYKkxZ0">Worlds 2007 Quarterfinal: Nassif vs. van Heeswijk</a>
+
 Gabriel Nassif dispatched Roel van Heeswijk in the quarterfinals of the 2007 World Championships. Ben Coleman and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Quarterfinal Recap: Mori vs. Peleg
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-ZjWv0X_-8E">2007 Worlds Quarterfinal: Mori vs. Peleg</a>
 
 Uri Peleg defeated 2005 World Champ Katsuhiro Mori in the quarterfinals of the 2007 World Championships. Randy Buehler and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Quarterfinal Recap: Chapin vs. Nakano
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rix9ElVz82A">2007 Worlds Quarterfinals: Chapin vs. Nakano</a>
+
 Patrick Chapin emerged victorious over Yoshitaka Nakano in the quarterfinals of the 2007 World Championships. Brian David-Marshall and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Quarterfinal Recap: Huber vs. Otsuka
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EH-E21L5T-g">2007 Worlds Quarterfinals: Huber vs. Otsuka</a>
 
 Kotaro Otsuka defeated Christoph Huber in the quarterfinals of the 2007 World Championships. Rich Hagon and Evan Erwin bring you a recap of the match and a post-game interview with the winner.
 
 ### Igniting Memories: The Nassif-Chapin Showdown
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>
+
 See the final two turns of the most dramatic finish in Pro Tour history.
 
 ### Day Four Wrap-up
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=d1CXgvMN3e0">2007 Worlds: Day Four Wrap-up</a>
 
 Randy Buehler and Brian David-Marshall recap all the Sunday action, from Uri Peleg's historic win, the Swiss domination in the team finals, and perhaps the greatest match of **Magic** ever seen.

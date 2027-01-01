@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 8dbde0d210a89ed688373ab4c9e154d92e33e00ba05f7bff8536d4b3c6cc36fd
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/rcA9TnypMzQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,6 +92,8 @@ The first is a little voice message recorder embedded in each person's palm. Tha
 The second is, simply, a sharpie. The good guys decide that, whenever they see a Silent, they should quickly make a tick mark on their bodies so they, as well as anybody who sees them later, knows they've seen one.
 
 Okay. Got that down? Good. Because one of our heroes goes to investigate a house, and then this scene happens:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rcA9TnypMzQ">Best Scene from DOCTOR WHO "Day of the Moon"!</a>
 
 Go ahead and watch it. I'll wait. Take your time.
 

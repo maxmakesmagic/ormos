@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2022-10-03 11:21:46+00'
   template: drupal
   sha256: c635ebab98792aa25caad17c6352ee43b1e56e1e8688c87706a7f10475df8f31
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ABPF8wkDhC4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
-Follow along as Alex Sittner breaks down his standard constructed deck, "No Limit Soldiers". 
+Follow along as Alex Sittner breaks down his standard constructed deck, "No Limit Soldiers".
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ABPF8wkDhC4">Pro Tour Magic 2015: Deck Tech with Alex Sittner - "No Limit Soldiers"</a>
 
 *   [Return to Pro Tour *Magic 2015* Coverage](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)

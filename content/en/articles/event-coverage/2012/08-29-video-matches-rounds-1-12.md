@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-19 17:40:03+00'
   template: drupal
   sha256: a10b44306e15005778815f38c88c9cd621f5949c94186580b4b0ca58000b3924
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/1VL-ggRCZUg?feature=player_embedded
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Watch all of Wednesday's and Thursday's matches with the playlist below. You can jump to later rounds with the "Next" button on the left side of the control bar.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1VL-ggRCZUg">2012 Players Championship: Round 1</a>

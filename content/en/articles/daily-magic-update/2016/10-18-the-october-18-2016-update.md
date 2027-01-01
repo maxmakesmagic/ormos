@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0c9e4c1e3511e9c58396fbb53a170a082af8c4afbad9fb4c38abf711512a1f9a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mfQdYxpWEbE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ Eric Froehlich went lone wolf at Pro Tour *Kaladesh*, and the result was an 8-2 
 1.  [Top 8 Decks from Pro Tour *Kaladesh*!](https://www.youtube.com/watch?v=mfQdYxpWEbE) | Strictly Better MTG
 
 Haven't had enough commentary on Pro Tour *Kaladesh*? Me either! Let's face it, that's most of what you're getting this week. Here, Strictly Better covers the Top 8 decks, which had a little bit of everything.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mfQdYxpWEbE">MTG: Top 8 Decks from Pro Tour Kaladesh!</a>
 
 # What People Are Talking About
 

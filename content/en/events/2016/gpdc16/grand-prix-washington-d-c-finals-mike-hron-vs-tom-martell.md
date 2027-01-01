@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2017-10-30 10:56:12+00'
   template: drupal
   sha256: 987c849caf29eb9f62473b8ecefcc8d4f6b56048cfb491eb94e450640648e241
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_kcdVjgN32s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Mike Hron, Matt Severa, and Justin Cohen square off against Tom Martell, Rich Hoaen, and Ian Spaulding in the finals of Grand Prix Washington, D.C. See how the final match between Mike Hron and Tom Martell played out in its entirety.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_kcdVjgN32s">Grand Prix Washington D.C. Finals: Hron vs. Martell</a>

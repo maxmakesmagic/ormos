@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-20 03:17:34+00'
   template: drupal
   sha256: 4466c0961784f736502702122d67294e857aeed4904e595243b41621def7b6b6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/NCwb3Co9AAs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Zac Hill look at the draft viewer from Pro Tour Gatecrash's featured Gatecrash draft pod from Day 1.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NCwb3Co9AAs">Pro Tour Gatecrash - Draft Recap</a>

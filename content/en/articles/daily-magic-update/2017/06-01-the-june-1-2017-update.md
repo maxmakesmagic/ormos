@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ad53c02b3e299e64ba85b7c220efa5f7b8495e612ef738a79aed696ebc9cf976
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iX6paBEl5fY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -112,6 +107,8 @@ The other day I said [Danny West's ranking of sets](http://www.starcitygames.com
 1.  [Sam Black's Abzan Tokens](http://www.starcitygames.com/article/35203_Video-Abzan-Tokens-In-Standard.html)
 
 There's not much I can say about this deck that Sam Black couldn't tell you a million times better. So listen to him talk about it!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iX6paBEl5fY">Standard: Abzan Tokens with Sam Black - Deck Tech</a>
 
 I will note that Sam has continued to tinker with it and has another version available on the Premium side of SCG, so the actual decklist he plays at [Grand Prix Omaha](/en/events/2017/gpoma17/fact-sheet-grand-prix-omaha-2017) this weekend could vary!
 

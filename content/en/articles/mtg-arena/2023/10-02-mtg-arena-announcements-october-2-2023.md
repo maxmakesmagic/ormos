@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:11:32+00'
   template: contentful
   sha256: 097cda401c43f507484c45be77fa6a69ec1b92c55243df2da9d3b834a10f5f5d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NduCbZaOMgg?si=cKHPbNzB0cfAODXr
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -85,6 +78,8 @@ render_recovery:
 Our celebration of *MTG Arena*'s fifth anniversary didn't quite go as we'd planned, so Executive Producer [Chris Kiritz posted a detailed letter to the community](/en/articles/mtg-arena/2023/09-28-mtg-arena-anniversary-week-issues) to explain the issues we encountered and how we're addressing them. He also invited Senior Software Engineer Ben Smith to talk about Premier Drafts and how improvements can be gained even when things break.
 
 ## Arena Championship 4 This Weekend!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NduCbZaOMgg">Arena Championship 4 - Live October 7-8 | MTG Arena</a>
 
 It's been four months in the making, but this weekend, October 7–8, [*MTG Arena*'s top qualifying players](https://www.magic.gg/standings/arena-championship-4) will converge on the *Magic* battlefield for the digital world's hottest showdown: Arena Championship 4!
 

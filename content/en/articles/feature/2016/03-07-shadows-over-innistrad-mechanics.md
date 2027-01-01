@@ -74,32 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:02:28+00'
   template: contentful
   sha256: a15b96356f50382fc737ed01842f2a9feea26c21eecf55cee3295d9f1402cd94
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SDOJ0uekBsc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vYC3wEGkbFs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-BobZXaaK_o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QScwt74oE6o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XWNaAfbv0Bc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, Planeswalker. Congratulations on such a successful visit to Zendikar. The tales of your travels are surely spreading throughout the Multiverse. Such heroism! It must be gratifying to have saved an entire world. I imagine you're heading to some pastoral plane for some much-needed recuperation. Wait, you're going where? Innistrad? Bleak world of horror and death? That Innistrad? Um...we should probably have a look at the mechanics from *Shadows over Innistrad* then, so you'll be ready. Okay, you realize those shadows aren't like rainbow shadows, right?
 
@@ -147,6 +122,8 @@ A few effects can put a card onto the battlefield transformed. This means to put
 
 I've saved our most technical change for last. Here's the new rule: if a DFC has an activated or triggered ability that transforms it, that permanent transforms only if it hasn't since that ability was put on the stack. What does that mean? For example, say you activate Elusive Tormentor's ability, then you activate it again in response. Why? Because you want to discard a lot of cards. Why? We're almost there. Relax. The first ability to resolve will cause Elusive Tormentor to transform, as expected. But the second ability won't, as Elusive Tormentor has already transformed because of the first ability.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SDOJ0uekBsc">Shadows Over Innistrad - Double-Faced Cards</a>
+
 # Delirium
 
 As advertised, Innistrad is a bleak world of horror and death, so a focus on the graveyard is to be expected. Delirium is a new ability word that highlights cards that get better if you have four or more card types represented in your graveyard. There are many different kinds of delirium abilities, including activated abilities such as the one found on Reaper of Flight Moonsilver.
@@ -163,6 +140,8 @@ As to how you get all these card types in your graveyard, there's the traditiona
 
 Some instants and sorceries have additional effects if you have four or more card types in your graveyard. Others use "instead" to denote an upgraded effect. Remember that the resolving instant or sorcery doesn't count. It's on the stack as you follow its instructions, not in your graveyard.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vYC3wEGkbFs">Shadows Over Innistrad - Delirium</a>
+
 # Investigate and Clues
 
 Mysteries permeate Innistrad like strange references permeate my writing. Zoinks! To solve these mysteries, you'll need to investigate and follow the Clues.
@@ -176,6 +155,8 @@ The Inspector does a bit of investigating, but she goes on her first coffee brea
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_7su9LSyaFW.png "")
 
 Most of the time, you'll sacrifice Clues to draw cards—but they are artifacts, so I'm sure you'll find other uses for them as well.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-BobZXaaK_o">Shadows Over Innistrad - Investigate</a>
 
 # Madness
 
@@ -193,6 +174,8 @@ It doesn't matter why you're discarding a card with madness. It could be to pay 
 
 Oh, yeah. That's fine. It can tell you to. No problem here. Moving on...
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QScwt74oE6o">Shadows Over Innistrad - Madness</a>
+
 # Skulk
 
 By now, I'm sure you've noticed that Innistrad is a bleak world of...Right, we've been over this. For some creatures, being all conspicuous isn't the best plan. For those creatures, we present a new keyword: skulk. A creature with skulk can't be blocked by any creature with greater power. Introducing Farbog Revenant.
@@ -200,6 +183,8 @@ By now, I'm sure you've noticed that Innistrad is a bleak world of...Right, we'v
 ![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_O9RdU0zCQF.png "")
 
 Aww...it's totes adorbs, in an inky kind of way. With skulk, you consider the power of potential blockers only as blocks are being declared. If Farbog Revenant gets legally blocked by a 1-power creature, raising the power of the blocker won't undo the block. But if your opponent has amassed beefy defenses, skulk can be an effective way to sneak damage in.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XWNaAfbv0Bc">Shadows Over Innistrad - Skulk</a>
 
 # Happy Hunting!
 

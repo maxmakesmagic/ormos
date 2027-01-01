@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2022-01-23 10:18:58+00'
   template: drupal
   sha256: 50e9dd729ca868b5562670a0c6506ffb6b0669de873b8802bfa79be796ae0202
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/J7BeVinQ8Ng
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Marshall discusses 'Best Case Scenario Mentality' which is what many new players do based off of their small sample size of experiences with cards in Magic.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=J7BeVinQ8Ng">Pro Tour Gatecrash - Marshall Law with Marshall Sutcliffe</a>

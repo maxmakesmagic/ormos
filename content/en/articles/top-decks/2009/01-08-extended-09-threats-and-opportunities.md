@@ -288,21 +288,6 @@ render_recovery:
   - Utopia Sprawl
   - Garruks
   occurrences: 493
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tsvuatSlu-Y&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ScAhnnH3Xw0&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7vRKoUNYJaE&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -448,6 +433,8 @@ All-In Red might not be quite the Affinity hunter that a prepared Zoo deck is, b
 
 The rise in Elves and to a lesser extent Zoo has increased the number of Engineered Exposives in the format. Since one Engineered Explosives can kill any number of Goblins for two mana, the delta in Explosives makes what was formerly All-In Red's most irresistible threat much more ... resistible. The other card that literally any deck can play that has increased in popularity with the banning of Sensei's Divining Top (leading to the decline in Counterbalance) is Umezawa's Jitte. All-In Red has so many problems with even a 1/1 Kird Ape or a Spellstutter Sprite that never countered anything ... as long as it is wearing a Jitte. Jitte knocks off one storm count of tokens per attack, or in two attacks can snuff a Demigod. Jitte gives Deus pause (hey, he was going to block anyway ... now he might win). Plus it can gain life! It's just the scariest of all cards for All-In Red.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tsvuatSlu-Y">Five With Flores - Extended SWOT: Two with All-in Red</a>
+
 ### Zoo
 
 <section class="archive-deck" data-deck>
@@ -550,6 +537,8 @@ While in Berlin Zoo was considered a soft matchup for Elves, the Zoo deck we hav
 ### Threats
 
 While not *as* vulnerable as some decks to specific hate cards, if you want to beat Zoo, you can probably beat Zoo. All of its creatures cost one or two mana, so Engineered Explosives can be effective. The modern incarnations seem to be shying away from Sulfuric Vortex, so some life-gain cards (such as the Kitchen Finks in Thaler's own sideboard for the mirror) can be annoying card advantage. Speaking of card advantage, Zoo can either power up Umezawa's Jitte or untap with Bob Maher in play, but is otherwise playing off the top. It can be paced, therefore, by a variety of decks that choose to break the usual rules.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ScAhnnH3Xw0">Five With Flores - Extended SWOT: Zoo &amp; You</a>
 
 ### The Lightning Bolt Deck
 
@@ -656,6 +645,8 @@ For such a "simple" 75, the Lightning Bolt Deck is rife with surprises, misdirec
 ### Threats
 
 Umezawa's Jitte is less effective against the Lightning Bolt Deck than it is against All-In Red for two reasons: 1) the Lightning Bolt Deck can typically cook most creatures planning to wear a Jitte during combat, before damage goes on the stack (and obviously after the opponent can move the Jitte to another eligible wielder), and 2) it is pretty good at chump-blocking with Mogg Fanatic or Blinkmoth Nexus + Shrapnel Blast to keep the counters off the Jitte. That said, an active Jitte is still a nightmare, even if the deck is able to stick Sulfuric Vortex as an uncontested Jitte makes for a decidedly one-sided race. There are many things that the Lightning Bolt Deck doesn't want to see, but none are as common and few as devastating as the world's most popular piece of Equipment.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7vRKoUNYJaE">Five With Flores - Extended SWOT: The Lightning Bolt Deck</a>
 
 ### Elves
 

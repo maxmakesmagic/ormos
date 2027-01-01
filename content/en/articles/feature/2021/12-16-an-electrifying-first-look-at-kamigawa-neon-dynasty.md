@@ -74,17 +74,7 @@ archive_source:
   captured_at: '2024-05-20 06:40:52+00'
   template: contentful
   sha256: ebe979c753d42a0afb8534d80b3a4d5a31c7ca2fde86aff8451ee7d05e7cbea2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zPusvBRRPjU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7TVzMt8Tsyc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 "Light it up."
 
@@ -111,6 +101,8 @@ There's time to prepare before everything arrives.
 ![NEO Product family shot](https://i.ormos.uk/7c/7c/7c7cdff21b2e146e9aeb916d9b79ccd322fde2e4a22e72144be3d08cc2321af8.jpg)
 
 Take a breath and look ahead: our jump into the plane is just getting started. Let's go.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zPusvBRRPjU">Kamigawa: Neon Dynasty Official Teaser – Magic: The Gathering</a>
 
 # *Kamigawa: Neon Dynasty* Key Dates
 
@@ -147,6 +139,8 @@ Before previews begin, see how past lessons and future vision combine to create 
 # The First *Kamigawa: Neon Dynasty* Details and Previews
 
 Just catching up on all the information we've shared about [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20211216000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty)? We've got you covered.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7TVzMt8Tsyc">Weekly MTG | Kamigawa: Neon Dynasty First Look</a>
 
 Blake Rasmussen, joined by Grace Fong and Mark Rosewater, had the scoop with tons of [*Kamigawa: Neon Dynasty* details on Weekly MTG](https://www.youtube.com/watch?v=7TVzMt8Tsyc) ([audio and transcript](/podcasts/3a0f1b276d4aa8ebb40cfac8e10e52d3467e7005f6cf9c68c445bd43b2051ef3)), including, of course, the latest cards to reveal.
 

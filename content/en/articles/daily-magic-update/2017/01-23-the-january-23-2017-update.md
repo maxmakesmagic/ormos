@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 437af45a8c8c1a7df3b1af761d47b3f4026deb3ecda6eccc84103b766f51ad0b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uAMR65iqD4A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3WhUGTQmQR0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wBeNmgvjeFA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,13 +82,19 @@ People are starting to notice these videos a bit more, but The Magic Man Sam is 
 
 So check out the video below or visit [his YouTube page](https://www.youtube.com/channel/UC8e0Sg8TmRRFJytjEGhmVTg) for more.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uAMR65iqD4A">The Magic Art of Terese Nielsen</a>
+
 1.  [Top 10 Most Underrated/Underhyped/Overperforming Cards in *Aether Revolt* Limited!](https://www.youtube.com/watch?v=3WhUGTQmQR0) | The Mana Source | Wedge
 
 I mean, it kicks off with [Walking Ballista](https://web.archive.org/web/20170123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista), so you know it's already aboard the hype train, even if this is a Limited video. Now that we've got some time under our belts drafting the set, opinions are starting to shift on cards up and down the spectrum. These are the cards Wedge thinks didn't get enough press at the get-go, but are definitely earning their stripes now that people have cards in hand.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3WhUGTQmQR0">MTG – Top 10 Most Underrated/Underhyped/Overperforming Cards in Aether Revolt Limited!</a>
+
 1.  [Deck Tech: Black-Green Counters in *Aether Revolt* Standard!](https://www.youtube.com/watch?v=wBeNmgvjeFA) | StrictlyBetterMTG | Dev
 
 Though the timing on this posting made me initially think he was looking at StarCityGames.com results, the deck is actually quite different—at least in terms of card choices, if not strategy. Here, Dev walks through *his* version of a [Winding Constrictor](https://web.archive.org/web/20170123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor)/[Rishkar, Peema Renegade](https://web.archive.org/web/20170123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishkar%2C+Peema+Renegade)/[Walking Ballista](https://web.archive.org/web/20170123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) deck and tells you why he thinks his version is one of the best around.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wBeNmgvjeFA">Mtg Deck Tech: G/B Counters in Aether Revolt Standard!</a>
 
 # After All That, Read, Watch, or Listen to These
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 4d3bbd242a64823db592f898fe29b4b39c51ad464eb34eb351d091638eb8c024
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HDu03VX55z8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ Apparently the deck is the flavor of the day, as there are two other takes on Bl
 1.  [MTG Lore: To Kill A Titan](https://www.youtube.com/watch?v=HDu03VX55z8) | Seibenlore
 
 Tomorrow is another *Magic* Story article, but today you have Seibenlore to tide you over. Here, he walks through how the Gatewatch took down Kozilek and Ulamog—and through all of the drama, through all of the story points, through the entire climax, he never drops his announcer voice.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HDu03VX55z8">MTG Lore: To Kill A Titan</a>
 
 1.  [Episode 407—Character Creation (MTG RPG)](http://themanapool.com/podcast/episode-407/) | The Mana Pool
 

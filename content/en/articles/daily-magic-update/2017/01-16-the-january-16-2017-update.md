@@ -60,16 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/4Yf-9R7kdAc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZImchbmFGiE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fanhnhi.thing%2Fvideos%2F10208738966131397%2F&show_text=1&width=560
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -89,6 +79,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on J
 
 The weekly *Magic* debate show rolls on. Too bad last week was so quiet there was so little to talk about. Seriously, it's mostly just Josh complimenting Prof's tie. It's a really nice tie.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4Yf-9R7kdAc">In Response: Aggressive Bannings, MTGO, and Pauper Support - A Magic The Gathering Debate</a>
+
 1.  [The Most Underrated and Overrated Cards in *Aether Revolt*](http://www.channelfireball.com/home/the-most-underrated-and-overrated-cards-in-aether-revolt/) | ChannelFireball | Mike Sigrist
 
 Three overrated and three underrated cards from Sigrist were ready for your review over the weekend, but if you didn't get the chance to chime in about how wrong he is about your favorite/least favorite card, there's still time!
@@ -96,6 +88,8 @@ Three overrated and three underrated cards from Sigrist were ready for your revi
 1.  [Double Deck Tech: Improvise in *Aether Revolt* Standard!](https://www.youtube.com/watch?v=ZImchbmFGiE) | Strictly Better MTG | Dev
 
 It's two, *two*, deck techs for the price of one! This one time only, Dev doubles up your fun with some improvise-fueled decklists. Here, he teaches you the ways of the turn-two [Maverick Thopterist](https://web.archive.org/web/20170116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maverick+Thopterist), and oh so much more.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZImchbmFGiE">Mtg Double Deck Tech: Improvise in Aether Revolt Standard!</a>
 
 # After Those, Read, Watch, or Listen to These
 

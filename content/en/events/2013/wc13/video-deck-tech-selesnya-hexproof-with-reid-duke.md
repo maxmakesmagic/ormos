@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 7c5f41eb43de8b4489de9ddfbedc309e9b4b1574361951f6be999264cf4cea29
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g-xEoMEzkN4&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -89,8 +84,7 @@ render_recovery:
 ---
 Brian David-Marshall talks with Reid Duke about his Hexproof list for the Modern rounds of the 2013 World Championship.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g-xEoMEzkN4">2013 World Championship Modern Deck Tech: Selesnya Hexproof with Reid Duke</a>
 
 <section class="archive-deck" data-deck>
 <h2>Reid Duke</h2>

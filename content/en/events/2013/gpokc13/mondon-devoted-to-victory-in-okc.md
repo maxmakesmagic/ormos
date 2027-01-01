@@ -245,21 +245,6 @@ render_recovery:
   - Whip of Erebos
   - Evangel of Heliod
   occurrences: 505
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/M13vTws0d_M&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bqbVzOjw1yM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/26Lm-3ZSfuI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/b6/30/b6309a02721d97b47d220c806ff9ca459b1dcc68905ee53a3951f6d1871d36a0.jpg) 
 
@@ -299,9 +284,11 @@ We'll find out soon, but for now, we offer our congratulations to Mondon for his
 
 * * *
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=M13vTws0d_M">Grand Prix Oklahoma City Finals: Pierre-Christophe Mondon vs. John Penick</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bqbVzOjw1yM">Grand Prix Oklahoma City Semifinals (Theros Booster Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=26Lm-3ZSfuI">Grand Prix Oklahoma City Top 8 Quarterfinals (Theros Booster Draft)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Oklahom City provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Jacob van Lunen, and Rusty Kubis. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqjoQkWAl-G5vtjN2EHBZH2Q">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

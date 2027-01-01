@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-11-29 21:40:53+00'
   template: drupal
   sha256: 8abf1e4ce276ec1570d65fce1ccd6bda8a529b9e24f9ad6e0cb6b2341f9021f0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8xSnLS40EpQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon does a whirlwind recap of the final match of the Extended section of the Magic Online World Championship, pitting Brad Nelson (FFfreak) vs. Akira Asahara (Archer.) for the glory of a 4-0 start.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8xSnLS40EpQ">2010 Worlds: Magic Online Day One Feature Match</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101209000000/https://magic.wizards.com/node/340296)

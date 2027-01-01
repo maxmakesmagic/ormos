@@ -74,11 +74,6 @@ archive_source:
   template: contentful
   sha256: cd6489fb8725cd380e3e9bf38900fd5b22ce459cf3e10648ba9431335da3f677
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wTvU04n4dVo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,21 +81,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Dghfv1yptDI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/g2UWu8lKU5k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cZUMys8LVis
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [*Warhammer 40,000* Commander decks](https://web.archive.org/web/20220916000000/https://magic.wizards.com/products/warhammer-40000-commander), an exciting new *Universes Beyond* collaboration for fans of *Magic* and *Warhammer* alike, hit stores worldwide on October 7, and we have four new Commander decks to show off, filled with powerful legends and all-new cards.
 
@@ -181,6 +161,8 @@ Surge Foil
 ![Surge foil Magus Lucea Kane](https://media.wizards.com/2022/40k/en_ax4ion81Ta.png)
 
 Surge Foil
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wTvU04n4dVo">Magic: The Gathering X Warhammer 40,000 Universe Beyond: Tyranid Swarm Full Deck Reveal!</a>
 
 <section class="archive-deck" data-deck id="tyranid_swarm">
 <h2>Tyranid Swarm</h2>
@@ -358,6 +340,8 @@ Surge Foil
 ![Surge foil Be'lakor, the Dark Master](https://media.wizards.com/2022/40k/en_NGztvmfNrK.png)
 
 Surge Foil
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Dghfv1yptDI">Official Deck Reveal - The Ruinous Powers || Magic x Warhammer 40,000</a>
 
 <section class="archive-deck" data-deck id="the_ruinous_powers">
 <h2>The Ruinous Powers</h2>
@@ -539,6 +523,8 @@ Surge Foil
 
 Surge Foil
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g2UWu8lKU5k">“Necron Dynasties” Full Deck Reveal - Warhammer 40K | The Command Zone 487 | Magic Commander EDH</a>
+
 <section class="archive-deck" data-deck id="necron_dynasties">
 <h2>Necron Dynasties</h2>
 <div class="archive-deck-lists">
@@ -695,6 +681,8 @@ Surge Foil
 ![Surge foil Marneus Calgar](https://media.wizards.com/2022/40k/en_tUz5pkN49r.png)
 
 Surge Foil
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cZUMys8LVis">"Forces of the Imperium" Full Deck Reveal - Warhammer 40k x MTG Commander &amp; EDH</a>
 
 <section class="archive-deck" data-deck id="forces_of_the_imperium">
 <h2>Forces of the Imperium</h2>

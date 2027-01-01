@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 05:04:17+00'
   template: aspx
   sha256: 0547d8a974216a29c7aa0ca91c24d1f81fd937292ce20f51612408049afab45c
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bbW3tHeoa34&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Longtime Pro Eric Froehlich discusses his Scars of Mirrodin draft plan at Worlds, focusing on how to change your strategy mid-draft. When Metalcraft or Infect aren't coming together, what's the plan? To see Eric's complete draft, check out the [Draft Viewer](http://tinyurl.com/2889d3x)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bbW3tHeoa34">2010 Worlds Draft Tech: Eric Froehlich on Switching Plans</a>

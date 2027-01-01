@@ -60,11 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/6C5GTnmyzIE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.apac%2Fposts%2F1412219818846875%3A0&width=850
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -89,6 +84,8 @@ Just be thankful "changeling" wasn't an ability in this block.
 1.  [EXCLUSIVE *Hour of Devastation* Spoiler/Preview Card: Abandoned Sarcophagus!](https://www.youtube.com/watch?v=6C5GTnmyzIE) | Strictly Better MTG | Dev
 
 This card *is* ridiculous, and Dev (What up, my Wizards?) runs you through all the reasons why.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6C5GTnmyzIE">EXCLUSIVE Hour of Devastation Spoiler/Preview Card: Abandoned Sarcophagus! (MTG)</a>
 
 1.  [Leave // Chance](https://www.facebook.com/MagicTheGathering.apac/posts/1412219818846875:0) | Wizards of the Coast Asia Pacific Facebook
 

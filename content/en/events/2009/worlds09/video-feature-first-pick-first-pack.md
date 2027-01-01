@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 779f60848b82aab9165157b3ac0391f82bba495e64df1f7b760a2f5185c63d1b
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dqq3iWrmcUs&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -76,7 +71,9 @@ render_recovery:
   - Roil Elemental
   occurrences: 14
 ---
-Brian David-Marshall roamed the floor at Worlds to find out how ten players would approach a loaded Zendikar pack in a Booster Draft. 
+Brian David-Marshall roamed the floor at Worlds to find out how ten players would approach a loaded Zendikar pack in a Booster Draft.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dqq3iWrmcUs">Worlds 2009: First Pick, First Pack?</a>
 
 ![pt pack](/flash/dd037c91595f940711465c8161a5cd80225608edb1e8ef0fed1ea058445dc3b3)
 

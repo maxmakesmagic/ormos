@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 65e54772f18a3b57142957c9b60bfdd594563d3b9d36c1ce29138da754b84e8f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZHdPdxMD4ig
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_UjprPG9yg0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Sm8qHJ3ZhGk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -101,6 +86,8 @@ Something, something, Eldrazi all over Modern. Just how all over Modern? Well, t
 
 Lost in all of the *Eternal Masters* hoopla? We previewed a few *Shadows over Innistrad* cards worth talking about. At least Wedge things so, and that guy has his own YouTube channel, so I'd be inclined to believe him.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZHdPdxMD4ig">Shadows Over Innistrad Spoilers: Mindwrack Demon, Tooth Collector, Eerie Interlude, and more – MTG!</a>
+
 1.  [Modern Flashback Series: *Champions of Kamigawa* Colors](http://puremtgo.com/articles/modern-flashback-series-champions-kamigawa-colors) | PureMTGO | Vincent Borchardt
 
 Modern Flashbacks are back, which means Vincent Borchardt is back to take us on a tour of the format *de*, um, whatever "week" is in French. Vincent has some great advice for the format which, despite *Champions*' poor reputation in Constructed, was actually a pretty sweet Draft format. I mean, Splice.dec became an archetype in *Modern Masters*, and everyone loved that format. Just remember: if you can't get [Glacial Ray](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray), get [Kabuto Moth](https://web.archive.org/web/20160218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth).
@@ -113,6 +100,8 @@ Oh, but if that's not enough, the Limited Resources subreddit also crowd sources
 
 Did you know one of our developers, Drew Nolosco, and one of our community managers, Chris Peeler, stop by the internet now and then to talk about *Magic Duels* development and issues? If you're into *Duels* or enjoy bald men with facial hair, well, the video is right here. What are you waiting for?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_UjprPG9yg0">Magic Duels Developer Insights: Surge and Colorless Mana</a>
+
 1.  [Against the Odds: General Tazri's Five-Color Ally Creature Land Combo Family Band Solution](http://www.mtggoldfish.com/articles/against-the-odds-general-tazri-s-five-color-ally-creatureland-combo-family-band-solution) | MTGGoldfish | Saffron Olive
 
 Selected mainly for the article title, the Against the Odds series is nonetheless quickly becoming one of my favorite recurring series in *Magic* content. Saffron challenges himself—or the community challenges him—to build something based around a card, and he—well he tries. Sometimes the card just isn't good enough. Sometimes it is, but things get a little weird. But it's always fun and always enjoyable to watch. So you should do that.
@@ -120,6 +109,8 @@ Selected mainly for the article title, the Against the Odds series is nonetheles
 1.  [MTG—Tolarian Winds: "Event Decks and Clash Packs Discontinued" A *Magic: The Gathering* Vlog](https://www.youtube.com/watch?v=Sm8qHJ3ZhGk) | Tolarian Community College | The Professor
 
 We did, in fact, discontinue those two products. The Professor has some suggestions for what should replace them.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Sm8qHJ3ZhGk">MTG - Tolarian Winds: "Event Decks and Clash Packs Discontinued" A Magic: The Gathering Vlog</a>
 
 # What People Are Talking About
 

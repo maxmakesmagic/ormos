@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2019-03-30 15:47:52+00'
   template: drupal
   sha256: 659efef90f94ea725c117883a6619078defa4f1c4610d5fbebed467d212eb26d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -127,7 +122,7 @@ Since last week's Team Modern Super League episode was postponed, this week brin
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 ## MOCS Monthly This Saturday
 

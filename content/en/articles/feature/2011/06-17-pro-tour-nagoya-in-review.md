@@ -59,22 +59,7 @@ archive_source:
   captured_at: '2013-07-04 04:23:31+00'
   template: aspx
   sha256: f22680d026d81a68220c87cee754f3ef28373c1433b52b9527c3944d962b87f8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bbFddI-jXXY?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZjgJ9uzLyKU?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/a4Amim3lCbc?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -104,10 +89,12 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to hi
 
 ### Game 1 Highlights
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bbFddI-jXXY">Pro Tour Nagoya Finals: Game 1 Highlights</a>
 
 ### Game 2 Highlights
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZjgJ9uzLyKU">Pro Tour Nagoya Finals: Game 2 Highlights</a>
 
 ### Game 3 Highlights
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=a4Amim3lCbc">Pro Tour Nagoya Finals: Game 3 Highlights</a>

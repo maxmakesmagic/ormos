@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-16 00:18:27+00'
   template: drupal
   sha256: 5c651a594d0f8f5bc75d92b06049cfff89ce5428cc6fc008ef05fb50c5fe2018
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/z6YiOoivcno
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill and Marshall Sutcliffe commentate on Luis Scott-Vargas' draft for Pro Tour *Dragon's Maze*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z6YiOoivcno">Pro Tour Dragon's Maze - Day 1 Draft with Luis Scott-Vargas</a>

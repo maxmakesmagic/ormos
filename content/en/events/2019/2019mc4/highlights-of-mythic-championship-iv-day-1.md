@@ -69,11 +69,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/zHJgjz5_DIs?start=365
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://clips.twitch.tv/embed?clip=SourHardLarkDxCat&autoplay=false
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -177,7 +172,7 @@ Samuele Estratti will forever hold a special place in *Magic* history: he won th
 
 Modern, of course, went on to become one of *Magic*'s most popular ways to play, and Estratti's victory also helped kick off the careers of Nate Holt and Shawn Kornhauser, who would eventually go on to create the [Enter the Battlefield documentary](https://www.imdb.com/title/tt5628044/) that was narrated by Wil Wheaton and aired on Netflix.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zHJgjz5_DIs&amp;t=365">Magic the Gathering: A Professional Tournament</a>
 
 Estratti has since moved away from playing *Magic* professionally, but he was in attendance competing in Barcelona this weekend. His opponent midway through Day 1 was just learning to read when Estratti won that tournament, and at just 13 years old, Milan Bhayana was by far the youngest competitor in the field. The wunderkind qualified for the Mythic Championship via a [Legacy MCQ at MagicFest Niagara Falls earlier this year](https://twitter.com/ChannelFireball/status/1119651445337468928), and he came to Spain with his trust Jund deck, completely unaware of whom he was squaring off against.
 

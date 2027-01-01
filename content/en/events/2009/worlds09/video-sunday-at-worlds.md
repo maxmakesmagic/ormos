@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 18:05:56+00'
   template: aspx
   sha256: 68f6b4c480fb08f325a37b300ee49925dc03bef6a6dc0106cd2902c6c467c744
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yyeVoIO-wGU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Evan Erwin wraps up his series at the 2009 World Championships, showing behind-the-scenes images of the Top 8 webcast, player interviews, and a quick word from World Champion Andre Coimbra just moments after he defeated David Reitbauer in the finals.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yyeVoIO-wGU">Worlds 2009: Sunday at Worlds</a>

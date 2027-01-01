@@ -57,14 +57,11 @@ archive_source:
   captured_at: '2022-11-09 15:09:04+00'
   template: drupal
   sha256: cd07f961e5e158fa34e01df0cc967a0ad9812526b9539d9763c47a86c6e66009
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EOo52kO649k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 With a new card set on the horizon, we've brought back Jay Parker, *MTG Arena*'s new game director, to tell you more about the core features and core set coming to you July 2 with the 0.16.00.00 game update.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EOo52kO649k">MTG Arena | Developer Update: M20, Mastery System &amp; Discussing Rotation</a>
 
 # Core Power to You
 

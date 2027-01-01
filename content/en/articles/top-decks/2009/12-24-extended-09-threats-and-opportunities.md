@@ -83,21 +83,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/tsvuatSlu-Yamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/ScAhnnH3Xw0amp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/7vRKoUNYJaEamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 reprint_of:
   path: /en/articles/top-decks/2009/01-08-extended-09-threats-and-opportunities
   published: '2009-01-08'
@@ -255,6 +240,8 @@ Threats
 
 The rise in Elves and to a lesser extent Zoo has increased the number of [Engineered Exposives](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Exposives) in the format. Since one [Engineered Explosives](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) can kill any number of Goblins for two mana, the delta in Explosives makes what was formerly All-In Red's most irresistible threat much more ... resistible. The other card that literally any deck can play that has increased in popularity with the banning of [Sensei's Divining Top](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) (leading to the decline in Counterbalance) is [Umezawa's Jitte](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). All-In Red has so many problems with even a 1/1 [Kird Ape](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) or a [Spellstutter Sprite](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) that never countered anything ... as long as it is wearing a Jitte. Jitte knocks off one storm count of tokens per attack, or in two attacks can snuff a [Demigod](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod). Jitte gives [Deus](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus) pause (hey, he was going to block anyway ... now he might win). Plus it can gain life! It's just the scariest of all cards for All-In Red.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tsvuatSlu-Y">Five With Flores - Extended SWOT: Two with All-in Red</a>
+
 Zoo
 
 <section class="archive-deck" data-deck id="sebastian_thalers_zoo">
@@ -373,6 +360,8 @@ Threats
 
 While not *as* vulnerable as some decks to specific hate cards, if you want to beat Zoo, you can probably beat Zoo. All of its creatures cost one or two mana, so [Engineered Explosives](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) can be effective. The modern incarnations seem to be shying away from [Sulfuric Vortex](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex), so some life-gain cards (such as the [Kitchen Finks](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) in Thaler's own sideboard for the mirror) can be annoying card advantage. Speaking of card advantage, Zoo can either power up [Umezawa's Jitte](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) or untap with [Bob Maher](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bob+Maher) in play, but is otherwise playing off the top. It can be paced, therefore, by a variety of decks that choose to break the usual rules.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ScAhnnH3Xw0">Five With Flores - Extended SWOT: Zoo &amp; You</a>
+
 The Lightning Bolt Deck
 
 <section class="archive-deck" data-deck id="jon_finkels_lightning_bolt_deck">
@@ -481,6 +470,8 @@ For such a "simple" 75, the [Lightning Bolt](https://web.archive.org/web/2009122
 Threats
 
 [Umezawa's Jitte](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) is less effective against the [Lightning Bolt](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Deck than it is against All-In Red for two reasons: 1) the [Lightning Bolt](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Deck can typically cook most creatures planning to wear a Jitte during combat, before damage goes on the stack (and obviously after the opponent can move the Jitte to another eligible wielder), and 2) it is pretty good at chump-blocking with [Mogg Fanatic](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) or [Blinkmoth Nexus](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) + [Shrapnel Blast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) to keep the counters off the Jitte. That said, an active Jitte is still a nightmare, even if the deck is able to stick [Sulfuric Vortex](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex) as an uncontested Jitte makes for a decidedly one-sided race. There are many things that the [Lightning Bolt](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Deck doesn't want to see, but none are as common and few as devastating as the world's most popular piece of Equipment.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7vRKoUNYJaE">Five With Flores - Extended SWOT: The Lightning Bolt Deck</a>
 
 Elves
 

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: e600051afe2569ff7ec6b5c05d63e892a62dd3cd87274b99a15293b650ca4fdb
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lEW4_Pa-RcM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/H-nZyZ6sUxA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +90,8 @@ Wild decks, Draft Master mastery, the heartbreak of another 2nd place, and a Dav
 
 Okay, I think we're done with content from us. Some days you just have to revel in what you do, you know? But enough with that, check out this sweet geocaching video from the crew at Windmill Slam. It's gorgeously shot, chuckle-worthy, and it has the location of an *Ixalan* trackable waiting for you—all set to soothing music.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lEW4_Pa-RcM">Brave the Unknown - Ixalan Geocache</a>
+
 1.  [The Hunt for Zigbeard's Booty!](https://www.youtube.com/watch?v=jzWwNbBPKkw) | Blair and Jess TV
 
 How about the other end of things? [ZiggyD Gaming hid a trackable and did a fun video](https://www.youtube.com/watch?v=clyPA7LEubQ) about it. *Then*, the YouTube channel Blair and Jess TV made their own video going off on the hunt to find it.
@@ -113,6 +105,8 @@ Geek of the Week looks at people in tech, science, games, and innovation, all fr
 1.  [Top 10 Rotating Cards that Should Have Been Good](https://www.youtube.com/watch?v=H-nZyZ6sUxA) | Strictly Better MTG | Dev
 
 Hey, I also tried really hard to make [Splendid Reclamation](https://web.archive.org/web/20170828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splendid+Reclamation) good. What could have been . . .
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=H-nZyZ6sUxA">Mtg: Top 10 Rotating Cards that Should Have Been Good</a>
 
 1.  [Video Daily Digest: Three Cheers for Trinketeers](http://www.starcitygames.com/article/35717_Daily-Digest-Three-Cheers-For-Trinketeers.html) | StarCityGames.com | Ross Merriam
 

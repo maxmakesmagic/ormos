@@ -42,11 +42,8 @@ archive_source:
   captured_at: '2022-07-03 23:10:41+00'
   template: drupal
   sha256: ef1aa4898efe8eaeeede817f6d166d1c9c2aa3b8b6d5b219b934d59747836273
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/jvUrBzmbFXg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
-William Jensen has done it again. Just last week, he was able to secure another Grand Prix Top 8 finish at Grand Prix Toronto. This week, he finds himself in the same position, this time piloting Azorius Control against Darin Minard's Burn deck. Who will advance to the Semifinals? Find out below! 
+William Jensen has done it again. Just last week, he was able to secure another Grand Prix Top 8 finish at Grand Prix Toronto. This week, he finds himself in the same position, this time piloting Azorius Control against Darin Minard's Burn deck. Who will advance to the Semifinals? Find out below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jvUrBzmbFXg">GP DFW Standard QF</a>

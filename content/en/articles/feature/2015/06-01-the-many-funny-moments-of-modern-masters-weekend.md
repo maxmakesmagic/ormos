@@ -58,26 +58,14 @@ archive_source:
   captured_at: '2016-05-06 03:59:10+00'
   template: drupal
   sha256: aea2912c8e54967a5b7b97397db8b08bf49e0d8fdaac5ba738976bb08a2bc1dd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zDh7FwVp3HM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OqJjss5cNjc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/f3brrvCdD5E
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CaWZTdRhcFo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There were many fun and enjoyable moments during Modern Masters Weekend, even outside the tournament. Here are a few.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zDh7FwVp3HM">Modern Masters Weekend: GP Chiba Sushi Draft</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OqJjss5cNjc">Modern Masters Weekend: Meet Mr. Planeswalker</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f3brrvCdD5E">Modern Masters Weekend: Who's in the Boosters?</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CaWZTdRhcFo">Walking the Planes: A Modern Masters Weekend Moment</a>

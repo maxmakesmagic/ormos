@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 09:54:28+00'
   template: aspx
   sha256: 8c77d8607fd12e448089b68345475ca3f8daf2050f100607f04110e9d8ed4ad9
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/eY_bS9hgR5w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 With four formats showcased during the World Championships, there are plenty of cards that factor in players' success. Rich and Brian review cards to look for in Standard, Booster Draft, Extended, and Legacy.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eY_bS9hgR5w">2010 Worlds: Cards to Watch</a>

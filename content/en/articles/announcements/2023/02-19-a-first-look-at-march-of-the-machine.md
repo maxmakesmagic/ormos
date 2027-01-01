@@ -57,16 +57,13 @@ archive_source:
   captured_at: '2024-05-18 01:26:50+00'
   template: contentful
   sha256: b6ab52a7d68c3938b1487528441d70f2fead7f7b84c693144dacc0f613776628
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-y3G-nFhN0I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The epic conclusion of *Magic*'s greatest battle is upon us! Elesh Norn and her Phyrexian army have finally invaded the Multiverse, breaching countless planes. Can the remains of the Gatewatch turn the tide as the Phyrexian hordes threaten to assimilate or destroy everything in their path? The fate of all planes is at stake.
 
 It's time to join the rest of the Multiverse in this climactic battle touching every plane you've ever known and loved. Your first look at [*March of the Machine*](https://web.archive.org/web/20230219000000/https://magic.wizards.com/products/march-of-the-machine) is here.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-y3G-nFhN0I">First Look at March of the Machine | #MCPhilly</a>
 
 ![](https://i.ormos.uk/01/1b/011b897b1b02b7f3d4b57b3bcf7540c9e271b040b23df07f9e7626514f7c9424.jpg)
 

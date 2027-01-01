@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 00:10:30+00'
   template: aspx
   sha256: 6300298f3039da68b1172e3d5b64829e31c724780d9100ac2c060937bbe065dd
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/uHQmyMLF4l4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon show off the cards expected to make a big impact this weekend at the Pro Tour, in both Standard and the new Mirrodin Besieged Booster Draft format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uHQmyMLF4l4">Pro Tour Paris 2011: Cards to Watch</a>

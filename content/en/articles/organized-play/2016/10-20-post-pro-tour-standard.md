@@ -57,17 +57,7 @@ archive_source:
   captured_at: '2021-12-06 23:04:14+00'
   template: drupal
   sha256: ff283198e67a0f705a1aca2f4d1976e3206058c1873eeb0abd9ca9a2c858543d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/P6yRHqoG9EQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kg2TdBGOtcY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 That was one heck of a Pro Tour, wasn't it? Out of the over 450 players that came to Honolulu, Hawaii, to take their best shot on *Magic*'s big stage, Shota Yasooka ultimately came out on top to win the title, the trophy, and the $50,000 first-place prize.
 
@@ -82,6 +72,10 @@ Nathan Holt and Shawn Kornhauser's latest project made its debut at Pro Tour *Ka
 The series kicked off with *Enter the Battlefield: Roanoke*, a two-part series looking into the lives of 2016 World Champion Brian Braun-Duin along with Brad Nelson and the crew that plays, tests, and works around *Magic* in Roanoke, Virginia.
 
 You can watch Part 1 and Part 2 below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=P6yRHqoG9EQ">Enter the Battlefield: Roanoke (Part 1)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kg2TdBGOtcY">Enter the Battlefield: Roanoke (Part 2)</a>
 
 # *Kaladesh* Game Day!
 

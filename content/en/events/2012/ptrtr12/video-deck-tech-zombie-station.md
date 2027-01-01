@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-04-10 04:51:32+00'
   template: aspx
   sha256: 1b15862cdfd4620d0eb846092f5c6685b6151d717ab29943cfaf6870c77bc772
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/X4JDUn53bmk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Hall of Famer Raphael Levy discusses his deck choice for the Modern portion of Pro Tour *Return to Ravnica* with Brian David-Marshall. A complete decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X4JDUn53bmk">Pro Tour Return to Ravnica Deck Tech: Zombie Station with Raphael Levy</a>

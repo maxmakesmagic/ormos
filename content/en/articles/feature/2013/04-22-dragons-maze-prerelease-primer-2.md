@@ -59,11 +59,6 @@ archive_source:
   template: aspx
   sha256: f699e7b1f3fef5165327e8898626949396666a8f0241135395935ddf6dbb79d8
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/gZf08OBag4o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -78,8 +73,7 @@ Coming soon to a friendly local game store [near you](https://web.archive.org/we
 
 </div>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gZf08OBag4o">Dragon's Maze Trailer - English</a>
 
 If you've read previous Prerelease Primers you've already noticed that this one started differently from the others, and the reason is because the Prerelease for *Dragon's Maze* is going to be different from the others. My job this time is to walk you through how it is all going to work so you can maximize your enjoyment of the exciting event this coming weekend! 
 

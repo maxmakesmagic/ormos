@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-17 16:16:07+00'
   template: drupal
   sha256: 8dfdacaa2ba2bd9efc0f72b44a55bd7288d00528583d923b7a9143f150b15136
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/3ow88pHcf9U?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Swedish competitor Joel Larsson discusses RG Elspeth with Zac Hill for Pro Tour Journey into Nyx.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3ow88pHcf9U">Pro Tour Journey into Nyx Deck Tech - Joel Larsson with RG Elspeth</a>

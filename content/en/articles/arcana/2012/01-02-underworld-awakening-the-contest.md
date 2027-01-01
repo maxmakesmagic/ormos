@@ -69,11 +69,6 @@ archive_source:
   template: aspx
   sha256: 08d639561f2c5483e4dda8356b4402316f9c03124001be4366538d50bef5a994
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/HicrCZlSRAM?version=3&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: "\n\t\t\t\t\t\tmailto:mymagic@wizards.com"
@@ -88,10 +83,7 @@ There are a lot of Vampires and Werewolves in *Innistrad*. You know what else ha
 
 </div>
 
-  
-
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HicrCZlSRAM">UNDERWORLD AWAKENING 3D - Official Trailer - In Theaters 1.20.12</a>
 
 We've got a little contest that's going to run from January 3, 2012 through January 15, 2012. It's only open to residents of the United States and Canada, except for residents of Quebec. Sorry, Quebec!
 

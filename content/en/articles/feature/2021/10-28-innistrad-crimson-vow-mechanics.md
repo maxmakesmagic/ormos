@@ -74,26 +74,13 @@ archive_source:
   captured_at: '2024-07-16 15:44:58+00'
   template: contentful
   sha256: 663054e0d9b534ca356c685013c726910c395c79b8028920a60ba7dd6bdda54a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XtaS04PQYgc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aImDmgRZPt4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MtmosRxeyuU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The mechanics of [*Innistrad: Crimson Vow*](https://web.archive.org/web/20211028000000/https://magic.wizards.com/en/products/innistrad-crimson-vow) remind me a lot of the upcoming vampire wedding that's got everyone talking: something old, something new, something borrowed, something drenched in blood. Ain't love grand? Let's see what's getting ready to walk down the aisle and into game stores soon.
 
 # Training
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XtaS04PQYgc">Training | First Look: Innistrad: Crimson Vow | Magic: The Gathering</a>
 
 Surviving this world of terror isn't easy for the humans—they have to stay sharp. The new *training* ability represents this focus. Training is a triggered ability that makes creatures stronger when attacking.
 
@@ -107,6 +94,8 @@ Having more trainers doesn't cause training to trigger additional times. Apprent
 
 # Cleave
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aImDmgRZPt4">Cleave | First Look: Innistrad: Crimson Vow | Magic: The Gathering</a>
+
 The life of a *Magic* editor is a glamorous one, and the new keyword *cleave* gives you a taste of that life and the unbelievable bliss of chopping words from cards.
 
 ![Dig Up](https://media.wizards.com/2021/vow/en_tk8cFG8z31.png)![Alt Dig Up](https://media.wizards.com/2021/vow/en_33TrxImZ8Q.png)
@@ -118,6 +107,8 @@ But if you opt to pay the cleave cost rather than the mana cost, you can ignore 
 No matter how you cast a card that has cleave, the resulting spell's color and mana value are both based on the spell's mana cost. Specifically, Dig Up is a green spell with mana value 1, even if you choose to cast it for its cleave cost. As it always has, Innistrad offers you plenty of opportunities to cleave your troubles behind.
 
 # Blood tokens
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MtmosRxeyuU">Blood | First Look: Innistrad: Crimson Vow | Magic: The Gathering</a>
 
 *Innistrad: Crimson Vow* introduces a new predefined token: Blood tokens. Blood tokens are colorless artifact tokens with "{1}, {T}, Discard a card, Sacrifice this artifact: Draw a card."
 

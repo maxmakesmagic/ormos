@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 00:29:26+00'
   template: aspx
   sha256: 26f7396652a188b403e1cf88a07fff386754e6ffcbd36876ca020174465d87ce
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QF9POcLAPbo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall put Pro Tour Dark Ascension into perspective after Brian Kibler cemented his legacy as an all-time great. Kibler defeated fellow Hall of Famer Jon Finkel in an amazing five-game semifinal and Paulo Vitor Damo da Rosa in the finals.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QF9POcLAPbo">Pro Tour Dark Ascension: Day 3 Wrap-up</a>

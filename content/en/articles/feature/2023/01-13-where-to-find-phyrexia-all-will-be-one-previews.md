@@ -58,18 +58,13 @@ archive_source:
   captured_at: '2023-03-12 17:51:34+00'
   template: contentful
   sha256: 7b9d6164abfc283d82e17e36311b2cff5f1dceabb079dc9b24f7f031df6fa306
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/68km5c8JolA
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - 'New Set Debut | Phyrexia: All Will Be One'
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*Phyrexia: All Will Be One*](https://web.archive.org/web/20230113000000/https://magic.wizards.com/en/products/phyrexia-all-will-be-one) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 Tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) on January 17 beginning at 9 a.m. PT (12 p.m. ET) to get your first deep dive into the cards, mechanics, and big reveals of *Phyrexia: All Will Be One* ahead of the global release February 10!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=68km5c8JolA">New Set Debut | Phyrexia: All Will Be One | Elesh Norn, Compleated Planeswalkers, New Mechanics</a>
 
 This page will help you follow along with everything coming by giving you the outlets where upcoming *Phyrexia: All Will Be One* previews are planned on each day. The goal is to help you find what you're looking for every day and avoid engaging in previews if you choose.
 

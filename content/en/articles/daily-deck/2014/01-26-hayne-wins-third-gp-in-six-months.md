@@ -49,21 +49,6 @@ archive_source:
   template: drupal
   sha256: 8b7abc6dc53fa2bf9d9e4b55e7532e258f470022debba0a931f7b46b01cc6018
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/rI31VjACcpk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/AL5qKwCv0Pk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/iaibMkWknms
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,13 +90,11 @@ Sperling, MattRuprecht, AdamSundholm, PeterHwang, EugeneHayne, AlexanderVasovski
 
 <table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rI31VjACcpk">Grand Prix Vancouver 2014 Finals: Alexander Hayne vs. Peter Sundholm (Standard)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AL5qKwCv0Pk">Grand Prix Vancouver 2014 Semifinals (Standard)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iaibMkWknms">Grand Prix Vancouver 2014 Quarterfinals (Standard)</a>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Vancouver provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Brian David-Marshall, Rashad Miller, and Garth Avery. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqi3tJmo_IvhYTnhbPrz79_8">ggslive's YouTube page</a>.</td></tr></tbody></table>
 

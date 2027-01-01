@@ -66,11 +66,8 @@ archive_source:
   captured_at: '2021-12-01 15:51:27+00'
   template: drupal
   sha256: d7277ab75924126b2dc24714b7afd7b3030772e7edf290f7635ca80613d3c59b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/5bhAXuDg7MA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Over the weekend, we debuted the gameplay trailer for ***Magic** 2015—Duels of the Planeswalkers* over on Gametrailers.com. It offers a first look at [new features](/en/articles/arcana/2014/04-11-magic-2015duels-of-the-planeswalkers), improved gameplay, and a far more frightening AI—not to mention the terrifying visage of Garruk hunting bigger game: You.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5bhAXuDg7MA">Magic 2015—Duels of the Planeswalkers Game-Play Trailer</a>

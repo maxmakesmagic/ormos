@@ -69,22 +69,7 @@ render_recovery:
   occurrences: 4
 - code: unsupported_embedded_media
   element: iframe
-  target: //www.youtube.com/embed/4VOYLVfeuHE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=e1f43a7f7a/height=550/width=610
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/eMkWkvKWQbI?list=PL3rP64NRtmbgPeV8jlUwjCxiG_RgUYwqg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/S3C_bJkeJ9w?list=PL3rP64NRtmbgl-GMxi3ZBBZyoj-0LtAc4
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
@@ -95,7 +80,7 @@ render_recovery:
 
 With so much on the line as the Pro Tour season concluded, Craig Wescoe defeated Dusty Ochoa in the Finals of Pro Tour *Dragon's Maze* here in San Diego. Wescoe's Green-white Tokens deck featuring Voice of Resurgence powered him to a 3-0 win and a Pro Tour title, and with it a seat at the **Magic** World Championship and Platinum status in the Pro Players Club. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=DMXKiZtDIhc">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=E7EwgJbjDZM">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=IqSh-L6bzkI">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbgl-GMxi3ZBBZyoj-0LtAc4">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=4VOYLVfeuHE">Pro Tour Dragon's Maze - Sunday Wrap-Up</a>                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=DMXKiZtDIhc">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=E7EwgJbjDZM">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=IqSh-L6bzkI">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbgl-GMxi3ZBBZyoj-0LtAc4">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Believed to be heavy underdog based on deck archetypes, Wescoe's blisteringly fast starts and ability to recover from Ochoa's Supreme Verdicts due to the Voice of Resurgence and Advent of the Wurm overwhelmed Ochoa and his Blue-black-white Control deck. 
 
@@ -135,4 +120,4 @@ In addition, all 16 slots for the [**Magic** World Championship](/en/events/2013
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>TOURNAMENT CENTER VIDEO PLAYLISTS</h3>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>DECK TECHS</b>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <b>TOURNAMENT UPDATES</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>TOURNAMENT CENTER VIDEO PLAYLISTS</h3>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>DECK TECHS</b>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <b>TOURNAMENT UPDATES</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=eMkWkvKWQbI&amp;list=PL3rP64NRtmbgPeV8jlUwjCxiG_RgUYwqg">Pro Tour Dragon's Maze Deck Tech: Selesnya Aggro with Craig Wescoe</a>        &#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=S3C_bJkeJ9w&amp;list=PL3rP64NRtmbgl-GMxi3ZBBZyoj-0LtAc4">Pro Tour Dragon's Maze - Day 1 Round 1</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

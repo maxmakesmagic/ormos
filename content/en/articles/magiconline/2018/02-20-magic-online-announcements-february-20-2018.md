@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-15 12:21:35+00'
   template: drupal
   sha256: 8dd62ffcd6fb650aef0ea87b9cc7fdb3075aed551fedb114365e8174317f70de
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -134,6 +129,8 @@ If you've never watched one before, Streamer Showdowns consist of two eight-play
 With two exciting weeks already on the books, Team Modern Super League is in full swing. Among many highlights, we've already seen the first activation of [Jace, the Mind Sculptor](https://web.archive.org/web/20180220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) in the new era of Modern! Spoiler alert: it's a pretty good *Magic* card.
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 * * *
 

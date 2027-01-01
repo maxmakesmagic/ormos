@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 800dc935a7f35e1573717aed66c777a405dbb0b4dabd7be249fffbe0ab4aa5a6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XJhh0fBgzCc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ More Dana Fischer stories have now reached local papers! I love local papers. I'
 1.  [*Magic* RPG! │ *Magic*: Shandalar #1](https://www.youtube.com/watch?v=XJhh0fBgzCc) │ ProJared Plays!
 
 Many old players (like myself) have some very fond memories of Shandalar, the original *Magic* digital game. ProJared was one of those players, so he fired up the game and played for about 30 minutes. If it scratches your nostalgia itch, I highly recommend watching.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XJhh0fBgzCc">Magic RPG! │ Magic: Shandalar #1 │ ProJared Plays!</a>
 
 1.  [Friday Night *Magic* and Superior Burning Coco 2.0](https://collected.company/2017/07/18/friday-night-magic-superior-burning-coco-2-0-140/) | Masters of Modern | Ben Bateman and Alex Kessler
 

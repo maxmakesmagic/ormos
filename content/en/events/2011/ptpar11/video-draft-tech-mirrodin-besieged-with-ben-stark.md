@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 00:02:20+00'
   template: aspx
   sha256: 7c0ec6b700ec55ebc0d7eeacdffbef4c758a811e160ea96a49d4e65c26636c80
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/hsu8AaP7PTk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon gets the lowdown on drafting *Mirrodin Besieged* from Ben Stark, who finished his first draft pod 3-0. That capped an 8-0 Day One for Stark, who sits atop the standings. You can see Ben's picks in the [Draft Viewer](https://web.archive.org/web/20110210000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2_10_2011_1&player=3&pack=1&pick=1&showpick=false&alwaysshowpick=false).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hsu8AaP7PTk">Pro Tour Paris Draft Tech: Mirrodin Besieged with Ben Stark</a>

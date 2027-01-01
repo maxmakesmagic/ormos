@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c210d40ba7dc2956d14a4604fa2f3c345005262e5675f90cbf7bfd2e1f861658
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wC98RS2YvJk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Now, back to the Update.
 1.  [How to Play Planechase: A Multiplayer Variant of *Magic: The Gathering*](https://www.youtube.com/watch?v=wC98RS2YvJk) | Tolarian Community College | The Professor
 
 In case you missed [my recent article on *Planechase Anthology*](/en/articles/feature/2016/11-14-planechase-anthology-a-celebration-of-magics-history), the Professor has a video to help prime you on Planechase as a format as well as what to expect from the launch of *Planechase Anthology* this Friday. If you've never played a game of Planechase, don't miss this!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wC98RS2YvJk">How To Play Planechase - A Multiplayer Variant Of Magic: The Gathering</a>
 
 1.  [Commander VS: Community Outreach!](http://www.starcitygames.com/article/34088_Commander-VS-Community-Outreach.html) | StarCityGames.com | Justin Parnell and Stephen Green
 

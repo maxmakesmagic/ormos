@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-09 09:04:33+00'
   template: aspx
   sha256: 1b302a28f09724bc03b61babfd2192a5cf3f5813e5d3aa109743bf91c08813ef
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/a9mrMU443S0&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Marshall Sutcliffe commentate on Bob Maher' draft for day 2 of Pro Tour *Dragon's Maze*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=a9mrMU443S0">Pro Tour Dragon's Maze - Day 2 Draft with Bob Maher</a>

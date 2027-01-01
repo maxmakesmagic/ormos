@@ -49,16 +49,6 @@ archive_source:
   template: drupal
   sha256: 294c863052a3478a5520e857b98f521911ef043b62fa23c51e120fcdbc22639c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/g_miablHvIU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/HUxoebNvfMI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,11 +90,9 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
 <table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g_miablHvIU">Grand Prix Barcelona 2014: Final (Team Draft)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HUxoebNvfMI">Grand Prix Barcelona 2014: Semifinals (Team Draft)</a>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Barcelona provided by Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td></tr></tbody></table>
 

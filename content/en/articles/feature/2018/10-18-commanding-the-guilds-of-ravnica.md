@@ -66,37 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:31+00'
   template: contentful
   sha256: 9838e8122a68f880dc9552389bfb66d7842095e25f34cea384a8fa6bb65e7ece
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ebnpInDt81k?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Q5Gz1fsacns?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/23c3xy7SGRM?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zi7oyxp8sYM?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Y3W4AXMM6E4?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rxD9vPlqLTI?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 From the martial prowess of the Boros Legion to the information brokerage of House Dimir, the five guilds we find in *Guilds of Ravnica* are unique within *Magic*'s history. Each guild has a specific purpose and plan, and each guild operates to maximize their advantages over the other guilds. And each guild is a pair of two colors packed with legendary creatures and powerful spells all their own.
 
@@ -250,6 +220,16 @@ Pick your commander and start building! Starting with awesome options in *Guilds
 
 For even more inspiration (and a few decklists) around *Guilds of Ravnica* commanders, check out some of these creations from the incredible Commander YouTube community:
 
-     
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ebnpInDt81k">Niv Mizzet Parun Commander Deck Tech</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q5Gz1fsacns">Izoni Deck Tech w/ Adam Savidan l The Command Zone 235 l Magic: the Gathering Commander EDH</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=23c3xy7SGRM">Lazav, The Multifarious - A Guilds Of Ravnica EDH / Commander Deck Tech for Magic The Gathering</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zi7oyxp8sYM">Emmara Deck Tech l The Command Zone 236 l Magic: the Gathering Commander EDH</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y3W4AXMM6E4">Tajic Legion's Edge Commander Deck Tech</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rxD9vPlqLTI">Commander VS S13E1: Lazav vs Izoni vs Emmara vs Aurelia [EDH]</a>
 
 May your guild always prevail!

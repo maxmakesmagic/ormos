@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 12:14:30+00'
   template: aspx
   sha256: 1912d2806636b062726f17171664ce86e7caa067bae9c820622475f2ee4d2081
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Q446m0wXK8E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Along with the main World Championships here in Rome, the Magic Online World Championship is happening every day. Anssi Myllymäki, the co-leader after two days, talks about his experiences at Worlds in his first time at the Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q446m0wXK8E">Worlds 2009: Magic Online Championship Update</a>

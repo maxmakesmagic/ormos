@@ -183,11 +183,6 @@ render_recovery:
   - Grindstone
   - Sea Sprite
   occurrences: 157
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/izixSmY0_4o
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/2a/ee/2aeea2ed74e04af10593fa721db2088b851dbae61e82bc6a66c6497bbfd145dd.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Randy Buehler</b>&#10;      </td>&#10;      <td rowspan="7">Debuted on the Pro Tour with a victory in Chicago ... The Voice of the Pro Tour webcasts ... Finished in the top 16 in five of his 12 career Pro Tours ... 1998 Rookie of the Year ... Founding member of Team CMU ... Head of <b>Magic</b> R&amp;D at Wizards of the Coast for five years ... Closely associated with counter-based blue decks such as Forbidian, Draw-Go, and CounterPhoenix.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2007</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Seattle, Washington, USA</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Chicago 1997</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Career winnings: <b>$51,710</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>126 </b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -659,6 +654,8 @@ Listed below are notable decklists from Randy Buehler's Pro Tour career.
  
 
 ### Hall of Fame: Randy Buehler
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=izixSmY0_4o">Hall of Fame Class of 2007: Randy Buehler</a>
 
 Members of the **Magic** community share their memories of Randy Buehler on his induction into the Pro Tour Hall of Fame.
 

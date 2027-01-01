@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2017-04-14 14:37:46+00'
   template: drupal
   sha256: 12f24dec724e8d2c4ae5ce170f12c3754fd186a2b3e8809b91b7a4fc05e066f9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XiUSzdpqd-8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Hall of Famer Raphaël Lévy shows off his crazy Blue-Red Emerge deck that doesn't play *Magic* the way we're used to.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XiUSzdpqd-8">Pro Tour Kaladesh Deck Tech with Raphael Levy: Blue-Red Emerge</a>

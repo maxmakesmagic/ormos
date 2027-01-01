@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2018-04-15 08:39:28+00'
   template: drupal
   sha256: 5504cb6b5a33a4a8eaf464cee56702ed62c6eecc1304f709a348c607e2421a74
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/C0A09LMiI-o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Graham has all of these packs to crack, but no one to crack them with. How many packs would a pack-cracker crack if a pack-cracker could Winston Draft?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=C0A09LMiI-o">Friday Nights: Two in the Queue</a>

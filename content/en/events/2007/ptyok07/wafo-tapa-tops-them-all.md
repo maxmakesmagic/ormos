@@ -51,11 +51,6 @@ archive_source:
   template: aspx
   sha256: 0f5d2994bc76546b955e4e4b4ddcee3bedae87e02b9f6f54a7fbbdb19f428922
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9PguwBhwjZo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -70,7 +65,7 @@ render_recovery:
 
 ![](https://i.ormos.uk/9b/f8/9bf84da7fc6db938f66a32d9cdde43e6240f7bfa6757a3ad47c3a46fa1ba178d.jpg)
 
-<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;</div></td></tr><tr><td>Randy and BDM conclude the coverage from a star-studded Sunday at Pro Tour-Yokohama.<br>&#10;&#10;<li><a href="/en/events/2007/ptyok07/pro-tour-yokohama-video">Yokohama Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li>&#10;<hr>&#10;&#10;&#10;<div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="https://media.ormos.uk/40/4e/404e860e6ab07cbeb161941abd5e48b258cc7cf65d20b4ac6b55f3d020b55ef3.mp4">Finals</a> (94.9 MB zip)</li>&#10;&#10;&#10;<li><a href="https://media.ormos.uk/ec/f7/ecf75df44fa57ba26de4cf393718295b306d8b3205f73491824350b476c8fb9d.mp4">Semifinals</a> 150 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/12/68/12684ef5e7dbc91971e8171d57ccee2f76a7d046cb1d4dbe8fad2d7c38343c86.mp4">Quarterfinals</a> (131 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/7c/fa/7cfa096e9457621eeeedd6127b3f30fff5f3a319b72f87d038dd82877779d539.mp4">Prelude to the Top 8</a> (22 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/e6/6b/e66b02d3af9d57be68f6bc29c971e8116e8e666065512e66074d18909661644e.mp4">Future Sight Slide Show</a> (30 MB zip)</li>&#10;</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<div><b>VIDEO: TOURNAMENT CENTER</b></div></td></tr><tr><td><div>&#10;&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=9PguwBhwjZo">Pro Tour-Yokohama 10: Day Three Wrap</a></div></td></tr><tr><td>Randy and BDM conclude the coverage from a star-studded Sunday at Pro Tour-Yokohama.<br>&#10;&#10;<li><a href="/en/events/2007/ptyok07/pro-tour-yokohama-video">Yokohama Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li>&#10;<hr>&#10;&#10;&#10;<div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="https://media.ormos.uk/40/4e/404e860e6ab07cbeb161941abd5e48b258cc7cf65d20b4ac6b55f3d020b55ef3.mp4">Finals</a> (94.9 MB zip)</li>&#10;&#10;&#10;<li><a href="https://media.ormos.uk/ec/f7/ecf75df44fa57ba26de4cf393718295b306d8b3205f73491824350b476c8fb9d.mp4">Semifinals</a> 150 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/12/68/12684ef5e7dbc91971e8171d57ccee2f76a7d046cb1d4dbe8fad2d7c38343c86.mp4">Quarterfinals</a> (131 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/7c/fa/7cfa096e9457621eeeedd6127b3f30fff5f3a319b72f87d038dd82877779d539.mp4">Prelude to the Top 8</a> (22 MB zip)</li>&#10;&#10;<li><a href="https://media.ormos.uk/e6/6b/e66b02d3af9d57be68f6bc29c971e8116e8e666065512e66074d18909661644e.mp4">Future Sight Slide Show</a> (30 MB zip)</li>&#10;</td></tr></tbody></table>
 
   
   

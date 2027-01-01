@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2013-07-06 07:42:54+00'
   template: aspx
   sha256: 067a97b30f938b3e50b5285befae1b9418ec93a4a6d1faec0be3d31606fffe5a
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Vyd2wG1rtQU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Riding an 18-match winning streak in Pro Tours, Luis Scott-Vargas shares his Black-White Tokens deck that he's playing in the Standard portion of Kyoto.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vyd2wG1rtQU">Pro Tour-Kyoto Deck Tech: Black-White Tokens</a>

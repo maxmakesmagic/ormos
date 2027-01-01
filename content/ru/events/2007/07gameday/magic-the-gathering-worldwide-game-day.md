@@ -43,16 +43,13 @@ archive_source:
   captured_at: '2008-04-28 23:41:22+00'
   template: classic_asp
   sha256: 1bb29123bcc0c999e8e30401401f4048a49c04428551998df0ac6ed33091b21d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lO-DBKJMeA4
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
 ![](http://www.wizards.com/magic/images/tournamentcenter/2007/10E_RU.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lO-DBKJMeA4">Magic Game Day: July 14, 2007</a>
 
 *   ### Первыми начните играть *Десятой Редакцией*!
 

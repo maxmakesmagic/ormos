@@ -89,12 +89,7 @@ archive_source:
   captured_at: '2022-10-04 04:15:32+00'
   template: drupal
   sha256: 9904899b40eb99b1fb6dfd7c40b1d45e4642af4ad73e01f3bb0788d94ad9a6db
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wx8ucqZFhZY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The *Magic Online* *Eldritch Moon* Prerelease is this weekend, and maybe it's the biology-warping Eldrazi titan talking, but one Prerelease just isn't going to be enough! If you're torn between going all in on Zombies or are trying to find a way to meld more rat people in a given game, multiple Prereleases can ensure that no strategy is left unexplored. Prerelease from the comfort of your own home on *Magic Online* July 29–August 1 and get in more Prereleases than a Chittering Host has rats!
 
@@ -113,6 +108,8 @@ Coax from the Blind Eternities | Art by [Jaime Jones](https://web.archive.org/we
 # LEARNING THE CLIENT
 
 Once you've coaxed *Magic Online* from the Blind Eternities, next up is familiarizing yourself with the client. In the below video, *Magic* streamer and commentator Gaby Spartz walks players through *Magic Online*, from signing up to finding games to play.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wx8ucqZFhZY">Introduction to Magic Online with Gaby Spartz</a>
 
 After your first few games on *Magic Online*, you might want to learn some of the hotkeys to speed up your matches and avoid mistakes. Check out the list below, and update any of them in-game by navigating from the *Magic Online* Home Scene -> Account -> Input Settings:
 

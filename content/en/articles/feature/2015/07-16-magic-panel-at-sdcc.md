@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2016-04-28 14:56:30+00'
   template: drupal
   sha256: 4fa2395c537f4c6dbeaee1f618da17da865d334b8dcc5a291e0c724fd5956113
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Rm900nN0IgU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Last weekend *Magic* hosted a panel at San Diego Comic-Con featuring Aaron Forsythe, senior director of *Magic* R&D; Jenna Helland, design manager of the *Magic* story team; Jeremy Jarvis, *Magic* senior art director; Liz Lamb-Ferro, manager of *Magic* global brand marketing; and Mark Rosewater, *Magic* head designer. Together, they discussed *Magic Origins*, the future of *Magic* storytelling, and some choice art and story call-outs. 
 
 Check out the full panel below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rm900nN0IgU">Magic: The Gathering San Diego Comic-Con Panel 2015</a>

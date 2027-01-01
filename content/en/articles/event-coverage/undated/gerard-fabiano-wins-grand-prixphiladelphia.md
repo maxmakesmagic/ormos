@@ -123,16 +123,6 @@ render_recovery:
   labels:
   - Thirst for Knowledge
   occurrences: 8
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aFRZKsSePLU
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/nxeVlod3GXI
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Tallowisp')
@@ -1030,14 +1020,13 @@ Congratulations to Gerard Fabiano the 2008 Grand Prix-Philadelphia champion!
 
     *By Evan Erwin*
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aFRZKsSePLU">Grand Prix: Philadelphia Deck Tech w/ Tom Lapille</a>
 
 *   **March 15th – Patrick Chapin's Vendilion Counterbalance**
 
     *By Evan Erwin*
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nxeVlod3GXI">Grand Prix: Philadelphia Deck Tech w/ Patrick Chapin</a>
 
 *   **Quarterfinals: Rocking the Wisp**
 

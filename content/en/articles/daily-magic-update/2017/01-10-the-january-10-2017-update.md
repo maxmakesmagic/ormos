@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: b07a28c4cab8dd991858c37f9ab095db4939d5716be075e9d185876b58374037
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hdKPq4kY_ao
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SVSK48Rv2CA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +80,8 @@ Groans, screams, cries, freak-outs, and questions are on Wedge's mind as he cove
 
 At any rate, check out Wedge's take here.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hdKPq4kY_ao">INSANE MTG News: Banned and Restricted Announcement for Magic: The Gathering – MTG!</a>
+
 1.  [TCGPlayer Tackles the Announcement](http://magic.tcgplayer.com/) | Seth Manfield and Corbin Hosler
 
 TCGPlayer got up two different reactions to the Monday announcement, [one from Manfield](http://magic.tcgplayer.com/db/article.asp?ID=13725&writer=Seth+Manfield&articledate=1-10-2017) and one from Hosler. Manfield's is a pretty straightforward take on what each of the bannings means and why they were made. It's not too dissimilar from what Sperling had to say, actually. [Hosler's](http://magic.tcgplayer.com/db/article.asp?ID=13724&writer=Corbin+Hosler&articledate=1-10-2017) goes a bit deeper and maybe puts on its tinfoil hat a bit, dissecting not the individual cards, but the bannings in the larger picture and what it means for *Magic*.
@@ -107,6 +99,8 @@ Bonus podcast! Chapin and Flores talk about the announcement as well as the new 
 1.  [The Comprehensive *Aether Revolt* Prerelease Guide (Fixed)](https://www.youtube.com/watch?v=SVSK48Rv2CA&t=90s) | Strictly Better MTG | Dev
 
 Want to learn about the Prerelease coming up this weekend? This is a great video for learning all about it, and a good companion to the [Prerelease Primer](/en/articles/feature/2017/01-09-aether-revolt-prerelease-primer) you might have missed yesterday in all of the Banned and Restricted hubbub.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SVSK48Rv2CA">Mtg: The Comprehensive Aether Revolt Prerelease Guide (Fixed)</a>
 
 1.  [Aether Revolting](http://manadeprived.com/men-modo-16-aether-revolting/) | Men from Modo | David Savill and Travis Sowers
 

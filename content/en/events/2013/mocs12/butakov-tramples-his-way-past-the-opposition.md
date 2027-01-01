@@ -66,11 +66,6 @@ render_recovery:
   - Craterhoof Behemoth
   occurrences: 1
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fO-qGbXW22Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -94,9 +89,7 @@ Think you have the skills to make it to the 2013 Magic Online Championship? The 
 
 *   [**Round-by-Round Video Archives**](http://www.youtube.com/playlist?list=PLXvWVmmqyaqiynoEHm0PdQBDkK0Bl6h0b)
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fO-qGbXW22Q">Magic Online Championship Finals: "Butakov" vs. "Malteko"</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of the Magic Online Championship provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Rich Hagon, Brian David-Marshall, and Marshall Sutcliffe. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqiynoEHm0PdQBDkK0Bl6h0b">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

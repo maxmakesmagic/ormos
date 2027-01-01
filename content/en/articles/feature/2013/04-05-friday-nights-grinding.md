@@ -58,18 +58,13 @@ archive_source:
   captured_at: '2014-02-19 09:08:15+00'
   template: aspx
   sha256: 846ecb7bdc169c4b2a6316371006c22e1c597c601e69c21300a39bfe3ea642a7
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/TDZ7wdnT__c?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 The [LoadingReadyRun](http://www.loadingreadyrun.com/) crew is back with another episode of Friday Nights! In this episode, Graham and James dive into the **Magic Online** Cube while Alex, Kathleen, and Jeremy try to break their tie in their store's league.
 
 Talk about this series on Twitter with the [#FridayNights](https://twitter.com/search?q=%23FridayNights) hashtag and be sure to follow [@loadingreadyrun](http://www.twitter.com/loadingreadyrun)!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TDZ7wdnT__c">Friday Nights - Grinding</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist!
 

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 738875498a568073fa68933b4dae3be129f991553494fd10983eb54e5de2ac79
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LWOSqsImos8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sfMQdoaiujE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -91,6 +81,8 @@ I don't usually list our own articles here, especially since you can just click 
 
 Just so we're clear, neither The Professor nor Liliana have full knowledge of the set. That said, this is pretty funny.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LWOSqsImos8">Liliana Reacts! Not on Modern Masters box? (Magic The Gathering MTG MM3 Spoiler / Preview Card)</a>
+
 1.  [Modern Masters 2017 Edition Preview!](http://mtg.bigmagic.net/article/2017/02/article/preview/MM3.html.html) | BigMagic.net
 
 It's much easier to show off foreign previews on an English page when they're reprints. This one is pretty flashy.
@@ -112,6 +104,8 @@ The rain in Spain may fall mainly on the plain, but the preview card will be fal
 1.  [Who's the best *Aether Revolt* Commander? Sram, Kari Zev, Rishkar, Yahenni Gameplay](https://www.youtube.com/watch?v=sfMQdoaiujE) l Game Knights #4 | Jimmy Wong and Josh Lee Kwai
 
 Game Knights, for you Commander aficionados out there, is awesome. Slickly produced; full of fun Commander action; and, for this episode, featuring the latest Commanders to join the realm of the 99+1. Jimmy and Josh are joined by Wesley Ruttle and Vinny Truong to see which mono-colored *Aether Revolt* legend reigns supreme.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sfMQdoaiujE">Who's the best Aether Revolt Commander? Sram, Kari Zev, Rishkar, Yahenni Gameplay | Game Knights 4</a>
 
 # What People Are Talking About
 

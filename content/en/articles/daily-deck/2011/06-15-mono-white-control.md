@@ -84,11 +84,6 @@ render_recovery:
   - Revoke Existence
   - Tempered Steel
   occurrences: 27
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Rzg8WiKqSdA?version=3&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Jan Van Nieuwenhove's Mono-White Control</h2>
@@ -156,3 +151,5 @@ render_recovery:
   
 
 While mono-white decks featuring Tempered Steel were the talk of the town headed into [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya), a group of Belgian pros took a different route. Their mono-white deck was a control build that eschewed aggressive artifact creatures for planeswalkers and board-sweepers. This version was played by Jan Van Nieuwenhove, and you can watch a deck tech with his teammate Marijn Lybaert:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Rzg8WiKqSdA">Pro Tour Nagoya Deck Tech: Mono-White Control with Marijn Lybaert</a>

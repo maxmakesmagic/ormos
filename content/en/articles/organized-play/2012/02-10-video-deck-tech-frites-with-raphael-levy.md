@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 514d895b3fdaeea5430278de2bf50bded3edfa91fd1dc527a9ca817e1fac24fa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/7w-dbXMu9q8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Magic Pro Tour Hall of Famer Raphael Levy shows off his Standard deck that he worked on with Emmanuel Vernay, a five-color Re-animator deck that culminates with [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite), [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), and [Wurmcoil Engine](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7w-dbXMu9q8">Pro Tour Dark Ascension Deck Tech: Frites with Raphael Levy</a>
 
 <section class="archive-deck" data-deck id="raphael_levy">
 <h2>Raphael Levy</h2>

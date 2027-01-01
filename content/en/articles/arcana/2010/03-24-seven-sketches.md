@@ -80,11 +80,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9HC50ysFT7E&hl=en&fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -110,3 +105,5 @@ And for another, as sharp-eyed viewers of [Worldwake: A Video Tour](http://tinyu
  
 
 And here’s a video that shows the art being built layer by layer:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9HC50ysFT7E">Admonition Angel Sketches</a>

@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:57:35+00'
   template: contentful
   sha256: 75ebc0582d2888343cdfd0f1b1f65f38cec840bf073682734cad1cce9fd37519
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_CY37FWjqsE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 A chill wind blows, howling through the trees. The last ember of twilight flickers out as you fumble to light your torch. Striking sparks turn from sprays—bursts of light that sputter and quickly fade.
 
@@ -133,7 +128,7 @@ Together, [*Innistrad: Midnight Hunt*](https://web.archive.org/web/2021080500000
 
 Prowling for more information? Check out today's [Weekly MTG](/podcasts/4dbf870eacb89c5df9849cc09a8738ceeeec3bd66ace5e4dfce32b81ab133a86) broadcast and the [*Innistrad: Midnight Hunt* Card Image Gallery](/en/articles/card-image-gallery/2021/09-10-innistrad-midnight-hunt) to find them.
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_CY37FWjqsE">Weekly MTG | Innistrad Sneak Peek</a>
 
 And you won't have to wait long to learn what's next.
 

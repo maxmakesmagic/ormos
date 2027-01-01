@@ -58,31 +58,6 @@ archive_source:
   template: drupal
   sha256: 036a272f7ec1b2d1b3a5b879d232621ff4ff905a7a905460c5ed49f74092c248
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hKrxJj9kHEw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sK2AfNqof4I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cRPmCxmO5Bk?list=PL3rP64NRtmbgNVYFX2F_EJlTfgbVD26LC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nscbrh9x_Ow?list=PL3rP64NRtmbgNVYFX2F_EJlTfgbVD26LC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/C4she6rQmns?list=PL3rP64NRtmbgNVYFX2F_EJlTfgbVD26LC
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -131,6 +106,8 @@ There's also math. Because Frank Karsten.
 
 Innnnn this corner, [Baral, Chief of Compliance](https://web.archive.org/web/20170208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baral%2C+Chief+of+Compliance). He's rude, he's blue, and he's secretly a mage! And in *this* corner, we have [Chandra Nalaar](https://web.archive.org/web/20170208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417683), fiery flame-burning renegade woman! Who wins? You dec—actually, Seiben will let you in on the story of these two old foes going toe to toe.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hKrxJj9kHEw">Baral vs. Chandra - Lore Lesson</a>
+
 1.  [Do You Know Magic: Jace, Part 2](http://www.gatheringmagic.com/didyouknowmagic-02082017-did-you-know-magic-jace-part-2/) | Gathering Magic | Richard Castle and Seiben
 
 While we're talking about Seiben, why not add in another bit of lore content for today from the man with the voice? Written by Richard Castle, this episode of Do You Know Magic goes back to exploring Jace, his history, and his stylish cloak.
@@ -147,9 +124,17 @@ There was a controversial judge call in Round 8 of Pro Tour *Aether Revolt* that
 
 What does it mean to be an Azorius mage? Is it all about annoying everyone around you, preventing them from doing anything, and then casting [Sphinx's Revelation](https://web.archive.org/web/20170208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for a billion? Obviously (says the Azorius mage). But it's about so much more than that (though mostly that). Learn all about what it means to pair blue and white cards together in this third video in the color pie pairings series.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sK2AfNqof4I">MTG – U/W Azorius Philosophy, Strengths, and Weaknesses: A Magic: The Gathering Color Pie Study!</a>
+
 # Inside R&D
 
 1.  In case you missed it, we went Inside R&D on *Aether Revolt* during the Pro Tour. Check out three videos on the story, the characters, and the mechanics, well, right here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cRPmCxmO5Bk&amp;list=PL3rP64NRtmbgNVYFX2F_EJlTfgbVD26LC">Inside R&amp;D Aether Revolt: Story</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nscbrh9x_Ow&amp;list=PL3rP64NRtmbgNVYFX2F_EJlTfgbVD26LC">Inside R&amp;D Aether Revolt: Characters</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=C4she6rQmns&amp;list=PL3rP64NRtmbgNVYFX2F_EJlTfgbVD26LC">Inside R&amp;D Aether Revolt: Mechanics</a>
 
 # Deck of the Day
 

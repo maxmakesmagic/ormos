@@ -77,11 +77,6 @@ archive_source:
   template: contentful
   sha256: 8b4807092981565527227ae92815eef5009e7ec19c1a922ddb62915feeb70266
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fCqxB_WV_rE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: hhttps://mtg.bigweb.co.jp/article/preview/MID
@@ -94,6 +89,8 @@ render_recovery:
 It's time for *Innistrad: Midnight Hunt* previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 On September 2, we'll kick things into high gear with our debut broadcast, featuring Jimmy Wong, Joe Manganiello, and guests from Wizards of the Coast. You can catch the action starting at 9 a.m. PT at [twitch.tv/magic](https://www.twitch.tv/magic) or on [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fCqxB_WV_rE">Prepare for the Harvesttide Festival – Innistrad: Midnight Hunt</a>
 
 This page will help you follow along with everything coming by giving you the outlets we have planned on each day. The goal is to help you find what you're looking for every day and avoid engaging in previews if you so choose.
 

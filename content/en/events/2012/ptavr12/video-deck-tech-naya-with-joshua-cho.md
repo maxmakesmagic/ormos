@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: c3a472c6190f4b6c1b86068f96a9c5cc0124ca8f0370853751352a820d1277e0
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6fvn6hcHL0U&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -87,9 +82,9 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 26
 ---
-Zac Hill talks with Joshua Cho and his Naya build that he and Team StarCityGames.com Blue put together for the Block Constructed portion of Pro Tour Avacyn Restored. 
+Zac Hill talks with Joshua Cho and his Naya build that he and Team StarCityGames.com Blue put together for the Block Constructed portion of Pro Tour Avacyn Restored.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6fvn6hcHL0U">Pro Tour Avacyn Restored Deck Tech: Naya with Joshua Cho</a>
 
 <section class="archive-deck" data-deck>
 <h2>Joshua Cho</h2>

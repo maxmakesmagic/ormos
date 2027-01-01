@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 00:21:15+00'
   template: aspx
   sha256: 4c0e2b8fe781a1e1860c7d21b9611be8b7d70bd766fe1ddad1e3799529b20420
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8tc4dMK38lA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Statistician Rich Hagon and Historian Brian David-Marshall recap the first day at Worlds in San Francisco that featured six rounds of Standard, two rounds of National Team play, and the inductoin of three new Hall of Famers.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8tc4dMK38lA">2011 Worlds: Day One Wrap-up</a>

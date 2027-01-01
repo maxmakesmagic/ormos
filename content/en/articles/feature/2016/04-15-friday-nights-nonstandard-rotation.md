@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-08 19:09:02+00'
   template: drupal
   sha256: 4f306b701d6ff969908f4409af8577d326af1a455d113c037242feb992e8dffc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GaiEZuZhWmA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's post-rotation and Alex is back into brewing for Standard. But with the format so fresh, what's a player to play?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GaiEZuZhWmA">Friday Nights: Nonstandard Rotation</a>

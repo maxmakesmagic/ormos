@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 50a718c1fad607b4b37b0901a4a9dbdf783a26e49e8c7dbb1dd695e765b2d425
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/2y-XwS8K5jI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Orrin Beasley shows off the Esper Control deck that he and his playtest partners have been developing over the last few weeks.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2y-XwS8K5jI">Pro Tour Dark Ascension Deck Tech: Soul Control with Orrin Beasley</a>
 
 <section class="archive-deck" data-deck id="orrin_beasley">
 <h2>Orrin Beasley</h2>

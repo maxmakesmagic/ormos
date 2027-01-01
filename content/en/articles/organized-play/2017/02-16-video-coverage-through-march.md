@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-08-16 17:29:27+00'
   template: drupal
   sha256: fa1e7fa764c9f391899ac70ae4b351d79e897a2887c8d11c66bb984e27ffcbde
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mrdDFHQo2TA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Since Grand Prix Prague at the end of January, we've had three straight weekends of live video coverage from *Magic* tournaments all around the world. We're not close to done with Q1 of 2017, either, because we've got another *seven* weekends in a row where we're bringing you the latest from premier events all over the globe.
 
@@ -112,6 +107,8 @@ In addition to that, this Grand Prix will also be streamed to our Chinese audien
 The *Magic Online* Championship features a different approach to coverage, as Randy Buehler and Athena Froehlich take the reins and bring their Super League model to the biggest event of the year for *Magic Online*! Featuring sixteen fierce competitors and a stacked commentator crew—many of whom will be able to contribute to the coverage remotely—this is one event you won't want to miss!
 
 And if that's not enough to get you hyped up for what's coming in a few weeks, check out this little teaser of what's to come!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mrdDFHQo2TA">Magic Online Championship - March 3-5, 2017 on twitch.tv/magic!</a>
 
 * * *
 

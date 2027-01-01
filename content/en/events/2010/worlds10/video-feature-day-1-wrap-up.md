@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-28 03:38:28+00'
   template: aspx
   sha256: f10bd76c76307cc3d7923b537aa80811f184753d79f66c13ec46e2ffe6d575ae
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/zXVCteCnlPc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon recap the storylines from Day 1 at Worlds, which featured six rounds of Standard, two National Team rounds, a Hall of Fame Induction Ceremony, and four rounds of the Magic Online World Championship.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zXVCteCnlPc">2010 Worlds: Day 1 Wrap-up</a>

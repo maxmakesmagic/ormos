@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 684367b5e9b381388c1038e62f6cbfeaec80663d277d1321c129f432c55a9323
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4nHLS251TcQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Playing in his first Pro Tour, longtime player Tom Dixon introduces his Jund build for the Modern format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4nHLS251TcQ">Pro Tour Philadelphia Deck Tech: Jund with Tom Dixon</a>
 
 <section class="archive-deck" data-deck id="thomas_dixon">
 <h2>Thomas Dixon</h2>

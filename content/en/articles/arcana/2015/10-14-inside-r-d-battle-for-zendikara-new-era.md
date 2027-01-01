@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-03 06:22:36+00'
   template: drupal
   sha256: 60e4af54439702b7654e952a0a7e95e689f5000c683185f543692e5c1b57a120
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vTpv4ZGZ8K8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Go inside R&D and explore the newest set, *Battle for Zendikar*. In the first episode of this edition of Inside R&D, we explore the new era of *Magic* that *Battle for Zendikar* kicks off, and we dive into the key story moments of *Magic*'s latest set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vTpv4ZGZ8K8">Magic: The Gathering - Inside R&amp;D Battle for Zendikar: A New Era</a>

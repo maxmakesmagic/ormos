@@ -66,22 +66,7 @@ archive_source:
   captured_at: '2022-01-19 22:54:09+00'
   template: drupal
   sha256: 6af544b2a8adb8a7ee5173fcd5d40518f84f1d66122d853b9a0c75c662ea7b6e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/_FBlsg1PBZI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Kv7O50FD598
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/RSLCksRhn-s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -93,8 +78,14 @@ Without further ado, here they are!
 
 **Part 1**
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_FBlsg1PBZI">Inside R&amp;D: Journey into Nyx, Part 1</a>
+
 ### **Part 2**
 
-### 
+###
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Kv7O50FD598">Inside R&amp;D: Journey into Nyx, Part 2</a>
 
 ### **Part 3**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RSLCksRhn-s">Inside R&amp;D: Journey into Nyx, Part 3</a>

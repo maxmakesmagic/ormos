@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 09c9c6fdea455648274f82fdb4ca787f7354ad8a82c7d3adb9982b5f4b359491
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/UleH4wxzONA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -99,6 +94,8 @@ What can I say that the headline doesn't already express? It's Commander VS! It 
 1.  [How To Build a Five-Color EDH / Commander Mana Base for *Magic: The Gathering*](https://www.youtube.com/watch?v=UleH4wxzONA) | Tolarian Community College | The Professor
 
 Speaking of Commander, The Professor is here to help you build the trickiest of mana bases—the five-color Commander mana base. If you're new or somewhat new to Commander, the video also contains helpful links to primers to get you started.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UleH4wxzONA">MTG - How To Build a 5 Color EDH / Commander Mana Base for Magic: The Gathering</a>
 
 1.  [Changes to the Canadian Highlander Points List](https://canadianhighlander.wordpress.com/2016/04/27/changes-to-the-canadian-highlander-points-list/#more-1347) | canadianhighlander.wordpress.com
 

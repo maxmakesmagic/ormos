@@ -63,16 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/M_Y-sxFrlOM
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/u_MltCxTvu4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rYs7oz0mlAI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +100,8 @@ For more on this, check out [Rich Stein's article below](#5).
 
 Come for the helpful information about *Magic* Open House, stay for the *Rivals of Ixalan* promo preview. Then also stay because the video is a strong resource for letting players know what Open House is.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=u_MltCxTvu4">MTG - The New Player's Guide To Magic The Gathering Open House</a>
+
 # Also, Read, Watch, or Listen to These
 
 1.  [An Article About Articles About Women in *Magic*](https://www.hipstersofthecoast.com/2017/10/an-article-about-articles-about-women-in-magic/) | Hipsters of the Coast | Rich Stein
@@ -123,6 +115,8 @@ There's been a lot of talk about the Modern banned list lately, so SaffronOlive 
 1.  [Mining Modern – Halloween Special](https://www.youtube.com/playlist?list=PLxg8UAfS2YJZgms9DNotLHzrtJBzG62Tb) | TCGplayer | Corbin Hosler
 
 I'm a simple man—you put Halloween in your title, I'm going to give you a second look. And a third. Probably a fourth as well. In this case, Hosler brought Vampires (the most Halloween-ish of *Ixalan* tribes) to Modern. Stay tuned, because Hosler actually manages to steal a creature with [Captivating Vampire](https://web.archive.org/web/20171030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captivating+Vampire). In Modern. Where all the removal lives.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rYs7oz0mlAI">[MTG] Mining Modern - Halloween Special | Deck Tech</a>
 
 # What People Are Talking About
 

@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2008-06-16 11:25:28+00'
   template: classic_asp
   sha256: 4f0bb78866f001eba22d7d87a0eb82fce3dbeb74bd51dd999ae90eba5ed3eaed
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/t7eURuq9b0E
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -97,8 +92,8 @@ The Top 8 matches are featured, culminating in a complete walkthrough of the fin
 
 ### Game 5 and Awards Ceremony
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=t7eURuq9b0E">Pro Tour-Valencia Finals: Game 5 and Awards Ceremony</a>
+
 [**Video Highlights of All Five Finals Games, Edited by Evan Erwin**](/en/events/2007/ptval07/pro-tour-valencia-video)
 
   

@@ -49,21 +49,6 @@ archive_source:
   template: drupal
   sha256: e6f51ec222c0d4db618ac7eff727248080b279aa6d0280b16a255097eb4354de
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/nMvbDNxbb14
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ivGyUfwT8nQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/E3k7fxQ7jso
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,13 +90,11 @@ Loïc Le BriandMaxime GillesJean-Mary AccartJóse Manuel Fernández CastellóJav
 
 <table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nMvbDNxbb14">Grand Prix Paris 2014 Finals: Javier Dominguez vs. Maxime Gilles (Legacy)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ivGyUfwT8nQ">Grand Prix Paris 2014: Semifinals (Legacy)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=E3k7fxQ7jso">Grand Prix Paris 2014: Quarterfinals (Legacy)</a>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Paris provided by Matej Zatlkaj, Pro Tour Hall of Famer Raphael Levy, Simon Görtzen, Rich Hagon, and Steven Leeming. </td></tr></tbody></table>
 

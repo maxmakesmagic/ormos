@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 00:14:34+00'
   template: aspx
   sha256: c356c2833a23c530c2337037a0efe038e5d91167db9c0ca9e51034d681daf081
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/abV3bZQkfwQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon bring Day 1 of Pro Tour *Dark Ascension* to a close after 11 hours of live video coverage. Samuele Estratti leads the field as the only 8-0 player.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=abV3bZQkfwQ">Pro Tour Dark Ascension: Day 1 Wrap-up</a>

@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-01-25 22:40:50+00'
   template: drupal
   sha256: e5a370f846b61dfa592b6f4e904606bbb4126f85b2e1dbb01b4d6e92b5763367
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/aCJu5YBlFQc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill interviews Caleb Durward on his Black-white Tokens deck that he's playing in the Modern portion of Pro Tour Return to Ravnica. A full decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aCJu5YBlFQc">Pro Tour Return to Ravnica Deck Tech: Black-white Tokens with Caleb Durward</a>

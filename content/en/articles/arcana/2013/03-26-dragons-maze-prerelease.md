@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2014-05-11 08:54:44+00'
   template: aspx
   sha256: 97ee8553b0b01afccd8ba53f84494a72cfabc254811658a3e4d2efb40ee19acb
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/gZf08OBag4o?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -84,6 +79,8 @@ At PAX East 2013 this past weekend, we announced the *Theros* block, but the mai
   
 
 And we unveiled the awesome *Dragon's Maze* trailer:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gZf08OBag4o">Dragon's Maze Trailer - English</a>
 
 So let's look at the *Dragon's Maze* Prerelease! I don't want to dive too deep into it but it's going to be the final event for the *Return to Ravnica* block, and since it is a bit different from the previous two we want to make sure you all are prepared for what you're getting into!
 

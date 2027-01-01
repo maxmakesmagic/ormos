@@ -317,11 +317,6 @@ render_recovery:
   - Oust
   - Sun Titan
   occurrences: 320
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/WACZly6O3iM=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/f0/39/f039f3ff330b6979df2f27ed84190941d942e8c41f85b96802d842e23cfc6baf.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Paulo Vitor Damo da Rosa</b>&#10;      </td>&#10;      <td rowspan="7">Nine Pro Tour Top 8 appearances highlighted by win at Pro Tour San Juan 2010 ... Finished in the Top 10 of the Player of the Year Race five times ... Made the Top 8 in 12 Grand Prix, including win at Singapore 2011 ... The first South American player to be enshrined in the Pro Tour Hall of Fame ... A key figure in the Channel Fireball superteam and popular columnist.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2012</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Porto Alegre, Brazil</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>2003 World Championships</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>369</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1182,7 +1177,7 @@ Listed below are notable decklists from Paulo Vitor Damo da Rosa's Pro Tour care
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WACZly6O3iM">Pro Tour Hall of Fame 2012: Paulo Vitor Damo da Rosa</a>
 
 *   [Pro Tour Charleston 2006 Finals: Kajiharu80 vs. Raaala Pumba](https://media.ormos.uk/2a/a3/2aa36822ab8fc8951fad9fec896c74733ce25e72f4e30a821981394d9d66212f.mp4) (69 MB WMP zip)
 *   [Pro Tour Charleston 2006 Semifinal: Raaala Pumba vs. Big Timing with Big Oots](https://media.ormos.uk/96/7a/967a60a24ff1bac148c7f1a8615b90e93dabb3aeb26cbf3df6af259e970df85b.mp4) (44 MB WMP zip)

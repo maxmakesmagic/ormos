@@ -77,12 +77,7 @@ archive_source:
   captured_at: '2012-02-29 05:38:27+00'
   template: aspx
   sha256: 3a26aa2df9048b73d090a061e0cc8030752a766a5c7ffbf1c51c17656d27ba67
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/190mbXY4En0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -91,6 +86,8 @@ Lorwyn is an idyllic world where nature thrives in its most pristine state. The 
 </div>
 
 —but they are consumed with *rivalry*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=190mbXY4En0">Magic: The Gathering: Lorwyn Preview</a>
 
 **Magic**'s *Lorwyn* set hits a store near you on the [weekend of October 12-14](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4). Be sure to mark your calendar for the release events going on that weekend, where you can get your hands on the set, play some *Lorwyn* sealed and/or booster draft, pick up a promo foil, and compete for store prizes. 
 

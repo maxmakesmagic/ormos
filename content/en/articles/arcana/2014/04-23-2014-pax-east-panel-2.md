@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-04-27 05:28:11+00'
   template: aspx
   sha256: 3f3dd63d51944da89d747485026cc78a7ff69d04d3f2489f08f51f132c34d621
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/iYxJ9S8CL0M
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/24/33/24330a6686d9800ed2b5b1a128a3c7d4249c60a227480d34c974b85ef99100f7.jpg) 
 
@@ -75,8 +70,9 @@ Here is the recording of our panel from PAX East! The panel took place on Saturd
 
 </div>
 
-  
- ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iYxJ9S8CL0M">PAX East Magic Panel</a>
+
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

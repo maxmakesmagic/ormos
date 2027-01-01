@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-05-25 00:04:37+00'
   template: drupal
   sha256: 8b1d57de2fb525ed24437bfac20d40ffd089549165afe45c29567e1feb628d6a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/8V4nYRxG1G8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Director of R&D Aaron Forsythe traveled to PAX Australia to celebrate *Magic*'s present and announce secrets from its future.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8V4nYRxG1G8">PAX Australia Magic Panel</a>

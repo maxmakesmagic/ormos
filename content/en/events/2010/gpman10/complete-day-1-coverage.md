@@ -156,11 +156,6 @@ render_recovery:
   - Borderland Ranger
   - Bituminous Blast
   occurrences: 283
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/e695k_5SUBY&hl=en_US&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>EVENT COVERAGE</b>&#10;    </td>&#10;    <td>&#10;      <b>TWITTER</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <ul>&#10;        <br>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#11">Quick Question</a>: <div>Are you Team Ulamog, or Team Emrakul?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#10">Feature Match Round 9</a>: <div>Brian Kibler vs Shouta Yasooka</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#9">Quick Question</a>: <div>Will you be doing any sightseeing while you’re here in Manila?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#8">Feature Match Round 6</a>: <div>Sam Black vs Ding Leong</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#7">Quick Question</a>: <div>What is the best deck in Standard?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#6">Saturday, 5:45 p.m.</a>: <div>Kibler and Black talk Twitter</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#5">Feature Match Round 6</a>: <div>Cheyenne Batnag vs Shouta Yasooka</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#4">Quick Question</a>: <div>Is Paulo Vitor Damo da Rosa the next Kai Budde/Jon Finkel?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#3">Feature Match Round 4</a>: <div>James Porter vs Hao-Shan Huang</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#2">Quick Question</a>: <div>What is the best card in Standard?</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Ray &quot;blisterguy&quot; Walkinshaw</i>&#10;          </div>&#10;          <a href="#1">Saturday, June 12: 10:13a.m.</a>: <div>Grand Prix Trial Decklists</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/manila10/grand-prixmanila-event-information">Info</a>: Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -621,6 +616,8 @@ Shouta Yasooka defeats Cheyenne Batnag 2 – 0
 *   **Saturday, 5:45 p.m. – Video: Kibler and Black talk Twitter**
 
     *by Ray "blisterguy" Walkinshaw*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e695k_5SUBY">Kibler and Black talk Twitter</a>
 
 * * *
 

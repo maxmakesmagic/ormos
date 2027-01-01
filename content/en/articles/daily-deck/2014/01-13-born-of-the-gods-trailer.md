@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-01-23 02:19:28+00'
   template: drupal
   sha256: 65aaa2151dfc218d9d6b66c62f8aa554a2328211038fd0a0ee1b243fb544c6e1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/SfHuYo9Hw1Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -70,7 +65,7 @@ Today we begin the roll out for **Magic**'s next set: *Born of the Gods* and wit
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SfHuYo9Hw1Q">Born of the Gods English Trailer</a>
 
 *   [Kinder der Götter](http://www.youtube.com/watch?v=nRD59TvZtfg) (Deutsch)
 *   [Порождения Богов](http://www.youtube.com/watch?v=ZM6dht4npbE) (Русский)

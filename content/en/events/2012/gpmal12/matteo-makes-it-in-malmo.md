@@ -59,11 +59,6 @@ archive_source:
   sha256: a65df2bd4676a9b04cfc365f5981176592530dd286268a0e8bf146fbee2be66b
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lbu1ZZ2rpg4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -238,8 +233,7 @@ It's been an amazing weekend, but this tournament has been decided. Congratulati
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td>&#10;    </td><td>Semifinals </td>&#10;    <td>&#10;    </td><td>Finals </td>&#10;    <td>&#10;    </td><td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>Jasper Grimmer</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Soren Larsen <br> 2-1</td>&#10;    <td>&#10;    </td><td>&#10;    </td><td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>Soren Larsen</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Oscar Almgren <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>Jon Westberg</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Oscar Almgren <br> 2-0</td>&#10;    <td rowspan="5">&#10;    </td><td rowspan="5">Matteo Versari <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>Oscar Almgren</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>Matteo Versari</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Matteo Versari <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>Samuele Estratti</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Matteo Versari <br> 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>David Hylander</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Pere Llimos Muntal <br> 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>Pere Llimos Muntal</td>&#10;    <td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lbu1ZZ2rpg4">Grand Prix Malmo Finals: Oscar Almgren vs. Matteo Versari</a>
 
 * * *
 

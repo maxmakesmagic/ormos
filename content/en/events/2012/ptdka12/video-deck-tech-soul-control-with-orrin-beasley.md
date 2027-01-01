@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 56bdd99da12ef5269d73d78d902bd45590f2fd7c0382aab8baaba7e6c3c846f9
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2y-XwS8K5jI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -92,9 +87,9 @@ render_recovery:
   - Sword of Feast and Famine
   occurrences: 30
 ---
-Orrin Beasley shows off the Esper Control deck that he and his playtest partners have been developing over the last few weeks. 
+Orrin Beasley shows off the Esper Control deck that he and his playtest partners have been developing over the last few weeks.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2y-XwS8K5jI">Pro Tour Dark Ascension Deck Tech: Soul Control with Orrin Beasley</a>
 
 <section class="archive-deck" data-deck>
 <h2>Orrin Beasley</h2>

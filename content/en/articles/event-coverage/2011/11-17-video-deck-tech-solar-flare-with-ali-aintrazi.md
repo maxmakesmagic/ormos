@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-11 15:18:58+00'
   template: drupal
   sha256: f438878b52e5a1d69d4184f9a07eb11a84cd9a0147839a5bed14f807d78f51e6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/Y3DwgLIVBiU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 United States National Champion Ali Aintrazi shows off his Standard deck for Day One at the Magic World Championships. Aintrazi's deck features many control elements and plenty of ways to use his graveyard like a second hand of cards. A complete decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y3DwgLIVBiU">2011 Worlds Deck Tech: Solar Flare with Ali Aintrazi (Standard)</a>

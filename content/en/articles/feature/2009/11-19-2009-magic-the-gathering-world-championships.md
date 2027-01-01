@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: acd0d28d1a783359aa727cc6edff84b9dc123592761f702077e8c1403cb8df06
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/pgH-XdF9W8g&hl=en&fs=1&rel=0&hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:helene.bergeot@wizards.com
@@ -93,7 +88,7 @@ The 2009 World Championships will be held November 19-22 at the [Palazzo Dei Con
 
   
 
-<table><tbody><tr><td>&#10;						&#10;						<h2>2008 Worlds Opening Ceremonies and Hall of Fame Induction</h2>&#10;					</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=pgH-XdF9W8g">2008 Worlds Hall of Fame Induction Ceremony</a>						&#10;						<h2>2008 Worlds Opening Ceremonies and Hall of Fame Induction</h2>&#10;					</td></tr></tbody></table>
 
 ### Tournament Information
 

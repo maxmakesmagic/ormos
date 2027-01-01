@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 41eb24fbce457c7583e3df47330c5e628f0c743f860cd9ffc1e7d259d865b0b7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QITS4HTTnU4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -140,6 +135,8 @@ Whew. And with that, our month of announcements comes to an end. We announced [*
 With nearly a year under their belt, Strictly Better MTG is a deck tech–heavy YouTube channel that's perfect for players looking to learn about decks of all stripes and sizes—from casual [White-Black Allies](https://www.youtube.com/watch?v=ELeUtwzpoMI) decks to fun [Hedron Alignment](https://www.youtube.com/watch?v=-nV25qqSjOA) decks to spikey [Bant Company](https://www.youtube.com/watch?v=XFBPr8TlAm0) lists.
 
 Their latest is a cool video posted just this weekend about their Top 5 favorite decks of all time. Check it out below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QITS4HTTnU4">Mtg: Top 5 Favorite Magic Decks of All Time</a>
 
 # Deck of the Day
 

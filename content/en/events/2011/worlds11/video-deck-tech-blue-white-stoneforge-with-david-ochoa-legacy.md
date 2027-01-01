@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: ee3d1b6cb55756ed64e538c36cda13af953180b338498ee96309f5d544e3e4fc
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/aNYO6ori5Jo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -92,9 +87,9 @@ render_recovery:
   - Wrath of God
   occurrences: 31
 ---
-US National Team member David Ochoa shows off his Legacy deck used in the three-person team rounds at Worlds. With such a huge card selection to pick from, Ochoa focused on the best blue and white cards throughout the history of the game. 
+US National Team member David Ochoa shows off his Legacy deck used in the three-person team rounds at Worlds. With such a huge card selection to pick from, Ochoa focused on the best blue and white cards throughout the history of the game.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aNYO6ori5Jo">2011 Worlds Deck Tech: Blue-white Stoneforge with David Ochoa (Legacy)</a>
 
 <section class="archive-deck" data-deck>
 <h2>David Ochoa - Legacy</h2>

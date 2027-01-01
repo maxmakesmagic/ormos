@@ -69,15 +69,12 @@ archive_source:
   captured_at: '2022-07-02 01:53:48+00'
   template: drupal
   sha256: f0ea047a3aefc99c5176265b2ea74653431fb3ac852a6deeda9c77310680a5bd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/cNnD73NhRoI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 When a season of the **Magic Online** Championship Series ends, Rashad Miller reports on the championship. Don't believe us? Well, season 10 just ended, and here's Rashad!
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cNnD73NhRoI">Magic Online Championship Series Recap: Season 10 (Return to Ravnica Limited)</a>

@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2022-09-25 17:42:50+00'
   template: drupal
   sha256: 6590ca92a3d02c29c3a5ce44b5854ad847c4aed4977de4a784a4eb60236abdc1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/YWsL6DgBsQs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,8 +69,8 @@ Worlds Week 2013 in Amsterdam was the most spectacular event in the history of *
 
 </div>
 
-Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
+Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)).
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YWsL6DgBsQs">Walking the Planes, Episode 16 at Worlds Week: "Redemption"</a>
 
 * * *

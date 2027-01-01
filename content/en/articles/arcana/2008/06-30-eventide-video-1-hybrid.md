@@ -76,27 +76,7 @@ archive_source:
   captured_at: '2010-09-18 14:27:16+00'
   template: aspx
   sha256: bd62d68b067f0643b387b56b040b5ab6f09377ed719ffafc535135bc4958f171
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/as-Snb-fOtE&hl=en
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OukKHUXAmvA
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g3fEQy-YCC8
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/HOmJnEQqi4g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -108,6 +88,8 @@ Today we’ve also got the first of three videos to get you all set for your upc
 
 ### A Planeswalker’s Primer for *Eventide*: Hybrid
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=as-Snb-fOtE">A Planeswalker's Primer for Eventide 1: Hybrid</a>
+
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Français</b>&#10;      </td>&#10;      <td>&#10;        <a href="http://www.youtube.com/watch?v=34iamycecru">Hybride </a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>Deutsch</b>&#10;      </td>&#10;      <td>&#10;        <a href="http://www.youtube.com/watch?v=48mbk9kunxa">Hybridkarten</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>Español</b>&#10;      </td>&#10;      <td>&#10;        <a href="http://www.youtube.com/watch?v=kpaivc1muli">Híbridas</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>Italiano</b>&#10;      </td>&#10;      <td>&#10;        <a href="http://www.youtube.com/watch?v=qhv7bg0kqbq">Carte Ibride</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>日本語</b>&#10;      </td>&#10;      <td>&#10;        <a href="http://www.youtube.com/watch?v=chzuvk_xwgk">混成</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Keep watching this space, because on Tuesday and Wednesday, **Magic** Arcana will be revealing the *Eventide* videos for two new mechanics, chroma and retrace. (Like last time, we'll also be adding the videos to each applicable language's product page in the [*Eventide* minisite](https://web.archive.org/web/20110208002923/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/eventide/home) as we move forward, so if you miss anything you'll be able to find everything there in one handy place.)
@@ -116,17 +98,15 @@ In the meantime, you can also review the following *Shadowmoor* videos in prepar
 
 ### Wither
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OukKHUXAmvA">A Planeswalker's Primer for Shadowmoor 2: Wither</a>
 
 ### Persist
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g3fEQy-YCC8">A Planeswalker's Primer for Shadowmoor 3: Persist</a>
 
 ### Untap
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HOmJnEQqi4g">A Planeswalker's Primer for Shadowmoor 5: Untap</a>
 
 **All videos TM&© Wizards of the Coast, Inc.** 
 

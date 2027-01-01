@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-05-25 14:03:30+00'
   template: drupal
   sha256: 9009ac6f0089df3b75a4b8eedd9cb2e78aa391c50d64eabbea1975f3d84ed7fe
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VXQmu_OXIzM?start=5755
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 "Team ChannelFireball shaped and continues to shape my professional career, and even those members who have moved on can say the same."
 
@@ -101,6 +96,8 @@ Matt Nass hasn't earned the Hall of Fame stripes and accolades that many of his 
 "There was a stretch where Team ChannelFireball had the best or one of the best decks at almost every Pro Tour," Nass said. "We had [Tempered Steel](https://web.archive.org/web/20160421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) with [Hero of Bladehold](https://web.archive.org/web/20160421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) in [Nagoya](https://web.archive.org/web/20160421000000/http://magic.wizards.com/en/content/pro-tour-nagoya-2011), [Counterspell](https://web.archive.org/web/20160421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) Zoo in [Philadelphia](https://web.archive.org/web/20160421000000/http://magic.wizards.com/en/content/pro-tour-philadelphia-2011), Caw-Blade in [Paris](https://web.archive.org/web/20160421000000/http://magic.wizards.com/en/eventcoverage/ptparis11), and a number of other great decks. We had a lot of the best players and deck builders in the world working for a week or two in advance when there weren't really other groups doing the same. [Worlds 2011](https://web.archive.org/web/20160421000000/http://magic.wizards.com/en/content/2011-world-championships) was just us playing tuned lists of Zoo and [Tempered Steel](https://web.archive.org/web/20160421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) and getting some good practice in. Putting four in the Top 8 was pretty incredible."
 
 The Top 4 of Worlds 2011 saw three of the four Team ChannelFireball members fall in the quarterfinal rounds, but the one who advanced did so in a moment made for the ages:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VXQmu_OXIzM&amp;t=5755">2011 Worlds: Top 8 Quarterfinals</a>
 
 The heyday of the team's success ebbed just as fast as it flowed. The team changed dramatically in the years that followed, missing the heights of success that propelled them early on. Eventually, it shrank to a humble handful that needed to pair with another team for support.
 

@@ -74,17 +74,7 @@ archive_source:
   captured_at: '2022-08-19 13:36:12+00'
   template: drupal
   sha256: 2fb23ab0ecc71a957a63ad58be08c054ceb00a4495058fd4c572fc845575ebb2
-render_recovery:
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/4t0pzLnSWw0amp;hl=en_USamp;fs=1amp;
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/ju_LZGBN5qUamp;hl=en_USamp;fs=1amp;
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -174,11 +164,15 @@ The best PT I attended was actually my first on coverage, a controversial choice
 
 **Bill:**[Craig Jones](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/sf2) at [Pro Tour–Honolulu](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome). Nassif's [Cruel Ultimatum](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) this year is [a close second](https://web.archive.org/web/20100115000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/qf3), but you just have to hand it to one of the biggest plays in Pro Tour history. It was immortalized by Randy Buehler's great job calling it (erupting in pandemonium at a big play like that really helps build the game from a coverage perspective in my opinion, and I thought he did a great job capturing the excitement of it all), and the dejected look on poor Olivier Ruel's face told the story so well. The Professor had one of the best weekends in **Magic** history (a fact he'll readily admit), and that [Lightning Helix](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) was one of the top moments in the game's history.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
+
 **Tim:** As classy as the called shot was, it has to go to Prof (Craig Jones) for his [Lightning Helix](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) off the top. Every time I see the video, with Ted Knutson with his head in his hands from the coverage station, it gets me. 
 
 **Nate:** In my mind, there are only two contenders. First, you have to consider Craig Jones's "Topdeck of the Ages" from Honolulu. That [Lightning Helix](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and the reactions from everyone...let's just say it's pretty amazing that it was all caught on film. My other selection is Nassif's "Called Shot" against Matteo Orsini-Jones in Kyoto. Considering I was right freaking there, I'm going to have to go with Nassif's. I literally could not speak or write for a few solid minutes after watching that go down. Just sick. 
 
 **Rich:** I'm British, [Cruel Ultimatum](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) be damned, it's Craig Jones in Honolulu 2006. I stayed up half the night for that, and woke the house. Awesome.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
 
 **BDM:** *I love the [Lightning Helix](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and if Craig had gone on to win from that spot it would be the clear winner. Nassif not only had the panache to call his shot but propelled himself to win his first ever individual Pro Tour with that timely pull. I want to give honorable mention to Kai's topdeck of [Morphling](https://web.archive.org/web/20100115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) against Walamies in Game 5 of the finals of [Pro Tour–New Orleans](https://web.archive.org/web/20100115000000/http://archive.wizards.com/sideboard/event.asp?event=PTNOR01). Kai managed the game masterfully to give himself as many turns—and cards—as possible to draw his out. When he won the game, the match, and the Pro Tour he was at just one life. On top of cementing himself as one of the elite players to ever play the game it also forced Eric "EDT" Taylor to literally [eat his hat](https://web.archive.org/web/20100115000000/http://archive.wizards.com/sideboard/article.asp?x=ptsd02/425edthat).*
 

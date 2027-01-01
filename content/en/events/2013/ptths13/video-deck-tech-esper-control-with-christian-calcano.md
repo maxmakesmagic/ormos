@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: d7ac6fb0a8b4deb34d014830f33f68c0e6654351cdb6be911d11d55935d463ef
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/XdZHdWQWHT8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -90,9 +85,7 @@ render_recovery:
 ---
 Zac Hill talks with Christian Calcano about his Esper deck for the Standard rounds of the Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XdZHdWQWHT8">Pro Tour Theros - Deck Tech Esper Control with Christian Calcano</a>
 
 <section class="archive-deck" data-deck>
 <h2>Christian Calcano</h2>

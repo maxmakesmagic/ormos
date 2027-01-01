@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 68e49542bff3728a1215bc7198a12d728c31c407573cab592c5cc85b42a86d50
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/cU6ZjTDq7mA&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -86,8 +81,7 @@ render_recovery:
 ---
 Brian Kibler talks with Zac Hill about his deck for the Standard rounds of the 2013 World Championship.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cU6ZjTDq7mA">2013 World Championship Deck Tech: Gruul Aggro with Brian Kibler (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Brian Kibler's Gruul Aggro</h2>

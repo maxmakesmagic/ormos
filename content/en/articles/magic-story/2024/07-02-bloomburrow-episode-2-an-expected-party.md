@@ -63,14 +63,9 @@ render_recovery:
   target: https://share.transistor.fm/e/72cbe10b?color=065F46&background=A7F3D0
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XQwc7H1yogQ?si=1L1-KpB46xCBngKg
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XQwc7H1yogQ">Episode 2: An Expected Party | Bloomburrow Story</a>
+
 **Helga**
 
 Sometimes Helga's dreams felt so real that crossing the boundary of sleep in either direction was like stepping through a door and suddenly arriving in a different place. This time, her disorientation was worse because she didn't remember lying down and didn't recognize the room in which she found herself. She blinked at wood beams arching gracefully above the bed, tightly woven walls, golden sunlight slanting through pretty patchwork curtains, and wondered if she was still asleep.

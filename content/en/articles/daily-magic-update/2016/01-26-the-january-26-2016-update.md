@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 9479faf2ea47b191efb6bdca0c181a2cc5f6795090fb54a352a913e08171e6a3
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uJnhRwwu4ko
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,6 +85,8 @@ I've been reading *Magic* content a long time. Longer than some of you have been
 1.  [U/R Prowess Standard Deck Tech—*Oath of the Gatewatch*—MTG!](https://www.youtube.com/watch?v=uJnhRwwu4ko) | The Mana Source | Wedge
 
 This video gets my vote for calling Atarka Red the cockroach of the format. It also happens to highlight a new entrant into the Standard format with Blue-Red Prowess, a deck we saw perform well at the [StarCityGames.com Atlanta Open](http://www.starcitygames.com/events/230116_atlanta.html). For more on the deck, you can see another [deck tech from that tournament featuring Ross Merriam](http://www.starcitygames.com/events/coverage/ur_prowess_with_ross_merriam.html).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uJnhRwwu4ko">U/R Prowess Standard Deck Tech – Oath of the Gatewatch – MTG!</a>
 
 1.  [*Shadows over Innistrad*: Theory](https://www.youtube.com/watch?v=WROPefVpF5Q)| Seibenlore
 

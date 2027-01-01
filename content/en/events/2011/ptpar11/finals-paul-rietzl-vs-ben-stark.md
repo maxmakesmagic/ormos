@@ -73,12 +73,7 @@ archive_source:
   captured_at: '2022-06-26 20:37:51+00'
   template: drupal
   sha256: a848b248d968825df5576ccce085ace3792601537f7e8101f31e1e46485b05f5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4wdcwPdaqCk?feature=player_embedded
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Sitting down for the finals of Pro Tour Paris, these two friends were all smiles. Rietzl is playing his last match of what has been a crazy weekend for him. On top of making the finals of the Pro Tour, he has been playing in the second day of the Grand Prix at the same time, making a 24th-place finish there. His opponent, Ben Stark, is having a hot run himself, having put up a number of strong finishes already this year on the GP circuit.
 
@@ -232,7 +227,7 @@ Ben Stark defeats Paul Rietzl 3-1 to become the Pro Tour Paris Champion!
 
 "Congratulations," Paul replied. "You deserve it."
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4wdcwPdaqCk">Pro Tour Paris 2011 Finals: Game 1 Highlights</a>
 
 ![](https://i.ormos.uk/12/20/1220f60c81fb64d17b0368b274d70dcc1b91dddedfcbd73e8cf777fd04f1fc2c.jpg)
 

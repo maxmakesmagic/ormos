@@ -85,16 +85,6 @@ render_recovery:
   - Dragonstorm
   - Ignite Memories
   occurrences: 4
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ju_LZGBN5qU&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -158,11 +148,13 @@ Coverage reporter Tim Willoughby feels that Gab is as much a mortal lock for the
 
 "Anyone that does not vote for Nassif to be in the Hall of Fame should be stripped of their vote. This, to me, is such a clear case that it shouldn't need justification, but conveniently such justification is very easy indeed," said Tim who chose not to focus on matters statistical. "When it comes to **Magic**, Nassif is simply a master. The Tooth and Nail deck in a field full of Affinity was a thing of beauty. That fifteen-card highlander sideboard in Legacy gives me a child-like sense of glee even now. On top of this, Nassif has been involved in two of the most exciting games of **Magic** ever to take place (each within the top 5). The called shot on Cruel Ultimatum against Matteo Orsini-Jones was probably more newsworthy. However, I was covering the match against Patrick Chapin in New York, where Dragonstorm decks collided, and I honestly can't remember a game close in gravity to the one where Nassif took mulligans to five and somehow survived a big Ignite Memories in order to take the game. While Nassif lost the match, it didn't matter. He is a class act through and through, and I thoroughly look forward to seeing him pick up his ring in Chiba."
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ju_LZGBN5qU">Gabriel Nassif's Called Shot</a>
+
 *Gabriel Nassif's called shot.*
 
 * * *
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>
 
 *Instant Classic: Nassif vs. Chapin*
 

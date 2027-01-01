@@ -65,14 +65,11 @@ archive_source:
   captured_at: '2024-05-18 02:40:53+00'
   template: contentful
   sha256: 6d13db1f293d33cc601bcb3c3b3485d3163be73f0110e42849ba3bef5246cded
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/JoCna12DdhU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 With the April update, there is one thing and one thing only on everybody's mind: WAR.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JoCna12DdhU">MTG Arena | Developer Update: War of the Spark</a>
 
 # War Comes to *MTG Arena*
 

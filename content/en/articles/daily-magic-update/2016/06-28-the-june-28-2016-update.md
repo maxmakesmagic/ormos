@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 287714a47011c4b08ac1b674a093599fdad05fdea99d359580174238ff274221
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lQCoQuAWkUA?list=PLGsoeNcK9QA8xJsd4WDGdOIQBopH04l49
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ I'm not sure what to make of "the worst thing" Maria has ever said on the show, 
 1.  [The Mana Source Reviews *Eldritch Moon* Previews](https://www.youtube.com/playlist?list=PLGsoeNcK9QA8xJsd4WDGdOIQBopH04l49)
 
 This is your semi-regular reminder that, during preview season, The Mana Source churns out videos approximately every 15 minutes (give or take) detailing what cards have been previewed. You can view the full playlist by clicking above, or check out his latest below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lQCoQuAWkUA&amp;list=PLGsoeNcK9QA8xJsd4WDGdOIQBopH04l49">Eldritch Moon Spoilers: Brisela, Voice of Nightmares, Bruna, Gisela, New Mechanics, and more – MTG!</a>
 
 # What People Are Talking About
 

@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2016-05-07 12:59:47+00'
   template: drupal
   sha256: 99002a0a8fd6792026d9415220666a4bb4896374c878fcc10ff52b427e8840b3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/V2P31Qtn9g0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 I'm very excited. Very. Christmas is awesome, but it's basically the same awesome every year. With *Magic*, the final Pro Tour of the season brings you a different awesome every time. Hence, I'm excited. Very. And I have a problem.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=V2P31Qtn9g0">Pro Tour Magic Origins Trailer</a>
 
 I want to tell you about the Hall of Fame. I want to tell you about the Player of the Year and Rookie of the Year races. I want to talk about what it's going to take to win Pro Tour *Magic Origins* in Vancouver this week, and why you should be there in person if you can.
 

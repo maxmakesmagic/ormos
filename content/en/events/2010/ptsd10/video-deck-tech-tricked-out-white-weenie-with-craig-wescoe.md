@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: cae491aa8eec30d8720bf8ea35d5a339eee18d8263294288c436bffe7a0904c5
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tXMxKeD1dks&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -83,10 +78,9 @@ render_recovery:
   - Relic of Progenitus
   occurrences: 23
 ---
-San Diego Top 8 competitor Craig Wescoe shows off his unique take on White Weenie which propelled him to an 8-2 record in the Standard portion of the Pro Tour. 
+San Diego Top 8 competitor Craig Wescoe shows off his unique take on White Weenie which propelled him to an 8-2 record in the Standard portion of the Pro Tour.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tXMxKeD1dks">Pro Tour-San Diego 2010 Deck Tech: Tricked-out White Weenie with Craig Wescoe</a>
 
 <section class="archive-deck" data-deck>
 <h2>Craig Wescoe (USA)</h2>

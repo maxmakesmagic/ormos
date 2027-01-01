@@ -49,31 +49,18 @@ archive_source:
   captured_at: '2014-03-07 19:02:51+00'
   template: aspx
   sha256: 4df062dda82edef83e090d9f13bbf93d05b36c0a5f2cb23f871229e36f2a281f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9hpvjcymTXc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/iKPR92iWwvw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/MHUD_AMtVdQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Richard Castle take you on an in-depth tour into Magic: The Gathering's R&D department as they get the behind-the-scenes stories of the making of *Avacyn Restored*.
 
 ### Part 1: Design
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9hpvjcymTXc">Inside R&amp;D: The Story of Avacyn Restored Part 1, Design</a>
 
 ### Part 2: Development
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iKPR92iWwvw">Inside R&amp;D: The Story of Avacyn Restored Part 2, Development</a>
 
 ### Part 3: Creative
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MHUD_AMtVdQ">Inside R&amp;D: The Story of Avacyn Restored Part 3, Creative</a>

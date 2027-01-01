@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2022-09-25 04:01:11+00'
   template: drupal
   sha256: 0d34de55670917de0989b254c694f29953fa8d1847b2bf0db510ef389fbb687e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5TMiBJKb00s?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *\[Editor's Note: This article has been updated to remove the Planeswalker Point threshold from the qualifying season for Mythic Championship VI.\]*
 
 2019 is [the year of "More" in *Magic: The Gathering* esports and competitive gaming](/en/articles/competitive-gaming/2019/02-20-the-year-of-more-for-competitive-magic)—more ways to play, more ways to qualify, more prizes, and more ways to watch than ever before.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5TMiBJKb00s">Magic Esports Update: 2019 Mythic Championship Qualifying and the World Championship</a>
 
 Challengers—that's what we're calling players dedicated to competing at the highest levels but not in the *Magic* Pro League—can qualify for Mythic Championships through Mythic Championship Qualifier tournaments run by local WPN member stores, by tournament organizers, at a MagicFest, on *Magic Online*, or on *MTG Arena*.
 

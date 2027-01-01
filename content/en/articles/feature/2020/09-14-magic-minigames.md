@@ -66,22 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:17:41+00'
   template: contentful
   sha256: c2c49214ba7c9bac63f9797d8f0dcac031472449ce73245f78fb12e63d160169
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ib1sCQ2wHOY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WUAOxSgOz6Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rvI21etbbGE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 With the release of *Zendikar Rising* comes the debut of the Set Booster. Some of you may pick up one of these boosters and be totally at a loss. Open a pack without drafting it? Heresy! Well, lucky for you, we've gathered up some *Magic* minigames for you to play with your packs and a friend or two, and you can find these minigames in the Set Boosters themselves!
 
@@ -111,6 +96,8 @@ The set up here was pretty tricky to work out. We landed on opening three packs 
 
 Booster Blitz is a game you may be familiar with. It's been popularized by Channel Fireball and was even played at *Magic*Fests! I hope that by sharing the rules here, even more players can learn about this fast and fun way to play a game of *Magic*. Check out Gavin and Melissa playing Booster Blitz here:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ib1sCQ2wHOY">Booster Blitz with Melissa DeTora! | Good Morning Magic</a>
+
 Here's a few tips for making your piles and playing:
 
 *   Lands and card draw spells are generally unhelpful since you draw your whole library and have infinite mana. Look for card synergies and powerful creatures that can deal the 5 damage you need to win.
@@ -124,6 +111,8 @@ Here's a few tips for making your piles and playing:
 *(Click to enlarge)*
 
 Booster Sleuth is a deduction game where you try to figure out four key facts about a secret card using just the other cards in the pack as clues. Gavin and I played a game of Booster Sleuth on Good Morning *Magic*:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WUAOxSgOz6Y">Introducing: Booster Sleuth! | Good Morning Magic (Featuring Annie Sardelis)</a>
 
 Remember, you just need to say the facts (for example, two words in the name, red, 3 CMC, instant, etc.) and not the exact card name. But if you want to really show off, you can give it a guess! Also, the person guessing is free to record how many traits are in common. When testing, we used dice and placed them on the "clue" cards.
 
@@ -154,5 +143,7 @@ The Roil Royale game began as a horror-themed, elimination-style game, thus the 
 Strictly Better is our group party game where you match cards to a list of traits. This game is inspired by Meghan and Maria of Good Luck High Five and their booster box–opening games. Choosing the cutest and grossest card of the set is a truly time-honored tradition. I encourage you to check out their [website](https://www.goodluckhighfive.com/) and [YouTube channel](https://www.youtube.com/channel/UC3xWgtukXNLwPDdJvR_YcEg). I kicked off the first meeting of the Hackathon by playing this game, and I think it really helped set the tone for the creation of the rest of the games. It's a classic formula where the players are the ones truly crafting the fun. I hope you all enjoy it!
 
 We played a couple rounds on Good Morning *Magic* recently:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rvI21etbbGE">INTRODUCING: Zendikar Rising Minigames! Strictly Better w/ Annie+Megan+Victoria | Good Morning Magic</a>
 
 Will you be a judge that looks for the "most correct" match, the funniest, or the most absurd? The trait list is relatively generic with a few Zendikar-flavored ones thrown in, so you can play with any pack. If we print this game again, I'd hope to update the list to keep things interesting!

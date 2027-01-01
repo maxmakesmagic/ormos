@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 397dabb1cc668d3d12654781db411d85409b00f830a6698c6e33c45af1350c7b
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JCKQibX_D9g&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -86,9 +81,9 @@ render_recovery:
   - Mind Rot
   occurrences: 24
 ---
-If you can't beat 'em, join 'em! Luis Scott-Vargas shows off his Jund build that is by far the most common Standard deck here at Day One of Worlds. 
+If you can't beat 'em, join 'em! Luis Scott-Vargas shows off his Jund build that is by far the most common Standard deck here at Day One of Worlds.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JCKQibX_D9g">Worlds 2009 Deck Tech: Jund with Luis Scott-Vargas (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Luis Scott-Vargas</h2>

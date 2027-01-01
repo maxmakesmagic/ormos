@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2019-06-11 00:22:44+00'
   template: drupal
   sha256: 3c53730d4ae9b2afc12f69b53636052aaf1e96137c8b8bde0d5fcd99f9f1d7b5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -98,6 +93,8 @@ Check in weekly for the latest updates!
 The wait is over! (Whew. It's been a long week.) Tonight marks the first episode of Team Modern Super League, which will stream live at [twitch.tv/magic](https://www.twitch.tv/magic) starting at 5 p.m. PT every Tuesday for the next several weeks. Three-person teams, made up of beloved personalities from the *Magic* community, will face off in a "conqueror"-style tournament where both decks *and* players can be eliminated. Even those with a deep well of Modern experience will be tested by the novel format, and we're just about guaranteed to see some wild new lines of play.
 
 If you want to learn more about the Team Modern Super League, check [here](https://vintagesuperleague.com/tmsl-info/).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 * * *
 

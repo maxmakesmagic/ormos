@@ -69,22 +69,7 @@ archive_source:
   captured_at: '2014-02-15 08:45:52+00'
   template: aspx
   sha256: 8ad87c4bb5f4f8775b33a9ecd4a96479d27f87e313a006c1c535c22eb78d8862
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/qx8ZVkUBp2s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Plf7W2oT-CM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/xLTcuUcdtDo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -102,6 +87,12 @@ We distilled the most important lessons from the Pro Tour down into these helpfu
 
 ### Part I: A Constructed Look at *Dragon's Maze*
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qx8ZVkUBp2s">Friday Night Countdown Part I: A Constructed Look at Dragon's Maze</a>
+
 ### Part II: Drafting *Dragon's Maze*
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Plf7W2oT-CM">Friday Night Countdown Part II: Drafting Dragon's Maze</a>
+
 ### Part III: End-of-Season Awards
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xLTcuUcdtDo">Friday Night Countdown Part III: End-of-Season Awards and World Championship Roster</a>

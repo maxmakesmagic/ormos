@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-05-18 16:48:40+00'
   template: drupal
   sha256: 4b945a4e71ad150629131585204b6806e70dfbcbc48e3e933430c1188d308767
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/igOXZjqYSNM?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Craig Wescoe talks to Brian David-Marshall about his White-Blue Heroic deck for Pro Tour Journey into Nyx Block Constructed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=igOXZjqYSNM">Pro Tour Journey into Nyx Deck Tech - Craig Wescoe with Deal or No Ordeal</a>

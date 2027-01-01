@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 15:07:17+00'
   template: aspx
   sha256: 751486eb0420d40b2976bd8f749918fdb1fd29e4e09b7aaefec7c965b7a56d4f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yqWRiuGVB4U&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Day One co-leader Sebastian Thaler walks through his ***Magic** 2012* Booster Draft with Rich Hagon. Thaler finished Day One at 8-0.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yqWRiuGVB4U">Pro Tour Philadelphia: Inside the Draft with Sebastian Thaler</a>

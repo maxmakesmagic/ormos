@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.youtube.com/embed/videoseries?list=PLxg8UAfS2YJZKgRMpYsPwpkzlY3O4WbwN
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nzLoE7Z5TQA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -115,6 +110,8 @@ I don't often include LRR's AFK stream videos in here, but I want to today for t
 One, it's just really fun gameplay to keep on in the background. They have a great setup for streaming Commander games, the atmosphere is fun, and they crew is enjoyable to watch as always.
 
 But also—did you know LRR streams (that would be the second reason) *Magic* on a fairly regular basis? True story! AFK, which is the streaming show this video is from, is not just about *Magic*, but does include it now and then. But today (Thursday) at about 1 p.m. PT/4 p.m. ET/8 p.m. UTC will be their regular, Thursday *Magic* stream that goes for about 3 hours. You can view [their entire streaming schedule here](http://loadingreadyrun.com/live).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nzLoE7Z5TQA">AFK — Magic: The Gathering - Commander</a>
 
 # What People Are Talking About
 

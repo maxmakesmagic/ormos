@@ -66,26 +66,13 @@ archive_source:
   captured_at: '2024-05-18 01:35:37+00'
   template: contentful
   sha256: acf7eed9a415067ef63d42ac76841875fbe7855fbb9104d68a9ca4bf3dad7746
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GpR54muuG-U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MSCXhmz3I7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-blGbr8JU9Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
+render_recovery: []
 ---
 Dominaria, once a land of strife, corruption, and turmoil, is now a land of vibrant renewal. Started at the bottom. Now we here. United. With no obvious threats lurking on the horizon, I'd say we have time for a little relaxation. How about some cards? Let's see what thrilling card mechanics, both new and returning, await us in [*Dominaria United*](https://web.archive.org/web/20220818000000/https://magic.wizards.com/products/dominaria-united).
 
 # Enlist
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GpR54muuG-U">Dominaria United – Mechanics Spotlight: Enlist</a>
 
 Not every creature is built to attack, marching into the "red zone," daring the enemy to engage. That doesn't mean they can't contribute to the attack though, thanks to the new keyword *enlist*.
 
@@ -96,6 +83,8 @@ Enlist represents an optional cost to attack. As you attack with a creature with
 When you enlist a creature, the attacking creature that has the enlist ability gets +X/+0 until end of turn, where X is the power of the enlisted creature. This bonus is calculated as this triggered ability resolves. If the enlisted creature isn't on the battlefield at that time, use its power from when it was last on the battlefield. Once the ability resolves, the +X/+0 is locked in. Changing the power of the enlisted creature or removing it from the battlefield won't affect the creature with enlist.
 
 # Read Ahead
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MSCXhmz3I7c">Dominaria United – Mechanics Spotlight: Read Ahead</a>
 
 Dominaria has always been a land of stories. A land of heroes. But the true mark of a hero is not what they . . . wow, I'm even boring myself. Skip to the end.
 
@@ -111,6 +100,8 @@ Here's the Saga refresher: Sagas are enchantments that enter the battlefield wit
 
 # Domain
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-blGbr8JU9Y">Dominaria United – Mechanics Spotlight: Domain &amp; Kicker</a>
+
 Domain is a returning ability word that highlights abilities that improve the more basic land types there are among lands you control. The basic land types are Plains, Island, Swamp, Mountain, and Forest. And remember that domain abilities care about land types, not names, so nonbasic lands with one or more of those types will count.
 
 You always control between zero (you're doing it wrong) and five (you're doing it right) basic land types, and each domain ability will use that number in its own way. Nishoba Brawler, for example, uses it to define its power.
@@ -120,6 +111,8 @@ You always control between zero (you're doing it wrong) and five (you're doing i
 There are instants and sorceries that use domain to determine the magnitude of their effects. There are creatures with enters-the-battlefield triggered abilities that get more powerful. There are discounts. There's damage. There's a lot. Not to mention access to all those colors of mana and all the sweet cards that come with that. Dominaria is a plane that rewards exploration, so go see what's out there.
 
 # Kicker
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-blGbr8JU9Y">Dominaria United – Mechanics Spotlight: Domain &amp; Kicker</a>
 
 So, you've explored. You have access to more mana than you know what to do with. What now? Sit at home and write tired A Tribe Called Quest jokes? Not your style. You want to cast flashy spells, and kicker is the returning mechanic for you.
 

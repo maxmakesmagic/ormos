@@ -41,13 +41,10 @@ archive_source:
   captured_at: '2011-12-06 02:40:59+00'
   template: aspx
   sha256: 18914de4e10a31700b9c551702dacc27cfca70f5ffbb8806ed39b6c8a508db74
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/757vBCUvN_U&hl=en_US&fs=1&hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=757vBCUvN_U">Magic Online: Pro Tour Qualifiers</a>
+
 **PLAY THE GAME, SEE THE WORLD!** 
 
 Think you have what it takes to beat the best? Now you can find out for sure. Pro Tour Qualifiers return to **Magic: The Gathering Online**. Open to everyone who has yet to qualify, players can earn an invitation to the [Pro Tour at **Magic Weekend** Philadelphia 2011](/en/events/2011/philadelphia11-qualifiers/qualifiers-for-pro-tour-philadelphia-2011) and an invitation to compete in the Philadelphia 2011 **Magic Online** Superdraft…all from the comfort of your own home!

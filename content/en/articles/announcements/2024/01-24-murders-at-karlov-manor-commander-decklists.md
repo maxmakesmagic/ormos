@@ -58,31 +58,11 @@ archive_source:
   template: contentful
   sha256: fd9fd849b6cd6d30684a7fef3e02552179390c93c5c04f5abf7291af300e1fb6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mGYSk1biFgs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/053iZT8Lqws
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/YtOUUpzqfXo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yQ8g1dWT6gU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 On February 9, 2024, investigations into the [*Murders at Karlov Manor*](https://web.archive.org/web/20240124000000/https://magic.wizards.com/en/products/murders-at-karlov-manor) begin worldwide. Gather clues, collect evidence, and make your case with four Commander decks releasing alongside the set.
 
@@ -134,6 +114,8 @@ We've got the decklists for these thrilling Commander decks below, and you can p
 * * *
 
 ## Blame Game
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mGYSk1biFgs">DECK REVEAL! Blame Game - Murders at Karlov Manor</a>
 
 ![Nelly Borca, Impulsive Accuser (Traditional Foil)](https://media.wizards.com/2024/mkm/en_dadc357db9.png)
 
@@ -320,6 +302,8 @@ Nelly Borca, Impulsive Accuser and Feather, Radiant Arbiter are traditional foil
 * * *
 
 ## Deep Clue Sea
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=053iZT8Lqws">“Deep Clue Sea” Full Deck Reveal - Murders at Karlov Manor | The Command Zone 585 | MTG EDH Magic</a>
 
 ![Morska, Undersea Sleuth (Traditional Foil)](https://media.wizards.com/2024/mkm/en_b2d962a8ae.png)
 
@@ -517,6 +501,8 @@ Morska, Undersea Sleuth and Sophia, Dogged Detective are traditional foil cards.
 
 ## Revenant Recon
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YtOUUpzqfXo">Official MKM Deck Reveal — Revenant Recon || Murders at Karlov Manor Commander Precon</a>
+
 ![Mirko, Obsessive Theorist (Traditional Foil)](https://media.wizards.com/2024/mkm/en_4497298c13.png)
 
 **Mirko, Obsessive Theorist (Traditional Foil)**
@@ -665,6 +651,8 @@ Mirko, Obsessive Theorist and Marvo, Deep Operative are traditional foil cards. 
 * * *
 
 ## Deadly Disguise
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yQ8g1dWT6gU">My EXCLUSIVE Deadly Disguise Commander Precon Reveal!</a>
 
 ![Kaust, Eyes of the Glade (Traditional Foil)](https://media.wizards.com/2024/mkm/en_a28d0a7983.png)
 

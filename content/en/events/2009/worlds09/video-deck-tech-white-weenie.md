@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: fe0322e7b1e26feec93659a8e9ddb5e39ff8b75f10382a13e19118344020c5c5
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8C8AGAlLGDw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -83,9 +78,9 @@ render_recovery:
   - Ranger of Eos
   occurrences: 22
 ---
-Hall of Famer Rob Dougherty shares his super-aggressive White Weenie Standard deck from the 2009 World Championships that features a mere 16 lands. 
+Hall of Famer Rob Dougherty shares his super-aggressive White Weenie Standard deck from the 2009 World Championships that features a mere 16 lands.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8C8AGAlLGDw">Worlds 2009 Deck Tech: White Weenie with Rob Dougherty (Standard)</a>
 
 <section class="archive-deck" data-deck>
 <h2>Rob Dougherty</h2>

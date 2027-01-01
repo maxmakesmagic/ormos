@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 00:58:37+00'
   template: contentful
   sha256: 69d640af5164aa5def963f39c0bb1ab270fee31f5f5a62a15a77d7210b7a5f08
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TszHI0lsCSA?si=_7s63cbioQjTiNuK
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 ***(Editor's note: in the* Alchemy: Karlov Manor *section, the description for incorporate was updated for accuracy.)***
 
@@ -79,6 +72,8 @@ render_recovery:
 * * *
 
 ## Arena Open: *Murders at Karlov Manor* This Weekend
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TszHI0lsCSA">#MTGKarlov Premier Play - Arena Open</a>
 
 This weekend you can score an invitation to the April Qualifier Weekend and as much as $2,000 for a top performance in [Arena Open: *Murders at Karlov Manor*](https://web.archive.org/web/20240226000000/https://magic.wizards.com/news/mtg-arena/arena-open-murders-at-karlov-manor-march-2-3). The event is two days long, starting Saturday, March 2, and concluding on Sunday, March 3. Compete in Sealed matches on Day 1 and Draft matches on Day 2, and everyone who joins gets the Warleader’s Call sleeve!
 

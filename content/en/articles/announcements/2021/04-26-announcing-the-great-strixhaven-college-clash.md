@@ -65,12 +65,7 @@ archive_source:
   captured_at: '2024-05-18 02:04:29+00'
   template: contentful
   sha256: edbf7fe4b9da436d819bc8f9f5cdc9f0e8114bd426f959153d44a73c29efcf6d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nO8mW14a5HQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We are pleased to announce *The Great Strixhaven College Clash* three-part miniseries premiering on **April 29**. With narrator [Sue Perkins](https://twitter.com/sueperkins?lang=en) and host [Alasdair Beckett-King](https://www.youtube.com/channel/UCq5btGtqdn4CpvU0xTXaelA), we are celebrating the *Strixhaven* set release in style with an entertaining comedy-driven competition where five students, one from each of the five opposing Strixhaven colleges, put their knowledge of *Magic* to the test.
 
@@ -101,6 +96,8 @@ Our students will not be alone in their challenges, as each will be guided and c
 *   [LSV](https://twitter.com/lsv)
 
 This series contains fun, drama, *Magic* battles—and even a Silverquill rap song. Want to peek?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nO8mW14a5HQ">The Great Strixhaven College Clash Official Trailer</a>
 
 Here are the dates to ink into your diary:  
   

@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2022-01-25 23:47:21+00'
   template: drupal
   sha256: 0a8d33cb51452d1ea31eda62772d015df00a49a2f4a4d785b4d60cf39c1cd4d4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/h2Ax03YtXu0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall run through the major Modern cards expected to make an impact this weekend at Pro Tour Return to Ravnica.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=h2Ax03YtXu0">Pro Tour Return to Ravnica Preview: Cards to Watch</a>

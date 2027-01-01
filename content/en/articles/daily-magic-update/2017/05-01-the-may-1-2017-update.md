@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: dbf7c4c236db218828349eaa316829c2656d60c5df8767c9d9882f708fc9eedc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/inA5z8jwWXY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3_B4kPgYRYE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,11 +82,15 @@ TheMagicManSam knocks it out of the park with another video in order to make a s
 
 (I'm kidding. Please don't send us anything with [Pithing Needle](https://web.archive.org/web/20170501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) written on it.)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=inA5z8jwWXY">We Need the Needle | A History of Pithing Needle</a>
+
 1.  [In Response: Bans, MTG Product Overload, and GP Exclusivity—A *Magic: The Gathering* Debate Show](https://www.youtube.com/watch?v=3_B4kPgYRYE) | Tolarian Community College | The Professor and Josh Lee Kwai,
 
 In Response returned this weekend with special guests Graham Stark and Nate Holt, where they debated all the things sports-show style.
 
 Of note, as The Professor points out at the beginning, they filmed in the awkward (sorry!) spot between Monday's B&R announcement and Wednesday's addendum, so their debate was colored by the timing.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3_B4kPgYRYE">In Response: Bans, MTG Product Overload, and GP Exclusivity - A Magic: The Gathering Debate Show</a>
 
 # After Those, Read, Watch, or Listen to These
 

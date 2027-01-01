@@ -65,31 +65,6 @@ render_recovery:
   target: /magic/mp3player/magicpodcast_worlds08.asp
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/8Yd_aj4aJkg&hl=en&fs=1&rel=0&ap=%2526fmt%3D18
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JGPQLB8XKIU&hl=en&fs=1&rel=0&ap=%2526fmt%3D18
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/zZ81sNEzMGs&hl=en&fs=1&rel=0&ap=%2526fmt%3D18
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3QVF4tUXa9k&hl=en&fs=1&rel=0&ap=%2526fmt%3D18
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2IOp2yvr4rI&hl=en&fs=1&rel=0&ap=%2526fmt%3D18
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -113,18 +88,20 @@ And if you missed the Top 8 webcast, Evan Erwin has edited the individual and te
 
 ### Game 1: Antti Malin vs. Jamie Parke
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8Yd_aj4aJkg">2008 Worlds Finals: Game 1 Highlights</a>
 
 ### Game 2: Antti Malin vs. Jamie Parke
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JGPQLB8XKIU">2008 Worlds Finals: Game 2 Highlights</a>
 
 ### Game 3: Antti Malin vs. Jamie Parke
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zZ81sNEzMGs">2008 Worlds Finals: Game 3 Highlights</a>
 
 ### Game 4: Antti Malin vs. Jamie Parke
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3QVF4tUXa9k">2008 Worlds Finals: Game 4 Highlights</a>
 
 ### National Team Finals (USA vs. Australia) and Awards Ceremony
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2IOp2yvr4rI">2008 Worlds: National Team Final and Awards Ceremony</a>

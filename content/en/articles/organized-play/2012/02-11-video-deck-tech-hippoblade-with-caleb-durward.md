@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 7e3371481694d0d0dcabf2e44cdf0d2879c51c5a5fd0ad79006905244ee4819e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/ms4W-SobFAs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Caleb Durward shows off his rogue build for the Standard rounds at Pro Tour *Dark Ascension* that uses [Razor Hippogriff](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Hippogriff+) to ensure artifact recursion.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ms4W-SobFAs">Pro Tour Dark Ascension Deck Tech: HippoBlade with Caleb Durward</a>
 
 <section class="archive-deck" data-deck id="caleb_durward">
 <h2>Caleb Durward</h2>

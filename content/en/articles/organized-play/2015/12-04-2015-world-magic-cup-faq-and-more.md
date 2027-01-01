@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-09-09 11:49:34+00'
   template: drupal
   sha256: 0632ac37254c157f3630e52190f477e4f0c2a4c6b497c0e77f8d1ed3b68e6b4d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kfym0LH1R7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We're less than a month away from closing out 2015, but there are still matters left unsettled. For example, we have yet to reveal the 2016 Grand Prix promo card—a card all players receive for playing in a Grand Prix main event (while supplies last)—and we still have one big event left to finish this year.
 
@@ -83,6 +78,8 @@ However, before we get to the year of the Equipment-fetching Kor, we have one la
 # 2015 World *Magic* Cup
 
 The 2015 World *Magic* Cup starts one week from now, and teams from over 70 countries are amped and ready for what is one of the most exciting spectacles for *Magic* each year. But what can *you* expect?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kfym0LH1R7c">2015 World Magic Cup Trailer</a>
 
 # 2015 World *Magic* Cup Basics
 

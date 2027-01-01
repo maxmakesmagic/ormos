@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 19:21:24+00'
   template: aspx
   sha256: 2f361678fcb3def1fbef059c2a81518c4e6d8684d30892c2b2e79c9dd9976799
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/65EToUi_LqE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Coming off his 8-0 start at Austin, Brian Kibler shares his draft strategy for *Zendikar* at the start of Day Two after drafting at the top table.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=65EToUi_LqE">Pro Tour-Austin Draft Tech: Aggro with Brian Kibler</a>

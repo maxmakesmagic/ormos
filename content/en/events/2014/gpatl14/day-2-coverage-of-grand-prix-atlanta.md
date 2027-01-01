@@ -298,11 +298,6 @@ render_recovery:
   - Gray Merchant of Asphodel
   - Savage Surge
   occurrences: 550
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/y64ejBhDmpU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/87/a7/87a71acd2a05848683e2495f1bc5cb546b0cb0c5da966ed0b3c85e950dd46538.jpg)
 
@@ -690,11 +685,9 @@ Hmm...I seem to be forgetting two big matches.
 
 Oh right! These two matches. 
 
-While No. 4 Ranked Player Owen Turtenwald keeps his Top 8 hopes alive against teammate No. 10 Ranked Player Ben Stark, No. 21 Ranked Player Jacob Wilson has kept his Platinum dreams alive after dispatching Pro Tour *Theros* Finalist Pierre Dagen. You can catch some of these matches in the video below. 
+While No. 4 Ranked Player Owen Turtenwald keeps his Top 8 hopes alive against teammate No. 10 Ranked Player Ben Stark, No. 21 Ranked Player Jacob Wilson has kept his Platinum dreams alive after dispatching Pro Tour *Theros* Finalist Pierre Dagen. You can catch some of these matches in the video below.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=y64ejBhDmpU">GP Atlanta Round 12</a>
 
 * * *
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-07 19:02:18+00'
   template: aspx
   sha256: ee82ae782b74c9b94627e774823f2a4fa456fb8753828bf9ab632733167c522b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GBM9balIEQY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Marshall Sutcliffe gets the lowdown on triple-*Avacyn Restored* Booster Draft from Paul Rietzl. A noted red-white player in Constructed, Rietzl has used that color combination here in the draft rounds as well.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GBM9balIEQY">Pro Tour Avacyn Restored Draft Tech with Paul Rietzl</a>

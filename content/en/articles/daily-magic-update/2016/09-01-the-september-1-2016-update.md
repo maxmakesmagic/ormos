@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c6ffdb890c7c88c19adf5eae8f68757580cf647d21f38d54fe029d15ae5609e0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z0ALMWlsVys
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -92,6 +87,8 @@ If you need a break from the world of *Kaladesh* (What?! We just got here!), the
 1.  [AJ's 2016 Worlds Power Rankings—Avant Card Episode 3](https://www.youtube.com/watch?v=z0ALMWlsVys) | AJ Sacher
 
 AJ Sacher ranks the 24 players at the World Championship, his "favorite tournament of the year." Us too, AJ, us too.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z0ALMWlsVys">AJ's 2016 Worlds Power Rankings - Avant Card Episode 3</a>
 
 # After Those, Read, Watch, or Listen to These
 

@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 5ce0bf25f47ceaa2eca8e84445052208de9c5a6068109df83c498c110cb7155d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/YOHW9qWKImw?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -81,7 +76,7 @@ render_recovery:
 ---
 Arjan Van Leeuwen shares his Modern format Mono-Black Control with Brian David-Marshall.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=YOHW9qWKImw">Pro Tour Born of the Gods Modern Deck Tech: Mono-Black Control with Arjan Van Leeuwen</a>
 
 <section class="archive-deck" data-deck>
 <h2>Arjan van Leeuwen - Mono-Black Control</h2>

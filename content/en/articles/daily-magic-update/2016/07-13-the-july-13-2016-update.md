@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 95b6668b7e3b091eac8ad359556743a8d8ca26ad8a07549d2de90c22bc7866c0
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dZ1D6PRQeE4?list=PL3rP64NRtmbhGb6I6vTslqQKoLpfnrKry
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +95,8 @@ Someone had to try it.
 1.  [Vintage Super League, Week 7](https://www.youtube.com/watch?list=PL3rP64NRtmbhGb6I6vTslqQKoLpfnrKry&v=dZ1D6PRQeE4)
 
 I had my days all mixed up this week and simply forgot that yesterday was a Tuesday, which meant Vintage Super League! So if you missed it and you blame me, first, I hope we can still be friends. Second, you can still catch it on YouTube! Are we friends again?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dZ1D6PRQeE4&amp;list=PL3rP64NRtmbhGb6I6vTslqQKoLpfnrKry">VSL S5 W7 Pregame</a>
 
 # Top 25
 

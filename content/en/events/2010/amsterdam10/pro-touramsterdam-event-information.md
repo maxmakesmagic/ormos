@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - hotelservice@rai.nl
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -132,7 +127,7 @@ The main event at Pro Tour–Amsterdam is a three-day Extended and Booster Draft
 
  
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### The Pro Tour Social Network
 

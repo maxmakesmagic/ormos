@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 0812b8a64defaf3e2f86d8b2046ee80485b931a2466881e851c0cc1ba80cb4b4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Pf5savpgQ5U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MXeh2SYAHuA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +74,8 @@ Throughout preview season, I'll use this space to highlight the day's previews t
 
 1.  [LoadingReadyRun](https://www.youtube.com/watch?v=Pf5savpgQ5U)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Pf5savpgQ5U">Official Eldritch Moon Spoiler Card - So Cute!</a>
+
 1.  [European Wizards of the Coast Deck Check Column](https://web.archive.org/web/20160630000000/http://magic.wizards.com/de/articles/archive/deck-check/ein-wahrlich-wehrhaftes-wildschwein-2016-06-30)
 
 If you're American or speak English fluently, you might not know that we have content in other languages as well. In this case, Deck Check previewed another monstrously terrifying emerge card.
@@ -91,6 +83,8 @@ If you're American or speak English fluently, you might not know that we have co
 1.  [How to Evaluate *Magic: The Gathering* Cards (*Eldritch Moon* Preview / Spoiler Card)](https://www.youtube.com/watch?v=MXeh2SYAHuA) | Tolarian Community College | The Professor
 
 A lesson and a preview card in one! The Professor does some of the best preview videos around, and this one is fantastically funny. Plus, you know, preview card.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MXeh2SYAHuA">MTG - How To Evaluate Magic: The Gathering Cards (Eldritch Moon Preview / Spoiler Card)</a>
 
 1.  [The Masters of Modern](https://www.twitch.tv/themmcast)
 

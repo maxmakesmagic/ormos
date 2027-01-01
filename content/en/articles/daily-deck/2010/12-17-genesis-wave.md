@@ -226,11 +226,6 @@ render_recovery:
   labels:
   - Tumble Magnet
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1fB3aWKu5Qs?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Genesis_Wave')
@@ -296,11 +291,6 @@ render_recovery:
 </div>
 </section>
 
-  
- 
-
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1fB3aWKu5Qs">Worlds 2010 Deck Tech: Blue-green Genesis Wave with David Williams</a>
 
 You never know what type of deck professional card player David Williams will bring with him to the tournament tables. For the 2010 World Championships in Chiba, Japan, he brought a green-blue Genesis Wave deck to battle. The deck's goal? Build up into giant Genesis Waves over and over to garner a huge permanent and card advantage over one's opponent. Dave took some time out of his busy Worlds schedule to do a video deck tech on his creation. Read more Worlds in the archive [here](/en/events/2010/worlds10/theres-no-jace-like-guillaume).

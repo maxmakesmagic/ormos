@@ -222,11 +222,6 @@ render_recovery:
   - Revelation
   occurrences: 693
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/C-mN6Zg3ZLk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -246,8 +241,7 @@ This tournament was all about the effect of Cavern of Souls on the format. Not s
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td> </td>&#10;    <td>Semifinals </td>&#10;    <td> </td>&#10;    <td>Finals </td>&#10;    <td> </td>&#10;    <td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>1</td>&#10;    <td>&#10;      Tyler Lytle&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Tyler Lytle <br> 2-0 &#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>8</td>&#10;    <td>&#10;      Matthew Thurber&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;       Tyler Lytle <br> 2-0 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>4</td>&#10;    <td>&#10;      Harry Corvese&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Reid Duke <br> 2-0 &#10;    </td>&#10;    <td rowspan="5"> </td>&#10;    <td rowspan="5">&#10;       Tyler Lytle <br> 2-1 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>5</td>&#10;    <td>&#10;      Reid Duke&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3"> </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>2</td>&#10;    <td>&#10;      Conley Woods&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Conley Woods <br> 2-0 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>7</td>&#10;    <td>&#10;      Joel De Santos Jasso&#10;    </td>&#10;    <td rowspan="3"> </td>&#10;    <td rowspan="3">&#10;       Matthew Pratser <br> 2-0 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>3</td>&#10;    <td>&#10;      Matthew Pratser&#10;    </td>&#10;    <td rowspan="2"> </td>&#10;    <td rowspan="2">&#10;       Matthew Pratser <br> 2-1 &#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>6</td>&#10;    <td>&#10;      Ben Rasmussen&#10;    </td>&#10;    <td> </td>&#10;    <td> </td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=C-mN6Zg3ZLk">Grand Prix San Antonio Finals: Matthew Pratser vs. Tyler Lytle (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix San Antonio provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Jacob van Lunen, and Rusty Kubis. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqivgL5KtdFDAtkQSmmygaYv">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

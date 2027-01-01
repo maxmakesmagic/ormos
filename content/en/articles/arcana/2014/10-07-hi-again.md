@@ -49,17 +49,7 @@ archive_source:
   captured_at: '2014-12-07 01:49:35+00'
   template: drupal
   sha256: b1c21e50b8e43e639a5937db32329182e793ce14a737031c13f7c76991c28085
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/jedseuxEvxk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This weekend, for the fourth time in *Magic*'s history, the Pro Tour is headed to Hawaii. Honolulu, to be precise. A locale that's as much a part of *Magic* lore as it is an excuse for the coverage team to work on our tans. We very much look forward to any Pro Tour held in the middle of the Pacific Ocean. And not just because Marshall Sutcliffe is a huge fan of exotic fauna.
 
@@ -68,6 +58,8 @@ Instead, we look forward to it because it seems like something special always ha
 ![](https://i.ormos.uk/c6/95/c69514b017cfb257483bca5773ebc766c2f749b066cd29a49cb2a7c0b8617cee.jpg)
 
 The first Pro Tour in Honolulu really set the bar unattainably high. So high the least limber of limbo participants could clear the bar with ease, a hop, a skip, and a jump. So high, the finals of the Pro Tour—which went to Mark Herberholz—is only the second-most remembered thing in that tournament. The first is, easily, this sequence:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 The Craig Jones topdeck of [Lightning Helix](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)—after sequencing his plays in the only way he could in order to win if he drew exactly this spell—is one of the all-time highlights of the Pro Tour, if not the single-most remembered and called-upon draws in the game's history. Most people seem to recall it happening in the finals, but Jones would actually go on to *lose* the finals to Herberholz in an equally tight, just-as-memorable five games.
 
@@ -100,6 +92,8 @@ Finally, that Top 8 also included Hall of Famer Brian Kibler, who would go on to
 That's right, [Hawaii has been very good to Kibler](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour), as he bested his first Top 8 in the island state with winning the trophy outright.
 
 That tournament also had its own [Lightning Helix](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)-esque moment, as Finkel declined to block the Wolf...(tune in around 1 hour 44 minutes to see the final sequence):
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jedseuxEvxk">Pro Tour Dark Ascension: Top 8 Semifinals</a>
 
 "He didn't block! He didn't block!"
 

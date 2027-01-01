@@ -49,15 +49,10 @@ archive_source:
   captured_at: '2013-07-02 05:09:04+00'
   template: aspx
   sha256: c85883159fe99868620236c746232db9e95eac2d77bf3aef3ae6bda504dab757
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ER6eb1tSEXQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
-Looking for the heart and soul of **Magic**? Look no further than your local [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6), the stomping grounds for longtime Pros such as Brian Kibler and Patrick Sullivan as well as PT first-timers Jared and Corey Mann, and find out why Friday night is the best night of the week. 
+Looking for the heart and soul of **Magic**? Look no further than your local [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6), the stomping grounds for longtime Pros such as Brian Kibler and Patrick Sullivan as well as PT first-timers Jared and Corey Mann, and find out why Friday night is the best night of the week.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ER6eb1tSEXQ">Pro Tour-San Diego 2010: From FNM to the PT</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1790658288">&#10;    <img src="https://i.ormos.uk/6b/6f/6b6f17bce2e891566e479280a30a5cbe41354c28d8c9f615bd7ca238d28358d8.png">&#10;    <div>Find an FNM Near You!</div>&#10;    <div>Find an FNM Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1790658288">&#10;        &#10;        <div id="storelocatorsearchbutton1790658288"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>

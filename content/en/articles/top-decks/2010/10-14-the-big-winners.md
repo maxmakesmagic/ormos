@@ -84,11 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Qh8lS9AI-Lg?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -225,7 +220,7 @@ Finally, Nick played a [Trinket Mage](https://web.archive.org/web/20101014000000
 
 I got a chance to talk to Nick a few minutes before the Top 8 started. At the time, no one yet knew he was going to take the next three rounds!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Qh8lS9AI-Lg">Deck Tech - B/U Control With Nick Spagnolo</a>
 
 There isn't much further afield of a Blue-Black Control deck than a Red Deck. Here are three that are way different than most of what you've probably seen so far:
 

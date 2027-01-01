@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 0d976f24204e3ccc66b3416e1c1ec2e16673be09832c2b43449a069a41056c37
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/W1c0TOUya1k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SG31lUzcSTM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kGgnVVtPhuM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -95,15 +80,21 @@ It's here! For the first time in maybe ever (I'm not a *Magic* historian scienti
 
 Wedge is back after a bit of a hiatus, so you can see him again, as well as his card-laden background. He celebrates—sure, "celebrates" is the word I’m going for—with Worst Cards Ever, the popular segment where Wedge complains about terrible, terrible *Magic* cards. It’s a crowd favorite, so you should be sure to constantly ask Wedge to do more of these. Like, all the time.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=W1c0TOUya1k">MTG – The Worst Magic: The Gathering Cards Ever Printed – Episode 13!</a>
+
 # Also, Read, Watch, or Listen to These
 
 1.  [\[MTG\] Cards to Watch at Pro Tour *Ixalan*](https://www.youtube.com/watch?v=SG31lUzcSTM) | TCGplayer | Riley Knight
 
 Mr. Riley Knight knows a thing or two about Pro Tours, and he offers his insight along with a heaping helping of side references, puns, and pop-culture call-outs in this short, entertaining video.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SG31lUzcSTM">[MTG] Cards to Watch at Pro Tour Ixalan | Riley Knight</a>
+
 1.  [Countering Common Commander Strategies | Mainboarding for your Meta](https://www.youtube.com/watch?v=kGgnVVtPhuM) | Jumbo Commander
 
 For anyone with a strong Commander play group, this video is super useful and fascinating—though I’ll admit what mostly drew me in was the callbacks to cards I had forgotten existed. Things like [Dystopia](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dystopia), [Omen of Fire](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omen+of+Fire), and [Anarchy](https://web.archive.org/web/20171102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchy). Back when Planeswalkers were basically gods and non-allied colors really, *really* hated one another.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kGgnVVtPhuM">Countering Common Commander Strategies | Mainboarding for your Meta</a>
 
 1.  [An Actual Pirate’s Life for Me](http://www.gatheringmagic.com/jasonalt-11022017-an-actual-pirates-life-for-me/) | Gathering Magic | Jason Alt
 

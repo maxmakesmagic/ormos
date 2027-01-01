@@ -88,11 +88,6 @@ render_recovery:
   - Ethersworn Canonist
   - Leonin Arbiter
   occurrences: 26
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JY99l50w028?fs=1&amp;hl=en_US
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Pascal Maynard's Steel Artifact</h2>
@@ -153,11 +148,6 @@ render_recovery:
 </div>
 </section>
 
-  
- 
-
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JY99l50w028">Worlds 2010 Deck Tech: Steel Artifact with Jonathan Smithers</a>
 
 Looking for a fun new deck for Extended? Check out this version of an artifact-themed deck called "Steel Artifact." Pascal Maynard played this version to a flawless 6-0 record at the 2010 World Championships in Japan. It features tons of cheap artifacts powered by Tempered Steel. Jonathan Smithers, who also played the deck, was even featured in the above video deck tech discussing how the deck plays. Read more Worlds in the archive [here](/en/events/2010/worlds10/theres-no-jace-like-guillaume).

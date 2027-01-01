@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2016-05-04 15:51:50+00'
   template: drupal
   sha256: 079d6bd9f1c219dea0cc6a21dbfc53a9c2693bca6d5e893c372acc04c24a2a37
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kfym0LH1R7c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's not close—the World *Magic* Cup is my favorite event of the year. From the moment on Day Two of the first WMC in 2012 when Chinese Taipei knocked out Team USA with a topdecked [Bonfire of the Damned](https://web.archive.org/web/20151207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) before going on to win the whole thing, the WMC has been a cavalcade of astonishment. This year there will be 73 national teams arriving in Barcelona, Spain, ready to do battle, and they'll do so in a pair of formats—both in terms of cards that are legal and the structure of the tournament itself—that are almost guaranteed to provide drama every step of the way. Today, we'll walk through what we can expect from three magnificent days, and highlight some of the puzzles that the successful teams will be the best at solving.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kfym0LH1R7c">2015 World Magic Cup Trailer</a>
 
 This will serve as your guide to the WMC. Want an overview? Just keep on reading. If you have specific questions, click the links below to get whisked to the appropriate portion of the article.
 

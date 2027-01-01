@@ -69,11 +69,6 @@ render_recovery:
   - Diaochan, Artful Beauty
   - Derevi, Empyrial Tactician
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Z7l0pRm-VRU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -83,7 +78,7 @@ The Alex Initiative seeks support as the Loading Ready Run crew do battle with C
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z7l0pRm-VRU">Friday Nights - Politics</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

@@ -58,27 +58,7 @@ archive_source:
   captured_at: '2021-11-29 05:46:09+00'
   template: drupal
   sha256: 34a5ede7f81b2282904595374eecff183488225f6cbd439e2795e69bfcb91922
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/zbKF_BtDsf8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/NmfhUfh6he4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/pKvASXxfwQ0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/OiImrU3nsL4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It has been an amazing week here in Amsterdam. Incredible stories and brilliant plays have unfolded. And many, many hours of video content have been produced.
 
@@ -88,6 +68,8 @@ So, if you only have time to watch a few of the games that have taken place this
 
 ### Wednesday: Brian Kibler vs Ben Stark (*Modern Masters* draft)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zbKF_BtDsf8">2013 World Championship - Modern Masters Round 3 - Ben Stark vs. Brian Kibler</a>
+
 The second game of the *Modern Masters* match between Ben Stark and Brian Kibler was a pretty good one. It featured a sweet play, which the players described themselves as follows:
 
 Brian Kibler: "I felt pretty clever using my [Krosan Grip](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip) right before Ben was going to use his [Æther Spellbomb](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Spellbomb)."
@@ -96,13 +78,19 @@ Ben Stark: "Not going to lie, that was pretty good."
 
 ### Wednesday: Brian Kibler vs Reid Duke (Standard draft)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NmfhUfh6he4">2013 World Championship - Standard Round 6 - Reid Duke vs. Brian Kibler</a>
+
 The first game of the Standard match between Brian Kibler and Reid Duke featured a matchup between two top tier Standard decks, Gruul Aggro and Jund midrange. If you are planning to play Gruul Aggro in an upcoming Standard tournament, you should watch this game. Basically, Brian Kibler gives a masters class on how to pilot the deck. When the situation calls for it, he boldly attacks with his creatures. Yet, he properly holds back [Hellrider](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) when he doesn't want to trade it off. Kibler also used [Domri Rade](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) very intelligently. In particular, his play with a post-combat [Domri Rade](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) to kill Reid's Olivia Volderan was amazing.
 
 ### Friday: Team Australia vs Team Brazil (M14 Team Sealed)
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pKvASXxfwQ0">2013 World Magic Cup - Team Sealed Magic 2014 - Round 3 - Brazil vs. Australia</a>
+
 Game 3 of Brazil's Allison Abe versus Australia's Matthew Anderson was a joy to watch. The Australian had one of the biggest turns ever seen in M14 Limited. He started by using [Garruk, Caller of Beasts](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts) to put [Garruk's Horde](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Horde) in play. As if that wasn't insane enough, [Blur Sliver](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blur+Sliver) and [Manaweft Sliver](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manaweft+Sliver) came down immediately after, tapped for mana, and Anderson just went completely nuts. Basically, Anderson got to play 16 mana worth of cards...on turn six. As you might expect, the next couple turns were pure awesomeness as well.
 
 ### Friday: Team France vs USA (Team Unified Standard)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OiImrU3nsL4">2013 World Magic Cup - Unified Standard - Round 7 - United States vs. France</a>
 
 The big play started approximately 10 minutes into the first game of the Jund mirror match between Daniel Cecchetti and Timothee Simonot. It was all about the new legend rules from M14, which completely changed the interactions between multiple [Olivia Voldaren](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren). Under the new rules, both players can now control one [Olivia Voldaren](https://web.archive.org/web/20140805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) each. Still, as before, if at any point in time a player has two copies of the same legend in play, he has to get rid of one of them. Here's what happened.
 

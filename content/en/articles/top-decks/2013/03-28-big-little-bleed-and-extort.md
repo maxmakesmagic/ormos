@@ -186,11 +186,6 @@ render_recovery:
   - Blind Obedience
   - Crypt Ghast
   occurrences: 221
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -464,9 +459,9 @@ Now, speaking of individual card efficiency as a theme, Orzhov had a deck for th
 
   
 
-Olivier Ruel built up his Hall of Fame career with a Top 8 finish at [the first Pro Tour Honolulu](/en/events/2006/pthon06/living-on-heezy-street) with this WB beatdown deck. It may be most famous for being on the wrong side of the $16,000 Lightning Helix (probably the most famous topdeck in the history of **Magic**): 
+Olivier Ruel built up his Hall of Fame career with a Top 8 finish at [the first Pro Tour Honolulu](/en/events/2006/pthon06/living-on-heezy-street) with this WB beatdown deck. It may be most famous for being on the wrong side of the $16,000 Lightning Helix (probably the most famous topdeck in the history of **Magic**):
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 Ruel's deck had the same Dark Confidants and Ghost Councils as Ghost Dad but drew its Orzhov grinding not from Tallowisp synergy, but rather packing extra value in many different individual cards. Ravenous Rats and Shrieking Grotesque offered self-contained two-for-ones, and Plagued Rusalka allowed Ruel to gain even more value out of their otherwise pathetic X/1 bodies by trading them, oftentimes, with the opponent's creatures. 
 

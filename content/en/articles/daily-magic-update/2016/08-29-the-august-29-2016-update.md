@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 09d6bb97057d2205e736934348a4a4ace54d80c77080fd1831fee9089945131e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eBG-u-5OooI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7boosmlV4B8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -107,11 +97,15 @@ That's a Top 15 of hot, hot Modern action. And if they catch your attention, tri
 
 The Professor grades *Conspiracy: Take the Crown* (spoiler: he didn't give it an "A") and asks one simple question—should you buy a box or sign up for a draft?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eBG-u-5OooI">MTG - Is it worth it to buy Conspiracy 2 - Take The Crown - for Magic: The Gathering</a>
+
 # After Those, Read, Watch, or Listen to These
 
 1.  [PAX West 2016—Day 0](https://www.youtube.com/watch?v=7boosmlV4B8) | Windmill Slam | Denis Stranjak
 
 Okay, so this video is mostly just nature and Stranjak getting used to his equipment, but it was worth pointing out that Stranjak will be creating a video diary while at PAX. He also asks for questions that you, his viewing audience, would like to ask of people at PAX. Also, he gets stung by a bee. His life is full of adventure.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7boosmlV4B8">PAX West 2016 - Day 0</a>
 
 1.  [*Conspiracy: Take the Crown* Set Review: Red and Gold](http://www.gatheringmagic.com/abesargent-08292016-conspiracy-take-the-crown-set-review-red-gold/) | Gathering Magic | Abe Sargent
 

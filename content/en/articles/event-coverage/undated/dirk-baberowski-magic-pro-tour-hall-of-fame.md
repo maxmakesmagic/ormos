@@ -159,11 +159,6 @@ render_recovery:
   - Mindslaver
   - Thought Prison
   occurrences: 103
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IqgZOdgZv1w&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/d3/dd/d3ddef0df741dafe3b194bd299601192650deb5ae6e44de3967b52840d538315.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Dirk Baberowski</b>&#10;      </td>&#10;      <td rowspan="7">Won his Pro Tour debut (Chicago '98-99) ... Teamed with Kai Budde and Marco Blume to form the most dominant team in Magic history, Phoenix Foundation ... Won two team Pro Tour titles and a Masters team title ... Rookie of the Year in 1998-99 ... One of only three players to win three or more Pro Tours.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2008</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Salzgitter, Germany</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Chicago 1998-99</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>217</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -495,6 +490,8 @@ Listed below are notable decklists from Dirk Baberowski's Pro Tour career.
  
 
 ### Video
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IqgZOdgZv1w">2008 Pro Tour Hall of Fame: Dirk Baberowski</a>
 
 ### Photo Gallery
 

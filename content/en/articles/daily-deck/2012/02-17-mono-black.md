@@ -92,11 +92,6 @@ render_recovery:
   - Ratchet Bomb
   - Sword of War and Peace
   occurrences: 26
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/LhkS7JiQGUI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 A lot of players were glued to Pro Tour *Dark Ascension* coverage to see if a Zombie deck would show up in Standard. Pro Tour newcomer Jasper Johnson-Epstein finally unleashed the Zombie horde people had been waiting for, placing in the Top 50 using several cards from the shambling tribe.
 
@@ -106,7 +101,7 @@ One of the huge role players here is the underused Skirsdag High Priest. The Hig
 
 Between aggressive creatures, quality removal, and a strong long game, Jasper Johnson-Epstein has assembled something fearsome—and fun to play, too! If you've been looking for a fun and powerful deck for tonight's Friday Night **Magic**, listen to [what Jasper has to say on the deck](http://www.youtube.com/watch?v=LhkS7JiQGUI) and give this a try! And don't miss the [Friday Night Countdown](http://youtu.be/DiaORgqnoTU) for plenty of decklists and advice from the best in the game!
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LhkS7JiQGUI">Pro Tour Dark Ascension Deck Tech: Mono-Black with Jasper Johnson-Epstein</a>
 
 <section class="archive-deck" data-deck>
 <a id="jasper_johnson-epsteins_mono_black"></a><h2>Jasper Johnson-Epstein's Mono Black</h2>

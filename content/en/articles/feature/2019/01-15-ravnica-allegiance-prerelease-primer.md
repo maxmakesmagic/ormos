@@ -66,32 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:36+00'
   template: contentful
   sha256: c2d5cdcc5fea19dbe2ea18999ee27f65fb6b11f854b6bdc670e19ff9ba8548ff
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/10WTNd1jCA8?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SkFWLq7AOaw?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lssAiUNx62s?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nagoGx3pwQo?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IW7UMzYgWUw?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Where does your allegiance fall?
 
@@ -288,6 +263,16 @@ Similarly, you can also buy Planeswalker Decks on Prerelease day as well! Open d
 Each guild in *Ravnica Allegiance* has its own wild mechanic—and so there's plenty to learn about!
 
 If you're curious about how any of them work, check out the [mechanics overview](/en/articles/feature/2018/12-17-ravnica-allegiance-mechanics)—or watch these videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=10WTNd1jCA8">Azorius Mechanic Spotlight: Addendum</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SkFWLq7AOaw">Orzhov Mechanic Spotlight: Afterlife</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lssAiUNx62s">Rakdos Mechanic Spotlight: Spectacle</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nagoGx3pwQo">Gruul Mechanic Spotlight: Riot</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IW7UMzYgWUw">Simic Mechanic Spotlight: Adapt</a>
 
 # Find Your Allegiance
 

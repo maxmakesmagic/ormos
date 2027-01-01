@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 2891d3cc3fdcd51142f1b4165753384754c75fdf73ebf6839bc47a2a66ac01f6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yvHXUCAmma0?list=PLyLzs6vB3Xk7u8L3xGBsM5wo8Ms5jUIxh
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ Lost in the excitement of a wild, changed Modern format is the fact that we'll b
 Jimmy and Josh are joined by Craig Blanchette to talk pet Commander cards. There's a [Helm of Possession](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Possession) in there, so they have my attention.
 
 It definitely gets you thinking about your own preferences. My pet cards? [Mulldrifter](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter). [Gifts Ungiven](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven). [Cryptic Command](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command). All of the Jaces. [All of them](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&name=+%5bJace%5d&type=+%5b%22Planeswalker%22%5d). And probably [Narset Transcendent](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent). Oh, and Island.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yvHXUCAmma0&amp;list=PLyLzs6vB3Xk7u8L3xGBsM5wo8Ms5jUIxh">Pet Cards | The Command Zone 95</a>
 
 1.  [Pro Tour *Oath of the Gatewatch* Preview with Shaun Penrod](http://www.rocketjump.com/listen/10949) | The Masters of Modern | Alex Kessler and Ben Bateman
 

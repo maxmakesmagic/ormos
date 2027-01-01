@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-06-03 11:20:28+00'
   template: contentful
   sha256: 778774f421b038778ff187d63b6021b95c4bd1f4c040d3ef6876d79402c05193
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7AWQgFxG4iQ?si=y9LatlufcSqKtTh4
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -147,6 +140,8 @@ Tamiyo Sleeve
 ## *Modern Horizons 3* Debut
 
 In case you missed it, check out the *Modern Horizons 3* Debut for a great overview of the set.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7AWQgFxG4iQ">An Ode to Magic | Modern Horizons 3 Debut | Magic: The Gathering</a>
 
 The set in all its power is coming to *MTG Arena*, and you can check out all the cards revealed so far in the [*Modern Horizons 3* Card Image Gallery](https://web.archive.org/web/20240528000000/https://magic.wizards.com/en/products/modern-horizons-3/card-image-gallery).
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 50383e776f3168b2830068ad7e8f89da8f49a4029729b99338353681cc18a682
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gAUH85q4Otk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -80,6 +75,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on O
 I have to agree with the commenter who said that basically every TCC video featuring The Professor's father is the best. This one is funny, it's entertaining, it's sweet (it gets really touching around the 21-minute mark), and it's a great way to celebrate Prof getting to 275,000 subscribers.
 
 Congratulations, Prof!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gAUH85q4Otk">My Father Interviews Me</a>
 
 # After That, Read, Watch, or Listen to These
 

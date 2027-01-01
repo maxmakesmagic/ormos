@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 22ca30973243a6a4febb9ff2de469bc5b5a399103d9d21d5e4d798ac785ead44
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/obKTnux0AEE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ The gang tackles the latest news, tournament action, and answers the listener qu
 1.  [*Shadows over Innistrad*—Trailer](https://www.youtube.com/watch?v=obKTnux0AEE) | Seibenlore
 
 Seiben breaks down the *Shadows over Innistrad* like it's the [Zapruder film](https://en.wikipedia.org/wiki/Zapruder_film). He concludes it was Jace, on the grassy knoll, with the cryptolith.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=obKTnux0AEE">Shadows Over Innistrad - Trailer</a>
 
 # What People Are Talking About
 

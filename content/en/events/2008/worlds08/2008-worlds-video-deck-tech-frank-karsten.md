@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: e5b3a5139fce26392b99f8db8b98babc0f7b579fab4a4adf7741cc102b250c4d
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/g00hsPe8Fwg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -94,6 +89,8 @@ render_recovery:
   occurrences: 38
 ---
 Frank Karsten shares his draft strategy that focuses on Jund which helped him to a 5-1 record during the Booster Draft rounds on Friday.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g00hsPe8Fwg">2008 Worlds Draft Tech: Frank Karsten</a>
 
 <section class="archive-deck" data-deck>
 <h2>Frank Karsten</h2>

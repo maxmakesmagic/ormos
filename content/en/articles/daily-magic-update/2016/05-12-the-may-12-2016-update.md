@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 16ff59cba37470b80ccf948a167ef7722cc848d3d52003040779d10cffe203f2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/A20BvDSq43A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,6 +91,8 @@ You had me at Squirrels.
 1.  [The Best *Magic: The Gathering* Cards Ever Printed—*Time Spiral*!](https://www.youtube.com/watch?v=A20BvDSq43A) | The Mana Source | Wedge
 
 While *Time Spiral* gets drafted in flashback drafts on *Magic Online*, Wedge comes in and talks some of the best cards from the set. [Squire](https://web.archive.org/web/20160512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squire), somehow, does not make the list.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=A20BvDSq43A">MTG – The Best Magic: The Gathering Cards Ever Printed – Time Spiral!</a>
 
 1.  [Enter the Battlefield](http://www.starburstmagazine.com/reviews/video-on-demand/15090-vod-review-enter-the-battlefield) | Starburst | Ed Fortune
 

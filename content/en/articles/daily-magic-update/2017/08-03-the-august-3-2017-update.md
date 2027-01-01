@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 59763f73e6cb35c535620bd5533322702bec0d87566052ecae7bc5b227663c02
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dQUp2DYapTg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/e-CfPRlKfyM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -90,9 +80,13 @@ I found this video fascinating. Starting with the mistake made by Yam Wing Chun 
 
 This was unexpected and cool. Apparently, there's a channel devoted to documenting interviews with *Dungeons & Dragons* creators, artists, players, and more, and today they published a video about Chris Rahn, who's one of the artists that crosses over between D&D and *Magic*. In this video, Rahn talks about his work for both games
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dQUp2DYapTg">The D&amp;D and Magic: The Gathering Art of Chris Rahn</a>
+
 1.  [Tasigur, the Golden Fang – Sultai Lands Commander Deck Tech](https://www.youtube.com/watch?v=e-CfPRlKfyM) | Jumbo Commander
 
 Tasigur may not be new, but this take on a Sultai (black-green-blue) Commander deck certainly is. Utilizing a number of key *Hour of Devastation* cards, this deck focuses on lands and all of the crazy things you can do with them from the graveyard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e-CfPRlKfyM">Tasigur the Golden Fang | Sultai Lands Commander Deck Tech</a>
 
 1.  [The Scarab God](http://www.commanderinmtg.com/2017/08/03/e103-the-scarab-god.html) | Commanderin' | Phil DeLuca, Sean Whatson, and Shivam Bhatt
 

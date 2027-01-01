@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 10:43:21+00'
   template: aspx
   sha256: e31de4e2a057ffa59d48a50c1f219070aa907d67ea4d31310bde34983a28d2a8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Ykyqqn1glKQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall welcomes Lucas Florent to the Tournament Center to show off his updated to Eldrazi Green for Standard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ykyqqn1glKQ">Pro Tour-San Diego 2010 Deck Tech: Eldrazi Green with Lucas Florent</a>

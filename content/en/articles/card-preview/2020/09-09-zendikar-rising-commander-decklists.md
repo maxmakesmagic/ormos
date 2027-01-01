@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6f19b2ff237fb0e28d3162ba6317d56f6a838acbfd1751ec06df9f28bfe490a6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EkE_Hyyxhoc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -74,6 +69,8 @@ render_recovery:
 *Zendikar Rising* features two Commander decks intended as on-ramps for newer players and introductions to the amazing world of Commander.
 
 Earlier today, two outlets revealed the *Zendikar Rising* decks. Below, you'll find the decklists along with images of the unique cards found in each deck. But first check out one deck's debuts here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EkE_Hyyxhoc">ROGUE TRIBAL "Sneak Attack" ZNR Full Deck Reveal | The Command Zone 347 | Magic The Gathering</a>
 
 Check out the *Zendikar Rising* Commander preview from Bleeding Cool [here](https://bleedingcool.com/games/magic-the-gatherings-lands-wrath-commander-decklist-revealed/).
 

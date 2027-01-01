@@ -68,12 +68,7 @@ archive_source:
   captured_at: '2014-04-28 20:30:32+00'
   template: aspx
   sha256: cd3e0d394f5cfa938ef7b4e4c40e3677dce85878652e8d59f32808d2ab4beb84
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/mp3tp6g8qNk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -81,9 +76,9 @@ Why are we losing our minds over the Pro Tour? Why do we care so much? Why do we
 
 </div>
 
-Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
+Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)).
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mp3tp6g8qNk">Walking the Planes, Episode 13 at Pro Tour Dragon's Maze: "Platinum"</a>
 
 * * *
 

@@ -75,11 +75,6 @@ archive_source:
   template: contentful
   sha256: d9e38f714c68a18b1fbffb0ff511bfb2901ccb3e4088e96b40900ab2e3ef81fe
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PG3p0xlcQJU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:beyondbasicsmagic@gmail.com
@@ -140,6 +135,8 @@ In *Commander Legends*, we're debuting a brand-new kind of foiling: foil etched!
 Cards with the foil-etched treatment have a brand-new frame, which really lets the treatment shine. This new foiling treatment appears on every legendary creature in the set and really gives the whole card a distinctive look. I find that the best thing to do is just show one—so let's cut right to the chase!
 
 Here's an example of what a foil-etched Prossh looks like:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PG3p0xlcQJU">Commander Legends PREVIEW: Foil Etched Prossh, Skyraider of Kher!</a>
 
 Wait, Prossh you say? That card's not in *Commander Legends*!
 

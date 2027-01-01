@@ -61,27 +61,7 @@ archive_source:
   captured_at: '2017-08-09 12:33:32+00'
   template: drupal
   sha256: e9eea86a3ad052535d06b07d3e997ebabd30ab4e783257c579730ec44a0ea806
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Mp3rYZRyBx8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SlhX_-QP69k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dgd9yhmLmuw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9BJsdeUfl2U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Want to learn more about *Magic* League or find a League near you? Visit [magic.wizards.com/league](https://web.archive.org/web/20170512000000/http://magic.wizards.com/en/event-types/magic-league).
 
@@ -89,8 +69,16 @@ Curious about *Magic* League? Nathan Holt and Shawn Kornhauser take you inside 7
 
 ### What is *Magic* League?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Mp3rYZRyBx8">Magic: The Gathering League: What is Magic League?</a>
+
 ### Community
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SlhX_-QP69k">Magic: The Gathering League: Community</a>
 
 ### Jump In!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dgd9yhmLmuw">Magic: The Gathering League: Jump In!</a>
+
 ### Explore
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9BJsdeUfl2U">Magic: The Gathering League: Explore</a>

@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:06:57+00'
   template: contentful
   sha256: 680d9453615f7b73596596d9b2446e512468c893861639f53c488cd7d9ea7d73
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1DTOBIGYV-Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There is a deafening pounding just over the horizon.
 
@@ -80,6 +75,8 @@ There are otherworldly screeches coming from all sides.
 There is devastation before you.
 
 This is Zendikar. The monstrous Eldrazi are invading. And you must fight them back.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1DTOBIGYV-Y">Battle for Zendikar Trailer</a>
 
 It's time to prepare yourself . . . And what better way to prepare yourself than with the advanced knowledge your local Prerelease provides!
 

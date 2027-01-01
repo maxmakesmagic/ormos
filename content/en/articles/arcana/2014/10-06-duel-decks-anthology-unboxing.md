@@ -58,13 +58,10 @@ archive_source:
   captured_at: '2016-05-06 03:58:55+00'
   template: drupal
   sha256: e2cc4945b6633800b8c6833a0d05b9aad878b12ffcf0ffe4b6cac272a6a3d53e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/f7uJUZm35p8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We've still got a bit of time until *Duel Decks: Anthology* releases on December 5, but we also know 'tis the season of planning ahead on presents. And while we've [long-since announced the product](/en/articles/arcana/2014/08-07-announcing-duel-decks-anthology), and it's far from a secret what cards are in each of the included Duel Decks, the entire package is just so…*cool*.
 
 So cool, in fact, that we couldn't wait to show it off to you. So if you're looking to get a sense of the contents within *Duel Decks: Anthology*, look no further.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=f7uJUZm35p8">Duel Decks Anthologies: Unboxing</a>

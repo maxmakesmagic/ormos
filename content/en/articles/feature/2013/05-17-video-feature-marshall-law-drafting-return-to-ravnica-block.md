@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-08-09 11:33:57+00'
   template: drupal
   sha256: dd9d8aa3377b5793129ec3f786bcc397bca26d2eedb8850f73030cfd4426408c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/XflV0lg7YmI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Marshall Sutcliffe brings you the 'Marshall Law' segment for Day 1 at Pro tour Dragon's Maze.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XflV0lg7YmI">Pro Tour Dragon's Maze Marshall Law</a>

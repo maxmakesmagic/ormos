@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 01:02:09+00'
   template: aspx
   sha256: bf91bd7d2ebfd0b273e4a41a925a57dc7529ea647387187adbd1a07a963f1e37
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7HoaVEJp92E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 **Magic Online** mainstay FFfreak, a.k.a. Brad Nelson, shows off his Sedraxis Aggro build for Block Constructed here in Honolulu, his first Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7HoaVEJp92E">Pro Tour-Honolulu Deck Tech: Sedraxis Aggro with Brad Nelson</a>

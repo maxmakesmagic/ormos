@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-01-26 00:04:42+00'
   template: drupal
   sha256: 9f7be4893c5bcc24b618de9bede500a77d83a7d83333dc32e5a76267eb336d9c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/dtPLddeYbbc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Former Pro Tour player and member Magic R&D Zac Hill walks through three critical games from Day One, illustrating the strategic choices players face every turn at the Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dtPLddeYbbc">Pro Tour Return to Ravnica: Game Time with Zac Hill</a>

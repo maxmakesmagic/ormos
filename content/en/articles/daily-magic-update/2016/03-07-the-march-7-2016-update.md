@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: 4ec84286d844bfbf3f058d989439ceb998ebe4c072dba8d040a0344d20f6c61f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GopkHUg2XCY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/nxIOzwua8aI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/kIW4BV5ljg8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -85,7 +70,9 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 
 # Avacyn Gets Angry
 
-1.   
+1.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GopkHUg2XCY">Shadows over Innistrad Trailer</a>
 
 So we did a thing this weekend, and it was a lot to digest, but the above trailer is a good starting point for the uninitiated.
 
@@ -131,9 +118,13 @@ Canadian Highlander, that is. Cam and Alex from LoadingReadyRun walk through bre
 
 Plus, they say "aboot" instead of "about." Canadians are adorable.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nxIOzwua8aI">TTC 119 - Brewing a Highlander Deck</a>
+
 1.  [MTG Lore: Kalitas, Bloodchief of Ghet](https://www.youtube.com/watch?v=kIW4BV5ljg8) | Seibenlore
 
 Starting something he calls the "Patron's Choice" (he explains it in the video), Seiben goes over the lore surrounding [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet). Standard powerhouse, slayer of Allies, giver of hugs—Kalitas's story is certainly an intriguing one.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kIW4BV5ljg8">MTG Lore: Kalitas, Bloodchief of Ghet</a>
 
 1.  [*Oath of the Gatewatch* Sealed Deck](http://lrcast.com/limited-resources-326-oath-of-the-gatewatch-sealed-deck/) | LRCast | Marshall Sutcliffe and Luis Scott-Vargas
 

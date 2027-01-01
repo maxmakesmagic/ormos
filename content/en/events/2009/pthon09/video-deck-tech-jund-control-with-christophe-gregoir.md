@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 16:29:10+00'
   template: aspx
   sha256: 6d85c9372fdee5d71251f3135cc6e3869a9985f540617a1c79ca9f46de72dce2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/41tLH181L1I&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Belgium's Christophe Gregoir shows off his Frank Karsten-designed Block Constructed deck that helped him get to the Top 8.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=41tLH181L1I">Pro Tour-Honolulu Deck Tech: Jund Control with Christophe Gregoir</a>

@@ -61,11 +61,8 @@ archive_source:
   captured_at: '2022-05-29 01:58:12+00'
   template: drupal
   sha256: 80733c32b6ff8c4dd8e0ae91dd18fa0768f86af349afff72f5f826af7874d48f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/tSFFz9r8n3w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich and Brian look back at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia), analyzing the state of the Modern metagame, including closer looks at Living End, Amulet of Vigor, and many other decks from the tournament and its Top 8. They then recount Hall of Famer William “Huey” Jensen’s featured draft from Day One. Lastly, they discuss the new feature at the Pro Tour: King of the Hill.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tSFFz9r8n3w">Friday Night Countdown: Pro Tour Born of the Gods</a>

@@ -57,11 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 11
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ktgq_D3KlJo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 [Top 8 Coverage](/en/articles/event-coverage/undated/antonino-delver-de-rosa-wins-turin) [Day 1 Coverage](/en/events/2012/gptur12/grand-prix-turin-day-1-blog-2) 
 
@@ -1076,3 +1071,5 @@ One thing is for sure; even if these decks aren't the most competitive ones in t
 ## Sunday, 2:44 p.m. - Video Feature: Interview with Rob Alexander
 
 *by Tim Willoughby*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ktgq_D3KlJo">Draw Something with Rob Alexander</a>

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-08-17 19:12:26+00'
   template: drupal
   sha256: 484747ae71e1fbe321ba933b797596d8a32b14f9c32263cd29b1c347042ba71f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eX8C7iBeLXM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on April 10, 2017. Today's Update is brought to you by a menagerie of preview cards.
 
@@ -73,6 +68,8 @@ Every day until the full set is revealed on April 14, I'll be sharing all the no
 1.  [Exclusive *Amonkhet* Preview—Vizier of the Menagerie!](https://www.youtube.com/watch?v=eX8C7iBeLXM) | The Mana Source | Wedge
 
 It's like [Garruk's Horde](https://web.archive.org/web/20170410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Horde) and [Oracle of Mul Daya](https://web.archive.org/web/20170410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) got together and had a baby, but that baby came out with a Snake head.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eX8C7iBeLXM">Exclusive Amonkhet Preview – Vizier of the Menagerie!</a>
 
 1.  [*Magic: The Gathering*, ecco una carta della nuova espansione *Amonkhet* in anteprima](https://www.wired.it/gadget/accessori/2017/04/10/magic-the-gathering-anteprima-oterka-la-leale-carta-espansione-amonkhet/) | Wired Italy | Simone "AKirA" Trimarchi
 

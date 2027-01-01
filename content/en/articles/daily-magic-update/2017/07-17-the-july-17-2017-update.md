@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 95fbef8698c28e7d406541549f966b3e57d213abb59ba18848453f7991d067b2
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/QwsxIojAnus
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eymoR_wdHUs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -132,9 +122,13 @@ It was the first week of *Hour of Devastation* Standard, and (spoiler alert) [N
 
 We will (pretty much) always show off a MagicManSam video, because they're just so freakin' great. Slick, stylized, and interesting—just watch it.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QwsxIojAnus">Bolt | A History of Lightning Bolt</a>
+
 1.  [Mana Echoes: Let's Talk about Wizards CANCELING FNM Promos!](https://www.youtube.com/watch?v=eymoR_wdHUs) | TheManaSource | Wedge
 
 This is one of those places people were talking about the change to FNM promos. I said pretty much everything above, but here's Wedge's take on the issue. We're always open to and will never shy away from constructive feedback.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eymoR_wdHUs">MTG – Mana Echoes: Let’s Talk about Wizards CANCELING FNM Promos!</a>
 
 # After Those, Read, Watch, or Listen to These
 

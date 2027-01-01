@@ -84,11 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 5
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/CyV-MqmXahcamp;hl=enamp;fs=1amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -392,8 +387,7 @@ A couple of different players did well with this sort of a Zoo variant—that is
 
 Here is a clip from him at [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory):
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CyV-MqmXahc">Pro Tour-Austin Deck Tech: Combo Gifts with Lucas Siow</a>
 
 You'll notice I didn't break theme because Lucas's Austin deck did not actually play River to Tears. Gotcha!
 

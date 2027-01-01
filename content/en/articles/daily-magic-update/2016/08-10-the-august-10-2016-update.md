@@ -66,21 +66,6 @@ archive_source:
   template: drupal
   sha256: ea1af37abc801683702e9bb4f7db9bbc326554475211be51dd0d4dd2ce1d9801
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/videoseries?list=PL3rP64NRtmbgKj9hkw9LmiGd7yHniSuvx
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/80EZQZyq8uI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Z-eizH3X8eM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -99,7 +84,7 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 
 We've kicked off a series of short video interviews with competitors at the 2016 World Championship that we'll be rolling out here and there. The first three videos—Paulo Vitor Damo da Rosa, Luis Scott-Vargas, and Steve Rubin—are all posted on YouTube. More to come!
 
-# 
+<a class="youtube-video" href="https://www.youtube.com/playlist?list=PL3rP64NRtmbgKj9hkw9LmiGd7yHniSuvx">2016 Magic World Championship</a>
 
 # Top 25
 
@@ -139,9 +124,13 @@ Wedge covers and reviews Owen Turtenwald's Temur Emerge/Turbo Emrakul list from 
 
 And if you want more on this deck, you can also check out [Gerry Thompson's gameplay video on StarCityGames.com](http://www.starcitygames.com/article/33441_Video-Temur-Emerge-In-Standard.html).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=80EZQZyq8uI">MTG – Temur Emerge Pro Tour Standard Deck Tech for Magic: The Gathering!</a>
+
 1.  [*Magic: The Gathering Eldritch Moon* with Marshall Sutcliffe!—Ziggy vs Ryan Draft Grudge \[Sponsored\]](https://www.youtube.com/watch?v=Z-eizH3X8eM) | ZiggyD Gaming | ZiggyD
 
 Two streamers and YouTube personalities from Australia battle on video while Marshall Sutcliffe berates commentates on their less than professional play. Come for the funny concept, stay for the Australian accents. Or maybe vice versa.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z-eizH3X8eM">Magic: the Gathering Eldritch Moon with Marshall Sutcliffe! - Ziggy vs Ryan Draft Grudge [Sponsored]</a>
 
 1.  [Playing Pauper: Izzet Drake](https://www.mtggoldfish.com/articles/playing-pauper-izzet-drake) | MTGGoldfish | Jake Stiles
 

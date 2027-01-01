@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 71e8d174fe84438c01e49f0cd509529dd9470393c9bd9a1de70e748de1009199
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Udi3seulykI?list=PLGsoeNcK9QA8RRpn8fmE6epmJ3Y_6Hctf
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hnlX-xtyCPU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +90,8 @@ We've got a few more previews still coming today. If you have a Wizards Account 
 
 This is your reminder that Wedge is doing his frantic prerelease publishing schedule thing. You can find [all of his *Kaladesh* preview videos in this playlist](https://www.youtube.com/playlist?list=PLGsoeNcK9QA8RRpn8fmE6epmJ3Y_6Hctf), or just watch the latest below.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Udi3seulykI&amp;list=PLGsoeNcK9QA8RRpn8fmE6epmJ3Y_6Hctf">HUGE MTG NEWS - Masterpiece Series: Kaladesh Inventions – Crazy NEW Spoilers!</a>
+
 1.  [Energizing Aetherworks Marvel](http://www.channelfireball.com/articles/energizing-aetherworks-marvel/) | ChannelFireball | Frank Karsten
 
 It's a Frank Karsten math article. Of course I suggest you read it. This one takes on Aetherworks Marvel, a Standard-legal way to actually *cast* a turn 4 [Emrakul, the Promised End](https://web.archive.org/web/20160913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End), [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger), or even the overpowered [Cloudblazer](https://twitter.com/blakepr/status/774252942723383296). Yeah, *that* [Cloudblazer](https://twitter.com/blakepr/status/774252942723383296). Feel the power.
@@ -117,6 +109,8 @@ This article is basically a love song to Chandra, Torch of Defiance. Though I'm 
 1.  [Hate Drafting & *Magic: The Gathering* // Atomic Game Theory Episode 4](https://www.youtube.com/watch?v=hnlX-xtyCPU&feature=youtu.be) | Atomic Game Theory | Richard Malena
 
 Speaking of math, just how much do you like math? I mean, like, really like math? Are you Frank Karsten? With *Magic Online* leagues in full-swing, hate drafting is a hot topic of conversation, and Malena—a math and science teacher—breaks down the mathiest math on hate drafting I've ever seen. It's thorough, interesting, and should have far more views.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hnlX-xtyCPU">Hate Drafting &amp; Magic: The Gathering // Atomic Game Theory Episode 4</a>
 
 # What People Are Talking About
 

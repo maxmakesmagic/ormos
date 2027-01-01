@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: d68518ad937cd9bb63a06e5bb549e63ec5130d825a3f71b8d59cc7879af6b29c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bUMEj6cXT_w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aanDYN7LFvU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -100,6 +90,8 @@ A trio of Azorius decks—one each from Standard, Modern, and Legacy—highlight
 
 Seiben starts catching up on the *Amonkhet* story in preparation for the *Hour of Devastation* story—which starts tomorrow! If you're behind on the story as well, this is a good place to start catching up.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bUMEj6cXT_w">Servants - Amonkhet Lore Lesson</a>
+
 1.  [The Problem with Tinkers](http://www.hipstersofthecoast.com/2017/06/the-problem-with-tinkers/) | Hipsters of the Coast | Zach Barash
 
 Barash draws a parallel between [Tinker](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)—one of the most powerful spells ever printed—and [Aetherworks Marvel](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), currently in, you know, Standard.
@@ -111,6 +103,8 @@ Thompson and—sorry—Pro Tour Champion Gerry Thompson and Majors talk all thin
 1.  [MtA Modern Deck Tech: Taking Turns | Learn How to Play *Magic: The Gathering* (MtG) A Fun New Deck!](https://www.youtube.com/watch?v=aanDYN7LFvU) | Magic the Amateuring | Maria Bartholdi and Meghan Wolff
 
 Want to take all of the turns? Want your opponent to write "F6" on a sheet of paper? Try out this deck for maximum fun—for you. Definitely not for your opponents.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aanDYN7LFvU">MtA Modern Deck Tech: Taking Turns | Learn How to Play Magic: the Gathering (MtG) A Fun New Deck!</a>
 
 # What to Watch Tonight
 

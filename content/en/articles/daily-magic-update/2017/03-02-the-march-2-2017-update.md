@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fleganerd%2Fposts%2F10155089202253711&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/IZfngqY9YUg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on March 2, 2017. Today's Update is brought to you by the last day of individual *Modern Masters 2017 Edition* previews.
 
@@ -96,6 +91,8 @@ Aaaaand we've found my dream scenario for every draft I do with this set. Both o
 1.  [*Modern Masters 2017* Spoiler - PAUPERGANDA!](https://www.youtube.com/watch?v=IZfngqY9YUg)
 
 Short, sweet, and slickly put together, this preview video introduces a new member of the Pauper format.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IZfngqY9YUg">Modern Masters 2017 Spoiler - PAUPERGANDA!</a>
 
 1.  [Snack Time #50: Modern Masters 2017 Preview](http://www.gatheringmagic.com/snacktimewithmikeandant-03020217-snack-time-50-modern-masters-2017-preview/) | Gathering Magic | Mike Linnemann and Ant Tessitore
 

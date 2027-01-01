@@ -43,11 +43,6 @@ archive_source:
   template: aspx
   sha256: 7b455194b673a68e23ad4e0a5571812cb5bdbb30e8563fca424b3a8006cdfabb
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/U1XV3e26J5Q&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -78,6 +73,8 @@ render_recovery:
   occurrences: 24
 ---
 In Thursday's Standard rounds, Australia National Champion Aaron Nicastri piloted this deck to a 6-0 record. Here's a look at how it works, along with a complete decklist.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U1XV3e26J5Q">Worlds 2008 Deck Tech: Red-white Aggro</a>
 
 <section class="archive-deck" data-deck>
 <h2>Aaron Nicastri</h2>

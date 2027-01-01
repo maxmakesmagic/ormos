@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 3bece47bdfd522a2ca24fb104fd076825de001dd2ff17db4dcbb4301858b287c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yycgUW8fbsk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +81,8 @@ You know what to do. I know I'll be watching during work today. I just won't hav
 1.  [Top 5 Things I'd Like to See at Pro Tour *Amonkhet*](https://www.youtube.com/watch?v=yycgUW8fbsk) | ChannelFireball | Luis Scott-Vargas
 
 We can only hope that these things happen at the Pro Tour. Fingers crossed.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yycgUW8fbsk">Top 5 Things I'd Like to See at Pro Tour Amonkhet</a>
 
 1.  [An Inside Look at Testing for Pro Tour *Amonkhet*](http://magic.tcgplayer.com/db/article.asp?ID=13950&writer=Seth+Manfield&articledate=5-12-2017) | TCGPlayer | Seth Manfield
 

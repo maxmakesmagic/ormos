@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-05-03 06:58:27+00'
   template: drupal
   sha256: 786577829c132bf3934204c0558a5282cb5023c39ccf5c9fbc32a071039cdce3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Iv9eouZKMOE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is played on (almost) all continents, from kitchen tables all the way up to the Pro Tour! Today we take a journey around the world and back through time to look at the first major tournaments held on each continent.
 
@@ -74,6 +69,8 @@ render_recovery:
 The first Pro Tour in Europe happened way back in 1997, at Pro Tour Paris. There, Mike Long defeated Mark Justice in an epic match that has since gone down in *Magic* legend with one of the [most famous bluffs of all time](/en/articles/swimmingwithsharks/2008/01-03-master-versus-master).
 
 You can actually still find the second game of the match online!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Iv9eouZKMOE">Michael Long vs Justice (PT Paris97) - Game 2</a>
 
 * * *
 

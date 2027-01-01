@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2021-06-24 14:05:19+00'
   template: drupal
   sha256: b31e3dde837ca0df6615aad8499121393a11c4c8b8442fa817b2b22ff5df7f72
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/rc76FBnD-6A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The camaraderie. The storytelling. The action. *Dungeons & Dragons* has been the standard in fantasy roleplaying since a year that begins with a 1. That's right, the ancient times. And now *Magic* is getting in on the fun with *Adventures in the Forgotten Realms*, the first D&D-themed *Magic* set. Let's take a look at the new mechanics that await you in your adventures.
 
 # Dungeons
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rc76FBnD-6A">Venture Into The Dungeon | First Look: Adventures In The Forgotten Realms | Magic: The Gathering</a>
 
 Dungeons are a major part of the D&D experience, and they're a big part of the *Adventures in the Forgotten Realms* experience as well. Dungeon is a brand-new card type. There are three dungeons in this set, including Dungeon of the Mad Mage. The three may be familiar to long-time D&D adventurers.
 

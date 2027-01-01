@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2022-08-08 11:25:48+00'
   template: drupal
   sha256: da3000cb878a9aa632e182981fd2d12cb8deb739395dc6a80e71c06f39758357
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qUFMt8A8O7I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.
 
@@ -110,6 +105,8 @@ At the same time, we're rolling out some sweet Treasure Chest updates! Read all 
 If you haven't already been watching Team Modern Super League, you're missing out on a lot of fun and a lot of great *Magic* play. But you're in luck—the Modern action continues for a few more weeks, so you've still got plenty of chances to catch up!
 
 TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.twitch.tv/magic). Learn more about Team Modern Super League [here](https://vintagesuperleague.com/tmsl-info/), or check out the video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qUFMt8A8O7I">Team Modern Super League Teaser Trailer</a>
 
 * * *
 

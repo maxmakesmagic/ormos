@@ -66,11 +66,6 @@ archive_source:
   template: drupal
   sha256: 7c069329dbf70a2fd484f196417da0138cc21c7683e096a5a429f3285ba100ca
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/p7Xuoq6QRjY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -118,6 +113,8 @@ A thoroughly thorough guide to Blue Moon in Modern for all of the fun-haters who
 1.  [*Eldritch Moon*: Set Symbol Mystery](https://www.youtube.com/watch?v=p7Xuoq6QRjY) | Seibenlore
 
 Wait, we forgot to reveal the *Eldritch Moon* set symbol?! What?! Shoot, I've gotta go talk to some people.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=p7Xuoq6QRjY">Eldritch Moon: Set Symbol Mystery</a>
 
 1.  [*Eternal Masters* Instant-Speed Tricks](http://www.mtggoldfish.com/articles/eternal-masters-instant-speed-tricks) | MTGGoldfish | Sameer Merchant
 

@@ -58,31 +58,11 @@ archive_source:
   template: contentful
   sha256: e4398abba283e04214012fb007d20ecd71afa5941a722d0da6a8551414e704cb
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3-fg0Ig-TlM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 4
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MTbT-2xYfAU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3upC_Mg2YxQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Q2oJ_cxBG-I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 On November 17, 2023, you'll be able to enter the [*The Lost Caverns of Ixalan*](https://web.archive.org/web/20231101000000/https://magic.wizards.com/en/products/the-lost-caverns-of-ixalan). Journey down into the untold depths below this fan-favorite plane with four Commander decks releasing alongside the set.
 
@@ -129,6 +109,8 @@ We've got the decklists for these adventure-packed Commander decks below, and yo
 * * *
 
 ## Ahoy Mateys
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3-fg0Ig-TlM">Deck Reveal | Cavernas perdidas de Ixalan: Tierra a la vista / Ahoy Mateys</a>
 
 ![Admiral Brass, Unsinkable (Traditional Foil)](https://media.wizards.com/2023/lci/en_46161e035f.png)
 
@@ -304,6 +286,8 @@ Admiral Brass, Unsinkable and Don Andres, the Renegade are traditional foil card
 
 ## Blood Rites
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MTbT-2xYfAU">“Blood Rites” Full Deck Reveal - Lost Caverns of Ixalan | The Command Zone 570 | MTG Commander Magic</a>
+
 ![Clavileño, First of the Blessed (Traditional Foil)](https://media.wizards.com/2023/lci/en_7844af375e.png)
 
 **Clavileño, First of the Blessed (Traditional Foil)**
@@ -470,6 +454,8 @@ Clavileño, First of the Blessed and Carmen, Cruel Skymarcher are traditional fo
 * * *
 
 ## Explorers of the Deep
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3upC_Mg2YxQ">First Look - Explorers of the Deep Precon | Magic: the Gathering Commander Deck Reveal</a>
 
 ![Hakbal of the Surging Soul (Traditional Foil)](https://media.wizards.com/2023/lci/en_84b94fa157.png)
 
@@ -638,6 +624,8 @@ Hakbal of the Surging Soul and Xolatoyac, the Smiling Flood are traditional foil
 * * *
 
 ## Veloci-Ramp-Tor
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q2oJ_cxBG-I">Lost Caverns of Ixalan Veloci-RAMP-Tor Deck Reveal</a>
 
 ![Pantlaza, Sun-Favored (Traditional Foil)](https://media.wizards.com/2023/lci/en_dee6c8d275.png)
 

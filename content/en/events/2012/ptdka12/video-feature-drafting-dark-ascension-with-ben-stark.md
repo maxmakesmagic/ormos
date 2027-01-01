@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 05:55:10+00'
   template: aspx
   sha256: 617fb5db3e63355422a927550c98542479eea34bb68f00671bc7f53e9e625e65
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/fJmPNf6n_G8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Ben Stark, the Limited guru from Team ChannelFireball, walks through the complete *Dark Ascension* set reviewing the key draft archetypes that have emerged at Pro Tour *Dark Ascension*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fJmPNf6n_G8">Pro Tour Dark Ascension: Drafting Dark Ascension with Ben Stark</a>

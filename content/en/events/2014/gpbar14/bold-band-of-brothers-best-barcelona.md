@@ -58,16 +58,6 @@ archive_source:
   template: aspx
   sha256: f1e27c857a27c1667eef4438292d95b17442eabc39ee98446b52106820621302
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/g_miablHvIU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/HUxoebNvfMI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -339,11 +329,9 @@ For Seibold, this was the second big success within just a few days. At the Pro 
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpbcn">Tweets about #gpbcn</a></div><div><a href="http://twitter.com/#search?q=%23gpbcn"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g_miablHvIU">Grand Prix Barcelona 2014: Final (Team Draft)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HUxoebNvfMI">Grand Prix Barcelona 2014: Semifinals (Team Draft)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Barcelona provided by Matej Zatlkaj, Pro Tour Hall of Famer Frank Karsten, Simon Görtzen, Rich Hagon, and Steven Leeming.</td>&#10;  </tr>&#10;</tbody></table>
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 19:16:17+00'
   template: aspx
   sha256: f8b7e7d71724b266ac36b9e87f306c2593a89adb1f4b0cfb58364b0105e76d97
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bWviazQwo24&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brazilian superstar Paulo Vitor Damo da Rosa walks through his first Zendikar draft at Pro Tour-Austin.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bWviazQwo24">Pro Tour-Austin Draft Tech: Black-red with Paulo Vitor Damo da Rosa</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: beae21eac5c7ff0869abc8b2c54dfe859da42b5e6d47a90a087e51c42f8518e6
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bBVs9_KTRWY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ Posted yesterday afternoon, this is a strong enough read that you shouldn't pass
 1.  Single Card Spotlights
 
 Coming out of Pro Tour *Eldritch Moon*, we produced a number of videos spotlighting interesting, popular, or powerful cards, as explained by the pros who played them. You can watch videos on [Weaver of Lightning](https://youtu.be/xTSFVR735bE), [Prized Amalgam](https://youtu.be/vIiwZfQg_aQ), [Ishkanah, Grafwidow](https://youtu.be/mS-pnqp5MJI), [Liliana, the Last Hope](https://youtu.be/e9h-I5DZNAc), [Tamiyo, Field Researcher](https://youtu.be/NSsYotDRcgo), and everyone's newest nightmare, [Emrakul, the Promised End](https://youtu.be/bBVs9_KTRWY), which you can also view below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bBVs9_KTRWY">Eldritch Moon Single Card Spotlight - Emrakul, the Promised End</a>
 
 1.  Inside R&D
 

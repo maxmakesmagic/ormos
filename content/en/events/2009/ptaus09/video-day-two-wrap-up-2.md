@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-30 18:57:02+00'
   template: aspx
   sha256: 67c5539fc067e7dc1d1f8b657b95954b163a1844d5de20a168807dd1deaee16b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/FAANnQooYzQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Hall of Famer Randy Buehler and Pro Tour Historian Brian David-Marshall recap the first eight rounds from Austin, showcasing the top Extended decks and draft strategies.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FAANnQooYzQ">Pro Tour-Austin: Day One Wrap-up</a>

@@ -50,21 +50,6 @@ archive_source:
   template: aspx
   sha256: 67bc77f81dbd3998642d01127f2ffaaed9c267f1ea95fbfa44fc2234e8ab8826
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ed7nMCGkSxs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/9IcHiu8wR7Y
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/935fEXVhU4c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -248,11 +233,11 @@ But right now the tournament belongs to Kyle Boggemes and Esper Control. Congrat
   
  =
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ed7nMCGkSxs">Grand Prix Cincinnati 2014 Finals: Brad Nelson vs. Kyle Boggemes (Standard)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9IcHiu8wR7Y">Grand Prix Cincinnati 2014 Semifinals (Standard)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=935fEXVhU4c">Grand Prix Cincinnati 2014 Quarterfinals (Standard)</a>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></div></td><td> </td><td> Streaming video coverage of Grand Prix Cincinnati provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Jacob van Lunen, Rashad Miller, and Rusty Kubis. For a complete playlist of all the matches, visit <a href="https://www.youtube.com/playlist?list=PLXvWVmmqyaqjFTV9lax3ZAV2BXkMUJnkc">ggslive's YouTube page</a>.</td></tr></tbody></table>
 

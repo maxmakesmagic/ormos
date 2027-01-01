@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-08-17 19:27:22+00'
   template: drupal
   sha256: fdd7f3f0d2c91fc8509fa21419703742241d87bc515cde78736837f206f80f73
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pCQGSTUZAds
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on April 11, 2017. Today's Update is brought to you by [cycles of cycling cards](#3).
 
@@ -113,6 +108,8 @@ While they're scheduled for tomorrow, keep an eye on the [*Magic: The Gathering*
 1.  [How to Play *Magic: The Gathering*](https://www.youtube.com/watch?v=pCQGSTUZAds) | Windmill Slam | Denis Stranjak
 
 Can you learn to play *Magic* in under 7 minutes? Stranjak's certainly going to try to teach you in this short video with the crew from Windmill Slam.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pCQGSTUZAds">How to Play Magic: The Gathering</a>
 
 # Synergy of the Day
 

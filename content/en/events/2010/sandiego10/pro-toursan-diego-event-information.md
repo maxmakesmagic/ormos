@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: e3ceb378a3bd74cb95c778e271d090607bce74880aa28e8f1bcc8b3907f4565f
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:scott.larabee@wizards.com
@@ -82,7 +77,7 @@ render_recovery:
 
 ### San Diego Convention Center
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/79/2279c5b22888627e487aa43e51dfeeb3cda2a3ddadf433f51f98b354a975fbf3.jpg">&#10;      </div>&#10;      <br> Get a full rundown of all the happenings at Pro Tour–San Diego by downloading The Gazetteer! This full-color handout contains public event details, nearby Wizards Play Network locations, site activities, and much more. <ul><li><a href="https://media.ormos.uk/60/c8/60c88a72e2961432fd471ef280857585faf112307f83b04cc021d527f64ef127.pdf">View the Gazetteer!</a> (812k pdf) </li><li><a href="https://web.archive.org/web/20100113000000/http://www.wizards.com/survey/magic/february2010">Take a survey about the Gazetteer</a></li></ul></td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/79/2279c5b22888627e487aa43e51dfeeb3cda2a3ddadf433f51f98b354a975fbf3.jpg">&#10;      </div>&#10;      <br> Get a full rundown of all the happenings at Pro Tour–San Diego by downloading The Gazetteer! This full-color handout contains public event details, nearby Wizards Play Network locations, site activities, and much more. <ul><li><a href="https://media.ormos.uk/60/c8/60c88a72e2961432fd471ef280857585faf112307f83b04cc021d527f64ef127.pdf">View the Gazetteer!</a> (812k pdf) </li><li><a href="https://web.archive.org/web/20100113000000/http://www.wizards.com/survey/magic/february2010">Take a survey about the Gazetteer</a></li></ul></td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [**Complete Coverage of Pro Tour–San Diego**](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego)
 

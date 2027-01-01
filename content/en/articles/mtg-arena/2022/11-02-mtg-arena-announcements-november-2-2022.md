@@ -66,13 +66,6 @@ archive_source:
   template: contentful
   sha256: b8ec021230b846d14c388646012adbff94628d10a7fc09537d7025906bbf85f7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/L2DGv2bmsqo
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:creators@wizards.com
@@ -86,6 +79,8 @@ render_recovery:
 Heads up: We will be down this Thursday, November 3, beginning at 8 a.m. PT (15:00 UTC). We expect this downtime to last approximately one hour.
 
 ## *The Brothers' War* Breaks Out on *MTG Arena* November 15!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=L2DGv2bmsqo">Dawn of the Phyrexian Invasion - Official Cinematic Trailer - Dominaria United | The Brothers' War</a>
 
 The time-spanning saga of the fight against Phyrexian domination launches on *MTG Arena* **Tuesday, November 15!**
 

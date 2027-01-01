@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-01-26 00:27:07+00'
   template: drupal
   sha256: 093946ea13968f63e5e0262f97349109ab8f00c7afbf5974cc69e43fab8f4429
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/MOTbjzIj6so
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Ari Lax discusses his Infect deck for the Modern portion of Pro Tour *Return to Ravnica* with Zac Hill. A complete decklist will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MOTbjzIj6so">Pro Tour Return to Ravnica Deck Tech: Green-blue-black Infect with Ari Lax</a>

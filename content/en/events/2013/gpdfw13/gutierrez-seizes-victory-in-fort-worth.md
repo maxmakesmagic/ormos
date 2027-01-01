@@ -185,21 +185,6 @@ render_recovery:
   - Counterspell
   - Glorious Anthem
   occurrences: 614
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/IjMci0CzJAU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/jvUrBzmbFXg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/s5rPg9uVh-0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/2a/19/2a1905cba9f448599d5c5248770d51246cfbd5aa5b764b9fc2b17f2a4a5708a9.jpg) 
 
@@ -246,7 +231,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpdfw">Tweets about #gpdfw</a></div><div><a href="http://twitter.com/#search?q=%23gpdfw"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IjMci0CzJAU">Grand Prix Dallas/Fort Worth Finals: William Jensen vs. Marlon Gutierrez (Standard)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Sreaming video coverage of Grand Prix Dallas/Fort Worth provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Nate Price, Jacob Van Lunen, and Rich Castle. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqhXVuuM5LFmLcwml5Pq6JTy">ggslive's YouTube channel</a>. </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1560,10 +1545,9 @@ The final game came down to a few interesting turns. Gutierrez opened with a fai
     *by Mike Rosenberg*
   
 
-William Jensen has done it again. Just last week, he was able to secure another Grand Prix Top 8 finish at Grand Prix Toronto. This week, he finds himself in the same position, this time piloting Azorius Control against Darin Minard's Burn deck. Who will advance to the Semifinals? Find out below! 
+William Jensen has done it again. Just last week, he was able to secure another Grand Prix Top 8 finish at Grand Prix Toronto. This week, he finds himself in the same position, this time piloting Azorius Control against Darin Minard's Burn deck. Who will advance to the Semifinals? Find out below!
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jvUrBzmbFXg">GP DFW Standard QF</a>
 
 * * *
 
@@ -1580,8 +1564,7 @@ William Jensen has earned himself back-to-back Grand Prix Top 4 finishes this we
 
 Would rookie Reyes keep the dream alive of winning the second Grand Prix he's ever played at, or would Jensen secure himself a chance at winning his second Grand Prix trophy of the year? Find out below!
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=s5rPg9uVh-0">GP DFW Standard SF</a>
 
 * * *
 

@@ -1820,11 +1820,6 @@ render_recovery:
   labels:
   - Wheel of Fortune
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/07U1ip9vJKY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/29/1e/291e8342503869a183ed1669b32973f8613481104332ed8a8a90d7275b28f393.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Kai Budde</b>&#10;      </td>&#10;      <td rowspan="7">&quot;The German Juggernaut&quot; ... Winner of five individual Pro Tours and two Team Pro Tours, four more titles than any other player ... Four-time Player of the Year ... All-time leader in lifetime Pro Points and career money winnings ... Formed legendary Phoenix Foundation team with Dirk Baberowski and Marco Blume ... Won 2001 <b>Magic </b> Invitational, crafting <a>Voidmage Prodigy</a>.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2007</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Hamburg, Germany</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour-Mainz 1997</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Career winnings: <b>$352,620</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>475</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -2559,6 +2554,8 @@ Listed below are notable decklists from Kai Budde's Pro Tour career.
  
 
 ### Hall of Fame: Kai Budde
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=07U1ip9vJKY">Hall of Fame Class of 2007: Kai Budde</a>
 
 Members of the **Magic** community share their memories of Kai Budde on his induction into the Pro Tour Hall of Fame.
 

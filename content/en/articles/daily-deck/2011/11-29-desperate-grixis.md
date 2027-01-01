@@ -97,11 +97,6 @@ render_recovery:
   - Negate
   - Surgical Extraction
   occurrences: 39
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9R8FLpMTyIc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 At this year's **Magic** World Championships, Patrick Chapin innovated an exciting new blue, black, and red control deck. Patrick used some powerful new *Innistrad* cards to fuel his strategy, but they weren't all cards people had pegged as Constructed worthy when the set came out. Desperate Ravings and Olivia Voldaren were two new cards in particular that shocked the audience. If you're looking for more on this deck, check out [the Worlds Coverage](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) page!
 
@@ -181,3 +176,5 @@ At this year's **Magic** World Championships, Patrick Chapin innovated an exciti
 </div>
 <p><a href="http://www.wizards.com/magic/mtgdailydeck852x1.dek?x=mtg/daily/deck/852&amp;decknum=1">Download Magic Online deck</a></p>
 </section>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9R8FLpMTyIc">Worlds 2011 Deck Tech: Grixis Control with Patrick Chapin (Standard)</a>

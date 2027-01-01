@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: e9e027a8776a029dcd06f066c4e6a925240f2d41da09cf80f2a21f4a276415bb
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/A_ndD-QmPJg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NgvKLZPDIIE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -94,6 +84,8 @@ Two, Nelson was one of two members of team Genesis to win a Grand Prix this week
 
 An ode to [One with Nothing](https://web.archive.org/web/20170605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing), a spell that, to this day, still causes players to scratch their head over its one line of text: Discard your hand.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=A_ndD-QmPJg">Magic's Best Worst Card</a>
+
 1.  [*Amonkhet* Review Review](http://lrcast.com/limited-resources-391-amonkhet-review-review/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 
 Present Marshall and LSV review the work of past Marshall and LSV and let them know how terrible they were at judging *Amonkhet*. Past Marshall and LSV don't respond, because that's not how time works.
@@ -103,6 +95,8 @@ Present Marshall and LSV review the work of past Marshall and LSV and let them k
 1.  [*Archenemy: Nicol Bolas* with Gavin Verhey | Game Knights #7](https://collected.company/2017/06/05/archenemy-nicol-bolas-gavin-verhey-l-game-knights-7/) | Command Zone | Jimmy Wong and Josh Lee Kwai
 
 Watch what happens when Gavin Verhey visits Game Knights to assume the mantle of Nicol Bolas—a crown he wears well—while battling Jimmy, Josh, and Mel Li as the unlucky Gatewatch members trying to battle him using the upcoming *Archenemy: Nicol Bolas*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NgvKLZPDIIE">Archenemy: Nicol Bolas with Gavin Verhey | Game Knights 7 | Magic the Gathering Gameplay</a>
 
 # Community Spotlight
 

@@ -283,16 +283,6 @@ render_recovery:
   - Trygon Predator
   - Winged Sliver
   occurrences: 273
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EgaFMXp87DY
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/30/2f/302f67496c677f12ef2fbe2f7fee73439f084e2cfa803d510cd7a8472dcb29e3.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Patrick Chapin</b>&#10;      </td>&#10;      <td rowspan="7">Four Pro Tour Top 8 appearances plus one Juniors Pro Tour Top 8 ... Known as &quot;The Innovator&quot;, his deck designs have guided players over three decades ... One of the most influential and prolific writers in the game ... Has written a book and recorded an album about <b>Magic</b> ... His mirror match against Gabriel Nassif at Worlds 2007 is one of the most memorable matches ever seen on camera. </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2012</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Detroit, Michigan</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour Paris 1997</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>217</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1002,11 +992,11 @@ Listed below are notable decklists from Patrick Chapin's Pro Tour career.
 
 ### Hall of Fame Profile
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EgaFMXp87DY">Pro Tour Hall of Fame 2012: Patrick Chapin</a>
 
 ### Worlds 2007 Semifinals: Chapin vs. Nassif Highlight
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>
 
 *   [Deck Tech: Grixis Control from Worlds 2011](http://www.youtube.com/watch?v=9R8FLpMTyIc) (YouTube)
 *   [Draft Tech: Mirrodin Besieged at Pro Tour Paris 2011](http://www.youtube.com/watch?v=9R8FLpMTyIc) (YouTube)

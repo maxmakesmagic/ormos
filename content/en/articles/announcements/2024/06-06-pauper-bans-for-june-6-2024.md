@@ -57,18 +57,15 @@ archive_source:
   captured_at: '2024-06-06 17:38:50+00'
   template: contentful
   sha256: a80fa48674dbd52e6fa278c49f546ca6e89dd66df5e7504523234f8739ae7f90
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PR_Ztfe7HrQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Hello! This is Gavin Verhey, *Magic* designer and member of the Pauper Format Panel (PFP). As a reminder, we're the group that manages and maintains Pauper and its banned list.
 
 While I may be the one writing this article, all seven of us talk all the time throughout every week. We share decklists, talk through event results and the state of the metagame, and share trends we're noticing in Pauper. We communicate online and in person, as our members span five countries. We talk through every decision and what we're seeing to reach a conclusion. So, I'm speaking for all of us here as I share the results of many conversations and thoughts.
 
 Today, we're coming to you with a unanimous decision. We are banning Cranial Ram in Pauper ahead of it being released in *Modern Horizons 3*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PR_Ztfe7HrQ">Modern Horizons 3 Banning in Pauper! | Magic: The Gathering MTG MH3</a>
 
 This is unprecedented and not something players should expect to happen again in Pauper or any other competitive paper format anytime soon. There are a bunch of caveats to this decision. I'm going to break down all the reasons why we chose to do this now, but I really want to begin by stressing the atypical nature of this situation. It is not precedent for any change in how we're handling this format or others. It is a very rare and special exception due to some specific reasons. Additionally, I should note that I'm a Wizards employee writing this for an official channel mainly for visibility. Our ban philosophy for the formats managed directly by Wizards hasn't changed, and bans before release are extremely unlikely in any of those formats. But Pauper is a community-driven format, and we're keeping that in mind as we make this decision.
 

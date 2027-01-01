@@ -49,16 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/T03KtCYb2BY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/oNW8BMRqubM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 ### Standard
 
@@ -142,6 +132,8 @@ render_recovery:
 </div>
 </section>
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T03KtCYb2BY">Pro Tour Paris 2011 Deck Tech: Tezzeret with Guillaume Matignon</a>
+
 <section class="archive-deck" data-deck id="brad_nelson">
 <h2>Brad Nelson</h2>
 <div class="archive-deck-lists">
@@ -217,6 +209,8 @@ render_recovery:
 </div>
 </div>
 </section>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oNW8BMRqubM">Pro Tour Paris 2011 Deck Tech: Caw-Go with Brad Nelson</a>
 
 ### Super Sealed Deck
 

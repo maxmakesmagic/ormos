@@ -66,27 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:42+00'
   template: contentful
   sha256: b2f96a279d3207c73918eec659e69607ce9a2b0fb2b533b8aa56e5b7940d77d4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aJUEH4aA_DM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/8TBvA34H7Rw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MqO-jnbEnwA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/gPDrFsjOgAI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's *Commander (2019 Edition)* preview week! Woot!
 
@@ -100,6 +80,8 @@ We're trying something new this year, giving you the decklists earlier than the 
 We'll be adding a new article each day, so bookmark this page and check back then!
 
 # Faceless Menace
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aJUEH4aA_DM">SULTAI MORPH "Faceless Menace" Full Deck Reveal I Commander 2019 I Magic the Gathering EDH</a>
 
 <section class="archive-deck" data-deck id="faceless_menace">
 <h2>Faceless Menace</h2>
@@ -244,6 +226,8 @@ We'll be adding a new article each day, so bookmark this page and check back the
 
 # Mystic Intellect
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8TBvA34H7Rw">Commander 2019 Preview Card and JESKAI FLASHBACK Full Deck Reveal I Magic: the Gathering EDH</a>
+
 <section class="archive-deck" data-deck id="mystic_intellect">
 <h2>Mystic Intellect</h2>
 <div class="archive-deck-lists">
@@ -380,6 +364,8 @@ We'll be adding a new article each day, so bookmark this page and check back the
 </section>
 
 # Primal Genesis
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MqO-jnbEnwA">NAYA POPULATE “Primal Genesis” Full Deck Reveal l Commander 2019 l Magic: the Gathering EDH</a>
 
 <section class="archive-deck" data-deck id="primal_genesis">
 <h2>Primal Genesis</h2>
@@ -519,6 +505,8 @@ We'll be adding a new article each day, so bookmark this page and check back the
 </section>
 
 # Merciless Rage
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=gPDrFsjOgAI">RAKDOS MADNESS “Merciless Rage” Full Deck Reveal I Commander 2019 I Magic: the Gathering EDH</a>
 
 <section class="archive-deck" data-deck id="merciless_rage">
 <h2>Merciless Rage</h2>

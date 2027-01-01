@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-03 01:07:39+00'
   template: aspx
   sha256: c9e0bcb1a853d3f9922091d2842bfeae78ba00acea0342b5657f3740bbfa6cf2
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/o66jZmXNV8Y&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brian David-Marshall and Rich Hagon set the stage at Worlds with an in-depth look at the Player of the Year candidates.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=o66jZmXNV8Y">2011 Worlds: Players to Watch</a>

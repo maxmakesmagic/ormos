@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/UULkACr-eFQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 I can safely say that I have never before had a day like this in my *Magic* coverage career. I am writing my column mid-week and mid-tournament as we have a quiet day in Nice, France, in between the end of the Swiss rounds of the World Championship and the start of the Swiss rounds for the World *Magic* Cup. It's already been a long week of *Magic* that started with most of us arriving in town on Sunday, doing pre-show work on Monday. All that before covering fourteen rounds of play, featuring 24 of the best players in the game, on Tuesday and Wednesday; winnowed down to four players, who will come back on Sunday to see who will be crowned World Champion.
 
@@ -158,6 +153,8 @@ At the end of that first leg of the event, only Shenhar and Pro Tour Champions P
 </section>
 
 The deck that caused everybody to hold their breath, though, was the [Jeskai Ascendancy](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) Combo deck designed by Josh Utter-Leyton and played by him, Tom Martell, and Paulo Vitor Damo da Rosa. The deck eschewed the mana dorks that were normally used to tap and untap to keep the combo engine humming. Instead, it played [Fatestitcher](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher), with a back-up plan in the form of [Faerie Conclave](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave). Martell came into the Tournament Center to do a deck tech and show us how the deck worked. Trust me, if you are going to play in any of the Modern PTQ qualifiers that are Modern you MUST learn how to play with or against this deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UULkACr-eFQ">World Championship 2014 Deck Tech with Tom Martell: Ascendancy Combo</a>
 
 Day Two kicked off with *Khans of Tarkir* draft. We watched as Chapin straddled between an aggressive Jeskai deck that had a pair of [Mantis Rider](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s, and a control deck with [End Hostilities](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) and [Pearl Lake Ancient](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Lake+Ancient). The latter came at the expense of a [Tranquil Cove](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Cove) that would have smoothed out his mana in the former version. Chapin, 7-0 at the end of Day One, fell back into the pack and came out of that format at 8-2 and still on top of the standings, albeit tied with Kentaro Yamamoto of Japan who went 3-0 in his draft pod.
 

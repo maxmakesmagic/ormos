@@ -57,18 +57,15 @@ archive_source:
   captured_at: '2024-05-18 01:12:52+00'
   template: contentful
   sha256: 447bdeee2d983cfd2e23d5b74ea8478de7b2e4a92a0b014088f3d8fded419c68
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Y5YsggzwCxI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This fall, return to the land of fairy tales, knights, and witches in *Wilds of Eldraine*. A plane cloaked in mystery and fantasy, Eldraine has so much to discover! Eldraine is a top-down, fairy tale–inspired plane that relishes in the whimsy of a good tale, but with a special *Magic* twist. This time, we're venturing beyond the scenic castles and into the wilds, a land filled with faeries, giants, and more.
 
 *Wilds of Eldraine* is also your first look into the Multiverse following the Phyrexian invasion. While our heroes may have stopped Elesh Norn's plans, the consequences of this are on full display here. You'll meet old friends (and enemies), explore new corners of Eldraine, and discover how the Multiverse is healing from the Invasion.
 
 While our full story won't be beginning just yet, we're excited to show you some of the first glimpses of art, cards, and story from this new set, releasing September 8. So, let's begin!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y5YsggzwCxI">The Preview Panel at MagicCon: Barcelona</a>
 
 ![Wilds of Eldraine Art](https://i.ormos.uk/8e/ae/8eae4e4f11e2b7c472de583bce3fb953b68026f6b2a1168c0184863c52e9a9ea.jpg)
 

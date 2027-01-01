@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 9e38cbadcbad9e8c6dbf1900bb6790b9c316719799a1a3c1703bf671578c1907
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/W__yxEAACQs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,6 +77,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 Yay! It's [Announcement Day](/en/articles/feature/2016/08-31-announcement-day)! We announced a slate of new products coming in 2017, including our next block, *Amonkhet*, and the return of Nicol Bolas! And, as a bonus, there's a video introducing all of these products as well as our new president, Chris Cocks!
 
 Plus, you get the Nate Price Nicol Bolas voice. It's like a bonus within a bonus!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=W__yxEAACQs">Magic's 2016 Fall Announcements from PAX!</a>
 
 1.  > DON'T READ IF AVOIDING VSL SPOILERS!!
     >

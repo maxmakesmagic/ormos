@@ -58,10 +58,7 @@ render_recovery:
   - Spreading Seas
   - Convincing Mirage
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/1Iwxu2A93xQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Looking for more Standard tech? Gerry Thompson checks in from the Standard Pro Tour Qualifier here in Rome, hoping to punch an early ticket to Amsterdam. Thompson brought a Spreading Seas/Convincing Mirage-based mana denial deck aimed to defeat Jund.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1Iwxu2A93xQ">Worlds 2009 Deck Tech: Spread 'Em with Gerry Thompson (Standard)</a>

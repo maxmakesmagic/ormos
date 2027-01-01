@@ -94,11 +94,6 @@ render_recovery:
   - Melek, Izzet Paragon
   - Vorel of the Hull Clade
   occurrences: 27
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/eNCfzHr2k7A&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -206,8 +201,7 @@ See you there.
 
 <table>&#10;  <tbody><tr>&#10;    <td>City</td>&#10;    <td>Friday</td>&#10;    <td>Saturday</td>&#10;    <td>Sunday</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>San Diego</b>&#10;    </td>&#10;    <td>&#10;      <b>9 a.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>9 a.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>11 a.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Chicago</td>&#10;    <td>11 a.m.</td>&#10;    <td>11 a.m.</td>&#10;    <td>1 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>New York</td>&#10;    <td>Noon</td>&#10;    <td>Noon</td>&#10;    <td>2 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Rio de Janeiro</td>&#10;    <td>1 p.m.</td>&#10;    <td>1 p.m.</td>&#10;    <td>3 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>London</td>&#10;    <td>5 p.m.</td>&#10;    <td>5 p.m.</td>&#10;    <td>7 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Paris</td>&#10;    <td>6 p.m.</td>&#10;    <td>6 p.m.</td>&#10;    <td>8 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Berlin</td>&#10;    <td>6 p.m.</td>&#10;    <td>6 p.m.</td>&#10;    <td>8 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Moscow</td>&#10;    <td>8 p.m.</td>&#10;    <td>8 p.m.</td>&#10;    <td>10 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tokyo</td>&#10;    <td>1 a.m. Saturday</td>&#10;    <td>1 a.m. Sunday</td>&#10;    <td>3 a.m. Monday</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sydney</td>&#10;    <td>2 a.m. Saturday</td>&#10;    <td>2 a.m. Sunday</td>&#10;    <td>4 a.m. Monday</td>&#10;  </tr>&#10;</tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eNCfzHr2k7A">Pro Tour Dragon's Maze Trailer</a>
 
 ![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg) ![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg) [![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg) [![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 

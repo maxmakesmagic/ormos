@@ -76,12 +76,7 @@ archive_source:
   captured_at: '2013-09-22 17:24:14+00'
   template: aspx
   sha256: ec1bbe1f05916dd72cffdd15145791fb84e015aed01e7952566e2d06cc14ba15
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/sfpKSAWO9jE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -93,7 +88,7 @@ Of course you've already read [Mike McArtor's Prerelease Primer](/en/articles/fe
 
 And unquestionably you've watched the first Hero's Path video from LoadingReadyRun, an arc that will run through the entire *Theros* block?
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sfpKSAWO9jE">Friday Nights: Hero's Path - The Calling</a>
 
 Here are a few other things that will be good for you to know:
 

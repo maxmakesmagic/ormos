@@ -68,6 +68,19 @@ To send readers to a random branch, add `data-random-branch` to the introduction
 Each line in `data/event-names.jsonl` records an event code, a display name, and the archive path that supports the name.
 Use `Grand Prix <place> <year>` and `Pro Tour <name> <year>`. Put any edition qualifier before the year. Use the year when the event took place.
 
+## YouTube players
+
+For a video that Wizards embedded in an article, put a link at the original player position.
+
+```html
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NiaDSWzY9HM">Return to Ravnica Trailer</a>
+```
+
+Use `&amp;t=90` to start at 90 seconds. Keep any playlist ID in `&amp;list=…`.
+For a whole playlist, use `https://www.youtube.com/playlist?list=…`.
+
+The reader can open the link directly or press Play to load YouTube on the page. Keep ordinary links to YouTube as Markdown links.
+
 ## Flash players
 
 Flash uses the pinned Ruffle package installed by `npm ci`. The Flash catalog in `data/flash.json` records the SHA-256 hashes for movies on `media.ormos.uk` and puzzle images on `i.ormos.uk`.

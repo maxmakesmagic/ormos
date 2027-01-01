@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b796325e26670e74afb210020564781486e65758a78367d04a8707d0bd40e6ef
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/owKYK7yXBzI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -82,6 +77,8 @@ One of these days, the Professor will post a deck tech or preview video that isn
 Well, that day isn't today. This Legacy Dredge primer is something non-Legacy players might normally skip, but the first three minutes alone are worth viewing for anyone who's a fan of *Magic*. Come for the old-timey social satire, stay for a solid primer on one of the scariest decks in Legacy.
 
 I should also point out that the Professor and Jimmy Wong (he of [The Command Zone](http://www.rocketjump.com/podcasts#thecommandzone) podcast) recently joined forces for Kitchen Table Fables, short videos about the imaginary world behind kitchen table battles. The first two videos can be viewed [here](https://www.youtube.com/watch?v=qElhy9kShpM) and [here](https://www.youtube.com/watch?v=Ww7AKj7Xq0I).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=owKYK7yXBzI">MTG - Legacy Dredge In Our Schools! Protect Your Magic: The Gathering Values!</a>
 
 # After Those, Read, Watch, or Listen to These
 

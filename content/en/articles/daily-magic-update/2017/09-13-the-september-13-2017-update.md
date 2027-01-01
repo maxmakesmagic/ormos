@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: f4656a11a311d7e9ce7d7e356f780f85da53493500fcf2a47c4fa27881e9af43
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NEIhTWhVtXU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7sdWeTHAkxQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,6 +79,8 @@ Treasure tokens are delightfully flavorful and versatile tokens in *Ixalan*. Chr
 1.  [Sword-Point Diplomacy](https://www.youtube.com/watch?v=NEIhTWhVtXU) | LoadingReadyRun
 
 Now I want to go around substituting chocolate bars for cards in different effects and see which produce the best ones. [Enter the Infinite](https://web.archive.org/web/20170913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite) definitely seems like the best choice for maximum chocolating.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NEIhTWhVtXU">Official Ixalan Spoiler Card - Sword-Point Diplomacy</a>
 
 1.  [Field of Ruin](http://www.giga.de/spiele/magic-the-gathering-arena/specials/magic-the-gathering-exklusive-preview-karte-zum-neuen-set-ixalan/) | Giga.de | Alexander Gehlsdorf
 
@@ -121,6 +113,8 @@ Not to be the only podcast not talking about *Magic: The Gathering Arena*, the L
 1.  [RACES + FACTIONS of *IXALAN*!!!](https://www.youtube.com/watch?v=7sdWeTHAkxQ) | Aether Hub | Seiben
 
 With the [*Ixalan* story](https://web.archive.org/web/20170913000000/https://magic.wizards.com/en/products/ixalan#story) already underway, it's time to make sure you're caught up on all the background information leading into it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7sdWeTHAkxQ">RACES + FACTIONS of IXALAN!!!</a>
 
 # What People Are Talking About
 

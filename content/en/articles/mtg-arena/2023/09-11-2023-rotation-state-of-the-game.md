@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2024-05-18 01:11:01+00'
   template: contentful
   sha256: 1960c66c8527df8dc58b410211f9f19522fa0ca2533910dc5a118eef7a72f9d5
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vG-gtnLj80o?si=Pt1W4V1_101u1JDB
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 When talking video games, time is an odd beast. Five years can be both an eternity and the blink of an eye depending on the lens through which you view it, and *MTG Arena* is no exception. It's been a blur since I joined the team almost three years ago, and when you think of it as over half of *MTG Arena*'s life, it seems preposterous. Then, when I look at our roadmap, some of which we shared at the GenCon panel last month, I see projects we have planned three years down the line, and think that it might as well be an infinite time away before we deliver this awesome thing—until I realize that some of the planning is due now and oh Jeez, where did the time go?
 
@@ -97,6 +90,8 @@ The magic in *Magic* comes from amazing cards, and this year was no exception. W
 *   1 Remastered release – [*Shadows over Innistrad Remastered*](/en/articles/card-image-gallery/2023/03-14-shadows-over-innistrad-remastered-card-image-gallery) (and [the monster that was Emrakul, the Promised End](/en/articles/mtg-arena/2023/03-20-why-i-decided-not-to-do-emrakul-and-how-we-shipped-it-anyway))
 *   3 Anthologies – [Explorer Anthology 2](/en/articles/mtg-arena/2022/12-05-explorer-anthology-2-arrives-december-13), [Explorer Anthology 3](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena), and [Historic Anthology 7](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena)
 *   7 Rebalance passes
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vG-gtnLj80o">Arena Championship 3 - Day 2 Recap</a>
 
 ### Events
 

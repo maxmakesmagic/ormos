@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2022-08-08 14:08:56+00'
   template: drupal
   sha256: b5fe8b2eca9fd09947cad8b154dbdd307f71fcb49c9071ec2d50144235906285
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/HFR6Yq9i82k?start=6575
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Whenever there is talk of the best player in the world, a few names come up. Players who are viewed as technically perfect, players who always have the best decks, the best teammates, all the advantages in the world. When these players are discussed, it's easy to default to focusing on the underdog squaring off against one of the select few in the conversation for best in the world.
 
@@ -67,6 +62,8 @@ But all that is just math. Numbers and statistics that tell you about Seth Manfi
 "I always feel the pressure—the drive to do well—and I still get nervous before matches," Manfield confessed in between rounds at the 2018 World Championship. "I pace around between matches. There's a nervous energy when I care about something and it's hard to process that feeling."
 
 You need look no further than Manfield's victory at Pro Tour *Ixalan* to see that even the best in the world get nervous. No amount of Pro Tour Top 8s or Grand Prix titles can completely eliminate the nerves, and that was plain as Manfield's finals opponent, Pascal Maynard, was the one to get up from the table and make Manfield realize he had just become a Pro Tour winner.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=HFR6Yq9i82k&amp;t=6575">Pro Tour Ixalan Finals</a>
 
 That victory qualified Manfield for the World Championship, a tournament he knows very well.
 

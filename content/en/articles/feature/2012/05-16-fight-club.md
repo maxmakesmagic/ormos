@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: ad8405ee57c2fafe1178233423923fbc1498dd1e96db68f54df374eaf006e694
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/rQno7L4osjU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -80,7 +75,9 @@ Between [Prey Upon](https://web.archive.org/web/20120516000000/http://gatherer.w
 
 Even if you don't have any creatures on the battlefield, [Garruk Relentless](https://web.archive.org/web/20120516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless) makes things even more difficult by coming down and taking matters into his own hands—then potentially producing an army of wolves to boot! And, conveniently enough, those deathtouch wolves play mighty well with the fight ability!
 
-Take a look over Justin's decklist below, and don't miss his deck tech as he runs through his card choices. If you're looking for more on this archetype, check out the [Pro Tour *Avacyn Restored* coverage](https://web.archive.org/web/20120516000000/http://magic.wizards.com/en/events/coverage/angels-carry-hayne-miraculous-victory)! 
+Take a look over Justin's decklist below, and don't miss his deck tech as he runs through his card choices. If you're looking for more on this archetype, check out the [Pro Tour *Avacyn Restored* coverage](https://web.archive.org/web/20120516000000/http://magic.wizards.com/en/events/coverage/angels-carry-hayne-miraculous-victory)!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rQno7L4osjU">Pro Tour Avacyn Restored Deck Tech: Fight Club with Justin Plocher</a>
 
 <section class="archive-deck" data-deck id="justin_plochers_fight_club">
 <h2>Justin Plocher's Fight Club</h2>

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-06 02:19:39+00'
   template: aspx
   sha256: c07934f35df41f4bbb92f3e338fd4a90b2f52e1d46e06dccf3ca4a2bbfddde4d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IAG8cELwqPA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Randy Buehler and Brian David-Marshall wrap their brains around a wide-open Top 8 and Top 8 National Team competition, setting the stage for the finale of the 2009 Pro Tour season.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IAG8cELwqPA">Worlds 2009: Day Three Wrap-up</a>

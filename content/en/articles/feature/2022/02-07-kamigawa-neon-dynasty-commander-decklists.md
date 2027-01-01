@@ -67,11 +67,6 @@ archive_source:
   template: drupal
   sha256: 04e4e0d17cc9d530dae851cbe910a14f5dfa4239cedf6ba0eb78867445111d87
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ljkhuZ32kd8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -79,11 +74,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vqyXVn3Lf1U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 On February 18, [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220207000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty) releases in stores worldwide, and with it, two new Commander decks that feature awesome reprints and powerful new cards.
 
@@ -96,6 +86,8 @@ Check out all the new and returning cards in the [*Kamigawa: Neon Dynasty* Comma
 * * *
 
 # Power Up
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ljkhuZ32kd8">“Buckle Up” Full Deck Reveal - Neon Dynasty | Command Zone 445 | Magic: The Gathering Commander</a>
 
 ![Kotori, Pilot Prodigy](https://media.wizards.com/2021/neo/en_KTk9n8dyep.png)
 
@@ -232,6 +224,8 @@ Check out all the new and returning cards in the [*Kamigawa: Neon Dynasty* Comma
 </section>
 
 # Upgrades Unleashed
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vqyXVn3Lf1U">"Upgrades Unleashed" Full Deck Reveal | Kamigawa Commander!</a>
 
 ***(Editor's Note: The Upgrades Unleashed Commander deck was inadvertently printed with two copies of Mossfire Valley instead of an additional basic land. Players wanting to play the deck in Commander should swap out the extra copy of Mossfire Valley for a basic land or the land of their choice.)***
 

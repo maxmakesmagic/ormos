@@ -233,11 +233,6 @@ render_recovery:
   - Back to Nature
   - Ricochet Trap
   occurrences: 549
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GE_0UmxTs20&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
   
 
@@ -974,6 +969,8 @@ For these decks, it’s important to note that for these decks, all slight varia
 *   **Video Feature: Deck Tech Dredge-uh-Vine with David Ochoa**
 
     *by Nate Price*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GE_0UmxTs20">2010 U.S. Nationals: Deck Tech with David Ochoa - Dredge-uh-Vine</a>
 
 * * *
 

@@ -77,11 +77,6 @@ archive_source:
   template: classic_asp
   sha256: 09ce854ab8dd6658ca99b72814a84449f6f2c01b84cb8cea1d72f32ef8191828
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/KWJqY0UryBc
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Stonewood_Invocation')
@@ -946,6 +941,8 @@ render_recovery:
 As I type this, Pro Tour–San Diego is being assembled behind me. The Feature Match area is being constructed, the Pro Player Lounge is being stocked with food and drink, and tables are being pushed together in an unfamiliar square arrangement to accommodate the first-ever Two-Headed Giant Draft Pro Tour. Amid all the chaos, Randy and I managed to record our preview of the big event.
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KWJqY0UryBc">Pro Tour-San Diego 1: Preview</a>
 
 The players, many coming straight from Montreal, have to put aside thoughts of Block Constructed and focus their energy—and their teammate's energy—on the task of mastering this new and uncharted format. But if you are reading this at home, it is highly likely that you have not tabled your interest in Block Constructed. This is not to say that you will not closely follow all of the goings-on this weekend here in San Diego, but the fact is that you need to qualify for Valencia. 
 

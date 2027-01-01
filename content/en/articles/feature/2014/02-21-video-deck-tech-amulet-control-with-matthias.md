@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-10-02 07:54:56+00'
   template: drupal
   sha256: f67cc43ac5073ce71e7c4360fd0f3b833965b714721bf882a0ab692648ef736b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/jlVUgGlFI4E?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Matthias Hunt discusses his unique Amulet of Vigor combo deck for Pro Tour *Born of the Gods*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jlVUgGlFI4E">Pro Tour Born of the Gods Modern Deck Tech: Amulet Combo with Matthias Hunt</a>

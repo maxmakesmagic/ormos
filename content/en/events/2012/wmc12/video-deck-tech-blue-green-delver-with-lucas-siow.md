@@ -80,15 +80,10 @@ render_recovery:
   - Thragtusk
   - Torpor Orb
   occurrences: 29
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dx8YFZJNU_E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
-Brian David-Marshall is joined by Canadian National Team member Lucas Siow to discuss his Standard deck featuring the ubiquitous Delver of Secrets backed up with Quirion Dryad. 
+Brian David-Marshall is joined by Canadian National Team member Lucas Siow to discuss his Standard deck featuring the ubiquitous Delver of Secrets backed up with Quirion Dryad.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dx8YFZJNU_E">World Magic Cup 2012 Deck Tech: Blue-Green Delver with Lucas Siow</a>
 
 <section class="archive-deck" data-deck>
 <h2>Lucas Siow</h2>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e04083ad41ef39589a987dd32dad15785fa2182909560847dac2278b1436e05e
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/RNbUnNBhyOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -106,6 +101,8 @@ Todd Stevens, the sharpest-dressed man on the SCG Tour, finally took one down! H
 1.  [*Archenemy: Nicol Bolas*—EXCLUSIVE Gameplay!](https://www.youtube.com/watch?v=RNbUnNBhyOc) | Windmill Slam | Nikki Reilly, Alan Lynch, Oisin Lyons, and Denis Stranjak
 
 The Gang Plays *Archenemy*!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=RNbUnNBhyOc">Archenemy: Nicol Bolas - EXCLUSIVE Gameplay!</a>
 
 1.  [Updating the Hall of Fame](https://www.mtggoldfish.com/articles/updating-the-hall-of-fame?src=wizards) | MTGGoldfish | SaffronOlive
 

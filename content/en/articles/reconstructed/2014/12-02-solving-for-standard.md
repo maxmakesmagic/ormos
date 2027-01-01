@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: ebad212d0f32bc3faea5215c4ab11ab431a88a08846d3a8dc6aea2544aec92fa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/aoMlNMBsLGQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -85,6 +80,8 @@ To recap, the rules of [Unified Standard](https://web.archive.org/web/2014120200
 In short, if you were to stack all three decks on top of each other, combined they must be a legal deck to play in Standard.
 
 You can also check out this video with me and Jackie Lee that talks about it a little more:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aoMlNMBsLGQ">Introduction to Unified Standard</a>
 
 How do you want to split up your decks? Do you want to play three established decks or try something new that might thrive in this format? Can decks split cards up or do you want them to be three very different decks entirely?
 

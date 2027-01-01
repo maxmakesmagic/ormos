@@ -49,47 +49,24 @@ archive_source:
   captured_at: '2013-07-02 09:20:49+00'
   template: aspx
   sha256: 010a75c3b712a64cae339af212a282544d1023245a94dd37042a02c767e62e5a
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/n2a36G0RQaM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/wiHGuKWnSBE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/iWrqKh0Wj44&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/ZuTbpL1sSiA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/EguQ1yPevVM&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 ### Game 1: Paulo Vitor Damo da Rosa vs. Guillaume Matignon
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=n2a36G0RQaM">Pro Tour-San Juan Finals: Game 1 Highlights</a>
 
 ### Game 2: Paulo Vitor Damo da Rosa vs. Guillaume Matignon
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wiHGuKWnSBE">Pro Tour-San Juan Finals: Game 2 Highlights</a>
 
 ### Game 3: Paulo Vitor Damo da Rosa vs. Guillaume Matignon
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iWrqKh0Wj44">Pro Tour-San Juan Finals: Game 3 Highlights</a>
 
 ### Game 4: Paulo Vitor Damo da Rosa vs. Guillaume Matignon
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZuTbpL1sSiA">Pro Tour-San Juan Finals: Game 4 Highlights</a>
 
 ### Game 5: Paulo Vitor Damo da Rosa vs. Guillaume Matignon
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EguQ1yPevVM">Pro Tour-San Juan Finals: Game 5 Highlights</a>

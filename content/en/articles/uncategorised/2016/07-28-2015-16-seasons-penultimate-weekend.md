@@ -57,18 +57,15 @@ archive_source:
   captured_at: '2016-10-25 05:58:49+00'
   template: drupal
   sha256: 0bea79c92426c0cf934879dca798fa9d7e278f732594fbb93ce47978079c26db
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-q1VStS0BZ4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 This weekend and the next are all that's left of the 2015–16 premier play season, as players chase their goals within the Pro Tour Players Club, World *Magic* Cup captaincies, and of course, 2016 World Championship invitations.
 
 # Pro Tour *Eldritch Moon* Approaches
 
 The ultimate weekend of this season, of course, is the Pro Tour, which takes place next weekend, August 5–7.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-q1VStS0BZ4">Pro Tour Eldritch Moon Trailer</a>
 
 For folks in North America, the Pro Tour's coverage will technically be August 4–6, since we'll be broadcasting live from Sydney a number of hours ahead of the North American time zones. Coverage will begin all three days at 4 p.m. PT/7 p.m. ET/11 p.m. UTC (remember, August 4–6 if you're in these time zones! For our Australian fans, coverage will begin August 5–7 at 9 a.m. local time). You can watch the coverage live on [twitch.tv/magic](http://www.twitch.tv/magic), as well as on YouTube, NicoNico (in both English and Japanese), and BiliBili (in Chinese only).
 

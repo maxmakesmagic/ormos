@@ -302,11 +302,6 @@ render_recovery:
   - Smother
   - Doom Blade
   occurrences: 817
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ktgq_D3KlJo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
   
 
@@ -1355,9 +1350,8 @@ One thing is for sure; even if these decks aren't the most competitive ones in t
 *   ### Sunday, 2:44 p.m. - Video Feature: Interview with Rob Alexander
 
      *by Tim Willoughby*
-  
-  
-  
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ktgq_D3KlJo">Draw Something with Rob Alexander</a>
 
 ![](https://i.ormos.uk/57/7b/577b14cb673dfadd42109c974342e63d2c3698cac7b7090b2218b5f0bcbda6b0.png) 
 

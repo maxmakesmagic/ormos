@@ -66,22 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:48+00'
   template: contentful
   sha256: 5e3e03067cb821c7dacd4d421e7b2c791f300d134cbf090fc62dbfaeed0154dd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/aVa3g6BX0eI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DtEzdPKcJrA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zrI5LabLt4o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Chandra Nalaar gave us a peek at her home plane in *Magic Origins*, but as you'll soon see, there's much more to this world. It is a world where ingenuity is prized and wondrous inventions are all the rage. And there are plenty of innovations to learn about this preview season. In this article, we'll review all the major new game mechanics in *Kaladesh*. But before we get to that, we'll start with a brief word on a new word.
 
@@ -96,6 +81,8 @@ Starting with *Kaladesh*, you're going to see a new rules term on cards: create.
 Happy creating!
 
 # Vehicles
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=aVa3g6BX0eI">Kaladesh Spotlight - Vehicles</a>
 
 What's better than watching your armies march into battle to meet the enemy head-on? Watching your armies *drive* into battle to meet the enemy head-on, of course! Vehicles are a new type of artifact, representing some of those wondrous inventions I talked about earlier. Here's Sky Skiff:
 
@@ -121,6 +108,8 @@ Happy motoring!
 
 # Energy
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DtEzdPKcJrA">Kaladesh Spotlight - Energy</a>
+
 Aether is a magical energy that's found throughout the Multiverse, but it's become an integral part of the ecosystem on Kaladesh. Refined aether is the primary power source for most of Kaladesh. On cards, this magic energy is represented by energy counters, a new kind of counter that players can get.
 
 ![](http://media.wizards.com/2016/bVvMNuiu2i_KLD/en_2eg7RMes00b.png)
@@ -130,6 +119,8 @@ Most cards that give you energy counters also give you a way to spend them. Note
 Happy energizing!
 
 # Fabricate
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zrI5LabLt4o">Kaladesh Spotlight - Fabricate</a>
 
 One of the glorious things about living on Kaladesh is the modern marvel of mass production. Fabricate is a new ability found on some creature cards that offers you a choice when that creature enters the battlefield.
 

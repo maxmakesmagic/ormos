@@ -57,13 +57,10 @@ archive_source:
   captured_at: '2021-10-28 08:22:20+00'
   template: drupal
   sha256: 34f3aa781ee292016af69a24ee0d4416b400c0ca4edfca6875c687c78acbdc06
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FcTMXi1KTU8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Why play with creatures or try to win through damage when you have the blessing of a giant Sunbird? Meghan shows you how Patrick Chapin put together his [Sunbird's Invocation](https://web.archive.org/web/20171117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbird%27s+Invocation)–fueled Pro Tour deck.
 
 For more from Meghan, check out [Magic the Amateuring](http://www.magictheamateuring.com/)!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FcTMXi1KTU8">Ixalan Standard Deck Tech: White-Red Sunbird's Approach</a>

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 80e3ddb51b4b0b45b90f7457506ee9059da5bde46d448edf0c1e410c1d119add
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/whDwl8LzNxk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TgvVLuXu9QM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,6 +94,8 @@ That seems more likely. So, Marshall and LSV talk about ways to learn and improv
 
 Wedge is back with his sick voice, and somehow it lends him an air of even more gravitas. Here he runs through the ten best cards for Commander currently in Standard. We all know the best Commander card is [Mulldrifter](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), but it's not Standard legal, so I can get behind this list.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=whDwl8LzNxk">MTG – Top 10 Best Standard Cards to Buy for EDH/Commander Right Now – Magic: The Gathering!</a>
+
 1.  [Mining Modern—The Emrakul Deck](http://magic.tcgplayer.com/db/article.asp?ID=13255&writer=Corbin+Hosler&articledate=5-5-2016) | TCGPlayer | Corbin Hosler
 
 Corbin Hosler makes his debut on TCGPlayer with a brew I know he's been fine-tuning for a while—one that has about eight different ways to get [Emrakul, the Aeons Torn](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) into play as fast as possible. Like, lightning fast, but without all that [Goryo's Vengeance](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) nonsense. No, Corbin is getting Emrakul into play the old-fashioned way—[Windbrisk Heights](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights). Also [Quicksilver Amulet](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Amulet). And [Summoning Trap](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap). Or [Mosswort Bridge](https://web.archive.org/web/20160505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mosswort+Bridge). Or just casting it. That too.
@@ -129,6 +121,8 @@ Is Green-White Tokens simply the best deck in Standard? We've got another Grand 
 If you missed last week's debut of Community Super League—well, first, why? I mean, have you seen [the opening credits](https://www.youtube.com/watch?v=5mk31jTbDpQ&index=2&list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI)? That's got to have you a little curious. You can always catch up with the [playlist on YouTube](https://www.youtube.com/playlist?list=PL3rP64NRtmbij-J8lvM1G4C7zSiy5D4fI). Or you can just buckle in tonight and enjoy week 2 on [Twitch.tv/magic](https://www.twitch.tv/magic) at 6 p.m. PT/9 p.m. ET. It's okay if you didn't see the first week. It doesn't work like that. Tune in, have a good time, and then [make funny pictures out of the opening](https://twitter.com/lsv/status/726962850346889217). It's just the best way to enjoy it.
 
 The format is Innistrad Plane Constructed, which means players can use any cards from the plane of Innistrad, which includes the sets *Innistrad*, *Dark Ascension*, *Avacyn Restored*, and *Shadows over Innistrad*. But don't take my word for it—listen to this disembodied voice!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TgvVLuXu9QM">CSL Week 2 Intro</a>
 
 # Community Spotlight
 

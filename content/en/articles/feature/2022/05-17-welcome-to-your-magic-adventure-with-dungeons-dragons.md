@@ -69,17 +69,7 @@ archive_source:
   captured_at: '2022-07-25 17:57:26+00'
   template: drupal
   sha256: 6f5193130022d26a147f0bb2200d9a83950d2633df3b81fc8903fa74f9ebb7d4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/LC95B2XwweA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/yDlcLofX65w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Welcome, adventurer! Have you travelled with your party—companions to share and create stories with—in Faerûn? Perhaps you've made friends and foes in a faraway land, with challenges and rewards to follow? Maybe you're hungry to discover something new, both familiar and fresh on a journey you least expected?
 
@@ -91,6 +81,8 @@ Welcome, adventurer! Have you travelled with your party—companions to share an
 
 *Magic* reaches across the tabletop into your computer and phone too with the digital platform *MTG Arena* available anywhere, anytime you want to play.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LC95B2XwweA">Start Learning to Play Magic: The Gathering</a>
+
 To learn more about *Magic*, we've made a site dedicated to understanding the core concepts, basic rules to know, and where you can begin even before your first visit to a local game store.
 
 [Check it out now to take your first step](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/intro)—the journey to Baldur's Gate continues below.
@@ -100,6 +92,8 @@ To learn more about *Magic*, we've made a site dedicated to understanding the co
 Similar to *Dungeons & Dragons*, there are multiple settings and locations—planes—available to explore through *Magic* sets. The core rules remain the same between sets, but the flavor, style, mechanics available on cards, and more can vary wildly.
 
 *Commander Legends: Battle for Baldur's Gate* is our next *Magic* release—available at [your local game store](https://web.archive.org/web/20220517000000/https://locator.wizards.com/), online retailers such as [Amazon](https://gtly.to/22pN8lf4L), and more—and uses the setting of Baldur's Gate, one of the most famous locations in Faerûn.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yDlcLofX65w">Build Your Legend with Commander Legends: Battle for Baldur's Gate - Magic: The Gathering</a>
 
 It's designed for group play with the [Commander](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/formats/commander) and [Commander Draft](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/formats/commander-draft) formats, but its cards and mechanics will work with [other *Magic* formats](https://web.archive.org/web/20220517000000/https://magic.wizards.com/en/formats) as well—just like mixing and matching your favorite elements from *Dungeons & Dragons* supplements.
 

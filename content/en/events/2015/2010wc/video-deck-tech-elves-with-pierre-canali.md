@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2021-12-08 04:31:55+00'
   template: drupal
   sha256: e8e6c7799cf8011d00d7d8f2d78e9a5fa276764e8130b944bdb6152fc21ecaa2
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/DEU87AcJJBo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour champion Pierre Canali talks about the Elves! build that took him to 6-0 in the Standard portion of 2010 Worlds that includes a key sideboard plan to defeat Valakut. A deck list will be posted later in the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DEU87AcJJBo">2010 Worlds Deck Tech: Elves! with Pierre Canali</a>
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101210000000/https://magic.wizards.com/node/340296)

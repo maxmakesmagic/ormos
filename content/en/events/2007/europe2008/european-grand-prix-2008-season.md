@@ -50,17 +50,7 @@ archive_source:
   captured_at: '2009-10-22 01:47:29+00'
   template: aspx
   sha256: 3cf658b651a92b184df25de3fd306e444d11cdbfce2cc8e70960449f0f506ef3
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/7kJjAfMF32g
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: ' http://www.youtube.com/v/w-phyAwFkPE'
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Join players from everywhere - for serious **Magic** fun!  
   
@@ -81,9 +71,9 @@ Each Grand Prix tournament has a prize purse of $30,000, with a first-place priz
   
  You can also earn [Pro Points](/en/articles/event-coverage/undated/magic-the-gathering-pro-points-structure) by finishing high at a Grand Prix. These points count toward your [Pro Players Club levels](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) and in the Pro Tour Player of the Year Standing.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        &#10;        <li>&#10;          <a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Download now!</a> (13.5 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=7kJjAfMF32g">Grand Prix-Amsterdam Impressions</a>        &#10;        <li>&#10;          <a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Download now!</a> (13.5 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        &#10;        <li>&#10;          <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=w-phyAwFkPE">Meet the Magic Community</a>        &#10;        <li>&#10;          <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   

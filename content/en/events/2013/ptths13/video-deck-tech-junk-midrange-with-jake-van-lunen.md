@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: a482a92cc602c72e711d7873ac81bf4208fd5a407e19cbdd6beda04d53c30f1d
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/AAfJ16NHESE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -90,9 +85,7 @@ render_recovery:
 ---
 Jake Van Lunen talks with Brian David-Marshall about his Standard deck for Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AAfJ16NHESE">Pro Tour Theros - Deck Tech Junk Midrange with Jake Van Lunen</a>
 
 <section class="archive-deck" data-deck>
 <h2>Jacob Van Lunen</h2>

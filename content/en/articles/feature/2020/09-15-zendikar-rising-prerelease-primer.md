@@ -67,26 +67,6 @@ archive_source:
   template: contentful
   sha256: d787be06e81c6bf4a2f1705716b2cb5c75e80a99c8f15b596ae5e93106bd827a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4WVYBq-gUyU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/arjKqgx-E1w
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uyBNh7uunEI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VOTbJpfbCbY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -108,6 +88,8 @@ And what's the best way to take that leap of faith? The Prerelease of course!
 The Prerelease is your first chance at getting your hands on the new cards. What can you expect, and how can you participate?
 
 If you'd prefer watching to reading, you can find me walking through a lot of this here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4WVYBq-gUyU">How To Build your Zendikar Rising Sealed Deck! | Good Morning Magic | Prerelease Primer</a>
 
 Otherwise, keep on reading. Here we go!
 
@@ -292,6 +274,12 @@ While you're at your store to pick up Prerelease packs, you can also buy other t
 # The Mechanics of *Zendikar Rising*
 
 *Zendikar Rising* has plenty going on—from old favorites like landfall to newcomers like party! Want a rundown? Here you go!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=arjKqgx-E1w">Zendikar Rising First Look: Modal Double-Faced Cards</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uyBNh7uunEI">Zendikar Rising First Look: Party</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VOTbJpfbCbY">Zendikar Rising First Look: Kicker &amp; Landfall</a>
 
 # Onward to Adventure!
 

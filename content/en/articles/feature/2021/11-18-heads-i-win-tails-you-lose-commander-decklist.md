@@ -90,11 +90,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/K_LtRB3m0vY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The [second Secretversary party is in full swing](/en/articles/feature/2021/11-18-your-superdrop-super-invite-for-secret-lairs-second-secretversary-party), and this year we pulled out all the stops by including an entire Commander deck as a *Secret Lair* drop!
 
@@ -266,6 +261,8 @@ Behold *Heads I Win, Tails You Lose*, a deck dedicated to having a flipping good
 </section>
 
 But don't take our word for it—here's what designer Gavin Verhey had to say about it.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=K_LtRB3m0vY">Coin Flip Commander Deck Tech! Inside Secret Lair Heads I Win, Tails You Lose | Okaun/Zndrsplt Magic</a>
 
 "I've loved Zndrsplt and Okaun ever since I made them in *Battlebond*—and this Commander deck out of my personal collection puts them center stage! It looks so lovable and innocent . . . and then by the time you've started attacking people for lethal, it's too late to stop your coin-flipping reign of terror.
 

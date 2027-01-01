@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 023736ddace8a41710dd9071c7ee3f1c356d592470760ab693425f1628ee94ac
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WRu1jN67qSM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -78,6 +73,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on N
 1.  [Out of the Box l *Commander 2016* Gameplay](https://www.youtube.com/watch?v=WRu1jN67qSM) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 
 Craig Blanchette and Josh Kim join Jimmy and Josh to try out the new *Commander (2016 Edition)* decks. This video is awesome and fun, just like *Commander (2016 Edition)*. But you don't have to take my word for it—you can watch it right here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WRu1jN67qSM">Out of the Box | Commander 2016 Gameplay</a>
 
 # After That, Read, Watch, or Listen to These
 

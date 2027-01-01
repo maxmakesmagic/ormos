@@ -61,12 +61,7 @@ archive_source:
   captured_at: '2014-02-19 09:11:30+00'
   template: aspx
   sha256: 582b5b3b91bafa388431480df4146f6ee7aef103a7b7419ebff0fdfb4a467e93
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/3chASL9IjTI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,7 +69,7 @@ Continue your quest down the Hero's Path at *Theros* Game Day on October 19–20
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3chASL9IjTI">Theros Game Day: Face the Hydra Challenge</a>
 
 * * *
 

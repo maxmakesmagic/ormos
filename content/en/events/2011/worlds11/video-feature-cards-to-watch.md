@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 08:36:33+00'
   template: aspx
   sha256: cb15866aeb57a4a8e48b0312023ffd2de3e35cc69dc7f7fb9a60e73a3fe33f89
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tNhbuRFBWEE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall walk through the key Standard archetypes expected to populate the Day One metagame at Worlds.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tNhbuRFBWEE">2011 Worlds: Cards to Watch</a>

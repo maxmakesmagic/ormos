@@ -58,21 +58,6 @@ archive_source:
   template: aspx
   sha256: 48dd7053c348fde4f5b3fbb6c485a4af050469fbfe7263d189f0ab3380e9ac18
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/CREZn1oPldU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/uVrImgpaBwY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/T-Rus2_ZlEc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -382,15 +367,13 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
 
   
   
- [![](https://i.ormos.uk/91/8b/918bb1383bc4adda8e27cf107e37795e12a57ee03dfabf9270f9271bc30185e9.png)](https://twitter.com/search?q=%23gpatlanta) 
+ [![](https://i.ormos.uk/91/8b/918bb1383bc4adda8e27cf107e37795e12a57ee03dfabf9270f9271bc30185e9.png)](https://twitter.com/search?q=%23gpatlanta)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CREZn1oPldU">Grand Prix Atlanta 2014 Finals: Tomoharu Saito vs. Jon Stern (Theros Booster Draft)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uVrImgpaBwY">Grand Prix Atlanta 2014 Semifinals (Theros Booster Draft)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T-Rus2_ZlEc">Grand Prix Atlanta 2014 Quarterfinals (Theros Booster Draft)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png">&#10;      </div>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Atlanta provided by Marshall Sutcliffe, Pro Tour Hall of Famer Randy Buehler, Zac Hill, Rich Hagon, and Rashad Miller. For a complete playlist of all the matches, visit <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqjvS3rHk1l8p1fONh_ka-mt">ggslive's YouTube page</a>. </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1377,8 +1360,7 @@ Competing in his insane seventh Grand Prix Top 8 this season alone, No. 24 Ranke
 
 To see this Quarterfinal in its entirety, check out the match below!
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T-Rus2_ZlEc">Grand Prix Atlanta 2014 Quarterfinals (Theros Booster Draft)</a>
 
 * * *
 
@@ -1394,8 +1376,7 @@ No. 24 William Jensen improving on an already very difficult to improve season i
 
 To see this Semifinal in its entirety, check out the match below!
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uVrImgpaBwY">Grand Prix Atlanta 2014 Semifinals (Theros Booster Draft)</a>
 
 * * *
 

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-05-05 05:00:07+00'
   template: drupal
   sha256: f6f3edf1634fb17a5b7881aa2cc566cf45562dd479ac9756f49846db0e7be7dc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7JCVJkcM0WM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We're in the final few weeks before *Magic Origins* kicks into action, and as we close out events with *Dragons of Tarkir*, we look ahead at what's to come. First up:
 
@@ -157,6 +152,8 @@ Who will win the title of Standard Super League Champion? Join hosts Randy Buehl
 ![](https://i.ormos.uk/bf/11/bf11fc322417c69965920614c604ea91cc2870bd7f304c91009d21dedc6dac36.png)
 
 Rejoice, spellslingers! Season 3 of the popular web series by the same name—hosted by Sean "Day\[9\]" Plott—is coming, and you can catch the trailer below!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7JCVJkcM0WM">Spellslingers Season 3 Trailer! Magic the Gathering Awesomeness</a>
 
 The exciting season premiere of Spellslingers takes place on Wednesday, July 1, so look for it!
 

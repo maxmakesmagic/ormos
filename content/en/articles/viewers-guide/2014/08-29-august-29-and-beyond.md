@@ -48,12 +48,7 @@ archive_source:
   captured_at: '2014-09-02 11:54:54+00'
   template: drupal
   sha256: 7d5d07ae4551ae9cdc548d60c4a0879b4f63d7ae34859a62e465e4b0cdb4ef9e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/artBJGT7MrQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There's a lot of *Magic* to watch this weekend around the web, so let's dive right in to the kind of content you can find on YouTube and Twitch.TV over the next few days.
 
@@ -62,6 +57,8 @@ There's a lot of *Magic* to watch this weekend around the web, so let's dive rig
 *Magic*Pro Tour [Hall of Fame](https://web.archive.org/web/20140829000000/http://magic.wizards.com/en/content/luis-scott-vargas) member and [ChannelFireball.com](http://store.channelfireball.com/landing) founder Luis Scott-Vargas *clashes* with professional video gamer and *Spellslingers* host Sean Plott with the *Magic 2015*Clash Packs in this week's episode. The two have played against each other before, back at [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour). Will Sean get the upper hand with the Fury deck, or will Scott-Vargas score the victory with the Fate deck?
 
 You can watch this week's episode of *Spellslingers* below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=artBJGT7MrQ">Day[9] vs. Luis Scott-Vargas in Magic: The Gathering: Spellslingers Season 2 Ep 4</a>
 
 StarCityGames.com Open Series Featuring the Invitational in New Jersey
 

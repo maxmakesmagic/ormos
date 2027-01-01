@@ -60,15 +60,7 @@ archive_source:
   captured_at: '2024-05-18 01:00:03+00'
   template: contentful
   sha256: eb0687789abbf65fa8b7b39a08dfb439e280e66989b9b85f9c6cb298acfc30dc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5PeMM5yG6mY
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - 'The Secrets of Sheldon''s Spellbook | Magic: The Gathering MTG Secret Lair Drop
-    Charity'
-  occurrences: 1
+render_recovery: []
 ---
 I first met Sheldon Menery when I was thirteen years old. His presence filled the room: welcoming, powerful, and truly larger than life.
 
@@ -246,6 +238,8 @@ Ari, tell us about creating this one.
 ## Video Version
 
 For those interested in a video companion to this article, complete with many photos of Sheldon and his life, you can find that here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5PeMM5yG6mY">The Secrets of Sheldon's Spellbook | Magic: The Gathering MTG Secret Lair Drop Charity</a>
 
 ## A Legacy of *Magic*
 

@@ -49,26 +49,6 @@ archive_source:
   template: drupal
   sha256: 884921281e80669020dfa317ba6b46527ff9400c570d2ed20bb02e69f9390612
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/zoQIFwXosGM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/k1pXtPBkfgk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/Vgk2JGmvLXQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/8WWZD28_NFA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -103,19 +83,15 @@ Michael SigristOscar JonesBen FriedmanVipin ChackonalJamie ParkeBrian LiuJosh Mc
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
- Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/day1) 
+ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gprich14/day1)
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zoQIFwXosGM">Grand Prix Richmond 2014 Finals: Brian Liu vs. Vipin Chackonal (Modern)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=k1pXtPBkfgk">Grand Prix Richmond 2014 Semifinals (Modern)</a>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Vgk2JGmvLXQ">Grand Prix Richmond 2014 Quarterfinals (Modern)</a>
 
-  
-
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8WWZD28_NFA">Grand Prix Richmond 2014 Quarterfinals 2 (Modern)</a>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/aa/a6/aaa6465a53aacfdb12a5a532d77bb58e3c38686cf931a0eeda79f58391396e8b.png"></td><td></td><td> Streaming video coverage of Grand Prix Richmond provided by SCGLive's Cedric Phillips, Pro Tour Hall of Famer Patrick Chapin, and Matthias Hunt. </td></tr></tbody></table>
 

@@ -66,26 +66,13 @@ archive_source:
   captured_at: '2024-05-18 02:47:44+00'
   template: contentful
   sha256: 38fad65952416e140fae2fd64c307b96303ac418e8479196492cf069a4c324ac
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iSt9a7ZMIdQ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hNLBorG4cJU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ZzAKPq9qDic
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 All good things come to an end. And so it goes with the world of Amonkhet. As promised, the God-Pharaoh has returned. Unfortunately, the promise of a glorious afterlife wasn't quite what everyone thought it was. Nicol Bolas has come to claim his perfect Zombie army, and everyone else gets the short end of the majestically curved horns. The new abilities in *Hour of Devastation* celebrate Bolas's greatest triumph to date. The graveyard is still very much in the spotlight, what with everyone dying and whatnot. Let's check out what awaits us.
 
 # Eternalize
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iSt9a7ZMIdQ">Hour of Devastation Spotlight: Eternalize</a>
 
 Mummies were an accepted part of everyday life in the city of Naktamun. The last set's embalm ability gave your creatures a second life, as it were. The new ability *eternalize* is similar. Creatures with eternalize can be reborn as Zombies. But we're not talking about simple mindless servants this time around. These are Bolas's Eternals: a lethal undead fighting force that has transcended their mortal capabilities.
 
@@ -105,6 +92,8 @@ These tokens are optional play accessories. If you don't have the right token or
 
 # Afflict
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hNLBorG4cJU">Hour of Devastation Spotlight: Afflict</a>
+
 The God-Pharaoh's legions are destructive, vicious, and just generally the sorts of folks you wouldn't invite to a party. But perhaps you're just going to the wrong parties. In any case, if a minion of Bolas is attacking you, it's a sure bet something bad is going to happen. The new ability *afflict* ensures just that.
 
 ![](https://i.ormos.uk/2c/ae/2caebdfbfa030f378556a702c96a8fb3d0d8e554d5632dc2cb9b16538b265b3f.png)
@@ -112,6 +101,8 @@ The God-Pharaoh's legions are destructive, vicious, and just generally the sorts
 Khenra Eternal attacking puts your opponent in an uncomfortable position. If they don't block it, it gets through to deal combat damage. If they do block it, they're losing 1 life anyway. Different creatures with afflict have different afflict numbers and cause the loss of different amounts of life. It doesn't matter how many creatures block a creature with afflict; afflict triggers only once per combat at most.
 
 # Exert
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZzAKPq9qDic">Amonkhet Spotlight: Exert</a>
 
 Exert will be familiar to those of you who played with *Amonkhet* cards. You remember *Amonkhet*, right? When civilization wasn't being ripped apart? Good times.
 

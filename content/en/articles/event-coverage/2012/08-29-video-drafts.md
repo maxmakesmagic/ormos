@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-01-19 08:32:56+00'
   template: drupal
   sha256: a985c507f105718c2cf5b05e306054130797e3e9c2844d25d32e64d1848214b6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/sLnF3YtGBgE?feature=player_embedded
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Watch both Cube Drafts and one Magic 2013 Booster Draft from the Players Championship with the playlist below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sLnF3YtGBgE">2012 Players Championship: Cube Drafts</a>

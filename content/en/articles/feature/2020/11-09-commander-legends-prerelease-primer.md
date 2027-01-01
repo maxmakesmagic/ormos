@@ -75,16 +75,6 @@ archive_source:
   template: contentful
   sha256: f637e8e78153d91e5d9325681437d1117792c02e3f46114910cbe2c4a3976589
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-m-03sS9E0c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/PG3p0xlcQJU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -100,6 +90,8 @@ When I first had the idea for a Commander Draft format nearly six years ago, I w
 There's no better way to kick everything off than with a Prerelease, where you can get your hands on all the new cards. So, let's dive into all that today!
 
 If you prefer watching to reading, I made a video covering much of this you can watch here:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-m-03sS9E0c">How to Build your Commander Legends Sealed Deck! | Good Morning Magic | Prerelease Primer</a>
 
 Otherwise, keep on reading. Let's get started!
 
@@ -197,6 +189,8 @@ There's a special frame and foil treatment called foil etched that can appear on
 ![Prossh](https://media.wizards.com/2020/cmr/en_nzIWMhfjcB.png)
 
 But really, they have to be seen to get the full effect because the new foil treatment is so cool. Here's a video of what one of them looks like in person!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=PG3p0xlcQJU">Commander Legends PREVIEW: Foil Etched Prossh, Skyraider of Kher!</a>
 
 Wait, Prossh? Indeed! In addition to the legends in the set, we've reprinted 32 popular legends from the past exclusively in this treatment. Get your [Maelstrom Wanderer](https://web.archive.org/web/20201109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Wanderer), Najeela, Thrassios, and 29 of their friends here!
 

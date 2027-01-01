@@ -49,12 +49,7 @@ archive_source:
   captured_at: '2022-10-06 14:25:30+00'
   template: drupal
   sha256: b4f9f9134c75e36a63dc0dc1810909ff2f865e8017820acc1464883cf2655833
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xVzMBJXXqMo?t=1h9m51s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The [last game](https://youtu.be/xVzMBJXXqMo?t=1945) between No. 5-ranked Steve Rubin and No. 14-ranked Oliver Tiu was complicated, long, and definitely one to watch. But it also featured an [ending](https://www.youtube.com/watch?v=xVzMBJXXqMo&feature=youtu.be&t=4188) that was very confusing.
 
@@ -73,6 +68,8 @@ Rubin animated one [Lumbering Falls](https://web.archive.org/web/20160903000000/
 Tiu, however, let that [Lumbering Falls](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls) activation resolve, and now there were suddenly two hexproof creatures on Rubin's side, giving him a window to win if he had just declared attackers. After all, if Tiu would have flashed in [Elder Deep-Fiend](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) at that point, tapping the 8/8, then Rubin could respond by animating a third [Lumbering Falls](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls) and still present a lethal attack.
 
 As Tiu was processing that and going through his options at the beginning of combat step, Rubin said "it's a draw," extended his hand, and signed the result slip.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xVzMBJXXqMo&amp;t=4191">2016 Magic World Championship Round 7 (Standard): Mike Sigrist vs. Brian Braun-Duin</a>
 
 # Steve Rubin's Perspective
 

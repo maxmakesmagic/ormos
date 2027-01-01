@@ -60,16 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/_h0osFJdiPA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GxTFOs9bFvs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.youtube.com/embed/vhx2i4NP5sQ
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -89,11 +79,15 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on M
 
 Do you know how to pronounce "[Ayli, Eternal Pilgrim](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayli%2C+Eternal+Pilgrim)"? "Beleren"? "[Umezawa's Jitte](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)"?! Wedge helps out with some official pronunciations straight from us, Wizards of the Coast. Because who really knows how to pronounce "[Nevinyrral's Disk](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk)"?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_h0osFJdiPA">Official Proper Pronunciation Guide for Magic: The Gathering Card Names – Episode 1 – MTG!</a>
+
 # After That, Read, Watch, or Listen to These
 
 1.  [MTG—Top 5 *Shadows over Innistrad* Predictions for *Magic: The Gathering*](https://www.youtube.com/watch?v=GxTFOs9bFvs) | Tolarian Community College | The Professor
 
 The Professor tries to guess what's in *Shadows over Innistrad*, and gets \[redacted\] correct. That's some solid guessing. Or some terrible guessing. I'm not sure.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GxTFOs9bFvs">MTG - Top 5 Shadows Over Innistrad Predictions for Magic: The Gathering</a>
 
 1.  [Vorthos Rising: Top 10 Reasons Why We're Entering a New Golden Age](http://characterconcepts.aquela.com/post/140245111901/vorthos-rising-top-10-reasons-why-were-entering) | Zach Dase
 

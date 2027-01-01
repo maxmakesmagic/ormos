@@ -49,13 +49,10 @@ archive_source:
   captured_at: '2016-05-16 17:08:28+00'
   template: drupal
   sha256: 8e537c82265f3c1e5d02dcb3b4abafe18b624b95909dda9cef44b41fa5bb4329
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/uAIRGyen-R4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 I try to be objective at Magic tournaments but whenever someone in the coverage family is playing I can’t help but root for them to do well.
 
 Maria Bartholdi and Meghan Wolff (of Magic: the Amateuring) along with Athena Huey have all worked at Grand Prix in recent months. For this team Grand Prix they joined forces and let their actions do the talking. When we caught up with them early on Day One they were 2-0-1 and spoke with me about creating content, competing in Grand Prix events, and what makes playing alongside your friends such a special experience.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=uAIRGyen-R4">Spotlight on Team Magic: The Amateuring</a>

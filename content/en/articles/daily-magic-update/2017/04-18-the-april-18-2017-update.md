@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 4341453eda9bf316fb793f0c2905ed8c30db1f0b2e2e31e117bdcdf21235abbf
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WLccZ5Cu3w8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fUqPxSYPfrA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -86,6 +76,8 @@ A fond farewell to [Christopher Moeller](https://web.archive.org/web/20170418000
 
 Watch his video below or for a deeper dive, check out the [interview with Moeller from Mike Linnemann at Gathering Magic](http://www.gatheringmagic.com/mikelinnemann-news-04182017-magic-artist-chris-moeller-retires/).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WLccZ5Cu3w8">Magical</a>
+
 1.  [*Amonkhet* Limited Set Review: White](https://www.channelfireball.com/articles/amonkhet-limited-set-review-white/) | ChannelFireball | Luis Scott-Vargas
 
 The LSV set reviews have become as much a part of preview season as the actual previews, so we're doubling up on "musts" today. Get your fill of ratings, knowledge, and, yes, Cat puns.
@@ -99,6 +91,8 @@ Haven't gotten enough of LSV rating cards? How about he does it in audio form? H
 1.  [The New Player's Guide to Drafting *Magic: The Gathering* Cards](https://www.youtube.com/watch?v=fUqPxSYPfrA) | Tolarian Community College | The Professor
 
 The Professor does an overview of how to get into drafting for the first time. If you've never drafted before, want to entice someone to draft, or haven't drafted in a long time, this is a good overview of how the whole thing works.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fUqPxSYPfrA">MTG - The New Player's Guide To Drafting Magic: The Gathering Cards</a>
 
 # *Magic* Player Profile Survey
 

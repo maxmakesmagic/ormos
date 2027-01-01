@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:36:35+00'
   template: contentful
   sha256: feee7650eadd8732ef67e499ae775095eb6061b5315854d64667b5fb4b4e7469
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/KybMoTSxnIc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 We have all paused in the moment before opening a booster, hoping for our favorite possible card before breaking the seal and revealing the answer to the eternal question, "What will I open this time?"
 
@@ -98,6 +93,8 @@ The first time I got to open an original *Legends* booster was nearly 30 years a
 For all of the details on the Lost *Legends* promotion, we have the [Uncovering Lost *Legends* video](https://www.youtube.com/watch?v=KybMoTSxnIc) telling the story of the discovery hosted by Marshall Sutcliffe, or you can [read Blake Rasmussen's article](/en/articles/feature/2022/07-21-lost-legends) giving the full details of the Lost *Legends* promotion.
 
 **The Lost *Legends* promotion can only be found in 3% of *Dominaria United* Collector Boosters****.**
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=KybMoTSxnIc">Uncovering Lost Legends – Dominaria United – Magic: The Gathering</a>
 
 While I had seen pictures of the warehouse where we discovered these *Legends* boosters, being in the room as cases of *Legends* displays were unloaded onto the table to form a wall of displays, I knew this was a moment in *Magic* history that I was going to be excited to share with all of you. We have added a card from the Lost *Legends* promotion to 3% of *Dominaria United* Collector Boosters, replacing a *Dominaria United* foil common. The Collector Booster is the only *Dominaria United* booster that will have a card from the Lost *Legends* promotion inserted inside. Blake's article on the Lost *Legends* promotion has a full list of the cards from the original *Legends* set that can be opened inside.
 

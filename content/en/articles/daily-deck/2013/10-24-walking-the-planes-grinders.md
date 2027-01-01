@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2015-01-02 11:19:47+00'
   template: drupal
   sha256: 3a83e87e802b806b3ef832bdb1394ae56dd2f5ae1f9251335c0fffb555de6b98
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ZXie5J_XgUs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ How badly do you want to play on the Pro Tour? Enough to live out of your suitca
 
 </div>
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZXie5J_XgUs">Walking the Planes, Episode 18 at Pro Tour Theros: "Grinders"</a>
 
 * * *
 

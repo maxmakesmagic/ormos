@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 0081b0a434807fd6d6177980daab33007d9fcb09cb0289dabb2ef6e3fba893aa
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ztZUqS7KLTA?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -105,7 +100,7 @@ Regular Commander players (hello, my people!) are largely familiar with the stap
 
 # What to Watch on Wednesday
 
-1.  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ztZUqS7KLTA">The Ixalan Standard Scuffle Teaser</a>
 
 It's almost time for the Standard Scuffle! Be sure to tune in to [twitch.tv/loadingreadyrun](https://go.twitch.tv/loadingreadyrun) on Wednesday, Oct. 11 at 4 p.m. PT/7 p.m. ET/11 p.m. UTC to see the crew duke it out with the tribes of *Ixalan*!
 

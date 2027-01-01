@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-07-28 14:08:35+00'
   template: drupal
   sha256: e1aca9c05b5cb77dce258fa7d4e87795bf98d5edede3d56c6403c670935a14a0
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5_CVQ0BNW1s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's many a *Magic* player's dream to one day run their own local game store. But what's owning and operating an LGS really like? Turns out, it's a little bit of everything and *definitely* comes with a cumulative upkeep. Just ask Mike Hawthorne and Ryan Overturf, co-owners of Lodestone Coffee and Games in Minnetonka, Minnesota, who were able to turn a lifelong dream into a reality.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5_CVQ0BNW1s">What's in Store: Owning Your Own Local Game Store</a>

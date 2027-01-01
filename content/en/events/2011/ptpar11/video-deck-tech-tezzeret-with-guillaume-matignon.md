@@ -86,15 +86,10 @@ render_recovery:
   - Ratchet Bomb
   - Spreading Seas
   occurrences: 33
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/T03KtCYb2BY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 2010 **Magic** World Champion Guillaume Matignon discusses his red-blue-black control deck featuring Tezzeret, Agent of Bolas. This is the deck Matignon will use to battle Brad Nelson in the 2010 Player of the Year Showdown on Saturday.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=T03KtCYb2BY">Pro Tour Paris 2011 Deck Tech: Tezzeret with Guillaume Matignon</a>
 
 <section class="archive-deck" data-deck>
 <h2>Guillaume Matignon</h2>

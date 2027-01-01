@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 86c01479ea8d0cafeeb19a3fe1f66264a1ae10ea062a26df18b302aa116f851d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mCAeb9rDin4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ Yo, dawg, I hear you like Modern? (And, hopefully jokes from ten-year-old memes.
 1.  [The *Magic* Art of Vincent Proce](https://www.youtube.com/watch?v=mCAeb9rDin4) | TheMagicManSam
 
 I'll never skip a Magic Man Sam video, and "The Art of" videos are some of his best work, especially if you're a fan of the artist in question.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mCAeb9rDin4">The Magic Art of Vincent Proce</a>
 
 1.  [Hunter Pence goes full nerd, opens coffee, comics and games store](https://www.yahoo.com/amphtml/sports/news/hunter-pence-goes-full-nerd-opens-coffee-comics-games-store-222756067.html) | Yahoo | Chris Cwik
 

@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2022-08-17 02:13:08+00'
   template: drupal
   sha256: 0d577f1b355e03a1efbf41b028c1deaf08a8d1894365a47caf580441fe01aa43
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/UMoimY73-dw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall break down the names to watch here in Barcelona for Pro Tour *Avacyn Restored*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=UMoimY73-dw">Pro Tour Avacyn Restored Preview: Players to Watch</a>

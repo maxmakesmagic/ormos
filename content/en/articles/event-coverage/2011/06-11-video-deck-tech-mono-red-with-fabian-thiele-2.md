@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-15 10:58:07+00'
   template: drupal
   sha256: ffcb60c87102369f90d2a3ae941746ce2e1c82ff6f31dc4964e25a1d4ef5b208
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/tlemmG3YurE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Germany's Fabian Thiele shows off his Mono-Red Block Constructed deck that helped him to the top of the Day One standings. This is Thiele's second Pro Tour, his first being a 20th-place finish at Paris in February.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tlemmG3YurE">Pro Tour Nagoya Deck Tech: Mono-Red with Fabian Thiele</a>

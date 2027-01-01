@@ -682,11 +682,6 @@ render_recovery:
   labels:
   - Death Cloud
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/5CSp5RNpuuI&hl=en
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 * * *
 
@@ -952,6 +947,8 @@ As for how the deck will fare post-*Shards* rotation, Zeilend pointed out that t
 ### Check out the Finals
 
 In addition to the Quick Question and Deck Tech video segments, Evan Erwin pointed his camera at the finals of Grand Prix Philadelphia and caught all the plays on tape. Over at Top8Magic.com I did a podcast interview with Gerard Fabiano about his victory in Philadelphia. During the interview Fabiano explained that he was looking forward to seeing the footage of himself playing because he has never had the opportunity to judge his play style from the outside before. Here you go Gerard...
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5CSp5RNpuuI">Grand Prix-Philadelphia Finals</a>
 
 I will attempt to catch up with Gerard next week and see what he thought of how he played. 
 

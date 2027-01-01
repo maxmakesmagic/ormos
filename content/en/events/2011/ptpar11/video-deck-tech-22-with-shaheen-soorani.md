@@ -58,10 +58,7 @@ render_recovery:
   - Iona, Shield of Emeria
   - Emrakul, the Aeons Torn
   occurrences: 2
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yBfvIMpCW5s&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Noted deckbuilder Shaheen Soorani shows off his new Mass Polymorph Standard deck at Pro Tour Paris, topping out at Iona, Shield of Emeria and Emrakul, the Aeons Torn. A deck list will be posted later in the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yBfvIMpCW5s">Pro Tour Paris 2011 Deck Tech: 22 with Shaheen Soorani</a>

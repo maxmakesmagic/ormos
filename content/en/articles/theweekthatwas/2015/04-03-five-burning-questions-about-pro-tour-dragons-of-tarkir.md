@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-05-02 23:42:00+00'
   template: drupal
   sha256: 7f994f8731859fb1c4ba1af9cb1f8a56e827162532884f6a92bdf385f022730f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3xZyTuqbGTA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 # In this issue
 
@@ -81,6 +76,8 @@ Pro Tour *Dragons of Tarkir* is right around the corner. Teams of players have e
 # Pro Tour Dragons of Tarkir Trailer
 
 Excited yet? If not, maybe this will help.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3xZyTuqbGTA">Pro Tour Dragons of Tarkir Trailer</a>
 
 Starting on Friday, all the hard work the Pros put in will be on display from the very first crack of a Draft pack on Friday morning, to the first presentation of a Standard deck in round four, and all the way through all the matches of the Top 8 on Sunday. I caught up with a handful of members from the coverage team that will be covering all the action to ask five burning questions about the tournament and the two nascent formats.
 

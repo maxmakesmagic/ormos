@@ -66,13 +66,10 @@ archive_source:
   captured_at: '2016-05-08 05:13:42+00'
   template: drupal
   sha256: 7926c21638479810787abfcba9a140bf85a56a7f98a2abaf7b3f7cad8ea31751
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9tadiOCUl7s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9tadiOCUl7s">PAX East Magic Panel 2015</a>
+
 At PAX East in Boston, MA, luminaries from Wizards R&D and brand teams hosted a panel that, to put it mildly, blew the collective minds of the *Magic* community.
 
 R&D Design Manager Dave Humpherys, R&D Game Designer Ethan Fleischer, Senior Game Designer and creative guru Doug Beyer, and Global Brand Manager Liz Lamb-Ferro were all on hand to give a number of tantalizing hints about the next several months, including a number of cards from *Dragons of Tarkir*, details about *Modern Masters 2015 Edition*, and an exciting announcement about the 2015 set, *Battle for Zendikar*.

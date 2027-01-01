@@ -60,21 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/qu-Yl-dLeLc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Z9EI8nkd250
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_183lNXZl3s
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -92,9 +77,15 @@ The decks I've collected and played are taken from an article by our very own Lu
 
 Without further delay, let's jump right in! I've selected three decks that I think are fun and distinct to showcase this time around. Let's start things off with a deck and strategy that I've been piloting on my [stream](http://twitch.tv/numotthenummy) the last few weeks: Blue-Black [Metallurgic Summonings](https://web.archive.org/web/20161213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallurgic+Summonings).
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qu-Yl-dLeLc">Standard Showdown Gauntlet: Metallurgic Summonings</a>
+
 Next up is another sweet deck, Black-Green Aggro. Unlike the delirium decks we've all become accustomed to, this list takes a slightly different approach to this color pairing.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Z9EI8nkd250">Standard Showdown Gauntlet: Green-Black Aggro</a>
+
 Last on our list is red-green! This isn't your standard Red-Green [Aetherworks Marvel](https://web.archive.org/web/20161213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) deck though; this deck is aggro based around [Electrostatic Pummeler](https://web.archive.org/web/20161213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Pummeler). Let's take a look at what it can do!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_183lNXZl3s">Standard Showdown Gauntlet: Red-Green Energy</a>
 
 Hopefully you've all enjoyed this quick rundown of some of the decks available to you for Standard Showdown. The last of these events runs on December 17, so get out there and battle in one of the premier Constructed formats!  
   

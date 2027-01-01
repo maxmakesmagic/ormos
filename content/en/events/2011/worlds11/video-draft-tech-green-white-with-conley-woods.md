@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 18:04:31+00'
   template: aspx
   sha256: 268b9cdb9585eee41f05034bcb96f191b090979b6e9ab95d2146ae1701cb4404
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/4M_SdaWEiMo&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Conley Woods continued his dominance at Worlds as the event moved into six rounds of *Innistrad* Booster Draft. Watch hiim walk through the picks he made to get him to 10-0 at the time of this recording and finish the day at 12-0. You can see his complete draft [in the Draft Viewer](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=11_18_2011_2).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4M_SdaWEiMo">2011 Worlds Draft Tech: Green-white with Conley Woods</a>

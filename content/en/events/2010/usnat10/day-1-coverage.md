@@ -272,16 +272,6 @@ render_recovery:
   - Overwhelming Stampede
   - Clear
   occurrences: 755
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dMgAFrBqwWA&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sXeDXcfLsGQ&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <ul>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#19">Feature Match Round 7</a>: Spring Forth My Burly Protector and Save Me! <div>David Ochoa vs. Anthony Eason</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#18">Friday, 7:15 p.m.</a>&#10;          <div>What's the Deal?</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#17">Feature Match Round 6</a>: White Fight <div>Cedric Phillips vs. Gabe Carleton-Barnes</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#16">Saturday, 6:00 p.m.</a>&#10;          <div>Behind (and in Front of) the Scenes</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#15">Saturday, 5:50 p.m.</a>&#10;          <div>Dedicated Follower of Fashion</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Adam Styborski</i>&#10;          </div>&#10;          <a href="#14">Friday, 5:45 p.m.</a>&#10;          <div>So Refeshing!</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#13">Video Feature</a>: Deck Tech <div>Mono-White Life with Conley Woods</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="https://web.archive.org/web/20100820000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=8_20_2010_1">Draft Viewer</a>&#10;          <div>Draft 1, Pod 1</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Dave Guskin</i>&#10;          </div>&#10;          <a href="#12">Feature Match Round 5</a>: It's Come to This <div>Patrick Chapin vs. Brian Kowal</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#11">Video Feature</a>&#10;          <div>M11 Draft Strategy with Brandon Scheel</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#10">Feature Match Round 4</a>: An Affinity for Dredge <div>Greg Marques vs. David Ochoa</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Monty Ashley</i>&#10;          </div>&#10;          <a href="#9">The US National Championship Judge Team</a>&#10;          <div>&#10;          <br>&#10;        </div></li>&#10;        <li>&#10;          <div>&#10;            <i>by Dave Guskin</i>&#10;          </div>&#10;          <a href="#8">Friday, 2:30 p.m.</a>&#10;          <div>New Sheriffs in Town</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Monty Ashley</i>&#10;          </div>&#10;          <a href="#7">Feature Match Round 3</a>: Get 'Em, Plants! <div>AJ Sacher vs. Benjamin Peebles-Mundy</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Adam Styborski</i>&#10;          </div>&#10;          <a href="#6">Friday, 1:30 p.m.</a>: <div>Artists Abound</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Dave Guskin</i>&#10;          </div>&#10;          <a href="#5">Friday, 12:15 p.m.</a>: <div>Railbirds</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Dave Guskin</i>&#10;          </div>&#10;          <a href="#4">Feature Match Round 2</a>&#10;          <div>C-C-C-Combo Breaker! – Ben Lundquist vs. Steve Sadin</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#3">Feature Match Round 1</a>&#10;          <div>This One's for Pride – Conley Woods vs. Tom Martell</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#2">Friday, 9:30 a.m.</a>&#10;          <div>Winning Grinder Decklists</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Monty Ashley</i>&#10;          </div>&#10;          <a href="#1">Friday, 9:00 a.m.</a>&#10;          <div>A Brief History of US Nationals</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/usnat10/day-1-playerlist">Info</a>&#10;          <div>Day 1 Playerlist</div>&#10;          <br>&#10;        </li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1692,6 +1682,8 @@ Greg Marques 0 – David Ochoa 2
 
     *by Nate Price*
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dMgAFrBqwWA">2010 U.S. Nationals: M11 Draft Strategy with Brandon Scheel</a>
+
 * * *
 
    
@@ -1769,6 +1761,8 @@ Chapin 2 – 0 Kowal
 *   **Video Feature: Deck Tech- Monowhite Life with Conley Woods**
 
     *by Nate Price*
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sXeDXcfLsGQ">2010 U.S. Nationals: Deck Tech with Conley Woods - Monowhite Life</a>
 
 * * *
 

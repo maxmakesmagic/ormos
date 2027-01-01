@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2013-09-21 16:22:18+00'
   template: aspx
   sha256: 11c0c44eb1cddb9aa5502cf9317756eb4cf6b833c3fb2d33b4aeba22517521d6
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/xj0_7-VLL-Y&hl=en
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -80,6 +75,8 @@ Previews of *Eventide* continue today with another video! In order to be ready f
 </div>
 
 ### A Planeswalker’s Primer for *Eventide*: Chroma
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xj0_7-VLL-Y">A Planeswalker's Primer for Eventide 2: Chroma</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Deutsch</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=tyn1zdkpaf0">Farbwert</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Español</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=n2obem5g3cy">Croma</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Français</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=gunkzv2zi08">Chromatique</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Italiano</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=bbcfbiwisky">Cromia</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>日本語</b>&#10;    </td>&#10;    <td>&#10;      <a href="http://www.youtube.com/watch?v=jokj-jxqqsq">彩色</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

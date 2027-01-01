@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 5e69be21a962ad4a29a3708147de7a816f899319cf9246551f3e0085dc30c5d1
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Wu7sFmr81WY&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: "\n            javascript:autoCardWindow('Arid_Mesa')\n          "
@@ -272,10 +267,9 @@ render_recovery:
   - Perimeter Captain
   occurrences: 1
 ---
-Patrick Chapin discusses his creation for San Diego that has him, Gabriel Nassif, and Mark Herberholz near the top of the standings after round 5. A deck list will be posted after the tournament. 
+Patrick Chapin discusses his creation for San Diego that has him, Gabriel Nassif, and Mark Herberholz near the top of the standings after round 5. A deck list will be posted after the tournament.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Wu7sFmr81WY">Pro Tour-San Diego 2010 Deck Tech: Blue-white Control with Patrick Chapin</a>
 
 <section class="archive-deck" data-deck>
 <h2>Patrick Chapin</h2>

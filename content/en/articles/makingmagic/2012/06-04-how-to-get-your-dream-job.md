@@ -82,12 +82,7 @@ archive_source:
   captured_at: '2024-05-18 03:53:03+00'
   template: contentful
   sha256: 4263671e84ceaea17deebd1e8364397109afe6160af2b8ba2f1c87da450f509f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/AqsLGj83Ujw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -306,3 +301,5 @@ Nate Holt is a longtime **Magic** player. One day, he realized the Pro Tour was 
 The Worlds video went so well that Nate and Shawn were asked to start doing official videos for Wizards of the Coast. This series is called Walking The Planes. In part 1, [the duo went to Grand Prix Seattle/Tacoma](http://www.youtube.com/watch?v=T96mUv1NcgM&feature=relmfu). Part 2 had them [visiting a local game store in Seattle](http://www.youtube.com/watch?v=r1i1G6FuI8U&feature=relmfu). Well, part 3 just came out and Walking the Planes went to Barcelona for [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120604000000/https://magic.wizards.com/en/events/coverage/angels-carry-hayne-miraculous-victory).
 
 For those of you who liked [the video they did with me at Worlds](http://www.youtube.com/watch?v=PYBh4bDUId0), you'll be happy to know I was at Pro Tour *Avacyn Restored*, so Nate, Shawn, and I cooked up something fun you'll be able to see in this video. Enjoy!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AqsLGj83Ujw">Walking the Planes Episode 3: Pro Tour Avacyn Restored</a>

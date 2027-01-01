@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:40:42+00'
   template: contentful
   sha256: 82f8b067db7499510511a3c062616d5f01add7a04f253b470de805e6a80003d7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/w20uRMRTg08
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 ***(Editor's Note: This announcement has been adjusted to reflect [updated release information](/en/articles/feature/2022/06-27-updated-release-timing-for-warhammer-40-000-commander-decks).)***
 
@@ -168,6 +163,8 @@ Here's the more detailed breakdown of everything that's part of this collaborati
 As some within the Imperium are known to say, "While the enemies of the Emperor still draw breath, there can be no peace." But there can be preview cards! *Warhammer 40,000* has deep lore that we've evoked through each card. From basic lands to commander staples, each card has been reimagined and was chosen for its iconic flavor or gameplay impact.
 
 Dates, artwork, and first previews for *Warhammer 40,000* were shared earlier on Weekly MTG.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w20uRMRTg08">Weekly MTG | Monthly Announcement Day</a>
 
 Looking for a written breakdown? We've got all the preview cards right here.
 

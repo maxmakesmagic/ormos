@@ -90,12 +90,7 @@ archive_source:
   captured_at: '2024-05-18 02:05:41+00'
   template: contentful
   sha256: 3bc61f894d43971271168e5a072e6120b4d69f43b0e1388af1bdc35d26c841cd
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/TC1smbjIVJI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Epic. Grandiose. Multidimensional.
 
@@ -120,6 +115,8 @@ You can't start a legend without an adventure, and you'll have plenty of opportu
 ![Dark Alliance logo](https://i.ormos.uk/1e/bc/1ebcf29b624038d844b128ae766e0d608c57cad7a0686af879102e119046d88e.png)
 
 *DARK ALLIANCE* releases June 22, and you won't need to build your own character sheet to jump straight into the action. Pick your platform—PC, PlayStation®4, PlayStation®5, Xbox One Consoles, or Xbox Series X/S—then battle with real-time combat and dynamic co-op gameplay, pitting Drizzt Do'Urden and his legendary companions, Catti-brie, Bruenor, and Wulfgar, against some of the most iconic monsters from the world of *Dungeons & Dragons*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=TC1smbjIVJI">Dark Alliance – Official Gameplay Trailer</a>
 
 [Learn more about *DARK ALLIANCE* and preorder today](https://web.archive.org/web/20210506000000/https://darkalliance.wizards.com/en).
 

@@ -58,14 +58,11 @@ archive_source:
   captured_at: '2022-08-19 23:31:07+00'
   template: drupal
   sha256: d0306881ed1137fdca42a3a0756c558c7d28d7a800dfa94c34ebc5d80f5f384c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/S6cNfqNAKdg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 So here we are, 2016, and ready for the [second Pro Tour of the season](https://web.archive.org/web/20160201000000/http://magic.wizards.com/en/protour/ogw) and the first of the calendar year. The traveling circus stops this week in Atlanta, Georgia, where a new set and an old format take center stage.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S6cNfqNAKdg">Pro Tour Oath of the Gatewatch Trailer</a>
 
 The new set is, of course, *Oath of the Gatewatch*, and the battle for Zendikar seen in, yes, *Battle for Zendikar* has plenty of new twists for faithful fans of *Magic* lore as well as the spikiest of Spikes, looking to dominate the battlefield with new cards, new strategies, and new insight.
 

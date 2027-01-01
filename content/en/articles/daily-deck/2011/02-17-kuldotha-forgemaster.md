@@ -89,11 +89,6 @@ render_recovery:
   - Platinum Emperion
   - Spell Pierce
   occurrences: 29
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/i8Pde6UeQ7I?fs=1&amp;hl=en_US&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <section class="archive-deck" data-deck>
 <h2>Martin Juza's Kuldotha Forgemaster</h2>
@@ -162,3 +157,5 @@ render_recovery:
   
 
 Kuldotha Forgemaster in Standard? If you're Martin Juza, you don't have any hesitation about casting the five-drop to tutor up powerful artifacts like Blightsteel Colossus! The top pro used the deck to post a respectable Standard record at the recent Pro Tour Paris, part of **Magic** Weekend Paris. For full coverage of the event click [here](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=i8Pde6UeQ7I">Pro Tour Paris 2011 Deck Tech: Kuldotha Forgemaster with Martin Juza</a>

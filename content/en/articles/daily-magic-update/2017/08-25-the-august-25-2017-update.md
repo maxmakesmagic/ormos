@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 6ac819f21c980d5c298cb8ca2eb9f8e9c4b8de612bd7560da9e70e77da92c5a4
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/mAnl5xreirI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ We've got one last look at *Hour of Devastation* Limited this weekend, as scores
 1.  ["Draconic Domination" *Commander 2017* Deck Tech and Upgrades featuring The Ur-Dragon – MTG!](https://www.youtube.com/watch?v=mAnl5xreirI) | The Mana Source | Wedge
 
 There are a lot of good suggestions in here on how to build out the "Draconic Domination" deck from *Commander (2017 Edition)*, though I'm honestly looking forward to playing the decks straight out of the box. Still, when the time comes to upgrade them—and that time will come—this is a good place to start.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mAnl5xreirI">“Draconic Domination” Commander 2017 Deck Tech and Upgrades featuring The Ur-Dragon – MTG!</a>
 
 1.  [*Commander 2017* Flavor Spotlight](http://www.gatheringmagic.com/snacktimewithmikeandant-08252017-snack-time-55-commander-2017-flavor-spotlight/) | Gathering Magic | Ant Tessitore and Mike Linnemann
 

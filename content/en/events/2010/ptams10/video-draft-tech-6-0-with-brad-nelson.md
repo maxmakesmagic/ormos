@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 23:04:23+00'
   template: aspx
   sha256: ba0560ef351d074d05438497b5b2ca89ebc81addae83e3111157bdd64d3b4e79
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CEXyCLeY3E0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Brad Nelson discusses the drafting strategy that led him to a 6-0 record across the two Magic 2011 Booster Drafts in Amsterdam.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CEXyCLeY3E0">Pro Tour-Amsterdam: Draft Tech with Brad Nelson</a>

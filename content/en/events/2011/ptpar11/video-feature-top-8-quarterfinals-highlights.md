@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-02-19 00:03:21+00'
   template: aspx
   sha256: dbc54b2d446c14f44ad2103fd3dc68236c15c2fa820abd58df25c57d552073fe
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/nZgizeHE-1Y&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall recap the Top 8 quarterfinal matches from Pro Tour Paris, with match highlights and player interviews.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=nZgizeHE-1Y">Pro Tour Paris 2011: Top 8 Quarterfinal Highlights</a>

@@ -77,11 +77,6 @@ archive_source:
   template: drupal
   sha256: e973ac394d2d756d9d1f347716a52b9ed221d87b34f98a949150043d5ec9a51c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/DiaORgqnoTU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -104,7 +99,7 @@ The video content did not end with Brian Kibler's win over Damo da Rosa, though.
 
 Just minutes after his win, Brian Kibler sat down with me backstage at a jerry-rigged mic stand made out of some headphones, duct tape, and his trophy, to walk through his staggering Game 5 against Jon Finkel in the semifinals. Brian had just topdecked a second Whip Flare in Game 4 to force the deciding game, but there would be even more drama as these two titans slugged it out to see who would advance to face off against Damo da Rosa in the finals. Think of it as DVD commentary of the match—and expect more of this in future coverage.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=DiaORgqnoTU">Friday Night Countdown from Pro Tour Dark Ascension</a>
 
 In the Day Two wrap Rich Hagon and I did, we commented that the 9th–16th finishers would have made for an impressive Top 8 on their own, and these players warrant a closer look for their tremendous weekend as well. There was plenty of Top 8 experience lurking just below the cutoff line, as six of these players were vying for the second Top 8 of their careers.
 

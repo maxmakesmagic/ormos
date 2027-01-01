@@ -66,16 +66,6 @@ archive_source:
   template: drupal
   sha256: 7674538974c01510e1a8e158dd836323d5a3bcb296ad4b5e8952ed492e63c6cf
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qQ-TQCKuPFA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bq1g6NB86D4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -89,6 +79,8 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on J
 # Are You Ready to Take On the Darkness?
 
 1.  [Access *Magic*: *Eldritch Moon*](https://www.youtube.com/watch?v=qQ-TQCKuPFA)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qQ-TQCKuPFA">Access Magic: Eldritch Moon</a>
 
 # Today's Must
 
@@ -107,6 +99,8 @@ If I could start a slow clap on the internet, I would.
 1.  [Top 10 Best Cards That Could Have Been in *Eternal Masters* for *Magic: The Gathering*!](https://www.youtube.com/watch?v=bq1g6NB86D4) | The Mana Source | Wedge
 
 This was inevitable. We've heard a lot about cards missing from *Eternal Masters*, and this is that put in video form. I mean, don't get me wrong, I'm mad about some missing cards too. No [Mulldrifter](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)? What is that?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bq1g6NB86D4">MTG – Top 10 Best Cards that could have been in Eternal Masters for Magic: The Gathering!</a>
 
 1.  [Top 10 Cards from *Eternal Masters* We Want to See in Modern](https://rocketjump.com/listen/top-10-cards-eternal-masters-want-see-modern) | Masters of Modern | Alex Kessler and Ben Bateman
 

@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-07-05 09:28:49+00'
   template: drupal
   sha256: b6daa05030747e5ea87c72f40c71975288fb2a213e3f721c25800517fd5d89a1
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/z88azRu-7vU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -74,7 +69,7 @@ The LoadingReadyRun crew gets ready for Game Day and the Battle the Horde Challe
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z88azRu-7vU">Friday Nights - The Ordeal</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

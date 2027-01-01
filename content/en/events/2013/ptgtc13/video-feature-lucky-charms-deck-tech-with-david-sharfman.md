@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 73e4e0c5c68ae4f9ff8f9fdd64eb4501d28befc70ed4379b08419651dff1d39d
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/wjZb_TdZ3Bk&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -91,7 +86,7 @@ render_recovery:
 ---
 Zac Hill talks with David Sharfman to discuss his Blue-White-Red 'Lucky Charms' deck which features a number of Ravnica block Charm spells.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wjZb_TdZ3Bk">Pro Tour Gatecrash Deck Tech - 'Lucky Charms' with David Sharfman</a>
 
 <section class="archive-deck" data-deck>
 <h2>David Sharfman</h2>

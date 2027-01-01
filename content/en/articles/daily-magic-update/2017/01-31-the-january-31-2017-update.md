@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: b91abf4d11493391797001a5d9b91497fbb45158ede496305b07b520f1e3fd71
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/oPmBiQf_NhE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ Building an ideal mana base requires delicate balancing and often a little numbe
 1.  [Drafting Red-White Vehicles in *Aether Revolt*](http://magic.tcgplayer.com/db/article.asp?ID=13768&writer=Seth+Manfield&articledate=1-31-2017) | TCG Player | Seth Manfield
 
 *Magic*'s 2015 World Champion takes viewers on a ride through drafting one of the favorite new archetypes to emerge since the release of *Kaladesh*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=oPmBiQf_NhE">[MTG] Aether Revolt Draft | The Draft &amp; Deck Build</a>
 
 1.  [Late-Game Control](http://www.starcitygames.com/article/34471_Lategame-Control.html) | StarCityGames.com | Jadine Klomparens
 

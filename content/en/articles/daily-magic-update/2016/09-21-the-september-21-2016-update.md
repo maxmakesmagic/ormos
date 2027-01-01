@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-10-24 12:01:35+00'
   template: drupal
   sha256: 79b9d55d84389ef5f1355a64f323f50f04f1fd82b69790b1cab41fbc19696580
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lkaQCvjwwwY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on September 21, 2016. Today's Update is brought to you by brews. Brews everywhere!
 
@@ -133,3 +128,5 @@ Starting two days ago, all *Battle for Zendikar* and *Oath of the Gatewatch* boo
 He had me at "Yeah this is my favorite shirt, thanks for asking."
 
 But beyond quips that make you chuckle, there's a very real Esper Control list utilizing five different Planeswalkers and a ton of removal lurking within. He walks through both what Esper Control lists typically contain, and also whether this Standard has the tools to make it work. Take a look.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lkaQCvjwwwY">Mtg Deck Tech: Esper Control in Kaladesh Standard!</a>

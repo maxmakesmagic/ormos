@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 14:54:03+00'
   template: aspx
   sha256: d9bc1e68d2d3617d51956ab935c30cfdc6e779bef1b82b4f3075f604c3835aee
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/yKqWTizUDi4&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Three years after coming to the tropical paradise of Hawaii, the **Magic** Pro Tour has returned. We check in on a group of European pros who are living the life of a globe-trotting gamer as they enjoy some fun in the sun at a beach house on Oahu in the days leading up to the Pro Tour.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=yKqWTizUDi4">Pro Tour-Honolulu: Return to the Magic Beach House</a>

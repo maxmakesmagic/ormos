@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 8cda30cf3c1ad0fd82a709da3a5d73bbaccc315c29ac611a2afee8d4d74e8fa7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/prqGVGuSrmI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -118,6 +113,8 @@ Every tournament has some story that grabs people's attention, that transcends t
 1.  [MTG—Top 10 Best/Most Powerful *Magic: The Gathering* Decks of All Time!](https://www.youtube.com/watch?v=prqGVGuSrmI&feature=youtu.be&a) | The Mana Source | Wedge
 
 I'm a little disappointed all of these decks don't contain either [Mulldrifter](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) or [Cruel Ultimatum](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum), but it's an okay list otherwise. Keep in mind while listening—these are decks Wedge thinks are contextually powerful in their respective formats. So don't expect ten decks with [Ancestral Recall](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) or [Mishra's Workshop](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=prqGVGuSrmI">MTG – Top 10 Best/Most Powerful Magic: The Gathering Decks of All Time!</a>
 
 1.  [Notes from the Coverage Booth: Houston and Detroit](http://www.channelfireball.com/articles/notes-from-the-coverage-booth-houston-and-detroit/) | ChannelFireball | Luis Scott-Vargas
 

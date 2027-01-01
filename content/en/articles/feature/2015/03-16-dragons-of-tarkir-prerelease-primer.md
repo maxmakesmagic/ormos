@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2024-05-26 15:27:45+00'
   template: contentful
   sha256: b5b620191cf98bd74f646e6693c8dd560ea883003e61958bc6b02732e4e06c44
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/e8UvZBfa0JM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Tarkir is a little different than how you may remember it.
 
@@ -87,9 +82,7 @@ And now here we are. Once again on Tarkir. It's the same plane—and yet so very
 
 Welcome to *Dragons of Tarkir*.
 
- 
-
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=e8UvZBfa0JM">Dragons of Tarkir Trailer</a>
 
 It's time to align with one of five dragons on this new world. Will you fight for Dromoka, Ojutai, Silumgar, Kolaghan, or Atarka?
 

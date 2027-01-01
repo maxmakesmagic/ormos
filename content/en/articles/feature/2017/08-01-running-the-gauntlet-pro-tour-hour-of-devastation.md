@@ -58,24 +58,15 @@ archive_source:
   captured_at: '2017-09-03 18:17:53+00'
   template: drupal
   sha256: 59de28fd14f2b79c90bc3556dc63371691e19764ac3e01f317325ee70d338b54
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/NXsdmBmKGu8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/7oReU9NLfiE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4nxpQN3sZkc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Another Pro Tour come and gone—which means another rendition of Running the Gauntlet! You know the drill; I've picked out a few of the best-performing and coolest decks to be played at the Pro Tour and taken them for a spin of my own. Ramunap Red might have been the breakout deck of the tournament, but that doesn't stop me from trying out some other great strategies as well! Take a look below to see what decks I've chosen this time around.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NXsdmBmKGu8">Running the Pro Tour Gauntlet with Kenji Egashira: PVDDR's Ramunap Red</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=7oReU9NLfiE">Running the Pro Tour Gauntlet with Kenji Egashira: Shintaro Kurata's Black-Red Aggro</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4nxpQN3sZkc">Running the Pro Tour Gauntlet with Kenji Egashira: Noah Walker's White-Blue Gift</a>
 
 As always, the Pro Tour is its own tournament, one that shapes the landscape of decks after it comes to resolution. You have to remember that it is also entirely a standalone beast, which means the best decks at the Pro Tour are the best decks *for that tournament*. This holds true for [Pro Tour *Hour of Devastation*](/en/articles/event-coverage/undated/pro-tour-hour-of-devastation) as well. While Ramunap Red had an absurd conversion rate to Day Two and for the Top 8 as well, you can still try out a plethora of different strategies that are viable and potentially more to your liking.
 

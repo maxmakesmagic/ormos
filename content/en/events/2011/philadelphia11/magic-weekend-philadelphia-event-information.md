@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: 2d3d2431b038388a2c2b51a6cfcaee641ce1939c94d468c40cbc4c18bfaf5e06
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -109,7 +104,7 @@ Thursday: Noon - Midnight
 
 ### Pro Tour Tournament Format and Schedule
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Pro Tour Philadelphia is a three-day invitation-only [Modern](https://web.archive.org/web/20130914003308/http://www.wizards.com/Magic/TCG/Resources.aspx?x=judge/resources/sfrmodern) Constructed and ***Magic** 2012* Booster Draft format event with a Modern Top 8. The Standard-format Last-Chance Qualifier will be held Thursday, June 9 on-site starting at 2 p.m. (LCQ registration begins at 1 p.m.).
 

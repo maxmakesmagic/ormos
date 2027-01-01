@@ -58,22 +58,7 @@ archive_source:
   captured_at: '2021-12-07 18:00:15+00'
   template: drupal
   sha256: 1dbbcb1038a8d86ddd97a27b6399d4e75fa4b544de3b54289287431204215dcc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OOzNb5Bqzwg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pJ1F75YohDk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-pYJNY2lsWk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Game Awards 2019 has ended. And Wizards of the Coast brought a number of announcements to the show. Here's everything *Magic*-related that happened today. And even a bit of D&D.
 
@@ -82,6 +67,8 @@ The Game Awards 2019 has ended. And Wizards of the Coast brought a number of ann
 We unveiled the new trailer for *Theros Beyond Death*. It includes the return of a fan-favorite character and a clash with an unexpected foe.
 
 A lot of people poured their hearts into bringing the characters of *Magic* to life in this trailer, including Grammy- and Emmy-nominated composer Ramin Djawadi. We hope you enjoy what we've crafted for you.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OOzNb5Bqzwg">Theros Beyond Death Official Trailer - Magic: The Gathering</a>
 
 # *MTG Arena*: *The Game Awards After Party* Event
 
@@ -115,8 +102,12 @@ We've revealed all-new (and returning) mechanics coming in *Theros Beyond Death*
 
 Cryptic Studios officially announced [*Magic: Legends*](https://www.playmagiclegends.com/en), a thrilling action RPG set on the iconic planes of *Magic: The Gathering*. Fans will have the first-ever opportunity to immerse themselves in the acclaimed fictional Multiverse of *Magic: The Gathering* as a powerful, spell-wielding Planeswalker of their own creation when *Magic: Legends* makes its worldwide debut in 2020.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pJ1F75YohDk">Magic: Legends | Cinematic Teaser Trailer</a>
+
 # *Dungeons & Dragons: Dark Alliance*
 
 We announced a brand-new third-person action RPG set in The Forgotten Realms, developed by our newly acquired games studio Tuque Games and Wizards of the Coast. *Dark Alliance* is a labor of love that's about partying up with friends and slashing your way through D&D monsters. Slay together online or on the couch in this four-player co-op, coming on PC and console in Fall 2020.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-pYJNY2lsWk">Dark Alliance Official Announcement Trailer | Dungeons &amp; Dragons</a>
 
 We'll have more to share on the game next year. Sign up at [darkalliance.com](https://darkalliance.com/) to get more news directly.

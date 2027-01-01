@@ -58,16 +58,13 @@ archive_source:
   captured_at: '2016-05-05 04:08:54+00'
   template: drupal
   sha256: c327f75ebcf91cc811bcd6eb9b72a3b7c8ccc82b73bc2e4714fa6aa85c421f3b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bTStKdfJkqw?list=PL3rP64NRtmbhN7kiM4jScs_tKR60-mQo_
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Super League is a weekly stream on Twitch that shows *Magic* celebrities playing on *Magic Online*. Ever since July, we’ve been building up to the Super League Championship, which features the top finishers from Vintage Super League, Standard Super League, Modern Super League, and last week’s Last Chance Qualifier.
 
 Speaking of last week’s qualifier, the last two spots may have gone to Lee Shi Tian and Kenji Egashira, but all anyone could talk about was the amazing match of *Magic* played by newly minted #No.1-ranked player in the world Owen Turtenwald and his teammate, now #No.19-ranked Reid Duke (whose ranking should go up again later this week, once the results from last weekend’s Grand Prix are added in). If you want to see two complete sickos playing a beautiful match of *Magic*, check out the video below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bTStKdfJkqw&amp;list=PL3rP64NRtmbhN7kiM4jScs_tKR60-mQo_">SLC LCQ M1 Turtenwald v Duke</a>
 
 The twelve qualified players will be divided at random into three groups of four, and the Group Stage of the championship will see them play each other person in their group once. After those three weeks of games are completed, the top two from each group will advance to the playoffs (and the top 2 group winners will receive byes into the semi-finals). No one knew who else was in their group when we all submitted decks yesterday.
 

@@ -76,13 +76,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/videoseries?list=PL3rP64NRtmbhJrSFVKxb_59X8mgmcbavK
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://open.spotify.com/embed/album/1eDA8miCpRgLFYx7RbnkF1?utm_source=generator
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -96,6 +89,8 @@ Hook up your amp and plug in your studio headset. This is the *Kamigawa: Neon Dy
 ![NEO Official Soundtrack](https://i.ormos.uk/a5/36/a536d9c5fe14c53b8783ab519d71868715c0f68b2ee54288c5eaa76fac85e633.png)
 
 Listen to the complete album with [your favorite music service](https://ffm.to/neondynasty).
+
+<a class="youtube-video" href="https://www.youtube.com/playlist?list=PL3rP64NRtmbhJrSFVKxb_59X8mgmcbavK">Kamigawa: Neon Dynasty Official Soundtrack</a>
 
 ## Track List
 

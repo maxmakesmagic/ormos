@@ -61,15 +61,12 @@ archive_source:
   captured_at: '2022-05-28 15:05:37+00'
   template: drupal
   sha256: c32b61e5d5c55de44b185a397408b67dbc9096dc7ea2797012f90da2662003dc
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/3chASL9IjTI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 Continue your quest down the Hero's Path at *Theros* Game Day on October 19–20. Gather the Hero Cards that you collected from the *Theros* Prerelease and Launch Weekend, and get ready for a brand-new play experience—Face the Hydra! Here, a few players from the **Magic Online** [Community Cup team](/en/articles/event-coverage/undated/2013-magic-online-community-cup) got a sneak peek at the experience and survived to tell the tale!
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3chASL9IjTI">Theros Game Day: Face the Hydra Challenge</a>

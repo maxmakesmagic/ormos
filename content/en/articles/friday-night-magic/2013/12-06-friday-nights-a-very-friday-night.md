@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-05-23 12:52:47+00'
   template: drupal
   sha256: 25c382b6273172064babae1f9e019b294e48844fa1224d9fcd602718c396f8c4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/mQfQH-6GLrk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -72,7 +67,7 @@ The LoadingReadyRun crew settle in to draft, but James must bow out in order to 
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=mQfQH-6GLrk">Friday Nights: A Very Friday Night</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjMamp;list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

@@ -58,21 +58,6 @@ archive_source:
   template: drupal
   sha256: dec31e9610d35037ab9f7ac13419911ed93c570a985b400ace186701526b0c10
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/BnbmO3KUxFk?list=PLyLzs6vB3Xk5qiUF9CdWpY7y8_TwQkqIR
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fvnSLXhe6RU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VHijSgZn2Jw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -97,6 +82,8 @@ Yes, today's must see is at least partially in Japanese. But the words around th
 
 Jimmy Wong, Josh Lee Kwai, and The Professor are back with another installment of Kitchen Table Fables! Watch below to ruin Basilisk Collar's flavor for yourself forever.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=BnbmO3KUxFk&amp;list=PLyLzs6vB3Xk5qiUF9CdWpY7y8_TwQkqIR">Kitchen Table Fables - "Basilisk Collar" (A Magic: the Gathering Tale)</a>
+
 1.  [Alexander Hayne (11) & Jacob Wilson (10) 2 p.m. PST 5 p.m. EST](http://www.twitch.tv/jacobwilson/v/36837297) | twitch.tv/jacobwilson | Alexander Hayne and Jacob Wilson
 
 If you weren't able to watch Hayne and Wilson's highly entertaining stream yesterday, I certainly recommend going back and doing so for the love of Tibalt.
@@ -106,6 +93,8 @@ If you weren't able to watch Hayne and Wilson's highly entertaining stream yeste
 Finally, another episode of Magic Mikes aired last night. Yes, every time I watch one of these, all I can do is imagine Reuben or Erin reaching to the side one day and actually touching Evan, as if they were in the same room, and then casually going on with the conversation.
 
 Go ahead and use that one, guys. That one's free.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fvnSLXhe6RU">Put A Bow On It - Modern Bannings, 100% Colorless Deck &amp; More!</a>
 
 # After Those, Read, Watch, or Listen to These
 
@@ -126,6 +115,8 @@ Erin Campbell, Hallie Santo, Katie Neal, and Kriz Schultz push through the plagu
 1.  [Ruhan of the Fomori Voltron EDH/Commander Deck Tech for *Magic: The Gathering*—MTG!](https://www.youtube.com/watch?v=VHijSgZn2Jw) |The Mana Source | Wedge
 
 And for something to whet your Commander appetite, Wedge takes a break from *Oath of the Gatewatch* to visit with Ruhan of the Fomori. All Ruhan asks when you visit is that you take your shoes off. He's oddly picky about that.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VHijSgZn2Jw">Ruhan of the Fomori Voltron EDH/Commander Deck Tech for Magic: The Gathering – MTG!</a>
 
 1.  [Commander Clash 4: Tribal—Spirits, Morphs, Zombies, Demons](http://www.mtggoldfish.com/articles/commander-clash-4-tribal-spirits-morphs-zombies-demons) | MTGGoldfish |Tomer Abramovici
 

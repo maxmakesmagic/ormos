@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 04:41:44+00'
   template: aspx
   sha256: dfbb8f00a465f20f2b1481c5f05114317e3344def45676184bfdfea5a16ed818
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/XVZ9O4Iib3o&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon introduces Dan Alpers and Amy Anderson, winners of the My **Magic** contest for their strong roles building their **Magic** community in Iowa. For their dedication to the game, Dan and Amy won a trip to San Juan to experience the Pro Tour in person.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XVZ9O4Iib3o">Pro Tour-San Juan: My Magic Winners</a>

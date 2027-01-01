@@ -58,27 +58,7 @@ archive_source:
   captured_at: '2016-09-17 10:31:05+00'
   template: drupal
   sha256: a99a0f35e2a0380bae42743e1de49116671f5fd49627317ec53cea1273e7edc9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FDlYqNjE1_k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/jg_H-W9dxeg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CJaH1QtAEL8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/pxrHz11oT5c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Game designers are also time travelers. I’m currently 35,000 feet above Greenland, flying back to Seattle from the United Kingdom. As I write this, *Magic Duels: Origins* has not yet launched. When you read this, we will have officially launched on iOS devices. (And you can find the game in the [Apple store here](https://itunes.apple.com/gb/app/magic-duels/id881106329?mt=8).)
 
@@ -86,11 +66,15 @@ Despite writing to you from the past, I’ve just spent a week in the future. I 
 
 To understand why you will be as excited as I am, we have to go all the way back to the beginning. What is *Magic Duels*?
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FDlYqNjE1_k">Magic Duels: Origins Dev Diary 1: Intro to Magic Duels</a>
+
 *Magic Duels* is an evolution of the *Duels of the Planeswalkers* series of games. We listened to fans, tested our designs with players, and turned over every stone to produce the best *Duels* game yet. Many features return in a refined form and will feel familiar to players of *Duels of the Planeswalkers*. Other things are all new—the direct result of digging deep into the hearts and minds of our players. Let’s start from the top: what’s new?
 
 First, *Magic Duels* is free to download, free to play, and each set of *Magic: The Gathering* card content in the game is completely earnable via gameplay. We’re serious about this. The majority of the gameplay in *Magic Duels* awards coins, which players can then use to purchase booster packs of *Magic c*ards (more on this in a bit). You can purchase additional coins if you want to get cards faster, but you don’t have to.
 
 Second—speaking of cards—there are more of them. Lots and lots more. *Magic Duels* launches with *Magic Origins* boosters available in the store, and most of the cards in the paper *Magic Origins* set show up in those digital boosters. Four times a year, *Magic: The Gathering* releases a block booster set; two sets per block, two blocks a year. For the first time in the history of *Duels*, four times a year, those block booster sets will push down to *Magic Duels* as a huge card content update. So when *Battle for Zendikar* releases this fall, *Magic Duels* will feature *Battle of Zendikar* boosters in the store. The *Magic Origins* boosters won’t go away—there will be two sets for players to choose from. This is true for future block booster releases, too. That implies a third major new change.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jg_H-W9dxeg">Magic Duels Dev Diary 2: Deck Building and Multiplayer Features</a>
 
 *Magic Duels* is a persistent game. You’ll download the free game client and add more and more cards to your collection. Unlike previous versions of *Duels of the Planeswalkers*, which were unconnected annual releases, *Magic Duels* doesn’t get replaced each year. We just keep adding card content, all of which is earnable via gameplay.
 
@@ -98,6 +82,10 @@ The last major new thing is the one from the future. With each of the card conte
 
 But wait! There’s more!
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CJaH1QtAEL8">Magic Duels: Origins Dev Diary 3: Single Player</a>
+
 There’s actually a lot more. Player favorite features like Two-Headed Giant and the full deck builder return. *Magic Duels* has revolutionized the way it teaches *Magic* by breaking up the rules into puzzle-like skill quests which teach one concept, present a quick in-game scenario you must win using that concept, and then reward success with coins. The full deck builder has a new sibling, the Deck Wizard—a step-by-step assistant which make building popular deck archetypes quick and easy. The user interface is significantly upgraded with an emphasis on clarity and usability. The list goes on and on.
 
 But don’t take my word for it. Or, rather, do take my word, but take it from me in video form. The four videos interspersed throughout this article are your introduction to the world of *Magic Duels* from me. Learn how to get started and begin dueling on iOS devices (with more coming later) today!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=pxrHz11oT5c">Magic Duels: Origins DevDiary 4: iPhone</a>

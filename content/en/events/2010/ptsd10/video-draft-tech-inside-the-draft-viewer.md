@@ -49,16 +49,10 @@ archive_source:
   captured_at: '2013-06-29 05:41:00+00'
   template: aspx
   sha256: a9cb73619c58e8da91a6c061923c0f606a8648bc862cb86e72fadd54e1d84923
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/bNN79A8Ftw8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/3kcCVB0S6qw&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Step deep inside the first draft from Pro Tour-San Diego as Rich Hagon and Brian David-Marshall get pick-by-pick analysis from Jeroen Kanis, Patrick Chapin, Gabriel Nassif, and Dennis Stone. The four players were sitting next to each other in Draft 1, Pod 2 on Friday. You can see all their picks in [the Draft Viewer](https://web.archive.org/web/20100219000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2_19_2010_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bNN79A8Ftw8">Pro Tour-San Diego 2010: Inside the Draft Viewer Part 1</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3kcCVB0S6qw">Pro Tour-San Diego 2010: Inside the Draft Viewer Part 2</a>

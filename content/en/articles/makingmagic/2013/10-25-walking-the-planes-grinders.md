@@ -61,15 +61,12 @@ archive_source:
   captured_at: '2022-05-17 01:42:58+00'
   template: drupal
   sha256: 1e920def8bb6bb70ddb2ded5223e1986eccbe737b5da5af1df07201cea8cd91d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/ZXie5J_XgUs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
 How badly do you want to play on the Pro Tour? Enough to live out of your suitcase as you travel from tournament to tournament? If your love of the game is so strong that sacrifice and setbacks don't diminish your desire, then competitive **Magic** may be more than a hobby. It may be your calling. You may be a grinder.
 
 </div>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ZXie5J_XgUs">Walking the Planes, Episode 18 at Pro Tour Theros: "Grinders"</a>

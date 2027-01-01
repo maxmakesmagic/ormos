@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-07 08:28:03+00'
   template: drupal
   sha256: a0fa7ed68d081da2eb236bc43eb693b0faf72bf4e60916193aa899e56d86588e
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OLV2iBpmqC0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 There's no time to relax, as Paul tries to crack *Magic Origins* ahead of the Pro Tour with the help of an algorithm that is slightly suspect. Meanwhile, Ladies' Night is overtaken by a pair of Spikey villains. Sort of.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OLV2iBpmqC0">Friday Nights: Archfrenemies</a>

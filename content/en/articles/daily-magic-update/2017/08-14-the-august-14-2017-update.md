@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 2e515b984dfaf6b8331667342ef59ba7b24cd47648608a6661e50c728fbbde6d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lljXMa9O9to
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/1G4IaB0iHgw
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -96,11 +86,15 @@ And if *that* somehow wasn't enough Modern for you, StarCityGames.com had an Ope
 
 Congratulations to The Professor on four years *and* a new office.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lljXMa9O9to">Tolarian Community College: 4 Years, 250,000 Subscribers, And A Real Office (anniversary)</a>
+
 1.  [Which *Commander 2017* Deck Is the BEST?](https://www.youtube.com/watch?v=1G4IaB0iHgw) | The Command Zone | Jimmy Wong and Josh Lee Kwai
 
 Which *Commander (2017 Edition)* deck is best for you? If you've got an hour to spare, Jimmy and Josh have the ins and outs, ups and downs, and basically everything you need to know about these four decks.
 
 If you want even more about the set, [Rachel Agnes at ChannelFireball goes card-by-card to review the set](https://www.channelfireball.com/articles/commander-2017-full-set-review/) as well.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=1G4IaB0iHgw">Which Commander 2017 Deck Is the BEST? | The Command Zone 171 | Magic Podcast</a>
 
 # Also, Read, Watch, or Listen to These
 

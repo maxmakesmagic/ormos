@@ -75,11 +75,6 @@ archive_source:
   template: contentful
   sha256: 4fc511fdc22f032787a15f2eb8b236c695c7a9baaa2a34e7e3c71618ec5ec5a5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/48_HnnUD0KA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:making.magic@hotmail.com
@@ -173,6 +168,8 @@ The design team was frustrated. When we showed people what it did, they got it i
 That's when it hit us. This was an acorn card (due to the physical dexterity), so we had options that normal Eternal cards didn't. For example, we'd been looking for ways to integrate the set with technology (with cards like Mobile Clone and Photo Op). What if the card could show you how it worked. *Unstable* had [Urza, Academy Headmaster](https://web.archive.org/web/20221003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%2C+Academy+Headmaster), where you had to go to the internet to see what he did. What if Devil K. Nevil got a video rather than a block of rules text? Our first pass on reminder text was "*(It's complicated. Go check it out at \<website address>.)*"
 
 Here's [that link](https://devilknevil.com/) and the video (made by our friends at LoadingReadyRun) below:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=48_HnnUD0KA">The Rules of Jumping Devil K. Nevil</a>
 
 **D00-DL, Caricaturist**
 

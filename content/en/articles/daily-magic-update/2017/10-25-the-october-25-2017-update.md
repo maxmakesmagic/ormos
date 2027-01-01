@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: c33908a785766bf5473af0027016a003852ef3637847c20fa1aa5ab88df8e6f5
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/3QQOmUnz9N0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ You'll want to tune in for this one if you're in any way interested in the Close
 1.  [What to Expect at your FIRST Grand Prix! A Helpful Guide for New *Magic: The Gathering* Players](https://www.youtube.com/watch?v=3QQOmUnz9N0) | Magic the Amateuring | Meghan Wolff and Maria Bartholdi
 
 We're neck-deep in prime Grand Prix season, which means you might be thinking about attending your first. Or second. Or eighth. Well, if it's the first, Meghan and Maria are here to calm your nerves (and they should be calm, Grand Prix are awesome).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=3QQOmUnz9N0">What to Expect at your FIRST Grand Prix! A Helpful Guide for New Magic the Gathering Players (MtG)</a>
 
 1.  [Jadine Klomparens Shares Stories from the Pro Tour](https://www.hipstersofthecoast.com/2017/10/jadine-klomparens-shares-stories-pro-tour/) | Kitchen Table Magic | Sam Tang
 

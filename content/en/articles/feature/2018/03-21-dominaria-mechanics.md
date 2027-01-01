@@ -66,33 +66,15 @@ archive_source:
   captured_at: '2024-05-18 02:41:40+00'
   template: contentful
   sha256: f17d6e723d5dd506c5cf216faf334bb9043af9e551074cd4f5295d00479b2125
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/z-iK2uSjqhA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/fACL7SkHSyU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cg7yAO241TM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qWBi94kKrUE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Good news, Planeswalker! Things didn't exactly go according to plan on Ixalan, but you didn't die and now you have time to regroup. There's no better place than Dominaria, the setting for many of the early adventures that shaped the Multiverse. It's only fitting than as we celebrate 25 years of our favorite game, we head back to where it all began. Dominaria is a plane of legend, filled with friends, foes, and fables both familiar and foreign. Let's check out all the new mechanics you'll encounter as past and present collide in our journey back to Dominaria.
 
 Welcome home.
 
 # Sagas
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=z-iK2uSjqhA">Dominaria Spotlight: Sagas</a>
 
 Stories are as much a part of Dominaria's landscape as the mountains of Keld. Stories of war, stories of invasion, stories of famous siblings . . . Dominaria has them all. Saga is a new enchantment type that captures some of those stories in episodic form. They're unlike anything you've ever seen, unless you're from the future, which, you know . . . wouldn't be that strange here.
 
@@ -112,6 +94,8 @@ And with that, the story on Sagas comes to a close.
 
 # Historic
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fACL7SkHSyU">Dominaria Spotlight: Historic</a>
+
 You're visiting Dominaria at a fascinating time. After a seemingly endless stream of planar disasters, it's bouncing back in a big way. Many of the sites, relics, and even the people are familiar, but there's also a new generation of leaders and new destinies to forge. To celebrate it all, we're introducing a new game term: historic. Historic is a way to collectively refer to artifacts, anything with the supertype legendary, and Sagas.
 
 ![](https://media.wizards.com/2018/dom/en_A1BSWDnIFj.png)
@@ -121,6 +105,8 @@ If an ability refers to casting a historic spell, like Serra Disciple above does
 ![](https://media.wizards.com/2018/dom/en_eRcto9SHj0.png)
 
 # Kicker
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cg7yAO241TM">Dominaria Spotlight: Kicker</a>
 
 Can you kick it? Yes you can, because kicker is back. One of the most popular abilities we've ever designed, kicker gives your cards a little flexibility. Simply put, pay more to get more. Kicker is an optional additional cost. As you cast a spell with kicker, you choose whether you're just paying the mana cost to get the spell's normal effects. If you have the mana available, you can choose to kick the spell, paying the mana cost and the kicker cost. This will make the card better in some way. There are actually several different variations of kicker cards. Let's take a look.
 
@@ -141,6 +127,8 @@ Instants and sorceries can also have kicker. Kicking an instant or sorcery may g
 Kicker costs can include things other than mana payments. For Vicious Offering, you'll have to sacrifice a creature. (May I suggest kicking Keldon Overseer first and sacrificing one you borrowed?) All kicker costs are paid at the same time as the spell's other costs—as you're announcing the spell, before anyone can respond. If Vicious Offering is countered, you don't get your creature back, just like you don't get your mana back.
 
 # Legendary Sorceries
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qWBi94kKrUE">Dominaria Spotlight: Legendary Sorcery</a>
 
 You can't roam around Dominaria for too long without realizing that this place is all about legends. And its eponymous set is all about the supertype legendary. Permanents have enjoyed the legendary treatment for years. With this set, we thought it was time to let sorceries in on the fun. *Dominaria* includes—for the first time ever—legendary sorceries.
 

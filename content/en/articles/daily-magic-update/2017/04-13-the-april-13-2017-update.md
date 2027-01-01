@@ -63,11 +63,6 @@ render_recovery:
   target: https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering.ct%2Fposts%2F2092743397618885%3A0&width=500
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/zrGTuyYr_zo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on April 13, 2017. Today's Update is brought to you by The [*Amonkhet* Preview Show](#1), happening this afternoon/evening/night!
 
@@ -116,6 +111,8 @@ Well, this is certainly interesting. Start brewing up five-color monstrosities w
 1.  [Mtg: EXCLUSIVE Amonkhet Preview Card: Sandwurm Convergence!](https://www.youtube.com/watch?v=zrGTuyYr_zo) | Strictly Better MTG
 
 Sandwurms! And they're converging!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zrGTuyYr_zo">Mtg: EXCLUSIVE Amonkhet Preview Card: Sandwurm Convergence!</a>
 
 1.  [The (Glorious) End of Amonkhet: Exclusive Preview](https://www.mtggoldfish.com/articles/the-glorious-end-of-amonkhet-exclusive-preview) | MTGGoldfish | SaffronOlive
 

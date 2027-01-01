@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 94d3352ee1e96eeed6cc7d066a62cf2730853d191223de10ad24c2f0182c179c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/FOgD5mtyvm8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:premierplay@wizards.com
@@ -94,6 +89,8 @@ Pro Tour *Fate Reforged* fast approaches. The first Pro Tour of 2015 will not on
 ![](https://i.ormos.uk/1b/47/1b47670fe7666cb606e16fe51287042dc7cc493bc6e61f3e5ce20eddd42b7048.png)
 
 Whether you're playing in the Pro Tour or watching it from home, there's some key stuff you'll want to know going into next week's three days of epic games and legendary faces.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FOgD5mtyvm8">Pro Tour Fate Reforged Trailer</a>
 
 * * *
 

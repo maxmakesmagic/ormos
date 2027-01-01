@@ -74,17 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:09:02+00'
   template: contentful
   sha256: 004c9d3454551d21d82b8dfd69e769a2b20b01941d9ec1c0b56abd6186608a95
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/hAJqT5w8mOc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CFwRZwqoy3A
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Thanks for joining us for *Time Spiral Remastered* previews! We're excited to finally share the set with everyone—for those who fondly remember that [Mystical Teachings](https://web.archive.org/web/20210305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) deck they drafted in 2006, are looking to snag some retro frame cards for their Commander decks, or just showed up and saw the card name [Phthisis](https://web.archive.org/web/20210305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phthisis) for the first time. (I don't know how to pronounce it either, sorry.)
 
@@ -154,7 +144,11 @@ First up, take a look at some videos from our own Gavin Verhey and The Professor
 
 Gavin's been jamming Commander through SpellTable and shared how he does it on Good Morning *Magic*:
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=hAJqT5w8mOc">Let's Play Spelltable! How I've Been Playing Paper Commander From Home! | Good Morning Magic</a>
+
 For another look, The Professor shared his thoughts on SpellTable as well:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CFwRZwqoy3A">A Guide To Playing Commander Online With Spelltable | Enjoy Magic: The Gathering Via Webcam</a>
 
 **Using Your Phone's Camera as a Webcam on SpellTable beta**
 

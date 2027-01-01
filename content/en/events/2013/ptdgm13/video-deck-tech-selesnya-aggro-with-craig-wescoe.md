@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 8a69e4332ffd9bd14faedc3cdd4dc510e43ecf30824295aa8dd3c53908c87c2f
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/eMkWkvKWQbI&&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,8 +79,7 @@ render_recovery:
 ---
 Brian David-Marshall talks with Craig Wescoe about his deck choice for Pro Tour *Dragon's Maze* that led him to the Top 8.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eMkWkvKWQbI">Pro Tour Dragon's Maze Deck Tech: Selesnya Aggro with Craig Wescoe</a>
 
 <section class="archive-deck" data-deck>
 <h2>Craig Wescoe</h2>

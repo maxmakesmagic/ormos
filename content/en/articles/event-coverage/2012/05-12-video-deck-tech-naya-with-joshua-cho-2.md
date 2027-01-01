@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 09ea1517d30ce363e771273dfd06b7f423182d2c0cfceb0f056e3419978b8c6f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/6fvn6hcHL0U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Zac Hill talks with Joshua Cho and his Naya build that he and Team StarCityGames.com Blue put together for the Block Constructed portion of Pro Tour Avacyn Restored.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6fvn6hcHL0U">Pro Tour Avacyn Restored Deck Tech: Naya with Joshua Cho</a>
 
 <section class="archive-deck" data-deck id="joshua_cho_-_naya">
 <h2>Joshua Cho - Naya</h2>

@@ -66,17 +66,7 @@ archive_source:
   captured_at: '2013-05-21 09:24:02+00'
   template: aspx
   sha256: a5fd02b48be0c9a178cb36e4b86c1144a2201ad874d02f89b2b77b85685fcda7
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/V2SaxaFJfnk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/eYan1ibB4bU
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -88,12 +78,12 @@ Rashad Miller would like to tell you about the Last Chance Qualifiers that happe
 
 ### Magic Online Championship Series Recap: Last-Chance Qualifier No. 1 (*Return to Ravnica* Limited)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=V2SaxaFJfnk">Magic Online Championship Series Recap: Last-Chance Qualifier No. 1 (Return to Ravnica Limited)</a>
 
 Top 8 Decklists and final standings from this event can be found at [http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4776390](https://web.archive.org/web/20130227000000/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/4776390)
 
 ### Magic Online Championship Series Recap: Last-Chance Qualifier No. 2 (*Return to Ravnica* Limited)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eYan1ibB4bU">Magic Online Championship Series Recap: Last-Chance Qualifier No. 2 (Return to Ravnica Limited)</a>
 
 Top 8 Decklists and Standings from this event can be found at [http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/4825411](https://web.archive.org/web/20130227000000/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/4825411)

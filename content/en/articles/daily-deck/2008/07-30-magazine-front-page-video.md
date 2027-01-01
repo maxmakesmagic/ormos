@@ -48,12 +48,9 @@ archive_source:
   captured_at: '2022-01-19 19:38:39+00'
   template: drupal
   sha256: 7fa17c9df8579eb96cf6bfa72a57d068afa7fca4b46813d942a2be051995bcc4
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/ArEvrCnYQz0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ArEvrCnYQz0">Walking the Planes, Episode 22 at Pro Tour Born of the Gods: "Play Correctly"</a>
+
 **Walking the Planes: "Play Correctly"  
 at Pro Tour *Born of the Gods***

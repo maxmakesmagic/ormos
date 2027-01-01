@@ -65,14 +65,11 @@ archive_source:
   captured_at: '2019-12-05 07:37:55+00'
   template: drupal
   sha256: 02823b1f46b61f717d4cd77ddb93db829c9a7253956f10db9b95cd992323f346
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eyasMhKZHa8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 As the content lead in R&D for *Magic Duels*, I couldn't be more excited for the upcoming *Shadows over Innistrad* release. Today I'll be walking you through the changes we've made to the Starter Box. In all, 20 cards in the Starter Box are being replaced with new cards when *Shadows* and *Oath of the Gatewatch* are released for *Magic Duels*. Generally, cards are changed because they are leading to unhealthy play patterns: a dominant deck or a strategy that makes the game less fun overall.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eyasMhKZHa8">Magic Duels Developer Insights: Starter Box Changes</a>
 
 # How Changes Work
 

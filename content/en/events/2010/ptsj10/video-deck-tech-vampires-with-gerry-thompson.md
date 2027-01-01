@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 759d9bc24ce166ede9b562b1c3f3c0fa5f90b69fda2284dcec99aa757276c139
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/vWZlrHvF6ls&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -82,10 +77,9 @@ render_recovery:
   - Vampire Nighthawk
   occurrences: 26
 ---
-Deck designer extraordinaire Gerry Thompson shows off his Block Constructed deck built around Mind Sludge to wreck many of the decks trying to ramp up to big spells. 
+Deck designer extraordinaire Gerry Thompson shows off his Block Constructed deck built around Mind Sludge to wreck many of the decks trying to ramp up to big spells.
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vWZlrHvF6ls">Pro Tour-San Juan Deck Tech: Vampires with Gerry Thompson</a>
 
 <section class="archive-deck" data-deck>
 <h2>Gerry Thompson</h2>

@@ -57,11 +57,8 @@ archive_source:
   captured_at: '2021-10-28 21:38:52+00'
   template: drupal
   sha256: 2f31c3e886812e632681c9557899b3c0225654ae3634afdd71c3d5f63f6dbe5f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/zI7EruAUI6o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Senior Director of Magic R&D Aaron Forsythe previews four cards from Innistrad, the new set coming out at the end of the month. Check out Village Cannibals, Snapcaster Mage, Slayer of the Wicked, and a new double-faced card Instigator Gang / Wildblood Pack. You can see the complete card preview gallery for Innistrad [here](https://web.archive.org/web/20140217222036/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zI7EruAUI6o">Pro Tour Philadelphia: Innistrad Previews with Aaron Forsythe</a>

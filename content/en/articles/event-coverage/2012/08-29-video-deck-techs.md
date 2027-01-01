@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-07 16:53:46+00'
   template: drupal
   sha256: 4f4165b1a895c3a4ee7138a9a3927829175e7185f0d8cdd1418ad5174a908d28
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/8BamPPO_lW0?feature=player_embedded
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Watch all of the Modern Deck Techs from the Players Championship with the playlist below. You can jump to later deck techs with the "Next" button on the left side of the control bar.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=8BamPPO_lW0">2012 Players Championship Deck Tech: Blue-White Aggro with Jon Finkel and Brian Kibler</a>

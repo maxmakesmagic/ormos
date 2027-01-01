@@ -57,18 +57,15 @@ archive_source:
   captured_at: '2022-08-13 02:36:24+00'
   template: drupal
   sha256: 4cf2fd26d4c5e69615ac68e75f86066165d6423bcdf684014720d6a30b48b90b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5eHx-tBtgYs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 You're probably not even reading these words. It's okay. I understand. Who has time to read when there are awesome promo cards to look at! So why waste typing? Let's jump right in and look at some of the goodies *Hour of Devastation* has in store.
 
 # Planeswalker Decks
 
 Let's start with the Planeswalker Decks. We'll be revealing the unique cards found only in the Planeswalker Decks later in preview season, but we can show you the packaging for the two decks, including the face cards—one of which you've probably already seen in the *Hour of Devastation* trailer. But if not, here's the trailer again!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5eHx-tBtgYs">Hour of Devastation Trailer</a>
 
 And here are the two packages:
 

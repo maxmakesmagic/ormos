@@ -57,23 +57,11 @@ archive_source:
   captured_at: '2024-06-23 16:29:44+00'
   template: contentful
   sha256: 82938246c2a45f5c00b15938d9e30710e4a31d06e0482f045790338c66fec3c6
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/g5CZHUJnLhQ
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - Magic | Marvel Collaboration Video
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/eyvvXZbjR_A
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - What Is Magic Video
-  occurrences: 1
+render_recovery: []
 ---
 A collaboration years in the making is underway.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=g5CZHUJnLhQ">Collaboration Announcement | Magic: The Gathering and Marvel</a>
 
 ![Magic: The Gathering | Marvel Logo](https://i.ormos.uk/1f/86/1f86504b8b03684d25d8788722f1846d3f945d8f7e0c8cdbfc655814e9ab4001.png)
 
@@ -90,5 +78,7 @@ This *Universes Beyond* collaboration is coming soon, and you're invited to join
 Choose how you build—then play—your own customized deck of creatures, powerful allies, and mighty spells to claim victory.
 
 One? Three? *More*? However many other players are in your game, it's up to you to pick your path to winning. Whether you're sharing your latest strategies or picking up a ready-to-play deck, there's always something new for you with *Magic: The Gathering*—and the best time to join is today.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eyvvXZbjR_A">What is Magic?</a>
 
 Across in-person tabletop games, online with your computer, or through your mobile phone or tablet, there are so many other players you'll never play the same game twice. [Jump in and start playing *Magic* now](https://web.archive.org/web/20231023000000/https://magic.wizards.com/en/intro)!

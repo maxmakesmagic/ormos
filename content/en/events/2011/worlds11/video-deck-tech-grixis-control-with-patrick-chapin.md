@@ -57,10 +57,7 @@ render_recovery:
   labels:
   - Olivia Voldaren
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/9R8FLpMTyIc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Master deckbuilder Patrick Chapin discusses his creation for the Standard portion of the 2011 World Championships, a deck that prominently features Olivia Voldaren. A deck list will be posted at the end of the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9R8FLpMTyIc">Worlds 2011 Deck Tech: Grixis Control with Patrick Chapin (Standard)</a>

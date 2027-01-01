@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: fec1609a8523ca76b48abd20e64063e343d50117db5e2213c1aa82c1758f5b1d
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/CpsG_4ZdR4Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -102,6 +97,8 @@ Speaking of [Fatal Push](https://web.archive.org/web/20170217000000/http://gathe
 1.  [Top 5 *Amonkhet* Predictions for *Magic: The Gathering*](https://www.youtube.com/watch?v=CpsG_4ZdR4Q) | Tolarian Community College | The Professor
 
 Previews are still a ways away for *Amonkhet* (the start in earnest April 3, but we'll have a couple things to show off the week prior), but that doesn't stop people from speculating now that we're through the entire *Aether Revolt* story. Here, the Professor offers five predictions for what happens in *Amonkhet*. And, no, I won't say how many he got right or wrong.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CpsG_4ZdR4Q">MTG - Top 5 Amonkhet Predictions for Magic: The Gathering</a>
 
 1.  [Art in Focus—Sundering Titan *Masterpiece* by Lius Lasahido](https://www.originalmagicart.store/blogs/oma-blog/art-in-focus-sundering-titan-masterpiece-by-lius-lasahido) | Original Magic Art | Josh Krause and Lius Lasahido
 

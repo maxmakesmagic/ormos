@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 9dc14547ab9a400a906af09a488fd6237ee3c62c47f9e86bf3fd057a0fc9469a
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/LPSBGhalqug
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Zac Hill interviews Sam Black, the deck designer for Team StarCityGames Black's deck that performed extremely well in the Block Constructed rounds at Pro Tour *Avacyn Restored*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=LPSBGhalqug">Pro Tour Avacyn Restored Deck Tech: Spirits with Sam Black</a>
 
 <section class="archive-deck" data-deck id="sam_black_-_spirits">
 <h2>Sam Black - Spirits</h2>

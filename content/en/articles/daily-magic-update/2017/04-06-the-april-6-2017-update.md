@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2017-04-11 07:33:30+00'
   template: drupal
   sha256: 6a498e821f890d7b8881c3d6ace74fc03e93349c91cf635653682518b927e46f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/apUsYF79dAg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on April 6, 2017. Today's Update is brought to you by Cats. So many Cats.
 
@@ -81,6 +76,8 @@ Don't worry. I've made sure they have another card to preview next week instead.
 1.  [Exclusive *Amonkhet* Preview Card!](https://www.youtube.com/watch?v=apUsYF79dAg) | Windmill Slam
 
 That is exactly what a Cat lord would act like. It is also what a normal, everyday cat would act like, as both of mine will attest. At 4:30 a.m. Sometimes 3:30 a.m.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=apUsYF79dAg">Exclusive Amonkhet Preview Card!</a>
 
 1.  [No Rest for the Wicked](http://www.gatheringmagic.com/aliaintrazi-04062017-no-rest-for-the-wicked/) | Gathering Magic | Ali Aintrazi
 

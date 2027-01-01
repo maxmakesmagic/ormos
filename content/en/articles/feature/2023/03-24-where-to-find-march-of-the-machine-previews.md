@@ -59,16 +59,6 @@ archive_source:
   template: contentful
   sha256: a1665c3a6cd3939f6825ec9611a97369ec6147388bf43c5a4f528d2095daf205
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/U6jjgTUsTBY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FSzvpd5cHGs
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: hhttps://twitter.com/coL_AliasV/status/1641430586266124288
@@ -81,6 +71,10 @@ render_recovery:
 It's time for [*March of the Machine*](https://web.archive.org/web/20230324000000/https://magic.wizards.com/products/march-of-the-machine) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 Tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) on March 29 beginning at 9 a.m. PT (12 p.m. ET) to get your first deep dive into the cards, mechanics, and big reveals of *March of the Machine* ahead of the global release April 21!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=U6jjgTUsTBY">New Set Debut | March of the Machine | Card Previews, Battle Card Type, New Mechanics</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FSzvpd5cHGs">WeeklyMTG | March of the Machine: Debut Aftershow</a>
 
 This page will help you follow along with everything coming by giving you the outlets where upcoming *March of the Machine* previews are planned on each day. The goal is to help you find what you're looking for every day and avoid engaging in previews if you choose.
 

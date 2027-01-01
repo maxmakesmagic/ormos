@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 15:17:19+00'
   template: aspx
   sha256: a8a14cb21b57504a015794bee70ca485af4cc795001d1e0646ec14ff1d116928
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/IgPBfzQ1kLQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Evan Erwin takes you around the Congressi Dei Palazzo, checking in with R&D members Aaron Forsythe and Mike Turian about planeswalkers and slivers, a dejected Yuuya Watanabe, a Flawless Victory for Nicol Bolas, and more.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=IgPBfzQ1kLQ">Worlds 2009: Friday at Worlds</a>

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 483de8320edc1d84925b38976ac546dbb84c42312f23ef5389f42b1333550d6f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/SqMmoPUgVuA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -72,6 +67,8 @@ render_recovery:
   occurrences: 1
 ---
 Todd Anderson is off to a strong start at Pro Tour *Dark Ascension* with his Mono-Green Standard deck.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SqMmoPUgVuA">Pro Tour Dark Ascension Deck Tech: Mono-Green with Todd Anderson</a>
 
 <section class="archive-deck" data-deck id="todd_anderson">
 <h2>Todd Anderson</h2>

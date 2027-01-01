@@ -60,12 +60,7 @@ archive_source:
   captured_at: '2016-09-08 02:21:30+00'
   template: drupal
   sha256: 42e3148d7409f0b68105fd5dd90d9a340f9b0f2ec367fd397f6183904de02579
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/ak5SPw3FHF8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Magic Duels* is the best way to learn *Magic*. And now the best way to learn *Magic* is getting better.
 
@@ -75,6 +70,8 @@ So, let's break down what's changing, and then we'll talk a little bit about why
 
 *   **MORE**: Multiplayer ranked Versus Battles are now worth 30 coins per win, up from 20 coins.
 *   **EVEN MORE**: Completing a Daily Quest will earn you 50, 75, or 100 coins, depending on the challenge. Previously, Daily Quests were worth 20, 40, or 60 coins.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ak5SPw3FHF8">Magic Duels Developer Insights: New Coin Rewards</a>
 
 There are other ways to earn coins in *Magic Duels*, such as by winning Solo Battles or by completing Skill Quests. None of those coin values are changing. Also, the daily limit of 400 coins for Solo and Multiplayer Versus Battles isn't changing. Most players should end up earning more coins than they did before, even if they play the same amount. Of course, we want you to play more (we're a little biased).
 

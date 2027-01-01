@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-05-04 13:09:32+00'
   template: drupal
   sha256: 4cd063f89d869a3c6b454c874931c5027a6717613f9f8404ceffbb1905a2d670
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/5c_96eCRgQU?list=PLD0F5B38E37035FA0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The first visit to Zendikar was six years ago, way back in 2009 when we were young, Extended was still a format, the power of landfall was unknown, and Brian Kibler was not yet in the Hall of Fame.
 
@@ -74,3 +69,5 @@ At [Pro Tour Austin in 2009](/en/events/2009/ptaus09/kibler-completes-comeback-w
  The format was Extended (a now-defunct rotating format sitting kind of where Modern now sits), and the power of *Zendikar* was felt immediately—as enemy color fetch lands transformed the format and [Plated Geopede](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) and [Steppe Lynx](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) started blitzing players left and right.
 
 So as we visit Zendikar once more, take a trip back to the first battle over Zendikar, and then tune in this weekend on [twitch.tv/magic](http://www.twitch.tv/magic) and right here on [DailyMTG.com](https://web.archive.org/web/20151013000000/http://magic.wizards.com/en/content/articles).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5c_96eCRgQU&amp;list=PLD0F5B38E37035FA0">Pro Tour-Austin: Day Three Wrap-up</a>

@@ -58,16 +58,6 @@ archive_source:
   template: drupal
   sha256: 87f4060b137c905370ae4f3d1edb76060dda7270cf641498e014abc05657572f
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XVmdXdVof_8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Bn4F2N0ANNE?list=PLEW0KWZ7HFaHdb_HbAjQ2AJGeYq-qSI7z
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +98,8 @@ If you missed this event, I'm sorry. Really, condolences. It had a bit of everyt
 
 Learn more about the newest destructive duo that everyone loves to be a little terrified of. Or *really* terrified of, if you're actually from Paliano. Curious who these two are? Seiben has some background for you.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XVmdXdVof_8">MTG Lore: Daretti and Grenzo</a>
+
 # After Those, Read, Watch, or Listen to These
 
 1.  [Goading for Gold](http://sarpadianempiresvol-viii.tumblr.com/post/149321034017/goading-for-gold) | Sarpadian Empires Vol. VIII | Andrew Weisel
@@ -131,6 +123,8 @@ Corbin Hosler is quietly putting out some of the most interesting Modern content
 1.  [9 Questions](https://www.youtube.com/playlist?list=PLEW0KWZ7HFaHdb_HbAjQ2AJGeYq-qSI7z)
 
 You might know her as a streamer or as the one behind the awesome videos for Community Super League, but did you also know Elantris (real name: Athena) has a [YouTube channel](https://www.youtube.com/user/Kimchibr3ath/featured)? It's not all *Magic* content, but she has started a video series called "[9 Questions](https://www.youtube.com/watch?v=Bn4F2N0ANNE&list=PLEW0KWZ7HFaHdb_HbAjQ2AJGeYq-qSI7z&index=1)" that, appropriately, asks nine questions of some known *Magic* players and personalities. The first three videos visit with Jon Finkel, Brian David-Marshall, and Ari Lax. Check out the videos, starting with Finkel, below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Bn4F2N0ANNE&amp;list=PLEW0KWZ7HFaHdb_HbAjQ2AJGeYq-qSI7z">Nine Questions: Jon Finkel - A Magic: The Gathering Interview</a>
 
 # What People Are Talking About
 

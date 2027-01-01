@@ -66,18 +66,13 @@ archive_source:
   captured_at: '2024-05-18 01:30:22+00'
   template: contentful
   sha256: c2eed3538d5db3d6508596647c7f175e3b87736c8570718fdd627fa2ea6b5f69
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/FKJYVN_yBIo
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - Return to the Past to Save the Future | The Brothers' War
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*The Brothers' War*](https://web.archive.org/web/20221024000000/https://magic.wizards.com/en/products/the-brothers-war) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
 October 27 at 9 a.m. PT is when everything begins.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FKJYVN_yBIo">Return to the Past to Save the Future – The Brothers’ War – Magic: The Gathering</a>
 
 Tune in to [the official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) or [twitch.tv/magic](https://www.twitch.tv/magic) to get your first deep dive into the cards, mechanics, and big reveals of *The Brothers' War* ahead of the global release November 18!
 

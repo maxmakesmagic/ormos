@@ -63,11 +63,6 @@ archive_source:
   template: drupal
   sha256: 64f24e95a5476e0c145695babbdfa1ed1a3f4342f3008b9edb65505d0fd18b98
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Arm_lYCWZa4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -101,6 +96,8 @@ Everyone is clamoring to see if the recently unbanned [Sword of the Meek](https:
 1.  [Blue-Red Sphinx's Tutelage Standard Deck Tech](https://www.youtube.com/watch?v=Arm_lYCWZa4) | The Mana Source
 
 Don't tell anyone, but after *Shadows over Innistrad*, red decks may have the tools to play a slower, more controlling game. Wedge shows off those strategies in the context of a delicious [Sphinx's Tutelage](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage) mill deck that evaporates your opponent's library. The first thing you learn under Alhammarret is apparently...wait...I forget. What was the thing you learn again?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Arm_lYCWZa4">MTG – UR Izzet Sphinx’s Tutelage Mill Standard Deck Tech for Magic: The Gathering!</a>
 
 1.  [Getting Your Friends to Play Commander](http://www.starcitygames.com/article/32817_Getting-Friends-To-Play-Commander.html) | StarCityGames.com | Erik Tiernan
 

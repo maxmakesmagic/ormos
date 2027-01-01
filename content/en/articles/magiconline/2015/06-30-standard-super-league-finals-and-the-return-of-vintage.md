@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2016-09-19 06:13:46+00'
   template: drupal
   sha256: 0dad2fad3b47a535d9863562293970dc3deb437951fd7596358e0d802d9c4457
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/9NB1c7C2RXI?list=PL3rP64NRtmbjGeDEeZqk1Z-gOwLt2k0RE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 *Not sure what Standard Super League is? It’s an online competition between* Magic *celebrities with matches played on* Magic Online *and commentary provided by a pair of Hall of Fame pros. Learn more [here](http://standardsuperleague.com/about/).*
 
@@ -94,6 +89,8 @@ Josh took a more circuitous route to the finals, and showed off some awesome exp
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=391940)](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391940)
 
 Going into the final week of the regular season, Josh was only barely alive for the playoffs. He had to win the week, and get some help along the way (in the form of Paul Cheon losing Round 1 to Andrew Cuneo, which is exactly what happened). In the end, the Week 8 finals turned out to be a clean win-and-in for a playoff spot, and it was one of the best matches of *Magic* I have ever seen. If you're a fan of watching great players play *Magic* at an extremely high level, I recommend finding the time to watch this:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=9NB1c7C2RXI&amp;list=PL3rP64NRtmbjGeDEeZqk1Z-gOwLt2k0RE">SSL W8 Finals</a>
 
 And now it all comes down to tonight: The Brewer versus the Beast for the first-ever Standard Super League title.
 

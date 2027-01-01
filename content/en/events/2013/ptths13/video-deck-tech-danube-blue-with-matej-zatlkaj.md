@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: b634bf08c77dc1c9f2be1ff89e77632e5b4fc3654f27105884e0ac1202f3bd27
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/AGZot67Jcv0&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -83,9 +78,7 @@ render_recovery:
 ---
 Matej Zatlkaj talks with Brian David-Marshall about his Standard deck for Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=AGZot67Jcv0">Pro Tour Theros - Deck Tech Danube Blue with Matej Zatlkaj</a>
 
 <section class="archive-deck" data-deck>
 <h2>Matej Zatlkaj</h2>

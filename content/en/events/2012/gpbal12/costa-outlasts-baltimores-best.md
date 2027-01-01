@@ -59,11 +59,6 @@ archive_source:
   sha256: 92d0c6cfce6417e6a55835c5ab9f9663b6dedca27be3c817868ed2d6d6aaad16
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QMJZ_pQawzU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -212,11 +207,7 @@ Helped out by a couple of miraculous topdecks, Grand Prix Dallas champion Dave S
 
 Congratulations to Matt Costa, your Grand Prix Baltimore Champion!
 
-  
-  
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=QMJZ_pQawzU">Grand Prix Baltimore Finals: Matt Costa vs. David Shiels</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td>&#10;    </td><td>Semifinals </td>&#10;    <td>&#10;    </td><td>Finals </td>&#10;    <td>&#10;    </td><td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Eric Meng</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Matthew Costa <br> 2-1</td>&#10;    <td>&#10;    </td><td>&#10;    </td><td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Matthew Costa</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Matthew Costa <br> 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Matt Scott</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Matt Scott <br> 2-0</td>&#10;    <td rowspan="5">&#10;    </td><td rowspan="5">Matthew Costa <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Max Tietze</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Paulo Vitor Damo da Rosa</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Dave Shiels <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Dave Shiels</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">Dave Shiels <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Jackie Lee</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2">Jackie Lee <br> 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>Adam Snook</td>&#10;    <td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 

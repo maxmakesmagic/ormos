@@ -61,16 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_embedded_media
   element: iframe
-  target: https://www.youtube.com/embed/Y7XSL8y5eqY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/v/zSowhyr5QHc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
   target: https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FMagicTheGathering%2Fvideos%2F10157667665820307%2F&show_text=0&width=560
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -98,9 +88,13 @@ render_recovery:
 
 We held a Showdown-style event for players at the World *Magic* Cup, and a good time was had by all. Don’t believe us? Check it out.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Y7XSL8y5eqY">Looking Forward to the Standard Showdown</a>
+
 **What is the Standard Showdown**
 
 That looks fun, but what is the Standard Showdown, you might ask? Good question, voice in my head. The coverage crew at the World *Magic* Cup introduced and discussed the Standard Showdown. If you know nothing about the Standard Showdown, this is a good place to start.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zSowhyr5QHc">2016 World Magic Cup Feature: Standard Showdown</a>
 
 **What Can You Do in Standard Right Now**
 

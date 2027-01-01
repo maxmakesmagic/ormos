@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 08:10:22+00'
   template: aspx
   sha256: f552aad53a3162af6afdcad99f956da86acdc2f7e5cdc3b35647edcf721f6a77
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/JzRIBVEqRjU&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Pro Tour Historian Brian David-Marshall and Statistician Rich Hagon run you through the first day here at Pro Tour-San Diego. With Gabriel Nassif and Luis Scott-Vargas sitting atop the standings as the only two undefeated players, we're sure to see a thrilling Day Two.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=JzRIBVEqRjU">Pro Tour-San Diego 2010: Day 1 Wrap</a>

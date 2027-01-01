@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-08-14 15:25:49+00'
   template: drupal
   sha256: d0f53653a76fe1f0db83f2ea9ad80ccfca035f69d2434dfcdade83d6c6c2ca94
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/X9W7Aplw94U
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on November 20, 2017. Today's Update is brought to by 2/2 hand creatures.
 
@@ -97,6 +92,8 @@ Presenting . . . Hot Fix! I eagerly await the chance to cast this, get excite
 1.  [Handy Dandy Clone Machine](https://www.youtube.com/watch?v=X9W7Aplw94U) | Young Mage
 
 "*Unglued* came out in 1998. I was negative eight back then." Wait, you need *more* reasons than just that perfectly adorable line to watch the video? Uh, he has a squirrel puppet. It talks in a creepy voice. There are funny outtakes at the end. Oh, right, and there's an *Unstable* preview card in there that invites the commandeering of other people's hands.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=X9W7Aplw94U">Handy Dandy Clone Machine</a>
 
 1.  [Unstable Preview-Karte! + Contraption Tutorial \[Deutsch\]](https://www.youtube.com/watch?v=Nism_oPWLCA) | magicshibby
 

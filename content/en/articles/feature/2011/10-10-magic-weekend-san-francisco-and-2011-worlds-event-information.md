@@ -59,11 +59,6 @@ archive_source:
   template: drupal
   sha256: 6f6e287afb422d45e2cb01680d54c5a0ed1c91787d5ce96b59efe392837d76b0
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/TcGth5-DSa8&hl=en&fs=1&rel=0&hd=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -118,7 +113,7 @@ Looking for the ultimate **Magic** experience? Get yourself to **Magic** Weekend
 
 ### World Championships Tournament Information
 
-<table><tbody><tr><td>&#10;&#10;			<h2>2010 Worlds Opening Ceremonies and Hall of Fame Induction</h2>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a class="youtube-video" href="https://www.youtube.com/watch?v=TcGth5-DSa8">2010 Worlds: Opening Ceremony</a>&#10;&#10;			<h2>2010 Worlds Opening Ceremonies and Hall of Fame Induction</h2>&#10;			</td>&#10;		</tr></tbody></table>
 
 The 2011 World Championships main event is a four-day tournament featuring Standard, *Innistrad* Booster Draft, Modern, and National Team Three-Person Team Constructed.
 

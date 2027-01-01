@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 7fc5af431313ce9aba37a8f8c7732f1e5a41514c6e77328f190537c7f5805caf
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/6l_IRYm29xI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -89,7 +84,7 @@ render_recovery:
 ---
 Brian David-Marshall gets the scoop on Paul Rietzl's Red-white aggro build for the Block Constructed rounds of Pro Tour *Avacyn Restored*. We apologize for the audio issues.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6l_IRYm29xI">Pro Tour Avacyn Restored Deck Tech: Red-white Aggro with Paul Rietzl</a>
 
 <section class="archive-deck" data-deck>
 <h2>Paul Rietzl</h2>

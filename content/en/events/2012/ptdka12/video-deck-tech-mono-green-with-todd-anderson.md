@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: 20a7e5a75c9d15e8de313cddc4e2f498dc71c484c31c6e9f13a535e6fd3b242a
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/SqMmoPUgVuA&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,9 +79,9 @@ render_recovery:
   - Viridian Corrupter
   occurrences: 23
 ---
-Todd Anderson is off to a strong start at Pro Tour *Dark Ascension* with his Mono-Green Standard deck. 
+Todd Anderson is off to a strong start at Pro Tour *Dark Ascension* with his Mono-Green Standard deck.
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SqMmoPUgVuA">Pro Tour Dark Ascension Deck Tech: Mono-Green with Todd Anderson</a>
 
 <section class="archive-deck" data-deck>
 <h2>Todd Anderson</h2>

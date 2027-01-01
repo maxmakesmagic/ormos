@@ -59,11 +59,6 @@ archive_source:
   sha256: c82731dbfed6b9ef0582648cb7c0885c7250279fef57d5d3a18e4b8bfc8582b2
 render_recovery:
 - code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/iJoya9Ocgio&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
@@ -256,11 +251,9 @@ Have a great evening from everyone here in gorgeous California, and send Nathan 
  Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd13/day2) 
 
  [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
- Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd13/day1) 
+ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsd13/day1)
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iJoya9Ocgio">Grand Prix San Diego 2013 Finals: Sammy Tukeman vs. Nathan Holiday (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix San Diego provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Brian David-Marshall, Marshall Sutcliffe, and Ben Swartz. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqjf6V_hICt2RBndHnC130QM">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2013-12-05 15:52:30+00'
   template: aspx
   sha256: 5319f4733bb678f3604e97cdf57537bbe5d32e0ba9d716341c9dc9c77991bc84
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/kiRsqNzPxIE
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ The LoadingReadyRun crew crack *Theros* packs, discuss pronunciation, and throw 
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=kiRsqNzPxIE">Friday Nights: Packs on Packs</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

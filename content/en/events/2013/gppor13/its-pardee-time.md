@@ -281,11 +281,6 @@ render_recovery:
   - Advent of the Wurm
   - Valakut
   occurrences: 862
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/rXpFJ2bUDPI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/0f/ec/0fecde680529e7267bab4a4c6b82c903abe75741ca245d05b5f84304d98cda20.jpg) 
 
@@ -317,11 +312,9 @@ This weekend, he did even better - winning the whole thing with a tuned version 
  Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppor13/day2) 
 
  [![](https://i.ormos.uk/d9/60/d9606ba50e9b07eef0a03d5c3b64e117e18e2fc2bab6e9d77870866a7b71f92b.png)  
- Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppor13/day1) 
+ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppor13/day1)
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=rXpFJ2bUDPI">Grand Prix Portland Final: Sam Pardee vs. Joe Demestrio (Modern)</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://www.ggslive.com/">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/4d/3e4d9da9252ab3532757213da560e59aab9ae549969ace9e4f1a078d196e9224.png">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td> </td>&#10;    <td> Streaming video coverage of Grand Prix Portland provided by Rashad Miller, Zac Hill, Marshall Sutcliffe, and Rusty Kubis. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqh_VQ9rX2iNcGfd-ZktS0n4">ggslive's YouTube channel</a>.</td>&#10;  </tr>&#10;</tbody></table>
 

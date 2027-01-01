@@ -74,12 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:53:32+00'
   template: contentful
   sha256: 532a79d608f83c5f5df05b98614b544641598970b62b21d59bac36ead74e5b1d
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SS995oQnQAM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Enjoying all [the new *Innistrad: Crimson Vow* cards](https://web.archive.org/web/20211102000000/https://magic.wizards.com/en/products/innistrad-crimson-vow)? Looking forward to a double dose of werewolves and vampires with [*Innistrad: Double Feature*](/en/articles/feature/2021/09-28-release-dates-for-innistrad-double-feature-and-commander-collection-black)? Want to plan your travel to the future with *Kamigawa: Neon Dynasty*?
 
@@ -88,6 +83,8 @@ Here's all the dates to mark on your calendars as we wrap up an incredible 2021 
 ![VOW Set logo](https://i.ormos.uk/94/6f/946fb8133affefa6d9b51250091d47c788db9551c6ba769b56803ff2e9796172.png)
 
 ![Vow teaser artwork](https://i.ormos.uk/44/5e/445e29692e8ea32af9d35a53f7d1fffa8ac97907167ade329cb3f3765b2d82de.jpg)
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SS995oQnQAM">You're Invited to Innistrad: Crimson Vow – Magic: The Gathering</a>
 
 **Hashtags**: #MTGCrimson and #MTGInnistrad
 

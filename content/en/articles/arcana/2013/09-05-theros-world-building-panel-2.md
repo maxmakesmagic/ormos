@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2014-02-15 05:30:29+00'
   template: aspx
   sha256: d3950e9290b0b8ecb6d741c38cf0abe85b48accb3061ecc2a77096c8ab6f690d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/lB3QJu1NaWQ?hl=en_US&amp;version=3&amp;rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -81,9 +76,9 @@ On Sunday, we brought a few hundred **Magic** fans into the Kraken Theatre and s
 
 We were able to livestream the panel thanks to the folks over at Twitch.tv, but in case you missed it here is our recording of the panel in its entirety. Enjoy!
 
-  
-  
- ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lB3QJu1NaWQ">PAX Prime 2013 - Theros World Building Panel</a>
+
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

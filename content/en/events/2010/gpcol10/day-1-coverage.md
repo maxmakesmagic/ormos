@@ -297,11 +297,6 @@ render_recovery:
   labels:
   - Grand Prix Trial winning deck lists
   occurrences: 1
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/W_mSOc_rBmk&amp;hl=en_US&amp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>EVENT COVERAGE</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <ul>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#13">Feature Match Round 9</a>: <div>Brian Arnoldy vs. Caleb Durward</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#12">Feature Match Round 8</a>: <div>Ben Lundquist vs. Alex Bertoncini</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#11">Feature Match Round 7</a>: <div>Brett Blackman vs. Tommy Kolowith</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#10">Video Feature</a>: <div>Deck Primer - CounterTop</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#9">Saturday, 5:15 p.m.</a>: Public Events <div>&quot;Just how you like it&quot;</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#8">Feature Match Round 6</a>: <div>Noah Swartz vs. Gabe Walls</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#7">Feature Match Round 5</a>: &quot;How many cards do you have?&quot; <div>Kyle Boggemes vs. Josh Utter-Leyton</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#6">Feature Match Round 4</a>: <div>Brad Nelson vs. Adam Yurchick</div><br></li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#5">Saturday, 2:30 p.m.</a>&#10;          <div>The Variety of Legacy</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#4">Feature Match </a>&#10;          <div>Steve Sadin and Cory Deroos</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Nate Price</i>&#10;          </div>&#10;          <a href="#3">Saturday, 12:30 p.m.</a>&#10;          <div>Dealing with Legacy</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Blake Rasmussen</i>&#10;          </div>&#10;          <a href="#2">Saturday, 12:00 p.m.</a>&#10;          <div>Quick Hits: Dealer Talk</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="#1">Saturday, 9:30 a.m.</a>&#10;          <div>Trial and Error</div>&#10;          <br>&#10;        </li>&#10;        <li>&#10;          <div>&#10;            <i>by Event Coverage Staff</i>&#10;          </div>&#10;          <a href="/en/events/2010/columbus10/grand-prixcolumbus-event-information">Info</a>: Fact Sheet <br></li>&#10;      </ul>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -1349,7 +1344,7 @@ Public events will continue through Sunday, when a Pro Tour Qualifier feeding Pr
 
     *by Nate Price*
 
- 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=W_mSOc_rBmk">Legacy Deck Tech: Counterbalance with Paulo Vitor Damo da Rosa and Luis Scott-Vargas</a>
 
 * * *
 

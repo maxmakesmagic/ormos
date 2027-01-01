@@ -84,21 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 13
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/eQV2KGe0lFgamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/_Ns7EuiEDMo
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: embed
-  target: http://www.youtube.com/v/fdTuhzUOstkamp;hl=enamp;fs=1
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -758,6 +743,8 @@ Not that the deck needed to win the PT–Berlin LCQ to get this notice, but obvi
 
 I hope you enjoy this short video I prepared on Guillaume's LCQ-winning Demigod Deck.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=eQV2KGe0lFg">Five With Flores: PT Berlin LCQ - Demigod Deck Wins</a>
+
 <section class="archive-deck" data-deck id="axel_jensen">
 <h2>Axel Jensen</h2>
 <div class="archive-deck-lists">
@@ -897,6 +884,8 @@ The major deviation from the norm here is obviously the hybridization of [Stonyb
 Noticing that many of the Faeries he was already playing—[Spellstutter Sprite](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite), [Vendilion Clique](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), and [Mistbind Clique](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique)—were already Wizards, Jorge realized the synergy with these normally Merfolk-exclusive cards. [Sage's Dousing](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Dousing) seems pretty great if you have enough Wizards; it essentially doubles the [Dismiss](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss) count.
 
 Here is a short video I did on Jorge's Deck:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_Ns7EuiEDMo">Five With Flores: PT Berlin LCQ - Faerie Wizards</a>
 
 The other Faeries Top 8 finish was more conventional:
 
@@ -1055,6 +1044,8 @@ Oscar's deck has a lot of the trappings of the conventional Demigod Deck, but mo
 The only caveat here is that the black-red [Blightning](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) version is almost certainly a dog to the straight Red version of the Demigod strategy. The mana isn't overly painful, but every point matters when you are racing; [Bitterblossom](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) is a great threat, but it is a liability at least part of the time in the Faeries matchup, and I don't see that changing when we go Red v. Red with these competing builds. Still, this deck should be a contender on the back of [Blightning](https://web.archive.org/web/20081106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), if not the most popular archetype.
 
 Here is a short video I prepared playing with Oscar's deck:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=fdTuhzUOstk">Five With Flores: PT Berlin LCQ - Blightning Beatdown</a>
 
 Plus, there were some black-green Elf decks in the Top 8 as well...
 

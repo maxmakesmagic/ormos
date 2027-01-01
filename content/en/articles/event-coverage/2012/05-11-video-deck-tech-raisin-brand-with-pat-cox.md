@@ -42,11 +42,6 @@ archive_source:
   template: drupal
   sha256: 98fc65f328612fd1eee12564c6aba95d14f893642507f353ed5651c87bc72489
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/jzDIYlcsoRA
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -56,6 +51,8 @@ render_recovery:
   occurrences: 1
 ---
 Brian David-Marshall sits down with Pat Cox to get the inside story on his reanimator deck focused on using Unburial Rites to bring Griselbrand and Gisela, Blade of Goldnight back from the graveyard.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=jzDIYlcsoRA">Pro Tour Avacyn Restored Deck Tech: Raisin' Brand with Pat Cox</a>
 
 <section class="archive-deck" data-deck id="pat_cox_-_raisin_brand">
 <h2>Pat Cox - Raisin' Brand</h2>

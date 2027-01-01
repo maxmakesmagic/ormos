@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-12-03 21:47:35+00'
   template: aspx
   sha256: 944f0058c2990d4408e985f401a0026f51c0c76b9d25f1433e726dcc64983b42
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/zUMLfX2CKcQ&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill talks to Ben Stark in the Tournament Center to discuss the first five picks that Ben made during the second draft for Pro Tour Gatecrash.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=zUMLfX2CKcQ">Pro Tour Gatecrash - Draft Tech with Ben Stark</a>

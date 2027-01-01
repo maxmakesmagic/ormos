@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2014-03-07 22:08:40+00'
   template: aspx
   sha256: 0d03086bb31adbafae6552f2d1cd3266a7f4a29be8c69b16f99807b21b157ad8
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/NCWA8anxnK8&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Marshall Sutcliffe set the stage for the titanic battle about to take place in Seattle between the 16 top Magic players in the world. The tournament features Jon Finkel, Luis Scott-Vargas, Brian Kibler, Paulo Vitor Damo da Rosa, Jun'ya Iyanaga, Shouta Yasooka, Shuhei Nakamura, Yuuya Watanabe, Alexander Hayne, Samuele Estratti, David Ochoa, Josh Utter-Leyton, Owen Turtenwald, Reid Duke, Martin Juza, and Tzu-Ching Kuo. Formats are Cube Draft, Modern and ***Magic** 2013* Booster Draft.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NCWA8anxnK8">2012 Players Championship Preview</a>

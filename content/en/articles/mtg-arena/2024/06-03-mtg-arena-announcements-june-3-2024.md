@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-06-10 12:02:20+00'
   template: contentful
   sha256: 90c4d721848144e92a52479721a9ba2204c5ef6f5fdb8e7ac8d0b5710884695f
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/wuov1CQDBLE?si=RCZ44W9mI2V_9-Ki
-  reason: The preview omitted the iframe that loads this separate page.
-  labels:
-  - YouTube video player
-  occurrences: 1
+render_recovery: []
 ---
 **In this edition:**
 
@@ -83,6 +76,8 @@ render_recovery:
 ![Artwork of Tamiyo floating through a window with scrolls unspooling and floating around her, with the text: Modern Horizons 3 Streamer Event starting June 5 at 6 a.m. PT on Twitch and YouTube](https://i.ormos.uk/85/63/8563be5ef0f5de8b4bd4ed678d988e4d46ded875d46b680fa9299d01ac127d63.webp)
 
 Watch your favorite creators get their hands on the latest set before release, starting this Wednesday, June 5, at 6 a.m. PT. To see some of the highlights, check out this hype video from MTG Malone!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=wuov1CQDBLE">Modern Horizons 3 - Why You Should Watch the Streamer Event | with MTG Malone | MTG Arena</a>
 
 Learn the mechanics from some of the best and prepare to play *Modern Horizons 3* on *MTG Arena* beginning June 11 and at a [Prerelease event at your local WPN store](https://web.archive.org/web/20240603000000/https://magic.wizards.com/en/play-events/prerelease) June 7–13!
 

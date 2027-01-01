@@ -75,11 +75,6 @@ archive_source:
   template: contentful
   sha256: dd25e67338aba7b660ffe5b835c717517e40c107de491910ab18cea99feef639
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/4t0pzLnSWw0?start=136
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:BeyondBasicsMagic@gmail.com
@@ -107,6 +102,8 @@ Suddenly, another thought comes into your head. You nod knowingly. You take a br
 "Char you."
 
 You untap, and...
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0&amp;t=136">Topdeck of the Century</a>
 
 This risk paid off big time for Craig Jones, creating perhaps one of the most famous moments in the entire Pro Tour. This is far from the first time that topdeck has been referenced in an article like this, and I'm sure it won't be the last. It's such a marvelous example of correctly taking a risk.
 

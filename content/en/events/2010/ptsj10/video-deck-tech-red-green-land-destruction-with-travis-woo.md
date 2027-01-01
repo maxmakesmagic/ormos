@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 23:37:57+00'
   template: aspx
   sha256: 369ded18d3b6d35bf2fd0fdf01dc68aae95458bf793f370e58d03b3bb438d99b
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/sVL6X8jZcKg&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rogue deck designer Travis Woo shares his creation for the Block Constructed rounds of Pro Tour-San Juan that led him to a 4-1 record in Friday's Constructed rounds. A deck list will be added after the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sVL6X8jZcKg">Pro Tour-San Juan Deck Tech: Red-green Land Destruction with Travis Woo</a>

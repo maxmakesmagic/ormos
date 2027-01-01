@@ -145,7 +145,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "video": {"aria-label", "controls", "playsinline", "poster", "src", "width"},
     },
     tag_attribute_values={
-        "a": {"class": {"archive-deck-card-name"}},
+        "a": {"class": {"archive-deck-card-name", "youtube-video"}},
         "audio": {"preload": {"none", "metadata"}},
         "details": {"class": {"picture-puzzle"}},
         "div": {
@@ -285,6 +285,7 @@ def render_content_page(
         else "",
         flash_after_body=Markup(extra),
         media_player="<video " in body or "<audio " in body,
+        youtube_player='class="youtube-video"' in body,
         flash_player=bool(embeds),
         flash_puzzle=any(item.image_digest for item in embeds),
         table_sort=sortable and "<table" in body,

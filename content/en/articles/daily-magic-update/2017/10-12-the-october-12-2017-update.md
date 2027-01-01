@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2022-08-17 10:49:15+00'
   template: drupal
   sha256: 09b9bad0305a07f271f2aa7be2c87401d31373f9ec30b0e76964e0231459e2ac
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/VvxgKGFw3rk
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Daily *Magic* Update is a roundup of everything *Magic* you should know on October 12, 2017. Today's Update is brought to you by [Treasure Map](https://web.archive.org/web/20171012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map). X does indeed mark the spot.
 
@@ -81,6 +76,8 @@ A bare-bones, no-wasted-words look at Chew's version of Blue-Black Control that 
 1.  [Don't Trust the Worlds Metagame](https://www.youtube.com/watch?v=VvxgKGFw3rk) | ChannelFireball | Paulo Vitor Damo da Rosa
 
 We see this every year at this tournament—it's a small field, the players all know each other, they test in groups that represent an eighth to a sixth of the field and, well, don't take my word for it. Listen to a guy who actually played in the event.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=VvxgKGFw3rk">Don't Trust the Worlds Metagame</a>
 
 1.  [\[MTG\] Esper Tokens | Deck Tech](https://www.youtube.com/watch?v=UuDjOEuTQZo) | TCGplayer | Brian Braun-Duin
 

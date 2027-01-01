@@ -51,11 +51,6 @@ archive_source:
   template: classic_asp
   sha256: 947c32c7eb5af46f3660fe2dfc86775ce3b4d6e1acc6a981c8458420ed4a0efc
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/dFXg3K2VWlM
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Phthisis')
@@ -1077,7 +1072,7 @@ render_recovery:
 
 ![](https://i.ormos.uk/d9/c5/d9c56d990bb53eaeb48a20d45a85d702421edb695caa89a0777b97ad8b58c39e.jpg)
 
-<table><tbody><tr><td><div><b>VIDEO: TOURNAMENT CENTER</b></div>&#10;</td>&#10;</tr>&#10;<tr><td><div></div>&#10;</td>&#10;</tr>&#10;<tr><td>Randy Buehler and Brian David-Marshall close out Pro Tour-Geneva. <br><div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="https://media.ormos.uk/e3/71/e371499283b6686fa16754a10e30e42b3b08cabae04f0e25b051fce208ed804f.mp4">Awards Ceremony and Wrap</a> (9 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/44/62/4462ad1026705cd714e8daceff0f18872774db700afff65b37f8e15bae2495ec.mp4">Final</a> (113 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/bf/af/bfaf8bf41d77a107cc09f9242cecd0f9bf00dec8a5f9a5fb4b13a861b26e4cae.mp4">Semifinals</a> 76 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/55/ac/55ace9c540402983433797bed153914615af91a3fbfd13b828953ce500afd009.mp4">Quarterfinals</a> (84 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/e7/ce/e7ce3a491fdc26022ff858dab26cb028fc0251383abfc6d00caac8c59d3a377c.mp4">Top 8 Draft</a> (29 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/56/99/569969f41fe6a7bcc50c9e65b78e47a322fd73760831b937f9e062af87008284.mp4">Prelude to a Championship</a> (15 MB zip)</li>&#10;<li><a href="https://web.archive.org/web/20070701115738/http://www.wizards.com/default.asp?x=mtgevent/ptgen07/videoarchive">French language Top 8 video archive</a></li>&#10;<li><a href="/en/events/2007/ptgen07/pro-tour-geneva-video">Geneva Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><div><b>VIDEO: TOURNAMENT CENTER</b></div>&#10;</td>&#10;</tr>&#10;<tr><td><div><a class="youtube-video" href="https://www.youtube.com/watch?v=dFXg3K2VWlM">Pro Tour-Geneva: Day Three Wrap</a></div>&#10;</td>&#10;</tr>&#10;<tr><td>Randy Buehler and Brian David-Marshall close out Pro Tour-Geneva. <br><div><b>TOP 8 DOWNLOADS</b></div>&#10;<li><a href="https://media.ormos.uk/e3/71/e371499283b6686fa16754a10e30e42b3b08cabae04f0e25b051fce208ed804f.mp4">Awards Ceremony and Wrap</a> (9 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/44/62/4462ad1026705cd714e8daceff0f18872774db700afff65b37f8e15bae2495ec.mp4">Final</a> (113 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/bf/af/bfaf8bf41d77a107cc09f9242cecd0f9bf00dec8a5f9a5fb4b13a861b26e4cae.mp4">Semifinals</a> 76 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/55/ac/55ace9c540402983433797bed153914615af91a3fbfd13b828953ce500afd009.mp4">Quarterfinals</a> (84 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/e7/ce/e7ce3a491fdc26022ff858dab26cb028fc0251383abfc6d00caac8c59d3a377c.mp4">Top 8 Draft</a> (29 MB zip)</li>&#10;<li><a href="https://media.ormos.uk/56/99/569969f41fe6a7bcc50c9e65b78e47a322fd73760831b937f9e062af87008284.mp4">Prelude to a Championship</a> (15 MB zip)</li>&#10;<li><a href="https://web.archive.org/web/20070701115738/http://www.wizards.com/default.asp?x=mtgevent/ptgen07/videoarchive">French language Top 8 video archive</a></li>&#10;<li><a href="/en/events/2007/ptgen07/pro-tour-geneva-video">Geneva Video Archive</a></li>&#10;<li><a href="http://www.youtube.com/profile?user=wizardsmtg">Wizards of the Coast on YouTube.com</a></li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
   

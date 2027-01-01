@@ -58,12 +58,7 @@ archive_source:
   captured_at: '2013-09-30 17:49:02+00'
   template: aspx
   sha256: cbdd9b4719f478611b9047e725f23bcda36358bec669d594cad8489bf7407dfe
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/XvBiOgMWyn8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -73,7 +68,7 @@ The LoadingReadyRun crew continues down the [Hero's Path](http://www.mtgherospat
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XvBiOgMWyn8">Friday Nights: Hero's Path - The Threshold</a>
 
 Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/watch?v=aWq6TUeAPjM&list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt) YouTube Playlist! 
 

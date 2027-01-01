@@ -97,12 +97,7 @@ archive_source:
   captured_at: '2024-05-18 02:15:49+00'
   template: contentful
   sha256: a55c55c17f11158ef7e1c7439a4edad4f627b909664a702954f58d5c9b636a33
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/xbdT9BcB67I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Changes to token creation, Arena Open details, and events to get you into the holiday spirit are all arriving later this week on *MTG Arena*. As 2020 comes to an end, it's time to check in on the current State of the Game.
 
@@ -128,6 +123,8 @@ So, if you feel the crawling need to scoot, swarm, or scuttle to the excess—th
 # Tales of Triumph
 
 Speaking of competitive play, but before we continue. . .
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xbdT9BcB67I">Clash, Cash and Glory! The Arena Open</a>
 
 ## The Arena Open Fine Print
 

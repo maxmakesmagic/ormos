@@ -57,12 +57,7 @@ archive_source:
   captured_at: '2016-10-31 14:51:47+00'
   template: drupal
   sha256: d9f2dbddb7b7ab626481f1559a71404a7144dab57be7ce116e37f69a56e0075a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ug-WC07nhCM?list=PL3rP64NRtmbgKj9hkw9LmiGd7yHniSuvx
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 In just one week, the 2016 *Magic: The Gathering* World Championship will begin, featuring four days of the very best of the best battling across three formats for their share of a $250,000 prize pool—with a cool $70,000, a brand-new trophy, and the title of World Champion going to the winner.
 
@@ -125,6 +120,8 @@ And finally, the following top Pro Point earners who were not already invited to
 ![Art by Titus Lunter](https://i.ormos.uk/32/ac/32acb0aed4d0a35c3449801cee8f31932d87977c3faac49c999cb143a6e06816.jpg)
 
 You can learn a little bit more about what winning the World Championship would mean to these players by checking out the 2016 *Magic* World Championship playlist on YouTube, which features short interviews with each of this year's competitors:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ug-WC07nhCM&amp;list=PL3rP64NRtmbgKj9hkw9LmiGd7yHniSuvx">2016 World Championship Profiles: Andrea Mengucci</a>
 
 # Watch the World Championship!
 

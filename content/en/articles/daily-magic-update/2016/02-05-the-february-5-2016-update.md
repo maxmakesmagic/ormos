@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: f5fc128e8f9c781a045ae06039a6b3c47508220f5f5ff5e74d409f7b13345ad1
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/bgnnXM9019c
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -108,6 +103,8 @@ So the [Pikula](https://web.archive.org/web/20160205000000/http://gatherer.wizar
 1.  [MTG—The Best *Magic: The Gathering* Cards Ever Printed—*Champions of Kamigawa*!](https://www.youtube.com/watch?v=bgnnXM9019c&feature=youtu.be&a) | The Mana Source | Wedge
 
 It seems a little bit oxymoronic—best ever, *Champions of Kamigawa*—but hear Wedge out! The set actually had a lot of power in it, some of which took some time to reveal itself.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=bgnnXM9019c">MTG – The Best Magic: The Gathering Cards Ever Printed – Champions of Kamigawa!</a>
 
 1.  [Thopter Engineer Secrets](http://www.toplevelpodcast.com/thopter-engineer/) | Top Level Podcast | Patrick Chapin and Mike Flores
 

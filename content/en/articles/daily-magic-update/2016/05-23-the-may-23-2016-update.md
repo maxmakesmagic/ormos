@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 5e636566b251bef5a569ca24f575ddf0bd06e1e6a187edd568dd401a75db471b
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/XtafhLQl2eo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -107,6 +102,8 @@ This might just be the greatest deck tech ever written. That's all you need to k
 Why Momir Basic? Why now?
 
 Well, it turns out it's the format of choice for the [Community Super League](https://communitysuperleague.com/) this week, which virtually ensures some weird, wacky games. But it's also a weird, wacky format that not everyone is familiar with. For a format built around getting random creatures, there's a surprising amount of strategy and gameplay (that goes right out the window when you get [Eater of Days](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Days)). This video will get you started.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=XtafhLQl2eo">Intro to Momir Basic</a>
 
 # After Those, Read, Watch, or Listen to These
 

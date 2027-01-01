@@ -66,43 +66,15 @@ archive_source:
   captured_at: '2024-05-20 17:40:22+00'
   template: contentful
   sha256: 5f5136fead93dfb03ae46da273c561e38f0e1cad2c78cc1ed9510a083e68af71
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/x6Dff3PRv-c?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/lN0rmFP3Dic?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/SWh5awMAhPU?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/sMiZ8bvGji4?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/OX2of-jWnB8?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/iumWZfwh1TQ?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 It's good to be back on Ravnica.
 
 Whether it's your first time here or you've been to Ravnica before, welcome. Ravnica sets are some of the post popular *Magic* sets ever made, and so you're playing at a wonderful time!
 
 Ravnica has plenty going on this time around, both old and new.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=x6Dff3PRv-c">Magic: The Gathering – Guilds of Ravnica: Official Trailer</a>
 
 ***Guilds of Ravnica*** **Prerelease is this weekend!**
 
@@ -290,6 +262,16 @@ Similarly, you can buy Planeswalker Decks on Prerelease day as well! Open duelin
 Each guild in Guilds of Ravnica has its own wild mechanic, so there's plenty to learn about!
 
 If you're curious about how any of them work, check out the [Matt Tabak's mechanics overview](/en/articles/feature/2018/09-04-guilds-of-ravnica-mechanics)—or watch these videos:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=lN0rmFP3Dic">Guilds of Ravnica Spotlight: Surveil</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=SWh5awMAhPU">Guilds of Ravnica Spotlight: Jump-Start</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=sMiZ8bvGji4">Guilds of Ravnica Spotlight: Convoke</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OX2of-jWnB8">Guilds of Ravnica Spotlight: Mentor</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=iumWZfwh1TQ">Guilds of Ravnica Spotlight: Undergrowth</a>
 
 # Welcome Back to Ravnica
 

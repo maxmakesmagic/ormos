@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2022-10-05 16:51:58+00'
   template: drupal
   sha256: bd782615b4ea3bc061152c600b1235877e85de74e57c9ba15ed5668120c646e3
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/NO2apXEPD-s?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Zac Hill and Pro Tour *Theros* champion Jeremy Dezani discuss his UWR control deck for Pro Tour *Born of the Gods*.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=NO2apXEPD-s">Pro Tour Born of the Gods Modern Deck Tech: UWR Geist with Jeremy Dezani</a>

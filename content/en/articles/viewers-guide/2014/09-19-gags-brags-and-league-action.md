@@ -48,17 +48,7 @@ archive_source:
   captured_at: '2014-09-20 20:38:29+00'
   template: drupal
   sha256: 2dab781b4218e1c5fba13b68b33dda3929d027829e0204de0857ef04637f287a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/w5T_vJoTsCo?list=PL3rP64NRtmbgvYGjvQCUyd6tfelpPTrgT
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/S33k2Uus6-4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 [*Magic: The Gathering* on YouTube](https://www.youtube.com/playlist?list=PL3rP64NRtmbgvYGjvQCUyd6tfelpPTrgT)  
  2014 *Magic Online* Community Cup *Khans of Tarkir* Pre-Prerelease
@@ -82,6 +72,8 @@ Watch the eight Community Team members build their *Khans of Tarkir* Prerelease 
 
 You can catch all video from Sunday's Pre-Prerelease below.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w5T_vJoTsCo&amp;list=PL3rP64NRtmbgvYGjvQCUyd6tfelpPTrgT">Magic Online Community Cup Pre-Prerelease - Deck Building</a>
+
 ![](https://i.ormos.uk/92/c5/92c5232ca63d0752b571fd266871e956d618bd53d898ab56a736164dc55a264b.jpg)
 
 Last week, Community Team member and *Spellslingers* host Sean "Day\[9\]" Plott took on Joshua Ovenshire of Smosh Games in a royal rumble between YouTube video game superstars….
@@ -93,6 +85,8 @@ Yep.
 We're just going to leave it at that, and let the Gag Reel speak for itself.
 
 You can catch all the outtakes below.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=S33k2Uus6-4">Day[9] vs. Joshua Ovenshire Gag Reel: Spellslingers</a>
 
 ![](https://i.ormos.uk/c1/f5/c1f5ca1446afde825ada94d5483ad18b6fffabcc08b08ab2ccffe720edc52324.jpg)
 

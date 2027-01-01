@@ -63,16 +63,6 @@ render_recovery:
   target: https://player.twitch.tv/?video=v129877603&autoplay=false
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/vPW4ojfG_Ys
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/4gegBBspbjg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -99,6 +89,8 @@ Shizuoka didn't get the video treatment we got for Porto Alegre, so the always e
 
 I'm almost always going to feature a MagicManSam video, but I really can't, in good conscious, not include a video where he literally calls out to me as some kind of video audition for a preview card. Given the quality, it's a pretty strong audition.
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=vPW4ojfG_Ys">Thragtusk, The Polarizer | A History of Thragtusk</a>
+
 1.  [The ORAT Returns for Card Re-evaluation Level-Ups](http://lrcast.com/limited-resources-380-the-orat-returns-for-card-re-evaluation-level-ups/) | Limited Resources | Marshall Sutcliffe and Luis Scott-Vargas
 
 Owen Turtenwald—that would be "The ORAT" part of the title—joins Marshall and Luis to talk about re-evaluating cards after a format has already taken shape. Plus, according to the episode description, "this episode also features a pretty." A pretty what? A pretty what?!
@@ -108,6 +100,8 @@ Listen in to find out.
 1.  [Death of Nicol Bolas—Lore Lesson](https://www.youtube.com/watch?v=4gegBBspbjg) | Aether Hub | SeibenLore
 
 Did you know Nicol Bolas once died? True story. And before we head to *Amonkhet*, Seiben gives you the download on Nicol Bolas's greatest defeat—even if death couldn't stop him, it had to sting.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4gegBBspbjg">Death of Nicol Bolas - Lore Lesson</a>
 
 # After Those, Read, Watch, or Listen to These
 

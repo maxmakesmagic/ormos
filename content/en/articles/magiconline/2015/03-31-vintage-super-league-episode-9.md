@@ -67,11 +67,6 @@ render_recovery:
   labels:
   - here
   occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/qyA5OGAPNeo?list=PL3rP64NRtmbh3F1jHn0JcF1-mVWEncyWZ
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 The is one primary question that everyone is thinking about going into the final week of the Vintage Super League regular season: Can David Williams escape last? Sure, the seedings for the Top 4 playoff are also on the line, but we already know which four players will be playing so that doesn’t feel nearly as dramatic. What feels dramatic is that if David loses, he is out of season 3. If David wins then there will be a tie for last involving somewhere between 2 and 6 players. If you watched last season you know what ties mean: more *Magic*!
 
@@ -96,6 +91,8 @@ The way the pairings worked out, none of the five players at 3-5 are paired agai
 ![](https://i.ormos.uk/54/c4/54c49a4ef480c19e5581bed053f43498eb803d48a630c5c0fb5a5cc01912ad98.jpg)
 
 Speaking of David having his back against the wall, you will not believe what he pulled off last week against Rich Shay in order to stay alive and create all of this week’s drama. Skip ahead to the [8:15 mark](https://youtu.be/qyA5OGAPNeo?t=8m15s) to watch the truly crazy game, but the first 8 minutes are also worth watching if you want more context about the decks and the cards they are playing.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=qyA5OGAPNeo&amp;list=PL3rP64NRtmbh3F1jHn0JcF1-mVWEncyWZ">VSL S2 W8 Shay v Williams</a>
 
 Meanwhile, at the top of the standings we know the four playoff participants are Eric, Luis, Chris, and Randy, but we do not know the order. In fact, every single permutation of seeds is still possible at this stage, depending on who winds up tied with whom after this week’s matches. Randy does not control his own destiny for the #1 seed, but everyone else does. Since the playoff format features a bye into the finals for the #1 seed coming out of the regular season (and a bye into the semis for 2nd place), the stakes are actually pretty high even if the drama might not be. Once again, all ties will be broken by playoff games.
 

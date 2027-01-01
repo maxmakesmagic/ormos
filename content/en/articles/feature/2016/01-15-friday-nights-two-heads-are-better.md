@@ -58,11 +58,8 @@ archive_source:
   captured_at: '2016-05-08 02:01:10+00'
   template: drupal
   sha256: b9a05ef0335df780e87fbe4495c4b10e53974b0d6e8fdc099153c7acb9a71dc9
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Ewr__ROzVNY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Alex and Cam become Calex for the *Oath of the Gatewatch* Prerelease, and Graham struggles to find the perfect Two-Headed Giant partner. Or a good partner. Or any partner, really.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Ewr__ROzVNY">Friday Nights: "Two Heads are Better"</a>

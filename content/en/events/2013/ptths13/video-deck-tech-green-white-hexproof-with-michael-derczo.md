@@ -50,11 +50,6 @@ archive_source:
   template: aspx
   sha256: f3dda105b9d8d5bb9f52b308d2bd2b4538cbd7c85d995f418b73a1e43edeb4eb
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/MiP9y-DtPnE&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void()
@@ -84,9 +79,7 @@ render_recovery:
 ---
 Brian David-Marshall talks to Michael Derczo about his Standard deck for Pro Tour *Theros*.
 
-  
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MiP9y-DtPnE">Pro Tour Theros - Deck Tech Green White Hexproof with Michael Derczo</a>
 
 <section class="archive-deck" data-deck>
 <h2>Michael Derczo</h2>

@@ -74,31 +74,13 @@ archive_source:
   captured_at: '2024-05-18 01:51:07+00'
   template: contentful
   sha256: 276826b42f6ba09c26742fc3d37eeab42d6effdc1b57cded9d513dded5720d96
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/w4vK5zlXEn8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/MWGPPnleOeo
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/cJaTHpEpioM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/dI_9kpDVzKc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
+render_recovery: []
 ---
 Kamigawa is a world familiar to many players. It is the birthplace of several beloved creature types, and its legends shape battlefields to this day. But the time of The Kami War is long past, and a bright, bold future is here. *Kamigawa: Neon Dynasty* presents a dynamic vision for a world of warriors and spirits, of poetry and blades. Let's look at the new abilities and game mechanics that await.
 
 # Reconfigure
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=w4vK5zlXEn8">Kamigawa: Neon Dynasty First Look: Reconfigure</a>
 
 Stand on any street corner in Towashi and look around. You might suspect this place has amazing gear. You're not wrong. *Reconfigure* is a new ability found on Equipment cards. Well, artifact creature Equipment cards. Check out Simian Sling.
 
@@ -116,6 +98,8 @@ As always, be careful about unattaching or moving Equipment after combat. If tha
 
 # Modified
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=MWGPPnleOeo">Kamigawa: Neon Dynasty First Look: Modified</a>
+
 You'd think taking steps to improve your creatures would be its own rewarded, but several cards in *Kamigawa: Neon Dynasty* take it a step further. These cards refer to *modified* creatures you control. This means any creature you control that's equipped, enchanted by an Aura you control, or that has a counter on it. To demonstrate, I give you Akki Ember-Keeper.
 
 ![Akki Ember Keeper](https://media.wizards.com/2021/neo/en_YNEU24HQSM.png)
@@ -125,6 +109,8 @@ Not every card interacts with modified creatures you control in exactly the same
 To dig into some of the finer points, Auras controlled by other players don't cause creatures you control to become modified. So, you can cast Auras like Pacifism without concern of accidentally making your opponent's creatures better. For counters, it doesn't matter how the counter got onto the creature, nor does it matter what kind of counter it is. +1/+1 counters modify just as effectively as -1/-1 counters.
 
 # Sagas
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=cJaTHpEpioM">Kamigawa: Neon Dynasty First Look: Sagas</a>
 
 Stories of the past permeate Kamigawa's landscape. They can be found in every riverside shrine and in every towering, neon-accented edifice. Some of Kamigawa's most well-known stories have found their way onto Saga cards.
 
@@ -150,6 +136,8 @@ The Sagas also feature two new icons. The Living Historians is a group of storyt
 
 # Ninjutsu
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dI_9kpDVzKc">Kamigawa: Neon Dynasty First Look: Channel &amp; Ninjutsu</a>
+
 Ninjutsu, introduced during the original *Kamigawa* trilogy, brings an element of the unknown to combat. Every unblocked creature may be a Ninja in disguise! Ninjutsu is an activated ability on rarely seen creatures like Dokuchi Shadow-Walker.
 
 ![Dokuchi Shadow-Walker](https://media.wizards.com/2021/neo/en_dqljsL0gfA.png)![Ninja treatmeant Dokuchi Shadow-Walker](https://media.wizards.com/2021/neo/en_o7ChUMZ66d.png)
@@ -159,6 +147,8 @@ Ninjutsu allows a Ninja to sneak onto the battlefield from your hand tapped and 
 The Ninja will enter the battlefield tapped and attacking the same player or planeswalker the returned creature was attacking. Blockers have already been declared this combat, so the Ninja should have a clear path to deal combat damage. Technically, you can activate ninjutsu during the combat phase *after* combat damage has been dealt. This won't normally come up, but if your attacking creature has first strike, there are some tricks to be had.
 
 # Channel
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dI_9kpDVzKc">Kamigawa: Neon Dynasty First Look: Channel &amp; Ninjutsu</a>
 
 Our next returning mechanic is channel. Channel abilities appear on a variety of permanent cards in this set. Permanents are great, but sometimes you need a more immediate impact. Each channel ability allows you to discard the card with the ability from your hand for an effect. The details vary, but here's one card with a channel ability, Greater Tanuki.
 

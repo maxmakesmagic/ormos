@@ -66,12 +66,7 @@ archive_source:
   captured_at: '2022-06-30 17:27:07+00'
   template: drupal
   sha256: 45bd2289799c1f7fe695eed66f6a5776d4ea8807236599aa9ccd38d8f12ff42c
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/m1giqW5ZL-o?rel=0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -93,3 +88,5 @@ Sunday features a full slate of festivities that begin at 9 a.m. Key activities 
 *   **Meet Top Pros**: Get autographs from World Champion Shahar Shenhar and other top Pros.
 
 Our friends from Walking the Planes, Nate Holt and Sean Kornhauser, produced this awesome trailer about the upcoming Pro Tour. Check it out for some of the exciting storylines coming into the tournament.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m1giqW5ZL-o">Pro Tour Born of the Gods Trailer</a>

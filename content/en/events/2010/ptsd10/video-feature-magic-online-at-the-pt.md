@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-29 13:18:31+00'
   template: aspx
   sha256: ef182206631a74e50bdfd921321a1ec3516bdfe257bdcef0c2d1b4dbeaa38cad
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/Jw7J7n3mlgc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon catches up with Mike Gills, the digital games program manager at Wizards, to showcase Magic Online's presence at the Pro Tour and other major events. Along with the invite-only main event, there are many events at the Pro Tour open to the public.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Jw7J7n3mlgc">Pro Tour-San Diego 2010: Magic Online at the PT</a>

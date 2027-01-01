@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-07 06:32:43+00'
   template: aspx
   sha256: 916ec2c9c5a2f70849d605bc2cde8eb2fa4229f765a2edd05a990c248ab0d50d
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/OHE0E34dkrc&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Josh Utter-Leyton walks through his Day One draft with Brian David-Marshall, going into his top picks for an Azorius deck. You can see all of Josh's picks in the [Draft Viewer](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=10_19_2012_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=OHE0E34dkrc">Pro Tour Return to Ravnica Draft Tech: Azorius with Josh Utter-Leyton</a>

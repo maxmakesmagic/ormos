@@ -58,11 +58,6 @@ archive_source:
   template: aspx
   sha256: 1d4fcf4e218cea2680f444780682e2dd3b0a0613a54c0255617f02be3e724f0d
 render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/QTdXnhpzSyY&hl=en&fs=1&color1=0x3a3a3a&color2=0x999999
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: mailto:press@wizards.com
@@ -120,7 +115,7 @@ Grand Prix Paris is a two-day event that is open to the public. Day One is *Scar
 
 ### Pro Tour Tournament Format and Schedule
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <b>An Insider's Guide to the Pro Tour</b>&#10;        <br>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=QTdXnhpzSyY">An Insider's Guide to the Pro Tour</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Pro Tour Paris is a three-day invitation-only Standard and *Scars of Mirrodin / Mirrodin Besieged* Booster Draft format event with an Standard Top 8. Day One will be held on Thursday, February 10, Day Two on Friday, February 11, and then the Top 8 on Sunday, February 13. Note: The Last-Chance Qualifier for Pro Tour Paris will take place at **Espace Charenton** approximately 20 minutes from the **Magic** Weekend venue. Complete information about the Last-Chance Qualifier can be found on the Public Events page.
 

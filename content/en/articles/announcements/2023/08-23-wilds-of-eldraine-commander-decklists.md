@@ -58,21 +58,11 @@ archive_source:
   template: contentful
   sha256: 282925688d22b09d5226f38b65cfe58ac0656d87363ca919dc9bcce8c67b943c
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/Au35aWNtIO4
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
     contain data to recover it.
   occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/-bY4zxb_U3Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 **EDITOR'S NOTE: This article has been updated to clarify *Wilds of Eldraine* Commander deck token availability. During printing, some tokens intended for the Virtue and Valor (Green-White) Commander deck were accidentally swapped with tokens intended for the Fae Dominion (Blue-Black) deck. The set of tokens found in the Fae Dominion (Blue-Black) deck are correct.**
 
@@ -97,6 +87,8 @@ Each deck contains 10 new-to-*Magic* cards, 10 double-faced tokens, 2 traditiona
 * * *
 
 ## Virtue and Valor
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Au35aWNtIO4">Wilds of Eldraine Commander Deck Reveal: Virtue and Valor</a>
 
 ![Ellivere of the Wild Court](https://media.wizards.com/2023/woe/en_cad45e6b71.png)
 
@@ -256,6 +248,8 @@ Ellivere of the Wild Court and Gylwain, Casting Director are traditional foil ca
 * * *
 
 ## Fae Dominion
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=-bY4zxb_U3Q">“Fae Dominion” Full Deck Reveal - Wilds of Eldraine | The Command Zone 554 | MTG EDH Magic Gathering</a>
 
 ![Tegwyll, Duke of Splendor](https://media.wizards.com/2023/woe/en_7752a27c6f.png)
 

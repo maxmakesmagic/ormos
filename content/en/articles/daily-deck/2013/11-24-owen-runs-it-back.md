@@ -49,11 +49,6 @@ archive_source:
   template: drupal
   sha256: 556ab7d311e04473d99da1a94e147495197cbca263126cd1e72cdf5210448ec7
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/6skzj_TxX1I
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -93,8 +88,7 @@ Samuel PardeeSam BlackJoseph NixAndrew HansonTodd AndersonOwen TurtenwaldValenti
 
 <table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=6skzj_TxX1I">Grand Prix Albuquerque Finals: Owen Turtenwald vs. Sam Pardee (Standard)</a>
 
 <table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/ggslive.png"></td><td></td><td> Sreaming video coverage of Grand Prix Albuquerque provided by <a href="http://www.ggslive.com/">ggslive.com</a> with Rashad Miller, Marshall Sutcliffe, Brian David-Marshall, and Pro Tour Hall of Famer Randy Buehler. See full video archives at <a href="http://www.youtube.com/playlist?list=PLXvWVmmqyaqjl5sLiLEElCyEnxl_bS81Y">ggslive's YouTube channel</a>. </td></tr></tbody></table>
 

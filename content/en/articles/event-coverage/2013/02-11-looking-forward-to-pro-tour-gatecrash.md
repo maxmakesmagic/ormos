@@ -41,12 +41,7 @@ archive_source:
   captured_at: '2022-08-09 07:44:27+00'
   template: drupal
   sha256: 93932e830b8933451437a6e931a7526533b7039204be2a2f52dfc45bebd70c1a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/FO-RQZW632o
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Three days. Close to four hundred players. Dozens of countries. A brand-new *Magic* expansion. Nineteen rounds of live coverage.
 
@@ -149,6 +144,8 @@ Whatever the deck, whichever the Guild, and whoever the player, [Pro Tour *Gatec
 * * *
 
 As a final, additional note, the fine gents from Walking the Planes put together a Pro Tour *Gatecrash* trailer to help get you excited for the tournament.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=FO-RQZW632o">Pro Tour Gatecrash Trailer</a>
 
 Pro Tour *Gatecrash* and *Magic Online*
 

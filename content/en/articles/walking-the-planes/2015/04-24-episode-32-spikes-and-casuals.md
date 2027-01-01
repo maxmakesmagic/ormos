@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2016-05-03 22:20:26+00'
   template: drupal
   sha256: 032aea925a5a03282cd71d6dc12396f1c4af80fa71e79017d9f69758d05aef46
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/_riYuKr6_3Q
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 Are you a Spike or a casual player? Or both? What do you enjoy more: The handshake after winning a sanctioned match? Or casting a spell you've always wanted to cast for the first time? At Pro Tour *Dragons of Tarkir*, Walking the Planes learns that the competitive mindset and a care-free, fun-loving attitude are not mutually exclusive. Most players enjoy a variety of ways to experience *Magic*. Some spells are fun to cast no matter what setting you're playing in. Like Dragons, for instance. I mean, who doesn't love dragons?
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=_riYuKr6_3Q">Walking the Planes, Episode 32 at Pro Tour Dragons of Tarkir: "Spikes and Casuals"</a>

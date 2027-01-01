@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-02 19:11:25+00'
   template: aspx
   sha256: 99df140bedb152d308dd11ad18e9d78fafac97e40a9792a7b35023ee28b103e4
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/GHvxBlvTS4E&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Long-time **Magic** player Andrew Cuneo is back on the big stage at Worlds with a 6-0 performance in Standard with his unique Blue-white Control deck that has a very old-school feel. Creatures? Who needs 'em! A decklist will be posted at the end of the weekend.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GHvxBlvTS4E">Worlds 2011 Deck Tech: Blue-white Control with Andrew Cuneo (Standard)</a>

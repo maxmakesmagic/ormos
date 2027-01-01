@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e7585bd43db54b792a3cb0757552c9111ac128524f031468a0e4f31b6f7eaffc
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/m5khNtHHOFI
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -110,6 +105,8 @@ Jund is a staple. Abzan its successor. Grixis is shining. Temur gets some [Scape
 Yesterday, Hipsters of the Coast announced a new show with Rich Hagon titled, well, Talking Points with Rich Hagon. But you already knew that from the title. What you might not have known was that this is a show all about professional *Magic* and that it debuts Thursday. As in tomorrow.
 
 Here, Rich can tell you all about it:
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=m5khNtHHOFI">Talking Points with Rich Hagon Preview</a>
 
 # What to Watch Tonight
 

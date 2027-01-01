@@ -74,26 +74,13 @@ archive_source:
   captured_at: '2024-05-18 01:58:48+00'
   template: contentful
   sha256: 4b73b5535d14f0545a6335d3619f7f31457b7c5907d72417fc332b9b2204c63b
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/EwFrHCY72Y0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GTnJAviOnwM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/WRHfb4MOI98
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 No plane in the Multiverse inspires terror amongst its denizens quite like Innistrad. Should you be afraid? Of course not. It's a card game. This setting is amazing. And we're going back with [*Innistrad: Midnight Hunt*](https://web.archive.org/web/20210902000000/https://magic.wizards.com/en/products/midnight-hunt)! But what new abilities, mechanics, keywords, and such await us? Only one way to find out, and that's to do what we always do on Innistrad: ignore the consequences and charge right into the darkness with no regard for personal safety or preparation whatsoever and why are you thinking let's just go . . .
 
 # Day & Night, Daybound & Nightbound
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=EwFrHCY72Y0">Daybound &amp; Nightbound | First Look: Innistrad: Midnight Hunt | Magic: The Gathering</a>
 
 Not everything on Innistrad is as it seems. Yes, transforming double-faced cards are back, largely in the form of Werewolves. In this set, we're introducing two new designations that the game itself can have: day and night. During day, things may be a little more sedate. The fearsome Werewolves free their minds at night. How does it all play out? Let's check out Tavern Ruffian and Tavern Smasher.
 
@@ -141,6 +128,8 @@ As it becomes day, all double-faced cards with nightbound transform to their day
 
 # Disturb
 
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GTnJAviOnwM">Disturb | First Look: Innistrad: Midnight Hunt | Magic: The Gathering</a>
+
 Graveyard mechanic? I'm glad you asked. Disturb also appears on transforming double-faced cards, but these don't transform on the battlefield. Rather, disturb allows you to cast these cards transformed from your graveyard. Death, you see, is only the beginning.
 
 ![Baithook Angler](https://media.wizards.com/2021/mid/en_YxH48jOkQi.png)
@@ -156,6 +145,8 @@ Like most other creature spells, Hook-Haunt Drifter can be responded to, counter
 The back faces of cards with disturb have an ability that exiles them instead if they would be put into a graveyard from anywhere. Effectively, this means from the stack or the battlefield, the two zones where they can be back face up. So, if Hook-Haunt Drifter is countered, to exile it goes. If it would die once on the battlefield, it's exiled instead.
 
 # Coven
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=WRHfb4MOI98">Coven | First Look: Innistrad: Midnight Hunt | Magic: The Gathering</a>
 
 But what if not every new ability was all about death and terror? What if one of them was about the power of friendship? Or friends with powers? Or something like that?
 

@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: e506194ed7048165f5bc834aed4495f3aa570dd9ad830839ee33c7954cdfc504
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/csngJTQ0hI8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -88,6 +83,8 @@ French outlet Jeuxvideo.com previewed an aggressively-minded one-drop that, in E
 1.  [*Magic: The Gathering* Shopping Network - Electrostatic Pummeler (Kaladesh Spoiler / Preview)](https://www.youtube.com/watch?v=csngJTQ0hI8) | Tolarian Community College | Ashlen Rose and The Professor
 
 The Professor does some of the best preview content on the internet. Don't believe me? There's video proof right, well, here.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=csngJTQ0hI8">Magic: The Gathering Shopping Network - Electrostatic Pummeler (Kaladesh Spoiler / Preview)</a>
 
 1.  Previews yet to come
 

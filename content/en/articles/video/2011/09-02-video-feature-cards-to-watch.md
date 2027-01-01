@@ -60,11 +60,8 @@ archive_source:
   captured_at: '2022-05-22 08:27:54+00'
   template: drupal
   sha256: b90dfc9f7bfc5cc21ab2a372a83ddf8f43c5d7166881bba5fcb246bcab1ada24
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/dpHbCTYpwIM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 The Modern format makes its debut this weekend on the Pro Tour stage. What decks are hot? Brian David-Marshall and Rich Hagon run you through the decks predicted to be at the top of the metagame. But with such a fresh format, be prepared for something completely new!
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=dpHbCTYpwIM">Pro Tour Philadelphia 2011: Cards to Watch</a>

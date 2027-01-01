@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-06-30 06:32:04+00'
   template: aspx
   sha256: f288f8c754e92ee444a469b9a18ebe52bcf76998719e3384d330c6e76661734f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/2pgXt9T_GeI&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon interviews Player of the Year front-runner Brad Nelson, a.k.a. FFfreak, on his remarkable 2010 season which includes two Pro Tour Top 8s, a Grand Prix win, two more Grand Prix Top 8, a U.S. Nationals Top 8, and a spot in the **Magic Online** World Championship.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=2pgXt9T_GeI">2010 Worlds: The Year of FFfreak</a>

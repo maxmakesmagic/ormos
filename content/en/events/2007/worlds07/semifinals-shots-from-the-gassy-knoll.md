@@ -78,11 +78,6 @@ render_recovery:
   - Mountain
   - BOGARDAN HELLKITE
   occurrences: 87
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/CmB0nlpz_2Y
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
 ---
 Two friends and testing partners sat down to match wits in the video-covered half of the semifinals feature. Both players were playing almost identical copies of the same deck that had brought nearly everyone who touched the concoction great success on the weekend. Though neither wanted to play the other, their relationship ensured the match would be lighthearted and fun even if technically precise and competitive.
 
@@ -209,6 +204,8 @@ Nassif: “Million to one. Story of my life...”
 Chapin 2, Nassif 2
 
 ### Igniting Memories: The Nassif-Chapin Showdown
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=CmB0nlpz_2Y">Instant Classic: Nassif vs. Chapin</a>
 
 See the final two turns of the most dramatic finish in Pro Tour history.
 

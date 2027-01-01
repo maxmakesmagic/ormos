@@ -58,11 +58,6 @@ archive_source:
   template: drupal
   sha256: 299bf4e89d57a4fdcb4bd005f2a17a813723c2e26cc3f6cd7e22f22f2406b336
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: https://www.youtube.com/embed/GP1tzMZY2IY
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -84,6 +79,8 @@ It's Peach Garden Oath (William Jensen, Reid Duke, and Owen Turtenwald) versus T
 1.  [GEOCACHING WITH DINOSAURS!!! (*Ixalan* gamepiece)](https://www.youtube.com/watch?v=GP1tzMZY2IY) | 3 Player Politics
 
 The [*Ixalan* geocaching game](/en/articles/feature/2017/08-14-exploring-ixalan-by-exploring-our-world) has started to trickle out into the world, and a group of intrepid explorers (plus the two guys who do all the talking) head out into the wilderness to send one such trackable out into the world. Probably finding itself. Traveling for a while. You know, really experiencing life.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=GP1tzMZY2IY">GEOCACHING WITH DINOSAURS!!! (Ixalan gamepiece)</a>
 
 1.  [I Hid a *Magic: The Gathering* Treasure in the Real World. Here's What Happens Next](https://www.forbes.com/sites/laurenorsini/2017/08/21/i-hid-a-magic-the-gathering-treasure-in-the-real-world-heres-what-happens-next/#6603183d6bb4) | Forbes | Lauren Orsini
 

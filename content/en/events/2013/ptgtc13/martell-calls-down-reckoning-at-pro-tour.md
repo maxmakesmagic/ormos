@@ -75,11 +75,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
-  target: //www.youtube.com/embed/xy8FvVb8xrc?list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 2
-- code: unsupported_embedded_media
-  element: iframe
   target: http://www.coveritlive.com/index2.php/option=com_altcaster/task=viewaltcast/altcast_code=41bd7499f2/height=550/width=610
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
@@ -87,11 +82,6 @@ render_recovery:
   element: embed
   target: http://twitter.com/flash/twitter_badge.swf
   reason: The preview omitted this legacy embedded object.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/euDk63l5CRk?list=PL3rP64NRtmbikmBcl2hOMRo_BIeNNExOp
-  reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
 [日本語の記事へ](/ja/events/2013/ptgtc13jp/2013) 
@@ -105,7 +95,7 @@ render_recovery:
 
 The Pro Tour *Gatecrash* Top 8 opened with a moment of history hanging in the balance for all eight players. When the dust had cleared, Tom Martell emerged victorious over Joel Larsson in a battle highlighting the power of Boros Reckoner. Martell and his Aristocrats deck defeated Larsson's Blue-White-Red deck in a thrilling four-game final match. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=W9rYa_UdJMs&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;index=20">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=xcgslW5YR_s&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;index=19">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=i0M0jzZIEtA&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;index=18">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;feature=view_all">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=xy8FvVb8xrc&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy">Pro Tour Gatecrash Round 1: Reid Duke vs. Ben Stark</a>                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=W9rYa_UdJMs&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;index=20">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=xcgslW5YR_s&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;index=19">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=i0M0jzZIEtA&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;index=18">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy&amp;feature=view_all">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The Sunday field in Montreal featured notable first-time Top 8ers Gerry Thompson, Owen Turtenwald, and Melissa DeTora. Thompson and Turtenwald, spotlighted just before the tournament as two of the top players yet to reach the Top 8, fell to Larsson and Eric Froehlich, respectively, in the quarterfinals. DeTora, who became the first female player to make a Pro Tour Top 8, lost to eventual champion Martell. Ben Stark, who was chasing his second Pro Tour title, defeated Stephen Mann in the quarters but lost to Larsson in the semis.
 
@@ -137,7 +127,7 @@ The other big news coming during Day Two of the Pro Tour was the announcement of
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>TOURNAMENT CENTER VIDEO PLAYLISTS</h3>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>DECK TECHS</b>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <b>TOURNAMENT UPDATES</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td colspan="2">&#10;      <div>&#10;        <h3>TOURNAMENT CENTER VIDEO PLAYLISTS</h3>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <b>DECK TECHS</b>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <b>TOURNAMENT UPDATES</b>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=euDk63l5CRk&amp;list=PL3rP64NRtmbikmBcl2hOMRo_BIeNNExOp">Pro Tour Gatecrash Deck Tech - Gruul Aggro with Shahar Shenhar</a>        &#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;<a class="youtube-video" href="https://www.youtube.com/watch?v=xy8FvVb8xrc&amp;list=PL3rP64NRtmbgob66pSYuQ1nsJ1CIIDJTy">Pro Tour Gatecrash Round 1: Reid Duke vs. Ben Stark</a>        &#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
  [![](https://i.ormos.uk/d7/65/d765de327d968c00f21e1dda0e25ff2954b92da89b8ad46cccbcea504d1c5e0c.jpg)](http://apps.facebook.com/magicfantasyprotour/)

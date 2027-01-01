@@ -49,11 +49,8 @@ archive_source:
   captured_at: '2013-07-01 03:52:46+00'
   template: aspx
   sha256: f5198ff71d875b5ce7d3e2aa528b7d3060d84927e6c7b1f22503a4db1776929f
-render_recovery:
-- code: unsupported_embedded_media
-  element: object
-  target: http://www.youtube.com/v/tYNHrmNkbks&hl=en&fs=1&rel=0
-  reason: The preview omitted this legacy embedded object.
-  occurrences: 1
+render_recovery: []
 ---
 Rich Hagon and Brian David-Marshall analyze the first picks made by all eight drafters at the top table of Saturday's Booster Draft at Pro Tour Nagoya. To see every pick, visit the [Draft Viewer](https://web.archive.org/web/20110611000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=6_11_2011_1).
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=tYNHrmNkbks">Pro Tour Nagoya: Pack 1, Pick 1</a>

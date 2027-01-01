@@ -41,11 +41,8 @@ archive_source:
   captured_at: '2022-08-19 02:24:23+00'
   template: drupal
   sha256: ac6d1de829d46d7accf2643bec111fa431436f191213735ee7cd68f38859e226
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/xEG6k6LhBlg
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+render_recovery: []
 ---
 What an amazing Pro Tour! Brian David-Marshall and Rich Hagon do their best to put Alexander Hayne's miraculous victory here in Barcelona into words as they recap his run to a Pro Tour title.
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xEG6k6LhBlg">Pro Tour Avacyn Restored Day Three Wrap-up</a>

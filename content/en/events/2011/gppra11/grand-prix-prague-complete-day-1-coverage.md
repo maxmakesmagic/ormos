@@ -341,11 +341,6 @@ render_recovery:
   - Accorder's Shield
   - Panic Spellbomb
   occurrences: 659
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/4t0pzLnSWw0
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 ---
 *   *by Tobi Henke*
 
@@ -936,8 +931,7 @@ If you've ever seen the movie K-Pax, you'll recall how Kevin Spacey's travelling
 
 If you've come to the game in the past few years you may not know who Craig is, and to bring you up to speed gives you a great opportunity to relive one of the greatest moments in Magic Pro Tour history – from the semi final of Pro Tour Honolulu 2006:
 
-  
-  
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4t0pzLnSWw0">Topdeck of the Century</a>
 
 "Thinking that my whole Magic career is eclipsed by that moment is kind of depressing", Craig mused, as he recalled his Helix topdeck, "but it really was a great moment. And I think it was great that it was two players who were playing it up, like Olivier played a big part in it as well, in making it a special moment".
 
