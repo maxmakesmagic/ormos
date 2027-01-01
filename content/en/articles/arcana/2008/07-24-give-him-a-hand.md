@@ -68,11 +68,6 @@ archive_source:
   captured_at: '2022-05-26 05:40:44+00'
   template: drupal
   sha256: 055855347a5fcfc78e4de8e891e7c23ea84f429802ebb727dff05f76661240da
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 ---
 *Warning: Today’s Arcana is not for the faint of heart. If you’re easily upset by injections or finger injuries, you may not want to read!*
 
@@ -86,13 +81,7 @@ As I tried not to further abuse my tendon, I noticed something funny: I rarely e
 
 It turns out that when I sort through a stack of cards, I hold it in my left hand and use my left thumb to transfer the cards one by one to my right hand, bending and extending my thumb fully each time, as demonstrated in this astonishingly low-quality video:
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Magic Arcana: Sorting Cards
-
-[.](https://www.youtube.com/watch?v=ZO2Oez6eiKU)
-
-[Magic Arcana: Sorting Cards](#) 
+[Magic Arcana: Sorting Cards](https://www.youtube.com/watch?v=ZO2Oez6eiKU)
 
 Still, though... I don’t sort cards that much, do I? Suddenly, it hit me: Just a few weeks ago—shortly before my symptoms began—I had gone through almost my entire collection in order to build some Elder Dragon Highlander decks. Hours and hours of sorting and stacking, flexing and extending my poor, underused left thumb thousands of times...
 
@@ -104,10 +93,4 @@ Kelly told Editor in Chief Scott Johns his amusing tale of **Magic**-related woe
 
 At first everyone assumed Scott was kidding, but he was entirely serious. Kelly thought it was hilarious, so he checked with Dr. Yule to make sure it was okay. It was a pretty weird request, but Dr. Yule agreed, and even helped Kelly line up a good shot when the time came. And so—with fair warning that those who don’t like needles should look away—we present the shot itself:
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Magic Arcana: Magic-Related Injury
-
-[.](https://www.youtube.com/watch?v=Mim8ba2jl6o)
-
-[Magic Arcana: Magic-Related Injury](#)
+[Magic Arcana: Magic-Related Injury](https://www.youtube.com/watch?v=Mim8ba2jl6o)

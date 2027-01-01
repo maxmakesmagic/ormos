@@ -50,14 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Houston 2016 Finals: Owen Turtenwald vs. Andrew Cuneo (Standard)'
-  - Grand Prix Houston 2016 Semifinals
-  - Grand Prix Houston 2016 Quarterfinals
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX HOUSTON 2016
@@ -969,25 +961,9 @@ Article Coverage [Video Coverage](https://www.youtube.com/watch?v=phaKUoa9QVc)
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Houston 2016 Finals: Owen Turtenwald vs. Andrew Cuneo (Standard)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Houston 2016 Finals: Owen Turtenwald vs. Andrew Cuneo (Standard)
-
-[](https://www.youtube.com/watch?v=XCJnKIQQzVc) 
-
-![Grand Prix Houston 2016 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Houston 2016 Semifinals
-
-[](https://www.youtube.com/watch?v=cakABnI7uIQ) 
-
-![Grand Prix Houston 2016 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Houston 2016 Quarterfinals
-
-[](https://www.youtube.com/watch?v=phaKUoa9QVc) 
-
-[Grand Prix Houston 2016 Finals: Owen Turtenwald vs. Andrew Cuneo (Standard)](#) [Grand Prix Houston 2016 Semifinals](#) [Grand Prix Houston 2016 Quarterfinals](#) 
+- [Grand Prix Houston 2016 Finals: Owen Turtenwald vs. Andrew Cuneo (Standard)](https://www.youtube.com/watch?v=XCJnKIQQzVc)
+- [Grand Prix Houston 2016 Semifinals](https://www.youtube.com/watch?v=cakABnI7uIQ)
+- [Grand Prix Houston 2016 Quarterfinals](https://www.youtube.com/watch?v=phaKUoa9QVc)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

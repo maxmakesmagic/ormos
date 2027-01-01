@@ -43,13 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 4
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Grand Prix Nashville 2014 Final Match
-  - Grand Prix Nashville 2014 Semifinals
-  occurrences: 2
 - code: broad_content_selector
 ---
 ## GRAND PRIX NASHVILLE 2014
@@ -393,19 +386,8 @@ DAY TWO    [10](https://web.archive.org/web/20161127080738/http://magic.wizard
 
 ## VIDEO PLAYLIST
 
-![Grand Prix Nashville 2014 Final Match](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Nashville 2014 Final Match
-
-[](http://youtu.be/J6gom1febpQ) 
-
-![Grand Prix Nashville 2014 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Nashville 2014 Semifinals
-
-[](http://youtu.be/fY1njF2qsXk) 
-
-[Grand Prix Nashville 2014 Final Match](#) [Grand Prix Nashville 2014 Semifinals](#) 
+- [Grand Prix Nashville 2014 Final Match](http://youtu.be/J6gom1febpQ)
+- [Grand Prix Nashville 2014 Semifinals](http://youtu.be/fY1njF2qsXk)
 
 [![](https://i.ormos.uk/ea/59/ea59d9afa0bd6bbf420317e26ad99bf7455949158814dc95206d4e3e3d7696d8.jpg)](https://twitter.com/search?q=%23gpnashville)
 

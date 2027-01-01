@@ -50,101 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Grand Prix Chiba 2015 Top 8 Booster Draft (Part 2)
-  - Grand Prix Chiba 2015 Top 8 Draft (Part 1)
-  - Grand Prix Chiba 2015 Quarterfinals and Semifinals
-  - Grand Prix Utrecht 2015 Quarterfinals
-  - Grand Prix Utrecht 2015 Semifinals
-  - 'Grand Prix Las Vegas 2015 (Event #1) Quarterfinals'
-  - 'Grand Prix Las Vegas 2015 (Event #1) Semifinals'
-  - 'Grand Prix Las Vegas 2015 (Event #2) Quarterfinals'
-  - 'Grand Prix Las Vegas 2015 (Event #2) Semifinals'
-  - 'Grand Prix Chiba 2015 Finals: Yuki Matsumoto vs. Junya Iyanaga (Draft)'
-  - 'Grand Prix Utrecht 2015 Finals: David Yergoni vs. Lars Rosengren (Draft)'
-  - 'Grand Prix Las Vegas 2015 (Event #2) Finals: David Heineman vs. Scott Markeson'
-  - 'Grand Prix Las Vegas 2015 (Event #1) Finals: Lucas Duchow vs. Aaron Lewis'
-  - 'Modern Masters Weekend: Concluding the Weekend'
-  - 'Modern Masters Weekend: Goodbye from Utrecht'
-  - 'Modern Masters Weekend: Goodbye from Chiba'
-  - 'Modern Masters Weekend: Meet Christopher Rush'
-  - 'Modern Masters Weekend: Meet the Judges'
-  - 'Modern Masters Weekend: Running the Show'
-  - 'Modern Masters Weekend: A Family''s First Grand Prix'
-  - 'Modern Masters Weekend: Little J, Magic Master'
-  - 'Modern Masters Weekend: Meet Sheila Whysall'
-  - 'Modern Masters Weekend: Putting it all Together'
-  - 'Modern Masters Weekend: Table Talk with Tara'
-  - 'Modern Masters Weekend: Scorekeeping'
-  - 'Modern Masters Weekend: The Utrecht Judge Team'
-  - 'Modern Masters Weekend: Early Expectations at Utrecht'
-  - 'Modern Masters Weekend: Meet Hoon Kew Paik'
-  - 'Modern Masters Weekend: Magic In Your Own Words from Utrecht'
-  - 'Modern Masters Weekend: Show Us Your Game Face!'
-  - 'Modern Masters Weekend: How Far Did You Travel to Utrecht?'
-  - 'Modern Masters Weekend: Magic in Five Words at Grand Prix Chiba'
-  - 'Modern Masters Weekend: Your First Booster Pack'
-  - 'Modern Masters Weekend: The Three-Minute Sealed Challenge'
-  - 'Modern Masters Weekend: Svenska Magic''s Playmat'
-  - 'Modern Masters Weekend: Meet Team "Battlezone"'
-  - 'Modern Masters Weekend: Judge Race!'
-  - 'Modern Masters Weekend: Meet Violet Edgar'
-  - 'Modern Masters Weekend: Table Talk with Glenn Goldsworthy'
-  - 'Modern Masters Weekend: Table Talk with Kevin An'
-  - 'Modern Masters Weekend: Table Talk with Liam Thompson'
-  - 'Modern Masters Weekend: Team Channel Islands'
-  - 'Modern Masters Weekend: More Than a Game'
-  - 'Modern Masters Weekend: Touring Europe'
-  - 'Modern Masters Weekend: A Family Affair in Utrecht'
-  - 'Modern Masters Weekend: A 40th Birthday Party in Utrecht'
-  - 'Modern Masters Weekend: A Unique Road Trip'
-  - 'Modern Masters Weekend: A Utrecht Surprise Visit'
-  - 'Modern Masters Weekend: Tan Zie Aun, the Ultimate Planeswalker'
-  - 'Modern Masters Weekend: A Vintage Moment'
-  - 'Modern Masters Weekend: Meet Sashi C. Loco'
-  - 'Modern Masters Weekend: A Family Affair in Chiba'
-  - 'Modern Masters Weekend: Behind the Scenes at Utrecht'
-  - 'Modern Masters Weekend: What''s Your Tribe?'
-  - 'Modern Masters Weekend: PVDDR Comes to Vegas'
-  - 'Modern Masters Weekend: A Vegas Perspective with David Williams'
-  - 'Modern Masters Weekend: Meet Chris Foster'
-  - 'Modern Masters Weekend: Grand Prix Chiba Round 6'
-  - 'Modern Masters Weekend: Meet Mariah Pagliocco'
-  - 'Modern Masters Weekend: The Reigning Champ'
-  - 'Modern Masters Weekend: GP Memories from Hall of Famers'
-  - 'Modern Masters Weekend: Meet BJ Shea and Joey Z The Prodigy'
-  - 'Modern Masters Weekend: Table Talk Extra with Franco'
-  - 'Modern Masters Weekend: Table Talk with Franco'
-  - 'Modern Masters Weekend: Grand Prix Las Vegas Weddings'
-  - 'Modern Masters Weekend: Grand Prix Chiba Weddings'
-  - 'Modern Masters Weekend: Inside the Numbers, Part 5'
-  - 'Modern Masters Weekend: Inside the Numbers Part 4'
-  - 'Modern Masters Weekend: Inside the Numbers Part 3'
-  - 'Modern Masters Weekend: Inside the Numbers Part 2'
-  - 'Modern Masters Weekend: Inside the Numbers, Part 1'
-  - 'Modern Masters Weekend: Vintage Artist Constructed'
-  - 'Modern Masters Weekend: Cosplay by Nina Van Rompaey'
-  - 'Modern Masters Weekend: A Rob Alexander Original'
-  - 'Modern Masters Weekend: Meet Karla Ortiz'
-  - 'Modern Masters Weekend: Meet Zack Stella'
-  - 'Modern Masters Weekend: Who''s in the Boosters?'
-  - 'Modern Masters Weekend: Meet Mark Tedin'
-  - 'Modern Masters Weekend: Meet Jeff Miracola'
-  - 'Modern Masters Weekend: Chiba Cosplayer Draft'
-  - 'Walking the Planes: A Modern Masters Weekend Moment'
-  - 'Modern Masters Weekend: GP Chiba Sushi Draft'
-  - 'Modern Masters Weekend: Meet Mr. Planeswalker'
-  - 'Modern Masters Weekend: Cosplay at Grand Prix Las Vegas'
-  - 'Modern Masters Weekend: Touring the Vegas Vendors'
-  - 'Modern Masters Weekend: A Walking Tour of GP Las Vegas'
-  - 'Modern Masters Weekend: A Tour of Grand Prix Utrecht'
-  - 'Modern Masters Weekend: A Tour of Grand Prix Chiba'
-  - Modern Masters Weekend Highlights
-  - 'Modern Masters Weekend: Welcome to Magic History'
-  occurrences: 90
 - code: broad_content_selector
 ---
 ## GRAND PRIX CHIBA 2015
@@ -1164,547 +1069,96 @@ Ryouta Shimizu
 
 ## Video Playlist
 
-![Grand Prix Chiba 2015 Top 8 Booster Draft (Part 2)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Chiba 2015 Top 8 Booster Draft (Part 2)
-
-[](https://www.youtube.com/watch?v=OgxUXpOCSoU) 
-
-![Grand Prix Chiba 2015 Top 8 Draft (Part 1)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Chiba 2015 Top 8 Draft (Part 1)
-
-[](https://www.youtube.com/watch?v=xIaA9xZdjpM) 
-
-![Grand Prix Chiba 2015 Quarterfinals and Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Chiba 2015 Quarterfinals and Semifinals
-
-[](https://www.youtube.com/watch?v=NCp-JNDNMSc) 
-
-![Grand Prix Utrecht 2015 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Utrecht 2015 Quarterfinals
-
-[](https://www.youtube.com/watch?v=8G_gRdwi_0M) 
-
-![Grand Prix Utrecht 2015 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Utrecht 2015 Semifinals
-
-[](https://www.youtube.com/watch?v=gkPMTFoJGyA) 
-
-![Grand Prix Las Vegas 2015 (Event #1) Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Las Vegas 2015 (Event #1) Quarterfinals
-
-[](https://www.youtube.com/watch?v=T_CmVPYZhwU) 
-
-![Grand Prix Las Vegas 2015 (Event #1) Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Las Vegas 2015 (Event #1) Semifinals
-
-[](https://www.youtube.com/watch?v=HL2uKOZYtF8) 
-
-![Grand Prix Las Vegas 2015 (Event #2) Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Las Vegas 2015 (Event #2) Quarterfinals
-
-[](https://www.youtube.com/watch?v=gHLvjYoJw5E) 
-
-![Grand Prix Las Vegas 2015 (Event #2) Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Las Vegas 2015 (Event #2) Semifinals
-
-[](https://www.youtube.com/watch?v=zpETuok_sAw) 
-
-![Grand Prix Chiba 2015 Finals: Yuki Matsumoto vs. Junya Iyanaga (Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Chiba 2015 Finals: Yuki Matsumoto vs. Junya Iyanaga (Draft)
-
-[](https://www.youtube.com/watch?v=ZY4feh7H94w) 
-
-![Grand Prix Utrecht 2015 Finals: David Yergoni vs. Lars Rosengren (Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Utrecht 2015 Finals: David Yergoni vs. Lars Rosengren (Draft)
-
-[](https://www.youtube.com/watch?v=TdowOU3iD24) 
-
-![Grand Prix Las Vegas 2015 (Event #2) Finals: David Heineman vs. Scott Markeson](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Las Vegas 2015 (Event #2) Finals: David Heineman vs. Scott Markeson
-
-[](https://www.youtube.com/watch?v=BqUmG-UNcmU) 
-
-![Grand Prix Las Vegas 2015 (Event #1) Finals: Lucas Duchow vs. Aaron Lewis](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Las Vegas 2015 (Event #1) Finals: Lucas Duchow vs. Aaron Lewis
-
-[](https://www.youtube.com/watch?v=RSMBB07Unrs) 
-
-![Modern Masters Weekend: Concluding the Weekend](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Concluding the Weekend
-
-[](https://www.youtube.com/watch?v=4DLH3dksqDQ) 
-
-![Modern Masters Weekend: Goodbye from Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Goodbye from Utrecht
-
-[](https://www.youtube.com/watch?v=eM3jkP8IQE8) 
-
-![Modern Masters Weekend: Goodbye from Chiba](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Goodbye from Chiba
-
-[](https://www.youtube.com/watch?v=gg6ytwFOP6o) 
-
-![Modern Masters Weekend: Meet Christopher Rush](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Christopher Rush
-
-[](https://www.youtube.com/watch?v=Gor-k254Z8M) 
-
-![Modern Masters Weekend: Meet the Judges](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet the Judges
-
-[](https://www.youtube.com/watch?v=Lw6ubWdbjds) 
-
-![Modern Masters Weekend: Running the Show](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Running the Show
-
-[](https://www.youtube.com/watch?v=TF8I3-bWpGI) 
-
-![Modern Masters Weekend: A Family's First Grand Prix](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Family's First Grand Prix
-
-[](https://www.youtube.com/watch?v=oDl82i1D0eo) 
-
-![Modern Masters Weekend: Little J, Magic Master](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Little J, Magic Master
-
-[](https://www.youtube.com/watch?v=hANiJ7Y9fNU) 
-
-![Modern Masters Weekend: Meet Sheila Whysall](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Sheila Whysall
-
-[](https://www.youtube.com/watch?v=CDfDP5KSWmY) 
-
-![Modern Masters Weekend: Putting it all Together](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Putting it all Together
-
-[](https://www.youtube.com/watch?v=-LXjfhn0wyM) 
-
-![Modern Masters Weekend: Table Talk with Tara](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Table Talk with Tara
-
-[](https://www.youtube.com/watch?v=mRhWcGb0g58) 
-
-![Modern Masters Weekend: Scorekeeping](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Scorekeeping
-
-[](https://www.youtube.com/watch?v=bXhbWqWKvX0) 
-
-![Modern Masters Weekend: The Utrecht Judge Team](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: The Utrecht Judge Team
-
-[](https://www.youtube.com/watch?v=Z6KZMuit-mM) 
-
-![Modern Masters Weekend: Early Expectations at Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Early Expectations at Utrecht
-
-[](https://www.youtube.com/watch?v=o-xaicdTzJY) 
-
-![Modern Masters Weekend: Meet Hoon Kew Paik](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Hoon Kew Paik
-
-[](https://www.youtube.com/watch?v=6brmugyxUEU) 
-
-![Modern Masters Weekend: Magic In Your Own Words from Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Magic In Your Own Words from Utrecht
-
-[](https://www.youtube.com/watch?v=Vj4hShZGVWo) 
-
-![Modern Masters Weekend: Show Us Your Game Face!](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Show Us Your Game Face!
-
-[](https://www.youtube.com/watch?v=ZJ8i1q06OtA) 
-
-![Modern Masters Weekend: How Far Did You Travel to Utrecht?](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: How Far Did You Travel to Utrecht?
-
-[](https://www.youtube.com/watch?v=_N0UB-ocdCc) 
-
-![Modern Masters Weekend: Magic in Five Words at Grand Prix Chiba](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Magic in Five Words at Grand Prix Chiba
-
-[](https://www.youtube.com/watch?v=ar4N1TM0vOM) 
-
-![Modern Masters Weekend: Your First Booster Pack](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Your First Booster Pack
-
-[](https://www.youtube.com/watch?v=wd5Hzs38xTA) 
-
-![Modern Masters Weekend: The Three-Minute Sealed Challenge](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: The Three-Minute Sealed Challenge
-
-[](https://www.youtube.com/watch?v=SHLN33XdIQs) 
-
-![Modern Masters Weekend: Svenska Magic's Playmat](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Svenska Magic's Playmat
-
-[](https://www.youtube.com/watch?v=wMqZ25fL9CY) 
-
-![Modern Masters Weekend: Meet Team \"Battlezone\"](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Team "Battlezone"
-
-[](https://www.youtube.com/watch?v=i8EJVg8YE1g) 
-
-![Modern Masters Weekend: Judge Race!](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Judge Race!
-
-[](https://www.youtube.com/watch?v=F-rryi_q7pk) 
-
-![Modern Masters Weekend: Meet Violet Edgar](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Violet Edgar
-
-[](https://www.youtube.com/watch?v=t9J8U07xYh8) 
-
-![Modern Masters Weekend: Table Talk with Glenn Goldsworthy](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Table Talk with Glenn Goldsworthy
-
-[](https://www.youtube.com/watch?v=7oVVZXSqGfo) 
-
-![Modern Masters Weekend: Table Talk with Kevin An](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Table Talk with Kevin An
-
-[](https://www.youtube.com/watch?v=R7SXEw-sb3U) 
-
-![Modern Masters Weekend: Table Talk with Liam Thompson](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Table Talk with Liam Thompson
-
-[](https://www.youtube.com/watch?v=4fsdCBAmFt0) 
-
-![Modern Masters Weekend: Team Channel Islands](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Team Channel Islands
-
-[](https://www.youtube.com/watch?v=dul5o86UCXk) 
-
-![Modern Masters Weekend: More Than a Game](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: More Than a Game
-
-[](https://www.youtube.com/watch?v=kUwMz-iHXI8) 
-
-![Modern Masters Weekend: Touring Europe](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Touring Europe
-
-[](https://www.youtube.com/watch?v=OZ1gEtKRCkk) 
-
-![Modern Masters Weekend: A Family Affair in Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Family Affair in Utrecht
-
-[](https://www.youtube.com/watch?v=XL-yw_XvjVs) 
-
-![Modern Masters Weekend: A 40th Birthday Party in Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A 40th Birthday Party in Utrecht
-
-[](https://www.youtube.com/watch?v=7xzyQm4tNm4) 
-
-![Modern Masters Weekend: A Unique Road Trip](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Unique Road Trip
-
-[](https://www.youtube.com/watch?v=0eLvwPLIm_U) 
-
-![Modern Masters Weekend: A Utrecht Surprise Visit](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Utrecht Surprise Visit
-
-[](https://www.youtube.com/watch?v=gicQKqQiYUs) 
-
-![Modern Masters Weekend: Tan Zie Aun, the Ultimate Planeswalker](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Tan Zie Aun, the Ultimate Planeswalker
-
-[](https://www.youtube.com/watch?v=efi6Z1f_vHw) 
-
-![Modern Masters Weekend: A Vintage Moment](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Vintage Moment
-
-[](https://www.youtube.com/watch?v=81rWbx2oMWI) 
-
-![Modern Masters Weekend: Meet Sashi C. Loco](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Sashi C. Loco
-
-[](https://www.youtube.com/watch?v=tD549vfrrv0) 
-
-![Modern Masters Weekend: A Family Affair in Chiba](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Family Affair in Chiba
-
-[](https://www.youtube.com/watch?v=8zye7wreWag) 
-
-![Modern Masters Weekend: Behind the Scenes at Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Behind the Scenes at Utrecht
-
-[](https://www.youtube.com/watch?v=z3abX5Yoeu8) 
-
-![Modern Masters Weekend: What's Your Tribe?](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: What's Your Tribe?
-
-[](https://www.youtube.com/watch?v=M0fUDXAn5yA) 
-
-![Modern Masters Weekend: PVDDR Comes to Vegas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: PVDDR Comes to Vegas
-
-[](https://www.youtube.com/watch?v=YK2_oBqrC3M) 
-
-![Modern Masters Weekend: A Vegas Perspective with David Williams](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Vegas Perspective with David Williams
-
-[](https://www.youtube.com/watch?v=ZSrY9XbrUPc) 
-
-![Modern Masters Weekend: Meet Chris Foster](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Chris Foster
-
-[](https://www.youtube.com/watch?v=GtXkJgg8Mp4) 
-
-![Modern Masters Weekend: Grand Prix Chiba Round 6](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Grand Prix Chiba Round 6
-
-[](https://www.youtube.com/watch?v=MTAMNml5tDk) 
-
-![Modern Masters Weekend: Meet Mariah Pagliocco](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Mariah Pagliocco
-
-[](https://www.youtube.com/watch?v=WGg7A6LXbOQ) 
-
-![Modern Masters Weekend: The Reigning Champ](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: The Reigning Champ
-
-[](https://www.youtube.com/watch?v=vEnIyLTP4kk) 
-
-![Modern Masters Weekend: GP Memories from Hall of Famers](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: GP Memories from Hall of Famers
-
-[](https://www.youtube.com/watch?v=LI8byn0qCVE) 
-
-![Modern Masters Weekend: Meet BJ Shea and Joey Z The Prodigy](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet BJ Shea and Joey Z The Prodigy
-
-[](https://www.youtube.com/watch?v=tZyTLJBr6UI) 
-
-![Modern Masters Weekend: Table Talk Extra with Franco](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Table Talk Extra with Franco
-
-[](https://www.youtube.com/watch?v=IkEqLKwldJg) 
-
-![Modern Masters Weekend: Table Talk with Franco](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Table Talk with Franco
-
-[](https://www.youtube.com/watch?v=_iJ9tLZ5oyc) 
-
-![Modern Masters Weekend: Grand Prix Las Vegas Weddings](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Grand Prix Las Vegas Weddings
-
-[](https://www.youtube.com/watch?v=57iV5fMtKz8) 
-
-![Modern Masters Weekend: Grand Prix Chiba Weddings](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Grand Prix Chiba Weddings
-
-[](https://www.youtube.com/watch?v=3p6XFsLF5bk) 
-
-![Modern Masters Weekend: Inside the Numbers, Part 5](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Inside the Numbers, Part 5
-
-[](https://www.youtube.com/watch?v=HoX-UCk9ZQI) 
-
-![Modern Masters Weekend: Inside the Numbers Part 4](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Inside the Numbers Part 4
-
-[](https://www.youtube.com/watch?v=4KbQPQj4xD8) 
-
-![Modern Masters Weekend: Inside the Numbers Part 3](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Inside the Numbers Part 3
-
-[](https://www.youtube.com/watch?v=vQszfCSH1_A) 
-
-![Modern Masters Weekend: Inside the Numbers Part 2](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Inside the Numbers Part 2
-
-[](https://www.youtube.com/watch?v=h3SttY6kIoE) 
-
-![Modern Masters Weekend: Inside the Numbers, Part 1](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Inside the Numbers, Part 1
-
-[](https://www.youtube.com/watch?v=noVYvdSqNEY) 
-
-![Modern Masters Weekend: Vintage Artist Constructed](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Vintage Artist Constructed
-
-[](https://www.youtube.com/watch?v=l5SZQPECZm8) 
-
-![Modern Masters Weekend: Cosplay by Nina Van Rompaey](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Cosplay by Nina Van Rompaey
-
-[](https://www.youtube.com/watch?v=ZKAXLuNC91M) 
-
-![Modern Masters Weekend: A Rob Alexander Original](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Rob Alexander Original
-
-[](https://www.youtube.com/watch?v=1zdKceNf8Oo) 
-
-![Modern Masters Weekend: Meet Karla Ortiz](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Karla Ortiz
-
-[](https://www.youtube.com/watch?v=LPqM9NnGIe4) 
-
-![Modern Masters Weekend: Meet Zack Stella](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Zack Stella
-
-[](https://www.youtube.com/watch?v=FayY4x4KV6M) 
-
-![Modern Masters Weekend: Who's in the Boosters?](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Who's in the Boosters?
-
-[](https://www.youtube.com/watch?v=f3brrvCdD5E) 
-
-![Modern Masters Weekend: Meet Mark Tedin](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Mark Tedin
-
-[](https://www.youtube.com/watch?v=NZFkgTfR44M) 
-
-![Modern Masters Weekend: Meet Jeff Miracola](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Jeff Miracola
-
-[](https://www.youtube.com/watch?v=BQkVgQ5Wse0) 
-
-![Modern Masters Weekend: Chiba Cosplayer Draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Chiba Cosplayer Draft
-
-[](https://www.youtube.com/watch?v=Z-rMeEvgWtM) 
-
-![Walking the Planes: A Modern Masters Weekend Moment](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Walking the Planes: A Modern Masters Weekend Moment
-
-[](https://www.youtube.com/watch?v=CaWZTdRhcFo) 
-
-![Modern Masters Weekend: GP Chiba Sushi Draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: GP Chiba Sushi Draft
-
-[](https://www.youtube.com/watch?v=zDh7FwVp3HM) 
-
-![Modern Masters Weekend: Meet Mr. Planeswalker](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Meet Mr. Planeswalker
-
-[](https://www.youtube.com/watch?v=OqJjss5cNjc) 
-
-![Modern Masters Weekend: Cosplay at Grand Prix Las Vegas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Cosplay at Grand Prix Las Vegas
-
-[](https://www.youtube.com/watch?v=-zFkrI17OL0) 
-
-![Modern Masters Weekend: Touring the Vegas Vendors](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Touring the Vegas Vendors
-
-[](https://www.youtube.com/watch?v=Hv095frWYFo) 
-
-![Modern Masters Weekend: A Walking Tour of GP Las Vegas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Walking Tour of GP Las Vegas
-
-[](https://www.youtube.com/watch?v=L-SBODR-XVA) 
-
-![Modern Masters Weekend: A Tour of Grand Prix Utrecht](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Tour of Grand Prix Utrecht
-
-[](https://www.youtube.com/watch?v=xDBrCajhW5k) 
-
-![Modern Masters Weekend: A Tour of Grand Prix Chiba](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: A Tour of Grand Prix Chiba
-
-[](https://www.youtube.com/watch?v=MnIg7zKhAio) 
-
-![Modern Masters Weekend Highlights](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend Highlights
-
-[](https://www.youtube.com/watch?v=7QFZHqbsZTY) 
-
-![Modern Masters Weekend: Welcome to Magic History](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Modern Masters Weekend: Welcome to Magic History
-
-[](https://www.youtube.com/watch?v=Ymx4r_sxOK4) 
-
-[Grand Prix Chiba 2015 Top 8 Booster Draft (Part 2)](#) [Grand Prix Chiba 2015 Top 8 Draft (Part 1)](#) [Grand Prix Chiba 2015 Quarterfinals and Semifinals](#) [Grand Prix Utrecht 2015 Quarterfinals](#) [Grand Prix Utrecht 2015 Semifinals](#) [Grand Prix Las Vegas 2015 (Event #1) Quarterfinals](#) [Grand Prix Las Vegas 2015 (Event #1) Semifinals](#) [Grand Prix Las Vegas 2015 (Event #2) Quarterfinals](#) [Grand Prix Las Vegas 2015 (Event #2) Semifinals](#) [Grand Prix Chiba 2015 Finals: Yuki Matsumoto vs. Junya Iyanaga (Draft)](#) [Grand Prix Utrecht 2015 Finals: David Yergoni vs. Lars Rosengren (Draft)](#) [Grand Prix Las Vegas 2015 (Event #2) Finals: David Heineman vs. Scott Markeson](#) [Grand Prix Las Vegas 2015 (Event #1) Finals: Lucas Duchow vs. Aaron Lewis](#) [Modern Masters Weekend: Concluding the Weekend](#) [Modern Masters Weekend: Goodbye from Utrecht](#) [Modern Masters Weekend: Goodbye from Chiba](#) [Modern Masters Weekend: Meet Christopher Rush](#) [Modern Masters Weekend: Meet the Judges](#) [Modern Masters Weekend: Running the Show](#) [Modern Masters Weekend: A Family's First Grand Prix](#) [Modern Masters Weekend: Little J, Magic Master](#) [Modern Masters Weekend: Meet Sheila Whysall](#) [Modern Masters Weekend: Putting it all Together](#) [Modern Masters Weekend: Table Talk with Tara](#) [Modern Masters Weekend: Scorekeeping](#) [Modern Masters Weekend: The Utrecht Judge Team](#) [Modern Masters Weekend: Early Expectations at Utrecht](#) [Modern Masters Weekend: Meet Hoon Kew Paik](#) [Modern Masters Weekend: Magic In Your Own Words from Utrecht](#) [Modern Masters Weekend: Show Us Your Game Face!](#) [Modern Masters Weekend: How Far Did You Travel to Utrecht?](#) [Modern Masters Weekend: Magic in Five Words at Grand Prix Chiba](#) [Modern Masters Weekend: Your First Booster Pack](#) [Modern Masters Weekend: The Three-Minute Sealed Challenge](#) [Modern Masters Weekend: Svenska Magic's Playmat](#) [Modern Masters Weekend: Meet Team "Battlezone"](#) [Modern Masters Weekend: Judge Race!](#) [Modern Masters Weekend: Meet Violet Edgar](#) [Modern Masters Weekend: Table Talk with Glenn Goldsworthy](#) [Modern Masters Weekend: Table Talk with Kevin An](#) [Modern Masters Weekend: Table Talk with Liam Thompson](#) [Modern Masters Weekend: Team Channel Islands](#) [Modern Masters Weekend: More Than a Game](#) [Modern Masters Weekend: Touring Europe](#) [Modern Masters Weekend: A Family Affair in Utrecht](#) [Modern Masters Weekend: A 40th Birthday Party in Utrecht](#) [Modern Masters Weekend: A Unique Road Trip](#) [Modern Masters Weekend: A Utrecht Surprise Visit](#) [Modern Masters Weekend: Tan Zie Aun, the Ultimate Planeswalker](#) [Modern Masters Weekend: A Vintage Moment](#) [Modern Masters Weekend: Meet Sashi C. Loco](#) [Modern Masters Weekend: A Family Affair in Chiba](#) [Modern Masters Weekend: Behind the Scenes at Utrecht](#) [Modern Masters Weekend: What's Your Tribe?](#) [Modern Masters Weekend: PVDDR Comes to Vegas](#) [Modern Masters Weekend: A Vegas Perspective with David Williams](#) [Modern Masters Weekend: Meet Chris Foster](#) [Modern Masters Weekend: Grand Prix Chiba Round 6](#) [Modern Masters Weekend: Meet Mariah Pagliocco](#) [Modern Masters Weekend: The Reigning Champ](#) [Modern Masters Weekend: GP Memories from Hall of Famers](#) [Modern Masters Weekend: Meet BJ Shea and Joey Z The Prodigy](#) [Modern Masters Weekend: Table Talk Extra with Franco](#) [Modern Masters Weekend: Table Talk with Franco](#) [Modern Masters Weekend: Grand Prix Las Vegas Weddings](#) [Modern Masters Weekend: Grand Prix Chiba Weddings](#) [Modern Masters Weekend: Inside the Numbers, Part 5](#) [Modern Masters Weekend: Inside the Numbers Part 4](#) [Modern Masters Weekend: Inside the Numbers Part 3](#) [Modern Masters Weekend: Inside the Numbers Part 2](#) [Modern Masters Weekend: Inside the Numbers, Part 1](#) [Modern Masters Weekend: Vintage Artist Constructed](#) [Modern Masters Weekend: Cosplay by Nina Van Rompaey](#) [Modern Masters Weekend: A Rob Alexander Original](#) [Modern Masters Weekend: Meet Karla Ortiz](#) [Modern Masters Weekend: Meet Zack Stella](#) [Modern Masters Weekend: Who's in the Boosters?](#) [Modern Masters Weekend: Meet Mark Tedin](#) [Modern Masters Weekend: Meet Jeff Miracola](#) [Modern Masters Weekend: Chiba Cosplayer Draft](#) [Walking the Planes: A Modern Masters Weekend Moment](#) [Modern Masters Weekend: GP Chiba Sushi Draft](#) [Modern Masters Weekend: Meet Mr. Planeswalker](#) [Modern Masters Weekend: Cosplay at Grand Prix Las Vegas](#) [Modern Masters Weekend: Touring the Vegas Vendors](#) [Modern Masters Weekend: A Walking Tour of GP Las Vegas](#) [Modern Masters Weekend: A Tour of Grand Prix Utrecht](#) [Modern Masters Weekend: A Tour of Grand Prix Chiba](#) [Modern Masters Weekend Highlights](#) [Modern Masters Weekend: Welcome to Magic History](#) 
+- [Grand Prix Chiba 2015 Top 8 Booster Draft (Part 2)](https://www.youtube.com/watch?v=OgxUXpOCSoU)
+- [Grand Prix Chiba 2015 Top 8 Draft (Part 1)](https://www.youtube.com/watch?v=xIaA9xZdjpM)
+- [Grand Prix Chiba 2015 Quarterfinals and Semifinals](https://www.youtube.com/watch?v=NCp-JNDNMSc)
+- [Grand Prix Utrecht 2015 Quarterfinals](https://www.youtube.com/watch?v=8G_gRdwi_0M)
+- [Grand Prix Utrecht 2015 Semifinals](https://www.youtube.com/watch?v=gkPMTFoJGyA)
+- [Grand Prix Las Vegas 2015 (Event #1) Quarterfinals](https://www.youtube.com/watch?v=T_CmVPYZhwU)
+- [Grand Prix Las Vegas 2015 (Event #1) Semifinals](https://www.youtube.com/watch?v=HL2uKOZYtF8)
+- [Grand Prix Las Vegas 2015 (Event #2) Quarterfinals](https://www.youtube.com/watch?v=gHLvjYoJw5E)
+- [Grand Prix Las Vegas 2015 (Event #2) Semifinals](https://www.youtube.com/watch?v=zpETuok_sAw)
+- [Grand Prix Chiba 2015 Finals: Yuki Matsumoto vs. Junya Iyanaga (Draft)](https://www.youtube.com/watch?v=ZY4feh7H94w)
+- [Grand Prix Utrecht 2015 Finals: David Yergoni vs. Lars Rosengren (Draft)](https://www.youtube.com/watch?v=TdowOU3iD24)
+- [Grand Prix Las Vegas 2015 (Event #2) Finals: David Heineman vs. Scott Markeson](https://www.youtube.com/watch?v=BqUmG-UNcmU)
+- [Grand Prix Las Vegas 2015 (Event #1) Finals: Lucas Duchow vs. Aaron Lewis](https://www.youtube.com/watch?v=RSMBB07Unrs)
+- [Modern Masters Weekend: Concluding the Weekend](https://www.youtube.com/watch?v=4DLH3dksqDQ)
+- [Modern Masters Weekend: Goodbye from Utrecht](https://www.youtube.com/watch?v=eM3jkP8IQE8)
+- [Modern Masters Weekend: Goodbye from Chiba](https://www.youtube.com/watch?v=gg6ytwFOP6o)
+- [Modern Masters Weekend: Meet Christopher Rush](https://www.youtube.com/watch?v=Gor-k254Z8M)
+- [Modern Masters Weekend: Meet the Judges](https://www.youtube.com/watch?v=Lw6ubWdbjds)
+- [Modern Masters Weekend: Running the Show](https://www.youtube.com/watch?v=TF8I3-bWpGI)
+- [Modern Masters Weekend: A Family's First Grand Prix](https://www.youtube.com/watch?v=oDl82i1D0eo)
+- [Modern Masters Weekend: Little J, Magic Master](https://www.youtube.com/watch?v=hANiJ7Y9fNU)
+- [Modern Masters Weekend: Meet Sheila Whysall](https://www.youtube.com/watch?v=CDfDP5KSWmY)
+- [Modern Masters Weekend: Putting it all Together](https://www.youtube.com/watch?v=-LXjfhn0wyM)
+- [Modern Masters Weekend: Table Talk with Tara](https://www.youtube.com/watch?v=mRhWcGb0g58)
+- [Modern Masters Weekend: Scorekeeping](https://www.youtube.com/watch?v=bXhbWqWKvX0)
+- [Modern Masters Weekend: The Utrecht Judge Team](https://www.youtube.com/watch?v=Z6KZMuit-mM)
+- [Modern Masters Weekend: Early Expectations at Utrecht](https://www.youtube.com/watch?v=o-xaicdTzJY)
+- [Modern Masters Weekend: Meet Hoon Kew Paik](https://www.youtube.com/watch?v=6brmugyxUEU)
+- [Modern Masters Weekend: Magic In Your Own Words from Utrecht](https://www.youtube.com/watch?v=Vj4hShZGVWo)
+- [Modern Masters Weekend: Show Us Your Game Face!](https://www.youtube.com/watch?v=ZJ8i1q06OtA)
+- [Modern Masters Weekend: How Far Did You Travel to Utrecht?](https://www.youtube.com/watch?v=_N0UB-ocdCc)
+- [Modern Masters Weekend: Magic in Five Words at Grand Prix Chiba](https://www.youtube.com/watch?v=ar4N1TM0vOM)
+- [Modern Masters Weekend: Your First Booster Pack](https://www.youtube.com/watch?v=wd5Hzs38xTA)
+- [Modern Masters Weekend: The Three-Minute Sealed Challenge](https://www.youtube.com/watch?v=SHLN33XdIQs)
+- [Modern Masters Weekend: Svenska Magic's Playmat](https://www.youtube.com/watch?v=wMqZ25fL9CY)
+- [Modern Masters Weekend: Meet Team "Battlezone"](https://www.youtube.com/watch?v=i8EJVg8YE1g)
+- [Modern Masters Weekend: Judge Race!](https://www.youtube.com/watch?v=F-rryi_q7pk)
+- [Modern Masters Weekend: Meet Violet Edgar](https://www.youtube.com/watch?v=t9J8U07xYh8)
+- [Modern Masters Weekend: Table Talk with Glenn Goldsworthy](https://www.youtube.com/watch?v=7oVVZXSqGfo)
+- [Modern Masters Weekend: Table Talk with Kevin An](https://www.youtube.com/watch?v=R7SXEw-sb3U)
+- [Modern Masters Weekend: Table Talk with Liam Thompson](https://www.youtube.com/watch?v=4fsdCBAmFt0)
+- [Modern Masters Weekend: Team Channel Islands](https://www.youtube.com/watch?v=dul5o86UCXk)
+- [Modern Masters Weekend: More Than a Game](https://www.youtube.com/watch?v=kUwMz-iHXI8)
+- [Modern Masters Weekend: Touring Europe](https://www.youtube.com/watch?v=OZ1gEtKRCkk)
+- [Modern Masters Weekend: A Family Affair in Utrecht](https://www.youtube.com/watch?v=XL-yw_XvjVs)
+- [Modern Masters Weekend: A 40th Birthday Party in Utrecht](https://www.youtube.com/watch?v=7xzyQm4tNm4)
+- [Modern Masters Weekend: A Unique Road Trip](https://www.youtube.com/watch?v=0eLvwPLIm_U)
+- [Modern Masters Weekend: A Utrecht Surprise Visit](https://www.youtube.com/watch?v=gicQKqQiYUs)
+- [Modern Masters Weekend: Tan Zie Aun, the Ultimate Planeswalker](https://www.youtube.com/watch?v=efi6Z1f_vHw)
+- [Modern Masters Weekend: A Vintage Moment](https://www.youtube.com/watch?v=81rWbx2oMWI)
+- [Modern Masters Weekend: Meet Sashi C. Loco](https://www.youtube.com/watch?v=tD549vfrrv0)
+- [Modern Masters Weekend: A Family Affair in Chiba](https://www.youtube.com/watch?v=8zye7wreWag)
+- [Modern Masters Weekend: Behind the Scenes at Utrecht](https://www.youtube.com/watch?v=z3abX5Yoeu8)
+- [Modern Masters Weekend: What's Your Tribe?](https://www.youtube.com/watch?v=M0fUDXAn5yA)
+- [Modern Masters Weekend: PVDDR Comes to Vegas](https://www.youtube.com/watch?v=YK2_oBqrC3M)
+- [Modern Masters Weekend: A Vegas Perspective with David Williams](https://www.youtube.com/watch?v=ZSrY9XbrUPc)
+- [Modern Masters Weekend: Meet Chris Foster](https://www.youtube.com/watch?v=GtXkJgg8Mp4)
+- [Modern Masters Weekend: Grand Prix Chiba Round 6](https://www.youtube.com/watch?v=MTAMNml5tDk)
+- [Modern Masters Weekend: Meet Mariah Pagliocco](https://www.youtube.com/watch?v=WGg7A6LXbOQ)
+- [Modern Masters Weekend: The Reigning Champ](https://www.youtube.com/watch?v=vEnIyLTP4kk)
+- [Modern Masters Weekend: GP Memories from Hall of Famers](https://www.youtube.com/watch?v=LI8byn0qCVE)
+- [Modern Masters Weekend: Meet BJ Shea and Joey Z The Prodigy](https://www.youtube.com/watch?v=tZyTLJBr6UI)
+- [Modern Masters Weekend: Table Talk Extra with Franco](https://www.youtube.com/watch?v=IkEqLKwldJg)
+- [Modern Masters Weekend: Table Talk with Franco](https://www.youtube.com/watch?v=_iJ9tLZ5oyc)
+- [Modern Masters Weekend: Grand Prix Las Vegas Weddings](https://www.youtube.com/watch?v=57iV5fMtKz8)
+- [Modern Masters Weekend: Grand Prix Chiba Weddings](https://www.youtube.com/watch?v=3p6XFsLF5bk)
+- [Modern Masters Weekend: Inside the Numbers, Part 5](https://www.youtube.com/watch?v=HoX-UCk9ZQI)
+- [Modern Masters Weekend: Inside the Numbers Part 4](https://www.youtube.com/watch?v=4KbQPQj4xD8)
+- [Modern Masters Weekend: Inside the Numbers Part 3](https://www.youtube.com/watch?v=vQszfCSH1_A)
+- [Modern Masters Weekend: Inside the Numbers Part 2](https://www.youtube.com/watch?v=h3SttY6kIoE)
+- [Modern Masters Weekend: Inside the Numbers, Part 1](https://www.youtube.com/watch?v=noVYvdSqNEY)
+- [Modern Masters Weekend: Vintage Artist Constructed](https://www.youtube.com/watch?v=l5SZQPECZm8)
+- [Modern Masters Weekend: Cosplay by Nina Van Rompaey](https://www.youtube.com/watch?v=ZKAXLuNC91M)
+- [Modern Masters Weekend: A Rob Alexander Original](https://www.youtube.com/watch?v=1zdKceNf8Oo)
+- [Modern Masters Weekend: Meet Karla Ortiz](https://www.youtube.com/watch?v=LPqM9NnGIe4)
+- [Modern Masters Weekend: Meet Zack Stella](https://www.youtube.com/watch?v=FayY4x4KV6M)
+- [Modern Masters Weekend: Who's in the Boosters?](https://www.youtube.com/watch?v=f3brrvCdD5E)
+- [Modern Masters Weekend: Meet Mark Tedin](https://www.youtube.com/watch?v=NZFkgTfR44M)
+- [Modern Masters Weekend: Meet Jeff Miracola](https://www.youtube.com/watch?v=BQkVgQ5Wse0)
+- [Modern Masters Weekend: Chiba Cosplayer Draft](https://www.youtube.com/watch?v=Z-rMeEvgWtM)
+- [Walking the Planes: A Modern Masters Weekend Moment](https://www.youtube.com/watch?v=CaWZTdRhcFo)
+- [Modern Masters Weekend: GP Chiba Sushi Draft](https://www.youtube.com/watch?v=zDh7FwVp3HM)
+- [Modern Masters Weekend: Meet Mr. Planeswalker](https://www.youtube.com/watch?v=OqJjss5cNjc)
+- [Modern Masters Weekend: Cosplay at Grand Prix Las Vegas](https://www.youtube.com/watch?v=-zFkrI17OL0)
+- [Modern Masters Weekend: Touring the Vegas Vendors](https://www.youtube.com/watch?v=Hv095frWYFo)
+- [Modern Masters Weekend: A Walking Tour of GP Las Vegas](https://www.youtube.com/watch?v=L-SBODR-XVA)
+- [Modern Masters Weekend: A Tour of Grand Prix Utrecht](https://www.youtube.com/watch?v=xDBrCajhW5k)
+- [Modern Masters Weekend: A Tour of Grand Prix Chiba](https://www.youtube.com/watch?v=MnIg7zKhAio)
+- [Modern Masters Weekend Highlights](https://www.youtube.com/watch?v=7QFZHqbsZTY)
+- [Modern Masters Weekend: Welcome to Magic History](https://www.youtube.com/watch?v=Ymx4r_sxOK4)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

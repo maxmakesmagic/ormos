@@ -50,14 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Milan 2014 Finals: Jeremy Dezani vs. Nico Bohny (Booster Draft)'
-  - Grand Prix Milan 2014 Semifinals (Booster Draft)
-  - Grand Prix Milan 2014 Quarterfinals (Booster Draft)
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX MILAN 2014
@@ -987,25 +979,9 @@ DAY TWO    [10](https://web.archive.org/web/20161103175650/http://magic.wizard
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Milan 2014 Finals: Jeremy Dezani vs. Nico Bohny (Booster Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Milan 2014 Finals: Jeremy Dezani vs. Nico Bohny (Booster Draft)
-
-[](https://www.youtube.com/watch?v=SX7BdAvu_lM) 
-
-![Grand Prix Milan 2014 Semifinals (Booster Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Milan 2014 Semifinals (Booster Draft)
-
-[](https://www.youtube.com/watch?v=U1teZpte0dA) 
-
-![Grand Prix Milan 2014 Quarterfinals (Booster Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Milan 2014 Quarterfinals (Booster Draft)
-
-[](https://www.youtube.com/watch?v=LpWqy0pjmr0) 
-
-[Grand Prix Milan 2014 Finals: Jeremy Dezani vs. Nico Bohny (Booster Draft)](#) [Grand Prix Milan 2014 Semifinals (Booster Draft)](#) [Grand Prix Milan 2014 Quarterfinals (Booster Draft)](#) 
+- [Grand Prix Milan 2014 Finals: Jeremy Dezani vs. Nico Bohny (Booster Draft)](https://www.youtube.com/watch?v=SX7BdAvu_lM)
+- [Grand Prix Milan 2014 Semifinals (Booster Draft)](https://www.youtube.com/watch?v=U1teZpte0dA)
+- [Grand Prix Milan 2014 Quarterfinals (Booster Draft)](https://www.youtube.com/watch?v=LpWqy0pjmr0)
 
 [![](https://i.ormos.uk/c8/62/c8623be1b1d348690ff189183a4b638ad4632c1b05578d746454b7bda20713f8.jpg)](https://twitter.com/search?q=%23gpmilan)
 

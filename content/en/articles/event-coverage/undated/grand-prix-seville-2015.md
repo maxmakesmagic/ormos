@@ -43,15 +43,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 4
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Seville 2015 Finals: Pierre Sommen (Abzan Aggro) vs. Immanuel Gerschenson
-    (U/B Control)'
-  - Grand Prix Seville 2015 Semifinals
-  - Grand Prix Seville 2015 Quarterfinals
-  occurrences: 3
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -354,25 +345,9 @@ See more
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Seville 2015 Finals: Pierre Sommen (Abzan Aggro) vs. Immanuel Gerschenson (U/B Control)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Seville 2015 Finals: Pierre Sommen (Abzan Aggro) vs. Immanuel Gerschenson (U/B Control)
-
-[](http://youtu.be/Nr_HBJxnKIY) 
-
-![Grand Prix Seville 2015 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Seville 2015 Semifinals
-
-[](http://youtu.be/w6eTZ0nnyVE) 
-
-![Grand Prix Seville 2015 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Seville 2015 Quarterfinals
-
-[](http://youtu.be/2RlV5xMgFzI) 
-
-[Grand Prix Seville 2015 Finals: Pierre Sommen (Abzan Aggro) vs. Immanuel Gerschenson (U/B Control)](#) [Grand Prix Seville 2015 Semifinals](#) [Grand Prix Seville 2015 Quarterfinals](#) 
+- [Grand Prix Seville 2015 Finals: Pierre Sommen (Abzan Aggro) vs. Immanuel Gerschenson (U/B Control)](http://youtu.be/Nr_HBJxnKIY)
+- [Grand Prix Seville 2015 Semifinals](http://youtu.be/w6eTZ0nnyVE)
+- [Grand Prix Seville 2015 Quarterfinals](http://youtu.be/2RlV5xMgFzI)
 
 ## TOP 8 DECKLISTS
 

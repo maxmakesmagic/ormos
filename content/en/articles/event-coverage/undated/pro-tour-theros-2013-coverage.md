@@ -50,34 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Pro Tour Theros - Theros Draft Round 1 - (2) Ben Stark vs. Hannes Kerem
-  - Pro Tour Theros - Theros Draft Round 2 - (1) Josh Utter-Leyton vs. Mark Morrison
-  - Pro Tour Theros - Theros Draft Round 3 - (15) Luis Scott-Vargas vs. Christopher
-    Pikula
-  - Pro Tour Theros - Standard Round 4 - Eric Phillips vs. John Larkin
-  - Pro Tour Theros - Standard Round 5 - (HOF) Frank Karsten vs. (HOF) Patrick Chapin
-  - Pro Tour Theros - Standard Round 6 - Paul Rietzl vs. (15) Luis Scott-Vargas
-  - Pro Tour Theros - Standard Round 7 - Jon Stern vs. Lukas Jaklovsky
-  - Pro Tour Theros - Standard Round 8 - Paul Rietzl vs. David Caplan
-  - Pro Tour Theros - Theros Draft Round 9 - (T-25) Samuel Black vs. Paul Rietzl
-  - Pro Tour Theros - Theros Draft Round 10 - (T-25) Ivan Floch vs. Adam Jansen
-  - Pro Tour Theros - Theros Draft Round 11 - Guillaume Wafo-Tapa vs. Christopher
-    Pikula
-  - Pro Tour Theros - Standard Round 12 - (T-25) Samuel Black vs. Makihito Mihara
-  - Pro Tour Theros - Standard Round 13 - Pierre Dagen vs. Matej Zatlkaj
-  - Pro Tour Theros - Standard Round 14 - (HOF) Kai Budde vs. (HOF) Patrick Chapin
-  - Pro Tour Theros - Standard Round 15 - Paul Rietzl vs. Lukas Jaklovsky
-  - Pro Tour Theros - Standard Round 16 - Hao-Shan Huang vs. Christopher Pikula
-  - Pro Tour Theros - Standard Quarterfinals
-  - Pro Tour Theros - Standard Semifinals
-  - Pro Tour Theros - Standard Finals - Jeremy Dezani vs. Pierre Dagen
-  - Pro Tour Theros Preview
-  - Pro Tour Theros Trailer
-  occurrences: 21
 - code: broad_content_selector
 ---
 ## Pro Tour Theros 2013
@@ -1175,133 +1147,27 @@ DAY TWO:   [9](https://web.archive.org/web/20160919035438/http://magic.wizards.
 
 ## Pro Tour Theros
 
-![Pro Tour Theros - Theros Draft Round 1 - (2) Ben Stark vs. Hannes Kerem](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Theros Draft Round 1 - (2) Ben Stark vs. Hannes Kerem
-
-[](https://www.youtube.com/watch?v=5ZMM4SjlzWw) 
-
-![Pro Tour Theros - Theros Draft Round 2 - (1) Josh Utter-Leyton vs. Mark Morrison](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Theros Draft Round 2 - (1) Josh Utter-Leyton vs. Mark Morrison
-
-[](https://www.youtube.com/watch?v=AY924pLoZuY) 
-
-![Pro Tour Theros - Theros Draft Round 3 - (15) Luis Scott-Vargas vs. Christopher Pikula](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Theros Draft Round 3 - (15) Luis Scott-Vargas vs. Christopher Pikula
-
-[](https://www.youtube.com/watch?v=PY0EgCGbBrU) 
-
-![Pro Tour Theros - Standard Round 4 - Eric Phillips vs. John Larkin](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 4 - Eric Phillips vs. John Larkin
-
-[](https://www.youtube.com/watch?v=yskFF1tMGtM) 
-
-![Pro Tour Theros - Standard Round 5 - (HOF) Frank Karsten vs. (HOF) Patrick Chapin](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 5 - (HOF) Frank Karsten vs. (HOF) Patrick Chapin
-
-[](https://www.youtube.com/watch?v=V4CfT9VeNjw) 
-
-![Pro Tour Theros - Standard Round 6 - Paul Rietzl vs. (15) Luis Scott-Vargas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 6 - Paul Rietzl vs. (15) Luis Scott-Vargas
-
-[](https://www.youtube.com/watch?v=xTOsnB1jrg0) 
-
-![Pro Tour Theros - Standard Round 7 - Jon Stern vs. Lukas Jaklovsky](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 7 - Jon Stern vs. Lukas Jaklovsky
-
-[](https://www.youtube.com/watch?v=m8OgbIFE6vA) 
-
-![Pro Tour Theros - Standard Round 8 - Paul Rietzl vs. David Caplan](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 8 - Paul Rietzl vs. David Caplan
-
-[](https://www.youtube.com/watch?v=hnr4pFcz1lY) 
-
-![Pro Tour Theros - Theros Draft Round 9 - (T-25) Samuel Black vs. Paul Rietzl](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Theros Draft Round 9 - (T-25) Samuel Black vs. Paul Rietzl
-
-[](https://www.youtube.com/watch?v=gjtD3gcOpWM) 
-
-![Pro Tour Theros - Theros Draft Round 10 - (T-25) Ivan Floch vs. Adam Jansen](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Theros Draft Round 10 - (T-25) Ivan Floch vs. Adam Jansen
-
-[](https://www.youtube.com/watch?v=5iOlNfJYRPc) 
-
-![Pro Tour Theros - Theros Draft Round 11 - Guillaume Wafo-Tapa vs. Christopher Pikula](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Theros Draft Round 11 - Guillaume Wafo-Tapa vs. Christopher Pikula
-
-[](https://www.youtube.com/watch?v=o_ZxxdbPuOA) 
-
-![Pro Tour Theros - Standard Round 12 - (T-25) Samuel Black vs. Makihito Mihara](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 12 - (T-25) Samuel Black vs. Makihito Mihara
-
-[](https://www.youtube.com/watch?v=gBnpcoFSQ0g) 
-
-![Pro Tour Theros - Standard Round 13 - Pierre Dagen vs. Matej Zatlkaj](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 13 - Pierre Dagen vs. Matej Zatlkaj
-
-[](https://www.youtube.com/watch?v=pgzWS-S0EDQ) 
-
-![Pro Tour Theros - Standard Round 14 - (HOF) Kai Budde vs. (HOF) Patrick Chapin](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 14 - (HOF) Kai Budde vs. (HOF) Patrick Chapin
-
-[](https://www.youtube.com/watch?v=r0yPo29IXlk) 
-
-![Pro Tour Theros - Standard Round 15 - Paul Rietzl vs. Lukas Jaklovsky](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 15 - Paul Rietzl vs. Lukas Jaklovsky
-
-[](https://www.youtube.com/watch?v=ecPiB4-zZ6Q) 
-
-![Pro Tour Theros - Standard Round 16 - Hao-Shan Huang vs. Christopher Pikula](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Round 16 - Hao-Shan Huang vs. Christopher Pikula
-
-[](https://www.youtube.com/watch?v=vcWlx5zzGC8) 
-
-![Pro Tour Theros - Standard Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Quarterfinals
-
-[](https://www.youtube.com/watch?v=Ijo11KIXh2o) 
-
-![Pro Tour Theros - Standard Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Semifinals
-
-[](https://www.youtube.com/watch?v=IzeLm8aCzxw) 
-
-![Pro Tour Theros - Standard Finals - Jeremy Dezani vs. Pierre Dagen](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros - Standard Finals - Jeremy Dezani vs. Pierre Dagen
-
-[](https://www.youtube.com/watch?v=Uz7yA_YhN00) 
-
-![Pro Tour Theros Preview](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros Preview
-
-[](https://www.youtube.com/watch?v=2dZXhSqNM2U) 
-
-![Pro Tour Theros Trailer](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Theros Trailer
-
-[](https://www.youtube.com/watch?v=gdJbrz1Zjew) 
-
-[Pro Tour Theros - Theros Draft Round 1 - (2) Ben Stark vs. Hannes Kerem](#) [Pro Tour Theros - Theros Draft Round 2 - (1) Josh Utter-Leyton vs. Mark Morrison](#) [Pro Tour Theros - Theros Draft Round 3 - (15) Luis Scott-Vargas vs. Christopher Pikula](#) [Pro Tour Theros - Standard Round 4 - Eric Phillips vs. John Larkin](#) [Pro Tour Theros - Standard Round 5 - (HOF) Frank Karsten vs. (HOF) Patrick Chapin](#) [Pro Tour Theros - Standard Round 6 - Paul Rietzl vs. (15) Luis Scott-Vargas](#) [Pro Tour Theros - Standard Round 7 - Jon Stern vs. Lukas Jaklovsky](#) [Pro Tour Theros - Standard Round 8 - Paul Rietzl vs. David Caplan](#) [Pro Tour Theros - Theros Draft Round 9 - (T-25) Samuel Black vs. Paul Rietzl](#) [Pro Tour Theros - Theros Draft Round 10 - (T-25) Ivan Floch vs. Adam Jansen](#) [Pro Tour Theros - Theros Draft Round 11 - Guillaume Wafo-Tapa vs. Christopher Pikula](#) [Pro Tour Theros - Standard Round 12 - (T-25) Samuel Black vs. Makihito Mihara](#) [Pro Tour Theros - Standard Round 13 - Pierre Dagen vs. Matej Zatlkaj](#) [Pro Tour Theros - Standard Round 14 - (HOF) Kai Budde vs. (HOF) Patrick Chapin](#) [Pro Tour Theros - Standard Round 15 - Paul Rietzl vs. Lukas Jaklovsky](#) [Pro Tour Theros - Standard Round 16 - Hao-Shan Huang vs. Christopher Pikula](#) [Pro Tour Theros - Standard Quarterfinals](#) [Pro Tour Theros - Standard Semifinals](#) [Pro Tour Theros - Standard Finals - Jeremy Dezani vs. Pierre Dagen](#) [Pro Tour Theros Preview](#) [Pro Tour Theros Trailer](#) 
+- [Pro Tour Theros - Theros Draft Round 1 - (2) Ben Stark vs. Hannes Kerem](https://www.youtube.com/watch?v=5ZMM4SjlzWw)
+- [Pro Tour Theros - Theros Draft Round 2 - (1) Josh Utter-Leyton vs. Mark Morrison](https://www.youtube.com/watch?v=AY924pLoZuY)
+- [Pro Tour Theros - Theros Draft Round 3 - (15) Luis Scott-Vargas vs. Christopher Pikula](https://www.youtube.com/watch?v=PY0EgCGbBrU)
+- [Pro Tour Theros - Standard Round 4 - Eric Phillips vs. John Larkin](https://www.youtube.com/watch?v=yskFF1tMGtM)
+- [Pro Tour Theros - Standard Round 5 - (HOF) Frank Karsten vs. (HOF) Patrick Chapin](https://www.youtube.com/watch?v=V4CfT9VeNjw)
+- [Pro Tour Theros - Standard Round 6 - Paul Rietzl vs. (15) Luis Scott-Vargas](https://www.youtube.com/watch?v=xTOsnB1jrg0)
+- [Pro Tour Theros - Standard Round 7 - Jon Stern vs. Lukas Jaklovsky](https://www.youtube.com/watch?v=m8OgbIFE6vA)
+- [Pro Tour Theros - Standard Round 8 - Paul Rietzl vs. David Caplan](https://www.youtube.com/watch?v=hnr4pFcz1lY)
+- [Pro Tour Theros - Theros Draft Round 9 - (T-25) Samuel Black vs. Paul Rietzl](https://www.youtube.com/watch?v=gjtD3gcOpWM)
+- [Pro Tour Theros - Theros Draft Round 10 - (T-25) Ivan Floch vs. Adam Jansen](https://www.youtube.com/watch?v=5iOlNfJYRPc)
+- [Pro Tour Theros - Theros Draft Round 11 - Guillaume Wafo-Tapa vs. Christopher Pikula](https://www.youtube.com/watch?v=o_ZxxdbPuOA)
+- [Pro Tour Theros - Standard Round 12 - (T-25) Samuel Black vs. Makihito Mihara](https://www.youtube.com/watch?v=gBnpcoFSQ0g)
+- [Pro Tour Theros - Standard Round 13 - Pierre Dagen vs. Matej Zatlkaj](https://www.youtube.com/watch?v=pgzWS-S0EDQ)
+- [Pro Tour Theros - Standard Round 14 - (HOF) Kai Budde vs. (HOF) Patrick Chapin](https://www.youtube.com/watch?v=r0yPo29IXlk)
+- [Pro Tour Theros - Standard Round 15 - Paul Rietzl vs. Lukas Jaklovsky](https://www.youtube.com/watch?v=ecPiB4-zZ6Q)
+- [Pro Tour Theros - Standard Round 16 - Hao-Shan Huang vs. Christopher Pikula](https://www.youtube.com/watch?v=vcWlx5zzGC8)
+- [Pro Tour Theros - Standard Quarterfinals](https://www.youtube.com/watch?v=Ijo11KIXh2o)
+- [Pro Tour Theros - Standard Semifinals](https://www.youtube.com/watch?v=IzeLm8aCzxw)
+- [Pro Tour Theros - Standard Finals - Jeremy Dezani vs. Pierre Dagen](https://www.youtube.com/watch?v=Uz7yA_YhN00)
+- [Pro Tour Theros Preview](https://www.youtube.com/watch?v=2dZXhSqNM2U)
+- [Pro Tour Theros Trailer](https://www.youtube.com/watch?v=gdJbrz1Zjew)
 
 ## FULL COVERAGE ARCHIVE
 

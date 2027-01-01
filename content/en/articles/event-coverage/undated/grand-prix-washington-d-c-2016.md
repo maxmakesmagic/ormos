@@ -50,17 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Washington D.C. Finals: Hron vs. Martell'
-  - 'Grand Prix Washington D.C. Finals Draft: Hron and Hoaen'
-  - Spotlight on the Grand Prix D.C. Champions
-  - Spotlight on Side Events at Grand Prix D.C.
-  - 'Spotlight on Team Magic: The Amateuring'
-  - Spotlight on Team Scottsdale Foundation
-  occurrences: 6
 - code: broad_content_selector
 ---
 ## GRAND PRIX WASHINGTON D.C. 2016
@@ -816,43 +805,12 @@ Nass/Wilson/Pardee
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Washington D.C. Finals: Hron vs. Martell](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Washington D.C. Finals: Hron vs. Martell
-
-[](https://youtu.be/_kcdVjgN32s) 
-
-![Grand Prix Washington D.C. Finals Draft: Hron and Hoaen](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Washington D.C. Finals Draft: Hron and Hoaen
-
-[](https://youtu.be/p7Xmmfrw4QA) 
-
-![Spotlight on the Grand Prix D.C. Champions](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Spotlight on the Grand Prix D.C. Champions
-
-[](https://youtu.be/oZ3msKLlpYc) 
-
-![Spotlight on Side Events at Grand Prix D.C.](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Spotlight on Side Events at Grand Prix D.C.
-
-[](https://youtu.be/71p7eEHzSEk) 
-
-![Spotlight on Team Magic: The Amateuring](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Spotlight on Team Magic: The Amateuring
-
-[](https://youtu.be/uAIRGyen-R4) 
-
-![Spotlight on Team Scottsdale Foundation](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Spotlight on Team Scottsdale Foundation
-
-[](https://youtu.be/C9ew4czgd-A) 
-
-[Grand Prix Washington D.C. Finals: Hron vs. Martell](#) [Grand Prix Washington D.C. Finals Draft: Hron and Hoaen](#) [Spotlight on the Grand Prix D.C. Champions](#) [Spotlight on Side Events at Grand Prix D.C.](#) [Spotlight on Team Magic: The Amateuring](#) [Spotlight on Team Scottsdale Foundation](#) 
+- [Grand Prix Washington D.C. Finals: Hron vs. Martell](https://youtu.be/_kcdVjgN32s)
+- [Grand Prix Washington D.C. Finals Draft: Hron and Hoaen](https://youtu.be/p7Xmmfrw4QA)
+- [Spotlight on the Grand Prix D.C. Champions](https://youtu.be/oZ3msKLlpYc)
+- [Spotlight on Side Events at Grand Prix D.C.](https://youtu.be/71p7eEHzSEk)
+- [Spotlight on Team Magic: The Amateuring](https://youtu.be/uAIRGyen-R4)
+- [Spotlight on Team Scottsdale Foundation](https://youtu.be/C9ew4czgd-A)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

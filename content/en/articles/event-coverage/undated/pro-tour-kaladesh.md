@@ -50,64 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Pro Tour Kaladesh Curtain Call
-  - 'Pro Tour Kaladesh Finals: Shota Yasooka vs. Carlos Romao'
-  - 'Pro Tour Kaladesh Semifinals: Shota Yasooka vs. Ben Hull'
-  - 'Pro Tour Kaladesh Semifinals: Makis Matsoukas vs. Carlos Romao'
-  - Pro Tour Kaladesh Quarterfinals, Stage 2
-  - 2016 Pro Tour Hall of Fame Induction Ceremony
-  - 'Magic the Gathering Hall of Fame: Yuuya Watanabe'
-  - 'Magic the Gathering Hall of Fame: Owen Turtenwald'
-  - 'Pro Tour Kaladesh Inside R&D: The Mechanics of Kaladesh'
-  - Pro Tour Kaladesh Top 8 Opening and Quarterfinals, Stage 1
-  - Pro Tour Kaladesh Day 2 Curtain Call
-  - 'Pro Tour Kaladesh Round 16 (Standard): Tyler Hill vs. Carlos Romao (Plus Top
-    8 Announcement)'
-  - 'Pro Tour Kaladesh Open House: Kaladesh first Impressions, Constructed'
-  - 'Pro Tour Kaladesh Round 15 (Standard): Shota Yasooka vs. Reid Duke'
-  - 'Pro Tour Kaladesh Open House with East West Bowl: Kaladesh Limited First Impressions'
-  - 'Pro Tour Kaladesh Deck Tech with Matt Nass: Temur Aetherworks *Top 8*'
-  - 'Pro Tour Kaladesh Round 14 (Standard): Lee Shi Tian vs. Raphael Levy'
-  - 'Pro Tour Kaladesh Round 13 (Standard): Oliver Polak-Rottmann vs. Pierre Dagen'
-  - 'Pro Tour Kaladesh Deck Tech with Frank Karsten: Mardu Vehicles'
-  - 'Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control'
-  - 'Pro Tour Kaladesh Round 12 (Standard): Lee Shi Tian vs. Kentaro Yamamoto'
-  - Pro Tour Kaladesh Standard Review with Luis Scott-Vargas
-  - 'Pro Tour Kaladesh Round 11 (Draft): Owen Turtenwald vs. Martin Muller'
-  - 'Pro Tour Kaladesh Round 10 (Draft): Shota Yasooka vs. Reid Duke'
-  - 'Enter the Battlefield: Roanoke (Part 2)'
-  - 'Pro Tour Kaladesh Inside R&D: Characters & Story of Kaladesh'
-  - Pro Tour Kaladesh Draft Viewer with Reid Duke
-  - 'Pro Tour Kaladesh Round 9 (Draft): Shota Yasooka vs. Eric Froehlic'
-  - Pro Tour Kaladesh Draft Review with Luis Scott-Vargas
-  - 'Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 2)'
-  - 'Pro Tour Kaladesh Feature Draft: Eric Froehlich'
-  - 'Pro Tour Kaladesh: Day 2 Opening and Live Draft with Shota Yasooka'
-  - 'Pro Tour Kaladesh Round 8 (Standard): Eric Froehlich vs. Matteo Moure'
-  - Pro Tour Kaladesh Day 1 Curtain Call
-  - 'Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 1)'
-  - 'Pro Tour Kaladesh Round 7 (Standard): Carlos Romao vs. Reid Duke'
-  - 'Pro Tour Kaladesh Deck Tech with Christian Calcano: White-Blue Flash'
-  - 'Pro Tour Kaladesh: Inside R&D, the World of Kaladesh'
-  - 'Pro Tour Kaladesh Round 6 (Standard): Patrick Cox vs. Brian Kibler'
-  - 'Pro Tour Kaladesh Deck Tech with Chris Bothelho: Jeskai Control'
-  - 'Pro Tour Kaladesh Round 5 (Standard): Pierre Dagen vs. Raphael Levy'
-  - 'Pro Tour Kaladesh Round 4 (Standard): Martin Muller vs. Shota Yasooka'
-  - 'Pro Tour Kaladesh Deck Tech with Willy Edel: Red-Green Pummeler'
-  - 'Pro Tour Kaladesh Round 3 (Draft): Craig Wescoe vs. Martin Dang'
-  - 'Enter the Battlefield: Roanoke (Part 1)'
-  - 'Pro Tour Kaladesh Round 2 (Draft): Brian Kibler vs. Ondrej Strasky'
-  - Pro Tour Kaladesh Standard Preview with Luis Scott-Vargas
-  - Pro Tour Kaladesh Feature Draft Paulo Vitor Damo Da Rosa
-  - 'Pro Tour Kaladesh: Marcio Carvalho vs. Fernando Aguilar'
-  - 'Pro Tour Kaladesh: Kaladesh Draft Archetypes (Part 1)'
-  - Pro Tour Kaladesh Draft Viewer with Tom Martell
-  - Pro Tour Kaladesh Preview
-  occurrences: 52
 - code: broad_content_selector
 ---
 ## Pro Tour Kaladesh
@@ -1442,319 +1384,58 @@ Joey Manner
 
 ## Video Playlist
 
-![Pro Tour Kaladesh Curtain Call](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Curtain Call
-
-[](https://www.youtube.com/watch?v=WvFULVpEN9g&feature=youtu.be) 
-
-![Pro Tour Kaladesh Finals: Shota Yasooka vs. Carlos Romao](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Finals: Shota Yasooka vs. Carlos Romao
-
-[](https://www.youtube.com/watch?v=Z6TYApKT1Q4&feature=youtu.be) 
-
-![Pro Tour Kaladesh Semifinals: Shota Yasooka vs. Ben Hull](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Semifinals: Shota Yasooka vs. Ben Hull
-
-[](https://www.youtube.com/watch?v=DjydfkViUb4&feature=youtu.be) 
-
-![Pro Tour Kaladesh Semifinals: Makis Matsoukas vs. Carlos Romao](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Semifinals: Makis Matsoukas vs. Carlos Romao
-
-[](https://www.youtube.com/watch?v=vu483bNZlSw&feature=youtu.be) 
-
-![Pro Tour Kaladesh Quarterfinals, Stage 2](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Quarterfinals, Stage 2
-
-[](https://www.youtube.com/watch?v=9qWLyn5sMG0&feature=youtu.be) 
-
-![2016 Pro Tour Hall of Fame Induction Ceremony](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2016 Pro Tour Hall of Fame Induction Ceremony
-
-[](https://www.youtube.com/watch?v=8XyWN3KxxYs&feature=youtu.be) 
-
-![Magic the Gathering Hall of Fame: Yuuya Watanabe](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Magic the Gathering Hall of Fame: Yuuya Watanabe
-
-[](https://www.youtube.com/watch?v=ssLgE_g3Ad4&feature=youtu.be) 
-
-![Magic the Gathering Hall of Fame: Owen Turtenwald](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Magic the Gathering Hall of Fame: Owen Turtenwald
-
-[](https://www.youtube.com/watch?v=6REwEByoCf0&feature=youtu.be) 
-
-![Pro Tour Kaladesh Inside R&D: The Mechanics of Kaladesh](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Inside R&D: The Mechanics of Kaladesh
-
-[](https://www.youtube.com/watch?v=-sidVBDj2yA&feature=youtu.be) 
-
-![Pro Tour Kaladesh Top 8 Opening and Quarterfinals, Stage 1](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Top 8 Opening and Quarterfinals, Stage 1
-
-[](https://www.youtube.com/watch?v=lxTfTdfyuKM&feature=youtu.be) 
-
-![Pro Tour Kaladesh Day 2 Curtain Call](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Day 2 Curtain Call
-
-[](https://www.youtube.com/watch?v=rolGJh87L9s&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 16 (Standard): Tyler Hill vs. Carlos Romao (Plus Top 8 Announcement)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 16 (Standard): Tyler Hill vs. Carlos Romao (Plus Top 8 Announcement)
-
-[](https://www.youtube.com/watch?v=qagfnGMKdRc) 
-
-![Pro Tour Kaladesh Open House: Kaladesh first Impressions, Constructed](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Open House: Kaladesh first Impressions, Constructed
-
-[](https://www.youtube.com/watch?v=j8KXWsIQV0g&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 15 (Standard): Shota Yasooka vs. Reid Duke](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 15 (Standard): Shota Yasooka vs. Reid Duke
-
-[](https://www.youtube.com/watch?v=qjwJ0yYvjfk&feature=youtu.be) 
-
-![Pro Tour Kaladesh Open House with East West Bowl: Kaladesh Limited First Impressions](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Open House with East West Bowl: Kaladesh Limited First Impressions
-
-[](https://www.youtube.com/watch?v=nZm2HInYL3U&feature=youtu.be) 
-
-![Pro Tour Kaladesh Deck Tech with Matt Nass: Temur Aetherworks *Top 8*](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Deck Tech with Matt Nass: Temur Aetherworks \*Top 8\*
-
-[](https://www.youtube.com/watch?v=S90b91htuyQ&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 14 (Standard): Lee Shi Tian vs. Raphael Levy](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 14 (Standard): Lee Shi Tian vs. Raphael Levy
-
-[](https://www.youtube.com/watch?v=VuulnD2Bm0I&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 13 (Standard): Oliver Polak-Rottmann vs. Pierre Dagen](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 13 (Standard): Oliver Polak-Rottmann vs. Pierre Dagen
-
-[](https://www.youtube.com/watch?v=Yysv0SJ7N5U&feature=youtu.be) 
-
-![Pro Tour Kaladesh Deck Tech with Frank Karsten: Mardu Vehicles](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Deck Tech with Frank Karsten: Mardu Vehicles
-
-[](https://www.youtube.com/watch?v=KbshABI7eAM&feature=youtu.be) 
-
-![Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control
-
-[](https://www.youtube.com/watch?v=9DDyJRetX_0&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 12 (Standard): Lee Shi Tian vs. Kentaro Yamamoto](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 12 (Standard): Lee Shi Tian vs. Kentaro Yamamoto
-
-[](https://www.youtube.com/watch?v=zIs11RrKBAk&feature=youtu.be) 
-
-![Pro Tour Kaladesh Standard Review with Luis Scott-Vargas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Standard Review with Luis Scott-Vargas
-
-[](https://www.youtube.com/watch?v=29FyCY5nApE&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 11 (Draft): Owen Turtenwald vs. Martin Muller](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 11 (Draft): Owen Turtenwald vs. Martin Muller
-
-[](https://www.youtube.com/watch?v=WlirQEgsMJw&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 10 (Draft): Shota Yasooka vs. Reid Duke](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 10 (Draft): Shota Yasooka vs. Reid Duke
-
-[](https://www.youtube.com/watch?v=faW2w6Bq0Rk&feature=youtu.be) 
-
-![Enter the Battlefield: Roanoke (Part 2)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Enter the Battlefield: Roanoke (Part 2)
-
-[](https://www.youtube.com/watch?v=kg2TdBGOtcY&feature=youtu.be) 
-
-![Pro Tour Kaladesh Inside R&D: Characters & Story of Kaladesh](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Inside R&D: Characters & Story of Kaladesh
-
-[](https://www.youtube.com/watch?v=u5o-XMnp_TU&feature=youtu.be) 
-
-![Pro Tour Kaladesh Draft Viewer with Reid Duke](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Draft Viewer with Reid Duke
-
-[](https://www.youtube.com/watch?v=yB1Nf3D4xJI) 
-
-![Pro Tour Kaladesh Round 9 (Draft): Shota Yasooka vs. Eric Froehlic](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 9 (Draft): Shota Yasooka vs. Eric Froehlic
-
-[](https://www.youtube.com/watch?v=DnVx0LW9eoo) 
-
-![Pro Tour Kaladesh Draft Review with Luis Scott-Vargas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Draft Review with Luis Scott-Vargas
-
-[](https://www.youtube.com/watch?v=J9Uazn2YUrE) 
-
-![Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 2)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 2)
-
-[](https://www.youtube.com/watch?v=C4FJJyk6_Lw) 
-
-![Pro Tour Kaladesh Feature Draft: Eric Froehlich](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Feature Draft: Eric Froehlich
-
-[](https://youtu.be/jUZEegeail0) 
-
-![Pro Tour Kaladesh: Day 2 Opening and Live Draft with Shota Yasooka](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh: Day 2 Opening and Live Draft with Shota Yasooka
-
-[](https://youtu.be/ofdShcymA3Q) 
-
-![Pro Tour Kaladesh Round 8 (Standard): Eric Froehlich vs. Matteo Moure](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 8 (Standard): Eric Froehlich vs. Matteo Moure
-
-[](https://www.youtube.com/watch?v=FqgYWEY9YPg) 
-
-![Pro Tour Kaladesh Day 1 Curtain Call](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Day 1 Curtain Call
-
-[](https://www.youtube.com/watch?v=krG2PkNkz_A&feature=youtu.be) 
-
-![Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 1)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 1)
-
-[](https://www.youtube.com/watch?v=HRuxHHZIbKQ&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 7 (Standard): Carlos Romao vs. Reid Duke](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 7 (Standard): Carlos Romao vs. Reid Duke
-
-[](https://www.youtube.com/watch?v=cKPaR2uSpPk&feature=youtu.be) 
-
-![Pro Tour Kaladesh Deck Tech with Christian Calcano: White-Blue Flash](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Deck Tech with Christian Calcano: White-Blue Flash
-
-[](https://www.youtube.com/watch?v=ZoHUZZmzyG4&feature=youtu.be) 
-
-![Pro Tour Kaladesh: Inside R&D, the World of Kaladesh](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh: Inside R&D, the World of Kaladesh
-
-[](https://www.youtube.com/watch?v=uiEbFdy7_6g&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 6 (Standard): Patrick Cox vs. Brian Kibler](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 6 (Standard): Patrick Cox vs. Brian Kibler
-
-[](https://www.youtube.com/watch?v=2SoY02aIqyk) 
-
-![Pro Tour Kaladesh Deck Tech with Chris Bothelho: Jeskai Control](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Deck Tech with Chris Bothelho: Jeskai Control
-
-[](https://www.youtube.com/watch?v=fdGfpa-sZcw) 
-
-![Pro Tour Kaladesh Round 5 (Standard): Pierre Dagen vs. Raphael Levy](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 5 (Standard): Pierre Dagen vs. Raphael Levy
-
-[](https://www.youtube.com/watch?v=xBzkzrHoDoI) 
-
-![Pro Tour Kaladesh Round 4 (Standard): Martin Muller vs. Shota Yasooka](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 4 (Standard): Martin Muller vs. Shota Yasooka
-
-[](https://www.youtube.com/watch?v=1YmpkOpJKEg&feature=youtu.be) 
-
-![Pro Tour Kaladesh Deck Tech with Willy Edel: Red-Green Pummeler](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Deck Tech with Willy Edel: Red-Green Pummeler
-
-[](https://www.youtube.com/watch?v=k45EflBBLl4&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 3 (Draft): Craig Wescoe vs. Martin Dang](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 3 (Draft): Craig Wescoe vs. Martin Dang
-
-[](https://www.youtube.com/watch?v=1IAYumhf_YA&feature=youtu.be) 
-
-![Enter the Battlefield: Roanoke (Part 1)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Enter the Battlefield: Roanoke (Part 1)
-
-[](https://www.youtube.com/watch?v=P6yRHqoG9EQ&feature=youtu.be) 
-
-![Pro Tour Kaladesh Round 2 (Draft): Brian Kibler vs. Ondrej Strasky](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Round 2 (Draft): Brian Kibler vs. Ondrej Strasky
-
-[](https://www.youtube.com/watch?v=B0_r34Xq588&feature=youtu.be) 
-
-![Pro Tour Kaladesh Standard Preview with Luis Scott-Vargas](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Standard Preview with Luis Scott-Vargas
-
-[](https://www.youtube.com/watch?v=u4WFdL2tx34&feature=youtu.be) 
-
-![Pro Tour Kaladesh Feature Draft Paulo Vitor Damo Da Rosa](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Feature Draft Paulo Vitor Damo Da Rosa
-
-[](https://www.youtube.com/watch?v=x5j_T9vsSLE) 
-
-![Pro Tour Kaladesh: Marcio Carvalho vs. Fernando Aguilar](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh: Marcio Carvalho vs. Fernando Aguilar
-
-[](https://www.youtube.com/watch?v=cu2FqjP2mSk) 
-
-![Pro Tour Kaladesh: Kaladesh Draft Archetypes (Part 1)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh: Kaladesh Draft Archetypes (Part 1)
-
-[](https://www.youtube.com/watch?v=G4BVUwfRWck) 
-
-![Pro Tour Kaladesh Draft Viewer with Tom Martell](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Draft Viewer with Tom Martell
-
-[](https://www.youtube.com/watch?v=ELlAzxkGb_E) 
-
-![Pro Tour Kaladesh Preview](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour Kaladesh Preview
-
-[](https://www.youtube.com/watch?v=1nttK-E_DB0) 
-
-[Pro Tour Kaladesh Curtain Call](#) [Pro Tour Kaladesh Finals: Shota Yasooka vs. Carlos Romao](#) [Pro Tour Kaladesh Semifinals: Shota Yasooka vs. Ben Hull](#) [Pro Tour Kaladesh Semifinals: Makis Matsoukas vs. Carlos Romao](#) [Pro Tour Kaladesh Quarterfinals, Stage 2](#) [2016 Pro Tour Hall of Fame Induction Ceremony](#) [Magic the Gathering Hall of Fame: Yuuya Watanabe](#) [Magic the Gathering Hall of Fame: Owen Turtenwald](#) [Pro Tour Kaladesh Inside R&D: The Mechanics of Kaladesh](#) [Pro Tour Kaladesh Top 8 Opening and Quarterfinals, Stage 1](#) [Pro Tour Kaladesh Day 2 Curtain Call](#) [Pro Tour Kaladesh Round 16 (Standard): Tyler Hill vs. Carlos Romao (Plus Top 8 Announcement)](#) [Pro Tour Kaladesh Open House: Kaladesh first Impressions, Constructed](#) [Pro Tour Kaladesh Round 15 (Standard): Shota Yasooka vs. Reid Duke](#) [Pro Tour Kaladesh Open House with East West Bowl: Kaladesh Limited First Impressions](#) [Pro Tour Kaladesh Deck Tech with Matt Nass: Temur Aetherworks \*Top 8\*](#) [Pro Tour Kaladesh Round 14 (Standard): Lee Shi Tian vs. Raphael Levy](#) [Pro Tour Kaladesh Round 13 (Standard): Oliver Polak-Rottmann vs. Pierre Dagen](#) [Pro Tour Kaladesh Deck Tech with Frank Karsten: Mardu Vehicles](#) [Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control](#) [Pro Tour Kaladesh Round 12 (Standard): Lee Shi Tian vs. Kentaro Yamamoto](#) [Pro Tour Kaladesh Standard Review with Luis Scott-Vargas](#) [Pro Tour Kaladesh Round 11 (Draft): Owen Turtenwald vs. Martin Muller](#) [Pro Tour Kaladesh Round 10 (Draft): Shota Yasooka vs. Reid Duke](#) [Enter the Battlefield: Roanoke (Part 2)](#) [Pro Tour Kaladesh Inside R&D: Characters & Story of Kaladesh](#) [Pro Tour Kaladesh Draft Viewer with Reid Duke](#) [Pro Tour Kaladesh Round 9 (Draft): Shota Yasooka vs. Eric Froehlic](#) [Pro Tour Kaladesh Draft Review with Luis Scott-Vargas](#) [Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 2)](#) [Pro Tour Kaladesh Feature Draft: Eric Froehlich](#) [Pro Tour Kaladesh: Day 2 Opening and Live Draft with Shota Yasooka](#) [Pro Tour Kaladesh Round 8 (Standard): Eric Froehlich vs. Matteo Moure](#) [Pro Tour Kaladesh Day 1 Curtain Call](#) [Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 1)](#) [Pro Tour Kaladesh Round 7 (Standard): Carlos Romao vs. Reid Duke](#) [Pro Tour Kaladesh Deck Tech with Christian Calcano: White-Blue Flash](#) [Pro Tour Kaladesh: Inside R&D, the World of Kaladesh](#) [Pro Tour Kaladesh Round 6 (Standard): Patrick Cox vs. Brian Kibler](#) [Pro Tour Kaladesh Deck Tech with Chris Bothelho: Jeskai Control](#) [Pro Tour Kaladesh Round 5 (Standard): Pierre Dagen vs. Raphael Levy](#) [Pro Tour Kaladesh Round 4 (Standard): Martin Muller vs. Shota Yasooka](#) [Pro Tour Kaladesh Deck Tech with Willy Edel: Red-Green Pummeler](#) [Pro Tour Kaladesh Round 3 (Draft): Craig Wescoe vs. Martin Dang](#) [Enter the Battlefield: Roanoke (Part 1)](#) [Pro Tour Kaladesh Round 2 (Draft): Brian Kibler vs. Ondrej Strasky](#) [Pro Tour Kaladesh Standard Preview with Luis Scott-Vargas](#) [Pro Tour Kaladesh Feature Draft Paulo Vitor Damo Da Rosa](#) [Pro Tour Kaladesh: Marcio Carvalho vs. Fernando Aguilar](#) [Pro Tour Kaladesh: Kaladesh Draft Archetypes (Part 1)](#) [Pro Tour Kaladesh Draft Viewer with Tom Martell](#) [Pro Tour Kaladesh Preview](#) 
+- [Pro Tour Kaladesh Curtain Call](https://www.youtube.com/watch?v=WvFULVpEN9g&feature=youtu.be)
+- [Pro Tour Kaladesh Finals: Shota Yasooka vs. Carlos Romao](https://www.youtube.com/watch?v=Z6TYApKT1Q4&feature=youtu.be)
+- [Pro Tour Kaladesh Semifinals: Shota Yasooka vs. Ben Hull](https://www.youtube.com/watch?v=DjydfkViUb4&feature=youtu.be)
+- [Pro Tour Kaladesh Semifinals: Makis Matsoukas vs. Carlos Romao](https://www.youtube.com/watch?v=vu483bNZlSw&feature=youtu.be)
+- [Pro Tour Kaladesh Quarterfinals, Stage 2](https://www.youtube.com/watch?v=9qWLyn5sMG0&feature=youtu.be)
+- [2016 Pro Tour Hall of Fame Induction Ceremony](https://www.youtube.com/watch?v=8XyWN3KxxYs&feature=youtu.be)
+- [Magic the Gathering Hall of Fame: Yuuya Watanabe](https://www.youtube.com/watch?v=ssLgE_g3Ad4&feature=youtu.be)
+- [Magic the Gathering Hall of Fame: Owen Turtenwald](https://www.youtube.com/watch?v=6REwEByoCf0&feature=youtu.be)
+- [Pro Tour Kaladesh Inside R&D: The Mechanics of Kaladesh](https://www.youtube.com/watch?v=-sidVBDj2yA&feature=youtu.be)
+- [Pro Tour Kaladesh Top 8 Opening and Quarterfinals, Stage 1](https://www.youtube.com/watch?v=lxTfTdfyuKM&feature=youtu.be)
+- [Pro Tour Kaladesh Day 2 Curtain Call](https://www.youtube.com/watch?v=rolGJh87L9s&feature=youtu.be)
+- [Pro Tour Kaladesh Round 16 (Standard): Tyler Hill vs. Carlos Romao (Plus Top 8 Announcement)](https://www.youtube.com/watch?v=qagfnGMKdRc)
+- [Pro Tour Kaladesh Open House: Kaladesh first Impressions, Constructed](https://www.youtube.com/watch?v=j8KXWsIQV0g&feature=youtu.be)
+- [Pro Tour Kaladesh Round 15 (Standard): Shota Yasooka vs. Reid Duke](https://www.youtube.com/watch?v=qjwJ0yYvjfk&feature=youtu.be)
+- [Pro Tour Kaladesh Open House with East West Bowl: Kaladesh Limited First Impressions](https://www.youtube.com/watch?v=nZm2HInYL3U&feature=youtu.be)
+- [Pro Tour Kaladesh Deck Tech with Matt Nass: Temur Aetherworks \*Top 8\*](https://www.youtube.com/watch?v=S90b91htuyQ&feature=youtu.be)
+- [Pro Tour Kaladesh Round 14 (Standard): Lee Shi Tian vs. Raphael Levy](https://www.youtube.com/watch?v=VuulnD2Bm0I&feature=youtu.be)
+- [Pro Tour Kaladesh Round 13 (Standard): Oliver Polak-Rottmann vs. Pierre Dagen](https://www.youtube.com/watch?v=Yysv0SJ7N5U&feature=youtu.be)
+- [Pro Tour Kaladesh Deck Tech with Frank Karsten: Mardu Vehicles](https://www.youtube.com/watch?v=KbshABI7eAM&feature=youtu.be)
+- [Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control](https://www.youtube.com/watch?v=9DDyJRetX_0&feature=youtu.be)
+- [Pro Tour Kaladesh Round 12 (Standard): Lee Shi Tian vs. Kentaro Yamamoto](https://www.youtube.com/watch?v=zIs11RrKBAk&feature=youtu.be)
+- [Pro Tour Kaladesh Standard Review with Luis Scott-Vargas](https://www.youtube.com/watch?v=29FyCY5nApE&feature=youtu.be)
+- [Pro Tour Kaladesh Round 11 (Draft): Owen Turtenwald vs. Martin Muller](https://www.youtube.com/watch?v=WlirQEgsMJw&feature=youtu.be)
+- [Pro Tour Kaladesh Round 10 (Draft): Shota Yasooka vs. Reid Duke](https://www.youtube.com/watch?v=faW2w6Bq0Rk&feature=youtu.be)
+- [Enter the Battlefield: Roanoke (Part 2)](https://www.youtube.com/watch?v=kg2TdBGOtcY&feature=youtu.be)
+- [Pro Tour Kaladesh Inside R&D: Characters & Story of Kaladesh](https://www.youtube.com/watch?v=u5o-XMnp_TU&feature=youtu.be)
+- [Pro Tour Kaladesh Draft Viewer with Reid Duke](https://www.youtube.com/watch?v=yB1Nf3D4xJI)
+- [Pro Tour Kaladesh Round 9 (Draft): Shota Yasooka vs. Eric Froehlic](https://www.youtube.com/watch?v=DnVx0LW9eoo)
+- [Pro Tour Kaladesh Draft Review with Luis Scott-Vargas](https://www.youtube.com/watch?v=J9Uazn2YUrE)
+- [Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 2)](https://www.youtube.com/watch?v=C4FJJyk6_Lw)
+- [Pro Tour Kaladesh Feature Draft: Eric Froehlich](https://youtu.be/jUZEegeail0)
+- [Pro Tour Kaladesh: Day 2 Opening and Live Draft with Shota Yasooka](https://youtu.be/ofdShcymA3Q)
+- [Pro Tour Kaladesh Round 8 (Standard): Eric Froehlich vs. Matteo Moure](https://www.youtube.com/watch?v=FqgYWEY9YPg)
+- [Pro Tour Kaladesh Day 1 Curtain Call](https://www.youtube.com/watch?v=krG2PkNkz_A&feature=youtu.be)
+- [Pro Tour Kaladesh Open House: East West Bowl, New Faces, Old Friends (Part 1)](https://www.youtube.com/watch?v=HRuxHHZIbKQ&feature=youtu.be)
+- [Pro Tour Kaladesh Round 7 (Standard): Carlos Romao vs. Reid Duke](https://www.youtube.com/watch?v=cKPaR2uSpPk&feature=youtu.be)
+- [Pro Tour Kaladesh Deck Tech with Christian Calcano: White-Blue Flash](https://www.youtube.com/watch?v=ZoHUZZmzyG4&feature=youtu.be)
+- [Pro Tour Kaladesh: Inside R&D, the World of Kaladesh](https://www.youtube.com/watch?v=uiEbFdy7_6g&feature=youtu.be)
+- [Pro Tour Kaladesh Round 6 (Standard): Patrick Cox vs. Brian Kibler](https://www.youtube.com/watch?v=2SoY02aIqyk)
+- [Pro Tour Kaladesh Deck Tech with Chris Bothelho: Jeskai Control](https://www.youtube.com/watch?v=fdGfpa-sZcw)
+- [Pro Tour Kaladesh Round 5 (Standard): Pierre Dagen vs. Raphael Levy](https://www.youtube.com/watch?v=xBzkzrHoDoI)
+- [Pro Tour Kaladesh Round 4 (Standard): Martin Muller vs. Shota Yasooka](https://www.youtube.com/watch?v=1YmpkOpJKEg&feature=youtu.be)
+- [Pro Tour Kaladesh Deck Tech with Willy Edel: Red-Green Pummeler](https://www.youtube.com/watch?v=k45EflBBLl4&feature=youtu.be)
+- [Pro Tour Kaladesh Round 3 (Draft): Craig Wescoe vs. Martin Dang](https://www.youtube.com/watch?v=1IAYumhf_YA&feature=youtu.be)
+- [Enter the Battlefield: Roanoke (Part 1)](https://www.youtube.com/watch?v=P6yRHqoG9EQ&feature=youtu.be)
+- [Pro Tour Kaladesh Round 2 (Draft): Brian Kibler vs. Ondrej Strasky](https://www.youtube.com/watch?v=B0_r34Xq588&feature=youtu.be)
+- [Pro Tour Kaladesh Standard Preview with Luis Scott-Vargas](https://www.youtube.com/watch?v=u4WFdL2tx34&feature=youtu.be)
+- [Pro Tour Kaladesh Feature Draft Paulo Vitor Damo Da Rosa](https://www.youtube.com/watch?v=x5j_T9vsSLE)
+- [Pro Tour Kaladesh: Marcio Carvalho vs. Fernando Aguilar](https://www.youtube.com/watch?v=cu2FqjP2mSk)
+- [Pro Tour Kaladesh: Kaladesh Draft Archetypes (Part 1)](https://www.youtube.com/watch?v=G4BVUwfRWck)
+- [Pro Tour Kaladesh Draft Viewer with Tom Martell](https://www.youtube.com/watch?v=ELlAzxkGb_E)
+- [Pro Tour Kaladesh Preview](https://www.youtube.com/watch?v=1nttK-E_DB0)
 
 ## Pairings, Results, and Standings
 

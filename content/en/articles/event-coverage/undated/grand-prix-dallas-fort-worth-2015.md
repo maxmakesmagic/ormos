@@ -50,14 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Dallas/Fort Worth 2015 Finals: Ross Merriam vs. Shuhei Nakamura (Draft)'
-  - Grand Prix Dallas/Fort Worth 2015 Semifinals
-  - Grand Prix Dallas/Fort Worth 2015 Quarterfinals
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## GRAND PRIX DALLAS FORT WORTH 2015
@@ -1033,25 +1025,9 @@ David Ochoa
 
 ## Video Playlist
 
-![Grand Prix Dallas/Fort Worth 2015 Finals: Ross Merriam vs. Shuhei Nakamura (Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Dallas/Fort Worth 2015 Finals: Ross Merriam vs. Shuhei Nakamura (Draft)
-
-[](https://www.youtube.com/watch?v=HFMX0n4Y0i8) 
-
-![Grand Prix Dallas/Fort Worth 2015 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Dallas/Fort Worth 2015 Semifinals
-
-[](https://www.youtube.com/watch?v=gMKbRW8maos) 
-
-![Grand Prix Dallas/Fort Worth 2015 Quarterfinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Dallas/Fort Worth 2015 Quarterfinals
-
-[](https://www.youtube.com/watch?v=sBlE24jevMU) 
-
-[Grand Prix Dallas/Fort Worth 2015 Finals: Ross Merriam vs. Shuhei Nakamura (Draft)](#) [Grand Prix Dallas/Fort Worth 2015 Semifinals](#) [Grand Prix Dallas/Fort Worth 2015 Quarterfinals](#) 
+- [Grand Prix Dallas/Fort Worth 2015 Finals: Ross Merriam vs. Shuhei Nakamura (Draft)](https://www.youtube.com/watch?v=HFMX0n4Y0i8)
+- [Grand Prix Dallas/Fort Worth 2015 Semifinals](https://www.youtube.com/watch?v=gMKbRW8maos)
+- [Grand Prix Dallas/Fort Worth 2015 Quarterfinals](https://www.youtube.com/watch?v=sBlE24jevMU)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

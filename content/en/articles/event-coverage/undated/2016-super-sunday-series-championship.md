@@ -42,12 +42,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Magic: The Gathering 2016 Super Sunday Series Championship Recap'
-  occurrences: 1
 - code: unsupported_link
   element: a
   target: javascript:void(0);
@@ -977,13 +971,7 @@ Chen Yiwen
 
 ## Video Playlist
 
-![Magic: The Gathering 2016 Super Sunday Series Championship Recap](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Magic: The Gathering 2016 Super Sunday Series Championship Recap
-
-[](https://www.youtube.com/watch?v=YZs2wY0X6_w) 
-
-[Magic: The Gathering 2016 Super Sunday Series Championship Recap](#) 
+[Magic: The Gathering 2016 Super Sunday Series Championship Recap](https://www.youtube.com/watch?v=YZs2wY0X6_w)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

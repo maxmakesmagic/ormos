@@ -50,12 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Grand Prix Detroit 2015 Semifinals
-  occurrences: 2
 - code: broad_content_selector
 ---
 ## GRAND PRIX DETROIT 2015
@@ -642,19 +636,8 @@ Shenhar/Costa/Parker
 
 ## Video Playlist
 
-![](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-### Grand Prix Detroit 2015 Finals (Team Limited)
-
-[](https://www.youtube.com/watch?v=Vcd85vV868o) 
-
-![Grand Prix Detroit 2015 Semifinals](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Detroit 2015 Semifinals
-
-[](https://www.youtube.com/watch?v=3OBmOUru7h0) 
-
-[](#) [Grand Prix Detroit 2015 Semifinals](#) 
+- [Grand Prix Detroit 2015 Finals (Team Limited)](https://www.youtube.com/watch?v=Vcd85vV868o)
+- [Grand Prix Detroit 2015 Semifinals](https://www.youtube.com/watch?v=3OBmOUru7h0)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

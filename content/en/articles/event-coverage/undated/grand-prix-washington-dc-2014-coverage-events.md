@@ -50,30 +50,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - 'Grand Prix Washington DC 2014 Finals: Mike Sigrist vs. Yuuya Watanabe (Booster
-    Draft)'
-  - Grand Prix Washington DC 2014 Semifinals (Booster Draft)
-  - Grand Prix Washington DC 2014 Quarterfinals (Booster Draft)
-  - 2014 GP DC Watanabe top8 Draft
-  - 2014 GP DC Round 15
-  - 2014 GP DC Round 14
-  - 2014 GP DC Round 13
-  - 2014 GP DC Tim Rivera Draft
-  - 2014 GP DC Round 12
-  - 2014 GP DC Round 11
-  - 2014 GP DC Round 10
-  - 2014 GP DC Conley Woods Draft
-  - 2014 GP DC Calcano Draft
-  - 2014 GP DC Round 9
-  - 2014 GP DC Round 8
-  - 2014 GP DC Round 7
-  - 2014 GP DC Round 6
-  - 2014 GP DC Round 5
-  occurrences: 18
 - code: broad_content_selector
 ---
 ## GRAND PRIX WASHINGTON DC 2014
@@ -1214,115 +1190,24 @@ DAY TWO    [10](https://web.archive.org/web/20161008040229/http://magic.wizard
 
 ## VIDEO ARCHIVE
 
-![Grand Prix Washington DC 2014 Finals: Mike Sigrist vs. Yuuya Watanabe (Booster Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Washington DC 2014 Finals: Mike Sigrist vs. Yuuya Watanabe (Booster Draft)
-
-[](http://www.youtube.com/watch?v=7uN9C2nL9To&list=UU8ZGymAvfP97qJabgqUkz4A&feature=share) 
-
-![Grand Prix Washington DC 2014 Semifinals (Booster Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Washington DC 2014 Semifinals (Booster Draft)
-
-[](http://www.youtube.com/watch?v=UWdUoD1uknM) 
-
-![Grand Prix Washington DC 2014 Quarterfinals (Booster Draft)](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Grand Prix Washington DC 2014 Quarterfinals (Booster Draft)
-
-[](http://www.youtube.com/watch?v=ceOuZbxH03A) 
-
-![2014 GP DC Watanabe top8 Draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Watanabe top8 Draft
-
-[](https://www.youtube.com/watch?v=_h_ExVfxlzs) 
-
-![2014 GP DC Round 15](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 15
-
-[](https://www.youtube.com/watch?v=425WVJVx3no) 
-
-![2014 GP DC Round 14](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 14
-
-[](https://www.youtube.com/watch?v=7V7BW4Fv4WU) 
-
-![2014 GP DC Round 13](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 13
-
-[](https://www.youtube.com/watch?v=iQjmSXrdJRg) 
-
-![2014 GP DC Tim Rivera Draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Tim Rivera Draft
-
-[](https://www.youtube.com/watch?v=1UxXBtJpUZY) 
-
-![2014 GP DC Round 12](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 12
-
-[](https://www.youtube.com/watch?v=utZGhNQvmno) 
-
-![2014 GP DC Round 11](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 11
-
-[](https://www.youtube.com/watch?v=W-uKtrYiM00) 
-
-![2014 GP DC Round 10](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 10
-
-[](https://www.youtube.com/watch?v=TbCU0at8V-Q) 
-
-![2014 GP DC Conley Woods Draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Conley Woods Draft
-
-[](https://www.youtube.com/watch?v=g3AacHdUuCM) 
-
-![2014 GP DC Calcano Draft](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Calcano Draft
-
-[](https://www.youtube.com/watch?v=ot_F9m5czfQ) 
-
-![2014 GP DC Round 9](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 9
-
-[](https://www.youtube.com/watch?v=LUKyUuxDBrE) 
-
-![2014 GP DC Round 8](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 8
-
-[](https://www.youtube.com/watch?v=tOGrj_j7kmQ) 
-
-![2014 GP DC Round 7](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 7
-
-[](https://www.youtube.com/watch?v=rUGIb9j3Fb8) 
-
-![2014 GP DC Round 6](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 6
-
-[](http://youtu.be/WiimtzPdSag) 
-
-![2014 GP DC Round 5](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### 2014 GP DC Round 5
-
-[](http://youtu.be/l_2nzGqvbFg) 
-
-[Grand Prix Washington DC 2014 Finals: Mike Sigrist vs. Yuuya Watanabe (Booster Draft)](#) [Grand Prix Washington DC 2014 Semifinals (Booster Draft)](#) [Grand Prix Washington DC 2014 Quarterfinals (Booster Draft)](#) [2014 GP DC Watanabe top8 Draft](#) [2014 GP DC Round 15](#) [2014 GP DC Round 14](#) [2014 GP DC Round 13](#) [2014 GP DC Tim Rivera Draft](#) [2014 GP DC Round 12](#) [2014 GP DC Round 11](#) [2014 GP DC Round 10](#) [2014 GP DC Conley Woods Draft](#) [2014 GP DC Calcano Draft](#) [2014 GP DC Round 9](#) [2014 GP DC Round 8](#) [2014 GP DC Round 7](#) [2014 GP DC Round 6](#) [2014 GP DC Round 5](#) 
+- [Grand Prix Washington DC 2014 Finals: Mike Sigrist vs. Yuuya Watanabe (Booster Draft)](http://www.youtube.com/watch?v=7uN9C2nL9To&list=UU8ZGymAvfP97qJabgqUkz4A&feature=share)
+- [Grand Prix Washington DC 2014 Semifinals (Booster Draft)](http://www.youtube.com/watch?v=UWdUoD1uknM)
+- [Grand Prix Washington DC 2014 Quarterfinals (Booster Draft)](http://www.youtube.com/watch?v=ceOuZbxH03A)
+- [2014 GP DC Watanabe top8 Draft](https://www.youtube.com/watch?v=_h_ExVfxlzs)
+- [2014 GP DC Round 15](https://www.youtube.com/watch?v=425WVJVx3no)
+- [2014 GP DC Round 14](https://www.youtube.com/watch?v=7V7BW4Fv4WU)
+- [2014 GP DC Round 13](https://www.youtube.com/watch?v=iQjmSXrdJRg)
+- [2014 GP DC Tim Rivera Draft](https://www.youtube.com/watch?v=1UxXBtJpUZY)
+- [2014 GP DC Round 12](https://www.youtube.com/watch?v=utZGhNQvmno)
+- [2014 GP DC Round 11](https://www.youtube.com/watch?v=W-uKtrYiM00)
+- [2014 GP DC Round 10](https://www.youtube.com/watch?v=TbCU0at8V-Q)
+- [2014 GP DC Conley Woods Draft](https://www.youtube.com/watch?v=g3AacHdUuCM)
+- [2014 GP DC Calcano Draft](https://www.youtube.com/watch?v=ot_F9m5czfQ)
+- [2014 GP DC Round 9](https://www.youtube.com/watch?v=LUKyUuxDBrE)
+- [2014 GP DC Round 8](https://www.youtube.com/watch?v=tOGrj_j7kmQ)
+- [2014 GP DC Round 7](https://www.youtube.com/watch?v=rUGIb9j3Fb8)
+- [2014 GP DC Round 6](http://youtu.be/WiimtzPdSag)
+- [2014 GP DC Round 5](http://youtu.be/l_2nzGqvbFg)
 
 [![](https://i.ormos.uk/04/93/0493f65dd5dbf31a67fa1d96d495a2c907757245a1a451c29e76fd76a35c00de.jpg)](https://twitter.com/search?q=%23gpdc)
 

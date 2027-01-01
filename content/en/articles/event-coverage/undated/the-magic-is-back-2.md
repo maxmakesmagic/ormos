@@ -35,23 +35,17 @@ archive_source:
   template: drupal
   sha256: cea3d1f97362687c36c3f3158ccb6650ed0e63211bea32e0b45a41aac45d61ab
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 - code: broad_content_selector
 ---
 ![](https://i.ormos.uk/3b/67/3b677bd5b59a86556ffb2dddb27e2395c8153d59613c6759b0ac3ea922a01749.jpg)
 
 ## VIDEO: TOURNAMENT CENTER
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### Pro Tour-Kuala Lumpur: Day Three Wrap
+[![](https://i.ormos.uk/94/38/943809cd19f9d7422d115f83b042c0c081949bf9999fe17fcab2f54c62006ae5.jpg)<br>Pro Tour-Kuala Lumpur: Day Three Wrap](https://www.youtube.com/watch?v=mgNgvyHLu3I)
 
-[.](https://www.youtube.com/watch?v=mgNgvyHLu3I)
-
-[Pro Tour-Kuala Lumpur: Day Three Wrap](#) 
+</div>
 
 ## Day Three Wrap
 
@@ -326,98 +320,48 @@ Standings
 
 ## FINALS HIGHLIGHTS
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### Pro Tour-Kuala Lumpur Finals: Game 1
+[![](https://i.ormos.uk/a9/bc/a9bc1c250d0187fa14c542be6e45cc778f5564e4574c4b9199862a7c8bac12ff.jpg)<br>Pro Tour-Kuala Lumpur Finals: Game 1](https://www.youtube.com/watch?v=ZPmRFlqF16U)
 
-[.](https://www.youtube.com/watch?v=ZPmRFlqF16U)
+[![](https://i.ormos.uk/21/19/211989bbe656f5a89b065375855551bc6a886ba159db1c5609f089ea1054fb30.jpg)<br>Pro Tour-Kuala Lumpur Finals: Game 2](https://www.youtube.com/watch?v=QaZwMBTWENU)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+[![](https://i.ormos.uk/dc/d8/dcd8ce08dc03f298b81ab796ef72189913816e77285a7b798567e48933240050.jpg)<br>Pro Tour-Kuala Lumpur Finals: Game 3](https://www.youtube.com/watch?v=XhTsrXm7zV4)
 
-#### Pro Tour-Kuala Lumpur Finals: Game 2
+[![](https://i.ormos.uk/e3/74/e3748637cc6545263130c189697fa103c7d592948059b03570dc87d57fa52506.jpg)<br>Pro Tour-Kuala Lumpur Finals: Game 4 and Awards Ceremony](https://www.youtube.com/watch?v=cwaOnCUANY0)
 
-[.](https://www.youtube.com/watch?v=QaZwMBTWENU)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur Finals: Game 3
-
-[.](https://www.youtube.com/watch?v=XhTsrXm7zV4)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur Finals: Game 4 and Awards Ceremony
-
-[.](https://www.youtube.com/watch?v=cwaOnCUANY0)
-
-[![](https://i.ormos.uk/94/38/943809cd19f9d7422d115f83b042c0c081949bf9999fe17fcab2f54c62006ae5.jpg)Pro Tour-Kuala Lumpur Finals: Game 1](#) [![](https://i.ormos.uk/7f/9a/7f9a6828b76a242bcd589d271df9631feb7320b913414d87d767a14f02f2de6f.jpg)Pro Tour-Kuala Lumpur Finals: Game 2](#) [![](https://i.ormos.uk/79/0d/790dc25f8c0cf1b70519bc8815d88fc50a451aacde87e56509955beb33857cec.jpg)Pro Tour-Kuala Lumpur Finals: Game 3](#) [![](https://i.ormos.uk/ed/a4/eda443f68338f2b54a1275b7ce306d5d5f4a60a390467564316e7d1a68f22edf.jpg)Pro Tour-Kuala Lumpur Finals: Game 4 and Awards Ceremony](#)
+</div>
 
 ## VIDEO: TOURNAMENT CENTER, DAY ONE
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### Pro Tour-Kuala Lumpur Preview
+[![](https://i.ormos.uk/7f/9a/7f9a6828b76a242bcd589d271df9631feb7320b913414d87d767a14f02f2de6f.jpg)<br>Pro Tour-Kuala Lumpur Preview](https://www.youtube.com/watch?v=t0XPgxBdcK4)
 
-[.](https://www.youtube.com/watch?v=t0XPgxBdcK4)
+[![](https://i.ormos.uk/79/0d/790dc25f8c0cf1b70519bc8815d88fc50a451aacde87e56509955beb33857cec.jpg)<br>Pro Tour-Kuala Lumpur: First Casualties](https://www.youtube.com/watch?v=MEAHs0PZPbo)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+[![](https://i.ormos.uk/ed/a4/eda443f68338f2b54a1275b7ce306d5d5f4a60a390467564316e7d1a68f22edf.jpg)<br>Pro Tour-Kuala Lumpur: Drafting Kithkin](https://www.youtube.com/watch?v=jXR08u_U7I8)
 
-#### Pro Tour-Kuala Lumpur: First Casualties
+[![](https://i.ormos.uk/0a/82/0a82e564b708b60cfefe7ad1effb16edbee0d1e95093b2dde6eb14e44a86b8a9.jpg)<br>Pro Tour-Kuala Lumpur: Making the Cut](https://www.youtube.com/watch?v=IZNlnd7H7DE)
 
-[.](https://www.youtube.com/watch?v=MEAHs0PZPbo)
+[![](https://i.ormos.uk/20/5b/205b10b27e95af63762ec69b1c11c75e20e66f1d0244f7b93355f8c468030c1d.jpg)<br>Pro Tour-Kuala Lumpur: Day One Wrap](https://www.youtube.com/watch?v=aojNViI8bwg)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur: Drafting Kithkin
-
-[.](https://www.youtube.com/watch?v=jXR08u_U7I8)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur: Making the Cut
-
-[.](https://www.youtube.com/watch?v=IZNlnd7H7DE)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur: Day One Wrap
-
-[.](https://www.youtube.com/watch?v=aojNViI8bwg)
-
-[![](https://i.ormos.uk/0a/82/0a82e564b708b60cfefe7ad1effb16edbee0d1e95093b2dde6eb14e44a86b8a9.jpg)Pro Tour-Kuala Lumpur: First Casualties](#) [![](https://i.ormos.uk/20/5b/205b10b27e95af63762ec69b1c11c75e20e66f1d0244f7b93355f8c468030c1d.jpg)Pro Tour-Kuala Lumpur: Drafting Kithkin](#) [![](https://i.ormos.uk/a9/bc/a9bc1c250d0187fa14c542be6e45cc778f5564e4574c4b9199862a7c8bac12ff.jpg)Pro Tour-Kuala Lumpur: Making the Cut](#) [![](https://i.ormos.uk/21/19/211989bbe656f5a89b065375855551bc6a886ba159db1c5609f089ea1054fb30.jpg)Pro Tour-Kuala Lumpur: Day One Wrap](#) [![](https://i.ormos.uk/dc/d8/dcd8ce08dc03f298b81ab796ef72189913816e77285a7b798567e48933240050.jpg)Pro Tour-Kuala Lumpur Preview](#)
+</div>
 
 ## TOURNAMENT CENTER: DAY TWO
 
 ### Pleased to Meet You
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<div class="archive-image-links">
 
-#### Pro Tour-Kuala Lumpur: Pleased to Meet You
+[![](https://i.ormos.uk/0d/19/0d19635558735cecd6d0ae567e1532e8265affe72ef83531681bdc158e5c8399.jpg)<br>Pro Tour-Kuala Lumpur: Pleased to Meet You](https://www.youtube.com/watch?v=azG9RevNW8U)
 
-[.](https://www.youtube.com/watch?v=azG9RevNW8U)
+[![](https://i.ormos.uk/48/74/48745041eda9ea285e7ad73843e0d15e1c4bdc2ee200b8127c5c4f3b7f6ce9a5.jpg)<br>Pro Tour-Kuala Lumpur: Top of the Standings](https://www.youtube.com/watch?v=TOe7sy3y-1A)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+[![](https://i.ormos.uk/d4/79/d4791c9c75b2c17c16b7d5741e97df149d7848ba8f8ec87bba9129c1bb5017c7.jpg)<br>Pro Tour-Kuala Lumpur: Drafting Excellence](https://www.youtube.com/watch?v=BNDIiL4_zjk)
 
-#### Pro Tour-Kuala Lumpur: Top of the Standings
+[![](https://i.ormos.uk/ae/5a/ae5acd51114cfd73d87eb949257d528e3a8ae364bdfa35518dd392be34e9058b.jpg)<br>Pro Tour-Kuala Lumpur: Play the Game, See the Monkeys](https://www.youtube.com/watch?v=O8Wo6cwydvM)
 
-[.](https://www.youtube.com/watch?v=TOe7sy3y-1A)
+[Pro Tour-Kuala Lumpur: Finkel's Finest?](https://www.youtube.com/watch?v=vgRB1m4efGg)
 
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur: Drafting Excellence
-
-[.](https://www.youtube.com/watch?v=BNDIiL4_zjk)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur: Play the Game, See the Monkeys
-
-[.](https://www.youtube.com/watch?v=O8Wo6cwydvM)
-
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-#### Pro Tour-Kuala Lumpur: Finkel's Finest?
-
-[.](https://www.youtube.com/watch?v=vgRB1m4efGg)
-
-[![](https://i.ormos.uk/e3/74/e3748637cc6545263130c189697fa103c7d592948059b03570dc87d57fa52506.jpg)Pro Tour-Kuala Lumpur: Pleased to Meet You](#) [![](https://i.ormos.uk/0d/19/0d19635558735cecd6d0ae567e1532e8265affe72ef83531681bdc158e5c8399.jpg)Pro Tour-Kuala Lumpur: Top of the Standings](#) [![](https://i.ormos.uk/48/74/48745041eda9ea285e7ad73843e0d15e1c4bdc2ee200b8127c5c4f3b7f6ce9a5.jpg)Pro Tour-Kuala Lumpur: Drafting Excellence](#) [![](https://i.ormos.uk/d4/79/d4791c9c75b2c17c16b7d5741e97df149d7848ba8f8ec87bba9129c1bb5017c7.jpg)Pro Tour-Kuala Lumpur: Play the Game, See the Monkeys](#) [![](https://i.ormos.uk/ae/5a/ae5acd51114cfd73d87eb949257d528e3a8ae364bdfa35518dd392be34e9058b.jpg)Pro Tour-Kuala Lumpur: Finkel's Finest?](#)
+</div>
