@@ -139,7 +139,7 @@ Feature match report and description of the deck strategy.
 
 Besides being a Sideboard reporter what else do you do related to Magic?
 
-Play, sell, play, sell, play, �
+Play, sell, play, sell, play, ...
 
 And finally, who's your personal favorite for this weekend?
 
@@ -447,7 +447,7 @@ The best parts are good feature match reports and good interviews.
 
 Besides being a Sideboard reporter what else do you do related to Magic?
 
-Everything. Sell the game, play, judge, teach, dream� sometimes. It became a big part of my life and I still am not quite sure why�
+Everything. Sell the game, play, judge, teach, dream... sometimes. It became a big part of my life and I still am not quite sure why...
 
 And finally, who's your personal favorite for this weekend?
 

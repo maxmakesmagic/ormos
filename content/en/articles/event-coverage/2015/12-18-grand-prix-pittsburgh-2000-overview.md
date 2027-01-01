@@ -55,7 +55,7 @@ My nomination for best new team name goes to the team formerly known as Pudge. T
 
 Michelle Bush is here with Chris Senhouse and Joel Frank as a member of an already qualified team -- Team Diesel. She's originally from Pittsburgh and feels like she, in some way, is defending her home turf.
 
-Chris Pikula is here and already holding court as only Pikula can do. He describes his teammates as "two guys you don't know" and his entire team as "three smart guys who don't play much Magic." "Our chances of qualifying aren't high, but if we get lucky we'll play all summer and be really good at the Pro Tour." Their team name � "Just For Men."
+Chris Pikula is here and already holding court as only Pikula can do. He describes his teammates as "two guys you don't know" and his entire team as "three smart guys who don't play much Magic." "Our chances of qualifying aren't high, but if we get lucky we'll play all summer and be really good at the Pro Tour." Their team name ... "Just For Men."
 
 Pikula isn't the only old school player who turned out this weekend. Nate Clarke is here. So is Dennis Bentley. Rumor has is that the new prize money available through the Masters Series has everyone who was ever good at Magic thinking about making a comeback.
 

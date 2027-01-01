@@ -57,7 +57,7 @@ La dernière partie est très tendue. En effet, les deux joueurs possèdent des 
 
 Malgré cette déception, les performances françaises furent remarquable lors de ce tournoi. Deux Français dans le Top 8 avec Loïc Dobrigna qui cède en demi-finale contre Noah Boeken (encore lui ! !) et évidemment Raphaël. Une place de deuxième et une de troisième, c'est tout de même très satisfaisant si l'on rajoute à cela Nicolas Olivieri qui échoue de peu. En bref, cette année 2000 restera dans les mémoires ! !
 
-On espère cependant que ces performances seront réédités pendant les Worlds� Même si du côté de Toulouse la déception restera sans doute longtemps dans les esprits.
+On espère cependant que ces performances seront réédités pendant les Worlds... Même si du côté de Toulouse la déception restera sans doute longtemps dans les esprits.
 
 Pour toujours se faire un petit cocorico, on pourra aussi dire que les Français n'ont pas seulement brillé pendant le championnat mais aussi pendant le QT pour Chicago remporté par Gabriel Nassif qui se qualifie donc brillamment. 
 

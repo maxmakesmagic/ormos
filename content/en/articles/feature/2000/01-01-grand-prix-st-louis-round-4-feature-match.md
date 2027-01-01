@@ -86,7 +86,7 @@ Gary Wise's first deck included Coastal Piracy, Aerial Caravan, Extravagant Spir
 
 ![](https://i.ormos.uk/81/a5/81a58b34603adcdaea8de425e512b05a6ae4a8a7b0f7d330cd19b02421eec193.jpg)
 
-So the match all came down to Scott Johns and Mike Bregoli. Bregoli had a red/green beatdown deck while Johns had green fatties and black removal. Game one lasted forever with the players trading creatures and removal. Johns raised his voice at one point and announced "Sever Soul your Woodripper � I think that's good for me." However, Bregoli then swept the board with a Rupture. Johns answered by top-decking a Hunted Wumpus. Bregoli's deck served up a Lumbering Satyr, but that isn't exactly an answer. Game 2 was anti-climactic. Johns delivered Blastoderm beatings while Bregoli stalled at three land. Johns won 2-0 and thus Pudge won the overall match 2-1.
+So the match all came down to Scott Johns and Mike Bregoli. Bregoli had a red/green beatdown deck while Johns had green fatties and black removal. Game one lasted forever with the players trading creatures and removal. Johns raised his voice at one point and announced "Sever Soul your Woodripper ... I think that's good for me." However, Bregoli then swept the board with a Rupture. Johns answered by top-decking a Hunted Wumpus. Bregoli's deck served up a Lumbering Satyr, but that isn't exactly an answer. Game 2 was anti-climactic. Johns delivered Blastoderm beatings while Bregoli stalled at three land. Johns won 2-0 and thus Pudge won the overall match 2-1.
 
 Our Move Games - 1 (now 3-1)  
  Pudge - 2 (now 4-0)

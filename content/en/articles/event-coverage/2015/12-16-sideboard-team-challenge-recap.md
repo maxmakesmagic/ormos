@@ -41,12 +41,13 @@ archive_source:
   captured_at: '2022-10-05 12:08:15+00'
   template: drupal
   sha256: 26a87b2565e99e38c265590a33ce15230c5ef4a6aa113efd3e9f35c9967ed5a7
-render_recovery:
-- code: damaged_text_encoding
+render_recovery: []
 ---
 *By Omeed Dariani*
 
-I feel cheap - to make this not print, I'm putting in unprintable characters. � Seventeen teams participated in The Sideboard Team Challenge 2000, including four teams fielded by Wizards of the Coast. The competition varied from seasoned players down to beginners, but the main focus of this special event was fun. Despite the $1000 prize purse divided between the top four teams, the games were very relaxed and friendly, with very little need for the two judges.
+I feel cheap - to make this not print, I'm putting in unprintable characters.
+
+Seventeen teams participated in The Sideboard Team Challenge 2000, including four teams fielded by Wizards of the Coast. The competition varied from seasoned players down to beginners, but the main focus of this special event was fun. Despite the $1000 prize purse divided between the top four teams, the games were very relaxed and friendly, with very little need for the two judges.
 
 The Sideboard Team Challenge was unique in its presentation of formats. While most team events have all the players competing in the same format, the Sideboard Team Challenge forced the five person teams to plan far in advance, calling on each player to represent his or her team in a different format. Matches ran the gamut of both Limited and Constructed events, including Saga Block Sealed, Masques Block Sealed, Standard Constructed, Extended and Type I. 
 
