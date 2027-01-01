@@ -161,19 +161,19 @@ Follow live streaming video coverage of Grand Prix–Columbus at ggslive.com wit
 
 *   *by Event Coverage Staff*
 
-    [Day 2](/en/articles/event-coverage/2010/08-01-day-2-coverage):
+    [Day 2](/en/events/2010/gpcol10/day-2-coverage):
 
     Feature Matches and more!
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2010/07-31-day-1-coverage):
+    [Day 1](/en/events/2010/gpcol10/day-1-coverage):
 
     Feature Matches and more!
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/04-13-grand-prixcolumbus-event-information): Fact Sheet
+    [Info](/en/events/2010/columbus10/grand-prixcolumbus-event-information): Fact Sheet
 
 ## INFORMATION
 

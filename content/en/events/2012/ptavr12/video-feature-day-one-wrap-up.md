@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 18:41:27+00'
   capture_id: 524147
   wayback_url: https://web.archive.org/web/20140307184127id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video5
+  sha256: 4f875c32345e66f5ac97f4d91259813c0387578a61faa88f5d726df4762cc5ae
+- document_id: 5yyymws1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 03:02:10+00'
+  capture_id: 596894
+  wayback_url: https://web.archive.org/web/20220820030210id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2012-05-11
+  sha256: f73ef9942f92350e2fb82408788c115639b2cc296de24833390d4a75d6289b88
+- document_id: 5yyymws1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 14:22:51+00'
+  capture_id: 596899
+  wayback_url: https://web.archive.org/web/20211208142251id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2012-05-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c9vjn66q

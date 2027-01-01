@@ -127,7 +127,7 @@ Pro Tour *[Hour of Devastation](https://web.archive.org/web/20170722000000/http:
 
 ![](https://i.ormos.uk/8b/f4/8bf46ce9a0e30d1bc304d681fbbfda0bd2fa1c334932ba5fae71f991572645cb.jpg)
 
-It is not an exaggeration to call Finkel a legend or an icon of Magic's professional scene. In 2005, Finkel was inducted into the Hall of Fame as the vote leader of the inaugural class. Naturally, his successes have spanned over two decades, with his Pro Tour debut taking place in 1996. Dominating for the next eight years or so, he took a temporary hiatus from the game, only to return back in 2008 to win Pro Tour Kuala Lumpur. "[The Magic is Back](/en/articles/event-coverage/undated/the-magic-is-back-2)" remains one of the most memorable headlines to this day.
+It is not an exaggeration to call Finkel a legend or an icon of Magic's professional scene. In 2005, Finkel was inducted into the Hall of Fame as the vote leader of the inaugural class. Naturally, his successes have spanned over two decades, with his Pro Tour debut taking place in 1996. Dominating for the next eight years or so, he took a temporary hiatus from the game, only to return back in 2008 to win Pro Tour Kuala Lumpur. "[The Magic is Back](/en/events/2008/ptkl08/the-magic-is-back)" remains one of the most memorable headlines to this day.
 
 To this day, Finkel remains an active player and is having him take this rare far-flung trip to Japan (in the midst of his busy schedule as a hedge fund manager) makes him the focus of attention at this event.
 

@@ -70,5 +70,5 @@ To see more **Magic** history in the making, don’t miss the World Championship
 
 ### Also This Week
 
-*   **December 14, 2005:** Matt Cavotta takes us [inside the world of Boros](/en/articles/tastethemagic/2005/12-07-holy-war-the-boros-legion) (for Boros Week)
+*   **December 14, 2005:** Matt Cavotta takes us [inside the world of Boros](/en/articles/savortheflavor/2005/12-07-holy-war-the-boros-legion) (for Boros Week)
 *   **December 9, 2004:** Mark Gottlieb [completely breaks](/en/articles/houseofcards/2004/12-09-blankety-blank) a card that we can't mention here. There's no *rule* saying we can't, it's just that... well, the card *doesn't have a name*. Spooky!

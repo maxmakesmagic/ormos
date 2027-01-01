@@ -59,7 +59,7 @@ archive_source:
   sha256: 1bf882509a47ecca94c6339229f6f70bb236b95778f6507cfe3c7b10df9e3d9f
 render_recovery: []
 ---
-**Update 03/11/2014:*****Magic** 2015* PTQ events have been canceled. Please read Executive Producer Worth Wollpert's [announcement](/en/articles/daily-deck/2014/03-11-important-announcement-changes-to-mtgo-ptq-and-mocs-schedules) for more information. 
+**Update 03/11/2014:*****Magic** 2015* PTQ events have been canceled. Please read Executive Producer Worth Wollpert's [announcement](/en/articles/magiconline/2014/03-11-changes-to-mtgo-ptq-and-mocs-schedules) for more information.
 
 #8212;we know you’re all happy to have them back, too.
 

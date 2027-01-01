@@ -6,7 +6,9 @@ title: Grand Prix–Seattle/Tacoma Event Information
 published: '2009-04-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: seattle09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/seattle09
     captured_at: '2013-07-02 06:39:41+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattletacoma-event-information-2009-04-16
+    lang_detected: en
+    capture_id: 629150
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattletacoma-event-information-2009-04-16
+    captured_at: '2022-01-29 05:42:50+00'
+    rule: drupal.div_author
 sources:
 - document_id: gkwn3s21
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/seattle09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 06:39:41+00'
   capture_id: 4010215
   wayback_url: https://web.archive.org/web/20130702063941id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/seattle09
+  sha256: 0c3e21f2db789d96579ac76cbd613d340b3bea4a7992be6f72ae3f32f615912d
 - document_id: gkwn3s21
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/seattle09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/seattle09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-04-05 03:38:52+00'
   capture_id: 816526
   wayback_url: https://web.archive.org/web/20130405033852id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/seattle09
+- document_id: vpkne8pv
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattletacoma-event-information-2009-04-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattletacoma-event-information-2009-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 05:42:50+00'
+  capture_id: 629150
+  wayback_url: https://web.archive.org/web/20220129054250id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93seattletacoma-event-information-2009-04-16
+  sha256: 905b7889e4c24ddee76a05890d9d73df2672b46249d2cb87ea1aed8ad77c7cef
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gkwn3s21
@@ -131,7 +150,7 @@ The main tournament at Grand Prix–Seattle/Tacoma is open to **Magic** players 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix–Seattle/Tacoma is Kevin Desprez. If you wish to volunteer as a judge at Grand Prix–Seattle/Tacoma, please contact Tim Shields at tim@cascadegames.com.
+ The Head Judge for Grand Prix–Seattle/Tacoma is Kevin Desprez. If you wish to volunteer as a judge at Grand Prix–Seattle/Tacoma, please contact Tim Shields at <a href="mailto:" data-archived-email="tim@cascadegames.com">tim@cascadegames.com</a>.
 
 **Notes**  
  

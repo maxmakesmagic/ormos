@@ -25,6 +25,7 @@ sources:
   captured_at: '2022-05-23 14:43:29+00'
   capture_id: 1529709
   wayback_url: https://web.archive.org/web/20220523144329id_/https://magic.wizards.com/en/events/premierplay/protour/ptsoi
+  sha256: fdf349087d90093fcb17bbc5c92243151d6a846dbb0f8caf9c568a7a8ffebfb3
 - document_id: re6fwx7t
   url: https://magic.wizards.com/en/events/premierplay/protour/ptsoi/
   page_key: magic.wizards.com/en/events/premierplay/protour/ptsoi/
@@ -33,6 +34,15 @@ sources:
   captured_at: '2021-05-03 08:35:06+00'
   capture_id: 1529704
   wayback_url: https://web.archive.org/web/20210503083506id_/https://magic.wizards.com/en/events/premierplay/protour/ptsoi/
+- document_id: dt70gajx
+  url: http://magic.wizards.com/en/node/937931
+  page_key: magic.wizards.com/en/node/937931
+  lang: en
+  template: drupal
+  captured_at: '2016-06-14 10:32:00+00'
+  capture_id: 2530386
+  wayback_url: https://web.archive.org/web/20160614103200id_/http://magic.wizards.com/en/node/937931
+  sha256: 7d1a498d601247dc8d9a77789fedc1e7784d953116243f0758e415e7f0b15d20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: re6fwx7t

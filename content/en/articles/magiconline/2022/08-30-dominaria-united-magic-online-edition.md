@@ -166,7 +166,7 @@ We understand that the new experience may take getting used to for regular playe
 
 ## *Dominaria United* Commander Decks
 
-Thanks to an increase in our card set development team, we are able to offer the Commander decks for this release—both Commander decks ([the five-color Painbow and the three-color Legends' Legacy decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2)) will be available in the *Magic Online* Store on September 1 for $29.99 each.
+Thanks to an increase in our card set development team, we are able to offer the Commander decks for this release—both Commander decks ([the five-color Painbow and the three-color Legends' Legacy decks](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists)) will be available in the *Magic Online* Store on September 1 for $29.99 each.
 
 ## Additional Cards for Commander
 

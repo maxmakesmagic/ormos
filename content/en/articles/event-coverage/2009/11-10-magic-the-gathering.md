@@ -32,6 +32,16 @@ sources:
   captured_at: '2022-09-25 11:02:56+00'
   capture_id: 324054
   wayback_url: https://web.archive.org/web/20220925110256id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-11-10
+  sha256: 8bca62b38c4ecc677c6cb4dfdd43ab96474805d573cd6939d401ce8689a11243
+- document_id: qvtjst7n
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-11-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-11-10-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 03:15:56+00'
+  capture_id: 323735
+  wayback_url: https://web.archive.org/web/20220814031556id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-11-10-0
+  sha256: ca5f31f65932918e97b25bc57b60a46d8faad0e3a3670cffbf05ecfca28391f1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h4sd5eph

@@ -49,6 +49,7 @@ sources:
   captured_at: '2012-02-29 18:00:05+00'
   capture_id: 731300
   wayback_url: https://web.archive.org/web/20120229180005id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1112
+  sha256: 1ab7ecdde4dce707c12eedb81bb74b15ee5e55d9a9ba915627f9dd2b60f1502f
 - document_id: s379vsgt
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1112
   page_key: wizards.com/default.asp?x=mtgcom/arcana/1112
@@ -57,6 +58,15 @@ sources:
   captured_at: '2008-05-03 18:26:34+00'
   capture_id: 1849912
   wayback_url: https://web.archive.org/web/20080503182634id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1112
+- document_id: tehqfsjv
+  url: https://magic.wizards.com/en/articles/archive/coldsnap-prerelease-card-revealed-2006-07-03
+  page_key: magic.wizards.com/en/articles/archive/coldsnap-prerelease-card-revealed-2006-07-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 13:50:58+00'
+  capture_id: 267643
+  wayback_url: https://web.archive.org/web/20220518135058id_/https://magic.wizards.com/en/articles/archive/coldsnap-prerelease-card-revealed-2006-07-03
+  sha256: 8695a3d9c6df70659bf4af927023264834bf899c4d660ed2f2f6adba8be262a1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s379vsgt

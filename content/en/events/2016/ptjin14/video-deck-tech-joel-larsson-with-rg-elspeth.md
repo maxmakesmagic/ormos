@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Joel Larsson with RG Elspeth'
 published: '2014-05-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: zac-hill-263da3f4
+  name: Zac Hill
 event_code: ptjin14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
     captured_at: '2022-05-18 21:16:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
+    lang_detected: en
+    capture_id: 1226918
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
+    captured_at: '2022-08-17 16:16:07+00'
+    rule: drupal.div_author
 sources:
 - document_id: h0pyxffq
   url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-05-18 21:16:19+00'
   capture_id: 1475565
   wayback_url: https://web.archive.org/web/20220518211619id_/https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
+  sha256: 856ee116ad6bff13bbb139a6bccfec18d970a484b83b5a6f1006e48e945b1add
+- document_id: 31pbs6ej
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 16:16:07+00'
+  capture_id: 1226918
+  wayback_url: https://web.archive.org/web/20220817161607id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-joel-larsson-rg-elspeth-2014-05-16
+  sha256: 8dfdacaa2ba2bd9efc0f72b44a55bd7288d00528583d923b7a9143f150b15136
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h0pyxffq

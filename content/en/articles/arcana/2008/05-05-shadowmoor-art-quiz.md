@@ -41,6 +41,16 @@ sources:
   captured_at: '2022-06-29 15:53:46+00'
   capture_id: 1186086
   wayback_url: https://web.archive.org/web/20220629155346id_/https://magic.wizards.com/en/articles/archive/shadowmoor-art-quiz-2008-05-05
+  sha256: 022e438f511ec7368a4bd217c6b09eec49480c8bc753d445cf5a879ac76baad3
+- document_id: fawd4qe1
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1583
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1583
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-14 05:49:15+00'
+  capture_id: 1859338
+  wayback_url: https://web.archive.org/web/20080514054915id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1583
+  sha256: 029f8955c0cfc8d8c5934bf801c2b2d77b35ec91838b61d6a454c5e69fdf2e2e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bbvzmmhk

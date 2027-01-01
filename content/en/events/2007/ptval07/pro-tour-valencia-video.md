@@ -40,6 +40,7 @@ sources:
   captured_at: '2013-06-30 17:38:11+00'
   capture_id: 1124287
   wayback_url: https://web.archive.org/web/20130630173811id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/video
+  sha256: f4e8d89f8bfde3c94561271756bec0a750e84b770e16fe409df527b838d3de0b
 - document_id: 0hk5z51j
   url: http://www.wizards.com/default.asp?x=mtgevent/ptval07/video
   page_key: wizards.com/default.asp?x=mtgevent/ptval07/video
@@ -48,6 +49,15 @@ sources:
   captured_at: '2008-02-12 08:22:15+00'
   capture_id: 2112247
   wayback_url: https://web.archive.org/web/20080212082215id_/http://www.wizards.com/default.asp?x=mtgevent/ptval07/video
+- document_id: 4sbv431e
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-valencia-video-2007-10-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-valencia-video-2007-10-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 13:42:17+00'
+  capture_id: 471110
+  wayback_url: https://web.archive.org/web/20220814134217id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-valencia-video-2007-10-12-0
+  sha256: 0f721dcd0a8acef1748d38dd33c6e6f75724c70d9ed79a765fd287199a42b96e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0hk5z51j
@@ -65,7 +75,7 @@ Experience Pro Tour-Valencia as if you were here by watching all the Tournament 
 
  
 
-### Finals Highlights
+### <span id="finals"></span>Finals Highlights
 
 ### Game 1: Remi Fortier vs. Andre Mueller
 
@@ -99,7 +109,7 @@ Edited by Evan Erwin
 
  
 
-### Preview
+### <span id="friday"></span>Preview
 
 ### Episode 1: Preview, Part 1
 
@@ -113,7 +123,7 @@ Edited by Evan Erwin
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=gXUatUxfIJc">Pro Tour-Valencia 1: Rain Delay</a>
 
-### Saturday
+### <span id="saturday"></span>Saturday
 
 ### Episode 4: Day One is Here!
 
@@ -139,7 +149,7 @@ Edited by Evan Erwin
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=elq0Br6tR1A">Pro Tour-Valencia 6: Day One Wrap</a>
 
-### Deck Tech
+### <span id="tech"></span>Deck Tech
 
 ### Enduring Ideal with Andre Mueller
 

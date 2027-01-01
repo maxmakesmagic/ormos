@@ -49,6 +49,7 @@ sources:
   captured_at: '2024-05-18 03:53:46+00'
   capture_id: 170427
   wayback_url: https://web.archive.org/web/20240518035346id_/https://magic.wizards.com/en/news/feature/dragons-maze-prerelease-primer
+  sha256: 3cb288ab0634941add9e0f0164a72e0149cc003618cdbbd257dfbecb084d4ff1
 - document_id: 3cpj9syk
   url: https://magic.wizards.com/en/articles/archive/feature/prerelease-primer-2013-04-22
   page_key: magic.wizards.com/en/articles/archive/feature/prerelease-primer-2013-04-22
@@ -57,6 +58,15 @@ sources:
   captured_at: '2022-07-02 23:29:46+00'
   capture_id: 657260
   wayback_url: https://web.archive.org/web/20220702232946id_/https://magic.wizards.com/en/articles/archive/feature/prerelease-primer-2013-04-22
+- document_id: vn3mh7mx
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/244&dcmp=ilc-mtgrss
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/244
+  lang: en
+  template: aspx
+  captured_at: '2013-10-10 11:09:24+00'
+  capture_id: 168845
+  wayback_url: https://web.archive.org/web/20131010110924id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/244&dcmp=ilc-mtgrss
+  sha256: f699e7b1f3fef5165327e8898626949396666a8f0241135395935ddf6dbb79d8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pa28ycdv

@@ -188,7 +188,7 @@ Wow. The Player's Championship is going to be *insane*. But what else is there t
   
  ![](https://i.ormos.uk/d7/75/d775eec5b0b85c886646b7db6d30e3fe1a5381a932f58232f246a7867e624e40.jpg)
 
-**Czech Republic:** No prizes for guessing that Martin Juza leads the way. Stanislav Cifka and Lukas Blohon are both more than 15 points back, but watch out for another Lukas—this time Jaklovsky. He made the Top 8 of [Worlds in Chiba 2010](/en/articles/event-coverage/undated/2010-magic-the-gathering-world-championships), and is only 7 points behind Juza. Given that another Top 8 is well within his grasp, it might be the young pretender claiming the throne come Sunday.
+**Czech Republic:** No prizes for guessing that Martin Juza leads the way. Stanislav Cifka and Lukas Blohon are both more than 15 points back, but watch out for another Lukas—this time Jaklovsky. He made the Top 8 of [Worlds in Chiba 2010](/en/articles/feature/2010/02-01-2010-magic-the-gathering-world-championships), and is only 7 points behind Juza. Given that another Top 8 is well within his grasp, it might be the young pretender claiming the throne come Sunday.
 
   
  ![](https://i.ormos.uk/9c/d9/9cd944697c9e58edcbf295954fb556c43cdd774525df480a315a9e51cda705dc.jpg)

@@ -3,10 +3,12 @@ id: tc2hgap9
 kind: event
 lang: en
 title: Grand Prix–Columbus
-published: null
+published: '2006-12-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: columbus07
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/columbus07&print=true&print=true
     captured_at: '2013-07-06 01:55:19+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+    lang_detected: en
+    capture_id: 700313
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+    captured_at: '2021-10-23 04:01:02+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+    lang_detected: en
+    capture_id: 700313
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+    captured_at: '2021-10-23 04:01:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: tc2hgap9
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/columbus07&print=true&print=true
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-06 01:55:19+00'
   capture_id: 177228
   wayback_url: https://web.archive.org/web/20130706015519id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/columbus07&print=true&print=true
+  sha256: 9f6b06cb533583327411cf29540b1e0facda8290643e9db8f2fecad0775cba52
 - document_id: tc2hgap9
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/columbus07
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/columbus07
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-06-03 03:25:57+00'
   capture_id: 2025963
   wayback_url: https://web.archive.org/web/20080603032557id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/columbus07
+- document_id: cxgybr02
+  url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+  page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 04:01:02+00'
+  capture_id: 700313
+  wayback_url: https://web.archive.org/web/20211023040102id_/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93columbus-2006-12-18
+  sha256: fd643dbd9cbb52abe77e7e1f131dc45077c18dd211f3075f64b34e2e0f9b4d67
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tc2hgap9

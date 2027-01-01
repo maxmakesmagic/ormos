@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 07:30:09+00'
   capture_id: 569532
   wayback_url: https://web.archive.org/web/20130702073009id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video3
+  sha256: 397dabb1cc668d3d12654781db411d85409b00f830a6698c6e33c45af1350c7b
+- document_id: x03qwq2x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 02:33:58+00'
+  capture_id: 594031
+  wayback_url: https://web.archive.org/web/20210929023358id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-2009-11-19
+  sha256: c482217162458aec4522e646c0a914c004afe4a612ef66c8ab0ab1879b6887f7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8ps5h236

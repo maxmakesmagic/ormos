@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 22:00:02+00'
   capture_id: 546870
   wayback_url: https://web.archive.org/web/20130701220002id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/lsvdraftvideo
+  sha256: eaf66e0ecacec0130bc98b30c333645d0d3b2e45734ef4660f87400e67a920a4
+- document_id: w6bgb7qh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-luis-scott-vargas-2010-02-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-luis-scott-vargas-2010-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-10-06 04:19:34+00'
+  capture_id: 596622
+  wayback_url: https://web.archive.org/web/20221006041934id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-luis-scott-vargas-2010-02-20
+  sha256: ebf568b774fde4df34583e0d1e3c57e57e5a34726593f8d2d8da70ae33bc8c43
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5v9nq77q

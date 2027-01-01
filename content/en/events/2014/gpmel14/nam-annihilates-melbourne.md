@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-05-07 15:14:12+00'
   capture_id: 208037
   wayback_url: https://web.archive.org/web/20140507151412id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmel14/welcome&print=true
+  sha256: 6832a4a321466922ae2d69bc227f8b06907ccbe7f8abf17d037355fd8bcf96a1
 - document_id: 55wdcrtv
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpmel14/welcome
   page_key: wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/gpmel14/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-05-07 14:52:15+00'
   capture_id: 987700
   wayback_url: https://web.archive.org/web/20140507145215id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpmel14/welcome
+- document_id: 761r2nrf
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/nam-annihilates-melbourne-2014-02-27
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/nam-annihilates-melbourne-2014-02-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 15:06:22+00'
+  capture_id: 279703
+  wayback_url: https://web.archive.org/web/20211028150622id_/https://magic.wizards.com/en/articles/archive/daily-deck/nam-annihilates-melbourne-2014-02-27
+  sha256: 984a9cb3e4a45bbdf1376be66780cedaa7a9254b9c53a027146534773decc2bc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 55wdcrtv

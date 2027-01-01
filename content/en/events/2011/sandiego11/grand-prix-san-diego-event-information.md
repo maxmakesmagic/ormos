@@ -6,7 +6,9 @@ title: Grand Prix San Diego Event Information
 published: '2011-09-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sandiego11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sandiego11
     captured_at: '2013-07-07 01:14:58+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-san-diego-event-information-2011-09-16
+    lang_detected: en
+    capture_id: 632055
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-san-diego-event-information-2011-09-16
+    captured_at: '2022-08-11 17:35:21+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5a2g9mfr
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sandiego11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-07 01:14:58+00'
   capture_id: 4003272
   wayback_url: https://web.archive.org/web/20130707011458id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sandiego11
+  sha256: c432fb34775d70745337cfdd9e86c31f77062913b0a912535741000d6e49948a
 - document_id: 5a2g9mfr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sandiego11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/sandiego11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-01 07:19:35+00'
   capture_id: 721869
   wayback_url: https://web.archive.org/web/20130701071935id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sandiego11
+- document_id: qncybx1g
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-san-diego-event-information-2011-09-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-san-diego-event-information-2011-09-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 17:35:21+00'
+  capture_id: 632055
+  wayback_url: https://web.archive.org/web/20220811173521id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-san-diego-event-information-2011-09-16
+  sha256: d7ec5430e84494694b8c1ff592c69a515ef3f134e3c912a604d1aef29c04649b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5a2g9mfr

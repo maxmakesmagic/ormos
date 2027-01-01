@@ -76,7 +76,7 @@ The 2010 [World Championships](https://web.archive.org/web/20101202000000/http:/
 *   **Grand Prix-Nashville (*Scars of Mirrodin* Sealed Deck and Booster Draft)**
     *   [Top 8 Booster Draft Decks](https://web.archive.org/web/20101202000000/https://magic.wizards.com/en/events/coverage/xmas-comes-early-gerry-t)
     *   [Day 1 Undefeated Sealed Decks](/en/articles/event-coverage/2010/11-20-grand-prix-nashville-day-1-undefeated-decklists)
-    *   [Top Last-Chance Trials Sealed Decks](/en/articles/event-coverage/2010/11-20-grand-prix-nashville-day-1-complete-coverage)
+    *   [Top Last-Chance Trials Sealed Decks](/en/events/2010/gpnas10/grand-prix-nashville-day-1-complete-coverage)
 
 *   **Grand Prix–Florence (*Scars of Mirrodin* Sealed Deck and Booster Draft)**
     *   [Top 8 Booster Draft Decks](https://web.archive.org/web/20101202000000/https://magic.wizards.com/en/events/coverage/pierluigi-poisons-them-all)

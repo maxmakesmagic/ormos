@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 08:37:38+00'
   capture_id: 532561
   wayback_url: https://web.archive.org/web/20130702083738id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/decktech5
+  sha256: 6a74f4ebdfbe213a790e8f323749119d5352f0c90cba1250bda4e748f954eb8c
+- document_id: 87t2y8s5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-aggro-tom-ross-2009-06-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-aggro-tom-ross-2009-06-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:30:18+00'
+  capture_id: 594170
+  wayback_url: https://web.archive.org/web/20220118173018id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-aggro-tom-ross-2009-06-06
+  sha256: fd5cdf9a441b7f690ea6410dc0642e558aaccda204af22a69c7da3b0a12ca98a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m31wp24s

@@ -144,7 +144,7 @@ Join us when we meet again in Aschaffenburg to find out who will become Germany'
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2010/08-20-day-1-coverage-2):
+    [Day 1](/en/events/2010/gernat10/day-1-coverage):
 
     Event Coverage
 

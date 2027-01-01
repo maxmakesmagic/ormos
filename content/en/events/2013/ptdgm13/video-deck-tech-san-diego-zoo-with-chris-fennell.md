@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-08-09 14:10:39+00'
   capture_id: 528183
   wayback_url: https://web.archive.org/web/20130809141039id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video8
+  sha256: cce59c5b69b71c7469820d4cb47270ce992cbca826fddc57b65deab2988ff883
+- document_id: 10f3qxzh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-san-diego-zoo-chris-fennell-2013-05-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-san-diego-zoo-chris-fennell-2013-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 05:52:49+00'
+  capture_id: 594267
+  wayback_url: https://web.archive.org/web/20220126055249id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-san-diego-zoo-chris-fennell-2013-05-18
+  sha256: 300fd1e322294ba82ba7462f1b9481ad5e281ad6d0364741a93d6e573a5ef49a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5m216gat

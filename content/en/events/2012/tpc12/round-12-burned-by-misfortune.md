@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 21:19:22+00'
   capture_id: 550418
   wayback_url: https://web.archive.org/web/20140307211922id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm12
+  sha256: 6679964a9112775f26f8b5cda08c97e61b90869ed4fc9c91709b8e88d0fb2ef4
+- document_id: b4m1xmtk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12burned-misfortune-2012-08-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12burned-misfortune-2012-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 11:25:33+00'
+  capture_id: 502171
+  wayback_url: https://web.archive.org/web/20220529112533id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12burned-misfortune-2012-08-30
+  sha256: 9aad68269482eebbf8baa1920ed9d7e7f472711df80959709f580bd3c339c8fa
+- document_id: 6a207agk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-burned-misfortune-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-burned-misfortune-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 15:09:47+00'
+  capture_id: 496640
+  wayback_url: https://web.archive.org/web/20220125150947id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-burned-misfortune-2012-08-29
+  sha256: 603dbe76ef677767506d52642ad803a75181e0160e151c47c865830bdca9ade2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bc5awgz1

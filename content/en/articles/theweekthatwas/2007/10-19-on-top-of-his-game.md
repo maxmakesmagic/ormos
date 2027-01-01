@@ -86,7 +86,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Remi Fortier knew his life was about to change as he activated his [Sensei's Divining Top](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) in the soon-to-be final game of [Pro Tour–Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2).
+Remi Fortier knew his life was about to change as he activated his [Sensei's Divining Top](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) in the soon-to-be final game of [Pro Tour–Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain).
 
 </div>
 

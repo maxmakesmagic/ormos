@@ -51,6 +51,7 @@ sources:
   captured_at: '2014-06-04 01:29:12+00'
   capture_id: 601648
   wayback_url: https://web.archive.org/web/20140604012912id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c
+  sha256: 80a761a4dff46eb65e7b953535aa04119c5b77dd19fcd07af4ee6a813e92ada7
 - document_id: 9jmcp42j
   url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
   page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
@@ -60,6 +61,15 @@ sources:
   capture_id: 627745
   wayback_url: https://web.archive.org/web/20220808083508id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
   sha256: 3e6865de7210952b9f877ed795d9e2b32abe82dfb59bee81a91c88e16c502e82
+- document_id: 2w4h5fr4
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 05:40:18+00'
+  capture_id: 882572
+  wayback_url: https://web.archive.org/web/20220517054018id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
+  sha256: 5ae35219b93bd9e30b983c0d241afd16c17166da29f6e7b8e87235619131fa32
 source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3tyzf0qn

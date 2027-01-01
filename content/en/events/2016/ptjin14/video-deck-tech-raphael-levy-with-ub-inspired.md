@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Raphael Levy with UB Inspired'
 published: '2014-05-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptjin14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
     captured_at: '2022-05-21 03:56:45+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
+    lang_detected: en
+    capture_id: 1226972
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
+    captured_at: '2022-08-18 16:16:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7q3rtpb5
   url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-05-21 03:56:45+00'
   capture_id: 1475567
   wayback_url: https://web.archive.org/web/20220521035645id_/https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
+  sha256: d3f0aa9710a6120045f8bb832a91c914317dc31596922b8dcb96a6a353e66612
+- document_id: gxnecvf9
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 16:16:05+00'
+  capture_id: 1226972
+  wayback_url: https://web.archive.org/web/20220818161605id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-raphael-levy-ub-inspired-2014-05-17
+  sha256: 856661dc52524482d8851fdaa41bb1bf8008b160bf8b0c450677d64a4692ac92
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7q3rtpb5

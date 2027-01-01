@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 19:02:33+00'
   capture_id: 524224
   wayback_url: https://web.archive.org/web/20140307190233id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt6
+  sha256: c3a472c6190f4b6c1b86068f96a9c5cc0124ca8f0370853751352a820d1277e0
+- document_id: xhsrx97d
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-joshua-cho-2012-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-joshua-cho-2012-05-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 08:06:18+00'
+  capture_id: 594172
+  wayback_url: https://web.archive.org/web/20220812080618id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-joshua-cho-2012-05-12
+  sha256: 09ea1517d30ce363e771273dfd06b7f423182d2c0cfceb0f056e3419978b8c6f
+- document_id: j2pb7zy8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-joshua-cho-2012-05-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-joshua-cho-2012-05-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 02:04:47+00'
+  capture_id: 594178
+  wayback_url: https://web.archive.org/web/20220125020447id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-naya-joshua-cho-2012-05-12-0
+  sha256: 6e65442a4deb63559008fe038d0276ecad725bc1068dfe0aeb5c05a58460c733
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: em51kzne

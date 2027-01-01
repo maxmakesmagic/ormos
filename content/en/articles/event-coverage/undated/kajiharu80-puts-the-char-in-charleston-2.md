@@ -245,7 +245,7 @@ Raaala Pumba, 2-1
 
     *by Noah Weil*
 
-*   [Info](/en/articles/event-coverage/2006/06-16-day-1-player-list-team-roster): Day 1 Player List / Team Roster
+*   [Info](/en/events/2006/ptcha06/day-1-player-list-team-roster): Day 1 Player List / Team Roster
 
     *by Event Coverage Staff*
 
@@ -263,22 +263,22 @@ Raaala Pumba, 2-1
 
 ## *pairings, results, standings*
 
-*[Final](/en/articles/event-coverage/2006/06-18-final-standings)*
+*[Final](/en/events/2006/ptcha06/final-standings)*
 
 *Pairings*
 
 *[14](/en/articles/event-coverage/2006/06-17-round-14-pairings) [13](/en/articles/event-coverage/2006/06-17-round-13-pairings) [12](/en/articles/event-coverage/2006/06-17-round-12-pairings) [11](/en/articles/event-coverage/2006/06-17-round-11-pairings) [10](/en/articles/event-coverage/2006/06-17-round-10-pairings) [9](/en/articles/event-coverage/2006/06-17-round-9-pairings) [8](/en/articles/event-coverage/2006/06-17-round-8-pairings)* 
 
-*[7](/en/articles/event-coverage/2006/06-16-round-7-pairings) [6](/en/articles/event-coverage/2006/06-16-round-6-pairings) [5](/en/articles/event-coverage/2006/06-16-round-5-pairings) [4](/en/articles/event-coverage/2006/06-16-round-4-pairings) [3](/en/articles/event-coverage/2006/06-16-round-3-pairings) [2](/en/articles/event-coverage/2006/06-16-round-2-pairings) [1](/en/articles/event-coverage/2006/06-16-round-1-pairings)* 
+*[7](/en/events/2006/ptcha06/round-7-pairings) [6](/en/events/2006/ptcha06/round-6-pairings) [5](/en/events/2006/ptcha06/round-5-pairings) [4](/en/events/2006/ptcha06/round-4-pairings) [3](/en/events/2006/ptcha06/round-3-pairings) [2](/en/events/2006/ptcha06/round-2-pairings) [1](/en/events/2006/ptcha06/round-1-pairings)*
 
 *Results*
 
 *[14](/en/articles/event-coverage/2006/06-17-round-14-results) [13](/en/articles/event-coverage/2006/06-17-round-13-results) [12](/en/articles/event-coverage/2006/06-17-round-12-results) [11](/en/articles/event-coverage/2006/06-17-round-11-results) [10](/en/articles/event-coverage/2006/06-17-round-10-results) [9](/en/articles/event-coverage/2006/06-17-round-9-results) [8](/en/articles/event-coverage/2006/06-17-round-8-results)* 
 
-*[7](/en/articles/event-coverage/2006/06-16-round-7-results) [6](/en/articles/event-coverage/2006/06-16-round-6-results) [5](/en/articles/event-coverage/2006/06-16-round-5-results) [4](/en/articles/event-coverage/2006/06-16-round-4-results) [3](/en/articles/event-coverage/2006/06-16-round-3-results) [2](/en/articles/event-coverage/2006/06-16-round-2-results) [1](/en/articles/event-coverage/2006/06-16-round-1-results)* 
+*[7](/en/events/2006/ptcha06/round-7-results) [6](/en/events/2006/ptcha06/round-6-results) [5](/en/events/2006/ptcha06/round-5-results) [4](/en/events/2006/ptcha06/round-4-results) [3](/en/events/2006/ptcha06/round-3-results) [2](/en/events/2006/ptcha06/round-2-results) [1](/en/events/2006/ptcha06/round-1-results)*
 
 *Standings*
 
-*[14](/en/articles/event-coverage/2006/06-17-round-14-standings) [13](/en/articles/event-coverage/2006/06-17-round-13-standings) [12](/en/articles/event-coverage/2006/06-17-round-12-standings) [11](/en/articles/event-coverage/2006/06-17-round-11-standings) [10](/en/articles/event-coverage/2006/06-17-round-10-standings) [9](/en/articles/event-coverage/2006/06-17-round-9-standings) [8](/en/articles/event-coverage/2006/06-17-round-8-standings)* 
+*[14](/en/events/2006/ptcha06/round-14-standings) [13](/en/events/2006/ptcha06/round-13-standings) [12](/en/events/2006/ptcha06/round-12-standings) [11](/en/events/2006/ptcha06/round-11-standings) [10](/en/events/2006/ptcha06/round-10-standings) [9](/en/events/2006/ptcha06/round-9-standings) [8](/en/events/2006/ptcha06/round-8-standings)*
 
-*[7](/en/articles/event-coverage/2006/06-16-round-7-standings) [6](/en/articles/event-coverage/2006/06-16-round-6-standings) [5](/en/articles/event-coverage/2006/06-16-round-5-standings) [4](/en/articles/event-coverage/2006/06-16-round-4-standings) [3](/en/articles/event-coverage/2006/06-16-round-3-standings) [2](/en/articles/event-coverage/2006/06-16-round-2-standings) [1](/en/articles/event-coverage/2006/06-16-round-1-standings)*
+*[7](/en/events/2006/ptcha06/round-7-standings) [6](/en/events/2006/ptcha06/round-6-standings) [5](/en/events/2006/ptcha06/round-5-standings) [4](/en/events/2006/ptcha06/round-4-standings) [3](/en/events/2006/ptcha06/round-3-standings) [2](/en/events/2006/ptcha06/round-2-standings) [1](/en/events/2006/ptcha06/round-1-standings)*

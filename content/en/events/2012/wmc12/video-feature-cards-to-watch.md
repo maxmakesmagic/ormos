@@ -6,7 +6,11 @@ title: 'Video Feature: Cards to Watch'
 published: '2012-08-17'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: rich-hagon-a21ed988
+  name: Rich Hagon
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: wmc12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +35,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video1
     captured_at: '2014-03-07 21:54:12+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-feature-cards-watch-2012-08-17
+    lang_detected: en
+    capture_id: 1128790
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-feature-cards-watch-2012-08-17
+    captured_at: '2022-08-08 13:58:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: 04z1kn8h
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video1
@@ -40,6 +51,25 @@ sources:
   captured_at: '2014-03-07 21:54:12+00'
   capture_id: 557240
   wayback_url: https://web.archive.org/web/20140307215412id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video1
+  sha256: 1c41e306637da87bc14a95ec545abf86197846803d42f842602b74af36e7d7ff
+- document_id: 9vzr4e23
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-feature-cards-watch-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-feature-cards-watch-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 13:58:23+00'
+  capture_id: 1128790
+  wayback_url: https://web.archive.org/web/20220808135823id_/https://magic.wizards.com/en/articles/archive/organized-play/video-feature-cards-watch-2012-08-17
+  sha256: afae05e75029c22beb8b89032feaadc4a12fab3cb1e3b372beb0adbc3d3cff48
+- document_id: bbp60cth
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 05:31:09+00'
+  capture_id: 596761
+  wayback_url: https://web.archive.org/web/20220528053109id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-08-17
+  sha256: 533a69319981eceeeebe6148c5a643f40bffc7128c8d769444352580828b4e35
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 04z1kn8h

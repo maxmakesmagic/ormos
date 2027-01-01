@@ -204,7 +204,7 @@ Follow live streaming video coverage of Grand Prix Pittsburgh at ggslive.com wit
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/05-25-grand-prix-pittsburgh-event-information): Fact Sheet
+    [Info](/en/events/2011/pittsburgh11/grand-prix-pittsburgh-event-information): Fact Sheet
 
 ## INFORMATION
 

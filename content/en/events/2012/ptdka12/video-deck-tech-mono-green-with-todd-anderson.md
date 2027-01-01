@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Mono-Green with Todd Anderson'
 published: '2012-02-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt3
     captured_at: '2013-07-01 16:33:38+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-mono-green-todd-anderson-2012-02-10
+    lang_detected: en
+    capture_id: 1128776
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-mono-green-todd-anderson-2012-02-10
+    captured_at: '2022-01-27 09:40:15+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9zzahb7q
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt3
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-01 16:33:38+00'
   capture_id: 530218
   wayback_url: https://web.archive.org/web/20130701163338id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt3
+  sha256: 20a7e5a75c9d15e8de313cddc4e2f498dc71c484c31c6e9f13a535e6fd3b242a
+- document_id: cxspqhr5
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-mono-green-todd-anderson-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-mono-green-todd-anderson-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 09:40:15+00'
+  capture_id: 1128776
+  wayback_url: https://web.archive.org/web/20220127094015id_/https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-mono-green-todd-anderson-2012-02-10
+  sha256: 483de8320edc1d84925b38976ac546dbb84c42312f23ef5389f42b1333550d6f
+- document_id: 5300dvdx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-todd-anderson-2012-02-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-todd-anderson-2012-02-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 10:47:41+00'
+  capture_id: 594125
+  wayback_url: https://web.archive.org/web/20211022104741id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-todd-anderson-2012-02-10
+  sha256: 635efeb3947ebfb83701ccf4e587afbda6d368150ecf01d41a83d39c5370c8cd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9zzahb7q

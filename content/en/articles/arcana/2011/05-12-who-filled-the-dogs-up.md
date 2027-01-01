@@ -49,6 +49,16 @@ sources:
   captured_at: '2011-09-15 11:31:32+00'
   capture_id: 198913
   wayback_url: https://web.archive.org/web/20110915113132id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/709&print=true
+  sha256: dc4e612de711492ee29b157ae64a14754ff5f6172c90bba17aef5ed830a66bfc
+- document_id: ktbggzp8
+  url: https://magic.wizards.com/en/articles/archive/who-filled-dogs-2011-05-12
+  page_key: magic.wizards.com/en/articles/archive/who-filled-dogs-2011-05-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 09:40:18+00'
+  capture_id: 1242561
+  wayback_url: https://web.archive.org/web/20220117094018id_/https://magic.wizards.com/en/articles/archive/who-filled-dogs-2011-05-12
+  sha256: 9e0629223e4bcec53dd7bb34799f32e4411932a73c21747bf3c98df1f4031e25
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: epanaspj

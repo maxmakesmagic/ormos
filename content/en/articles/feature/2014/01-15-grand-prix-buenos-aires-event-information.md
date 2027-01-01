@@ -6,7 +6,9 @@ title: Grand Prix Buenos Aires Event Information
 published: '2014-01-15'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2022-07-01 21:26:14+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-event-information-2014-01-15
+    lang_detected: en
+    capture_id: 629430
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-event-information-2014-01-15
+    captured_at: '2021-12-01 06:00:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: 29c9ek31
   url: https://magic.wizards.com/en/articles/archive/grand-prix-buenos-aires-event-information-2014-01-15
@@ -40,6 +49,16 @@ sources:
   captured_at: '2022-07-01 21:26:14+00'
   capture_id: 700428
   wayback_url: https://web.archive.org/web/20220701212614id_/https://magic.wizards.com/en/articles/archive/grand-prix-buenos-aires-event-information-2014-01-15
+  sha256: bff95ad539065d56ef0a93de93e1bc0d942e145b9c26f3159e7148f80fa79b45
+- document_id: ajng0j9r
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-event-information-2014-01-15
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-event-information-2014-01-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 06:00:02+00'
+  capture_id: 629430
+  wayback_url: https://web.archive.org/web/20211201060002id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-buenos-aires-event-information-2014-01-15
+  sha256: a55ffbccb8aa458b10653e481d2e0ce951d1376b898583e1e4612a272d3003ef
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 29c9ek31

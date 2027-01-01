@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-19 09:08:15+00'
   capture_id: 594970
   wayback_url: https://web.archive.org/web/20140219090815id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/241c
+  sha256: 846ecb7bdc169c4b2a6316371006c22e1c597c601e69c21300a39bfe3ea642a7
+- document_id: h4vy4b7p
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94grinding-2013-04-05
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94grinding-2013-04-05
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 11:30:07+00'
+  capture_id: 882531
+  wayback_url: https://web.archive.org/web/20220925113007id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94grinding-2013-04-05
+  sha256: 3ac23639877d6c020ccdd14f578ef0afe5efbeccf356ae382dfac7b5adf3198b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j410c6v6

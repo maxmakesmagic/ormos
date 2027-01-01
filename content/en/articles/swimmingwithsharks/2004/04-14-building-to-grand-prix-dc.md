@@ -1080,7 +1080,7 @@ render_recovery:
 
 <div class="drop-cap">
 
-It has taken me a couple of weeks but I am finally returning to the card pool I presented [a few weeks back](/en/articles/swimmingwithsharks/2004/03-24-scanning-the-horizon-2). I combined the cards from my PTQ sealed deck with the card pool Scott Wills was analyzing in his column to create a Team Sealed card pool that would be representative of what you and two pals might get to work with at a Team PTQ or the Team Grand Prix that looms this weekend.
+It has taken me a couple of weeks but I am finally returning to the card pool I presented [a few weeks back](/en/articles/learningcurve/2004/03-24-scanning-the-horizon). I combined the cards from my PTQ sealed deck with the card pool Scott Wills was analyzing in his column to create a Team Sealed card pool that would be representative of what you and two pals might get to work with at a Team PTQ or the Team Grand Prix that looms this weekend.
 
 </div>
 

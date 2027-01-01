@@ -3,7 +3,7 @@ id: fewen8vt
 kind: event
 lang: en
 title: Round 10 Standings
-published: null
+published: '2006-06-17'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand10
     captured_at: '2014-01-03 00:15:38+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-06-17
+    lang_detected: en
+    capture_id: 491222
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-06-17
+    captured_at: '2022-05-25 03:06:06+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: fewen8vt
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand10
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:15:38+00'
   capture_id: 1093560
   wayback_url: https://web.archive.org/web/20140103001538id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand10
+  sha256: cf705d060dbb8a1871cb8d423c5500af30faaf1ebeba31a74410fa793b8cdff5
+- document_id: 35rtzykc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 03:06:06+00'
+  capture_id: 491222
+  wayback_url: https://web.archive.org/web/20220525030606id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2006-06-17
+  sha256: e2b75388cafab9429238d70aa89168a998771ded6a52263f6b7216487c7d6c41
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fewen8vt

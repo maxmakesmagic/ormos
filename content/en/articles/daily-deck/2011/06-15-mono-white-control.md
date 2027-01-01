@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-09-15 20:00:11+00'
   capture_id: 3723718
   wayback_url: https://web.archive.org/web/20110915200011id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/733&print=true
+  sha256: 28341e473accdc222ae3e72cdeb32a35b1cc236a32d6f6dc0323dee567b25a85
+- document_id: c8pkywr9
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-white-control-2011-06-15
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-white-control-2011-06-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 14:57:54+00'
+  capture_id: 648834
+  wayback_url: https://web.archive.org/web/20211020145754id_/https://magic.wizards.com/en/articles/archive/feature/mono-white-control-2011-06-15
+  sha256: 99f498ac3f1df32e82268d3f1782098e416f07e129a95b08db1f08307daef0b1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fqtz7paq

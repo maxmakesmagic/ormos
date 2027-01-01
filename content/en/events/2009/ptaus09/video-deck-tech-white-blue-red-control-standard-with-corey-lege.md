@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:46:40+00'
   capture_id: 517512
   wayback_url: https://web.archive.org/web/20140330194640id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech2
+  sha256: 3879aec248314eda428aa592f3529839b31557d7d135a1c706d23a28f29836a0
+- document_id: jdes2ynf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-blue-red-control-standard-corey-lege-2009-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-blue-red-control-standard-corey-lege-2009-10
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 14:35:34+00'
+  capture_id: 596501
+  wayback_url: https://web.archive.org/web/20221005143534id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-white-blue-red-control-standard-corey-lege-2009-10
+  sha256: beded9bfee0b191afe679753316e0b49be78af6e90681de6590065a17b9dc45f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: aq007xav

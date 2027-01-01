@@ -301,7 +301,7 @@ Mr. Babycakes was officially Forgotten Ancient.
 
 ### Step #23 – Flavor Text
 
-Finally, we came to our last vote, Forgotten Ancient’s [flavor text](/en/articles/youmakethecard/2002/10-03-you-make-the-card-step-23-2). Here are the top ten selected by the Creative Text team from your submissions:
+Finally, we came to our last vote, Forgotten Ancient’s [flavor text](/en/articles/youmakethecard/2002/10-03-you-make-the-card-step-23). Here are the top ten selected by the Creative Text team from your submissions:
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;			&#10;		</tr></thead><tbody><tr><td>&quot;If a tree falls in the forest, I hear it.&quot;</td>&#10;			<td>968</td>&#10;			<td>20%</td>&#10;		</tr><tr><td>Its blood is life, its body is growth.</td>&#10;			<td>634</td>&#10;			<td>13%</td>&#10;		</tr><tr><td>The grass is meaner on the other side.</td>&#10;			<td>617</td>&#10;			<td>13%</td>&#10;		</tr><tr><td>It reaps what you sow.</td>&#10;			<td>600</td>&#10;			<td>12%</td>&#10;		</tr><tr><td>Worry about being overgrown, not overrun.</td>&#10;			<td>593</td>&#10;			<td>12%</td>&#10;		</tr><tr><td>It gives you a warm, thorny feeling inside.</td>&#10;			<td>414</td>&#10;			<td>10%</td>&#10;		</tr><tr><td>The last limb of the evolutionary tree.</td>&#10;			<td>326</td>&#10;			<td>7%</td>&#10;		</tr><tr><td>Unfettered growth with unmatched power.</td>&#10;			<td>299</td>&#10;			<td>6%</td>&#10;		</tr><tr><td>Leaves like knives, bark like steel.</td>&#10;			<td>211</td>&#10;			<td>4%</td>&#10;		</tr><tr><td>In its hands, mana is as hard as steel.</td>&#10;			<td>165</td>&#10;			<td>3%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>4827</b></td>&#10;			<td><b>100%</b></td>&#10;		</tr></tbody></table>
 

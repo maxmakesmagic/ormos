@@ -114,11 +114,11 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Day 1 Coverage](/en/articles/event-coverage/2010/06-12-complete-day-1-coverage)
+    [Day 1 Coverage](/en/events/2010/gpman10/complete-day-1-coverage)
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/03-29-grand-prixmanila-event-information): Fact Sheet
+    [Info](/en/events/2010/manila10/grand-prixmanila-event-information): Fact Sheet
 
 ## Deck Lists - Day 1 Undefeated Decks
 

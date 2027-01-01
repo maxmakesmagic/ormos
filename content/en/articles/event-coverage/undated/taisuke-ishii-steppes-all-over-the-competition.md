@@ -131,7 +131,7 @@ Masashi Oiso, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/09-14-grand-prixkitakyushu-event-information) : Fact Sheet
+    [Info](/en/events/2009/kitakyushu09/grand-prixkitakyushu-event-information) : Fact Sheet
 
 ## INFORMATION
 

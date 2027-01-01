@@ -295,7 +295,7 @@ Shaun Doran, 2-0
 
     *by Sideboard Staff*
 
-*   [Info](/en/articles/feature/2002/07-16-grand-prix-philadelphia): Fact Sheet
+*   [Info](/en/events/2002/philadelphia02/grand-prix-philadelphia): Fact Sheet
 
     *by Sideboard Staff*
 

@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Shaheen Soorani with Esper Control'
 published: '2014-05-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptjou14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/video1&print=true
     captured_at: '2014-05-20 19:24:33+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+    lang_detected: en
+    capture_id: 1226989
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+    captured_at: '2022-05-26 13:43:21+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7j87sz5q
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/video1&print=true
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-05-20 19:24:33+00'
   capture_id: 213155
   wayback_url: https://web.archive.org/web/20140520192433id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/video1&print=true
+  sha256: 870583998772e73463fa56fb9e8adcc72171fdd0e918367a7ff155f2e143805e
+- document_id: 6sw2vwbb
+  url: https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+  page_key: magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+  lang: en
+  template: drupal
+  captured_at: '2021-01-26 03:02:31+00'
+  capture_id: 1475569
+  wayback_url: https://web.archive.org/web/20210126030231id_/https://magic.wizards.com/en/events/coverage/ptjin14/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+  sha256: 7ae7a0f9934db0de82d0ac1f7fe662dbef4a702a9dccb8b5cf80ddb5afcca798
+- document_id: vjrx2ze2
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 13:43:21+00'
+  capture_id: 1226989
+  wayback_url: https://web.archive.org/web/20220526134321id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-shaheen-soorani-esper-control-2014-05-16
+  sha256: 8b4db9897b76a9180c3428135372418ee93fac265b265b238717595c9498326d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7j87sz5q

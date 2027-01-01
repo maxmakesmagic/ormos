@@ -50,6 +50,16 @@ sources:
   captured_at: '2004-11-30 13:05:53+00'
   capture_id: 2019886
   wayback_url: https://web.archive.org/web/20041130130553id_/http://www.wizards.com/default.asp?x=mtgcom/feature/46,,fr,0
+  sha256: 211a05366c8c5357c9a44c213e489b0f9b7a584bdc1b1ec8462f2918d03654fd
+- document_id: xty11158
+  url: https://magic.wizards.com/en/articles/archive/feature/character-study-2002-05-15
+  page_key: magic.wizards.com/en/articles/archive/feature/character-study-2002-05-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 16:05:11+00'
+  capture_id: 613942
+  wayback_url: https://web.archive.org/web/20211025160511id_/https://magic.wizards.com/en/articles/archive/feature/character-study-2002-05-15
+  sha256: 2d6c369c929b34becd03f6d0f2fb3764238433c25d37e08b960dc40ede0f9c62
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dfy17s9q

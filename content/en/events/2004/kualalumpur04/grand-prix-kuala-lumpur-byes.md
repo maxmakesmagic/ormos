@@ -3,10 +3,12 @@ id: qmf6b8a5
 kind: event
 lang: en
 title: Grand Prix Kuala Lumpur Byes
-published: null
+published: '2004-05-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kualalumpur04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/kualalumpur04/byes
     captured_at: '2004-08-26 09:39:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+    lang_detected: en
+    capture_id: 631017
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+    captured_at: '2021-10-27 05:12:03+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+    lang_detected: en
+    capture_id: 631017
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+    captured_at: '2021-10-27 05:12:03+00'
+    rule: drupal.div_author
 sources:
 - document_id: qmf6b8a5
   url: http://www.wizards.com/default.asp?x=grandprix/kualalumpur04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-08-26 09:39:52+00'
   capture_id: 1785232
   wayback_url: https://web.archive.org/web/20040826093952id_/http://www.wizards.com/default.asp?x=grandprix/kualalumpur04/byes
+  sha256: 7bb3e485bb7143a9e66b6dc0734242bc331f301b9a2474baf09988a7d292a6f4
+- document_id: tfefpk35
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 05:12:03+00'
+  capture_id: 631017
+  wayback_url: https://web.archive.org/web/20211027051203id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kuala-lumpur-byes-2004-05-25
+  sha256: 3c6393d2140f1a1ba8a79959d45d1ff25fac80377954663cacaf1711acd32671
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qmf6b8a5

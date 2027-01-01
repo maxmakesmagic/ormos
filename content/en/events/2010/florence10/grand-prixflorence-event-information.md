@@ -6,7 +6,9 @@ title: Grand Prix–Florence Event Information
 published: '2010-10-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: florence10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/florence10
     captured_at: '2013-07-02 11:44:30+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93florence-event-information-2010-10-04
+    lang_detected: en
+    capture_id: 629047
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93florence-event-information-2010-10-04
+    captured_at: '2022-05-27 15:43:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: nef8k4bk
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/florence10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 11:44:30+00'
   capture_id: 721693
   wayback_url: https://web.archive.org/web/20130702114430id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/florence10
+  sha256: be2d9ee9274121b5d036fd561d6c3f84f96ddc1de2f8ee612c5d0bf6234015ee
 - document_id: nef8k4bk
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/florence10
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/florence10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-28 23:11:39+00'
   capture_id: 4001863
   wayback_url: https://web.archive.org/web/20130628231139id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/florence10
+- document_id: s9ddxvw4
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93florence-event-information-2010-10-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93florence-event-information-2010-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 15:43:44+00'
+  capture_id: 629047
+  wayback_url: https://web.archive.org/web/20220527154344id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93florence-event-information-2010-10-04
+  sha256: 9caad915164ed17d052fae1b83367a60ce12459f62a39f65c8a4e700e3adf178
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nef8k4bk

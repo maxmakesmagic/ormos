@@ -165,7 +165,7 @@ Toni Ramis Pascual 2-0
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/02-04-grand-prix-barcelona-event-information): Fact Sheet
+    [Info](/en/events/2011/barcelona11/grand-prix-barcelona-event-information): Fact Sheet
 
 ## INFORMATION
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 10:33:30+00'
   capture_id: 572500
   wayback_url: https://web.archive.org/web/20130630103330id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/video1
+  sha256: 227de565dd0b77feed72ac063cddccfd889c77edf1069940587f1e8c7dd4b65b
+- document_id: a6yxe755
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-worlds-preview-2010-12-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-worlds-preview-2010-12-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 05:31:20+00'
+  capture_id: 597348
+  wayback_url: https://web.archive.org/web/20211204053120id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-worlds-preview-2010-12-08
+  sha256: d33843bf88dab00cc1fbf23ce86a60260c6bdadf8f3e1f2fb3386f95f08ab45d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: at84197q

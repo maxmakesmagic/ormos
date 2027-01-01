@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-01-25 03:29:16+00'
   capture_id: 210301
   wayback_url: https://web.archive.org/web/20140125032916id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome&print=true
+  sha256: 098dd70c6d785ecb2781944fc8180ef4f28e22288c7accd7c8a815cc736bdf5c
 - document_id: fk0j24e7
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome
   page_key: wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-01-25 01:50:58+00'
   capture_id: 987869
   wayback_url: https://web.archive.org/web/20140125015058id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome
+- document_id: sw4e6ajc
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/martell-displays-mastery-theros-sacramento-2014-01-16
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/martell-displays-mastery-theros-sacramento-2014-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 15:49:42+00'
+  capture_id: 278002
+  wayback_url: https://web.archive.org/web/20220629154942id_/https://magic.wizards.com/en/articles/archive/daily-deck/martell-displays-mastery-theros-sacramento-2014-01-16
+  sha256: 45d1596a3bf2fcb2e191c739a1334daf4c7d087891a5ac2e937255cb4365c2cf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fk0j24e7
@@ -271,6 +281,16 @@ Congratulations once again to Tom Martell on his victory, and to all those who h
 
   
   
+
+### Top 8 video coverage
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=4obsThzS58g">Grand Prix Sacramento 2014 Finals: Tom Martell vs. Philip Yam (Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=xPTU471f6dc">Grand Prix Sacramento 2014 Semifinals (Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=5B8pXRzZQ7Y">Grand Prix Sacramento 2014 Quarterfinals (Draft)</a>
+
+<a class="youtube-video" href="https://www.youtube.com/watch?v=Q7ufYH1QmEM">Grand Prix Sacramento 2014 Top 8 Draft</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>Quarterfinals </td>&#10;    <td>&#10;    </td><td>Semifinals </td>&#10;    <td>&#10;    </td><td>Finals </td>&#10;    <td>&#10;    </td><td>Champion </td>&#10;  </tr>&#10;  <tr>&#10;    <td>(2)</td>&#10;    <td> Nathannael Maliszewski</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2"> Philip Yam, 2-0</td>&#10;    <td>&#10;    </td><td>&#10;    </td><td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>(3)</td>&#10;    <td> Philip Yam</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3"> Philip Yam, 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>(7)</td>&#10;    <td>&#10;      Aaron Lewis&#10;    </td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2"> Aaron Lewis, 2-0</td>&#10;    <td rowspan="5">&#10;    </td><td rowspan="5"> Tom Martell, 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>(8)</td>&#10;    <td> Andy Voellmer</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3">&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>(6)</td>&#10;    <td> Tom Martell</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2"> Tom Martell, 2-1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>(5)</td>&#10;    <td> Ryan Miller</td>&#10;    <td rowspan="3">&#10;    </td><td rowspan="3"> Tom Martell, 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>(4)</td>&#10;    <td> Eric Pei</td>&#10;    <td rowspan="2">&#10;    </td><td rowspan="2"> Eric Pei, 2-0</td>&#10;  </tr>&#10;  <tr>&#10;    <td>(1)</td>&#10;    <td> Adam Mancuso</td>&#10;    <td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 

@@ -67,7 +67,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-As you may already know, some double-faced cards depict the same location on each side. If you *didn't* already know that, check out [this Arcana](/en/articles/arcana/2011/09-21-the-two-sides-2), which covers the topic pretty comprehensively.
+As you may already know, some double-faced cards depict the same location on each side. If you *didn't* already know that, check out [this Arcana](/en/articles/arcana/2011/09-21-the-two-sides), which covers the topic pretty comprehensively.
 
 </div>
 

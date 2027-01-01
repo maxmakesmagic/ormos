@@ -3,10 +3,12 @@ id: awa884ck
 kind: event
 lang: en
 title: Grand Prix Copenhagen Byes
-published: null
+published: '2002-08-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: copenhagen02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/copenhagen02/byes
     captured_at: '2002-10-21 11:44:59+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+    lang_detected: en
+    capture_id: 629795
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+    captured_at: '2021-10-27 09:06:18+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+    lang_detected: en
+    capture_id: 629795
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+    captured_at: '2021-10-27 09:06:18+00'
+    rule: drupal.div_author
 sources:
 - document_id: awa884ck
   url: http://www.wizards.com/default.asp?x=grandprix/copenhagen02/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2002-10-21 11:44:59+00'
   capture_id: 1785009
   wayback_url: https://web.archive.org/web/20021021114459id_/http://www.wizards.com/default.asp?x=grandprix/copenhagen02/byes
+  sha256: 03cba1711b5e787acbf05e85b9a7b9a2c6084baff02e89cf5ee24afa8bb1719a
+- document_id: bhq64m4v
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 09:06:18+00'
+  capture_id: 629795
+  wayback_url: https://web.archive.org/web/20211027090618id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-byes-2002-08-29
+  sha256: e5225ae9be173e6d9b436bdf6afeaeb2aa74ab8373853d13b3846419b4f3c54f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: awa884ck

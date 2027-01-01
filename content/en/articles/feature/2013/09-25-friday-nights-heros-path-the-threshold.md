@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-09-30 17:49:02+00'
   capture_id: 598285
   wayback_url: https://web.archive.org/web/20130930174902id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266c
+  sha256: cbdd9b4719f478611b9047e725f23bcda36358bec669d594cad8489bf7407dfe
+- document_id: djzhjksr
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-hero%E2%80%99s-path-%E2%80%93-threshold-2013-09-25
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-hero%E2%80%99s-path-%E2%80%93-threshold-2013-09-25
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 12:22:30+00'
+  capture_id: 882568
+  wayback_url: https://web.archive.org/web/20220523122230id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-hero%E2%80%99s-path-%E2%80%93-threshold-2013-09-25
+  sha256: 67f4fb3e721ade2f82030dc35f1375905148825ee0c76d424ef880180702457f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9frxj2md

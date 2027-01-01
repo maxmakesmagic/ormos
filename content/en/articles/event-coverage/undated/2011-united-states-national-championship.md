@@ -6,7 +6,9 @@ title: 2011 United States National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates
     captured_at: '2014-05-24 15:49:10+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-united-states-national-championship-2009-05-06
+    lang_detected: en
+    capture_id: 600796
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-united-states-national-championship-2009-05-06
+    captured_at: '2022-05-27 04:39:54+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5rbrffx1
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates
@@ -25,6 +34,16 @@ sources:
   captured_at: '2014-05-24 15:49:10+00'
   capture_id: 4008052
   wayback_url: https://web.archive.org/web/20140524154910id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates
+  sha256: 10fdd126de624fdc4484b2a68e2c1eba431a94195f272a8959d1b524358b3afd
+- document_id: byvzbh48
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-united-states-national-championship-2009-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-united-states-national-championship-2009-05-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 04:39:54+00'
+  capture_id: 600796
+  wayback_url: https://web.archive.org/web/20220527043954id_/https://magic.wizards.com/en/articles/archive/feature/2011-united-states-national-championship-2009-05-06
+  sha256: e0470ba3bd35a359b233b516441f8d10910897831bfef8d0f50e18f8d90c5361
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5rbrffx1

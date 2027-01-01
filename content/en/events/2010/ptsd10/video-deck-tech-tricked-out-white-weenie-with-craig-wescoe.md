@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 13:11:07+00'
   capture_id: 546674
   wayback_url: https://web.archive.org/web/20130629131107id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/dt4
+  sha256: cae491aa8eec30d8720bf8ea35d5a339eee18d8263294288c436bffe7a0904c5
+- document_id: gqf856nx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tricked-out-white-weenie-craig-wescoe-2010-02-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tricked-out-white-weenie-craig-wescoe-2010-02-20
+  lang: en
+  template: drupal
+  captured_at: '2021-04-21 13:39:18+00'
+  capture_id: 596476
+  wayback_url: https://web.archive.org/web/20210421133918id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tricked-out-white-weenie-craig-wescoe-2010-02-20
+  sha256: f18e1e88e2ec270910cc631ce4feb0a8bf1c8248c2654bb387abdf345dae17d0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2y0fkx3z

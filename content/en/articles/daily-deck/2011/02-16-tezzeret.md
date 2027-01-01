@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-09-16 18:43:26+00'
   capture_id: 3723710
   wayback_url: https://web.archive.org/web/20110916184326id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/648&print=true
+  sha256: bc621472dd64da37127b7c2e53f015c0fc76dfc1bf8633a224cc4e613b480bf3
+- document_id: 3msy38by
+  url: https://magic.wizards.com/en/articles/archive/feature/tezzeret-2011-02-16
+  page_key: magic.wizards.com/en/articles/archive/feature/tezzeret-2011-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 02:30:39+00'
+  capture_id: 686300
+  wayback_url: https://web.archive.org/web/20211028023039id_/https://magic.wizards.com/en/articles/archive/feature/tezzeret-2011-02-16
+  sha256: a643cfb8402f140db8bfa91b134892b1f47b8f4829b99f6a2c8fa6e7149a20bd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tpq1r42h

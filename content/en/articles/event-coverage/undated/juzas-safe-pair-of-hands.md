@@ -159,7 +159,7 @@ Yves Sele, 2-1
     [Info](/en/articles/event-coverage/2010/10-30-grand-prix-bochum-day-1-country-breakdown): Day 1 Country Breakdown
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/08-04-grand-prixbochum-event-information): Fact Sheet
+    [Info](/en/events/2010/bochum10/grand-prixbochum-event-information): Fact Sheet
 
 ## information
 

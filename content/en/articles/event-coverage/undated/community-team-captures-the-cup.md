@@ -66,7 +66,7 @@ With the win, the Community team earned a free *Mirrodin* Block draft set to eve
     [Deck Lists](/en/articles/event-coverage/2010/06-11-magic-online-community-cup-unified-standard-deck-lists): Unified Standard
 *   *by Event Coverage Staff*
 
-    [Thursday](/en/articles/event-coverage/2010/06-10-magic-online-community-cup-thursday): *Rise of the Eldrazi* Sealed Deck action, the Wizards Commander Comeback, and more!
+    [Thursday](/en/events/2010/mtgoccup10/magic-online-community-cup-thursday): *Rise of the Eldrazi* Sealed Deck action, the Wizards Commander Comeback, and more!
 *   *by Event Coverage Staff*
 
     [Deck Lists](/en/articles/event-coverage/2010/06-10-magic-online-community-cup-commander-deck-lists): Unified Commander
@@ -75,7 +75,7 @@ With the win, the Community team earned a free *Mirrodin* Block draft set to eve
     [Deck Lists](/en/articles/event-coverage/2010/06-10-magic-online-community-cup-rise-of-the-eldrazi-sealed-deck-lists): *Rise of the Eldrazi* Sealed Deck
 *   *by Event Coverage Staff*
 
-    [Wednesday](/en/articles/event-coverage/2010/06-09-magic-online-community-cup-wednesday): *Mirrodin* draft action, touring Seattle, Community blogs, and more!
+    [Wednesday](/en/events/2010/mtgoccup10/magic-online-community-cup-wednesday): *Mirrodin* draft action, touring Seattle, Community blogs, and more!
 *   *by Event Coverage Staff*
 
     [Deck Lists](/en/articles/event-coverage/2010/06-11-magic-online-community-cup-mirrodin-booster-draft-deck-lists): *Mirrodin* Booster Draft
@@ -89,9 +89,9 @@ With the win, the Community team earned a free *Mirrodin* Block draft set to eve
 | Community Team | 299 |
 | Wizards Team | 262 |
 
-*   [*Mirrodin* Draft](/en/articles/event-coverage/2010/06-09-magic-online-community-cup-wednesday)
-*   [*Rise of the Eldrazi* Sealed Deck](/en/articles/event-coverage/2010/06-10-magic-online-community-cup-thursday#1)
-*   [100-Card Singleton Unified Constructed](/en/articles/event-coverage/2010/06-10-magic-online-community-cup-thursday#6)
+*   [*Mirrodin* Draft](/en/events/2010/mtgoccup10/magic-online-community-cup-wednesday)
+*   [*Rise of the Eldrazi* Sealed Deck](/en/events/2010/mtgoccup10/magic-online-community-cup-thursday#1)
+*   [100-Card Singleton Unified Constructed](/en/events/2010/mtgoccup10/magic-online-community-cup-thursday#6)
 *   [Standard Unified Constructed](https://web.archive.org/web/20220121012055/http://magic.wizards.com/en/events/coverage/community-team-captures-cup#2)
 
 ## Friday, 10:10 a.m. – The Standard Showdown

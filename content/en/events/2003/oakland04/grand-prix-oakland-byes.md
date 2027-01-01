@@ -6,7 +6,9 @@ title: Grand Prix Oakland Byes
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: oakland04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/oakland04/byes
     captured_at: '2004-02-15 10:36:25+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-oakland-byes-2004-01-09
+    lang_detected: en
+    capture_id: 631640
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-oakland-byes-2004-01-09
+    captured_at: '2021-10-26 12:44:23+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1mzve9t6
   url: http://www.wizards.com/default.asp?x=grandprix/oakland04/byes
@@ -33,6 +42,16 @@ sources:
   captured_at: '2004-02-15 10:36:25+00'
   capture_id: 1785666
   wayback_url: https://web.archive.org/web/20040215103625id_/http://www.wizards.com/default.asp?x=grandprix/oakland04/byes
+  sha256: 2900f65424252ecc71cde161c1d8262713bdf69cae7b0b5c778b4bbde60a680b
+- document_id: 99zv35d7
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-oakland-byes-2004-01-09
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-oakland-byes-2004-01-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 12:44:23+00'
+  capture_id: 631640
+  wayback_url: https://web.archive.org/web/20211026124423id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-oakland-byes-2004-01-09
+  sha256: 70d00947dc59db9798c1e5763f1631f7aa720d32625ade14a923c2f5339c0577
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1mzve9t6

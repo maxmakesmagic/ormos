@@ -49,23 +49,27 @@ sources:
   captured_at: '2022-05-21 12:24:15+00'
   capture_id: 603575
   wayback_url: https://web.archive.org/web/20220521122415id_/https://magic.wizards.com/en/articles/archive/feature/agents-artifice-animated-trailer-2009-05-04
+  sha256: 3bcd02cbc7856231802bbd5e6fe1cd913f8089108b2a22e52bfc252140ad3660
+- document_id: b17b75ns
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/050409a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/050409a
+  lang: en
+  template: aspx
+  captured_at: '2013-02-20 11:53:37+00'
+  capture_id: 660679
+  wayback_url: https://web.archive.org/web/20130220115337id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/050409a
+  sha256: 2f44832290ebd12d71af95b96981ef13473f75f7f7bf844981ccc14a6e0aae5b
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: mfhyzb7z
-  capture_id: 603575
-  url: https://magic.wizards.com/en/articles/archive/feature/agents-artifice-animated-trailer-2009-05-04
-  wayback_url: https://web.archive.org/web/20220521122415id_/https://magic.wizards.com/en/articles/archive/feature/agents-artifice-animated-trailer-2009-05-04
-  captured_at: '2022-05-21 12:24:15+00'
-  template: drupal
-  sha256: 3bcd02cbc7856231802bbd5e6fe1cd913f8089108b2a22e52bfc252140ad3660
+  document_id: b17b75ns
+  capture_id: 660679
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/050409a
+  wayback_url: https://web.archive.org/web/20130220115337id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/050409a
+  captured_at: '2013-02-20 11:53:37+00'
+  template: aspx
+  sha256: 2f44832290ebd12d71af95b96981ef13473f75f7f7bf844981ccc14a6e0aae5b
 render_recovery: []
 ---
-![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
+<a class="youtube-video" href="https://www.youtube.com/watch?v=ap22337HqqU">Trailer for Agents of Artifice: A Planeswalker Novel</a>
 
-#### 
-
-[.](https://www.youtube.com/watch?v=ap22337HqqU)
-
-[![](https://i.ormos.uk/30/52/3052e9f0a673977c360d2178010ef6a26625ba4744cc8468f37a88b3a8032170.jpg)](#)
-
-*   [More Information on *Agents of Artifice* by Ari Marmell](/en/articles/feature/2009/01-15-agents-of-artifice)
+*   [More Information on *Agents of Artifice* by Ari Marmell](https://web.archive.org/web/20130120095344/http://www.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/agentsofartifice)

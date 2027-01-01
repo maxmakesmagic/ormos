@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 09:34:41+00'
   capture_id: 572533
   wayback_url: https://web.archive.org/web/20130630093441id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/video12
+  sha256: e7a94643ac9961efcfee9902e40a81eb2f553caa8f4fb3c195181bfcf751d95b
+- document_id: 2xk1aypd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-december-dozen-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-december-dozen-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 13:30:32+00'
+  capture_id: 597196
+  wayback_url: https://web.archive.org/web/20211202133032id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-december-dozen-2010-12-10
+  sha256: e2474de580917d589b5380a771e7dd912e33e38d59b2d5765f914172eab15598
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9gpktb9a

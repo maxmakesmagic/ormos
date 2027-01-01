@@ -105,7 +105,7 @@ render_recovery:
     [Day 1](/en/articles/event-coverage/2010/10-23-complete-day-1-coverage): Complete Coverage
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/07-23-grand-prixtoronto-event-information): Fact Sheet
+    [Info](/en/events/2010/toronto10/grand-prixtoronto-event-information): Fact Sheet
 
 ## Feature Match Round 11 - Josh Utter-Leyton vs. Josh Ravitz
 

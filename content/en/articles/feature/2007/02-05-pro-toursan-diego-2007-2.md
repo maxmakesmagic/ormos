@@ -62,7 +62,7 @@ San Diego, California is the third stop in the 2007 Pro Tour season. But not onl
 Pro Tour–San Diego is a Two-Headed Giant *Time Spiral* Booster Draft event that runs June 29-July 1, 2007. The Last-Chance Qualifier will be run on Thursday, June 28 at the event site, starting at 5 p.m. Registration for the LCQ begins at 3 p.m.
 
 *   [Pro Tour–San Diego Qualifier Season](https://web.archive.org/web/20070205000000/https://magic.wizards.com/en/node/641151)
-*   [Pro Tour–San Diego Invitation List](/en/articles/feature/2007/02-05-pro-toursan-diego-2007)
+*   [Pro Tour–San Diego Invitation List](/en/events/2009/sandiego07-invitations/pro-toursan-diego-2007)
 
 ### Tournament Location
 

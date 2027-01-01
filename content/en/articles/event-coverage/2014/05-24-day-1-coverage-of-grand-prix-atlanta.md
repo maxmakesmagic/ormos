@@ -68,7 +68,7 @@ Will these players propel their already stellar start with a solid performance i
 
   
 
-[Top 8 Coverage](https://web.archive.org/web/20140524000000/http://magic.wizards.com/en/eventcoverage/gpatl14) [Day 2 Coverage](/en/articles/event-coverage/2014/05-25-day-2-coverage-of-grand-prix-atlanta) 
+[Top 8 Coverage](https://web.archive.org/web/20140524000000/http://magic.wizards.com/en/eventcoverage/gpatl14) [Day 2 Coverage](/en/events/2014/gpatl14/day-2-coverage-of-grand-prix-atlanta)
 
 ## EVENT COVERAGE
 

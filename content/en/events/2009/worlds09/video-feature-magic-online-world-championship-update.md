@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 12:14:30+00'
   capture_id: 569438
   wayback_url: https://web.archive.org/web/20130702121430id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video16
+  sha256: 1912d2806636b062726f17171664ce86e7caa067bae9c820622475f2ee4d2081
+- document_id: 450eqknp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-world-championship-update-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-world-championship-update-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 14:00:18+00'
+  capture_id: 597204
+  wayback_url: https://web.archive.org/web/20220525140018id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-world-championship-update-2009-11-21
+  sha256: 4a9da53a77c3387e4da221e9849aa3f922d3ce445e8acc5d54eb230a407a4088
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 367n8psk

@@ -48,6 +48,24 @@ sources:
   captured_at: '2013-07-01 22:24:48+00'
   capture_id: 697623
   wayback_url: https://web.archive.org/web/20130701222448id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/td/17
+  sha256: 68629149233b6635beccbb7a5837b2115665c1d4f2cfcbdc0c48aa6377bb5226
+- document_id: m15awntk
+  url: https://magic.wizards.com/en/articles/archive/top-decks/almost-got-there-2008-12-18
+  page_key: magic.wizards.com/en/articles/archive/top-decks/almost-got-there-2008-12-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 15:39:12+00'
+  capture_id: 1203424
+  wayback_url: https://web.archive.org/web/20220120153912id_/https://magic.wizards.com/en/articles/archive/top-decks/almost-got-there-2008-12-18
+  sha256: bedef1859f82a28779021bb130f0ddbb9679d012e9d1ecf606a95640fa1cd6e0
+- document_id: m15awntk
+  url: https://magic.wizards.com/en/articles/archive/top-decks/almost-got-there-2008-12-17
+  page_key: magic.wizards.com/en/articles/archive/top-decks/almost-got-there-2008-12-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 10:11:27+00'
+  capture_id: 1203423
+  wayback_url: https://web.archive.org/web/20211202101127id_/https://magic.wizards.com/en/articles/archive/top-decks/almost-got-there-2008-12-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0a0hph1j

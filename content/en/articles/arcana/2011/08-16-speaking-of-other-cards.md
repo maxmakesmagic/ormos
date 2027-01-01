@@ -49,6 +49,16 @@ sources:
   captured_at: '2011-09-16 01:36:48+00'
   capture_id: 168530
   wayback_url: https://web.archive.org/web/20110916013648id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/777&dcmp=ilc-mtgrss
+  sha256: becefe2a9294416e2803b064269bcfeb97ceb38cfe0927864cc17741f635bbb9
+- document_id: r45hjktw
+  url: https://magic.wizards.com/en/articles/archive/speaking-other-cards-2011-08-16
+  page_key: magic.wizards.com/en/articles/archive/speaking-other-cards-2011-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 05:52:47+00'
+  capture_id: 1195788
+  wayback_url: https://web.archive.org/web/20220129055247id_/https://magic.wizards.com/en/articles/archive/speaking-other-cards-2011-08-16
+  sha256: 1f798739d388b24d585ed5edf19038b171b9dc8d18340621d369a699a48ff64f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m145fthm

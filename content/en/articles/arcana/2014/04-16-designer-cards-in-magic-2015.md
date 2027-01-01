@@ -51,6 +51,7 @@ sources:
   captured_at: '2014-04-20 11:28:54+00'
   capture_id: 344737
   wayback_url: https://web.archive.org/web/20140420112854id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1473
+  sha256: 0577c80f535b2f566458efad2d320c4d2b4d5011f6392e7e96a9a04b42b05be1
 - document_id: bvydq6jg
   url: https://magic.wizards.com/en/articles/archive/arcana/designer-cards-magic-2015-2014-04-16-0
   page_key: magic.wizards.com/en/articles/archive/arcana/designer-cards-magic-2015-2014-04-16-0
@@ -59,6 +60,15 @@ sources:
   captured_at: '2022-08-10 20:24:14+00'
   capture_id: 158118
   wayback_url: https://web.archive.org/web/20220810202414id_/https://magic.wizards.com/en/articles/archive/arcana/designer-cards-magic-2015-2014-04-16-0
+- document_id: f6780ccj
+  url: https://magic.wizards.com/en/articles/archive/arcana/designer-cards-magic-2015-2014-04-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/designer-cards-magic-2015-2014-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 07:49:36+00'
+  capture_id: 158075
+  wayback_url: https://web.archive.org/web/20220630074936id_/https://magic.wizards.com/en/articles/archive/arcana/designer-cards-magic-2015-2014-04-16
+  sha256: 9d2fd17b734357e2e830e3f6e2d3e91368e1e84e335506267a02945cc4754134
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 4kgypgy1

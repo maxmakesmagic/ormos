@@ -6,7 +6,9 @@ title: Grand Prix Pittsburgh Event Information
 published: '2011-05-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: pittsburgh11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/pittsburgh11
     captured_at: '2013-07-06 12:11:14+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-event-information-2011-05-25
+    lang_detected: en
+    capture_id: 631791
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-event-information-2011-05-25
+    captured_at: '2021-11-29 06:17:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1c1bfdfm
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/pittsburgh11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 12:11:14+00'
   capture_id: 721835
   wayback_url: https://web.archive.org/web/20130706121114id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/pittsburgh11
+  sha256: d50c5e5b90744e8417cbe8641436e69c0cb57ea7a6bb51d45aed2ab09a7c38ce
 - document_id: 1c1bfdfm
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/pittsburgh11
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/pittsburgh11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-02 22:27:22+00'
   capture_id: 4002867
   wayback_url: https://web.archive.org/web/20130702222722id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/pittsburgh11
+- document_id: dzj8rvnw
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-event-information-2011-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-event-information-2011-05-25
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 06:17:35+00'
+  capture_id: 631791
+  wayback_url: https://web.archive.org/web/20211129061735id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-pittsburgh-event-information-2011-05-25
+  sha256: bffe2a6b1c89f19990011386acac68a46c86b05aff3b5d4d0cf6a1349ea72531
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1c1bfdfm

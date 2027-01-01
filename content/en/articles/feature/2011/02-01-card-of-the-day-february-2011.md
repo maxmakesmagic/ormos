@@ -86,7 +86,7 @@ render_recovery: []
 
 ![Cardboard Carapace](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cardboard+Carapace)
 
-**[Cardboard Carapace](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cardboard+Carapace)** – *Unglued* rare. [Cardboard Carapace](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cardboard+Carapace) was the source for one of our favorite fan-made **Magic** convention costumes. [Check it out](/en/articles/feature/2009/01-14-efficient-costuming)!
+**[Cardboard Carapace](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cardboard+Carapace)** – *Unglued* rare. [Cardboard Carapace](https://web.archive.org/web/20110201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cardboard+Carapace) was the source for one of our favorite fan-made **Magic** convention costumes. [Check it out](/en/articles/arcana/2009/01-14-efficient-costuming)!
 
 ![Jawbone Skulkin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jawbone+Skulkin)
 

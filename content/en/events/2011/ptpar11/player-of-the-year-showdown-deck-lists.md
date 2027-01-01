@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 15:23:45+00'
   capture_id: 538719
   wayback_url: https://web.archive.org/web/20140219152345id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/poy/decklists
+  sha256: c219850e8aedc8d1602aab26c3a66901807f3a53b5b51ee6f7f9b3cd15de65a7
+- document_id: 2vjt03dr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/player-year-showdown-deck-lists-2011-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/player-year-showdown-deck-lists-2011-02-11
+  lang: en
+  template: drupal
+  captured_at: '2020-08-13 21:27:32+00'
+  capture_id: 455745
+  wayback_url: https://web.archive.org/web/20200813212732id_/https://magic.wizards.com/en/articles/archive/event-coverage/player-year-showdown-deck-lists-2011-02-11
+  sha256: 315492a1d032afbb453c8e70e56a68043e342ab01a7b4e1dadc47b5092f763ea
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7aw7t4yx

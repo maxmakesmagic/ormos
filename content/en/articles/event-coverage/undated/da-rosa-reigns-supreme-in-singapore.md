@@ -164,7 +164,7 @@ Chikara Nakajima, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/03-31-grand-prix-singapore-event-information): Fact Sheet
+    [Info](/en/events/2011/singapore11/grand-prix-singapore-event-information): Fact Sheet
 
 ## INFORMATION
 

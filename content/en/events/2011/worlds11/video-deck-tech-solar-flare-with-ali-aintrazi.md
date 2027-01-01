@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-02 21:47:30+00'
   capture_id: 574697
   wayback_url: https://web.archive.org/web/20130702214730id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/videodt2
+  sha256: 7929c6040aca3171785c0787f172421815870bb5ac821112a9885f3fc133fe7d
+- document_id: 20rfd19n
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-solar-flare-ali-aintrazi-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-solar-flare-ali-aintrazi-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 15:18:58+00'
+  capture_id: 594303
+  wayback_url: https://web.archive.org/web/20220811151858id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-solar-flare-ali-aintrazi-2011-11-17
+  sha256: f438878b52e5a1d69d4184f9a07eb11a84cd9a0147839a5bed14f807d78f51e6
+- document_id: 20rfd19n
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-solar-flare-ali-aintrazi-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-solar-flare-ali-aintrazi-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 19:22:15+00'
+  capture_id: 594306
+  wayback_url: https://web.archive.org/web/20211201192215id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-solar-flare-ali-aintrazi-2011-11-17-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y3mwe3j0

@@ -60,7 +60,7 @@ archive_source:
   sha256: 28c7ee3ed670c4cfcb342547bd5258961edda570039e3cceaaab90556bc218eb
 render_recovery: []
 ---
-*   [**Complete coverage of the 2007 Magic World Championships**](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2)
+*   [**Complete coverage of the 2007 Magic World Championships**](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds)
 
 New York City becomes the hub of the **Magic: The Gathering** universe in December as the city hosts the 2007 **Magic** World Championships. Home to the first Pro Tour back in 1996 and many other events, New York City is as rich in **Magic** history as any place on the globe.
 

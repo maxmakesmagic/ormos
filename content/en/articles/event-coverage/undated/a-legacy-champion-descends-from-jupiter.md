@@ -170,7 +170,7 @@ Follow live streaming video coverage of Grand Prix Providence at ggslive.com wit
     [Column](/en/articles/top-decks/2011/05-26-crash-course): Legacy Crash Course
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/04-13-grand-prix-providence-event-information): Fact Sheet
+    [Info](/en/events/2011/providence11/grand-prix-providence-event-information): Fact Sheet
 
 ## INFORMATION
 

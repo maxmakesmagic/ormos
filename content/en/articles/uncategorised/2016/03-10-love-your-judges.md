@@ -95,7 +95,7 @@ Mentorship within the judge community creates its own memorable and definitive m
 
 "I was at one of the \[most recent\] PTQs judging a Modern event," Serge recalls. "I had the pleasure of judging alongside Niko Skartvedt, an L3 in my area. He took what looked to be an ugly call, a disagreement between players during mulligans. He walked up to the table with a big smile on his face and squatted down beside them so that everyone was at eye level. Just watching how he defused the situation and handled the players made me re-evaluate how I would approach judge calls, basically forever."
 
-"I still remember my very first judge call from my first Pro Tour ([Hollywood 2008](/en/articles/event-coverage/undated/gindy-puts-name-in-lights-2))," Riki says. "I was appealed, and after he upheld my ruling, Head Judge Sheldon Menery gave me a quick pat on the shoulder and some words of encouragement. If I were to script a movie based on my judging, that scene would be pivotal. (Also, you didn't ask this question, but I would be portrayed by George Clooney.)"
+"I still remember my very first judge call from my first Pro Tour ([Hollywood 2008](/en/events/2008/pthol08/gindy-puts-name-in-lights))," Riki says. "I was appealed, and after he upheld my ruling, Head Judge Sheldon Menery gave me a quick pat on the shoulder and some words of encouragement. If I were to script a movie based on my judging, that scene would be pivotal. (Also, you didn't ask this question, but I would be portrayed by George Clooney.)"
 
 # A Network of Judges
 

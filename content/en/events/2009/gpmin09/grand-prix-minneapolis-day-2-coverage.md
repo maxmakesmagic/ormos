@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 15:11:20+00'
   capture_id: 446352
   wayback_url: https://web.archive.org/web/20130629151120id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmin09/day2
+  sha256: 33cc78c03b8df6f6e5ce78f714046b1c3bfb4185f18052c189605d01259aac3e
+- document_id: w0qej679
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-day-2-coverage-2009-11-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-day-2-coverage-2009-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 15:03:23+00'
+  capture_id: 413418
+  wayback_url: https://web.archive.org/web/20220812150323id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-day-2-coverage-2009-11-14
+  sha256: e734c76ad707d5e2bec58a201234fce9da3801c49ee71cf94fea8a68dcaf55fb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7z2xfs27

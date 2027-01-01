@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 18:46:13+00'
   capture_id: 524200
   wayback_url: https://web.archive.org/web/20140307184613id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt2
+  sha256: 7fc5af431313ce9aba37a8f8c7732f1e5a41514c6e77328f190537c7f5805caf
+- document_id: 88gg3gqw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-white-aggro-paul-rietzl-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-white-aggro-paul-rietzl-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 00:01:53+00'
+  capture_id: 594242
+  wayback_url: https://web.archive.org/web/20220811000153id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-white-aggro-paul-rietzl-2012-05-11
+  sha256: 434d60c03200bbcef54c5db7dbb2628f6d749374350ca8111f4eaf5e093e3049
+- document_id: 3qya705d
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-white-aggro-paul-rietzl-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-white-aggro-paul-rietzl-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:10:38+00'
+  capture_id: 594247
+  wayback_url: https://web.archive.org/web/20220125031038id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-white-aggro-paul-rietzl-2012-05-11-0
+  sha256: c607867581f28a6d30991b98ed7590a4a214ab1556b445846ef8692fc2844826
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h44vanh6

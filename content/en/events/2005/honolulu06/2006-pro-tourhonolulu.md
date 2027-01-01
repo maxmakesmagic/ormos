@@ -6,7 +6,9 @@ title: 2006 Pro Tour–Honolulu
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: honolulu06
 detected_lang: en
 metadata_evidence:
@@ -33,6 +35,7 @@ sources:
   captured_at: '2012-11-10 18:42:28+00'
   capture_id: 829637
   wayback_url: https://web.archive.org/web/20121110184228id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts
+  sha256: e6adfbf1ed4134a5997846983d67701b7de07e6538c29d33f5c4ecdf99c02e50
 - document_id: y9wbsmbe
   url: http://www.wizards.com/default.asp?x=protour/honolulu06/facts,,ja
   page_key: wizards.com/default.asp?x=protour/honolulu06/facts
@@ -41,43 +44,54 @@ sources:
   captured_at: '2008-05-31 04:36:47+00'
   capture_id: 2153293
   wayback_url: https://web.archive.org/web/20080531043647id_/http://www.wizards.com/default.asp?x=protour/honolulu06/facts,,ja
+- document_id: frbxpz2r
+  url: http://magic.wizards.com/en/articles/archive/feature/2006-pro-tour%E2%80%93honolulu-2006-01-03
+  page_key: magic.wizards.com/en/articles/archive/feature/2006-pro-tour%E2%80%93honolulu-2006-01-03
+  lang: en
+  template: drupal
+  captured_at: '2017-08-11 12:29:33+00'
+  capture_id: 600486
+  wayback_url: https://web.archive.org/web/20170811122933id_/http://magic.wizards.com/en/articles/archive/feature/2006-pro-tour%E2%80%93honolulu-2006-01-03
+  sha256: 17b078e3d6e9ccfc77db8f600204692667855462c2fe59013d39b55bc573b488
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: y9wbsmbe
-  capture_id: 829637
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts
-  wayback_url: https://web.archive.org/web/20121110184228id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts
-  captured_at: '2012-11-10 18:42:28+00'
-  template: aspx
-  sha256: e6adfbf1ed4134a5997846983d67701b7de07e6538c29d33f5c4ecdf99c02e50
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:alert("Not implemented yet (external)");
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - here
-  - www.gohawaii.com
-  - www.hawaiiweb.com/oahu/default.htm
-  - www.hawaiiconvention.com
-  occurrences: 4
+  document_id: frbxpz2r
+  capture_id: 600486
+  url: http://magic.wizards.com/en/articles/archive/feature/2006-pro-tour%E2%80%93honolulu-2006-01-03
+  wayback_url: https://web.archive.org/web/20170811122933id_/http://magic.wizards.com/en/articles/archive/feature/2006-pro-tour%E2%80%93honolulu-2006-01-03
+  captured_at: '2017-08-11 12:29:33+00'
+  template: drupal
+  sha256: 17b078e3d6e9ccfc77db8f600204692667855462c2fe59013d39b55bc573b488
+render_recovery: []
 ---
 ![](https://i.ormos.uk/53/5a/535a3bed3f9303e534bb00492fa757e56ca77edea25ea8a90db812405eb7149c.jpg)
 
-<table><tbody><tr><td><h3>HAWAII CONVENTION CENTER</h3> MARCH 3-5, 2006</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;			<h3>HAWAII CONVENTION CENTER<br>&#10;			MARCH 3-5, 2006</h3>&#10;			</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><b>Play the Game, See the World</b></td></tr><tr><td>Wondering about life on the Pro Tour? Watch as some of the game's best players from past and present talk about the role the Pro Tour has played in their lives. <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP) </td></tr></tbody></table>
+### Play the Game, See the World
+
+Wondering about life on the Pro Tour? Watch as some of the game's best players from past and present talk about the role the Pro Tour has played in their lives. [Download now!](https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4) (26.1 MB zip WMP)
 
 Situated on the island of Oahu, Honolulu is the capital of Hawaii. The most populated of Hawaii's six major islands, Oahu offers amazing beaches for surfing and sunbathing. The volcanic Diamond Head provides a majestic backdrop to Waikiki a few miles outside of downtown Honolulu. The Pro Tour visits Honolulu on March 3-5, when the average temperature is 74° F (23° C).
 
 Pro Tour-Honolulu is a Standard format event with a last-chance qualifier run the day before the event starts. But you don't have to be a Pro to enjoy the Pro Tour -- there will be wall-to-wall Magic to play in Side Events all weekend, with prizes including an iPod, a helicopter tour of Oahu, and qualification plus an airplane ticket to Pro Tour-Prague (prizes may vary).
 
-<table><tbody><tr><td><h3>See the World!</h3><p><b>ACCOMMODATIONS:</b><br> There are many hotels located within walking distance of the tournament hall. Click <a>here</a> for more information: </p><b>TRANSPORTATION:</b><br> For more information about how to get to and from the Honolulu International Airport, click <a href="http://www.hawaii.gov/dot/airports/oahu/hnl/hnl_ground_trans.htm">here</a>. <p><b>LOCAL ATTRACTIONS:</b><br> For activities and attractions around Oahu, check out the links below: <a>www.gohawaii.com</a><br><a>www.hawaiiweb.com/oahu/default.htm</a></p></td></tr></tbody></table>
+### See the World!
+
+**ACCOMMODATIONS:**
+ There are many hotels located within walking distance of the tournament hall. Click [here](http://www.hotelsanddeals.com/honolulu_convention_center.html) for more information:
+
+**TRANSPORTATION:**
+ For more information about how to get to and from the Honolulu International Airport, click [here](http://www.hawaii.gov/dot/airports/oahu/hnl/hnl_ground_trans.htm).
+
+**LOCAL ATTRACTIONS:**
+ For activities and attractions around Oahu, check out the links below: [www.gohawaii.com](http://www.gohawaii.com/)
+[www.hawaiiweb.com/oahu/default.htm](http://www.hawaiiweb.com/oahu/default.htm)
 
 ### Play the Game!
 
 **HOW TO QUALIFY:**  
-The qualifier season for Pro Tour-Honolulu has concluded, but you can still make the field by participating in the Last-Chance Qualifier on Thursday, March 2 in Honolulu. The LCQ starts at 6 p.m., with registration starting at 5 p.m.
+ The qualifier season for Pro Tour-Honolulu has concluded, but you can still make the field by participating in the Last-Chance Qualifier on Thursday, March 2 in Honolulu. The LCQ starts at 6 p.m., with registration starting at 5 p.m.
 
 Location of Last-Chance Qualifier:  
  BDI - Planet Hawaiian  
@@ -85,22 +99,45 @@ Location of Last-Chance Qualifier:
  Honolulu, HI 96826  
  (808) 791-2345
 
-*   [Pro Tour-Honolulu Qualifier Season information](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)
-*   [Pro Tour-Honolulu Invitation List](https://web.archive.org/web/20060627081912/http://www.wizards.com/default.asp?x=protour/honolulu06/invites)
+ 
 
-**TOURNAMENT LOCATION:**  
- Hawaii Convention Center, Hall 2  
+[Pro Tour-Honolulu Qualifier Season information](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)
+[Pro Tour-Honolulu Invitation List](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/invites)
+
+### TOURNAMENT LOCATION:
+
+Hawaii Convention Center, Hall 2
  1801 Kalakaua Avenue, Honolulu, Hawai\`i 96815  
  USA  
-  
+  
 
-<table><tbody><tr><td><h3>Pro Tour Registration</h3><p>Player registration will occur at Hawaii Convention Center from 5 p.m. - 9 p.m. outside room 313 on Thursday, March 2. </p><p>Players must have a signed waiver and consent form to compete at Pro Tour-Honolulu. Forms can be downloaded at <a href="https://web.archive.org/web/20080914060352/http://www.wizards.com/default.asp?x=protour">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms.</p><p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p><p>After registering, all players are invited to a luau in room 313 at the Hawaii Convention Center from 5 p.m. to 9 p.m. Dinner and entertainment will be provided.</p><p>To register, all participants must present one of the following forms of identification:</p><ul><li>a driver’s license, or</li><li>a passport, or</li><li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li></ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p><p>Players not registered by 8:30 a.m. on March 3 may be denied entry to the Pro Tour.</p><p>If you anticipate any difficulty registering during the official registration hours, please contact Andy Heckt at (425) 254-2941 or andy.heckt@wizards.com.</p></td></tr></tbody></table>
+### Pro Tour Registration
+
+Player registration will occur at Hawaii Convention Center from 5 p.m. - 9 p.m. outside room 313 on Thursday, March 2.
+
+Players must have a signed waiver and consent form to compete at Pro Tour-Honolulu. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.
+
+Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.
+
+After registering, all players are invited to a luau in room 313 at the Hawaii Convention Center from 5 p.m. to 9 p.m. Dinner and entertainment will be provided.
+
+To register, all participants must present one of the following forms of identification:
+
+*   a driver’s license, or
+*   a passport, or
+*   a copy of a birth certificate and photo IDs (school IDs are acceptable).
+
+We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.
+
+Players not registered by 8:30 a.m. on March 3 may be denied entry to the Pro Tour.
+
+If you anticipate any difficulty registering during the official registration hours, please contact Andy Heckt at (425) 254-2941 or <a href="mailto:" data-archived-email="andy.heckt@wizards.com">andy.heckt@wizards.com</a>.
 
 Main switchboard: (808) 943-3500  
  Toll-Free: (800) 295-6603  
-www.hawaiiconvention.com
+[www.hawaiiconvention.com](http://www.hawaiiconvention.com/)
 
-The Hawaii Convention Center is conveniently located 3.5 miles (5.6 km) east of Central Honolulu and 7.5 miles (12 km) east of Honolulu International Airport. Waikiki Beach is less than two miles (3.2 km) west of the Convention Center. 
+The Hawaii Convention Center is conveniently located 3.5 miles (5.6 km) east of Central Honolulu and 7.5 miles (12 km) east of Honolulu International Airport. Waikiki Beach is less than two miles (3.2 km) west of the Convention Center.
 
 **TOURNAMENT HALL HOURS:**  
  Thursday not open  
@@ -123,6 +160,5 @@ The Hawaii Convention Center is conveniently located 3.5 miles (5.6 km) east of 
 **WATCH THE TOP 8:**  
  All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Mike Flores providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 3:45 p.m. ET, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.
 
-  
-  
+
 ![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

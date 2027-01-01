@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-09-16 01:57:48+00'
   capture_id: 202924
   wayback_url: https://web.archive.org/web/20110916015748id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/651&print=true
+  sha256: 828f803b841b5cd3f46333a488f53dae7b6c50fd1d15bdd1db0ab8cc98014887
+- document_id: drft89bq
+  url: http://magic.wizards.com/en/articles/archive/feature/blue-black-vampires-2011-02-21
+  page_key: magic.wizards.com/en/articles/archive/feature/blue-black-vampires-2011-02-21
+  lang: en
+  template: drupal
+  captured_at: '2017-06-25 11:59:36+00'
+  capture_id: 610151
+  wayback_url: https://web.archive.org/web/20170625115936id_/http://magic.wizards.com/en/articles/archive/feature/blue-black-vampires-2011-02-21
+  sha256: ae4f8364b74d833f309b0d358e06444f3f87e6e1182f0d0f9cefbfe4e8cd8c22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gvz3ne6c

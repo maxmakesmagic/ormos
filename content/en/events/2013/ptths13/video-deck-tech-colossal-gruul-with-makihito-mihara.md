@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-15 05:53:36+00'
   capture_id: 548894
   wayback_url: https://web.archive.org/web/20131215055336id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video8
+  sha256: 11c97b780e8404123b5634cc92ea8f12433cf10f168576035e09f13df9548ecd
+- document_id: a351hz40
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-colossal-gruul-makihito-mihara-2013-10-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-colossal-gruul-makihito-mihara-2013-10-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 06:19:51+00'
+  capture_id: 593814
+  wayback_url: https://web.archive.org/web/20211207061951id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-colossal-gruul-makihito-mihara-2013-10-12
+  sha256: dba3afb3e19915368face16f05a05f7739178adc2929d2d108605f32ae8729cb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7avy6frq

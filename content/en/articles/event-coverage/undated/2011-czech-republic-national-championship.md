@@ -6,7 +6,9 @@ title: 2011 Czech Republic National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/czechrepublic
     captured_at: '2013-06-15 21:50:51+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-czech-republic-national-championship-2009-05-06
+    lang_detected: en
+    capture_id: 600705
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-czech-republic-national-championship-2009-05-06
+    captured_at: '2021-10-18 05:24:57+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7grfwfxn
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/czechrepublic
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:50:51+00'
   capture_id: 4006647
   wayback_url: https://web.archive.org/web/20130615215051id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/czechrepublic
+  sha256: cd960bbd21e8508883ce8260140373f86635e26311e31626eb47d0ecdef4c992
+- document_id: w1802x7j
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-czech-republic-national-championship-2009-05-06
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-czech-republic-national-championship-2009-05-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 05:24:57+00'
+  capture_id: 600705
+  wayback_url: https://web.archive.org/web/20211018052457id_/https://magic.wizards.com/en/articles/archive/feature/2011-czech-republic-national-championship-2009-05-06
+  sha256: 53a3e65241cf30d11234f68cc3b5dc7023d2bf0b14d3335d8372a178dd485724
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7grfwfxn

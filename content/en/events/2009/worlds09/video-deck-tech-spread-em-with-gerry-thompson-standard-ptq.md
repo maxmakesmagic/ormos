@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-25 10:25:31+00'
   capture_id: 569454
   wayback_url: https://web.archive.org/web/20140325102531id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/video17
+  sha256: dfe5a128b9439c8607bf4181f70ac1a208c5ec03f43cf782ee98f1282518e01a
+- document_id: gpxbz2r2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spread-em-gerry-thompson-standard-ptq-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spread-em-gerry-thompson-standard-ptq-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 11:04:18+00'
+  capture_id: 594336
+  wayback_url: https://web.archive.org/web/20220522110418id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spread-em-gerry-thompson-standard-ptq-2009-11-21
+  sha256: 5df059e4a3cdfb123025597db1bc094f87f9555a38f399ad2d3deceda31296a1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: syrcdc4b

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 18:10:49+00'
   capture_id: 572721
   wayback_url: https://web.archive.org/web/20130629181049id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/videodecktech8
+  sha256: c61cfd9520000b03a2936f192a021e637160668dccb67453e476113e896a820d
+- document_id: tgh0pj5g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-faeries-jonathan-randle-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-faeries-jonathan-randle-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 04:03:46+00'
+  capture_id: 593924
+  wayback_url: https://web.archive.org/web/20211208040346id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-faeries-jonathan-randle-2010-12-10
+  sha256: 966739211419e661415b2fa3b370b9ce5f25c541b51e4a607d8768b3b21ee32b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zv0913a5

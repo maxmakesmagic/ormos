@@ -33,6 +33,32 @@ sources:
   captured_at: '2008-06-06 07:41:44+00'
   capture_id: 2027564
   wayback_url: https://web.archive.org/web/20080606074144id_/http://www.wizards.com/default.asp?x=mtgcom/protour/berlin08-latinamerica,0
+  sha256: dc98b0a180c581f27302787e49075c1941132bdd10a7f81088409d205e266293
+- document_id: q9ck46zn
+  url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08-latinamerica
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/berlin08-latinamerica
+  lang: it
+  template: aspx
+  captured_at: '2009-06-03 16:42:43+00'
+  capture_id: 4010637
+  wayback_url: https://web.archive.org/web/20090603164243id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08-latinamerica
+  sha256: 28bb023bd3464526a330c5109a3706b4584ef8b3f1484765461d42088534d1b5
+- document_id: q9ck46zn
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/berlin08-latinamerica
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/berlin08-latinamerica
+  lang: it
+  template: aspx
+  captured_at: '2008-10-23 17:44:30+00'
+  capture_id: 819769
+  wayback_url: https://web.archive.org/web/20081023174430id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/berlin08-latinamerica
+- document_id: q9ck46zn
+  url: http://www.wizards.com/default.asp?x=mtgcom/protour/berlin08-latinamerica&tablesort=1
+  page_key: wizards.com/default.asp?x=mtgcom/protour/berlin08-latinamerica
+  lang: it
+  template: classic_asp
+  captured_at: '2008-06-06 07:41:12+00'
+  capture_id: 1444623
+  wayback_url: https://web.archive.org/web/20080606074112id_/http://www.wizards.com/default.asp?x=mtgcom/protour/berlin08-latinamerica&tablesort=1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sbwjhmnh

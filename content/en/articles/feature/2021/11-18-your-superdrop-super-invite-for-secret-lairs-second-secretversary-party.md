@@ -348,7 +348,7 @@ Upon further review, we believe it's best to admire this beautiful pixelated sno
 *   1x Foil reversible borderless Propaganda
 *   1x Foil reversible borderless Stitch in Time
 *   1x Foil reversible borderless Krark's Thumb
-*   45x Additional foil reprints ([View the full decklist](/en/articles/feature/2021/11-18-heads-i-win-tails-you-lose-commander-decklist))
+*   45x Additional foil reprints ([View the full decklist](/en/articles/announcements/2021/11-18-heads-i-win-tails-you-lose-commander-decklist))
 *   50x Non-foil reprints
 *   1x Super-special coin
 *   2x Display commanders
@@ -372,7 +372,7 @@ Upon further review, we believe it's best to admire this beautiful pixelated sno
 
 WHAT IN THE HECK IS GOING ON, HERE?
 
-We're super stoked to introduce *Secret Lair*'s very first Commander deck. That's right, for a limited time, you can grab a unique [100-card deck filled with tons of foils](/en/articles/feature/2021/11-18-heads-i-win-tails-you-lose-commander-decklist), ten pieces of killer new art (across five cards; we will explain), and a bunch of other goodies like a unique flippin' coin and life wheel.
+We're super stoked to introduce *Secret Lair*'s very first Commander deck. That's right, for a limited time, you can grab a unique [100-card deck filled with tons of foils](/en/articles/announcements/2021/11-18-heads-i-win-tails-you-lose-commander-decklist), ten pieces of killer new art (across five cards; we will explain), and a bunch of other goodies like a unique flippin' coin and life wheel.
 
 REVERSIBLE CARDS? WHAT IN TARNATION ARE THOSE?
 

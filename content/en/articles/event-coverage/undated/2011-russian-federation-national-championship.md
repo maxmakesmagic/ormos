@@ -6,7 +6,9 @@ title: 2011 Russian Federation National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/russianfederation
     captured_at: '2013-06-15 23:09:01+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-russian-federation-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600772
+    url: http://magic.wizards.com/en/articles/archive/feature/2011-russian-federation-national-championship-2009-04-27
+    captured_at: '2017-07-05 22:02:53+00'
+    rule: drupal.div_author
 sources:
 - document_id: x37rvq68
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/russianfederation
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 23:09:01+00'
   capture_id: 4007670
   wayback_url: https://web.archive.org/web/20130615230901id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/russianfederation
+  sha256: 540d0a6fac7eea1dc5580ab5cd2ce58c95644db5e56e6bf9797e32d66a101f15
+- document_id: r6asygb5
+  url: http://magic.wizards.com/en/articles/archive/feature/2011-russian-federation-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-russian-federation-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2017-07-05 22:02:53+00'
+  capture_id: 600772
+  wayback_url: https://web.archive.org/web/20170705220253id_/http://magic.wizards.com/en/articles/archive/feature/2011-russian-federation-national-championship-2009-04-27
+  sha256: e20a4f1a0a24cfaf556dec796059151083f86ead017cceae5496308119ad29ba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x37rvq68

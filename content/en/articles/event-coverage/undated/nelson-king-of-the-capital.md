@@ -157,19 +157,19 @@ Follow live streaming video coverage of Grand Prix–Washington D.C. at ggslive.
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Coverage](/en/articles/event-coverage/2010/05-23-grand-prixwashington-dc-day-2-coverage):
+    [Day 2 Coverage](/en/events/2010/gpwas10/grand-prixwashington-dc-day-2-coverage):
 
     Complete Coverage from Grand Prix - Washington DC, Day 2
 
 *   *by Event Coverage Staff*
 
-    [Day 1 Coverage](/en/articles/event-coverage/2010/05-22-grand-prixwashington-dc-day-1-coverage):
+    [Day 1 Coverage](/en/events/2010/gpwas10/grand-prixwashington-dc-day-1-coverage):
 
     Complete Coverage from Grand Prix - Washington DC, Day 1
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/03-09-grand-prixwashington-d-c-event-information): Fact Sheet
+    [Info](/en/events/2010/washingtondc10/grand-prixwashington-d-c-event-information): Fact Sheet
 
 ## INFORMATION
 

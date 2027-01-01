@@ -113,7 +113,7 @@ It's going to be a hard-fought six rounds of Modern play today before our cut to
     [Day 1 Blog](/en/articles/event-coverage/2014/05-10-day-1-grand-prix-minneapolis-coverage)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2014/03-04-grand-prix-minneapolis-2014-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2014/03-04-grand-prix-minneapolis-2014-event-information): Fact Sheet
 
 ## Day 1 Undefeated Decklists
 

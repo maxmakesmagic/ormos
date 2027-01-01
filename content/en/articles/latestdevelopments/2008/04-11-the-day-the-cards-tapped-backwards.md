@@ -57,6 +57,7 @@ sources:
   captured_at: '2014-03-11 21:06:47+00'
   capture_id: 788428
   wayback_url: https://web.archive.org/web/20140311210647id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl32
+  sha256: cad1c6fb003c03b52a844b7ceb1a5b20af2d31b48acd4453ceaa1d66bd6d7fe2
 - document_id: zry7zsvg
   url: http://www.wizards.com/default.asp?x=mtgcom/daily/dl32&=RSS-MTGCOM
   page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/daily/dl32
@@ -73,6 +74,23 @@ sources:
   captured_at: '2008-06-20 18:57:28+00'
   capture_id: 1949442
   wayback_url: https://web.archive.org/web/20080620185728id_/http://www.wizards.com/default.asp?x=mtgcom/daily/dl32,,en
+- document_id: 7mepcc24
+  url: https://magic.wizards.com/en/articles/archive/day-cards-tapped-backwards-2008-04-11
+  page_key: magic.wizards.com/en/articles/archive/day-cards-tapped-backwards-2008-04-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 18:37:20+00'
+  capture_id: 295191
+  wayback_url: https://web.archive.org/web/20220120183720id_/https://magic.wizards.com/en/articles/archive/day-cards-tapped-backwards-2008-04-11
+  sha256: 9aca0c708d5b2aac9f4da56f1ee7b41662806bce8a0e67659bd04c1d5f8b351c
+- document_id: 7mepcc24
+  url: http://magic.wizards.com/en/node/310251
+  page_key: magic.wizards.com/en/node/310251
+  lang: en
+  template: drupal
+  captured_at: '2016-07-10 14:02:05+00'
+  capture_id: 2504931
+  wayback_url: https://web.archive.org/web/20160710140205id_/http://magic.wizards.com/en/node/310251
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: zry7zsvg

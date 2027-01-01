@@ -6,7 +6,9 @@ title: Grand Prix Barcelona Event Information
 published: '2013-12-04'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2021-10-21 22:22:58+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2013-12-04
+    lang_detected: en
+    capture_id: 629306
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2013-12-04
+    captured_at: '2022-09-28 03:56:10+00'
+    rule: drupal.div_author
 sources:
 - document_id: bfttqyzp
   url: https://magic.wizards.com/en/articles/archive/grand-prix-barcelona-event-information-2013-12-04
@@ -40,6 +49,16 @@ sources:
   captured_at: '2021-10-21 22:22:58+00'
   capture_id: 700408
   wayback_url: https://web.archive.org/web/20211021222258id_/https://magic.wizards.com/en/articles/archive/grand-prix-barcelona-event-information-2013-12-04
+  sha256: 03bf82ff85f0c17ed58305f752cd34a9844b4bff57482e9d881bec09b1a2683c
+- document_id: jqwh3896
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2013-12-04
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2013-12-04
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 03:56:10+00'
+  capture_id: 629306
+  wayback_url: https://web.archive.org/web/20220928035610id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-barcelona-event-information-2013-12-04
+  sha256: 180957fcee2cba9d6e6df50f4a8a3f63a08d4baa712277ace9b7c0aa2bb0ee59
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bfttqyzp

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 05:00:15+00'
   capture_id: 548454
   wayback_url: https://web.archive.org/web/20130702050015id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodt4
+  sha256: b07dee44a3032ad6ee884f5873afea1eea1d62178fa67e027977637df8f7408a
+- document_id: 8hz4yy7d
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-green-control-gabriel-nassif-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-green-control-gabriel-nassif-2010-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 00:01:07+00'
+  capture_id: 593734
+  wayback_url: https://web.archive.org/web/20220123000107id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-green-control-gabriel-nassif-2010-05-29
+  sha256: 433cbc30ae0589bb76e52e833c7156a60c604b06b5d1bd4bb669dd18a5940086
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n7fb4jtg

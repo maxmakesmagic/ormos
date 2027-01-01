@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-09-05 19:24:02+00'
   capture_id: 556394
   wayback_url: https://web.archive.org/web/20130905192402id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/video2
+  sha256: 6b9951a16a46481b15438a1dec86a4859d0348df8c2cb3808d864e90a1e2c69f
+- document_id: r0depzaq
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-eric-froehlich-2013-07-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-eric-froehlich-2013-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 08:33:09+00'
+  capture_id: 594040
+  wayback_url: https://web.archive.org/web/20220516083309id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-jund-eric-froehlich-2013-07-31
+  sha256: 1ceedb758aa3f4af74aaf3da5684c8e28034726c8504c7ded179fdfc1aa75c6f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2g92qc1w

@@ -79,8 +79,8 @@ It was a weekend of Legacy action across the live and digital **Magic** tourname
 
 *   **Grand Prix–Columbus (Legacy)**
     *   [Top 8](/en/articles/event-coverage/undated/saitos-legacy-continues)
-    *   [Day One Undefeated Lists](/en/articles/event-coverage/2010/08-01-day-2-coverage)
-    *   [Last-Chance Trials](/en/articles/event-coverage/2010/07-31-day-1-coverage)
+    *   [Day One Undefeated Lists](/en/events/2010/gpcol10/day-2-coverage)
+    *   [Last-Chance Trials](/en/events/2010/gpcol10/day-1-coverage)
 
 *   **Magic Online Championship Series Season 5 (Legacy)**
     *   [Top 32](https://web.archive.org/web/20130507083545/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1448403)

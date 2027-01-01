@@ -59,6 +59,16 @@ sources:
   captured_at: '2014-02-18 19:34:35+00'
   capture_id: 595801
   wayback_url: https://web.archive.org/web/20140218193435id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/252wtp
+  sha256: fac100f40ff4ef2f452e0bba6dc357691ceaf1c5c56c01b753110ead29268254
+- document_id: kbzb1jrk
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-too-old-2013-06-21
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-too-old-2013-06-21
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 18:25:40+00'
+  capture_id: 935280
+  wayback_url: https://web.archive.org/web/20220928182540id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-too-old-2013-06-21
+  sha256: ac3a47fa7e0960742d6493a6e7eb46f416884095d1a63cb13714133176d58e16
 source_selection: Use the archived capture with more complete content and retain the matching sources.
 archive_source:
   document_id: qam16jz1

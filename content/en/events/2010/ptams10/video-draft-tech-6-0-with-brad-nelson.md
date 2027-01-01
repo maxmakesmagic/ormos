@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:04:23+00'
   capture_id: 517151
   wayback_url: https://web.archive.org/web/20140219230423id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodrafttech1
+  sha256: ba0560ef351d074d05438497b5b2ca89ebc81addae83e3111157bdd64d3b4e79
+- document_id: tdnbdjfj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-6-0-brad-nelson-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-6-0-brad-nelson-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 06:02:41+00'
+  capture_id: 596559
+  wayback_url: https://web.archive.org/web/20211206060241id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-6-0-brad-nelson-2010-09-04
+  sha256: 34463881307233fa121a80d0815b4c0437e727e8f44c34a6a781ee62ac1617e9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zt6b31d4

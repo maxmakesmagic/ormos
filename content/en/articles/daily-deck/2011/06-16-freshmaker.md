@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-09-14 10:30:47+00'
   capture_id: 203037
   wayback_url: https://web.archive.org/web/20110914103047id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/734&print=true
+  sha256: f732de0af88e3d8e79d6b0d479bda8b7173f0433855247cb1d7d9b9e1c6770f3
+- document_id: dvs6w49y
+  url: https://magic.wizards.com/en/articles/archive/feature/freshmaker-2011-06-16
+  page_key: magic.wizards.com/en/articles/archive/feature/freshmaker-2011-06-16
+  lang: en
+  template: drupal
+  captured_at: '2021-01-26 20:21:59+00'
+  capture_id: 627577
+  wayback_url: https://web.archive.org/web/20210126202159id_/https://magic.wizards.com/en/articles/archive/feature/freshmaker-2011-06-16
+  sha256: 1b4cc2cf68dce89657330adbc787d6bea06767cbc8289f3cd613a8432dab7f9e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1wzed27k

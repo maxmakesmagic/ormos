@@ -108,7 +108,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-As you may have already heard, there is a Pro Tour going on in my hometown this weekend—and not just any Pro Tour, but the [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3). Things have been a little hectic this week as I have been taking part in many of the pre-event activities, and instead of my normally scheduled column I thought I would show you some snapshots of what has been happening in the days leading up to the start of action on Thursday. 
+As you may have already heard, there is a Pro Tour going on in my hometown this weekend—and not just any Pro Tour, but the [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds). Things have been a little hectic this week as I have been taking part in many of the pre-event activities, and instead of my normally scheduled column I thought I would show you some snapshots of what has been happening in the days leading up to the start of action on Thursday.
 
 </div>
 

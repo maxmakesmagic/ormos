@@ -6,7 +6,9 @@ title: Grand Prix Hiroshima Event Information
 published: '2011-08-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: hiroshima11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/hiroshima11
     captured_at: '2013-07-01 00:17:21+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-hiroshima-event-information-2011-08-22
+    lang_detected: en
+    capture_id: 630917
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-hiroshima-event-information-2011-08-22
+    captured_at: '2022-05-24 05:05:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: qxxayn7h
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/hiroshima11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 00:17:21+00'
   capture_id: 4001949
   wayback_url: https://web.archive.org/web/20130701001721id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/hiroshima11
+  sha256: 81a531f8820c08e589de36e7e5071fd25bd7962033ea3c19bfeeaa2c6ea85936
 - document_id: qxxayn7h
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/hiroshima11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/hiroshima11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-28 15:05:03+00'
   capture_id: 721714
   wayback_url: https://web.archive.org/web/20130628150503id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/hiroshima11
+- document_id: 2bdmkf6x
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-hiroshima-event-information-2011-08-22
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-hiroshima-event-information-2011-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 05:05:41+00'
+  capture_id: 630917
+  wayback_url: https://web.archive.org/web/20220524050541id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-hiroshima-event-information-2011-08-22
+  sha256: af54cade8ceec263d8a80cda4816fb4e829dfb0ebbf83d00313ce7ba599789d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qxxayn7h

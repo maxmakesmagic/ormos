@@ -73,7 +73,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-Uri Peleg and Team Switzerland are the [2007 **Magic** World Champions](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2)!
+Uri Peleg and Team Switzerland are the [2007 **Magic** World Champions](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds)!
 
 </div>
 
@@ -81,4 +81,4 @@ Four unforgettable days in New York came to a close Sunday night, along with the
 
 ![](https://i.ormos.uk/ec/6e/ec6ee48091cc89fea370ae1b6588b1abfc432b0230f69aabee20a0b1fd6d5835.jpg)*Peleg became a trailblazer for all Magic players in Israel.*There's something for everyone in the coverage, from Draft Viewers (including the new Two-Headed Giant Draft Viewer) and Deck Techs to video clips and hours of podcasts, plus Craig Jones's Pro Player Blog and Hall of Fame profiles of Kai Budde, Zvi Mowshowitz, Tsuyoshi Fujita, Nicolai Herzog, and Randy Buehler.
 
-That's only the tip of the proverbial iceberg. Take a few minutes, put that mouse finger to work and discover how history was made at the [2007 World Championships](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2).
+That's only the tip of the proverbial iceberg. Take a few minutes, put that mouse finger to work and discover how history was made at the [2007 World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds).

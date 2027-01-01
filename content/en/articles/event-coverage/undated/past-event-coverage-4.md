@@ -98,7 +98,7 @@ render_recovery: []
 
 **Championships** 
 
- [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3) (New York, December 6-9, 2007)
+ [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds) (New York, December 6-9, 2007)
 
 [Canada National Championship](/en/events/2007/canat07/pharmacy-student-has-the-prescription-for-victory) (September 8-9, 2007)
 

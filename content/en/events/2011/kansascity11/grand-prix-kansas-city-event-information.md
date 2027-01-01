@@ -6,7 +6,9 @@ title: Grand Prix Kansas City Event Information
 published: '2011-04-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kansascity11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kansascity11
     captured_at: '2013-07-07 01:06:36+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kansas-city-event-information-2011-04-20
+    lang_detected: en
+    capture_id: 630969
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kansas-city-event-information-2011-04-20
+    captured_at: '2021-10-23 18:46:30+00'
+    rule: drupal.div_author
 sources:
 - document_id: 75jec951
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kansascity11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-07 01:06:36+00'
   capture_id: 4002037
   wayback_url: https://web.archive.org/web/20130707010636id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kansascity11
+  sha256: 5e4db7b01687e8aa1a5deccafac911dea57e5a7d95cce967deb89b639edba02f
 - document_id: 75jec951
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kansascity11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/kansascity11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-06 02:16:10+00'
   capture_id: 721726
   wayback_url: https://web.archive.org/web/20130706021610id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/kansascity11
+- document_id: c8ncxqez
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kansas-city-event-information-2011-04-20
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kansas-city-event-information-2011-04-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 18:46:30+00'
+  capture_id: 630969
+  wayback_url: https://web.archive.org/web/20211023184630id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kansas-city-event-information-2011-04-20
+  sha256: 3b068747c6dfe25c1cb481df81ef959a927768b667f36b6013fc5ac26a73cee7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 75jec951

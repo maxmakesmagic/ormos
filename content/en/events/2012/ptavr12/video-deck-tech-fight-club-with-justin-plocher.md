@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 18:41:40+00'
   capture_id: 524218
   wayback_url: https://web.archive.org/web/20140307184140id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt5
+  sha256: 32bb3e1a44589ecc0aaf780b5d015d2f60bf8c205f88d76ef55246a0453eafa7
+- document_id: 67mpmfxz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fight-club-justin-plocher-2012-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fight-club-justin-plocher-2012-05-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 14:21:47+00'
+  capture_id: 593928
+  wayback_url: https://web.archive.org/web/20220818142147id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fight-club-justin-plocher-2012-05-12
+  sha256: 920fc6f92bf152e9f1161cb681f7db6205e5c2ceaa14785c82981a7fea10f4c9
+- document_id: 5ad594az
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fight-club-justin-plocher-2012-05-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fight-club-justin-plocher-2012-05-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:29:19+00'
+  capture_id: 593934
+  wayback_url: https://web.archive.org/web/20220125032919id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fight-club-justin-plocher-2012-05-12-0
+  sha256: 12852d8a57c9b407fcaa27cbe0a8ec0b860d6e5e89ed46065e66c2bec74fb196
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r4f71q09

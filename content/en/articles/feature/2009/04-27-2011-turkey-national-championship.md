@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-18 10:12:15+00'
   capture_id: 600788
   wayback_url: https://web.archive.org/web/20220518101215id_/https://magic.wizards.com/en/articles/archive/feature/2011-turkey-national-championship-2009-04-27
+  sha256: 12b7591510edceb6f5c4406e4f1c898fb391be12947beb2f46178c6c3f015289
+- document_id: 80e64qrw
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/turkey
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/turkey
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 22:32:36+00'
+  capture_id: 4007993
+  wayback_url: https://web.archive.org/web/20130615223236id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/turkey
+  sha256: 4d6f815522886d3f0427c97372ab5c4ef3b80038d6bc3aa1cff5c61e3cfa91b2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h3qa4xn1

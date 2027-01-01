@@ -228,7 +228,7 @@ I'm very happy with what we were able to do with chroma. These are definitely ca
 
 </div>
 
-As you can see, we're doing a lot of fun stuff with chroma. I really feel the team did an excellent job of finding the right space for the mechanic. I hope the delay since *Fifth Dawn* design will be worth the wait (and by wait I mean mine, not yours, as you all just found about this mechanic last week—check out the [Planeswalker's Primer video on chroma](/en/articles/arcana/2008/07-01-eventide-video-2-chroma-2) if you haven't yet).
+As you can see, we're doing a lot of fun stuff with chroma. I really feel the team did an excellent job of finding the right space for the mechanic. I hope the delay since *Fifth Dawn* design will be worth the wait (and by wait I mean mine, not yours, as you all just found about this mechanic last week—check out the [Planeswalker's Primer video on chroma](/en/articles/arcana/2008/07-01-eventide-video-2-chroma) if you haven't yet).
 
 ### Once More With Feeling
 

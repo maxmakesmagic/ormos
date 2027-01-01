@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 19:02:18+00'
   capture_id: 524157
   wayback_url: https://web.archive.org/web/20140307190218id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video7
+  sha256: ee82ae782b74c9b94627e774823f2a4fa456fb8753828bf9ab632733167c522b
+- document_id: p1spf0h2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-paul-rietzl-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-paul-rietzl-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 04:04:31+00'
+  capture_id: 596675
+  wayback_url: https://web.archive.org/web/20221002040431id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-paul-rietzl-2012-05-11-0
+  sha256: 8a87be692f06f99aa02ce63696b49668bb9ecee5eaa14bae5aab918ce6deb9a9
+- document_id: p1spf0h2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-paul-rietzl-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-paul-rietzl-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 15:04:34+00'
+  capture_id: 596669
+  wayback_url: https://web.archive.org/web/20220125150434id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-paul-rietzl-2012-05-11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3c0k2s5w

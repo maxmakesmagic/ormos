@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-09-15 20:00:09+00'
   capture_id: 3723717
   wayback_url: https://web.archive.org/web/20110915200009id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/732&print=true
+  sha256: 897a7aac9ec050c5820e1d239c919468b7e5ee49b0c22bb0bf7b2fcc8224c9d7
+- document_id: fckvt8cd
+  url: https://magic.wizards.com/en/articles/archive/feature/mono-black-infect-2011-06-14
+  page_key: magic.wizards.com/en/articles/archive/feature/mono-black-infect-2011-06-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 16:48:01+00'
+  capture_id: 648745
+  wayback_url: https://web.archive.org/web/20211025164801id_/https://magic.wizards.com/en/articles/archive/feature/mono-black-infect-2011-06-14
+  sha256: 72bb76cfa267952e0fe3d8de929589c798a1146b5e00e3e3e040f03c9fe9d480
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sq7tmbmk

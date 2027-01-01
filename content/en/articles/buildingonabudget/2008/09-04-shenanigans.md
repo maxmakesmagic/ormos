@@ -84,7 +84,7 @@ Hello and welcome to another edition of Building on a Budget. My name is Jacob V
 
 </div>
 
-Let me start by introducing myself to those of you who haven't heard of me. I'm a twenty-two-year-old **Magic** player living in Northern New Jersey. I won [Pro Tour San–Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2) in 2007 and have since been playing with a New York City–based team consisting of Zvi Mowshowitz, Jon Finkel, Jamie Parke, my San Diego partner Chris "doctor lachtopus" (pronounced lock-to-pus) Lachmann, Steve Sadin, and my humble self. 
+Let me start by introducing myself to those of you who haven't heard of me. I'm a twenty-two-year-old **Magic** player living in Northern New Jersey. I won [Pro Tour San–Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) in 2007 and have since been playing with a New York City–based team consisting of Zvi Mowshowitz, Jon Finkel, Jamie Parke, my San Diego partner Chris "doctor lachtopus" (pronounced lock-to-pus) Lachmann, Steve Sadin, and my humble self.
 
 One of my favorite parts of writing for this site is the huge number of e-mails I receive from my readers. If you've sent me an e-mail that I haven't gotten a chance to reply to, I'm sorry—but I do get to most of them and try to start a productive dialog. A gentleman by the name of Paul Y. contacted me last week and had this to say:
 

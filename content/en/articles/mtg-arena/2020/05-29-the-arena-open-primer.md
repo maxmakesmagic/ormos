@@ -48,6 +48,7 @@ sources:
   captured_at: '2024-05-18 02:25:02+00'
   capture_id: 235859
   wayback_url: https://web.archive.org/web/20240518022502id_/https://magic.wizards.com/en/news/mtg-arena/arena-open-primer-2020-05-29
+  sha256: ab21aced7d70add6c8986680de5237815d5fd9c5f675c4f24bf659fd405b3895
 - document_id: mm3q8zn4
   url: https://magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29
   page_key: magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29
@@ -64,6 +65,23 @@ sources:
   captured_at: '2021-06-19 21:38:51+00'
   capture_id: 763773
   wayback_url: https://web.archive.org/web/20210619213851id_/https://magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=EnfranchisedNews
+- document_id: ykqyvbnd
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=EnfranchisedEventsEvents
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=EnfranchisedEventsEvents
+  lang: en
+  template: drupal
+  captured_at: '2020-09-30 04:19:56+00'
+  capture_id: 763770
+  wayback_url: https://web.archive.org/web/20200930041956id_/https://magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=EnfranchisedEventsEvents
+  sha256: 30fa97d88d010f79c0a3270b1e472300c646bc902217bd6d9680aedec397f86a
+- document_id: ykqyvbnd
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=ArenaFeaturedEvents
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=ArenaFeaturedEvents
+  lang: en
+  template: drupal
+  captured_at: '2020-08-15 10:53:52+00'
+  capture_id: 763767
+  wayback_url: https://web.archive.org/web/20200815105352id_/https://magic.wizards.com/en/articles/archive/magic-digital/arena-open-primer-2020-05-29?src=ArenaFeaturedEvents
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mm3q8zn4

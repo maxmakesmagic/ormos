@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Blue Moon with Lee Shi Tian'
 published: '2014-02-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video9
     captured_at: '2014-05-04 14:10:09+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+    lang_detected: en
+    capture_id: 1226851
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+    captured_at: '2022-10-04 23:34:57+00'
+    rule: drupal.div_author
 sources:
 - document_id: vg6mbyn7
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video9
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-05-04 14:10:09+00'
   capture_id: 526900
   wayback_url: https://web.archive.org/web/20140504141009id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video9
+  sha256: f0fbc4a053be854f71c4a288b524e14ddb84d6c1164bd1aae040f81a50c84304
+- document_id: xhxrh5rw
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-blue-moon-with-lee-shi-tian-2014-02-22
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-blue-moon-with-lee-shi-tian-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 10:43:27+00'
+  capture_id: 1452107
+  wayback_url: https://web.archive.org/web/20220121104327id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-blue-moon-with-lee-shi-tian-2014-02-22
+  sha256: bee836221d93af30e1821a47c7a4cb18977a7ba1ae03cb341edc03fa507938c6
+- document_id: cv4sm6pf
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 23:34:57+00'
+  capture_id: 1226851
+  wayback_url: https://web.archive.org/web/20221004233457id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+  sha256: b53c0ccc9b6d4e8cc01bfd1ff0a8143acc565fc35db6de1ecd605f08dc2e9835
+- document_id: xk3zf0km
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 13:46:21+00'
+  capture_id: 284911
+  wayback_url: https://web.archive.org/web/20210503134621id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-blue-moon-lee-shi-tian-2014-02-22
+  sha256: cc0a70f651bfbba0fa291504ec955bb2c6f200db4ee56b67d8dfd93676fdce72
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vg6mbyn7

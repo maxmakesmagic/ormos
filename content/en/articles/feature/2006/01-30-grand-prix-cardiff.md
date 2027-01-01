@@ -60,7 +60,7 @@ archive_source:
   sha256: 03cbc4a76da5916b7b290bc5b3318f7565885f30ca3a9ddba49b357fdfc7365f
 render_recovery: []
 ---
-[GP Cardiff UK Trials](/en/articles/feature/2006/02-15-grand-prix-cardiff)
+[GP Cardiff UK Trials](/en/events/2006/cardiff06/grand-prix-cardiff-3)
 
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 

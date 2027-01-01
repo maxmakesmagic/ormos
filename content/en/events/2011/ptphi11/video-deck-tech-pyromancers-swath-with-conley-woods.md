@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Pyromancer''s Swath with Conley Woods'
 published: '2011-09-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: rich-hagon-a21ed988
+  name: Rich Hagon
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video5
     captured_at: '2013-07-07 08:50:44+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+    lang_detected: en
+    capture_id: 1228352
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+    captured_at: '2021-05-03 18:12:14+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7htcje5j
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video5
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-07 08:50:44+00'
   capture_id: 544426
   wayback_url: https://web.archive.org/web/20130707085044id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video5
+  sha256: abab778177550437f4a5a2ee5ca2b47f8da75d632c8a3ed6d0b52c584851d7ed
+- document_id: 31wz7svc
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:12:14+00'
+  capture_id: 1228352
+  wayback_url: https://web.archive.org/web/20210503181214id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+  sha256: 72548899da305f4b47ee2d62aaff898a197b237c2d02a5b11dc248930b70c6ff
+- document_id: r76nt5wz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 06:03:11+00'
+  capture_id: 594211
+  wayback_url: https://web.archive.org/web/20220519060311id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-pyromancers-swath-conley-woods-2011-09-02
+  sha256: 21cbc7608903be034278fcbf2ec5b868ce0c0263844e9534374703b9f085bd3e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7htcje5j

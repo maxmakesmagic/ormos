@@ -25,6 +25,16 @@ sources:
   captured_at: '2021-09-28 17:41:20+00'
   capture_id: 1519684
   wayback_url: https://web.archive.org/web/20210928174120id_/https://magic.wizards.com/en/events/instoreplay/rptqsyd16
+  sha256: bdee5fd276721189be437057b8679114c0b073ad3e2a1d72acff495bd481e079
+- document_id: qxngxtdb
+  url: http://magic.wizards.com/en/node/937816
+  page_key: magic.wizards.com/en/node/937816
+  lang: en
+  template: drupal
+  captured_at: '2016-06-09 11:13:43+00'
+  capture_id: 2530365
+  wayback_url: https://web.archive.org/web/20160609111343id_/http://magic.wizards.com/en/node/937816
+  sha256: 0fcb975fba2481c28e81ecf5108988403432b66b04fdf65b5d3191b1524e0b6c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6wkwcqk8

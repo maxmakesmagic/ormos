@@ -3,10 +3,12 @@ id: r4yjagsg
 kind: event
 lang: en
 title: Pro Tour San Diego 2010 - Qualifiers
-published: null
+published: '2009-09-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sandiego10-aunz
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-aunz
     captured_at: '2010-03-25 06:07:55+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/node/641206
+    lang_detected: en
+    capture_id: 2524012
+    url: https://magic.wizards.com/en/node/641206
+    captured_at: '2022-06-27 00:39:48+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/node/641206
+    lang_detected: en
+    capture_id: 2524012
+    url: https://magic.wizards.com/en/node/641206
+    captured_at: '2022-06-27 00:39:48+00'
+    rule: drupal.div_author
 sources:
 - document_id: r4yjagsg
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-aunz
@@ -33,6 +49,16 @@ sources:
   captured_at: '2010-03-25 06:07:55+00'
   capture_id: 4011079
   wayback_url: https://web.archive.org/web/20100325060755id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-aunz
+  sha256: 1a2688ea2d9841c4ee0d1e9057cad4ba3072cce1eb59b4914610611fd145b942
+- document_id: z2yg0n67
+  url: https://magic.wizards.com/en/node/641206
+  page_key: magic.wizards.com/en/node/641206
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 00:39:48+00'
+  capture_id: 2524012
+  wayback_url: https://web.archive.org/web/20220627003948id_/https://magic.wizards.com/en/node/641206
+  sha256: 0b09d824de88bb08a9f02ea6a1e4dba3a233710c89b800ca43cd12c4547b0ab3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r4yjagsg

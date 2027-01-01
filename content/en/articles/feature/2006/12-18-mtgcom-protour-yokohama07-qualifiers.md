@@ -62,7 +62,7 @@ render_recovery: []
 ---
 <table><tbody><tr><td>&#10;						<b>Play the Game, See the World</b></td></tr><tr><td>Wondering about life on the Pro Tour? Watch as some of the game's best players from past and present talk about the role the Pro Tour has played in their lives. <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP) </td></tr></tbody></table>
 
-*   [North America](/en/articles/feature/2006/12-19-pro-touryokohama-07-qualifiers)
+*   [North America](/en/events/2007/yokohama07-na/pro-touryokohama-07-qualifiers)
 *   [Latin America](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93yokohama-07-qualifiers-2007-01-08)
 *   [Asia](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93yokohama-07-qualifiers-2006-12-18)
 *   [Japan](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/node/641771)
@@ -70,7 +70,7 @@ render_recovery: []
 *   [France](https://web.archive.org/web/20061218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-qualifiers,,fr)
 *   [Italy](https://web.archive.org/web/20061218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-italy)
 *   [United Kingdom and Ireland](/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers)
-*   [Australia and New Zealand](/en/articles/feature/2007/01-15-pro-touryokohama-07-qualifiers)
+*   [Australia and New Zealand](/en/events/2007/yokohama07-aunz/pro-touryokohama-07-qualifiers-2)
 
 [![](https://i.ormos.uk/e8/3d/e83d4395156dff9acf269d2e2045a75b5f4b7ef4d1f46084d45feb87f953d56c.jpg)](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93yokohama-qualifying-season-top-8-decklists)
 

@@ -6,7 +6,9 @@ title: Card of the Day - February, 2012
 published: '2012-02-01'
 column_slug: cardoftheday
 column: Card of the Day
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2013-05-18 22:34:10+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/card-day-february-2012-2012-02-01
+    lang_detected: en
+    capture_id: 611777
+    url: https://magic.wizards.com/en/articles/archive/feature/card-day-february-2012-2012-02-01
+    captured_at: '2022-05-20 06:52:38+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1jzk8vcy
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/cardoftheday/0212
@@ -40,6 +49,16 @@ sources:
   captured_at: '2013-05-18 22:34:10+00'
   capture_id: 382643
   wayback_url: https://web.archive.org/web/20130518223410id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/cardoftheday/0212
+  sha256: ba624bafe41822d9cc3b5bd026c58510fd7664e1c1d9b1988391aef433fa6612
+- document_id: 9ccmybjf
+  url: https://magic.wizards.com/en/articles/archive/feature/card-day-february-2012-2012-02-01
+  page_key: magic.wizards.com/en/articles/archive/feature/card-day-february-2012-2012-02-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 06:52:38+00'
+  capture_id: 611777
+  wayback_url: https://web.archive.org/web/20220520065238id_/https://magic.wizards.com/en/articles/archive/feature/card-day-february-2012-2012-02-01
+  sha256: 36b9d2b3db00ca44d0587bc323be91f55ad19aa92acf8497b8195d3ab3b1599d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1jzk8vcy

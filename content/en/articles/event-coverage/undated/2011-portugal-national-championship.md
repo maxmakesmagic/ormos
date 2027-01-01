@@ -6,7 +6,9 @@ title: 2011 Portugal National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/portugal
     captured_at: '2013-06-15 21:19:31+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-portugal-national-championship-2009-05-13
+    lang_detected: en
+    capture_id: 600769
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-portugal-national-championship-2009-05-13
+    captured_at: '2022-01-26 06:14:17+00'
+    rule: drupal.div_author
 sources:
 - document_id: hg1v8ag3
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/portugal
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:19:31+00'
   capture_id: 4007597
   wayback_url: https://web.archive.org/web/20130615211931id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/portugal
+  sha256: 209c682f880b2c5d6da969d70827e0550c87fa246c5e9fc289989589313a7332
+- document_id: 1w7635fr
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-portugal-national-championship-2009-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-portugal-national-championship-2009-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 06:14:17+00'
+  capture_id: 600769
+  wayback_url: https://web.archive.org/web/20220126061417id_/https://magic.wizards.com/en/articles/archive/feature/2011-portugal-national-championship-2009-05-13
+  sha256: 205eebe0ac74a8f613e856d336937e5cae7a31ebcd3caf7a4a8e191e86152e1a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hg1v8ag3

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 16:47:06+00'
   capture_id: 569392
   wayback_url: https://web.archive.org/web/20130702164706id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video10
+  sha256: 440ea5d89a907512d831dde87ccec8d4d8abd422a692276883c7bb4e8cfbada9
+- document_id: 2q2bjw3w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-brothers-arms-2009-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-brothers-arms-2009-11-20
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 03:04:25+00'
+  capture_id: 597184
+  wayback_url: https://web.archive.org/web/20210929030425id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-brothers-arms-2009-11-20
+  sha256: 170cffe3c1c981c43db2e9b44a8a24837b4082d3ca8421690efc176a8885534b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qfbtfhp4

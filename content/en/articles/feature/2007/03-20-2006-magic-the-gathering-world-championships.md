@@ -49,6 +49,16 @@ sources:
   captured_at: '2021-07-26 19:29:58+00'
   capture_id: 600469
   wayback_url: https://web.archive.org/web/20210726192958id_/https://magic.wizards.com/en/articles/archive/feature/2006-magic-gathering-world-championships-2007-03-20
+  sha256: 33b420302135eb55544a0549d570913a817538d8cae771b6827cc96f5a1c6fb4
+- document_id: 4g600xk6
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds06
+  page_key: wizards.com/magic/tcg/events.aspx?x=events/magic/worlds06
+  lang: en
+  template: aspx
+  captured_at: '2013-12-28 23:09:36+00'
+  capture_id: 3999681
+  wayback_url: https://web.archive.org/web/20131228230936id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds06
+  sha256: 1dff12f71762e17f3581330b8d04b1fc6b12538a84bec404bc2d69c7848d717a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7qrjqsqd

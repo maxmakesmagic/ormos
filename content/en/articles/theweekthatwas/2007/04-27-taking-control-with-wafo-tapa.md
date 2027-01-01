@@ -86,7 +86,7 @@ render_recovery:
 ---
 <div class="drop-cap">
 
-The first time I ever remember hearing about Guillaume Wafo-Tapa was after Pro Tour–Columbus in 2005 when Pierre Canali shocked the world with his Affinity deck. In the Top 8 profiles for that event, Pierre shared the design credit for the deck with a pair of Guillaume's, Matignon and Wafo-Tapa (although it was incorrectly transcribed as Wago Tapa at the time.). Two years later, Mssr. Wafo-Tapa was [hoisting his own trophy in Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2) and was kind enough to spend some time with me discussing how he got from being Canali's lab partner for Columbus to the Yokohama spotlight. 
+The first time I ever remember hearing about Guillaume Wafo-Tapa was after Pro Tour–Columbus in 2005 when Pierre Canali shocked the world with his Affinity deck. In the Top 8 profiles for that event, Pierre shared the design credit for the deck with a pair of Guillaume's, Matignon and Wafo-Tapa (although it was incorrectly transcribed as Wago Tapa at the time.). Two years later, Mssr. Wafo-Tapa was [hoisting his own trophy in Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all) and was kind enough to spend some time with me discussing how he got from being Canali's lab partner for Columbus to the Yokohama spotlight.
 
 </div>
 
@@ -322,7 +322,7 @@ Guillaume knew – putting any metagame considerations to the side – that the 
 
 Despite his poor finish to the season in Paris, the combination of a Top 16, a Top 32, and two Grand Prix Top 8 appearances was enough to propel him up to Level 4 in the Pro Players Club, which locked him into being more than qualified for all of this season's events. He made quick use of his level, kicking off the season with the second Top 16 finish of his career. 
 
-Once again Guillaume found success with the 40-card decks, this time in [Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making). During my walk to the booth in Yokohama, I ran into Dane Young an American player who finished in the Top 16 last weekend. He was not sure how he should feel – encouraged or discouraged – about his finish after being so close to a Top 8. I posed the question to Guillaume about his near misses in Geneva and Honolulu. 
+Once again Guillaume found success with the 40-card decks, this time in [Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making). During my walk to the booth in Yokohama, I ran into Dane Young an American player who finished in the Top 16 last weekend. He was not sure how he should feel – encouraged or discouraged – about his finish after being so close to a Top 8. I posed the question to Guillaume about his near misses in Geneva and Honolulu.
 
 "Definitely encouraged," he replied. "After my awful Day Two at Worlds, I lost a bit of faith, asking myself how it had gone so wrong. So I was happy to make Top 16 in Geneva."
 
@@ -394,4 +394,4 @@ Several of the Tournament Center video features Randy Buehler and I did in Yokoh
 
 [.](https://www.youtube.com/watch?v=lxySSAw5HIo)
 
-Looking at these, the [other deck tech pieces](/en/articles/event-coverage/2007/04-19-pro-tour-yokohama-video), the [Top 8 decklists](/en/articles/event-coverage/2007/04-21-decklists-the-top-8-decks), and the decks that [did well on Day Two](/en/articles/event-coverage/2007/04-21-decklists-the-top-50-decks), which deck do you think you are most likely to use as a foundation for the upcoming PTQ season? What cards does *Future Sight* offer that you are excited to add to any of these decks? What new decks seem viable? As always the forums are yours to share your thoughts and tech with the world.
+Looking at these, the [other deck tech pieces](/en/events/2007/ptyok07/pro-tour-yokohama-video), the [Top 8 decklists](/en/articles/event-coverage/2007/04-21-decklists-the-top-8-decks), and the decks that [did well on Day Two](/en/articles/event-coverage/2007/04-21-decklists-the-top-50-decks), which deck do you think you are most likely to use as a foundation for the upcoming PTQ season? What cards does *Future Sight* offer that you are excited to add to any of these decks? What new decks seem viable? As always the forums are yours to share your thoughts and tech with the world.

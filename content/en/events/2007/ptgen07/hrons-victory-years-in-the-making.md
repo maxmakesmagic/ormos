@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-03-21 17:59:27+00'
   capture_id: 1100050
   wayback_url: https://web.archive.org/web/20140321175927id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptgen07/welcome
+  sha256: 8e6063bebea47781af2aefa01956ac46a4f7e8be6bac9ee9878be91d552eb074
 - document_id: 11h3fxz6
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptgen07_welcome
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_ptgen07_welcome
@@ -56,6 +57,23 @@ sources:
   captured_at: '2008-06-16 12:55:16+00'
   capture_id: 2094662
   wayback_url: https://web.archive.org/web/20080616125516id_/http://www.wizards.com/default.asp?x=mtgevent/ptgen07/welcome
+- document_id: sq9w8b8d
+  url: https://magic.wizards.com/en/events/coverage/hron%E2%80%99s-victory-years-making
+  page_key: magic.wizards.com/en/events/coverage/hron%E2%80%99s-victory-years-making
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 02:54:12+00'
+  capture_id: 1431403
+  wayback_url: https://web.archive.org/web/20220627025412id_/https://magic.wizards.com/en/events/coverage/hron%E2%80%99s-victory-years-making
+  sha256: 6ac3793bd8155a3f714a3340333eddc6e5192dbd5a59603deb93acad0e3d4e50
+- document_id: sq9w8b8d
+  url: http://magic.wizards.com/en/events/coverage/ptgene07
+  page_key: magic.wizards.com/en/events/coverage/ptgene07
+  lang: en
+  template: drupal
+  captured_at: '2016-06-01 19:13:55+00'
+  capture_id: 1464921
+  wayback_url: https://web.archive.org/web/20160601191355id_/http://magic.wizards.com/en/events/coverage/ptgene07
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 11h3fxz6

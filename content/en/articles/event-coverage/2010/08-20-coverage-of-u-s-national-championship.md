@@ -402,7 +402,7 @@ Welcome to the 2010 United States National Championship! We've got 237 players f
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2010/08-20-day-1-coverage):
+    [Day 1](/en/events/2010/usnat10/day-1-coverage):
 
     Complete Coverage for Friday
 

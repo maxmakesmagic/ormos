@@ -3,7 +3,7 @@ id: qb7prb3t
 kind: event
 lang: en
 title: Round 3 Results
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res3
     captured_at: '2014-01-03 01:14:20+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-06-16
+    lang_detected: en
+    capture_id: 526018
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-06-16
+    captured_at: '2022-05-25 03:32:27+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: qb7prb3t
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res3
@@ -33,6 +40,7 @@ sources:
   captured_at: '2014-01-03 01:14:20+00'
   capture_id: 1093482
   wayback_url: https://web.archive.org/web/20140103011420id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res3
+  sha256: a1aff7791a4fe53641921b0cfc12e106bb8e18aa354ac5bc9bce844c59b1789f
 - document_id: qb7prb3t
   url: http://www.wizards.com/default.asp?x=mtgevent/ptcha06/res3
   page_key: wizards.com/default.asp?x=mtgevent/ptcha06/res3
@@ -41,6 +49,15 @@ sources:
   captured_at: '2007-09-14 22:43:42+00'
   capture_id: 2092207
   wayback_url: https://web.archive.org/web/20070914224342id_/http://www.wizards.com/default.asp?x=mtgevent/ptcha06/res3
+- document_id: c3xp9bkd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 03:32:27+00'
+  capture_id: 526018
+  wayback_url: https://web.archive.org/web/20220525033227id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-results-2006-06-16
+  sha256: 5d2e75502dcfeb0f34f96f864c8d869ec42b939a2dd1f9ee4c435f02af76cb1d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qb7prb3t

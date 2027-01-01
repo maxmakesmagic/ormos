@@ -50,6 +50,16 @@ sources:
   captured_at: '2013-07-04 04:23:31+00'
   capture_id: 580189
   wayback_url: https://web.archive.org/web/20130704042331id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/146b
+  sha256: f22680d026d81a68220c87cee754f3ef28373c1433b52b9527c3944d962b87f8
+- document_id: dr94v3tb
+  url: https://magic.wizards.com/en/articles/archive/pro-tour-nagoya-review-2011-06-17
+  page_key: magic.wizards.com/en/articles/archive/pro-tour-nagoya-review-2011-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 00:32:54+00'
+  capture_id: 1144556
+  wayback_url: https://web.archive.org/web/20221005003254id_/https://magic.wizards.com/en/articles/archive/pro-tour-nagoya-review-2011-06-17
+  sha256: 042d8208003b76a1d172969242ba2c030880260106afb1ad234f233472b692f4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 741re87c
@@ -71,7 +81,7 @@ The 2011 **Magic** Pro Tour season continued in [Nagoya](/en/events/2011/ptnag11
 
  
 
-### Winner Interview with David Sharfman
+### <span id="podcast"></span>Winner Interview with David Sharfman
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;      &#10;      <div id="magic1">Multi&#10;            </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -83,7 +93,7 @@ While you may not be familiar with David Sharfman as a Pro Tour mainstay, perhap
   
   
 
-### Video Highlights
+### <span id="video"></span>Video Highlights
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](/en/events/2004/webcast/magic-the-gathering-webcast-schedule).
 

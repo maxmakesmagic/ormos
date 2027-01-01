@@ -6,7 +6,9 @@ title: 'Feature: The Evolving Coverage Landscape'
 published: '2012-05-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: trick-jarrett-3abcfd17
+  name: Trick Jarrett
 event_code: ptavr12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureEvolving
     captured_at: '2014-03-07 18:41:19+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/feature-evolving-coverage-landscape-2012-05-11
+    lang_detected: en
+    capture_id: 626175
+    url: http://magic.wizards.com/en/articles/archive/feature/feature-evolving-coverage-landscape-2012-05-11
+    captured_at: '2015-10-27 21:30:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: wcskhvr8
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureEvolving
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-03-07 18:41:19+00'
   capture_id: 522520
   wayback_url: https://web.archive.org/web/20140307184119id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureEvolving
+  sha256: 0a84848c9c9ae48ef067c8a0260b23cc8887812cffcde009bf5012d08543843d
+- document_id: qgp59q1c
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-evolving-coverage-landscape-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-evolving-coverage-landscape-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 07:36:49+00'
+  capture_id: 349340
+  wayback_url: https://web.archive.org/web/20211208073649id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-evolving-coverage-landscape-2012-05-11
+  sha256: 21df9694a7efdad77490d1a61f9e6decfa009027147f8b76f8e06490c5cdf2c4
+- document_id: 5k32y5qs
+  url: http://magic.wizards.com/en/articles/archive/feature/feature-evolving-coverage-landscape-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/feature/feature-evolving-coverage-landscape-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2015-10-27 21:30:24+00'
+  capture_id: 626175
+  wayback_url: https://web.archive.org/web/20151027213024id_/http://magic.wizards.com/en/articles/archive/feature/feature-evolving-coverage-landscape-2012-05-11
+  sha256: 20a5a4e157d92d91e508e58ea83e22bf6785f911c64640ee51e611a9befa6334
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wcskhvr8

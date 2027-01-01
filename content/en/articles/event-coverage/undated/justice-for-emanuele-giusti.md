@@ -226,7 +226,7 @@ Nakamura, Shuuhei 2-0
     [Info](/en/articles/event-coverage/2008/09-13-day-1-coverage): Read Day 1 Blogs, Feature Matches, and More!
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2007/12-04-grand-prix-rimini): Fact Sheet
+    [Info](/en/events/2008/rimini08/grand-prix-rimini): Fact Sheet
 
 ## INFORMATION
 

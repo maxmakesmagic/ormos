@@ -6,7 +6,9 @@ title: 2011 Denmark National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/denmark
     captured_at: '2013-06-15 22:33:05+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-denmark-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600706
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-denmark-national-championship-2009-04-27
+    captured_at: '2022-05-19 19:46:39+00'
+    rule: drupal.div_author
 sources:
 - document_id: en0wsns5
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/denmark
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:33:05+00'
   capture_id: 4006673
   wayback_url: https://web.archive.org/web/20130615223305id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/denmark
+  sha256: 8f278d156fcac359bf0f8945c7d99bae75891754704401b476d727ed32d935bf
+- document_id: arfgmk4c
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-denmark-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-denmark-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 19:46:39+00'
+  capture_id: 600706
+  wayback_url: https://web.archive.org/web/20220519194639id_/https://magic.wizards.com/en/articles/archive/feature/2011-denmark-national-championship-2009-04-27
+  sha256: 7047fc1bb655aed46e2b6639e118f19d7e60be6c4c34b4272f64555fa7ef1dca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: en0wsns5
@@ -103,5 +122,5 @@ Top 4 receives flight compensation to this year’s World Championship.
 
 **Jens Rysgaard**  
  Telephone: +4532973070  
- Email: jry@bergsalaenigma.com  
+ Email: <a href="mailto:" data-archived-email="jry@bergsalaenigma.com">jry@bergsalaenigma.com</a>
  Website: [http://magic.faraos.dk/magic/index.phtml?page=10&sub=3&news=584](http://magic.faraos.dk/magic/index.phtml?page=10&sub=3&news=584)

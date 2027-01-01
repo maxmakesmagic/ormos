@@ -49,6 +49,7 @@ sources:
   captured_at: '2013-11-04 06:26:02+00'
   capture_id: 770147
   wayback_url: https://web.archive.org/web/20131104062602id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0403
+  sha256: 21872d61dac058fdcbbc6b5b5085bb2d7d44d56469081d66060c34dee0e58236
 - document_id: c6zpabqp
   url: http://www.wizards.com/default.asp?x=mtgcom/askwizards/0403,0
   page_key: wizards.com/default.asp?x=mtgcom/askwizards/0403
@@ -57,6 +58,15 @@ sources:
   captured_at: '2008-05-03 01:16:25+00'
   capture_id: 1910359
   wayback_url: https://web.archive.org/web/20080503011625id_/http://www.wizards.com/default.asp?x=mtgcom/askwizards/0403,0
+- document_id: yaeqrhec
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-april-2003-2003-04-01
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-april-2003-2003-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 23:24:46+00'
+  capture_id: 222036
+  wayback_url: https://web.archive.org/web/20220125232446id_/https://magic.wizards.com/en/articles/archive/ask-wizards-april-2003-2003-04-01
+  sha256: 1f472359877d401f69c72b55d6ab2386c5d282ef22dd134215b2036e054b5510
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c6zpabqp

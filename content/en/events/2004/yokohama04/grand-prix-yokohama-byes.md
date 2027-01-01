@@ -3,10 +3,12 @@ id: 9qwfhm7a
 kind: event
 lang: en
 title: Grand Prix Yokohama Byes
-published: null
+published: '2004-08-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: yokohama04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/yokohama04/byes
     captured_at: '2005-08-31 23:59:54+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+    lang_detected: en
+    capture_id: 632584
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+    captured_at: '2022-08-07 16:58:06+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+    lang_detected: en
+    capture_id: 632584
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+    captured_at: '2022-08-07 16:58:06+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9qwfhm7a
   url: http://www.wizards.com/default.asp?x=grandprix/yokohama04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-08-31 23:59:54+00'
   capture_id: 1786832
   wayback_url: https://web.archive.org/web/20050831235954id_/http://www.wizards.com/default.asp?x=grandprix/yokohama04/byes
+  sha256: 3988212b642ff4442c4ae81dbd4dc060db6e3ff9fd901e97e036dca321c10d93
+- document_id: q65yh087
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 16:58:06+00'
+  capture_id: 632584
+  wayback_url: https://web.archive.org/web/20220807165806id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-byes-2004-08-24
+  sha256: ea940add98b17ae857e8b9f62b5efb58c24f8c1c330ea1c4f8909ee219c62a0d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9qwfhm7a

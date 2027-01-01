@@ -86,7 +86,7 @@ render_recovery:
 
   
 
-My favorite deck I've played in a tournament was Adrian Sullivan's Johnny Walker Red in [Worlds 2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3), because you were a mono-red deck with 32 mana sources. Frequently you'd beat people by just throwing Beacon of Destruction at their face four times—although the single greatest moment was playing turn-four Hostility, turn-five Molten Disaster as my only two non-mana-producing spells for exactly lethal against Shuhei Nakamura.
+My favorite deck I've played in a tournament was Adrian Sullivan's Johnny Walker Red in [Worlds 2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds), because you were a mono-red deck with 32 mana sources. Frequently you'd beat people by just throwing Beacon of Destruction at their face four times—although the single greatest moment was playing turn-four Hostility, turn-five Molten Disaster as my only two non-mana-producing spells for exactly lethal against Shuhei Nakamura.
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Hostility" src="https://i.ormos.uk/bc/c6/bcc6e70fc5ae5cba0ef22952072cf57a18c3c46b11314f7b82f09a8e200fb30d.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Molten Disaster" src="https://i.ormos.uk/bb/b8/bbb8757a56afc3c4c482b607fda89e9ae10039e4f6208f7f1dc3c8daf25a1ecf.jpg">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

@@ -48,6 +48,16 @@ sources:
   captured_at: '2020-11-08 14:13:07+00'
   capture_id: 707282
   wayback_url: https://web.archive.org/web/20201108141307id_/https://magic.wizards.com/en/articles/archive/how-build/how-build-red-2016-11-29
+  sha256: bef36fd97fdd560f86a1a419cf18528657c24921771c27370398f91c0e649043
+- document_id: ksdzsjah
+  url: https://magic.wizards.com/en/news/feature/how-build-red-2016-11-29
+  page_key: magic.wizards.com/en/news/feature/how-build-red-2016-11-29
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:53:36+00'
+  capture_id: 184293
+  wayback_url: https://web.archive.org/web/20240518025336id_/https://magic.wizards.com/en/news/feature/how-build-red-2016-11-29
+  sha256: 23567b4b4287d06f37e4e00399d70d74420ee9b521534b31682348cddf5aa09b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jnmbtx9c

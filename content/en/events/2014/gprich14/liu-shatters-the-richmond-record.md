@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-04-30 01:21:10+00'
   capture_id: 461217
   wayback_url: https://web.archive.org/web/20140430012110id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome
+  sha256: e31232dfc5b2ea965b8610d5790b7a4249419ae755a642dc6b6ac1015175b1d4
+- document_id: sr00zmdg
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/liu-shatters-richmond-record-2014-03-05
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/liu-shatters-richmond-record-2014-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:33:09+00'
+  capture_id: 277905
+  wayback_url: https://web.archive.org/web/20220117023309id_/https://magic.wizards.com/en/articles/archive/daily-deck/liu-shatters-richmond-record-2014-03-05
+  sha256: 884921281e80669020dfa317ba6b46527ff9400c570d2ed20bb02e69f9390612
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jvezye0e

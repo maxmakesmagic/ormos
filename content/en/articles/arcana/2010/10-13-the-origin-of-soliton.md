@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-12-20 17:18:18+00'
   capture_id: 363083
   wayback_url: https://web.archive.org/web/20101220171818id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/558
+  sha256: 945f31dfb91cba06c31d9afe44355851600a82cfa1a3b899616f2ec86debd141
+- document_id: v5tj06w2
+  url: https://magic.wizards.com/en/articles/archive/origin-soliton-2010-10-13
+  page_key: magic.wizards.com/en/articles/archive/origin-soliton-2010-10-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:44:56+00'
+  capture_id: 1128999
+  wayback_url: https://web.archive.org/web/20220525044456id_/https://magic.wizards.com/en/articles/archive/origin-soliton-2010-10-13
+  sha256: 77e5afe85558a9b5c49676716caecea3ae9fa308a4f2cb54eed2551fa30b2237
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 78n013e3

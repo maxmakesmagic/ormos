@@ -3,7 +3,7 @@ id: hm5z4h6t
 kind: event
 lang: en
 title: Round 2 Pairings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair2
     captured_at: '2014-01-03 01:32:10+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2006-06-16
+    lang_detected: en
+    capture_id: 519073
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2006-06-16
+    captured_at: '2022-05-25 04:16:17+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: hm5z4h6t
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair2
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:32:10+00'
   capture_id: 1093338
   wayback_url: https://web.archive.org/web/20140103013210id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair2
+  sha256: cac21bee0538e917238158e7680596767dd6dc6819f2ddaee78df177296dee99
+- document_id: 43sjx2m3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:16:17+00'
+  capture_id: 519073
+  wayback_url: https://web.archive.org/web/20220525041617id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-pairings-2006-06-16
+  sha256: 2fc89d3c6210258331bd976adb873a88c2589ef626a32f0bbda7df1a192cc4d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hm5z4h6t

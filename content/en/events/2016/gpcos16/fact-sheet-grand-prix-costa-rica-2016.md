@@ -33,6 +33,16 @@ sources:
   captured_at: '2022-01-18 22:21:44+00'
   capture_id: 1523782
   wayback_url: https://web.archive.org/web/20220118222144id_/https://magic.wizards.com/en/events/premierplay/grandprix/fact-sheet-gpcos16
+  sha256: d912fcdcdb5f4cd6ed463094d56554563899cec5836ebb5f03d2bed98c682ef3
+- document_id: 863fybvd
+  url: http://magic.wizards.com/en/node/985961
+  page_key: magic.wizards.com/en/node/985961
+  lang: en
+  template: drupal
+  captured_at: '2016-06-09 14:21:45+00'
+  capture_id: 2532337
+  wayback_url: https://web.archive.org/web/20160609142145id_/http://magic.wizards.com/en/node/985961
+  sha256: 3b5e2960e91af660fba081dd729ee017639a89685a8558f6926ce577438a8a68
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 00jp04c8

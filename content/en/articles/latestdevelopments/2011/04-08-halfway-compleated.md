@@ -204,7 +204,7 @@ I've talked a bunch above about subtle ways that we showed what Phyrexia was abo
 
 Although there's not a lot to say about these actual cards, we put a lot of thought into picking which cards got this treatment. There was a point in the file where we had many more direct callouts, but eventually we decided that a smaller number of high-profile cards both did a better job of getting the point across and gave us more space to work with. Inkmoth Nexus and Viridian Corrupter also helped us with a second purpose, which was to help constructed Infect decks.
 
-That's about all for today, as only half of *Mirrodin Besieged* got to be Phyrexian. If that wasn't enough for you, it [won't be too long](/en/articles/arcana/2011/03-29-action-is-new-phyrexia-2) before you get your fill.
+That's about all for today, as only half of *Mirrodin Besieged* got to be Phyrexian. If that wasn't enough for you, it [won't be too long](/en/articles/arcana/2011/03-29-action-is-new-phyrexia) before you get your fill.
 
 * * *
 

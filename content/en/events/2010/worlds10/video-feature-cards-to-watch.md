@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 09:54:28+00'
   capture_id: 572560
   wayback_url: https://web.archive.org/web/20130629095428id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/video2
+  sha256: 8c77d8607fd12e448089b68345475ca3f8daf2050f100607f04110e9d8ed4ad9
+- document_id: 1fvxsjfx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2010-12-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2010-12-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 18:23:51+00'
+  capture_id: 596727
+  wayback_url: https://web.archive.org/web/20211206182351id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2010-12-08
+  sha256: d7ba6bf29b351477c39125a2e828556d92ca42c428bbaa5e13172a918f413a33
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3k86mmv4

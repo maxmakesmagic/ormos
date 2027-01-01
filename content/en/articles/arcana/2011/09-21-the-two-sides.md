@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-05-20 05:25:29+00'
   capture_id: 374822
   wayback_url: https://web.archive.org/web/20130520052529id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/803
+  sha256: d0c9daeebb47a37894988a1ebac3266a1d55b2ce5f3f915fbbae254a5f5019a9
+- document_id: jsxdmtwk
+  url: https://magic.wizards.com/en/articles/archive/two-sides-2011-09-21
+  page_key: magic.wizards.com/en/articles/archive/two-sides-2011-09-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 05:48:19+00'
+  capture_id: 1212461
+  wayback_url: https://web.archive.org/web/20220529054819id_/https://magic.wizards.com/en/articles/archive/two-sides-2011-09-21
+  sha256: 485f23151c83d821543434044c58f0d0af79d3034ef6e53e080cc490804b67f0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h7adfz6g

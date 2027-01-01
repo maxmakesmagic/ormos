@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-02 18:26:48+00'
   capture_id: 574651
   wayback_url: https://web.archive.org/web/20130702182648id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/videodt1
+  sha256: 5477029b6de15d839bda47e7067b928361461c7a0bf41ce32010572911786d7c
+- document_id: gt4xhzs9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grixis-control-patrick-chapin-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grixis-control-patrick-chapin-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 06:22:57+00'
+  capture_id: 594001
+  wayback_url: https://web.archive.org/web/20220812062257id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grixis-control-patrick-chapin-2011-11-17
+  sha256: 8c9d4f16b42d0583869afdb2d4018deb95c03441ea3c620ceef1889ebca99ef2
+- document_id: gt4xhzs9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grixis-control-patrick-chapin-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grixis-control-patrick-chapin-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 08:01:15+00'
+  capture_id: 594004
+  wayback_url: https://web.archive.org/web/20211209080115id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grixis-control-patrick-chapin-2011-11-17-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1jkkdygr

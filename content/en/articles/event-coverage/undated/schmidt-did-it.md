@@ -170,7 +170,7 @@ Yuuya Watanabe, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/07-16-grand-prixprague-event-information): Fact Sheet
+    [Info](/en/events/2009/prague09/grand-prixprague-event-information): Fact Sheet
 
 ## INFORMATION
 

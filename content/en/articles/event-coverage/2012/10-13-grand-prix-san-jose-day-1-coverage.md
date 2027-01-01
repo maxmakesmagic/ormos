@@ -115,7 +115,7 @@ render_recovery: []
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/09-24-grand-prix-san-jose-event-information): Fact Sheet
+    [Info](/en/events/2012/sanjose12/grand-prix-san-jose-event-information): Fact Sheet
 
 ## Saturday, 12:11 p.m. – Limited. Sort Of.
 

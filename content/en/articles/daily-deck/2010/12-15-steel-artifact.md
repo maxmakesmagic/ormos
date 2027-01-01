@@ -48,6 +48,16 @@ sources:
   captured_at: '2011-08-22 04:23:08+00'
   capture_id: 390333
   wayback_url: https://web.archive.org/web/20110822042308id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/603
+  sha256: f02bf876d0366c5c053e7850dcf5329212d4d8ad91907e20037be373d33d146b
+- document_id: jq2dhf7r
+  url: https://magic.wizards.com/en/articles/archive/feature/steel-artifact-2010-12-15
+  page_key: magic.wizards.com/en/articles/archive/feature/steel-artifact-2010-12-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 00:40:04+00'
+  capture_id: 682313
+  wayback_url: https://web.archive.org/web/20211026004004id_/https://magic.wizards.com/en/articles/archive/feature/steel-artifact-2010-12-15
+  sha256: a1879c73b334bc15b5bdea838c898a7999214ffff58da000a93ed9dabe328c76
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nn0zcnsf

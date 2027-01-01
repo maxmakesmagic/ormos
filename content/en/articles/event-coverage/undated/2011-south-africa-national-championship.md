@@ -6,7 +6,9 @@ title: 2011 South Africa National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/southafrica
     captured_at: '2013-06-15 21:08:22+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-south-africa-national-championship-2009-06-22
+    lang_detected: en
+    capture_id: 600779
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-south-africa-national-championship-2009-06-22
+    captured_at: '2022-05-24 16:35:42+00'
+    rule: drupal.div_author
 sources:
 - document_id: fge88bcn
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/southafrica
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:08:22+00'
   capture_id: 4007796
   wayback_url: https://web.archive.org/web/20130615210822id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/southafrica
+  sha256: 2013c3033e610e41030914766f1dca00834ea483c6b44e2ecfbb1ac1cac6f1bf
+- document_id: rea6wydv
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-south-africa-national-championship-2009-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-south-africa-national-championship-2009-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 16:35:42+00'
+  capture_id: 600779
+  wayback_url: https://web.archive.org/web/20220524163542id_/https://magic.wizards.com/en/articles/archive/feature/2011-south-africa-national-championship-2009-06-22
+  sha256: 2c31cf113ba976d09ce6cf9afd24dfa58f4cbdcd743c036a5839b65a542b83f1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fge88bcn

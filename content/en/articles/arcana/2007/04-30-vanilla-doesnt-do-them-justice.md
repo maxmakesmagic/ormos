@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-03 18:41:45+00'
   capture_id: 1853886
   wayback_url: https://web.archive.org/web/20080503184145id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1323
+  sha256: d40383b6914c0cb87ee57ff8038d54103624518f94729b72bbf66e6be207ff04
+- document_id: jpwbj2q0
+  url: https://magic.wizards.com/en/articles/archive/vanilla-doesnt-do-them-justice-2007-04-30
+  page_key: magic.wizards.com/en/articles/archive/vanilla-doesnt-do-them-justice-2007-04-30
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 03:37:57+00'
+  capture_id: 1226496
+  wayback_url: https://web.archive.org/web/20210925033757id_/https://magic.wizards.com/en/articles/archive/vanilla-doesnt-do-them-justice-2007-04-30
+  sha256: 73005b7aa380196d3e7890cf2fee5d58b7da88966da50250f9d7dce556eb38d8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: crwqtm9q
@@ -105,6 +115,11 @@ render_recovery:
   labels:
   - Nessian Courser
   occurrences: 1
+supplemental_sources:
+- url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1323
+  wayback_url: https://web.archive.org/web/20080503184145id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1323
+  captured_at: '2008-05-03 18:41:45+00'
+  sha256: d40383b6914c0cb87ee57ff8038d54103624518f94729b72bbf66e6be207ff04
 ---
 * * *
 

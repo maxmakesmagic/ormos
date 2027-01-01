@@ -98,7 +98,7 @@ render_recovery: []
 
 ![Razor Boomerang](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razor+Boomerang)
 
-**[Razor Boomerang](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Boomerang)** – *Worldwake* uncommon. The unfortunate recipient of a [Razor Boomerang](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Boomerang) to the neck appears to be a Minotaur, which means that this card fits neatly in the ongoing series of cards that [show Minotaurs being hurt](/en/articles/feature/2009/06-23-sympathy-for-the-minotaur).
+**[Razor Boomerang](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Boomerang)** – *Worldwake* uncommon. The unfortunate recipient of a [Razor Boomerang](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Boomerang) to the neck appears to be a Minotaur, which means that this card fits neatly in the ongoing series of cards that [show Minotaurs being hurt](/en/articles/arcana/2009/06-23-sympathy-for-the-minotaur).
 
 ![Horizon Drake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horizon+Drake)
 

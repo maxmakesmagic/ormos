@@ -6,7 +6,9 @@ title: 2011 Thailand National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/thailand
     captured_at: '2013-06-15 22:01:52+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-thailand-national-championship-2009-04-27-0
+    lang_detected: en
+    capture_id: 600787
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-thailand-national-championship-2009-04-27-0
+    captured_at: '2022-05-19 21:56:50+00'
+    rule: drupal.div_author
 sources:
 - document_id: ahfhkfd3
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/thailand
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:01:52+00'
   capture_id: 4007966
   wayback_url: https://web.archive.org/web/20130615220152id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/thailand
+  sha256: c52a959fc4115a96ad21629c69cd1bf7c2ad112cb9751812169c3b9901fc449b
+- document_id: nantt0gy
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-thailand-national-championship-2009-04-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-thailand-national-championship-2009-04-27-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 21:56:50+00'
+  capture_id: 600787
+  wayback_url: https://web.archive.org/web/20220519215650id_/https://magic.wizards.com/en/articles/archive/feature/2011-thailand-national-championship-2009-04-27-0
+  sha256: 0d948521c5708840a841bba421c433ed04965d16616de1580713b2bc248a1b2c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ahfhkfd3

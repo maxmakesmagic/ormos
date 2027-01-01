@@ -3,7 +3,7 @@ id: 7exqj8dr
 kind: event
 lang: en
 title: Round 2 Standings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand2
     captured_at: '2014-01-03 00:23:39+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-06-16
+    lang_detected: en
+    capture_id: 521078
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-06-16
+    captured_at: '2022-05-25 04:06:14+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 7exqj8dr
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand2
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:23:39+00'
   capture_id: 1093603
   wayback_url: https://web.archive.org/web/20140103002339id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand2
+  sha256: 3c5393ab45c15b824ea6fe7b704d5cf26c5bbd4b445db2e63a53c28a99f2e27e
+- document_id: jwdhzxt7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:06:14+00'
+  capture_id: 521078
+  wayback_url: https://web.archive.org/web/20220525040614id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2006-06-16
+  sha256: 828ff264538d14f23d00f1767ab6a73d5ce23f0b95b23ab33ede5eaa1b704497
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7exqj8dr

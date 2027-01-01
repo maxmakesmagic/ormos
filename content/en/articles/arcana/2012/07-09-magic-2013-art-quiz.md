@@ -49,6 +49,16 @@ sources:
   captured_at: '2012-11-24 13:38:06+00'
   capture_id: 332096
   wayback_url: https://web.archive.org/web/20121124133806id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1011
+  sha256: ccdb488e76b98873d282cc34b360266a4dda2f6b85d4bb809127b2a5e7dc0c45
+- document_id: e4vy0qpt
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2013-art-quiz-2012-07-09
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2013-art-quiz-2012-07-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 21:22:51+00'
+  capture_id: 641398
+  wayback_url: https://web.archive.org/web/20220812212251id_/https://magic.wizards.com/en/articles/archive/feature/magic-2013-art-quiz-2012-07-09
+  sha256: 90527798ec1de6e606701158556f94bf0f669b7fb9205bf1503f1f670cc3b3ae
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dhvejd31

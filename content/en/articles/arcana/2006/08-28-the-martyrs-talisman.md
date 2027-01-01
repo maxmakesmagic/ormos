@@ -57,6 +57,16 @@ sources:
   captured_at: '2008-05-03 18:29:32+00'
   capture_id: 1850665
   wayback_url: https://web.archive.org/web/20080503182932id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1151
+  sha256: db6abd6064ebc6ec28cb6490d0aedb72f2c46a8adf484b882fc38df9920756e5
+- document_id: 9247e9sp
+  url: https://magic.wizards.com/en/articles/archive/martyr%E2%80%99s-talisman-2006-08-28
+  page_key: magic.wizards.com/en/articles/archive/martyr%E2%80%99s-talisman-2006-08-28
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 07:01:13+00'
+  capture_id: 939938
+  wayback_url: https://web.archive.org/web/20210928070113id_/https://magic.wizards.com/en/articles/archive/martyr%E2%80%99s-talisman-2006-08-28
+  sha256: c3ebdd4cbebeb2a917f3e21b43890ee65eb813bb2b69cacc8f36c508f10167a2
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: 34757ye2

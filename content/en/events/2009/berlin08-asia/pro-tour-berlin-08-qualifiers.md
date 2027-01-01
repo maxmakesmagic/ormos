@@ -3,10 +3,12 @@ id: fxtneetq
 kind: event
 lang: en
 title: Pro Tour Berlin '08 - Qualifiers
-published: null
+published: '2008-05-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: berlin08-asia
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08-asia
     captured_at: '2009-06-03 16:42:45+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+    lang_detected: en
+    capture_id: 657491
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+    captured_at: '2022-06-26 22:40:09+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+    lang_detected: en
+    capture_id: 657491
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+    captured_at: '2022-06-26 22:40:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: fxtneetq
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08-asia
@@ -33,6 +49,16 @@ sources:
   captured_at: '2009-06-03 16:42:45+00'
   capture_id: 4010626
   wayback_url: https://web.archive.org/web/20090603164245id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08-asia
+  sha256: 0ebb490a9d5286d73443910224eb3c05d76050b2879ed067865cd41add85f7bb
+- document_id: 19z7zemz
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 22:40:09+00'
+  capture_id: 657491
+  wayback_url: https://web.archive.org/web/20220626224009id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-berlin-08-qualifiers-2008-05-02
+  sha256: ce1d507510fff238fd94a8505f880949930eb78ed13333ce2b56100456b903e1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fxtneetq

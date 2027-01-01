@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:46:38+00'
   capture_id: 517556
   wayback_url: https://web.archive.org/web/20140330194638id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech7
+  sha256: 74057299b103eccf3ebd0ff04df66b513a71fbc7dd437049ac49ea0120aaf28c
+- document_id: 091ed6qs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-red-white-martin-juza-2009-10-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-red-white-martin-juza-2009-10-17
+  lang: en
+  template: drupal
+  captured_at: '2022-09-24 23:44:12+00'
+  capture_id: 596684
+  wayback_url: https://web.archive.org/web/20220924234412id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-red-white-martin-juza-2009-10-17
+  sha256: 61d2c041ebd7a3b78fff602dcaaf9d2737d935899ba0c0c11194e77473dfb421
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bgm7bz1p

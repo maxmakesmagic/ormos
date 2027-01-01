@@ -49,6 +49,16 @@ sources:
   captured_at: '2005-11-16 01:49:58+00'
   capture_id: 1912120
   wayback_url: https://web.archive.org/web/20051116014958id_/http://wizards.com/default.asp?x=mtgcom/askwizards/1102,0
+  sha256: 7e12366eca809caf5d8217c7eecedaff83e730fff2168c735762bff436682d52
+- document_id: 473cpng3
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-november-2002-2002-11-01
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-november-2002-2002-11-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 05:43:16+00'
+  capture_id: 225611
+  wayback_url: https://web.archive.org/web/20211024054316id_/https://magic.wizards.com/en/articles/archive/ask-wizards-november-2002-2002-11-01
+  sha256: ace2dd842643d859292f7275604fe6d1f6df9d42c0311fc01e36d1c341c95571
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kv6r5anc

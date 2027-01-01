@@ -3,7 +3,7 @@ id: d3b3k1qy
 kind: event
 lang: en
 title: Round 11 Standings
-published: null
+published: '2006-06-17'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand11
     captured_at: '2014-01-03 01:36:00+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-06-17
+    lang_detected: en
+    capture_id: 495857
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-06-17
+    captured_at: '2022-05-25 02:53:43+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: d3b3k1qy
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand11
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:36:00+00'
   capture_id: 1093569
   wayback_url: https://web.archive.org/web/20140103013600id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand11
+  sha256: ba42a0e78694bbade7c48a28465ec1181319038578a595d870e8095a76d8ce65
+- document_id: jy1mkvgf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 02:53:43+00'
+  capture_id: 495857
+  wayback_url: https://web.archive.org/web/20220525025343id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-standings-2006-06-17
+  sha256: 43efb82334546be0aff41ad63c081acba595feb70ed993b4b58058e72ae6d2ba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d3b3k1qy

@@ -3,7 +3,7 @@ id: xmb54r1e
 kind: event
 lang: en
 title: 2005 Magic Invitational Judges Pick
-published: null
+published: '2005-03-08'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi05/judgespick
     captured_at: '2009-06-04 05:58:16+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/2005-magic-invitational-judges-pick-2005-03-08
+    lang_detected: en
+    capture_id: 322347
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/2005-magic-invitational-judges-pick-2005-03-08
+    captured_at: '2022-08-09 03:57:45+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: xmb54r1e
   url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi05/judgespick
@@ -33,6 +40,7 @@ sources:
   captured_at: '2009-06-04 05:58:16+00'
   capture_id: 1088679
   wayback_url: https://web.archive.org/web/20090604055816id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi05/judgespick
+  sha256: aa151c1a1051a266fa2ddf65bf76b77d5ebc4b51783af2ce6fd4130cb881b3dc
 - document_id: xmb54r1e
   url: http://wizards.com/default.asp?x=mtgevent/mi05/judgespick
   page_key: wizards.com/default.asp?x=mtgevent/mi05/judgespick
@@ -41,6 +49,15 @@ sources:
   captured_at: '2005-03-22 01:44:07+00'
   capture_id: 2089678
   wayback_url: https://web.archive.org/web/20050322014407id_/http://wizards.com/default.asp?x=mtgevent/mi05/judgespick
+- document_id: 1z8f4px9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2005-magic-invitational-judges-pick-2005-03-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2005-magic-invitational-judges-pick-2005-03-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 03:57:45+00'
+  capture_id: 322347
+  wayback_url: https://web.archive.org/web/20220809035745id_/https://magic.wizards.com/en/articles/archive/event-coverage/2005-magic-invitational-judges-pick-2005-03-08
+  sha256: 46234e79585e7e670141b671ff1654e3745fbcd27587ca9e453e08204b9f411a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xmb54r1e

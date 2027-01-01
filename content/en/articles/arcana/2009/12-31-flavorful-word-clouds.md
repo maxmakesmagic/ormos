@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-01-17 19:34:18+00'
   capture_id: 193319
   wayback_url: https://web.archive.org/web/20100117193418id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/354&print=true
+  sha256: 149bcbb5f908041e15d602febc024521d99366b97a3ba96472954f0318261869
+- document_id: smk1pmbe
+  url: https://magic.wizards.com/en/articles/archive/feature/flavorful-word-clouds-2009-12-31
+  page_key: magic.wizards.com/en/articles/archive/feature/flavorful-word-clouds-2009-12-31
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 07:56:05+00'
+  capture_id: 627128
+  wayback_url: https://web.archive.org/web/20211128075605id_/https://magic.wizards.com/en/articles/archive/feature/flavorful-word-clouds-2009-12-31
+  sha256: 4423497f47b68d47174dfe83712c27db85e1c011acdf6ebebe20c80a038a82f0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r1dym0ph

@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:03:07+00'
   capture_id: 516878
   wayback_url: https://web.archive.org/web/20140219230307id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodecktech5
+  sha256: f43c2a8f93437ca913bc419e1833b9ca1d27a48bb6e898098e6e958a9e399a0e
+- document_id: er1vmckj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-midnight-special-conley-woods-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-midnight-special-conley-woods-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 13:18:20+00'
+  capture_id: 594083
+  wayback_url: https://web.archive.org/web/20221007131820id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-midnight-special-conley-woods-2010-09-03
+  sha256: 006fff7f9637f8648f88ceb3c3d5afa7e1399e74ac6d8bbd7f4f6dabc8d4c2e3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e39zpr98

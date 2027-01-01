@@ -134,7 +134,7 @@ render_recovery: []
     [Day 1](/en/articles/event-coverage/2010/10-09-grand-prix-sydney-day-1-coverage): Complete Coverage
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/08-04-grand-prixsydney-event-information): Fact Sheet
+    [Info](/en/events/2010/sydney10/grand-prixsydney-event-information): Fact Sheet
 
 ## Sunday, 10:24a.m. – Quick Questions
 

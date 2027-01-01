@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-03-24 02:35:23+00'
   capture_id: 358262
   wayback_url: https://web.archive.org/web/20100324023523id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/386
+  sha256: 1ee298d31147598e62c15223e550ea63c3c15193a78196c5ec8176f5a523765f
+- document_id: 0p851ctn
+  url: https://magic.wizards.com/en/articles/archive/feature/beware-aftershocks-2010-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/beware-aftershocks-2010-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 15:18:57+00'
+  capture_id: 609948
+  wayback_url: https://web.archive.org/web/20211209151857id_/https://magic.wizards.com/en/articles/archive/feature/beware-aftershocks-2010-02-15
+  sha256: 70ecc4093e56abfc837a0065c164da1d1bf6d8eddb79d9b695edc929235f4470
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p3z6dggs

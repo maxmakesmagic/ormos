@@ -74,17 +74,17 @@ Now that's a debut! Pro Tour Philadelphia showed off the Modern format for the f
 *   [Other Modern Deck Lists, F-L](/en/articles/event-coverage/2011/09-04-modern-deck-lists-f-l)
 *   [Other Modern Deck Lists, M-R](/en/articles/event-coverage/2011/09-04-modern-deck-lists-m-r)
 *   [Other Modern Deck Lists, S-Z](/en/articles/event-coverage/2011/09-04-modern-deck-lists-s-z)
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-splinter-twin-with-josh-hakakian): Splinter Twin with Josh Hakakian
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-mono-blue-infect-with-sam-black): Mono-Blue Infect with Sam Black
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-through-the-breach-with-antonio-fedon): Through the Breach with Antonio Fedon
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-project-melira-with-lukas-jaklovsky): Project Melira with Lukas Jaklovsky
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-counter-cat-with-brian-kibler): Counter-Cat with Brian Kibler
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-jund-with-tom-dixon): Jund with Tom Dixon
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-fair-fight-faeries-with-gerald-camangon): Fair-fight Faeries with Gerald Camangon
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-infect-combo-with-martin-juza): Infect Combo with Martin Juza
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-02-video-deck-tech-pyromancers-swath-with-conley-woods): Pyromancer’s Swath with Conley Woods
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-02-video-deck-tech-breach-post-with-travis-woo): Breach-Post with Travis Woo
-*   [Video Deck Tech](/en/articles/event-coverage/2011/09-02-video-deck-tech-death-cloud-rock-with-antonino-de-rosa): Death Cloud Rock with Antonino De Rosa
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-splinter-twin-with-josh-hakakian): Splinter Twin with Josh Hakakian
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-mono-blue-infect-with-sam-black): Mono-Blue Infect with Sam Black
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-through-the-breach-with-antonio-fedon): Through the Breach with Antonio Fedon
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-project-melira-with-lukas-jaklovsky): Project Melira with Lukas Jaklovsky
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-counter-cat-with-brian-kibler): Counter-Cat with Brian Kibler
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-jund-with-tom-dixon): Jund with Tom Dixon
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-fair-fight-faeries-with-gerald-camangon): Fair-fight Faeries with Gerald Camangon
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-infect-combo-with-martin-juza): Infect Combo with Martin Juza
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-pyromancers-swath-with-conley-woods): Pyromancer’s Swath with Conley Woods
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-breach-post-with-travis-woo): Breach-Post with Travis Woo
+*   [Video Deck Tech](/en/events/2011/ptphi11/video-deck-tech-death-cloud-rock-with-antonino-de-rosa): Death Cloud Rock with Antonino De Rosa
 *   [Deck Tech](/en/articles/event-coverage/2011/09-03-deck-tech-pyromancer-ascension-with-yuuya-watanabe): Pyromancer Ascension with Yuuya Watanabe
 *   [Deck Tech](/en/articles/event-coverage/2011/09-03-deck-tech-restore-balance-with-peter-vieren): Restore Balance with Peter Vieren
 *   [Deck Tech](/en/articles/event-coverage/2011/09-03-deck-tech-next-level-blue-with-brad-sheppard): Next Level Blue with Brad Sheppard

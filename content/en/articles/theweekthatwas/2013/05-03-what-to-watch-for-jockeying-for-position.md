@@ -171,7 +171,7 @@ Lukas Jaklovsky is a player who has seemed poised to break out for the past coup
   
   
 
-In an interview with Nathan Holt for the most recent edition of [Walking the Planes](/en/articles/feature/2013/04-26-walking-the-planes-the-stranger-2), Pro Tour Hall of Famer Raphael Levy lamented the current state of the French Pro scene (although he did think there were some young up-and-comers on the way. At the top of the French standings we have two Pro Tour Hall of Famers separated by only 9 points. 
+In an interview with Nathan Holt for the most recent edition of [Walking the Planes](/en/articles/feature/2013/04-26-walking-the-planes-the-stranger), Pro Tour Hall of Famer Raphael Levy lamented the current state of the French Pro scene (although he did think there were some young up-and-comers on the way. At the top of the French standings we have two Pro Tour Hall of Famers separated by only 9 points.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Rank</b>&#10;    </td>&#10;    <td>&#10;      <b>Player</b>&#10;    </td>&#10;    <td>&#10;      <b>Country</b>&#10;    </td>&#10;    <td>&#10;      <b>Pro Points</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>28</td>&#10;    <td>Raphael Levy</td>&#10;    <td>France</td>&#10;    <td>30</td>&#10;  </tr>&#10;  <tr>&#10;    <td>55</td>&#10;    <td>Gabriel Nassif</td>&#10;    <td>France</td>&#10;    <td>21</td>&#10;  </tr>&#10;  <tr>&#10;    <td>55</td>&#10;    <td>Jérémy Dezani</td>&#10;    <td>France</td>&#10;    <td>21</td>&#10;  </tr>&#10;  <tr>&#10;    <td>62</td>&#10;    <td>Louis Deltour</td>&#10;    <td>France</td>&#10;    <td>19</td>&#10;  </tr>&#10;  <tr>&#10;    <td>89</td>&#10;    <td>Timothée Simonot</td>&#10;    <td>France</td>&#10;    <td>14</td>&#10;  </tr>&#10;</tbody></table>
 

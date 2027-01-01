@@ -40,6 +40,33 @@ sources:
   captured_at: '2014-02-19 00:02:20+00'
   capture_id: 539258
   wayback_url: https://web.archive.org/web/20140219000220id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/videodrafttech1
+  sha256: 7c0ec6b700ec55ebc0d7eeacdffbef4c758a811e160ea96a49d4e65c26636c80
+- document_id: 20xjbz88
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-10-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 02:00:36+00'
+  capture_id: 596658
+  wayback_url: https://web.archive.org/web/20220128020036id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-10-0
+  sha256: 67d474cf8fcfe3a0986460d5c1d1382b52ce122e5ee819852c9cb8351526596b
+- document_id: ds0rd4we
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 03:57:51+00'
+  capture_id: 596652
+  wayback_url: https://web.archive.org/web/20220703035751id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-09
+  sha256: 9a05bae3dda07f107cb28b8d75accd14d7ba054b26d345d58b9a3164e7d9158f
+- document_id: ds0rd4we
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-10
+  lang: en
+  template: drupal
+  captured_at: '2015-09-10 14:04:43+00'
+  capture_id: 596653
+  wayback_url: https://web.archive.org/web/20150910140443id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-mirrodin-besieged-ben-stark-2011-02-10
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w5wpf6wg

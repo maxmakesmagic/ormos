@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Breach-Post with Travis Woo'
 published: '2011-09-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video3
     captured_at: '2013-06-30 16:46:29+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-breach-post-travis-woo-2011-09-02
+    lang_detected: en
+    capture_id: 1228302
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-breach-post-travis-woo-2011-09-02
+    captured_at: '2021-05-03 18:13:42+00'
+    rule: drupal.div_author
 sources:
 - document_id: pnp3gs2w
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video3
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-06-30 16:46:29+00'
   capture_id: 543184
   wayback_url: https://web.archive.org/web/20130630164629id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video3
+  sha256: 29b67b669ced7ffbcfdd4169c255f72c836811ea78495056ac9b0104ea2ed3cb
+- document_id: bnsjbj2m
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-breach-post-travis-woo-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-breach-post-travis-woo-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:13:42+00'
+  capture_id: 1228302
+  wayback_url: https://web.archive.org/web/20210503181342id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-breach-post-travis-woo-2011-09-02
+  sha256: b94fca3a70024c2c08fd40080137099b5e94b5829e33191cfff5875b3318d3c2
+- document_id: h02krrah
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-breach-post-travis-woo-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-breach-post-travis-woo-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 04:22:17+00'
+  capture_id: 593793
+  wayback_url: https://web.archive.org/web/20220524042217id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-breach-post-travis-woo-2011-09-02
+  sha256: da9288d9f423f92252025b127cad0059ceff80816dfbd25e9f3f45f5f2768822
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pnp3gs2w

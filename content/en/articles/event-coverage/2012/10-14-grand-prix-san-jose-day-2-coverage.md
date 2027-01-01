@@ -107,7 +107,7 @@ render_recovery:
     [Day 1 Blog](/en/articles/event-coverage/2012/10-13-grand-prix-san-jose-day-1-coverage)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/09-24-grand-prix-san-jose-event-information): Fact Sheet
+    [Info](/en/events/2012/sanjose12/grand-prix-san-jose-event-information): Fact Sheet
 
 ## Sunday, 10:16 a.m. – Ten Teams
 

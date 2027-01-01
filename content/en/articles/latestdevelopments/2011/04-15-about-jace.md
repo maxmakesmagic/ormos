@@ -136,7 +136,7 @@ As I said, we are not pleased with how powerful [Jace, the Mind Sculptor](https:
 
 ### A New Set Is About to Come Out
 
-Ten days from today, the official preview cycle for *New Phyrexia* begins. *New Phyrexia*, as [previously announced](/en/articles/arcana/2011/03-29-action-is-new-phyrexia-2) on the site, is a 175-card set that will be Standard legal upon its release. We tested it for months in the Future Future League, and I promise you that it will change the face of Standard. I cannot promise you how, as there are twenty of us and hundreds of thousands of you, but I know that things will not be the same once the full might and majesty of Phyrexia is unleashed.
+Ten days from today, the official preview cycle for *New Phyrexia* begins. *New Phyrexia*, as [previously announced](/en/articles/arcana/2011/03-29-action-is-new-phyrexia) on the site, is a 175-card set that will be Standard legal upon its release. We tested it for months in the Future Future League, and I promise you that it will change the face of Standard. I cannot promise you how, as there are twenty of us and hundreds of thousands of you, but I know that things will not be the same once the full might and majesty of Phyrexia is unleashed.
 
 ![](https://i.ormos.uk/fd/31/fd31fb88d255a2ffecb71d0541247c218cd7573e430c03b945b5b1bbaef4a64c.jpg)  
 

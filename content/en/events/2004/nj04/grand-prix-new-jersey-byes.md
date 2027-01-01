@@ -3,10 +3,12 @@ id: gyw4zxzg
 kind: event
 lang: en
 title: Grand Prix New Jersey Byes
-published: null
+published: '2004-05-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: nj04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/nj04/byes
     captured_at: '2004-08-26 09:38:03+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+    lang_detected: en
+    capture_id: 631609
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+    captured_at: '2022-08-12 18:00:09+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+    lang_detected: en
+    capture_id: 631609
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+    captured_at: '2022-08-12 18:00:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: gyw4zxzg
   url: http://www.wizards.com/default.asp?x=grandprix/nj04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-08-26 09:38:03+00'
   capture_id: 1785649
   wayback_url: https://web.archive.org/web/20040826093803id_/http://www.wizards.com/default.asp?x=grandprix/nj04/byes
+  sha256: d22bef49ef60299422430ca4d2e2280a518c869210f57ef346bd1065c50d403f
+- document_id: m1v2hdz5
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 18:00:09+00'
+  capture_id: 631609
+  wayback_url: https://web.archive.org/web/20220812180009id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-new-jersey-byes-2004-05-25
+  sha256: 101dd42d3aaf7eff00a64813803e75ba5fbf2e427466d7b3d9acc2ee913b32d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gyw4zxzg

@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 19:41:29+00'
   capture_id: 524142
   wayback_url: https://web.archive.org/web/20140307194129id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video4
+  sha256: 4e4795c5700b4abaed9196abe21b979718a97ec9b76eb4ed9de195bcb87732be
+- document_id: vweyb72j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-jon-finkel-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-jon-finkel-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 01:44:05+00'
+  capture_id: 596614
+  wayback_url: https://web.archive.org/web/20220816014405id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-jon-finkel-2012-05-11
+  sha256: 299ab1e28cc3b0c5335002278ba8fe7e832608fb6ef67de9e405df583c7bdc62
+- document_id: vweyb72j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-jon-finkel-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-jon-finkel-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:23:32+00'
+  capture_id: 596618
+  wayback_url: https://web.archive.org/web/20220125032332id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-jon-finkel-2012-05-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6ng32pw9

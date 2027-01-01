@@ -162,7 +162,7 @@ There are [nine artifact Birds](https://web.archive.org/web/20131127000000/http:
 
 <div class="drop-cap">
 
-Q**5.***Commander* (2013 Edition) gave us [Derevi, Empyrial Tactician](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derevi%2C+Empyrial+Tactician), who is a legendary Bird Wizard. A fact remarked upon in [the latest "Friday Nights" episode](/en/articles/feature/2013/11-06-friday-nights-politics). But, Derevi is far from our first legendary Bird. Which of these other legendary Birds was the first to see print?
+Q**5.***Commander* (2013 Edition) gave us [Derevi, Empyrial Tactician](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derevi%2C+Empyrial+Tactician), who is a legendary Bird Wizard. A fact remarked upon in [the latest "Friday Nights" episode](/en/articles/friday-night-magic/2013/10-31-friday-nights-politics). But, Derevi is far from our first legendary Bird. Which of these other legendary Birds was the first to see print?
 
 </div>
 

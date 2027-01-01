@@ -32,6 +32,16 @@ sources:
   captured_at: '2005-12-02 22:50:23+00'
   capture_id: 2407095
   wayback_url: https://web.archive.org/web/20051202225023id_/http://www.wizards.com/default.asp?x=sideboard/wir/20020102/,,fr
+  sha256: 884b67c19b0259a423d2d33a8fd635456ee1656ae7625a3bcca808b21ef55d66
+- document_id: 6qwgf1r2
+  url: http://www.wizards.com/default.asp?x=sideboard/wir/20020102,0
+  page_key: wizards.com/default.asp?x=sideboard/wir/20020102
+  lang: en
+  template: classic_asp
+  captured_at: '2005-01-22 16:22:59+00'
+  capture_id: 2407064
+  wayback_url: https://web.archive.org/web/20050122162259id_/http://www.wizards.com/default.asp?x=sideboard/wir/20020102,0
+  sha256: 3890779d873d9faf288caa8f7a40f14853c3ac38b833929b4556661f623a7332
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yebdg0ry

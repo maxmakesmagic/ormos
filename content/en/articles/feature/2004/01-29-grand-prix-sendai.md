@@ -64,7 +64,7 @@ render_recovery: []
  March 20-21, 2004**
 
 [日本語の案内ページ](https://web.archive.org/web/20040129000000/http://magic.wizards.com/ja/articles/archive/feature/grand-prix-sendai-2004-01-29)  
-[Trial Schedule](/en/articles/feature/2004/01-15-grand-prix-sendai-trial-schedule)
+[Trial Schedule](/en/events/2004/sendai04/grand-prix-sendai-trial-schedule)
 
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 

@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-06-30 21:27:01+00'
   capture_id: 352751
   wayback_url: https://web.archive.org/web/20100630212701id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/217
+  sha256: e6494c6e60adb15a4d96365a0394d0a9a3c8b34df41919cce88940a0dbeb56fc
+- document_id: rtbxtp70
+  url: https://magic.wizards.com/en/articles/archive/feature/sympathy-minotaur-2009-06-23
+  page_key: magic.wizards.com/en/articles/archive/feature/sympathy-minotaur-2009-06-23
+  lang: en
+  template: drupal
+  captured_at: '2021-09-18 14:40:58+00'
+  capture_id: 685845
+  wayback_url: https://web.archive.org/web/20210918144058id_/https://magic.wizards.com/en/articles/archive/feature/sympathy-minotaur-2009-06-23
+  sha256: f37380851122cdef82884be7d075f3fa07145fe3bd1ce8e4170b00d124cd67cc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kwyv9t0m

@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Pod with Conley Woods'
 published: '2014-02-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: zac-hill-263da3f4
+  name: Zac Hill
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video1
     captured_at: '2014-05-04 14:09:37+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-pod-conley-woods-2014-02-21
+    lang_detected: en
+    capture_id: 1226952
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-pod-conley-woods-2014-02-21
+    captured_at: '2022-09-30 23:27:36+00'
+    rule: drupal.div_author
 sources:
 - document_id: kaz6qs2f
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video1
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-05-04 14:09:37+00'
   capture_id: 526849
   wayback_url: https://web.archive.org/web/20140504140937id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video1
+  sha256: 6462f81f57cc0565bbc73619919708f61637bb6b6c42eed4442ee30c0c5f4fbc
+- document_id: 57cpssse
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-pod-with-conley-woods-2014-02-21
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-pod-with-conley-woods-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 13:58:43+00'
+  capture_id: 1452119
+  wayback_url: https://web.archive.org/web/20221003135843id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-pod-with-conley-woods-2014-02-21
+  sha256: f6435a1905a5e28eb0c718d16976a2f19c5e43528a5b6eb672b1f2d4e60bc162
+- document_id: ffsy3057
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-pod-conley-woods-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-pod-conley-woods-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 23:27:36+00'
+  capture_id: 1226952
+  wayback_url: https://web.archive.org/web/20220930232736id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-pod-conley-woods-2014-02-21
+  sha256: 22705b23b2f36404f8f4da613be0eb3a7b17f9f75503d1861bb2d5b6d7e6345a
+- document_id: tjmxjxt3
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-pod-conley-woods-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-pod-conley-woods-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 14:56:46+00'
+  capture_id: 284930
+  wayback_url: https://web.archive.org/web/20220705145646id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-pod-conley-woods-2014-02-21
+  sha256: 82091fae6c83ea32270331d53d594feff3c77eb7473774e7565ad699306360f0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kaz6qs2f

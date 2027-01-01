@@ -49,6 +49,7 @@ sources:
   captured_at: '2008-06-16 11:25:28+00'
   capture_id: 2027324
   wayback_url: https://web.archive.org/web/20080616112528id_/http://www.wizards.com/default.asp?x=mtgcom/podcast/22
+  sha256: 4f0bb78866f001eba22d7d87a0eb82fce3dbeb74bd51dd999ae90eba5ed3eaed
 - document_id: k0v9ymjh
   url: http://www.wizards.com/default.asp?x=mtgcom/podcast/22&=RSS-MTGCOM
   page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/podcast/22
@@ -57,6 +58,15 @@ sources:
   captured_at: '2007-10-28 12:37:14+00'
   capture_id: 1262090
   wayback_url: https://web.archive.org/web/20071028123714id_/http://www.wizards.com/default.asp?x=mtgcom/podcast/22&=RSS-MTGCOM
+- document_id: jg1vj9wq
+  url: https://magic.wizards.com/en/articles/archive/feature/two-wild-weeks-tour-2007-10-27
+  page_key: magic.wizards.com/en/articles/archive/feature/two-wild-weeks-tour-2007-10-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 00:15:39+00'
+  capture_id: 687660
+  wayback_url: https://web.archive.org/web/20211018001539id_/https://magic.wizards.com/en/articles/archive/feature/two-wild-weeks-tour-2007-10-27
+  sha256: bfeb0d1e947be34cae5a4b0dd51fc395be8f5332b51094d4d07d4f699776983d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k0v9ymjh

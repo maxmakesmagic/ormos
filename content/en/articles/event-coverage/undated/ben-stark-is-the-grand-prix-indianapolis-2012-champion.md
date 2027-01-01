@@ -162,7 +162,7 @@ Chris Fennell, 2-0
     [Day 1 Blog](https://web.archive.org/web/20220702213145/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-indianapolis-coverage-day-1-2012-12-22)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/03-06-grand-prix-indianapolis-event-information): Fact Sheet
+    [Info](/en/events/2012/indianapolis12/grand-prix-indianapolis-event-information): Fact Sheet
 
 ## INFORMATION
 

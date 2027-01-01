@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-03 21:59:20+00'
   capture_id: 532189
   wayback_url: https://web.archive.org/web/20131203215920id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video14
+  sha256: 113e8f93d480357ebdd8be52fa5955b26021942501c7d801ba1efb3e728743b8
+- document_id: nkcjsj24
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-reckoner-control-deck-tech-gerry-thompson-2013-02-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-reckoner-control-deck-tech-gerry-thompson-2013-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 02:49:24+00'
+  capture_id: 594223
+  wayback_url: https://web.archive.org/web/20220125024924id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-reckoner-control-deck-tech-gerry-thompson-2013-02-16
+  sha256: a2e5adedd1ea9a39a63f3d7eade09e2e570ec10fd0e83d4fb1af5c94c5079e6e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0zwms44z

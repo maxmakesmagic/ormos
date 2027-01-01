@@ -6,7 +6,9 @@ title: Grand Prix–Bangkok Event Information
 published: '2009-05-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: bangkok09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/bangkok09
     captured_at: '2013-07-02 06:42:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bangkok-event-information-2009-05-13
+    lang_detected: en
+    capture_id: 629014
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bangkok-event-information-2009-05-13
+    captured_at: '2021-10-16 06:21:57+00'
+    rule: drupal.div_author
 sources:
 - document_id: w8rmjp0p
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/bangkok09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 06:42:13+00'
   capture_id: 4009775
   wayback_url: https://web.archive.org/web/20130702064213id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/bangkok09
+  sha256: 669e023d26e204cf42cb4cbcc57e95ce1217907f95386369d11d2425a390111c
 - document_id: w8rmjp0p
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/bangkok09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/bangkok09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-17 15:46:58+00'
   capture_id: 816170
   wayback_url: https://web.archive.org/web/20100117154658id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/bangkok09
+- document_id: 3wjhzx0a
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bangkok-event-information-2009-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bangkok-event-information-2009-05-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 06:21:57+00'
+  capture_id: 629014
+  wayback_url: https://web.archive.org/web/20211016062157id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93bangkok-event-information-2009-05-13
+  sha256: d4b64a6d761a05f049ee16903afbfce50e83628764a1d388c2c1b5bf80b345d8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w8rmjp0p
@@ -132,7 +151,7 @@ The main tournament at Grand Prix–Bangkok is open to **Magic** players of all 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix–Bangkok is David Vogin. If you wish to volunteer as a judge at Grand Prix–Bangkok, please contact David Ong at david.ong@wizards.com.
+ The Head Judge for Grand Prix–Bangkok is David Vogin. If you wish to volunteer as a judge at Grand Prix–Bangkok, please contact David Ong at <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>.
 
 **Notes**  
  
@@ -300,7 +319,7 @@ Advance tickets are available at all principal stations or the Bangkok Railway A
 
 Wizards of the Coast  
  Web: [www.wizards.com](https://web.archive.org/web/20090513000000/http://www.wizards.com/)  
- Email: david.ong@wizards.com  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>
  Telefone: +65-63095279
 
 **Venue Address** 

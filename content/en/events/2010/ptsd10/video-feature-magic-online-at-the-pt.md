@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 13:18:31+00'
   capture_id: 546884
   wayback_url: https://web.archive.org/web/20130629131831id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/mtgovideo
+  sha256: ef182206631a74e50bdfd921321a1ec3516bdfe257bdcef0c2d1b4dbeaa38cad
+- document_id: 9vebfrf9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-pt-2010-02-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-pt-2010-02-20
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 09:38:14+00'
+  capture_id: 597198
+  wayback_url: https://web.archive.org/web/20220930093814id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-pt-2010-02-20
+  sha256: 1ac4c529ee75dedbbdd76fc6e98ea314249f7213f33a1179799260e5366026d1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a9s3hg22

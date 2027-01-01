@@ -40,6 +40,7 @@ sources:
   captured_at: '2014-04-12 22:15:57+00'
   capture_id: 549858
   wayback_url: https://web.archive.org/web/20140412221557id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/sss14/welcome
+  sha256: e145ee29cdb0e9cba2371b0cf792e841a1104e43464adf862877279c7d8a6812
 - document_id: 06z49htf
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/sss14/welcome
   page_key: wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/sss14/welcome
@@ -48,6 +49,15 @@ sources:
   captured_at: '2014-03-04 21:11:43+00'
   capture_id: 996538
   wayback_url: https://web.archive.org/web/20140304211143id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/sss14/welcome
+- document_id: bck96shh
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/owen-smashes-first-ever-super-sunday-series-2014-02-07
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/owen-smashes-first-ever-super-sunday-series-2014-02-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 06:03:33+00'
+  capture_id: 279916
+  wayback_url: https://web.archive.org/web/20220626060333id_/https://magic.wizards.com/en/articles/archive/daily-deck/owen-smashes-first-ever-super-sunday-series-2014-02-07
+  sha256: e140908b7c4c125ae149f9bb096f694519fc1385046fbfaff1d9bc28f1f3cc1a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 06z49htf

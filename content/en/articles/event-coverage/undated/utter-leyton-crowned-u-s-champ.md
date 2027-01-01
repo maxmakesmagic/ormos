@@ -194,19 +194,19 @@ David Ochoa
 
 *   *by Event Coverage Staff*
 
-    [Day 2](/en/articles/event-coverage/2010/08-20-day-2-coverage):
+    [Day 2](/en/events/2010/usnat10/day-2-coverage):
 
     Complete Coverage for Saturday
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2010/08-20-day-1-coverage):
+    [Day 1](/en/events/2010/usnat10/day-1-coverage):
 
     Complete Coverage for Friday
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-06-2011-united-states-national-championship) : Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-united-states-national-championship) : Fact Sheet
 
 ## INFORMATION
 

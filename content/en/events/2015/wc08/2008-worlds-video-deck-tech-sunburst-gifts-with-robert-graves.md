@@ -40,6 +40,16 @@ sources:
   captured_at: '2021-10-27 05:53:51+00'
   capture_id: 1514357
   wayback_url: https://web.archive.org/web/20211027055351id_/https://magic.wizards.com/en/events/coverage/wc08/2008-worlds-video-deck-tech-sunburst-gifts-with-robert-graves-2008-12-13
+  sha256: cb00b9968e95f4cd404fe0542406807b17d6c36d58acaa07452442017b0e1eb0
+- document_id: pct0nx3b
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-sunburst-gifts-robert-graves-2008-12-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-sunburst-gifts-robert-graves-2008-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 12:21:34+00'
+  capture_id: 324096
+  wayback_url: https://web.archive.org/web/20220520122134id_/https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-sunburst-gifts-robert-graves-2008-12-13
+  sha256: 51537eecc10bb342bcac8afcee6f5cc3ce227fdd1a7c55c29fa7abbb49555da2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: q0tde4yz

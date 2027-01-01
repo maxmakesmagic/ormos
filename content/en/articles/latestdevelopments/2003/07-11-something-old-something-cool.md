@@ -51,6 +51,7 @@ sources:
   captured_at: '2005-02-18 03:08:36+00'
   capture_id: 1992551
   wayback_url: https://web.archive.org/web/20050218030836id_/http://www.wizards.com/default.asp?x=mtgcom/daily/rb79,,it
+  sha256: 138682731068d6c3ed48162aa1c19ffce8b0c865cd390d5ecb878a5603986c51
 - document_id: e6tffb70
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb79
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/rb79
@@ -67,280 +68,50 @@ sources:
   captured_at: '2022-01-17 02:12:24+00'
   capture_id: 734796
   wayback_url: https://web.archive.org/web/20220117021224id_/https://magic.wizards.com/en/articles/archive/latest-developments/something-old-something-cool-2003-07-11
-source_selection: Kept this article's selected capture and recorded the matching captures.
+- document_id: 7hqv81nj
+  url: https://magic.wizards.com/en/articles/archive/something-old-something-cool-2003-07-11
+  page_key: magic.wizards.com/en/articles/archive/something-old-something-cool-2003-07-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 04:28:35+00'
+  capture_id: 1195722
+  wayback_url: https://web.archive.org/web/20211018042835id_/https://magic.wizards.com/en/articles/archive/something-old-something-cool-2003-07-11
+  sha256: a7dbe3ba2563ee0204ba5acf9da030789031d8a19c00a0b0d599741975c7abbd
+source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: e6tffb70
-  capture_id: 1992551
-  url: http://www.wizards.com/default.asp?x=mtgcom/daily/rb79,,it
-  wayback_url: https://web.archive.org/web/20050218030836id_/http://www.wizards.com/default.asp?x=mtgcom/daily/rb79,,it
-  captured_at: '2005-02-18 03:08:36+00'
-  template: classic_asp
-  sha256: 138682731068d6c3ed48162aa1c19ffce8b0c865cd390d5ecb878a5603986c51
+  document_id: 7hqv81nj
+  capture_id: 1195722
+  url: https://magic.wizards.com/en/articles/archive/something-old-something-cool-2003-07-11
+  wayback_url: https://web.archive.org/web/20211018042835id_/https://magic.wizards.com/en/articles/archive/something-old-something-cool-2003-07-11
+  captured_at: '2021-10-18 04:28:35+00'
+  template: drupal
+  sha256: a7dbe3ba2563ee0204ba5acf9da030789031d8a19c00a0b0d599741975c7abbd
 render_recovery:
-- code: legacy_card_link
+- code: deck_widget_requires_review
   element: a
-  target: javascript:autoCardWindow('Diabolic_Tutor')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
+  reason: The archived deck widget has no visible card rows. The source capture may
+    contain data to recover it.
   labels:
-  - Diabolic Tutor
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Demonic_Tutor')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Demonic Tutor
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Vampiric_Tutor')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Vampiric Tutor
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Concentrate')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Concentrate
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Zombify')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Zombify
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Demolish')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Demolish
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Elvish_Champion')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Elvish Champion
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Moss_Monster')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Moss Monster
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Royal_Assassin')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Royal Assassin
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Drudge_Skeletons')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Drudge Skeletons
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Deepwood_Ghoul')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Deepwood Ghoul
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Lord_of_the_Pit')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Lord of the Pit
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Breeding_Pit')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Breeding Pit
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Swamp')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Swamp
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Cabal_Coffers')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Cabal Coffers
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sengir_Autocrat')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sengir Autocrat
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Ascendant_Evincar')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Ascendant Evincar
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Hell[s_Caretaker')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Hell's Caretaker
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Devouring_Strossus')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Devouring Strossus
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Putrid_Imp')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Putrid Imp
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Fallen_Angel')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Fallen Angel
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Ebon_Praetor')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Ebon Praetor
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Minion_of_Leshrac')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Minion of Leshrac
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Avatar_of_Woe')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Avatar of Woe
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sadistic_Glee')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sadistic Glee
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Bad_Moon')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Bad Moon
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Grave_Pact')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Grave Pact
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Contamination')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Contamination
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Plague_Wind')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Plague Wind
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Recurring_Nightmare')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Recurring Nightmare
+  - Decklist
   occurrences: 1
 ---
-* * *
-
-<figure class="card-frame" data-border="white"><a><img alt="Diabolic Tutor" src="https://i.ormos.uk/20/f8/20f8a1ba7bd6ba94d0c1e599bd58351a1f66b45e50879dfe994b3353ab673bb6.jpg"></a></figure>
-
-<div class="drop-cap">
+![Diabolic Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Diabolic%20Tutor&options=)
 
 There are so many cool cards coming back in **Eighth Edition** that I found I couldn't really limit myself to just one. Instead, this week's column will be my side of the "Making of the Set" story.
 
-</div>
-
 Core sets don't really have a design team the way expert-level sets do. All the cards are repeats, so no one needs to think up anything new. However, core sets do still have a sort of lead designer in the sense that someone has to take the first crack at putting the set together. For *Eighth Edition*, that person was me.
 
-The process actually began late in the development of *Seventh Edition*. I was on the development team for that set and several times during the process we had the same basic conversation: One person would say "\[Some color\] really needs a card that showcases \[some staple of its flavor\]" and then the rest of us would eventually say "Geez, all of our options suck - this one is too good in constructed and that one uses a block-specific mechanic and that other one is just lame." 
+The process actually began late in the development of *Seventh Edition*. I was on the development team for that set and several times during the process we had the same basic conversation: One person would say "\[Some color\] really needs a card that showcases \[some staple of its flavor\]" and then the rest of us would eventually say "Geez, all of our options suck - this one is too good in constructed and that one uses a block-specific mechanic and that other one is just lame."
 
-For example, black doesn't have any Demonic Tutor-like effects in *Seventh Edition* because there wasn't one at an appropriate power level. Demonic Tutor itself is among the power cards in Type 1 so we clearly couldn't reprint it and we felt Vampiric Tutor was also scarily good. Vampiric Tutor was in *Sixth Edition* and it didn't ruin anything there, but it does give combo decks really cheap and easy access to their combo pieces. On balance we felt really efficient "tutors" were unhealthy for Standard and so we didn't want to reprint Vampiric in Seventh. We almost did anyway just because we had no other options … leaving out Vampiric Tutor meant there would be no tutor at all to show off this aspect of black's flavor to new players.
+For example, black doesn't have any [Demonic Tutor](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor)-like effects in *Seventh Edition* because there wasn't one at an appropriate power level. [Demonic Tutor](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) itself is among the power cards in Type 1 so we clearly couldn't reprint it and we felt [Vampiric Tutor](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) was also scarily good. [Vampiric Tutor](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) was in *Sixth Edition* and it didn't ruin anything there, but it does give combo decks really cheap and easy access to their combo pieces. On balance we felt really efficient "tutors" were unhealthy for Standard and so we didn't want to reprint Vampiric in Seventh. We almost did anyway just because we had no other options … leaving out Vampiric Tutor meant there would be no tutor at all to show off this aspect of black's flavor to new players.
 
-Anyway, the result of this series of conversations was that we created the *Eighth Edition* Wish List, consisting of all the cards that the *Seventh Edition* team wished it had had access to. The idea was that we would print appropriate cards in expert-level sets that would fill in all these gaps and thus the *Eighth Edition* team wouldn't have the same problems. Shortly after my work on *Seventh Edition* was done, I was put in charge of the development of *Odyssey* and I made sure to sneak in as many cards from the Wish List as I could. Most of you have probably already figured out that Diabolic Tutor was a direct result of this effort. ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) is a fair price for the vanilla version of that effect - it's good enough to play, but it's not so efficient that it can help combo decks set up fast kills. Concentrate, Zombify, and Demolish also came straight off the 8E Wish List and into *Odyssey*.
+Anyway, the result of this series of conversations was that we created the *Eighth Edition* Wish List, consisting of all the cards that the *Seventh Edition* team wished it had had access to. The idea was that we would print appropriate cards in expert-level sets that would fill in all these gaps and thus the *Eighth Edition* team wouldn't have the same problems. Shortly after my work on *Seventh Edition* was done, I was put in charge of the development of *Odyssey* and I made sure to sneak in as many cards from the Wish List as I could. Most of you have probably already figured out that [Diabolic Tutor](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) was a direct result of this effort. 2BB is a fair price for the vanilla version of that effect - it's good enough to play, but it's not so efficient that it can help combo decks set up fast kills. [Concentrate](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate), [Zombify](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify), and [Demolish](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) also came straight off the 8E Wish List and into *Odyssey*.
 
-Since I had been involved in all the conversations by the 7E team about what should go into the set and what we wish could have gone into the set, that put me in a good position to put together the first draft of *Eighth Edition*. My next step was to go through the *Mercadian Masques* and *Invasion* blocks to look for cool cards to reprint. Since we update the core set every two years, we always move forward the window of sets that we pull from by two blocks. This isn't a hard-and-fast rule (Elvish Champion went into Seventh because we really wanted each color to have a "lord" and the *Odyssey* block cards from our Wish List were, of course, going into Eighth) but it is a rule of thumb that we mostly try to observe. Of course, I also thought about what cards I thought were particularly cool from before Masques block as well. What fun would it be to put together a core set without including any cards that I just thought would be cool to bring back? I can't be the only one with fond memories of Moss Monster and Royal Assassin, can I?
+Since I had been involved in all the conversations by the 7E team about what should go into the set and what we wish could have gone into the set, that put me in a good position to put together the first draft of *Eighth Edition*. My next step was to go through the *Mercadian Masques* and *Invasion* blocks to look for cool cards to reprint. Since we update the core set every two years, we always move forward the window of sets that we pull from by two blocks. This isn't a hard-and-fast rule ([Elvish Champion](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion) went into Seventh because we really wanted each color to have a "lord" and the *Odyssey* block cards from our Wish List were, of course, going into Eighth) but it is a rule of thumb that we mostly try to observe. Of course, I also thought about what cards I thought were particularly cool from before Masques block as well. What fun would it be to put together a core set without including any cards that I just thought would be cool to bring back? I can't be the only one with fond memories of [Moss Monster](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Monster) and [Royal Assassin](https://web.archive.org/web/20030711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin), can I?
 
-![](https://i.ormos.uk/c5/67/c56713343dae226e00fa31bad624a196c23c7f5be85789a41829a7417d66e368.jpg)
+![MagicTheGathering.com Dailer](https://i.ormos.uk/c5/67/c56713343dae226e00fa31bad624a196c23c7f5be85789a41829a7417d66e368.jpg)
 
-Around the time I was scouring old card sets for possibilities, Aaron Forsythe approached me. "You know," he said with a devilish look in his eye, "If you guys are serious about having MagicTheGathering.com empower the players, then you ought to let them pick some of the cards that are going into *Eighth Edition*." My first thought was "no way." Decisions about what cards would be in Standard for the next two years and what cards would teach new players about the game just seemed too important to take out of the hands of the experts inside R&D. However, I had to admit that the idea was cool. I definitely thought it had the potential to be a very popular promotion so I promised that while I was putting the set together, I would make a list of all the decisions where it wasn't super crucial which way we went. It might turn out that everything on my list was boring stuff like "Should the common black regenerator be Drudge Skeletons or Deepwood Ghoul?" but then again maybe not.
+Around the time I was scouring old card sets for possibilities, Aaron Forsythe approached me. "You know," he said with a devilish look in his eye, "If you guys are serious about having MagicTheGathering.com empower the players, then you ought to let them pick some of the cards that are going into *Eighth Edition*." My first thought was "no way." Decisions about what cards would be in Standard for the next two years and what cards would teach new players about the game just seemed too important to take out of the hands of the experts inside R&D. However, I had to admit that the idea was cool. I definitely thought it had the potential to be a very popular promotion so I promised that while I was putting the set together, I would make a list of all the decisions where it wasn't super crucial which way we went. It might turn out that everything on my list was boring stuff like "Should the common black regenerator be [Drudge Skeletons](https://web.archive.org/web/20030711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons) or [Deepwood Ghoul](https://web.archive.org/web/20030711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwood+Ghoul)?" but then again maybe not.
 
 That weekend I took home a big stack of cards that I had pulled from the R&D library along with a 3-ring binder and started putting my first draft of the set together. As it turned out, there were a lot more close calls than I was expecting and some of them were things that made for quite compelling public votes. Much to everyone's delight, we did indeed get to run a Selecting *Eighth Edition* promotion last summer on this website. **[Click here](/en/articles/selecting8e/2002/11-25-selecting-eighth-edition-wrapup)** to refresh your memory about the decisions you guys made that influenced the set.
 
@@ -350,20 +121,67 @@ By this point I had already handed the set off to the development team and that 
 
 All in all I'm pretty happy with how *Eighth Edition* turned out. The set underwent a lot of changes between the time I took home a bunch of cards and blank binder pages and the time you guys will get to open it up in two weeks, but I think it got better every time it got changed.
 
-### This Week's Poll
-
-<table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>What do you think of <i>Eighth Edition</i>?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/d5/77/d577174465a6216c4498875eafb3da2b3211ea99f3f114f05b0965ac4275f693.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Looks great<br>Looks better than <i>Seventh</i> I guess<br>Seems about the same as <i>Seventh</i><br>Looks like a bit of a downgrade from <i>Seventh</i><br>I hate it<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
-
-  
-
 ### Follow up on last week's article
 
 Last week I wrote about some decks that were lost at the U.S. Nationals/Junior Super Series show. I got a lot of really positive feedback about the article, but I did not get the one email I was hoping for. No - the kid has not contacted me to claim his lost cards. If you know someone who lost two 800-count boxes worth of decks two weekends ago in San Diego, please point them to my article from last week.
 
-I got more than a couple of requests to post the decklist of the Lord of the Pit/Breeding Pit deck that is among the Lost and Found decks. Here goes:
+I got more than a couple of requests to post the decklist of the [Lord of the Pit](https://web.archive.org/web/20030711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit)/[Breeding Pit](https://web.archive.org/web/20030711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pit) deck that is among the Lost and Found decks. Here goes:
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>The Pits</b><br>Lost and Found deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>20 &#10;	<a>Swamp</a><br>4 &#10;	<a>Cabal Coffers</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Sengir Autocrat</a><br>2 &#10;	<a>Ascendant Evincar</a><br>2 &#10;	<a>Hell's Caretaker</a><br>1 &#10;	<a>Devouring Strossus</a><br>4 &#10;	<a>Putrid Imp</a><br>1 &#10;	<a>Fallen Angel</a><br>2 &#10;	<a>Ebon Praetor</a><br>1 &#10;	<a>Minion of Leshrac</a><br>2 &#10;	<a>Avatar of Woe</a><br>1 &#10;	<a>Lord of the Pit</a><br><hr>18 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Demonic Tutor</a><br>4 &#10;	<a>Sadistic Glee</a><br>2 &#10;	<a>Bad Moon</a><br>1 &#10;	<a>Grave Pact</a><br>2 &#10;	<a>Contamination</a><br>2 &#10;	<a>Plague Wind</a><br>4 &#10;	<a>Breeding Pit</a><br>2 &#10;	<a>Recurring Nightmare</a><br><hr>18 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
-
-* * *
-
-*Randy may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*
+<section class="archive-deck" data-deck id="the_pits">
+<h2>The Pits</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscendant%5D+%5BEvincar%5D">Ascendant Evincar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D">Avatar of Woe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BStrossus%5D">Devouring Strossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbon%5D+%5BPraetor%5D">Ebon Praetor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D">Fallen Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell%5D+%5BCaretaker%5D">Hell's Caretaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Lord of the Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5Bof%5D+%5BLeshrac%5D">Minion of Leshrac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D">Putrid Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D">Sengir Autocrat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BWind%5D">Plague Wind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPit%5D">Breeding Pit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContamination%5D">Contamination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D">Grave Pact</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecurring%5D+%5BNightmare%5D">Recurring Nightmare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BGlee%5D">Sadistic Glee</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=None">None</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

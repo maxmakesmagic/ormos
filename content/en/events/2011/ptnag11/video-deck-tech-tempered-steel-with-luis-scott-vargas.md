@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-01 09:21:07+00'
   capture_id: 538026
   wayback_url: https://web.archive.org/web/20130701092107id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video6
+  sha256: facd09cdf74c90ce72d3be7b578dab20c08a06cbbdf6bf480176a73eab7b7e5c
+- document_id: mz8ptfx8
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tempered-steel-luis-scott-vargas-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tempered-steel-luis-scott-vargas-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2015-10-29 07:37:27+00'
+  capture_id: 594366
+  wayback_url: https://web.archive.org/web/20151029073727id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tempered-steel-luis-scott-vargas-2011-06-11
+  sha256: a5fd8f79aa91e02b699104da6a1ea13c079c2e9a503ddab1fef7cb06cd91c7e7
+- document_id: ky4ym1f5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tempered-steel-luis-scott-vargas-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tempered-steel-luis-scott-vargas-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 18:11:21+00'
+  capture_id: 594373
+  wayback_url: https://web.archive.org/web/20220123181121id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tempered-steel-luis-scott-vargas-2011-06-11-0
+  sha256: e32acdb5ee277b258615844620f62b476ce12b6813c3155d0c27dd4a1f110f59
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vh79jm2s

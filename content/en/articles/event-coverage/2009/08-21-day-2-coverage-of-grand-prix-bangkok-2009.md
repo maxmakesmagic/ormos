@@ -162,7 +162,7 @@ Day two is under way here at Grand Prix Bangkok, with the 413 players from day o
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-grand-prixbangkok-event-information): Fact Sheet
+    [Info](/en/events/2009/bangkok09/grand-prixbangkok-event-information): Fact Sheet
 
 ## Sunday, August 23: 9:04 a.m. – Day One Undefeated Decklists
 

@@ -6,7 +6,9 @@ title: 2011 South Korea National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/southkorea
     captured_at: '2013-06-15 22:21:07+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-south-korea-national-championship-2009-04-27-0
+    lang_detected: en
+    capture_id: 600781
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-south-korea-national-championship-2009-04-27-0
+    captured_at: '2021-10-24 07:37:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: b09ktc60
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/southkorea
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:21:07+00'
   capture_id: 4007821
   wayback_url: https://web.archive.org/web/20130615222107id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/southkorea
+  sha256: 8219360a03d4f5145fa565be836ea388b2e8c2ab632d6be6c024aacbaaf5f5a5
+- document_id: w1338n2c
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-south-korea-national-championship-2009-04-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-south-korea-national-championship-2009-04-27-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 07:37:41+00'
+  capture_id: 600781
+  wayback_url: https://web.archive.org/web/20211024073741id_/https://magic.wizards.com/en/articles/archive/feature/2011-south-korea-national-championship-2009-04-27-0
+  sha256: 1094d74da7718d28150c7659a42eafd3097ca467952da4c6a66e0e47c5d7cd18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b09ktc60

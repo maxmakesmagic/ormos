@@ -92,7 +92,7 @@ Let's take a look at each one individually and see what we are working with.
 
 ![](https://i.ormos.uk/0c/39/0c39dd0cb9e28cfc346fced65a00930d99988df7dadb1c945afadcfc2ee03f77.jpg)
 
-First things first: [Vanilla Test](/en/articles/event-coverage/2012/10-20-video-feature-the-vanilla-test). Comparing power and toughness to converted mana cost is going to give a useful baseline from which to start our journey into this particular maze. Maze Sentinel, in this case, is a staunch one. A 3/6 for six mana. It's far from appalling, but it's also not very impressive.
+First things first: [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). Comparing power and toughness to converted mana cost is going to give a useful baseline from which to start our journey into this particular maze. Maze Sentinel, in this case, is a staunch one. A 3/6 for six mana. It's far from appalling, but it's also not very impressive.
 
 Add vigilance. Ok, I'm starting to come around a bit here. A 3/6 on the ground is nearly impossible to attack into, and giving it vigilance means that attacking with it will likely be very good as well. And we get to do both. Not too bad, but still not something I would be excited to run quite yet.
 

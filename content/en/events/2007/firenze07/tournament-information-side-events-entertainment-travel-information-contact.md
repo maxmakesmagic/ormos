@@ -4,10 +4,12 @@ kind: event
 lang: en
 title: Tournament Information Side Events Entertainment Travel Information Contact
   information All European Grand Prix
-published: null
+published: '2007-06-27'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: firenze07
 detected_lang: en
 metadata_evidence:
@@ -25,6 +27,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/firenze07
     captured_at: '2013-07-06 08:34:12+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+    lang_detected: en
+    capture_id: 687405
+    url: https://magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+    captured_at: '2021-10-28 11:22:45+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+    lang_detected: en
+    capture_id: 687405
+    url: https://magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+    captured_at: '2021-10-28 11:22:45+00'
+    rule: drupal.div_author
 sources:
 - document_id: 54eapf64
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/firenze07
@@ -34,6 +50,7 @@ sources:
   captured_at: '2013-07-06 08:34:12+00'
   capture_id: 816319
   wayback_url: https://web.archive.org/web/20130706083412id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/firenze07
+  sha256: a63572b1d105d1782006a9cf781ec20f005e3300935972d7a409eed44882c0f1
 - document_id: 54eapf64
   url: http://www.wizards.com/default.asp?x=mtgcom/grandprix/firenze07
   page_key: wizards.com/default.asp?x=mtgcom/grandprix/firenze07
@@ -42,6 +59,15 @@ sources:
   captured_at: '2008-02-13 19:56:27+00'
   capture_id: 2026049
   wayback_url: https://web.archive.org/web/20080213195627id_/http://www.wizards.com/default.asp?x=mtgcom/grandprix/firenze07
+- document_id: y53dxq3r
+  url: https://magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+  page_key: magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 11:22:45+00'
+  capture_id: 687405
+  wayback_url: https://web.archive.org/web/20211028112245id_/https://magic.wizards.com/en/articles/archive/feature/tournament-information-2007-06-27
+  sha256: 16098ef3f5a6b5a7783d625e63ba9feb3fef9534e10cc187ea4312d1cf335888
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 54eapf64

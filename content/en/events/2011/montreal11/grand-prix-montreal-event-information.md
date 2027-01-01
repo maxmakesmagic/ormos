@@ -6,7 +6,9 @@ title: Grand Prix Montréal Event Information
 published: '2011-07-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: montreal11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/montreal11
     captured_at: '2013-06-28 08:39:56+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-montr%C3%A9al-event-information-2011-07-11
+    lang_detected: en
+    capture_id: 631403
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-montr%C3%A9al-event-information-2011-07-11
+    captured_at: '2021-10-24 13:23:33+00'
+    rule: drupal.div_author
 sources:
 - document_id: ccmf71vh
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/montreal11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-28 08:39:56+00'
   capture_id: 721802
   wayback_url: https://web.archive.org/web/20130628083956id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/montreal11
+  sha256: 7904273758b37f2b53431f6b005de3d1fa212c50d45715842f7edb951ff0b41a
 - document_id: ccmf71vh
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/montreal11
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/montreal11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-28 02:22:47+00'
   capture_id: 4002636
   wayback_url: https://web.archive.org/web/20130628022247id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/montreal11
+- document_id: tywvby8t
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-montr%C3%A9al-event-information-2011-07-11
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-montr%C3%A9al-event-information-2011-07-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 13:23:33+00'
+  capture_id: 631403
+  wayback_url: https://web.archive.org/web/20211024132333id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-montr%C3%A9al-event-information-2011-07-11
+  sha256: f92ea9a0a2d25295953a55e460e6c73c478022dc81a67e6d44335b60e5e04c06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ccmf71vh

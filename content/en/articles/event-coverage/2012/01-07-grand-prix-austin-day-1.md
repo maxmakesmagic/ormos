@@ -134,7 +134,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/12-16-grand-prix-austin-event-information): Fact Sheet
+    [Info](/en/events/2011/austin12/grand-prix-austin-event-information): Fact Sheet
 
 ## Saturday, 9:37 a.m. – Q&A with 2011 Player of the Year Owen Turtenwald
 

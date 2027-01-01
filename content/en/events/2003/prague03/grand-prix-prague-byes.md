@@ -3,10 +3,12 @@ id: 1z8z36nr
 kind: event
 lang: en
 title: Grand Prix Prague Byes
-published: null
+published: '2002-12-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: prague03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/prague03/byes
     captured_at: '2005-08-20 11:45:28+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+    lang_detected: en
+    capture_id: 631825
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+    captured_at: '2022-08-17 19:29:35+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+    lang_detected: en
+    capture_id: 631825
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+    captured_at: '2022-08-17 19:29:35+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1z8z36nr
   url: http://www.wizards.com/default.asp?x=grandprix/prague03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-08-20 11:45:28+00'
   capture_id: 1785917
   wayback_url: https://web.archive.org/web/20050820114528id_/http://www.wizards.com/default.asp?x=grandprix/prague03/byes
+  sha256: dd4b83477a521a507e924184e6db4dab752490cdb77b450a831cc6410a70768d
+- document_id: jvgqf1nm
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 19:29:35+00'
+  capture_id: 631825
+  wayback_url: https://web.archive.org/web/20220817192935id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-prague-byes-2002-12-20
+  sha256: 258e8102305a4ecad6436d25e239bad56f4b8a9908dd50361b1a816d467b1065
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1z8z36nr

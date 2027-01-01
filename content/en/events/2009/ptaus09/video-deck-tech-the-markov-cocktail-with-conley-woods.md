@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:20:38+00'
   capture_id: 517521
   wayback_url: https://web.archive.org/web/20140330192038id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech3
+  sha256: 71175262ff5df7ff12ea1d5a5f3888eabc25d3c8eb976b2f0b2910294b1d0307
+- document_id: 5j1akfsr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-markov-cocktail-conley-woods-2009-10-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-markov-cocktail-conley-woods-2009-10-16
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 06:51:40+00'
+  capture_id: 594077
+  wayback_url: https://web.archive.org/web/20220928065140id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-markov-cocktail-conley-woods-2009-10-16
+  sha256: 4028b77ab1eb9efee74737f606d5881ad92cf8b192c4ea28f642e8081cf79bd9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zmfcw2av

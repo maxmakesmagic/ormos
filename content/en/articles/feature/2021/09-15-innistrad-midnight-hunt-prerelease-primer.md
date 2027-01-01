@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-10-03 16:24:18+00'
   capture_id: 635970
   wayback_url: https://web.archive.org/web/20221003162418id_/https://magic.wizards.com/en/articles/archive/feature/innistrad-midnight-hunt-prerelease-primer-2021-09-15
+  sha256: f3f614a4763a94f6eb92a8e5872a900c177460f1911e2e1ffa637ff51c61cc5d
 - document_id: zwxpfse5
   url: https://magic.wizards.com//en/articles/archive/feature/innistrad-midnight-hunt-prerelease-primer-2021-09-15
   page_key: magic.wizards.com//en/articles/archive/feature/innistrad-midnight-hunt-prerelease-primer-2021-09-15
@@ -57,6 +58,15 @@ sources:
   captured_at: '2021-09-17 05:17:36+00'
   capture_id: 635966
   wayback_url: https://web.archive.org/web/20210917051736id_/https://magic.wizards.com//en/articles/archive/feature/innistrad-midnight-hunt-prerelease-primer-2021-09-15
+- document_id: peyzw8mw
+  url: https://magic.wizards.com/en/news/feature/innistrad-midnight-hunt-prerelease-primer
+  page_key: magic.wizards.com/en/news/feature/innistrad-midnight-hunt-prerelease-primer
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:57:37+00'
+  capture_id: 186447
+  wayback_url: https://web.archive.org/web/20240518015737id_/https://magic.wizards.com/en/news/feature/innistrad-midnight-hunt-prerelease-primer
+  sha256: b0dc6698bc7e77cc8683c6701c6e445f6c655b509d8abea98872f54d54756e75
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zwxpfse5

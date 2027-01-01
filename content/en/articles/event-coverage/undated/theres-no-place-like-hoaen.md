@@ -165,7 +165,7 @@ Alex Hayne 2-1
     [Day 1 Blog](/en/articles/event-coverage/2011/09-17-grand-prix-montreal-day-1-blog)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/07-11-grand-prix-montreal-event-information): Fact Sheet
+    [Info](/en/events/2011/montreal11/grand-prix-montreal-event-information): Fact Sheet
 
 ## pairings, results, standings
 

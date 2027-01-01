@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-07 19:47:27+00'
   capture_id: 524181
   wayback_url: https://web.archive.org/web/20140307194727id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt1
+  sha256: 753c852d8feb5485e97519dc3a871dbe7f3a54924c233b979f8a2ed138344b7c
+- document_id: pwr8tmwf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-cranberries-conley-woods-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-cranberries-conley-woods-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 17:57:20+00'
+  capture_id: 593849
+  wayback_url: https://web.archive.org/web/20211028175720id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-cranberries-conley-woods-2012-05-11-0
+  sha256: 89bb48b68874b7cb7bdbdcd7eca6cabff19d71d62b15bb6d2455723cbe7cfca6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7938807g

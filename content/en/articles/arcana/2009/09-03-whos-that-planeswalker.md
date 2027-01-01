@@ -49,6 +49,16 @@ sources:
   captured_at: '2012-02-29 12:27:12+00'
   capture_id: 354768
   wayback_url: https://web.archive.org/web/20120229122712id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/269
+  sha256: 2bc8c97d9725a4d5094e8693d95879e16b891c4f6d5b06733678a88a703c416f
+- document_id: exb03tqk
+  url: https://magic.wizards.com/en/articles/archive/feature/whos-planeswalker-2009-09-03
+  page_key: magic.wizards.com/en/articles/archive/feature/whos-planeswalker-2009-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 04:22:06+00'
+  capture_id: 692898
+  wayback_url: https://web.archive.org/web/20220524042206id_/https://magic.wizards.com/en/articles/archive/feature/whos-planeswalker-2009-09-03
+  sha256: 64b56fbd283d320b9a917dabcadaf4ad486c641d4530474433ddbd52ac8014fa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 39da79me

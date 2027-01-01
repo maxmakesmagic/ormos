@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-30 19:21:24+00'
   capture_id: 517548
   wayback_url: https://web.archive.org/web/20140330192124id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/decktech6
+  sha256: 2f361678fcb3def1fbef059c2a81518c4e6d8684d30892c2b2e79c9dd9976799
+- document_id: w80s5rbm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-aggro-brian-kibler-2009-10-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-aggro-brian-kibler-2009-10-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 06:00:32+00'
+  capture_id: 596563
+  wayback_url: https://web.archive.org/web/20211206060032id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-aggro-brian-kibler-2009-10-16
+  sha256: 8a3be3f0f68de4541dbe7278076a2ca376f2e9c2eb277a161f7e4abab4438214
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hjnnyrbh

@@ -33,6 +33,16 @@ sources:
   captured_at: '2013-12-16 19:04:19+00'
   capture_id: 4003415
   wayback_url: https://web.archive.org/web/20131216190419id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg%2Fevent%2Fgrandprix%2Fshizuoka13
+  sha256: 0444c1e08ae16124f6ac42071ee0deec070716683f0e3d80fb471ffa953658c8
+- document_id: yyes7tth
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/shizuoka13
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/shizuoka13
+  lang: en
+  template: aspx
+  captured_at: '2014-06-01 06:52:01+00'
+  capture_id: 4003417
+  wayback_url: https://web.archive.org/web/20140601065201id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/shizuoka13
+  sha256: 1882d57fe4da7858564c768d8f91c741a6f95bf50dc1e67d03c92d36b520d38a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4t099fjk

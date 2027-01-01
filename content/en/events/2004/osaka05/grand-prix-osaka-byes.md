@@ -3,10 +3,12 @@ id: 93z0a9n9
 kind: event
 lang: en
 title: Grand Prix Osaka Byes
-published: null
+published: '2004-11-01'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: osaka05
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/osaka05/byes
     captured_at: '2005-04-04 07:50:23+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+    lang_detected: en
+    capture_id: 631686
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+    captured_at: '2022-09-27 09:39:20+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+    lang_detected: en
+    capture_id: 631686
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+    captured_at: '2022-09-27 09:39:20+00'
+    rule: drupal.div_author
 sources:
 - document_id: 93z0a9n9
   url: http://www.wizards.com/default.asp?x=grandprix/osaka05/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-04-04 07:50:23+00'
   capture_id: 1785775
   wayback_url: https://web.archive.org/web/20050404075023id_/http://www.wizards.com/default.asp?x=grandprix/osaka05/byes
+  sha256: 040fd4c54b18a377962cba091ae77bad62b45e9b326cf70a5118d717093f7a28
+- document_id: 83r8nnc1
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 09:39:20+00'
+  capture_id: 631686
+  wayback_url: https://web.archive.org/web/20220927093920id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-osaka-byes-2004-11-01
+  sha256: 503b80060f3d2f626fa8ca424b629d24ade5ca9ed8e53d678d541b4086542bd0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 93z0a9n9

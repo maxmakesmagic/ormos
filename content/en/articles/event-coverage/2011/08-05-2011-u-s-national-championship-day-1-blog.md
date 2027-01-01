@@ -50,7 +50,7 @@ deck_sources:
 ---
 ![](https://i.ormos.uk/a1/09/a1091a92dc7eb35a55ac3eea5558a07d63451a04b0ccaaff9c7c7288a44c1778.jpg)*Mark Hornung, 2011 Vintage Champion*
 
-[Day 3 Coverage](https://web.archive.org/web/20110805000000/http://magic.wizards.com/en/events/coverage/usanat11)[Day 2 Coverage](/en/articles/feature/2009/05-06-2011-united-states-national-championship)
+[Day 3 Coverage](https://web.archive.org/web/20110805000000/http://magic.wizards.com/en/events/coverage/usanat11)[Day 2 Coverage](/en/articles/event-coverage/undated/2011-united-states-national-championship)
 
 ## Vintage Championship Results Bracket
 

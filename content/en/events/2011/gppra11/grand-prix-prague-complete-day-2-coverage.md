@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 02:00:06+00'
   capture_id: 458948
   wayback_url: https://web.archive.org/web/20130702020006id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppra11/day2
+  sha256: 6bc6fcc99b2a237e8a1ecbf5b82ee3e6fc7e46596ca3fa0979ea2ebcd5a76ef0
+- document_id: f2pfmd8g
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-complete-day-2-coverage-2011-05-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-complete-day-2-coverage-2011-05-21
+  lang: en
+  template: drupal
+  captured_at: '2017-10-30 14:54:44+00'
+  capture_id: 422637
+  wayback_url: https://web.archive.org/web/20171030145444id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-prague-complete-day-2-coverage-2011-05-21
+  sha256: 3738f4768795a4c0504af6ee2898727d674d75100b6c9ac9901d98e837b5e011
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8n0w6twq
@@ -473,6 +483,18 @@ Shuhei Nakamura 2 – 0 Sebastian Kuchenbecker
      *by Rich Hagon*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>From Belgium, Mark Dictus gives us his view of the Black cards in New Phyrexia. There are some great removal cards available, but in draft you're going to have to fight pretty hard to see some of them. Dismember? Don't count on it. There's Enslave at Uncommon, and Phyrexian Obliterator at Rare among the cards Mark takes a good hard look at. Then we join Sweden's Kenny Oberg as he runs the rule over the Red cards. Red got some new Infect toys to play with, including Ogre Menial and Razor Swine at Common. How much impact will they have on the Limited environment? Get inside the minds of the Pros, coming to you from Grand Prix Prague.</p>&#10;    </td>&#10;    <td>&#10;      &#10;      &#10;      <div id="magic7">Multi&#10;            </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+<details>
+<summary>Earlier podcasts from Grand Prix Prague</summary>
+
+*   [**Scores on the Doors**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%206.mp3) *by GP Prague 6* (1.6MB)
+*   [**Sealing the Deal**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%205.mp3) *by GP Prague 5* (19.6MB)
+*   [**New Phyrexia In-Depth: White and Blue**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%204.mp3) *by GP Prague 4* (12.2MB)
+*   [**Austria Takes Center Stage**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%203.mp3) *by GP Prague 3* (13MB)
+*   [**Hall of Fame in Hall of Prague**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%202.mp3) *by GP Prague 2* (13.6MB)
+*   [**New Phyrexia, Old Prague**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%201.mp3) *by GP Prague 1* (9.5MB)
+
+</details>
 
 [**Download this podcast in MP3 format**](http://webcast2.wizards.com.s3.amazonaws.com/11prague/GP%20Prague%207.mp3) (8.7 MB)
 

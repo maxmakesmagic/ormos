@@ -2516,7 +2516,7 @@ We didn't bother with a Faerie deck because, as you'll see, diligent tournament 
 
 ### Tasty Tribal Treats
 
-If you like to devour your enemies after victory, maybe the [Magic Holiday Cookie Contest](/en/articles/arcana/2007/11-27-magic-holiday-cookie-contest-2) is for you. The winning entry receives a complete set of *Lorwyn* foil cards. The contest is open to U.S. residents 13 and older and ends January 3, 2008. 
+If you like to devour your enemies after victory, maybe the [Magic Holiday Cookie Contest](/en/articles/arcana/2007/11-27-magic-holiday-cookie-contest) is for you. The winning entry receives a complete set of *Lorwyn* foil cards. The contest is open to U.S. residents 13 and older and ends January 3, 2008.
 
 Here's one tribal-themed entry where all eight *Lorwyn* tribes somehow have fallen under the sway of a powerful planeswalker to do his bidding:
 

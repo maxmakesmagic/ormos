@@ -170,7 +170,7 @@ Vincent Lemoine, 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2006/06-09-tournament-fact-sheet): Fact Sheet
+*   [Info](/en/events/2006/athens06/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

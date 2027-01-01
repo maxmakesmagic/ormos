@@ -3,7 +3,7 @@ id: bbkdqr8g
 kind: event
 lang: en
 title: Round 6 Pairings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair6
     captured_at: '2014-01-02 23:58:17+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-06-16
+    lang_detected: en
+    capture_id: 553588
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-06-16
+    captured_at: '2022-05-25 03:12:50+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: bbkdqr8g
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair6
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-02 23:58:17+00'
   capture_id: 1093373
   wayback_url: https://web.archive.org/web/20140102235817id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/pair6
+  sha256: 1e7e4ed35fd815321121810f19072b6d12631641f6e914eed1dfb382663c162c
+- document_id: ma2daqy7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 03:12:50+00'
+  capture_id: 553588
+  wayback_url: https://web.archive.org/web/20220525031250id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-pairings-2006-06-16
+  sha256: 02aa69b6d1386e10b9a9b944c82ffc775f83d285c7417016ae8a2876526be3d3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bbkdqr8g

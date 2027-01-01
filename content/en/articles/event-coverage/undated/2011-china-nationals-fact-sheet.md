@@ -6,7 +6,9 @@ title: 2011 China Nationals Fact Sheet
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/china
     captured_at: '2013-07-02 23:09:30+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-china-nationals-fact-sheet-2009-05-13
+    lang_detected: en
+    capture_id: 600700
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-china-nationals-fact-sheet-2009-05-13
+    captured_at: '2022-05-21 00:30:52+00'
+    rule: drupal.div_author
 sources:
 - document_id: 05nhn3gm
   url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/china
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-07-02 23:09:30+00'
   capture_id: 4006526
   wayback_url: https://web.archive.org/web/20130702230930id_/https://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/china
+  sha256: 10ffd335fbf281e7b2b8c31025a1dee0ef9a33a48174cc85a4720bb23b8600f8
+- document_id: erkrqf1j
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-china-nationals-fact-sheet-2009-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-china-nationals-fact-sheet-2009-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 00:30:52+00'
+  capture_id: 600700
+  wayback_url: https://web.archive.org/web/20220521003052id_/https://magic.wizards.com/en/articles/archive/feature/2011-china-nationals-fact-sheet-2009-05-13
+  sha256: 4f05681e1cb7084661de276ee3a219aaf9e479621ac9c829988a46dcf3b79176
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 05nhn3gm

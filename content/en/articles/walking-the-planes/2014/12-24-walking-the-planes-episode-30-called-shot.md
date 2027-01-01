@@ -51,6 +51,16 @@ sources:
   captured_at: '2015-01-28 08:34:05+00'
   capture_id: 1229019
   wayback_url: https://web.archive.org/web/20150128083405id_/http://magic.wizards.com/en/articles/archive/walking-planes/walking-planes-episode-30-called-shot-2014-12-24
+  sha256: 590ed56404e63125defc4c0ec89468825711090322df849fb4e9a883a6883c8b
+- document_id: yqtyyrf9
+  url: http://magic.wizards.com/en/articles/archive/walking-planes/episode-30-called-shot-2014-12-24
+  page_key: magic.wizards.com/en/articles/archive/walking-planes/episode-30-called-shot-2014-12-24
+  lang: en
+  template: drupal
+  captured_at: '2016-01-02 20:21:56+00'
+  capture_id: 1228959
+  wayback_url: https://web.archive.org/web/20160102202156id_/http://magic.wizards.com/en/articles/archive/walking-planes/episode-30-called-shot-2014-12-24
+  sha256: 39f34a33973791906e22262f773954c66dafae13aeceea6a586b3045bed4f3e3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5pr6apym

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 10:34:15+00'
   capture_id: 569477
   wayback_url: https://web.archive.org/web/20130702103415id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video19
+  sha256: efb4784eaed3c74ae6d2d8762f4416b305fa8a9ad51556b84e5c28b8e0440c14
+- document_id: t410r2rm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-scapeshift-ben-stark-extended-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-scapeshift-ben-stark-extended-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 14:18:15+00'
+  capture_id: 594269
+  wayback_url: https://web.archive.org/web/20220525141815id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-scapeshift-ben-stark-extended-2009-11-21
+  sha256: 773c2e55845d09383aa0f6407e2786051af379a7ed0e614556edee6fd4dce178
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a2tszpr3

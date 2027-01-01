@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Living End with Michael Hetrick'
 published: '2014-02-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video6
     captured_at: '2014-05-05 01:36:08+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video-deck-tech-living-end-michael-hetrick-2014-02-22
+    lang_detected: en
+    capture_id: 1226939
+    url: https://magic.wizards.com/en/articles/archive/video-deck-tech-living-end-michael-hetrick-2014-02-22
+    captured_at: '2022-10-02 07:58:12+00'
+    rule: drupal.div_author
 sources:
 - document_id: rak304yb
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video6
@@ -40,6 +49,34 @@ sources:
   captured_at: '2014-05-05 01:36:08+00'
   capture_id: 526892
   wayback_url: https://web.archive.org/web/20140505013608id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video6
+  sha256: 66b58a1d5570f5627bbcbf065af11da8e23dbe052ba443011a14dc30d114b5fc
+- document_id: 5v5v4py0
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-living-end-with-michael-hetrick-2014-02-21
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-living-end-with-michael-hetrick-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:14:17+00'
+  capture_id: 1452116
+  wayback_url: https://web.archive.org/web/20220118201417id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-living-end-with-michael-hetrick-2014-02-21
+  sha256: 7400bff0c1418f0dbbd81591a5c173e59fb0b123f858274082e5e6c4d8ab15ea
+- document_id: ry93c1m4
+  url: https://magic.wizards.com/en/articles/archive/video-deck-tech-living-end-michael-hetrick-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/video-deck-tech-living-end-michael-hetrick-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 07:58:12+00'
+  capture_id: 1226939
+  wayback_url: https://web.archive.org/web/20221002075812id_/https://magic.wizards.com/en/articles/archive/video-deck-tech-living-end-michael-hetrick-2014-02-22
+  sha256: d7c96e72c03f9fa496fc7b6b3adacec15c3b3c874b0d1c8d1ce1ed3604e706f9
+- document_id: gftghryn
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-living-end-michael-hetrick-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-living-end-michael-hetrick-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 13:47:30+00'
+  capture_id: 284921
+  wayback_url: https://web.archive.org/web/20210503134730id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-living-end-michael-hetrick-2014-02-22
+  sha256: bc6a422b4eb31099352ec241e867470bcde113ed26200d15d6a74e0e04db7724
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rak304yb

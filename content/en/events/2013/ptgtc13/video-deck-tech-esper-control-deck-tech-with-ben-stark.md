@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-18 01:38:55+00'
   capture_id: 532203
   wayback_url: https://web.archive.org/web/20140218013855id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video15
+  sha256: ea9a4dbda425449da755e813316f3814faad9ffac4ca63d5d83f2f8290bd9cdf
+- document_id: a2yt9dv9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-deck-tech-ben-stark-2013-02-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-deck-tech-ben-stark-2013-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 03:20:31+00'
+  capture_id: 593909
+  wayback_url: https://web.archive.org/web/20210503032031id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-esper-control-deck-tech-ben-stark-2013-02-16
+  sha256: 1c845b0cd0e741afda3c88cecaeaf5fa9e62b5691ac312ac0e74d3268ba3563a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nxw0gd35

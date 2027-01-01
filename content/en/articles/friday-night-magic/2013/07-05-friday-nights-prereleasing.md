@@ -48,6 +48,25 @@ sources:
   captured_at: '2021-10-28 17:15:16+00'
   capture_id: 698130
   wayback_url: https://web.archive.org/web/20211028171516id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights%E2%80%94prereleasing-2013-07-03
+  sha256: 5590df966d30a99f518fba80ff9f145670072e3c7a0523d5e1723c6c8531a5cd
+- document_id: j94znn6s
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/254lrr
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/254lrr
+  lang: en
+  template: aspx
+  captured_at: '2014-02-19 07:16:40+00'
+  capture_id: 595888
+  wayback_url: https://web.archive.org/web/20140219071640id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/254lrr
+  sha256: 2de97fba8f2fd6cf551aa8b47ef4d24e82dc10e4f97966a14dc320ce07c46de4
+- document_id: ydcbhg9y
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94prereleasing-2013-07-05
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94prereleasing-2013-07-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 05:40:31+00'
+  capture_id: 882535
+  wayback_url: https://web.archive.org/web/20220117054031id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94prereleasing-2013-07-05
+  sha256: fd00b929651780bcdc2a801ddeb587cb4d2863166c36fa43d5bf23c4fe9795ba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x141y9sq

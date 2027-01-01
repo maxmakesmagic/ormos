@@ -111,7 +111,7 @@ The format for Grand Prix - Utsunomiya is *Onslaught* Block Sealed Deck, with Da
      The structure for Grand Prix - Utsunomiya is modified Swiss-style (50-minute rounds, with the number of rounds determined by the number of participants), with the Top 64 players advancing to the Sunday finals for prizes and invitations.
 
 *   **Tournament Byes** *(Byes are not cumulative through the season or year.)*
-     Byes for Grand Prix - Utsunomiya are based on the 2002 World Championship professional standings and DCI ratings as of August 21, 2002. Please refer to the [Grand Prix - Utsunomiya Bye List](/en/articles/feature/2002/08-29-grand-prix-utsunomiya-byes) for details.
+     Byes for Grand Prix - Utsunomiya are based on the 2002 World Championship professional standings and DCI ratings as of August 21, 2002. Please refer to the [Grand Prix - Utsunomiya Bye List](/en/events/2002/utsunomiya02/grand-prix-utsunomiya-byes) for details.
 
 **HEAD JUDGE**  
  Ryuuji Oohashi (Level 3/Japan)

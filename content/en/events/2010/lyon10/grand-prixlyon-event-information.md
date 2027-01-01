@@ -6,7 +6,9 @@ title: Grand Prix–Lyon Event Information
 published: '2010-02-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: lyon10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/lyon10
     captured_at: '2013-07-01 14:43:06+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93lyon-event-information-2010-02-15
+    lang_detected: en
+    capture_id: 629097
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93lyon-event-information-2010-02-15
+    captured_at: '2022-10-04 11:04:59+00'
+    rule: drupal.div_author
 sources:
 - document_id: ezkx40xt
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/lyon10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 14:43:06+00'
   capture_id: 4002378
   wayback_url: https://web.archive.org/web/20130701144306id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/lyon10
+  sha256: c5a1bf666b9855a335137f26ac2aa4336a41b6d7a462af9f184a0cb9ac636709
 - document_id: ezkx40xt
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/lyon10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/lyon10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-08-14 20:14:12+00'
   capture_id: 721780
   wayback_url: https://web.archive.org/web/20100814201412id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/lyon10
+- document_id: 4bvvd6jt
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93lyon-event-information-2010-02-15
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93lyon-event-information-2010-02-15
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 11:04:59+00'
+  capture_id: 629097
+  wayback_url: https://web.archive.org/web/20221004110459id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93lyon-event-information-2010-02-15
+  sha256: 95eacd84bb6964113e1ce066a286fad2b99b276114c5337cdb5524c158a43b23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ezkx40xt

@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:02:39+00'
   capture_id: 516079
   wayback_url: https://web.archive.org/web/20140219230239id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/video3
+  sha256: d1900738207c9ba8837b71b36d827fc97f7ad8853c7583129274653fb78aa91c
+- document_id: kmm5vt4w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-delving-public-events-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-delving-public-events-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 18:15:47+00'
+  capture_id: 597041
+  wayback_url: https://web.archive.org/web/20220929181547id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-delving-public-events-2010-09-03
+  sha256: aa1ce6b60eee15314ae3af65dd71287dda1ef0bd17be3d1f426d91a79bbc4e48
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 567e5jvt

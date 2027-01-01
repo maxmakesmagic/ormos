@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-09 09:06:14+00'
   capture_id: 528144
   wayback_url: https://web.archive.org/web/20130609090614id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video11
+  sha256: cd798b388bcf1d74115cfa464f96972df44aa419c193dfe33d2b3cc3e67fd38f
+- document_id: knb2dx2s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-command-zone-sheldon-menery-2013-05-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-command-zone-sheldon-menery-2013-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 03:49:49+00'
+  capture_id: 596773
+  wayback_url: https://web.archive.org/web/20221002034949id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-command-zone-sheldon-menery-2013-05-18
+  sha256: 98537ce638279cb88c5cdb4bbb1fb0f3d6fa60bb0608d416398b55dcf3e22fd2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wtn9he52

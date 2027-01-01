@@ -6,7 +6,9 @@ title: 2011 Belgium National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/belgium
     captured_at: '2013-06-15 20:34:56+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-belgium-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600677
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-belgium-national-championship-2009-04-27
+    captured_at: '2022-05-28 01:02:00+00'
+    rule: drupal.div_author
 sources:
 - document_id: 067ve8df
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/belgium
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 20:34:56+00'
   capture_id: 4006353
   wayback_url: https://web.archive.org/web/20130615203456id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/belgium
+  sha256: e9aaca6cc25034e77fad615c6cfcd4af5ae3122b66c46c3d485d3936b7312416
+- document_id: 0bchvyjj
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-belgium-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-belgium-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 01:02:00+00'
+  capture_id: 600677
+  wayback_url: https://web.archive.org/web/20220528010200id_/https://magic.wizards.com/en/articles/archive/feature/2011-belgium-national-championship-2009-04-27
+  sha256: 24327109a7b1c4c85fa94888e23bd4bb03a82ee607edb2a9876b1a1609637dbf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 067ve8df

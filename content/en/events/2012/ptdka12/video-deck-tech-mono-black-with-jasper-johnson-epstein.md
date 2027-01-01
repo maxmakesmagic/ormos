@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 16:53:04+00'
   capture_id: 530243
   wayback_url: https://web.archive.org/web/20130703165304id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt5
+  sha256: 5536f57f198b3087662ecee6a314a4d939fcd0335d8c6fea496f8e754c547f06
+- document_id: kwwqxrtv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-jasper-johnson-epstein-2012-02-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-jasper-johnson-epstein-2012-02-10-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 23:32:58+00'
+  capture_id: 594100
+  wayback_url: https://web.archive.org/web/20220525233258id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-black-jasper-johnson-epstein-2012-02-10-0
+  sha256: 89627a7d3e027c1ebff63ad0e9be360c0ed74e34b8e827a0c263605c4bf4907e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5vqh5kpy

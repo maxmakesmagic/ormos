@@ -62,7 +62,7 @@ render_recovery: []
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td>&#10;		</tr><tr><td>Wondering about life on the Pro Tour? Watch as some of the game's best players from past and present talk about the role the Pro Tour has played in their lives. <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</td>&#10;		</tr></tbody></table>
 
-*   [North America](/en/articles/feature/2007/03-12-pro-tour-san-diego-qualifier-season)
+*   [North America](/en/events/2009/sandiego07-northamerica/pro-tour-san-diego-qualifier-season)
 *   [Europe](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-07-qualifiers-2007-03-19)
 *   [Great Britain and Ireland](/en/events/2009/sandiego07-uk/pro-tour-san-diego-07-qualifiers)
 *   [France](https://web.archive.org/web/20070220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-qualifiers,,fr)
@@ -72,7 +72,7 @@ render_recovery: []
 *   [Japan](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/node/641111)
 *   [Italy](/en/articles/feature/2007/04-12-pro-tour-san-diego-07-qualifiers)
 *   [Australia and New Zealand](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-19)
-*   [Pro Tour–San Diego Invitation List](/en/articles/feature/2007/02-05-pro-toursan-diego-2007)
+*   [Pro Tour–San Diego Invitation List](/en/events/2009/sandiego07-invitations/pro-toursan-diego-2007)
 
 ### Format
 

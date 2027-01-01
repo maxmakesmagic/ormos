@@ -52,6 +52,16 @@ sources:
   captured_at: '2013-12-06 06:24:42+00'
   capture_id: 168889
   wayback_url: https://web.archive.org/web/20131206062442id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/275c&dcmp=ilc-mtgrss
+  sha256: 5ff31efd79f474a9d87ca0a61d984f2864764c04c75be1c0b23ab061bf14a235
+- document_id: npdta9eb
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-matter-taste-2013-11-27
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-matter-taste-2013-11-27
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 12:07:32+00'
+  capture_id: 935260
+  wayback_url: https://web.archive.org/web/20221003120732id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-matter-taste-2013-11-27
+  sha256: b44ae3d84874ef7c9da1aefd69f946278694592fb76f4c0afc14ea33ccaee705
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: czchz0hx

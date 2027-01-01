@@ -118,7 +118,7 @@ As we climb up the list and look at the remaining players, you have to assume th
 
   
 
-Paulo will be looking to dominate the first South American Grand Prix since São Paulo in 2009 when the circuit comes to [Santiago, Chile](/en/events/2011/santiago11/grand-prix-santiago-event-information-2) in two weekends. Those waters will be much more shark infested, with most of the Americans in the mix traveling south of the equator. With another Grand Prix in [Amsterdam](/en/events/2011/amsterdam11/grand-prix-amsterdam-event-information) that same weekend, you can expect that the European players will be taking the train—and not an airplane—to their Grand Prix next weekend.
+Paulo will be looking to dominate the first South American Grand Prix since São Paulo in 2009 when the circuit comes to [Santiago, Chile](/en/events/2011/santiago11/grand-prix-santiago-event-information) in two weekends. Those waters will be much more shark infested, with most of the Americans in the mix traveling south of the equator. With another Grand Prix in [Amsterdam](/en/events/2011/amsterdam11/grand-prix-amsterdam-event-information) that same weekend, you can expect that the European players will be taking the train—and not an airplane—to their Grand Prix next weekend.
 
 I am not sure which event the Japanese contingent will be attending, but whichever one offers the best travel options back to [Hiroshima](/en/events/2011/hiroshima11/grand-prix-hiroshima-event-information) the following weekend is the likelier answer. I would not be surprised to see Player of the Year contenders Yuuya Watanabe and Shouta Yasooka sit on the sidelines for the weekend of Chile/Amsterdam in order to be fresh and well-rested for the last Japanese GP of the season.
 

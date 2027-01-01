@@ -497,15 +497,15 @@ See more
 
 DECKS
 
-[Article](/en/articles/feature/2014/02-22-video-deck-tech-blue-moon-with-lee-shi-tian)
+[Article](/en/events/2014/ptbng14/video-deck-tech-blue-moon-with-lee-shi-tian)
 
 February 22 2014 
 
-[VIDEO DECK TECH: BLUE MOON WITH LEE SHI TIAN](/en/articles/feature/2014/02-22-video-deck-tech-blue-moon-with-lee-shi-tian) [by Brian David-Marshall](/en/articles/feature/2014/02-22-video-deck-tech-blue-moon-with-lee-shi-tian)
+[VIDEO DECK TECH: BLUE MOON WITH LEE SHI TIAN](/en/events/2014/ptbng14/video-deck-tech-blue-moon-with-lee-shi-tian) [by Brian David-Marshall](/en/events/2014/ptbng14/video-deck-tech-blue-moon-with-lee-shi-tian)
 
 Lee Tian Shi shares the MTG Mint Card deck "Blue Moon" in a deck tech with Brian David-Marshall.
 
-[Learn More](/en/articles/feature/2014/02-22-video-deck-tech-blue-moon-with-lee-shi-tian)
+[Learn More](/en/events/2014/ptbng14/video-deck-tech-blue-moon-with-lee-shi-tian)
 
 [Article](/en/articles/feature/2014/02-22-video-deck-tech-hexproof-auras-with-raymond-tan)
 
@@ -522,41 +522,41 @@ This was Raymond Tan's first Pro Tour and he talks with Brian David-Marshall abo
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/feature/2014/02-22-video-deck-tech-mono-black-control-with-arjan-van-leeuwen) February 22, 2014 
+[Article](/en/events/2014/ptbng14/video-deck-tech-mono-black-control-with-arjan-van-leeuwen) February 22, 2014
 
-[VIDEO DECK TECH: MONO-BLACK CONTROL WITH ARJAN VAN LEEUWEN](/en/articles/feature/2014/02-22-video-deck-tech-mono-black-control-with-arjan-van-leeuwen)
+[VIDEO DECK TECH: MONO-BLACK CONTROL WITH ARJAN VAN LEEUWEN](/en/events/2014/ptbng14/video-deck-tech-mono-black-control-with-arjan-van-leeuwen)
 
-[by Brian David-Marshall](/en/articles/feature/2014/02-22-video-deck-tech-mono-black-control-with-arjan-van-leeuwen)
+[by Brian David-Marshall](/en/events/2014/ptbng14/video-deck-tech-mono-black-control-with-arjan-van-leeuwen)
 
 Arjan Van Leeuwen shares his Modern format Mono-Black Control with Brian David-Marshall. 
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/feature/2014/02-22-video-deck-tech-living-end-with-michael-hetrick) February 22, 2014 
+[Article](/en/events/2014/ptbng14/video-deck-tech-living-end-with-michael-hetrick) February 22, 2014
 
-[VIDEO DECK TECH: LIVING END WITH MICHAEL HETRICK](/en/articles/feature/2014/02-22-video-deck-tech-living-end-with-michael-hetrick)
+[VIDEO DECK TECH: LIVING END WITH MICHAEL HETRICK](/en/events/2014/ptbng14/video-deck-tech-living-end-with-michael-hetrick)
 
-[by Brian David-Marshall](/en/articles/feature/2014/02-22-video-deck-tech-living-end-with-michael-hetrick)
+[by Brian David-Marshall](/en/events/2014/ptbng14/video-deck-tech-living-end-with-michael-hetrick)
 
 Michael Hetrick finished Day 1 undefeated. He discusses his Living End Modern deck with Brian David-Marshall. 
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/feature/2014/02-22-video-deck-tech-tarmo-twin-with-patrick-dickmann) February 22, 2014 
+[Article](/en/events/2014/ptbng14/video-deck-tech-tarmo-twin-with-patrick-dickmann) February 22, 2014
 
-[VIDEO DECK TECH: TARMO-TWIN WITH PATRICK DICKMANN](/en/articles/feature/2014/02-22-video-deck-tech-tarmo-twin-with-patrick-dickmann)
+[VIDEO DECK TECH: TARMO-TWIN WITH PATRICK DICKMANN](/en/events/2014/ptbng14/video-deck-tech-tarmo-twin-with-patrick-dickmann)
 
-[by](/en/articles/feature/2014/02-22-video-deck-tech-tarmo-twin-with-patrick-dickmann)
+[by](/en/events/2014/ptbng14/video-deck-tech-tarmo-twin-with-patrick-dickmann)
 
 Patrick Dickmann discusses his Modern deck, Tarmo Twin, with Randy Buehler 
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/feature/2014/02-21-video-deck-tech-jund-with-willy-edel) February 21, 2014 
+[Article](/en/events/2014/ptbng14/video-deck-tech-jund-with-willy-edel) February 21, 2014
 
-[VIDEO DECK TECH: JUND WITH WILLY EDEL](/en/articles/feature/2014/02-21-video-deck-tech-jund-with-willy-edel)
+[VIDEO DECK TECH: JUND WITH WILLY EDEL](/en/events/2014/ptbng14/video-deck-tech-jund-with-willy-edel)
 
-[by Zac Hill](/en/articles/feature/2014/02-21-video-deck-tech-jund-with-willy-edel)
+[by Zac Hill](/en/events/2014/ptbng14/video-deck-tech-jund-with-willy-edel)
 
 Brazilian player and #10 in the world, Willy Edel, talks to Zac Hill about his Jund deck for Pro Tour Born of the Gods. 
 
@@ -572,21 +572,21 @@ Matthias Hunt discusses his unique Amulet of Vigor combo deck for Pro Tour Born 
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/feature/2014/02-21-video-deck-tech-uwr-with-jeremy-dezani) February 21, 2014 
+[Article](/en/events/2014/ptbng14/video-deck-tech-uwr-with-jeremy-dezani) February 21, 2014
 
-[VIDEO DECK TECH: UWR WITH JEREMY DEZANI](/en/articles/feature/2014/02-21-video-deck-tech-uwr-with-jeremy-dezani)
+[VIDEO DECK TECH: UWR WITH JEREMY DEZANI](/en/events/2014/ptbng14/video-deck-tech-uwr-with-jeremy-dezani)
 
-[by Zac Hill](/en/articles/feature/2014/02-21-video-deck-tech-uwr-with-jeremy-dezani)
+[by Zac Hill](/en/events/2014/ptbng14/video-deck-tech-uwr-with-jeremy-dezani)
 
 Zac Hill and Pro Tour Theros champion Jeremy Dezani discuss his UWR control deck for Pro Tour Born of the Gods. 
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/feature/2014/02-21-video-deck-tech-pod-with-conley-woods) February 21, 2014 
+[Article](/en/events/2014/ptbng14/video-deck-tech-pod-with-conley-woods) February 21, 2014
 
-[VIDEO DECK TECH: POD WITH CONLEY WOODS](/en/articles/feature/2014/02-21-video-deck-tech-pod-with-conley-woods)
+[VIDEO DECK TECH: POD WITH CONLEY WOODS](/en/events/2014/ptbng14/video-deck-tech-pod-with-conley-woods)
 
-[by Zac Hill](/en/articles/feature/2014/02-21-video-deck-tech-pod-with-conley-woods)
+[by Zac Hill](/en/events/2014/ptbng14/video-deck-tech-pod-with-conley-woods)
 
 Conley Woods talks to Zac Hill about his POD deck for the event. 
 

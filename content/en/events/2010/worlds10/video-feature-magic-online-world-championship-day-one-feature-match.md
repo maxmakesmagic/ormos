@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 06:41:55+00'
   capture_id: 572610
   wayback_url: https://web.archive.org/web/20130629064155id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/video7
+  sha256: 4c2773685a73350a980dd2d055855f55abbfff3462d1da67ab4e82042aa0061c
+- document_id: yrgr9ykh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-world-championship-day-one-feature-match
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-world-championship-day-one-feature-match
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 08:58:52+00'
+  capture_id: 597202
+  wayback_url: https://web.archive.org/web/20211204085852id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-world-championship-day-one-feature-match
+  sha256: ee91f37d7b90de4083fcb550e4ec6344fefa7088b41ac1d196896497e6c6ff11
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fx9gejsj

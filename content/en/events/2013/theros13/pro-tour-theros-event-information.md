@@ -3,10 +3,12 @@ id: qwgjeyc8
 kind: event
 lang: en
 title: Pro Tour Theros Event Information
-published: null
+published: '2013-08-12'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: theros13
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13
     captured_at: '2013-12-05 02:19:41+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+    lang_detected: en
+    capture_id: 659435
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+    captured_at: '2022-05-24 16:19:02+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+    lang_detected: en
+    capture_id: 659435
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+    captured_at: '2022-05-24 16:19:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: qwgjeyc8
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13
@@ -33,6 +49,16 @@ sources:
   captured_at: '2013-12-05 02:19:41+00'
   capture_id: 4004369
   wayback_url: https://web.archive.org/web/20131205021941id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13
+  sha256: 5bf4df2279073fc3cfcad04cdd92146e51dd366ae4308bf477eae12d4b3c0db4
+- document_id: h9rb9dg4
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 16:19:02+00'
+  capture_id: 659435
+  wayback_url: https://web.archive.org/web/20220524161902id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-theros-event-information-2013-08-12
+  sha256: 1fa70272fb8800e55fbe0aa0b0dfbff2e5e3e077c4dde70e7495540ad225b72d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qwgjeyc8

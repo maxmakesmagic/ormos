@@ -656,7 +656,7 @@ I sure would like to include Rocket Launcher, but I might have to settle for Urz
 
 ***Gave proof thro' the night that our flag was still there***
 
-Here is where we separate the theme purists from the [Spikes](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3). Some people might decide that the word "proof" gives them license to use Fact or Fiction. Those people are bad and should avoid theme parties.
+Here is where we separate the theme purists from the [Spikes](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike). Some people might decide that the word "proof" gives them license to use Fact or Fiction. Those people are bad and should avoid theme parties.
 
 The real word to focus on, however, is "flag." Some combination of Coalition Flag and the Flagbearers (Coalition Honor Guard and Standard Bearer) should make their way into the deck.
 

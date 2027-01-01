@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Hexproof Aurus with Raymond Tan'
 published: '2014-02-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video8
     captured_at: '2014-05-04 14:09:57+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-hexproof-aurus-raymond-tan-2014-02-22
+    lang_detected: en
+    capture_id: 284915
+    url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-hexproof-aurus-raymond-tan-2014-02-22
+    captured_at: '2021-05-03 13:48:14+00'
+    rule: drupal.div_author
 sources:
 - document_id: 62wsdcfs
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video8
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-05-04 14:09:57+00'
   capture_id: 526898
   wayback_url: https://web.archive.org/web/20140504140957id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/video8
+  sha256: 415d2969bb92cbb4465442bdfb05528f9999129e2f9f16617d977ad7d8ebb677
+- document_id: 67w2f0vr
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-hexproof-aurus-with-raymond-tan-2014-02-22
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-hexproof-aurus-with-raymond-tan-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 03:59:46+00'
+  capture_id: 1452110
+  wayback_url: https://web.archive.org/web/20220925035946id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-hexproof-aurus-with-raymond-tan-2014-02-22
+  sha256: 98e79af55ba959ccdcc950c0e625e06f55c825af43ac229c464f0b976df2746b
+- document_id: v6p6nw00
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-hexproof-aurus-raymond-tan-2014-02-22
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-hexproof-aurus-raymond-tan-2014-02-22
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 13:48:14+00'
+  capture_id: 284915
+  wayback_url: https://web.archive.org/web/20210503134814id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-hexproof-aurus-raymond-tan-2014-02-22
+  sha256: c9bf6c0a1b805a8af5860edda26dc04adc1fca7f09787799b53ca99fa35f696e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 62wsdcfs

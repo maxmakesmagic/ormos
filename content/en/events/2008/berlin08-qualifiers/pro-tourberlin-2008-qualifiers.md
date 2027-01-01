@@ -68,7 +68,7 @@ render_recovery:
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Play the Game, See the World</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      &#10;      <li>&#10;        <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP)</li>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [North America](/en/events/2008/berlin08-northamerica/pro-tour-berlin-08-qualifiers)
-*   [Latin America](/en/events/2008/berlin08-latinamerica/pro-tour-berlin-08-qualifiers-2)
+*   [Latin America](/en/events/2008/berlin08-latinamerica/pro-tour-berlin-08-qualifiers)
 *   [Europe](/en/events/2008/berlin08-europe/pro-tour-berlin-08-qualifiers-2)
 *   [Great Britain & Ireland](/en/events/2009/berlin08-uk/pro-tour-berlin-08-qualifiers)
 *   [Italy](/en/events/2009/berlin08-italy/pro-tour-berlin-08-qualifiers)

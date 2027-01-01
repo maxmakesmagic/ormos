@@ -49,6 +49,16 @@ sources:
   captured_at: '2005-04-20 23:38:22+00'
   capture_id: 2023830
   wayback_url: https://web.archive.org/web/20050420233822id_/http://www.wizards.com/default.asp?x=mtgcom/feature/92,,ja
+  sha256: 130793e294601b56a771adecb7fcf776b0a1ff6d4fd18e0a50a73c1b02776c77
+- document_id: 48fkderz
+  url: http://magic.wizards.com/en/articles/archive/feature/you-make-card-step-22-2002-09-24
+  page_key: magic.wizards.com/en/articles/archive/feature/you-make-card-step-22-2002-09-24
+  lang: en
+  template: drupal
+  captured_at: '2016-05-05 08:58:23+00'
+  capture_id: 696037
+  wayback_url: https://web.archive.org/web/20160505085823id_/http://magic.wizards.com/en/articles/archive/feature/you-make-card-step-22-2002-09-24
+  sha256: c92f44954574da36f2ea8a7e5d87bd3c3ecd52f625559ec03ca4f6b246d88e8e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wvcpyq0j

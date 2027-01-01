@@ -3,10 +3,12 @@ id: dmb5m283
 kind: event
 lang: en
 title: Pro Tour Philadelphia 2011 Event Information
-published: null
+published: '2011-07-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: philadelphia11-format
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/philadelphia11-format
     captured_at: '2011-10-16 06:55:31+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+    lang_detected: en
+    capture_id: 659308
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+    captured_at: '2022-09-26 22:21:09+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+    lang_detected: en
+    capture_id: 659308
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+    captured_at: '2022-09-26 22:21:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: dmb5m283
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/philadelphia11-format
@@ -33,6 +49,16 @@ sources:
   captured_at: '2011-10-16 06:55:31+00'
   capture_id: 4004279
   wayback_url: https://web.archive.org/web/20111016065531id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/philadelphia11-format
+  sha256: 7796c77c5ec42376bc3993845f6654eaac9559858994ee6f36b0b1cf9588ce16
+- document_id: 6ac7zcsn
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 22:21:09+00'
+  capture_id: 659308
+  wayback_url: https://web.archive.org/web/20220926222109id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-philadelphia-2011-event-information-2011-07-15
+  sha256: 36d97c4faf143a048ffede4723fa827d1057c07e43157f4c581ae101d769c671
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dmb5m283

@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-06-30 06:09:18+00'
   capture_id: 572523
   wayback_url: https://web.archive.org/web/20130630060918id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/video11
+  sha256: 04e419375cee854619c415756ce876f46277820970c2d99ed9689d5715ee07de
+- document_id: zdf1en4d
+  url: https://magic.wizards.com/en/events/coverage/2010WC/mirran-or-phyrexian
+  page_key: magic.wizards.com/en/events/coverage/2010WC/mirran-or-phyrexian
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 19:14:10+00'
+  capture_id: 1762
+  wayback_url: https://web.archive.org/web/20211130191410id_/https://magic.wizards.com/en/events/coverage/2010WC/mirran-or-phyrexian
+  sha256: 95274a90e2bdd8c30878ab7333c3d1016590283ab8acd67895ebac7d67768c39
+- document_id: 97hwr06f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-mirran-or-phyrexian-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-mirran-or-phyrexian-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 13:14:32+00'
+  capture_id: 597213
+  wayback_url: https://web.archive.org/web/20211130131432id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-mirran-or-phyrexian-2010-12-10
+  sha256: 13cea897544a98e428347bd308f87557dfc4190d8480c5945464b2c2e9c4e1f5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: th8qwjv0

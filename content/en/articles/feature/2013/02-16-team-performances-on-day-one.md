@@ -70,7 +70,7 @@ While teams never went away, there has been something of a team renaissance as o
 
 Now we have, of course, ChannelFireball, as well as Team SCG, Team Panik, Team TCG Player, and Team Mana Deprived, among others. Each team has varying levels of cohesiveness, experience and talent, but they're all chock full of players to watch.
 
-For a more in-depth look at the makeup of several of the teams, [check out](/en/articles/feature/2013/02-11-looking-forward-to-pro-tour-gatecrash) Rich Hagon's excellent preview of Pro Tour *Gatecrash*. It's important to note that these teams were testing teams and idea-sharing teams, not sponsorship teams. For the quick and dirty stats of how each team is doing (plus a roster at the end), read on below.
+For a more in-depth look at the makeup of several of the teams, [check out](/en/articles/event-coverage/2013/02-11-looking-forward-to-pro-tour-gatecrash) Rich Hagon's excellent preview of Pro Tour *Gatecrash*. It's important to note that these teams were testing teams and idea-sharing teams, not sponsorship teams. For the quick and dirty stats of how each team is doing (plus a roster at the end), read on below.
 
 Naturally, that made us curious as to how the teams performed on Day One. So we rounded up each team's performances for the first eight rounds of competition from Friday and compared them side by side to see who enjoyed the best Day One performance.
 

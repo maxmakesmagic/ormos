@@ -472,7 +472,7 @@ I recently had an opportunity to do exactly that when some folks around the offi
 
   
 
-In Rotisserie Draft, you lay out a complete **Magic** set, take turns drafting the cards, and build decks out of what you draft plus basic lands (then give the cards back to whoever owns them). Sound like fun? It is! A lot of work? Yeah, it's that too. You can read about the last Rotisserie Draft I participated in, with *Lorwyn*, [here](/en/articles/feature/2007/11-26-one-delicious-draft-2).
+In Rotisserie Draft, you lay out a complete **Magic** set, take turns drafting the cards, and build decks out of what you draft plus basic lands (then give the cards back to whoever owns them). Sound like fun? It is! A lot of work? Yeah, it's that too. You can read about the last Rotisserie Draft I participated in, with *Lorwyn*, [here](/en/articles/feature/2007/11-26-one-delicious-draft).
 
 I don't know, though .... Just one set? And six or eight people? We figured we could do better than that. As soon as my friend Dave Guskin hit upon the idea of drafting the entire *Shards of Alara* block, we realized we'd need more than eight people drafting. Once we settled on twelve as a good number, we realized how much better it would be if we drafted in teams instead of just individuals. 
 

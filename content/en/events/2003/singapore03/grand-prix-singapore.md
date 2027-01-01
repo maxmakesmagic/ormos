@@ -139,7 +139,7 @@ www.suntecsingapore.com
 
 **SIDE EVENTS** 
 
-*   **Grand Prix–Singapore Trials** ([Full List of Trials](/en/events/2003/singapore03/grand-prix-singapore-trial-schedule-2)
+*   **Grand Prix–Singapore Trials** ([Full List of Trials](/en/events/2003/singapore03/grand-prix-singapore-trial-schedule)
     **Friday, March 28:** Trials start at 12:00 P.M., 2:00 P.M., 4:00 P.M., and 6:00 P.M. Registration closes 15 minutes prior to each Trial. Maximum 32 players per Trial, single-elimination. The top finisher receives a third-round bye at Grand Prix–Singapore and one display of *Legions*™ boosters. The format is *Onslaught* block Sealed Deck. Cost: S$25
 
 *   **Pro Tour–Yokohama Qualifier**

@@ -102,7 +102,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/06-23-grand-prixboston-event-information): Fact Sheet
+    [Info](/en/events/2009/boston09/grand-prixboston-event-information): Fact Sheet
 
 ## Saturday, 1:36 p.m. – Grinding through M10 Sealed
 

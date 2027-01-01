@@ -49,6 +49,16 @@ sources:
   captured_at: '2012-12-23 02:41:20+00'
   capture_id: 331970
   wayback_url: https://web.archive.org/web/20121223024120id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1009
+  sha256: 687eb89be4724bfeb55fca829516ab233fdfa5f2d8fb946470d0ee9281b5dd7b
+- document_id: zf4rv339
+  url: http://magic.wizards.com/en/articles/archive/feature/alpha-playtest-cards-iconics-2012-07-05
+  page_key: magic.wizards.com/en/articles/archive/feature/alpha-playtest-cards-iconics-2012-07-05
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 14:23:53+00'
+  capture_id: 603829
+  wayback_url: https://web.archive.org/web/20170817142353id_/http://magic.wizards.com/en/articles/archive/feature/alpha-playtest-cards-iconics-2012-07-05
+  sha256: 620f044bbadbb5f2e4ba33ff8ae02915202333ae1dba0f0e86bcf9a4f23a0266
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jp1x3q78

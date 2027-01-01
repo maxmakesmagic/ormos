@@ -312,7 +312,7 @@ Craig Jones, 3-2
 
     *by Brian David-Marshall*
 
-*   [Info](/en/articles/feature/2006/01-03-2006-pro-tourhonolulu): Fact Sheet
+*   [Info](/en/events/2005/honolulu06/2006-pro-tourhonolulu): Fact Sheet
 
     *by Event Coverage Staff*
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 14:54:03+00'
   capture_id: 533448
   wayback_url: https://web.archive.org/web/20130702145403id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/videofeature1
+  sha256: d9bc1e68d2d3617d51956ab935c30cfdc6e779bef1b82b4f3075f604c3835aee
+- document_id: 4jgv3j9x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-return-magic-beach-house-2009-06-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-return-magic-beach-house-2009-06-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 20:19:43+00'
+  capture_id: 597321
+  wayback_url: https://web.archive.org/web/20220520201943id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-return-magic-beach-house-2009-06-05
+  sha256: 3c01fbbc0a9c2e8f58a48dd3759f3d875f492958f4cb27ec6af0098db54fd98e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rmhyw457

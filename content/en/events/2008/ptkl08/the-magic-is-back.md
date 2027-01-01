@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-07-01 17:47:23+00'
   capture_id: 929872
   wayback_url: https://web.archive.org/web/20130701174723id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/welcome&print=true
+  sha256: 8ba6d45339c19d9f5fb1c53ea4c3f211f5f0e7be409f08397e8309673d13cfe4
 - document_id: ck4pcye2
   url: http://www.wizards.com/default.asp?x=mtgevent/ptkl08/welcome
   page_key: wizards.com/default.asp?x=mtgevent/ptkl08/welcome
@@ -41,6 +42,24 @@ sources:
   captured_at: '2008-07-30 03:19:31+00'
   capture_id: 2095937
   wayback_url: https://web.archive.org/web/20080730031931id_/http://www.wizards.com/default.asp?x=mtgevent/ptkl08/welcome
+- document_id: 35210skt
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptkl08_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_ptkl08_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 18:15:26+00'
+  capture_id: 829420
+  wayback_url: https://web.archive.org/web/20090603181526id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptkl08_welcome
+  sha256: aadd3f95b1cd625ad90d3d412b5269336b48d80aa488500eab6577e2174856e3
+- document_id: 60c2cba1
+  url: https://magic.wizards.com/en/events/coverage/ptkl08
+  page_key: magic.wizards.com/en/events/coverage/ptkl08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 23:37:14+00'
+  capture_id: 1472932
+  wayback_url: https://web.archive.org/web/20220117233714id_/https://magic.wizards.com/en/events/coverage/ptkl08
+  sha256: cea3d1f97362687c36c3f3158ccb6650ed0e63211bea32e0b45a41aac45d61ab
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ck4pcye2

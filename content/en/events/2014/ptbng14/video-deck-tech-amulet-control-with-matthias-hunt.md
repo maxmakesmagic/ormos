@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Amulet Control with Matthias Hunt'
 published: '2014-02-21'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: zac-hill-263da3f4
+  name: Zac Hill
 event_code: ptbng14
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/video3
     captured_at: '2014-05-09 09:55:12+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-amulet-control-matthias-hunt-2014-02-21
+    lang_detected: en
+    capture_id: 284907
+    url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-amulet-control-matthias-hunt-2014-02-21
+    captured_at: '2022-06-28 12:59:37+00'
+    rule: drupal.div_author
 sources:
 - document_id: vxdkfsff
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/video3
@@ -40,6 +49,25 @@ sources:
   captured_at: '2014-05-09 09:55:12+00'
   capture_id: 526869
   wayback_url: https://web.archive.org/web/20140509095512id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/video3
+  sha256: f40bc912d5119a37188e8e62dc2fb3c56be78bc1874f01e779a5114e747acc9c
+- document_id: t3dzxgcx
+  url: https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-amulet-control-with-matthias-hunt-2014-02-21
+  page_key: magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-amulet-control-with-matthias-hunt-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 20:36:23+00'
+  capture_id: 1452101
+  wayback_url: https://web.archive.org/web/20211022203623id_/https://magic.wizards.com/en/events/coverage/ptbng/video-deck-tech-amulet-control-with-matthias-hunt-2014-02-21
+  sha256: dfc8905057d08874ef82221847d1ba8bc3d098e82a5dafe673e4801ee6554037
+- document_id: kepfck7f
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-amulet-control-matthias-hunt-2014-02-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-amulet-control-matthias-hunt-2014-02-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 12:59:37+00'
+  capture_id: 284907
+  wayback_url: https://web.archive.org/web/20220628125937id_/https://magic.wizards.com/en/articles/archive/daily-deck/video-deck-tech-amulet-control-matthias-hunt-2014-02-21
+  sha256: 09200bf188b5b185c7bce0b3dfa568c3e49432d887d73a87fcd78b84b76ec4f4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vxdkfsff

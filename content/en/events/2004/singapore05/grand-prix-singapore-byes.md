@@ -6,7 +6,9 @@ title: Grand Prix Singapore Byes
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: singapore05
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/singapore05/byes
     captured_at: '2005-08-29 21:28:57+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-byes-2005-02-03
+    lang_detected: en
+    capture_id: 632166
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-byes-2005-02-03
+    captured_at: '2022-08-07 18:56:47+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6kxchry4
   url: http://www.wizards.com/default.asp?x=grandprix/singapore05/byes
@@ -33,6 +42,16 @@ sources:
   captured_at: '2005-08-29 21:28:57+00'
   capture_id: 1786332
   wayback_url: https://web.archive.org/web/20050829212857id_/http://www.wizards.com/default.asp?x=grandprix/singapore05/byes
+  sha256: c3c4dab5b371a8e9cb477d69f347641805f78c2d51802565806b161a07ffcc4e
+- document_id: 6xkvq7bg
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-byes-2005-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-byes-2005-02-03
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 18:56:47+00'
+  capture_id: 632166
+  wayback_url: https://web.archive.org/web/20220807185647id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-singapore-byes-2005-02-03
+  sha256: a5296c4da6a10d9c3764acb13e5db52c341115a043be7f9c15f5c4c66fbb98d9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6kxchry4

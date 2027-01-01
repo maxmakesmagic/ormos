@@ -155,7 +155,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information): Fact Sheet
+    [Info](/en/events/2009/seattle09/grand-prixseattle-tacoma-event-information): Fact Sheet
 
 ## Saturday, 12:29 p.m. – The Rest of the World
 

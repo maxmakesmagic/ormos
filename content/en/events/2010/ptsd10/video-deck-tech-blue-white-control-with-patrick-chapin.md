@@ -40,6 +40,16 @@ sources:
   captured_at: '2010-05-16 02:17:20+00'
   capture_id: 546658
   wayback_url: https://web.archive.org/web/20100516021720id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/dt2
+  sha256: 5e69be21a962ad4a29a3708147de7a816f899319cf9246551f3e0085dc30c5d1
+- document_id: ffw536yn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-patrick-chapin-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-patrick-chapin-2010-02-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 22:42:56+00'
+  capture_id: 593773
+  wayback_url: https://web.archive.org/web/20220704224256id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-blue-white-control-patrick-chapin-2010-02-19
+  sha256: d1734444aaf9a50679f783818ae818d4de817de84e4a40d4c6922d2ad76e207a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wq01fx0w

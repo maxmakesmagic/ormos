@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-01-18 20:11:57+00'
   capture_id: 354658
   wayback_url: https://web.archive.org/web/20100118201157id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/261
+  sha256: 5b28e74bc60b9ee02dc0ab849354e0c5eddf0bec49d7d442033bd4486919b481
+- document_id: tpcqp8jn
+  url: https://magic.wizards.com/en/articles/archive/feature/playtest-cards-2009-08-24
+  page_key: magic.wizards.com/en/articles/archive/feature/playtest-cards-2009-08-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 02:48:59+00'
+  capture_id: 656847
+  wayback_url: https://web.archive.org/web/20211202024859id_/https://magic.wizards.com/en/articles/archive/feature/playtest-cards-2009-08-24
+  sha256: 73f9e851669757685660f8258d8e5852837c315642dca2e082477a6ee6da2ee4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ydpbdz4w

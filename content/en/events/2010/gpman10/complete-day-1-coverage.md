@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-26 02:07:21+00'
   capture_id: 442214
   wayback_url: https://web.archive.org/web/20130626020721id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpman10/day1
+  sha256: eb44122e97af7c0702408619818c68314590a1f05fffb78d8fe97b0b7d95652c
+- document_id: 4sddn1zj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/complete-day-1-coverage-2010-06-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/complete-day-1-coverage-2010-06-12
+  lang: en
+  template: drupal
+  captured_at: '2021-01-25 21:40:42+00'
+  capture_id: 335703
+  wayback_url: https://web.archive.org/web/20210125214042id_/https://magic.wizards.com/en/articles/archive/event-coverage/complete-day-1-coverage-2010-06-12
+  sha256: 203979d5c9a84a9129a8eaa9f8e9a45031f29f2824ad851299d32b7944360079
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yngzxmz4

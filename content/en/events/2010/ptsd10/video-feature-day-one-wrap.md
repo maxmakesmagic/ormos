@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 08:10:22+00'
   capture_id: 547555
   wayback_url: https://web.archive.org/web/20130702081022id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/wrap1
+  sha256: f552aad53a3162af6afdcad99f956da86acdc2f7e5cdc3b35647edcf721f6a77
+- document_id: n363jfkj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2010-02-19
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 16:04:40+00'
+  capture_id: 596858
+  wayback_url: https://web.archive.org/web/20220926160440id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2010-02-19
+  sha256: feb318c3f5ffa36846fefa2c78196e3c1d1b95d371f6ca7439bc6702a813a353
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 40mggc9f

@@ -50,6 +50,7 @@ sources:
   captured_at: '2014-05-13 17:23:16+00'
   capture_id: 809396
   wayback_url: https://web.archive.org/web/20140513172316id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/21
+  sha256: 56c573d1c3ffd674fa98b734d5a20a596f2c08522cd7662de62e888fc214c5e5
 - document_id: 06gykkzz
   url: http://www.wizards.com/default.asp?x=mtgcom/feature/21,,es,0
   page_key: wizards.com/default.asp?x=mtgcom/feature/21
@@ -58,6 +59,15 @@ sources:
   captured_at: '2004-09-29 11:53:11+00'
   capture_id: 2013195
   wayback_url: https://web.archive.org/web/20040929115311id_/http://www.wizards.com/default.asp?x=mtgcom/feature/21,,es,0
+- document_id: df0d5t6n
+  url: https://magic.wizards.com/en/articles/archive/absurd-or-ridiculous-you-decide-2002-03-06
+  page_key: magic.wizards.com/en/articles/archive/absurd-or-ridiculous-you-decide-2002-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 12:45:19+00'
+  capture_id: 141575
+  wayback_url: https://web.archive.org/web/20220525124519id_/https://magic.wizards.com/en/articles/archive/absurd-or-ridiculous-you-decide-2002-03-06
+  sha256: 14e9a0a8ed251c72288fb88052621c10c6822b33b50ec3150fc4b272dda65a26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 06gykkzz

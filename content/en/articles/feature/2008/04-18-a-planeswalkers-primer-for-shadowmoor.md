@@ -52,6 +52,7 @@ sources:
   captured_at: '2011-09-12 00:00:36+00'
   capture_id: 814122
   wayback_url: https://web.archive.org/web/20110912000036id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/453b
+  sha256: 68c1942dd7a902192c706b98adb13ce7488e5e9a7129484460cf7dac856bf7d5
 - document_id: 5z1avm0a
   url: http://www.wizards.com/default.asp?x=mtgcom/feature/453b
   page_key: wizards.com/default.asp?x=mtgcom/feature/453b
@@ -69,6 +70,15 @@ sources:
   capture_id: 1262023
   wayback_url: https://web.archive.org/web/20080622043214id_/http://www.wizards.com/default.asp?x=mtgcom/feature/453b&=RSS-MTGCOM
   sha256: 65250051094e41824d8cc35c09a13f1492bebd0551d9326d09b6c5d7a9ad3d41
+- document_id: cdnycbv9
+  url: https://magic.wizards.com/en/articles/archive/planeswalkers-primer-shadowmoor-2008-04-18
+  page_key: magic.wizards.com/en/articles/archive/planeswalkers-primer-shadowmoor-2008-04-18
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:47:18+00'
+  capture_id: 1133484
+  wayback_url: https://web.archive.org/web/20220630144718id_/https://magic.wizards.com/en/articles/archive/planeswalkers-primer-shadowmoor-2008-04-18
+  sha256: 453a471a1fc65e620dbea14a75a1151cb3107becfdfe2b68bfa89396f783938f
 source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5z1avm0a

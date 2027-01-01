@@ -80,7 +80,7 @@ Things got underway bright and early Thursday, when nearly five hundred invitees
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature130_draft.jpg)  
 
-After five rounds, things shifted to draft. Not only would pros be drafting the new set without too much practice, they'd also have to deal with the new pack order. Be sure to check out [Ben Stark's insight](/en/articles/event-coverage/2011/02-10-video-draft-tech-mirrodin-besieged-with-ben-stark) on the strategy that took him to a perfect 8-0 Day 1, as well as [the pro's eye view](/en/articles/event-coverage/2011/02-11-video-feature-cracking-packs-with-the-pros) of pack 1 in this format.
+After five rounds, things shifted to draft. Not only would pros be drafting the new set without too much practice, they'd also have to deal with the new pack order. Be sure to check out [Ben Stark's insight](/en/events/2011/ptpar11/video-draft-tech-mirrodin-besieged-with-ben-stark) on the strategy that took him to a perfect 8-0 Day 1, as well as [the pro's eye view](/en/events/2011/ptpar11/video-feature-cracking-packs-with-the-pros) of pack 1 in this format.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature130_hall2.jpg)  
 
@@ -88,9 +88,9 @@ While all this was going on, the rest of the hall was jam-packed with gamers. Nu
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature130_lines.jpg)  
 
-On Friday, the Pro Tour competition intensified, but through the home stretch it became clear that it was a tale of two decks. Check out Top 8'er [Vincent Lemoine talking about Boros](/en/articles/event-coverage/2011/02-11-video-deck-tech-boros-with-vincent-lemoine) and [Brad Nelson talking about Caw-Go](/en/articles/event-coverage/2011/02-10-video-deck-tech-caw-go-with-brad-nelson). The [final round](/en/articles/event-coverage/2011/02-11-round-16-i-need-a-hero) had a thrilling showdown, win-and-in between Luis Scott-Vargas and Paul Rietzl, the same deck match-up that would be the finals.
+On Friday, the Pro Tour competition intensified, but through the home stretch it became clear that it was a tale of two decks. Check out Top 8'er [Vincent Lemoine talking about Boros](/en/events/2011/ptpar11/video-deck-tech-boros-with-vincent-lemoine) and [Brad Nelson talking about Caw-Go](/en/events/2011/ptpar11/video-deck-tech-caw-go-with-brad-nelson). The [final round](/en/articles/event-coverage/2011/02-11-round-16-i-need-a-hero) had a thrilling showdown, win-and-in between Luis Scott-Vargas and Paul Rietzl, the same deck match-up that would be the finals.
 
-If side events had been busy to this point, Saturday's [Grand Prix](https://web.archive.org/web/20110214000000/https://magic.wizards.com/en/events/coverage/sharfman-triumphs-paris) split things at the seams. Nearly 2200 players split into three almost-reasonably-sized tournaments. Even more exciting, in the Pro Tour Feature Match area was the long-awaited [Player of the Year Showdown](/en/articles/event-coverage/2011/02-12-video-feature-player-of-the-year-wrap-up) between Guillaume Matignon and Brad Nelson. It was an awesome spectacle.
+If side events had been busy to this point, Saturday's [Grand Prix](https://web.archive.org/web/20110214000000/https://magic.wizards.com/en/events/coverage/sharfman-triumphs-paris) split things at the seams. Nearly 2200 players split into three almost-reasonably-sized tournaments. Even more exciting, in the Pro Tour Feature Match area was the long-awaited [Player of the Year Showdown](/en/events/2011/ptpar11/video-feature-player-of-the-year-wrap-up) between Guillaume Matignon and Brad Nelson. It was an awesome spectacle.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature130_shake.jpg)  
 

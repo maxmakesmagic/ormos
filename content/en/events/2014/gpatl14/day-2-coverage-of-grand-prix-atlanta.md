@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-06-02 06:18:13+00'
   capture_id: 402502
   wayback_url: https://web.archive.org/web/20140602061813id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpatl14/day2
+  sha256: 2457e6aeccf1cbdafd91361c8100fb267fcfd852221cee1bec82e0899c1e4392
+- document_id: ynanwhay
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-grand-prix-atlanta-2014-05-25
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-grand-prix-atlanta-2014-05-25
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 10:30:48+00'
+  capture_id: 340365
+  wayback_url: https://web.archive.org/web/20220930103048id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-2-coverage-grand-prix-atlanta-2014-05-25
+  sha256: d8c71902a231d24985b726413159f6cf0725866b75cd125ed0481afbad4e15d3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 97g24tm3

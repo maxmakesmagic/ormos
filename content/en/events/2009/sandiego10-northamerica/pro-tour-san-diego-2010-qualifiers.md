@@ -3,10 +3,12 @@ id: pqa7cz16
 kind: event
 lang: en
 title: Pro Tour San Diego 2010 - Qualifiers
-published: null
+published: '2009-09-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sandiego10-northamerica
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-northamerica
     captured_at: '2010-01-18 16:13:17+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+    lang_detected: en
+    capture_id: 659361
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+    captured_at: '2022-06-27 00:36:24+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+    lang_detected: en
+    capture_id: 659361
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+    captured_at: '2022-06-27 00:36:24+00'
+    rule: drupal.div_author
 sources:
 - document_id: pqa7cz16
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-northamerica
@@ -33,6 +49,16 @@ sources:
   captured_at: '2010-01-18 16:13:17+00'
   capture_id: 4011096
   wayback_url: https://web.archive.org/web/20100118161317id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/protour/sandiego10-northamerica
+  sha256: 49e8e37e30fe566dbea9d7c8fbc96b216f62eb66677b10e5be452af680f0c19b
+- document_id: 04kjtwjh
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 00:36:24+00'
+  capture_id: 659361
+  wayback_url: https://web.archive.org/web/20220627003624id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-san-diego-2010-qualifiers-2009-09-16
+  sha256: 07dbeec0ae18ef56895026eef689f70da99d2349cb101f0e2594dacc2bf36c1e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pqa7cz16

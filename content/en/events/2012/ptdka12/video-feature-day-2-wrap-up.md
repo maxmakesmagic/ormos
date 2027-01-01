@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-01 02:16:31+00'
   capture_id: 530166
   wayback_url: https://web.archive.org/web/20130701021631id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/video7
+  sha256: 90e4f1055860ce2fbf8cb92e294b9d6de1bdab0d550c8731fb01e35d3a3f339e
+- document_id: k4zfh525
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-2-wrap-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-2-wrap-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 16:15:58+00'
+  capture_id: 596814
+  wayback_url: https://web.archive.org/web/20220522161558id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-2-wrap-2012-02-11
+  sha256: fe4514093fe385d1da0f25686d7ebba6428cc21abbe6bc604f60ab2c59bba017
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qxb1pswe

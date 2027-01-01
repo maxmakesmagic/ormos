@@ -151,7 +151,7 @@ Kurihara, Shingou 2-1
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/07-20-grand-prixniigata-event-information): Fact Sheet
+    [Info](/en/events/2009/niigata09/grand-prixniigata-event-information): Fact Sheet
 
 ## INFORMATION
 

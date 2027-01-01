@@ -135,7 +135,7 @@ Pete was excited to talk about an upcoming weekend in June that will offer doubl
 
 ![](https://i.ormos.uk/69/eb/69eb989180922ead7b5d981e2c6a5e27b9afa5f6e95fa460d7b2fa352fd32a9a.jpg)  
 
-Not that Pete has done badly in the attendance department. Robert Graves emerged the winner of the Indianapolis $5K two weeks ago from a 432-person scrum with his [Obelisk of Alara](https://web.archive.org/web/20090410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Alara)–powered 5Color Control deck. (You may remember Robert as the Winter King winner with [Sunburst Gifts](/en/articles/event-coverage/2008/12-13-2008-worlds-video-deck-tech-sunburst-gifts-with-robert-graves) from the end of last year.)
+Not that Pete has done badly in the attendance department. Robert Graves emerged the winner of the Indianapolis $5K two weeks ago from a 432-person scrum with his [Obelisk of Alara](https://web.archive.org/web/20090410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Alara)–powered 5Color Control deck. (You may remember Robert as the Winter King winner with [Sunburst Gifts](/en/events/2015/wc08/2008-worlds-video-deck-tech-sunburst-gifts-with-robert-graves) from the end of last year.)
 
 <section class="archive-deck" data-deck id="robert_gravess_obelisk_control">
 <h2>Robert Graves's Obelisk Control</h2>

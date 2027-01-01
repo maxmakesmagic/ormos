@@ -48,6 +48,25 @@ sources:
   captured_at: '2015-12-20 03:38:08+00'
   capture_id: 698139
   wayback_url: https://web.archive.org/web/20151220033808id_/http://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-politics-2013-10-31
+  sha256: bea0c5def64a45dbabfcb510f14c3eb7cd6d8e7a613696b24aff5d8091c6994e
+- document_id: ja8sfb5b
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/271a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/271a
+  lang: en
+  template: aspx
+  captured_at: '2013-11-26 00:58:34+00'
+  capture_id: 598783
+  wayback_url: https://web.archive.org/web/20131126005834id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/271a
+  sha256: 463fc2f0502cf54da9ec1821f0ca86de7e615302cf9cfca49eb2fc49e7a3a56f
+- document_id: ygdgtkzm
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-politics-2013-11-06
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-politics-2013-11-06
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 17:45:08+00'
+  capture_id: 882593
+  wayback_url: https://web.archive.org/web/20220518174508id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-politics-2013-11-06
+  sha256: 0f2b0409ac43050bfda8045e52d08ca9c65ac03bcd4c0a13f6104491f9d95dfc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rqbh8155

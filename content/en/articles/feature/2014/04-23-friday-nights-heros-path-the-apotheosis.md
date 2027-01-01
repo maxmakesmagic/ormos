@@ -51,6 +51,7 @@ sources:
   captured_at: '2014-04-26 01:08:52+00'
   capture_id: 601498
   wayback_url: https://web.archive.org/web/20140426010852id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/296a
+  sha256: da3e5adc300ece1b61c063facb788c53d3026aab4b594341eec6c28b1a554cce
 - document_id: aqzrtjtf
   url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
   page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
@@ -60,6 +61,15 @@ sources:
   capture_id: 627739
   wayback_url: https://web.archive.org/web/20220701223522id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
   sha256: efda86a78083dacf18dac78c6013287c96afcb457a350c6e23850b6641cc6740
+- document_id: vg10296a
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 16:16:21+00'
+  capture_id: 882571
+  wayback_url: https://web.archive.org/web/20220528161621id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
+  sha256: c0bfe09eb09167e2b6f192a1acb8ce7bc00ad45c78f55246661fa0891030aa1d
 source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1e2mxb89

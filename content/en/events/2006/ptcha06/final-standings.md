@@ -3,7 +3,7 @@ id: y6tqrx1e
 kind: event
 lang: en
 title: Final Standings
-published: null
+published: '2006-06-18'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/standfin
     captured_at: '2014-01-03 01:57:49+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-2006-06-18
+    lang_detected: en
+    capture_id: 354235
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2006-06-18
+    captured_at: '2022-05-29 05:08:08+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: y6tqrx1e
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/standfin
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:57:49+00'
   capture_id: 1093674
   wayback_url: https://web.archive.org/web/20140103015749id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/standfin
+  sha256: 3d526d45ab8d29e49161a9a023318a074b2a020e4dcc1993027c5db55bfdafb5
+- document_id: jh7smvxe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2006-06-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-2006-06-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 05:08:08+00'
+  capture_id: 354235
+  wayback_url: https://web.archive.org/web/20220529050808id_/https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2006-06-18
+  sha256: d43afdadcac26e95a82a6e01e53b1eeb0df60560d8b77d4c6f1cbea71cf4fb20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y6tqrx1e

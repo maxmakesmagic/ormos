@@ -48,6 +48,40 @@ sources:
   captured_at: '2024-05-18 01:51:52+00'
   capture_id: 130428
   wayback_url: https://web.archive.org/web/20240518015152id_/https://magic.wizards.com/en/news/announcements/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+  sha256: 00d068f85c3b6019e3880388005f221521d5b5dc4b31933f79625f51496ed1c0
+- document_id: 2cadsbmt
+  url: https://magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+  page_key: magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-09 20:19:25+00'
+  capture_id: 1097770
+  wayback_url: https://web.archive.org/web/20220109201925id_/https://magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+  sha256: 1b99fd6d5bfd687bf3a4d9623cddd0db23f2f1e7d914902227ae7be77c5f5afc
+- document_id: 2cadsbmt
+  url: https://magic.wizards.com//en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+  page_key: magic.wizards.com//en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+  lang: en
+  template: drupal
+  captured_at: '2021-11-19 10:34:08+00'
+  capture_id: 1097766
+  wayback_url: https://web.archive.org/web/20211119103408id_/https://magic.wizards.com//en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18
+- document_id: 2cadsbmt
+  url: https://magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18?ekans
+  page_key: magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18?ekans
+  lang: en
+  template: drupal
+  captured_at: '2021-11-21 00:41:22+00'
+  capture_id: 1097775
+  wayback_url: https://web.archive.org/web/20211121004122id_/https://magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18?ekans
+- document_id: 2cadsbmt
+  url: https://magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18?sneak
+  page_key: magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18?sneak
+  lang: en
+  template: drupal
+  captured_at: '2021-11-18 23:12:02+00'
+  capture_id: 1097776
+  wayback_url: https://web.archive.org/web/20211118231202id_/https://magic.wizards.com/en/articles/archive/news/heads-i-win-tails-you-lose-commander-decklist-2021-11-18?sneak
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9sg1fxa7

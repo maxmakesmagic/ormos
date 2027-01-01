@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:04:18+00'
   capture_id: 516434
   wayback_url: https://web.archive.org/web/20140219230418id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/video8
+  sha256: 21a934b95b7d3bae99298bbb11e7cdbc3aa01bdf7c0063b6079b9f7591e982b4
+- document_id: cn0m38vj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-assault-mirrodin-party-2010-09-05
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-assault-mirrodin-party-2010-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 15:47:20+00'
+  capture_id: 596710
+  wayback_url: https://web.archive.org/web/20220926154720id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-assault-mirrodin-party-2010-09-05
+  sha256: 069430ac9207577de123c8bc15e77e96fec75bd326a32554c6330e6dbb6e57b0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z5kc1x26

@@ -70,7 +70,7 @@ Among *Magic*'s more than 16,000 cards, there are a lot that I like. Yet, every 
 
 ![](https://media.wizards.com/2018/a25/en_HLNNLraRAX.png)
 
-Even though I love [Vendilion Clique](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) now, it wasn't love at first sight. The first time I played it was at [Pro Tour Hollywood 2008](/en/articles/event-coverage/undated/gindy-puts-name-in-lights-2), and it was only a last-minute inclusion. This was the list I finished in 8th place with:
+Even though I love [Vendilion Clique](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) now, it wasn't love at first sight. The first time I played it was at [Pro Tour Hollywood 2008](/en/events/2008/pthol08/gindy-puts-name-in-lights), and it was only a last-minute inclusion. This was the list I finished in 8th place with:
 
 <section class="archive-deck" data-deck id="pvs_blue-black_faeries">
 <h2>PV's Blue-Black Faeries</h2>

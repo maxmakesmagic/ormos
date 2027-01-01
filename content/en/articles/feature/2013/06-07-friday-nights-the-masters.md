@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-05-08 18:42:32+00'
   capture_id: 595725
   wayback_url: https://web.archive.org/web/20140508184232id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/250b
+  sha256: 5b2f489ed1e21e4fed2d7fa5dfe5d1a6828536de9b8014913fdbd12ecf4664b8
+- document_id: j4c142rt
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94-masters-2013-06-07
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94-masters-2013-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 07:50:30+00'
+  capture_id: 882507
+  wayback_url: https://web.archive.org/web/20220930075030id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94-masters-2013-06-07
+  sha256: 6d2064f78938eb4b4968139237f316ac70d3e2c465d973e8fa42310bc5ffeef4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qdmg63yx

@@ -107,7 +107,7 @@ render_recovery: []
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-06-2011-canada-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011canada-national-championship): Fact Sheet
 
 ## Round 1: Feature Match - Brandon Chreptyk vs. Phil Samms
 

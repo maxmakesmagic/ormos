@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 16:56:03+00'
   capture_id: 530197
   wayback_url: https://web.archive.org/web/20130703165603id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt10
+  sha256: 56bdd99da12ef5269d73d78d902bd45590f2fd7c0382aab8baaba7e6c3c846f9
+- document_id: wv8bzb1x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-soul-control-orrin-beasley-2012-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-soul-control-orrin-beasley-2012-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 23:37:23+00'
+  capture_id: 594312
+  wayback_url: https://web.archive.org/web/20220518233723id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-soul-control-orrin-beasley-2012-02-11-0
+  sha256: 82da8b60088f8c8b79cd272bbf7b0348483fcb67e435537b90b90acb64b818b9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mnsk3gjd

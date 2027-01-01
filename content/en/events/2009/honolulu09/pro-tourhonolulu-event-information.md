@@ -6,7 +6,9 @@ title: Pro Tour–Honolulu Event Information
 published: '2009-04-07'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: honolulu09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/honolulu09
     captured_at: '2013-07-06 06:51:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-event-information-2009-04-07
+    lang_detected: en
+    capture_id: 1144293
+    url: http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-event-information-2009-04-07
+    captured_at: '2016-12-25 06:38:57+00'
+    rule: drupal.div_author
 sources:
 - document_id: 972rs4s7
   url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/honolulu09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 06:51:13+00'
   capture_id: 4010703
   wayback_url: https://web.archive.org/web/20130706065113id_/https://www.wizards.com/Magic/tcg/events.aspx?x=mtgcom/protour/honolulu09
+  sha256: bbffe0edd40253fbc4d8c4abdb9066f50013c22bedfa20cf5da7c0de8d8630d6
 - document_id: 972rs4s7
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/honolulu09&print=true&print=true
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/honolulu09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2009-06-04 05:50:22+00'
   capture_id: 177263
   wayback_url: https://web.archive.org/web/20090604055022id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/honolulu09&print=true&print=true
+- document_id: g1c3yx3p
+  url: http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-event-information-2009-04-07
+  page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-event-information-2009-04-07
+  lang: en
+  template: drupal
+  captured_at: '2016-12-25 06:38:57+00'
+  capture_id: 1144293
+  wayback_url: https://web.archive.org/web/20161225063857id_/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-event-information-2009-04-07
+  sha256: ef90ea679ecd1b1c4dc1cd89d74737641b9ddce5f89da9c39b7f38435d0cbf02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 972rs4s7
@@ -89,7 +108,7 @@ Hawaii Convention Center
  Honolulu, Hawaii 96815  
 [Venue website](https://web.archive.org/web/20090407000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.hawaiiconvention.com/index.cfm?page=space&origin=)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <h3>Registration and Player Party</h3>&#10;      </div>&#10;      <p>Join your fellow players for the Pro Tour–Honolulu Luau! Come enjoy the great Hawaiian food and <b>Magic </b> drafting!</p>&#10;      <p> The Pro Tour–Honolulu Player Party and Registration will occur at: <br><b>Hawaii Convention Center</b><br>Room 313 ABC<br> 1801 Kalakaua Avenue<br> Honolulu, Hawai`i 96815<br><b>Time:</b> 6 p.m. - 10 p.m., Thursday, June 4 (Registration ends at 9 p.m.)<br></p>&#10;      <p>Players must have a signed waiver and consent form to compete at Pro Tour–Honolulu. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;      <p>&#10;        <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;      </p>&#10;      <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;      <p>To register, all participants must present one of the following forms of identification:</p>&#10;      <ul>&#10;        <li>a driver’s license, or</li>&#10;        <li>a passport, or</li>&#10;        <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;      </ul>&#10;      <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;      <p>Players not registered by 8:30AM on June 5 may be denied entry to the Pro Tour.</p>&#10;      <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or scott.larabee@wizards.com.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <h3>Registration and Player Party</h3>&#10;      </div>&#10;      <p>Join your fellow players for the Pro Tour–Honolulu Luau! Come enjoy the great Hawaiian food and <b>Magic </b> drafting!</p>&#10;      <p> The Pro Tour–Honolulu Player Party and Registration will occur at: <br><b>Hawaii Convention Center</b><br>Room 313 ABC<br> 1801 Kalakaua Avenue<br> Honolulu, Hawai`i 96815<br><b>Time:</b> 6 p.m. - 10 p.m., Thursday, June 4 (Registration ends at 9 p.m.)<br></p>&#10;      <p>Players must have a signed waiver and consent form to compete at Pro Tour–Honolulu. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;      <p>&#10;        <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;      </p>&#10;      <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;      <p>To register, all participants must present one of the following forms of identification:</p>&#10;      <ul>&#10;        <li>a driver’s license, or</li>&#10;        <li>a passport, or</li>&#10;        <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;      </ul>&#10;      <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;      <p>Players not registered by 8:30AM on June 5 may be denied entry to the Pro Tour.</p>&#10;      <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Tournament Hall Hours
 
@@ -113,7 +132,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for Pro Tour–Honolulu. Wizards asks that all media requests be submitted by May 29 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for Pro Tour–Honolulu. Wizards asks that all media requests be submitted by May 29 (one week prior to the event).
 
 ### Site Attractions
 

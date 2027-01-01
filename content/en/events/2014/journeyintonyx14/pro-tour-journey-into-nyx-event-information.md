@@ -3,10 +3,12 @@ id: vtxg1aaj
 kind: event
 lang: en
 title: Pro Tour Journey into Nyx Event Information
-published: null
+published: '2014-02-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: journeyintonyx14
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/journeyintonyx14
     captured_at: '2014-05-19 03:21:30+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+    lang_detected: en
+    capture_id: 649110
+    url: https://magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+    captured_at: '2021-10-17 07:19:17+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+    lang_detected: en
+    capture_id: 649110
+    url: https://magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+    captured_at: '2021-10-17 07:19:17+00'
+    rule: drupal.div_author
 sources:
 - document_id: vtxg1aaj
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/journeyintonyx14
@@ -33,6 +49,16 @@ sources:
   captured_at: '2014-05-19 03:21:30+00'
   capture_id: 4004254
   wayback_url: https://web.archive.org/web/20140519032130id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/journeyintonyx14
+  sha256: 854760d47e6c86ae8cb559807432ea1aa7d39b063431f9b5597f1246f6f34091
+- document_id: ane0twrg
+  url: https://magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+  page_key: magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 07:19:17+00'
+  capture_id: 649110
+  wayback_url: https://web.archive.org/web/20211017071917id_/https://magic.wizards.com/en/articles/archive/feature/mtgeventprotourjourneyintonyx14-2014-02-03
+  sha256: 9bec09ef6e1f0abef078ed39dc63c560f9a9ede23f8080948e37a8b78bbae19c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vtxg1aaj

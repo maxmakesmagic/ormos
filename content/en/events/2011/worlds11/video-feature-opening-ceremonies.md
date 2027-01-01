@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-06 02:35:13+00'
   capture_id: 574586
   wayback_url: https://web.archive.org/web/20130706023513id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/video4
+  sha256: 07ccae34f5580707eb7113b3bf1cef0854e0152289979ee6314893ff85c1ee59
+- document_id: c5bx7f9h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 11:55:09+00'
+  capture_id: 597229
+  wayback_url: https://web.archive.org/web/20211209115509id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17-0
+  sha256: 425293cc83e5c2c2d74cbcb3b2a1a05c33145c303cf882925efcfc1e799ded2b
+- document_id: pj83gtmp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 04:57:43+00'
+  capture_id: 597136
+  wayback_url: https://web.archive.org/web/20220809045743id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17
+  sha256: d0b65d89e867e984ccc2494520502b0ff4349a338d7f5a9cfb28a030ea51783c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7z3t270g

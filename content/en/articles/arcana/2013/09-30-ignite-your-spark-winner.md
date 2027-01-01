@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-05-10 05:37:37+00'
   capture_id: 342195
   wayback_url: https://web.archive.org/web/20140510053737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1331
+  sha256: a0d422f72343c4f12fa30b267082bb60e745b244b3e38c2f1aca8902e8f41cd7
+- document_id: rrv97v3f
+  url: https://magic.wizards.com/en/articles/archive/arcana/ignite-your-spark-winner-2013-09-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/ignite-your-spark-winner-2013-09-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 19:43:20+00'
+  capture_id: 170966
+  wayback_url: https://web.archive.org/web/20211024194320id_/https://magic.wizards.com/en/articles/archive/arcana/ignite-your-spark-winner-2013-09-30
+  sha256: f9d5cdcabaa50adbc3612e5f898a5f1b4fd7496b0f724e218998e8508ac6de1e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kfrjan7e

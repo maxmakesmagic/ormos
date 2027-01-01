@@ -126,7 +126,7 @@ Day one has drawn to a close here at Grand Prix Bangkok, with 413 players narrow
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-grand-prixbangkok-event-information): Fact Sheet
+    [Info](/en/events/2009/bangkok09/grand-prixbangkok-event-information): Fact Sheet
 
 ## pairings, results, standings
 

@@ -198,7 +198,7 @@ I followed his directions well and ended up winning a few thousand dollars. My f
 
 I grinded the PTQ circuit for the next year and never made it on, despite a few close calls. I drifted away from **Magic** toward the end of the year. I came home from school and was invited to a friend’s graduation party. Chris Lachmann was there, and we reminisced about **Magic**. He told me there was a Two-Headed Giant PTQ the next day, and he didn’t want to play with the person he was planning to go with. I told him I would go. We stayed up all night and drove to the PTQ the next day. My memory of that day is pretty fuzzy, but I know we won.
 
-We went to the [Pro Tour](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2) with a really sound strategy and ended up taking the whole thing down. It was, without any doubt, the best weekend of my life. I had been, in some way or another, working toward that achievement for more than half my life. I kept pinching myself to make sure I wasn’t dreaming. We did it. We won a Pro Tour. We even beat Jon Finkel on the way to victory. 
+We went to the [Pro Tour](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) with a really sound strategy and ended up taking the whole thing down. It was, without any doubt, the best weekend of my life. I had been, in some way or another, working toward that achievement for more than half my life. I kept pinching myself to make sure I wasn’t dreaming. We did it. We won a Pro Tour. We even beat Jon Finkel on the way to victory.
 
 ![](https://i.ormos.uk/fb/6f/fb6fe0cb9f48362e56c624759ce02b368112cc68d3a6205360afae7e11b95a41.jpg)  
 

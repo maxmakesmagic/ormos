@@ -3,10 +3,12 @@ id: gsxwg2g3
 kind: event
 lang: en
 title: Grand Prix Utsunomiya Byes
-published: null
+published: '2002-08-29'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: utsunomiya02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/utsunomiya02/byes
     captured_at: '2005-12-01 04:40:54+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+    lang_detected: en
+    capture_id: 632466
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+    captured_at: '2022-08-15 09:02:28+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+    lang_detected: en
+    capture_id: 632466
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+    captured_at: '2022-08-15 09:02:28+00'
+    rule: drupal.div_author
 sources:
 - document_id: gsxwg2g3
   url: http://www.wizards.com/default.asp?x=grandprix/utsunomiya02/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2005-12-01 04:40:54+00'
   capture_id: 1786560
   wayback_url: https://web.archive.org/web/20051201044054id_/http://www.wizards.com/default.asp?x=grandprix/utsunomiya02/byes
+  sha256: 61db666bcd8ae97ca77d68ca894dd264f8af37d3f4fa8880beb6b0bc963f0b93
+- document_id: 1zb98dfk
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 09:02:28+00'
+  capture_id: 632466
+  wayback_url: https://web.archive.org/web/20220815090228id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-utsunomiya-byes-2002-08-29
+  sha256: 80de8401ee1040a634d39200332042e39f0e31add9eec6ac0164cd12c267225e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gsxwg2g3

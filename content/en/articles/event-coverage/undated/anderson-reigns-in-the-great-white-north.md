@@ -164,7 +164,7 @@ Marcel Zafra
     [Day 1 Blog](/en/articles/event-coverage/2011/08-20-2011-canada-national-championship-day-1-blog)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-06-2011-canada-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011canada-national-championship): Fact Sheet
 
 ## INFORMATION
 

@@ -3,10 +3,12 @@ id: z12h2keh
 kind: event
 lang: en
 title: Pro Tour Hollywood Qualifier Season
-published: null
+published: '2007-12-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: hollywood08-aunz
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08-aunz
     captured_at: '2009-06-03 16:24:36+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+    lang_detected: en
+    capture_id: 1144425
+    url: https://magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+    captured_at: '2022-09-25 19:15:17+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+    lang_detected: en
+    capture_id: 1144425
+    url: https://magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+    captured_at: '2022-09-25 19:15:17+00'
+    rule: drupal.div_author
 sources:
 - document_id: z12h2keh
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08-aunz
@@ -33,6 +49,7 @@ sources:
   captured_at: '2009-06-03 16:24:36+00'
   capture_id: 819863
   wayback_url: https://web.archive.org/web/20090603162436id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08-aunz
+  sha256: 636d969e690b17c2bcc72febf2a448b378efdf2065bd86ac6d0c211abd06c668
 - document_id: z12h2keh
   url: http://www.wizards.com/default.asp?x=mtgcom/protour/hollywood08-aunz
   page_key: wizards.com/default.asp?x=mtgcom/protour/hollywood08-aunz
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-06-22 04:32:54+00'
   capture_id: 2027625
   wayback_url: https://web.archive.org/web/20080622043254id_/http://www.wizards.com/default.asp?x=mtgcom/protour/hollywood08-aunz
+- document_id: va1aneja
+  url: https://magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+  page_key: magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 19:15:17+00'
+  capture_id: 1144425
+  wayback_url: https://web.archive.org/web/20220925191517id_/https://magic.wizards.com/en/articles/archive/pro-tour-hollywood-qualifier-season-2007-12-19
+  sha256: c5d55517483e2faaf4140b6dc229690b529cafe7d065dff63b169e7bdfcaa746
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z12h2keh

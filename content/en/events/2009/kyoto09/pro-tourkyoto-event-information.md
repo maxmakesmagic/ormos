@@ -6,7 +6,9 @@ title: Pro Tour–Kyoto Event Information
 published: '2009-01-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kyoto09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto09
     captured_at: '2013-07-06 08:16:46+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-event-information-2009-01-06
+    lang_detected: en
+    capture_id: 657350
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-event-information-2009-01-06
+    captured_at: '2019-09-06 20:28:27+00'
+    rule: drupal.div_author
 sources:
 - document_id: t8v57tbe
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 08:16:46+00'
   capture_id: 4010961
   wayback_url: https://web.archive.org/web/20130706081646id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto09
+  sha256: 9844ba11eb654c23257277f4564ef0afff04be6be197f929535712dbc28ab3e3
 - document_id: t8v57tbe
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/kyoto09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/protour/kyoto09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-17 14:03:44+00'
   capture_id: 820050
   wayback_url: https://web.archive.org/web/20100117140344id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/kyoto09
+- document_id: 3wx1bngw
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-event-information-2009-01-06
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-event-information-2009-01-06
+  lang: en
+  template: drupal
+  captured_at: '2019-09-06 20:28:27+00'
+  capture_id: 657350
+  wayback_url: https://web.archive.org/web/20190906202827id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93kyoto-event-information-2009-01-06
+  sha256: 4b2e86dd8fe8aa279096c3a0984aea7cfadd9a4005872f51b9cfded3d25d4966
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t8v57tbe
@@ -107,7 +126,7 @@ Pro Tour–Kyoto is a three-day Standard and Booster Draft format event with a p
 
 Players arriving at Kansai International Airport should follow the signs to the rail station and take the Haruka Express on JR Nishi-Nihon Kansai Kuukou Line to Kyoto station. The trip lasts approximately 75 minutes and costs ¥ 3,690. Staff at the ticket booth can assist with the ticket purchase.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <h3>Pro Tour Registration</h3>&#10;      </div>&#10;      <p> The Pro Tour–Kyoto Registration will occur at: <br><b>Pulse Plaza</b><br> 5 TakedaTobadono-chou Fushimi-ku <br> Kyoto-fu 612-8450 Japan<br><b>Time:</b> 17:00 – 20:00, Thursday, February 26 <br></p>&#10;      <p>Players must have a signed waiver and consent form to compete at Pro Tour–Kyoto. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;      <p>&#10;        <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;      </p>&#10;      <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;      <p>To register, all participants must present one of the following forms of identification:</p>&#10;      <ul>&#10;        <li>a driver’s license, or</li>&#10;        <li>a passport, or</li>&#10;        <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;      </ul>&#10;      <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;      <p>Players not registered by 8:30 on February 27 may be denied entry to the Pro Tour.</p>&#10;      <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at scott.larabee@wizards.com.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <h3>Pro Tour Registration</h3>&#10;      </div>&#10;      <p> The Pro Tour–Kyoto Registration will occur at: <br><b>Pulse Plaza</b><br> 5 TakedaTobadono-chou Fushimi-ku <br> Kyoto-fu 612-8450 Japan<br><b>Time:</b> 17:00 – 20:00, Thursday, February 26 <br></p>&#10;      <p>Players must have a signed waiver and consent form to compete at Pro Tour–Kyoto. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;      <p>&#10;        <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;      </p>&#10;      <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;      <p>To register, all participants must present one of the following forms of identification:</p>&#10;      <ul>&#10;        <li>a driver’s license, or</li>&#10;        <li>a passport, or</li>&#10;        <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;      </ul>&#10;      <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;      <p>Players not registered by 8:30 on February 27 may be denied entry to the Pro Tour.</p>&#10;      <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Hotel Information
 
@@ -140,7 +159,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for Pro Tour–Kyoto. Wizards asks that all media requests be submitted by February 20 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for Pro Tour–Kyoto. Wizards asks that all media requests be submitted by February 20 (one week prior to the event).
 
 ### Site Attractions
 

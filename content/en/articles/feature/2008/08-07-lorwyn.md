@@ -138,7 +138,7 @@ In *Lorwyn*, creature type matters more than ever before. Mischievous Boggarts, 
 *   [*Lorwyn* tribe posters 1](/en/articles/arcana/2007/09-05-lorwyn-tribe-posters-1)
 *   [*Lorwyn* crossword](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-preview-crossword-2007-09-19)
 *   [*Lorwyn* art feature article by Jeremy Jarvis](/en/articles/feature/2007/09-17-lorwyn-the-human-shaped-hole)
-*   [Arcana revealing *Lorwyn* prerelease promo card](/en/articles/arcana/2007/09-26-lorwyn-prerelease-card-2)
+*   [Arcana revealing *Lorwyn* prerelease promo card](/en/articles/arcana/2007/09-26-lorwyn-prerelease-card)
 *   [*Lorwyn* Oracle Update](/en/articles/feature/2007/09-26-lorwyn-update-bulletin)
 
 ### Card Preview Articles

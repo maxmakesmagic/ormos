@@ -169,7 +169,7 @@ Follow live streaming video coverage of Grand Prix–Oakland at ggslive.com with
     [Info](/en/events/2010/gpoak10/grand-prixoakland-day-1-player-list): Day 1 Player List
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/01-06-grand-prixoakland-event-information): Fact Sheet
+    [Info](/en/events/2010/oakland10/grand-prixoakland-event-information): Fact Sheet
 
 ## INFORMATION
 

@@ -6,7 +6,9 @@ title: Canada Regional Championships 2009
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals-ca
     captured_at: '2010-01-18 19:14:56+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/canada-regional-championships-2009-2007-04-12
+    lang_detected: en
+    capture_id: 611696
+    url: https://magic.wizards.com/en/articles/archive/feature/canada-regional-championships-2009-2007-04-12
+    captured_at: '2021-10-25 17:44:47+00'
+    rule: drupal.div_author
 sources:
 - document_id: z5pdsy9t
   url: http://www.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals-ca
@@ -25,6 +34,16 @@ sources:
   captured_at: '2010-01-18 19:14:56+00'
   capture_id: 3999463
   wayback_url: https://web.archive.org/web/20100118191456id_/http://www.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals-ca
+  sha256: 23920a8ad16f21b6e4e0231ddcfda0f1b002fa0434d24d714ca623768214343b
+- document_id: dz00bzs8
+  url: https://magic.wizards.com/en/articles/archive/feature/canada-regional-championships-2009-2007-04-12
+  page_key: magic.wizards.com/en/articles/archive/feature/canada-regional-championships-2009-2007-04-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 17:44:47+00'
+  capture_id: 611696
+  wayback_url: https://web.archive.org/web/20211025174447id_/https://magic.wizards.com/en/articles/archive/feature/canada-regional-championships-2009-2007-04-12
+  sha256: 34292e009c331c7d21119ecd3a1eee72939b341455b56067898b0d23da1dc376
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z5pdsy9t

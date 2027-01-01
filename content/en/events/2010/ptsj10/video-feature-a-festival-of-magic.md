@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 06:53:34+00'
   capture_id: 548528
   wayback_url: https://web.archive.org/web/20130702065334id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videotour
+  sha256: 7549190b7f9abd4d3a3ad0afded2657ec591fa4e898e52cc98eea7bd8c7c1ccb
+- document_id: 9s8fvfj4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-festival-magic-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-festival-magic-2010-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 02:48:46+00'
+  capture_id: 597096
+  wayback_url: https://web.archive.org/web/20220128024846id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-festival-magic-2010-05-29
+  sha256: e737de737ae5839afee9b8211cb7be8dee60087217834b84d1be054d2e084413
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mtrgazzg

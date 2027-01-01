@@ -96,7 +96,7 @@ What impresses me even further is that the deck didn't get such a lofty win rate
 
 Only two pairings under 50%, and those were each only one match. Wow. Simply Wow. 59% against the most popular deck. 64% against #2. 65% against #3. 78% against #4. If this PT was Constructed only, I can only imagine what might have been for the green-white players. Those numbers are absolutely impressive. Sure, we only have 20 to 40 matches of each to talk to, but that is some honest-to-goodness domination of the metagame. Loxodon Hierarch is looking on from the bleachers screaming, "That's my boy out there! Look at him go! Best at the Pro Tour!" while Darigaaz and Rith are ignoring him, hoping he trips going down the stairs.
 
-The sleek mana base of Green-White put on a good show. But efficient creatures and simple mana bases are boring. If there's one thing marketing people can tell you, it is that sex sells. And five colors in one deck is *sexy*. Remember [this exchange](/en/articles/feature/2008/12-19-2008-worlds-in-review-2)?
+The sleek mana base of Green-White put on a good show. But efficient creatures and simple mana bases are boring. If there's one thing marketing people can tell you, it is that sex sells. And five colors in one deck is *sexy*. Remember [this exchange](/en/articles/feature/2008/12-19-2008-worlds-in-review)?
 
 > *Nassif put his top card in front of him, face down, and then went about arranging his lands.*
 > 

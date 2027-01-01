@@ -91,7 +91,7 @@ Despite placing nobody in the Top 8, his team—which also includes Alexander Ha
 
 ![](https://i.ormos.uk/bc/23/bc2364d5151de599d997dae991989463bb3712b4cb19627b397fd14565ac9f77.png)
 
-France's Thierry Ramboa has been playing on and off the Pro Tour since his debut at [Pro Tour Kuala Lumpur](/en/articles/event-coverage/undated/the-magic-is-back-2) in 2008, and this is by far the best finish of his career. Previously he had made the Top 32 at [Pro Tour *Dragons of Tarkir*](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir) in Brussels in 2015. With some wind in his sails from this event, he is hopeful that he will be able to reach Gold status for the first time in his career.
+France's Thierry Ramboa has been playing on and off the Pro Tour since his debut at [Pro Tour Kuala Lumpur](/en/events/2008/ptkl08/the-magic-is-back) in 2008, and this is by far the best finish of his career. Previously he had made the Top 32 at [Pro Tour *Dragons of Tarkir*](/en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir) in Brussels in 2015. With some wind in his sails from this event, he is hopeful that he will be able to reach Gold status for the first time in his career.
 
 "In the past, I've missed Gold by 3 points and by 2 points. And two years in a row, I had to miss one Pro Tour. I'm in a better spot now because I'm qualified for all the Pro Tours," said Ramboa, who gets an invite for locking Silver and an invite for finishing 11-5 or better. "I was Silver, and this was my last invite from it. I really had to do something here—I only had 5 points for the year. If I didn't have a good result here, I don't know how much *Magic* I would play this year. With this money, I can play all the Grand Prix in Europe until the end of the season."
 

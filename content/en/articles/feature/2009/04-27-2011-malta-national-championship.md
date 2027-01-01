@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-26 19:10:59+00'
   capture_id: 600745
   wayback_url: https://web.archive.org/web/20220526191059id_/https://magic.wizards.com/en/articles/archive/feature/2011-malta-national-championship-2009-04-27
+  sha256: 15ca11d5094e247b7d83af38693b99665c228e3b5c0880dfbd338b02954deef3
+- document_id: 2je1gbk3
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/malta
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/malta
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 22:21:43+00'
+  capture_id: 4007369
+  wayback_url: https://web.archive.org/web/20130615222143id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/malta
+  sha256: 0084414f1ccaab015f99b848a04a7c4e10ed4d6a6e138bf28783e14d0a9c5dff
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 25x8mtyd
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Malta Championship is open to all citizens or perma
 
 ### Contact information
 
-**Email**: icon@maltanet.net  
+**Email**: <a href="mailto:" data-archived-email="icon@maltanet.net">icon@maltanet.net</a>
 **Telephone**: 21227999  
 **Website**: [www.forbiddenpower.com](http://www.forbiddenpower.com/)
 

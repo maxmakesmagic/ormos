@@ -6,7 +6,9 @@ title: Grand Prix Orlando Event Information
 published: '2012-01-09'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: orlando12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/orlando12
     captured_at: '2013-07-02 15:44:32+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-event-information-2012-01-09
+    lang_detected: en
+    capture_id: 631676
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-event-information-2012-01-09
+    captured_at: '2022-05-17 15:45:22+00'
+    rule: drupal.div_author
 sources:
 - document_id: zt0e6n54
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/orlando12
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 15:44:32+00'
   capture_id: 4002780
   wayback_url: https://web.archive.org/web/20130702154432id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/orlando12
+  sha256: 512baf424f2872d3432957ec835219d38b51c7b71385d7dec558a7f48df150b7
 - document_id: zt0e6n54
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/orlando12
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/orlando12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-02 03:53:40+00'
   capture_id: 721825
   wayback_url: https://web.archive.org/web/20130702035340id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/orlando12
+- document_id: b4j7wjb6
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-event-information-2012-01-09
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-event-information-2012-01-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 15:45:22+00'
+  capture_id: 631676
+  wayback_url: https://web.archive.org/web/20220517154522id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-event-information-2012-01-09
+  sha256: 2596130a6a57d9dc6e77d7771e782b788bd5df32bc29a2fc7d277c77caaefdb5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zt0e6n54

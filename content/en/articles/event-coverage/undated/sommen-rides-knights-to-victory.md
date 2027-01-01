@@ -162,7 +162,7 @@ Ciro Bonaventura, 2-1
     [Day 1 Blog](/en/events/2011/gpams11/2011-grand-prix-amsterdam-day-1-blog)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/07-06-grand-prix-amsterdam-event-information): Fact Sheet
+    [Info](/en/events/2011/amsterdam11/grand-prix-amsterdam-event-information): Fact Sheet
 
 ## INFORMATION
 

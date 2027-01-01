@@ -78,13 +78,13 @@ Congratulations to Tom Martell for leading Aristocrats to victory at [Pro Tour *
 
 *   [Top 8 Decks](/en/articles/event-coverage/2013/02-16-top-8-decks-of-pro-tour-gatecrash)
 *   [Top Standard Decks, 18 Points or Better](/en/articles/event-coverage/2013/02-17-top-standard-decks-18-points-or-better)
-*   ["Esper Control" with Ben Stark](/en/articles/event-coverage/2013/02-16-video-deck-tech-esper-control-deck-tech-with-ben-stark)
-*   ["Reckoner Control" Deck Tech with Gerry Thompson](/en/articles/event-coverage/2013/02-16-video-deck-tech-reckoner-control-deck-tech-with-gerry-thompson)
-*   ["I've Got a Feeling" Deck Tech with Denniz Rachid](/en/articles/event-coverage/2013/02-16-video-deck-tech-ive-got-a-feeling-deck-tech-with-denniz-rachid)
-*   ["Gruul Aggro" Deck Tech with Shahar Shenhar](/en/articles/event-coverage/2013/02-16-video-deck-tech-gruul-aggro-deck-tech-with-shahar-shenhar)
-*   ["Bant Control" Deck Tech with Melissa DeTora](/en/articles/event-coverage/2013/02-15-video-feature-bant-control-deck-tech-with-melissa-detora)
-*   ["Lucky Charms" Deck Tech with David Sharfman](/en/articles/event-coverage/2013/02-15-video-feature-lucky-charms-deck-tech-with-david-sharfman)
-*   ["Mono-Black" Deck Tech with Conley Woods](/en/articles/event-coverage/2013/02-15-video-feature-mono-black-deck-tech-with-conley-woods)
+*   ["Esper Control" with Ben Stark](/en/events/2013/ptgtc13/video-deck-tech-esper-control-deck-tech-with-ben-stark)
+*   ["Reckoner Control" Deck Tech with Gerry Thompson](/en/events/2013/ptgtc13/video-deck-tech-reckoner-control-deck-tech-with-gerry-thompson)
+*   ["I've Got a Feeling" Deck Tech with Denniz Rachid](/en/events/2013/ptgtc13/video-deck-tech-ive-got-a-feeling-deck-tech-with-denniz-rachid)
+*   ["Gruul Aggro" Deck Tech with Shahar Shenhar](/en/events/2013/ptgtc13/video-deck-tech-gruul-aggro-deck-tech-with-shahar-shenhar)
+*   ["Bant Control" Deck Tech with Melissa DeTora](/en/events/2013/ptgtc13/video-feature-bant-control-deck-tech-with-melissa-detora)
+*   ["Lucky Charms" Deck Tech with David Sharfman](/en/events/2013/ptgtc13/video-feature-lucky-charms-deck-tech-with-david-sharfman)
+*   ["Mono-Black" Deck Tech with Conley Woods](/en/events/2013/ptgtc13/video-feature-mono-black-deck-tech-with-conley-woods)
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

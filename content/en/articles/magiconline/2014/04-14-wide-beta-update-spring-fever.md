@@ -78,7 +78,7 @@ Hello **Magic Online** players. Since [my last article](/en/articles/feature/201
 
 ### MOCS April Promo
 
-[![](https://i.ormos.uk/32/f3/32f39d84de4b195429185f68413e1556026a933dfbc6a4e782340546604bb5fd.png)](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2)  
+[![](https://i.ormos.uk/32/f3/32f39d84de4b195429185f68413e1556026a933dfbc6a4e782340546604bb5fd.png)](/en/articles/feature/2013/11-04-2014-magic-online-championship-series)
 *[Force of Will](https://web.archive.org/web/20140414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)*
 
 ### MOPR April Event Promo

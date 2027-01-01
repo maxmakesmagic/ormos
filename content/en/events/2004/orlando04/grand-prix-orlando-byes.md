@@ -3,10 +3,12 @@ id: 1kyhhyak
 kind: event
 lang: en
 title: Grand Prix Orlando Byes
-published: null
+published: '2004-05-25'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: orlando04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/orlando04/byes
     captured_at: '2004-08-26 09:50:29+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+    lang_detected: en
+    capture_id: 631669
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+    captured_at: '2022-08-18 01:04:38+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+    lang_detected: en
+    capture_id: 631669
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+    captured_at: '2022-08-18 01:04:38+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1kyhhyak
   url: http://www.wizards.com/default.asp?x=grandprix/orlando04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-08-26 09:50:29+00'
   capture_id: 1785760
   wayback_url: https://web.archive.org/web/20040826095029id_/http://www.wizards.com/default.asp?x=grandprix/orlando04/byes
+  sha256: c50185dfe2af147ae4c7c27ce4da5020e915f3faadf89f1bff6c8b648e9106fe
+- document_id: 4b28r027
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 01:04:38+00'
+  capture_id: 631669
+  wayback_url: https://web.archive.org/web/20220818010438id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-orlando-byes-2004-05-25
+  sha256: 0d7587fc18bab58d0cfe721fe18d797f7c73b49ca5684b930a0a329b6cecffb0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1kyhhyak

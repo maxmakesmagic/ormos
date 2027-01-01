@@ -49,6 +49,7 @@ sources:
   captured_at: '2008-10-05 06:34:40+00'
   capture_id: 770187
   wayback_url: https://web.archive.org/web/20081005063440id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0502
+  sha256: feecd682a59b14791c051111b2b34bb85b085b5d91e56a9a41d7b1f856e033da
 - document_id: 50rtc7d2
   url: http://wizards.com/default.asp?x=mtgcom/askwizards/0502,0
   page_key: wizards.com/default.asp?x=mtgcom/askwizards/0502
@@ -57,6 +58,15 @@ sources:
   captured_at: '2005-11-29 00:05:34+00'
   capture_id: 1910584
   wayback_url: https://web.archive.org/web/20051129000534id_/http://wizards.com/default.asp?x=mtgcom/askwizards/0502,0
+- document_id: fym0v153
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-may-2002-2002-05-01
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-may-2002-2002-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-11-01 10:53:27+00'
+  capture_id: 225524
+  wayback_url: https://web.archive.org/web/20221101105327id_/https://magic.wizards.com/en/articles/archive/ask-wizards-may-2002-2002-05-01
+  sha256: e02bb8628b6a39cb66f92a55f593ee725d57d5536a65102e51b3d3bd7306c076
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 50rtc7d2
@@ -637,7 +647,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg) 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>May 31</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/24/ed/24ed5be5578a04d4bd33e38ab1834ea7e497fbcee8f490f096ac18a1ccfd9f54.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Why doesn't red have a tutor? Green has <a>Worldly Tutor</a>, white has <a>Enlightened Tutor</a>, blue has <a>Mystical Tutor</a>, and black has four (<a>Demonic Tutor</a>, <a>Vampiric Tutor</a>, and both <a>Diabolic Tutor</a> and <a>Diabolic Intent</a>). Why no red?&quot;<br>-- Mark Mondick Loretto, PA</p>&#10;                  <p>&#10;                    <b>A:</b> From <a>Elaine Chase</a>, Research &amp; Development:<br>&quot;Red does get its own tutor: <a>Gamble</a> from <i>Urza's Saga</i>. Of course, red tutors in its own special way. For just one red mana, you get to search for any card you want, but you may not get to keep it. This is very much in keeping with red's 'live in the moment and damn the consequences' attitude.</p> &quot;In addition, <i>Unglued</i> gave red a tutor. <a>Goblin Tutor</a> also searches in a very red way. You roll a die to see what you are allowed to search for. It may not be legal in tournaments, but it was made for <a>Unglued</a> specifically because at that time red was the only color that didn't have its own way to search your deck for a card.&quot; </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

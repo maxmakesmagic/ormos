@@ -291,7 +291,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   [Day 1 - Classic](/en/articles/event-coverage/2009/11-20-day-1-coverage-of-magic-online-championship)
 *   [Day 2 - *Zendikar* Draft](/en/articles/event-coverage/2009/11-21-worlds-2009-feature-magic-online-championships-continue)
 *   [Day 3 - Standard](/en/articles/event-coverage/2009/11-21-worlds-2009-feature-magic-online-championships-continue)
-*   [Video Interview with Anathik](/en/articles/event-coverage/2009/11-21-video-feature-magic-online-world-championship-update)
+*   [Video Interview with Anathik](/en/events/2009/worlds09/video-feature-magic-online-world-championship-update)
 *   [Finals (Standard) - yaya3 vs Anathik](/en/events/2009/worlds09/magic-online-finals-yaya-nono)
 
 <table><tbody><tr><td>Place</td>&#10;			<td>Username</td>&#10;			<td>Prize Money</td>&#10;		</tr><tr><td>1</td>&#10;			<td>Anathik</td>&#10;			<td>$13,000</td>&#10;		</tr><tr><td>2</td>&#10;			<td>yaya3</td>&#10;			<td>$9,000</td>&#10;		</tr><tr><td>3</td>&#10;			<td>jurda</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>4</td>&#10;			<td>CharToYourFace</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>5</td>&#10;			<td>Christian Février</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>6</td>&#10;			<td>tomy_vercety</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>7</td>&#10;			<td>Orgg Ascetic</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>8</td>&#10;			<td>Ivan_Kulbich_aka_Striped</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td> </td>&#10;			<td><b>Total</b></td>&#10;			<td><b>$50,000</b></td>&#10;		</tr></tbody></table>

@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-18 21:01:17+00'
   capture_id: 528165
   wayback_url: https://web.archive.org/web/20140218210117id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video4
+  sha256: b2db4ca379e94b0554793113ca8cf1caf67b8166bb42de4297eb38a159ad3d2c
+- document_id: t4y5h9jc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-blitz-patrick-sullivan-2013-05-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-blitz-patrick-sullivan-2013-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 10:31:22+00'
+  capture_id: 593786
+  wayback_url: https://web.archive.org/web/20221001103122id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-blitz-patrick-sullivan-2013-05-17
+  sha256: 431e8902d525c5acdfcc1e00c3ab0fe9006b8309efe30fc7550df24e51514336
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h04d5j7v

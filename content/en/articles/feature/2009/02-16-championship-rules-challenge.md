@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-07-02 13:22:19+00'
   capture_id: 596200
   wayback_url: https://web.archive.org/web/20130702132219id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/25c
+  sha256: 71f6f9f1b68ca80c7cd4e0f1964c7687402a00c2d3f4610f93858c97214b86e2
+- document_id: ytghdfqx
+  url: https://magic.wizards.com/en/articles/archive/championship-rules-challenge-2009-02-16
+  page_key: magic.wizards.com/en/articles/archive/championship-rules-challenge-2009-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 19:46:36+00'
+  capture_id: 267386
+  wayback_url: https://web.archive.org/web/20220128194636id_/https://magic.wizards.com/en/articles/archive/championship-rules-challenge-2009-02-16
+  sha256: e28b97acd1629f0292b03509aa2563a9699233ec26681fbac1101914ba369547
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: f35mx4x3

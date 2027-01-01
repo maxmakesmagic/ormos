@@ -207,7 +207,7 @@ Tristan Gall, 2-1
 
     *by Liam Coltman*
 
-*   [Info](/en/articles/feature/2002/09-03-grand-prix-melbourne): Fact Sheet
+*   [Info](/en/events/2002/melbourne02/grand-prix-melbourne): Fact Sheet
 
     *by Sideboard Staff*
 

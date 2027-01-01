@@ -52,6 +52,16 @@ sources:
   captured_at: '2014-02-19 09:11:30+00'
   capture_id: 598421
   wayback_url: https://web.archive.org/web/20140219091130id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/268b
+  sha256: 582b5b3b91bafa388431480df4146f6ee7aef103a7b7419ebff0fdfb4a467e93
+- document_id: zgf4tn34
+  url: https://magic.wizards.com/en/articles/archive/making-magic/face-hydra-sneak-peek-2013-10-10
+  page_key: magic.wizards.com/en/articles/archive/making-magic/face-hydra-sneak-peek-2013-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 15:05:37+00'
+  capture_id: 879399
+  wayback_url: https://web.archive.org/web/20220528150537id_/https://magic.wizards.com/en/articles/archive/making-magic/face-hydra-sneak-peek-2013-10-10
+  sha256: c32b61e5d5c55de44b185a397408b67dbc9096dc7ea2797012f90da2662003dc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7d2q752a

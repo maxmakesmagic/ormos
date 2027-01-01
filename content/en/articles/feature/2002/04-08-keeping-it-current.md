@@ -50,6 +50,16 @@ sources:
   captured_at: '2004-09-29 18:53:30+00'
   capture_id: 2016829
   wayback_url: https://web.archive.org/web/20040929185330id_/http://www.wizards.com/default.asp?x=mtgcom/feature/32,,pt,0
+  sha256: cf057764636a2695353eaa4f43fc427feaae60eb1072224bb8a52147e8ded539
+- document_id: m82t7pqt
+  url: https://magic.wizards.com/en/articles/archive/feature/keeping-it-current-2002-04-08
+  page_key: magic.wizards.com/en/articles/archive/feature/keeping-it-current-2002-04-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 18:27:27+00'
+  capture_id: 639873
+  wayback_url: https://web.archive.org/web/20211018182727id_/https://magic.wizards.com/en/articles/archive/feature/keeping-it-current-2002-04-08
+  sha256: 07f3dd2b16a75aabd4b8b03dcb7378a7c074f56d1b0e74d3d365af216e9174c0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gy4bjbma

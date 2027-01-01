@@ -62,7 +62,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-People enjoyed [their look at Steve Argyle's process](/en/articles/feature/2009/05-27-the-argyle-process) so much that there was a positive outcry to have [Naya Battlemage](https://web.archive.org/web/20090529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Battlemage) as this week's desktop wallpaper. And who are we to argue?
+People enjoyed [their look at Steve Argyle's process](/en/articles/arcana/2009/05-27-the-argyle-process) so much that there was a positive outcry to have [Naya Battlemage](https://web.archive.org/web/20090529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Battlemage) as this week's desktop wallpaper. And who are we to argue?
 
 </div>
 

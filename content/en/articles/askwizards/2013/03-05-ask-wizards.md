@@ -6,7 +6,9 @@ title: Ask Wizards
 published: '2013-03-05'
 column_slug: askwizards
 column: Ask Wizards
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   column_correction:
@@ -37,6 +39,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1182
     captured_at: '2013-05-19 14:06:15+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-03-05
+    lang_detected: en
+    capture_id: 607478
+    url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-03-05
+    captured_at: '2022-01-26 05:29:43+00'
+    rule: drupal.div_author
 sources:
 - document_id: wt8r6hc2
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1182
@@ -46,6 +55,16 @@ sources:
   captured_at: '2013-05-19 14:06:15+00'
   capture_id: 320804
   wayback_url: https://web.archive.org/web/20130519140615id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1182
+  sha256: 7cd811d960bb4278eb2c98910e94f0495ad96e4ae957d055adadf174760d2dbc
+- document_id: 48rk565j
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-03-05
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 05:29:43+00'
+  capture_id: 607478
+  wayback_url: https://web.archive.org/web/20220126052943id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2013-03-05
+  sha256: 3d75d3661b49cfa99315952ddeca7d9d635584dff3f4bf1d23e6c519c6dcbf43
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wt8r6hc2

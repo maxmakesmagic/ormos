@@ -48,6 +48,16 @@ sources:
   captured_at: '2017-05-23 12:52:47+00'
   capture_id: 698145
   wayback_url: https://web.archive.org/web/20170523125247id_/http://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-very-friday-night-2013-12-05
+  sha256: 25c382b6273172064babae1f9e019b294e48844fa1224d9fcd602718c396f8c4
+- document_id: c76gpy1y
+  url: http://magic.wizards.com/en/articles/archive/making-magic/friday-nights-very-friday-night-2013-12-06
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-very-friday-night-2013-12-06
+  lang: en
+  template: drupal
+  captured_at: '2016-08-16 07:05:20+00'
+  capture_id: 882596
+  wayback_url: https://web.archive.org/web/20160816070520id_/http://magic.wizards.com/en/articles/archive/making-magic/friday-nights-very-friday-night-2013-12-06
+  sha256: 504d77a5f7687b3ff08a134c05fe41ca1cc1cfbc6d4c24404208f278c2d6da53
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1hgyr7yz

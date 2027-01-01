@@ -86,7 +86,7 @@ render_recovery: []
 ---
 <div class="drop-cap">
 
-With experience under my belt, it's time to delve deeper into *Lorwyn*. I managed to get several drafts done in [Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2), as well as watching many more and hovering over the shoulders of some of the best players in the world to see what I could glean. Tribes, unsurprisingly, play a large part. Decks seem to fall into two main categories, with a few exceptions already beginning to appear.
+With experience under my belt, it's time to delve deeper into *Lorwyn*. I managed to get several drafts done in [Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain), as well as watching many more and hovering over the shoulders of some of the best players in the world to see what I could glean. Tribes, unsurprisingly, play a large part. Decks seem to fall into two main categories, with a few exceptions already beginning to appear.
 
 </div>
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 04:41:44+00'
   capture_id: 548503
   wayback_url: https://web.archive.org/web/20130702044144id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videomymagic
+  sha256: dfbb8f00a465f20f2b1481c5f05114317e3344def45676184bfdfea5a16ed818
+- document_id: edvvbxxg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-my-magic-winners-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-my-magic-winners-2010-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 16:16:37+00'
+  capture_id: 597223
+  wayback_url: https://web.archive.org/web/20220128161637id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-my-magic-winners-2010-05-29
+  sha256: b577f0e486244d98542bb2e12c80b6cdbceeaa13093e56cd6b810cab3b308f4d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bf23atxx

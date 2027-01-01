@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-02-19 15:25:56+00'
   capture_id: 539165
   wayback_url: https://web.archive.org/web/20140219152556id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/video6
+  sha256: 9fa3af43448375b5d53facd95faf5d41cd96cfb97ff1345412f33ce4905d852d
+- document_id: mvt4mngn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-player-year-wrap-2011-02-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-player-year-wrap-2011-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 15:59:55+00'
+  capture_id: 597247
+  wayback_url: https://web.archive.org/web/20220629155955id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-player-year-wrap-2011-02-12
+  sha256: b9ae334470019ab98a1ac51eed30a222e63a3d43c988757245b2bb6430ab50f8
+- document_id: mvt4mngn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-player-year-wrap-2011-02-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-player-year-wrap-2011-02-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:27:21+00'
+  capture_id: 597251
+  wayback_url: https://web.archive.org/web/20220128032721id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-player-year-wrap-2011-02-12-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3exwhccn

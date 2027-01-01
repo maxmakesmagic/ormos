@@ -52,6 +52,16 @@ sources:
   captured_at: '2013-10-31 15:04:40+00'
   capture_id: 598758
   wayback_url: https://web.archive.org/web/20131031150440id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/270b
+  sha256: 8adff4a0142430d556cdb0d03ee1ed7a24d61753276feeb243d7c4e7c2d421e2
+- document_id: fp4wf87f
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-theros-2013-10-23
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-theros-2013-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 12:44:19+00'
+  capture_id: 882504
+  wayback_url: https://web.archive.org/web/20220524124419id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-theros-2013-10-23
+  sha256: 2b93ad38de96bedd6ba27ecdbb84fb9d762eab2d2acd922ed239e653623dda34
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xze1pwwp

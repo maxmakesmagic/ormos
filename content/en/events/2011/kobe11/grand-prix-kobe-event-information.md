@@ -6,7 +6,9 @@ title: Grand Prix Kobe Event Information
 published: '2011-02-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kobe11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe11
     captured_at: '2013-07-01 08:32:17+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2011-02-02
+    lang_detected: en
+    capture_id: 630994
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2011-02-02
+    captured_at: '2022-05-20 01:23:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7azk80s7
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-01 08:32:17+00'
   capture_id: 4002104
   wayback_url: https://web.archive.org/web/20130701083217id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe11
+  sha256: 05ae5e3c2bd32944563f07382aecf0646cd76fa929e061e6464db7e792a7bdde
 - document_id: 7azk80s7
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/kobe11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/kobe11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-26 17:45:10+00'
   capture_id: 721735
   wayback_url: https://web.archive.org/web/20130626174510id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/kobe11
+- document_id: asvt3nzw
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2011-02-02
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2011-02-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 01:23:46+00'
+  capture_id: 630994
+  wayback_url: https://web.archive.org/web/20220520012346id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-kobe-event-information-2011-02-02
+  sha256: 3af3e1708d100cdfbd5a00e4468f5a2871f024de47246ab06be8eb1f6bf2a3f9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7azk80s7

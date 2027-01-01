@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 22:43:15+00'
   capture_id: 557264
   wayback_url: https://web.archive.org/web/20140307224315id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/video2
+  sha256: e4f158a4af99f295367ff5c687caba7558ea267f3090cf25243f0a959de1d0c1
+- document_id: ckgws7px
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2012-08-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2012-08-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 23:33:25+00'
+  capture_id: 597289
+  wayback_url: https://web.archive.org/web/20220818233325id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2012-08-17
+  sha256: aeb6d535c80f497fd97e2add663c23f22fdd0780a39df190238bca290ac5b982
+- document_id: ckgws7px
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2012-08-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2012-08-17-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 18:10:56+00'
+  capture_id: 597290
+  wayback_url: https://web.archive.org/web/20220522181056id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2012-08-17-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9jcym0tc

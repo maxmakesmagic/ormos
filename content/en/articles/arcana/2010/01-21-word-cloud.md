@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-04-08 01:58:59+00'
   capture_id: 357606
   wayback_url: https://web.archive.org/web/20100408015859id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/369
+  sha256: 2e8f20add68b7b481498db605773f34d4f54b7bbd8c122159e6dc49f2f91a91f
+- document_id: kvtt75qa
+  url: http://magic.wizards.com/en/articles/archive/feature/word-cloud-2010-01-21
+  page_key: magic.wizards.com/en/articles/archive/feature/word-cloud-2010-01-21
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 04:02:56+00'
+  capture_id: 693492
+  wayback_url: https://web.archive.org/web/20170816040256id_/http://magic.wizards.com/en/articles/archive/feature/word-cloud-2010-01-21
+  sha256: b38c92ab0c0673e265aff290f5901beaa1fc8dd44bdd1db83a493bfaf7d665fe
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fx33cen8

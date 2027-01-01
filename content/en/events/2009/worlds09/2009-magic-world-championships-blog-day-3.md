@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 14:40:49+00'
   capture_id: 565075
   wayback_url: https://web.archive.org/web/20130702144049id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/blog3
+  sha256: 19fa647118e91ba86e2907dfadd736c5a9bf36663c24287ddd65aef12bb49658
+- document_id: kt81kspf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2009-magic-world-championships-blog-day-3-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2009-magic-world-championships-blog-day-3-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 15:03:14+00'
+  capture_id: 324471
+  wayback_url: https://web.archive.org/web/20220521150314id_/https://magic.wizards.com/en/articles/archive/event-coverage/2009-magic-world-championships-blog-day-3-2009-11-21
+  sha256: a0c4bdadbb0805ad19be665000bde57301650bbe7a199e21c8e4b85daa057554
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1fx11k6r

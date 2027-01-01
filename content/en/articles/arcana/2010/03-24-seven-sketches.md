@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-05-30 13:46:38+00'
   capture_id: 359255
   wayback_url: https://web.archive.org/web/20100530134638id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/413
+  sha256: 6bb39db9a6f7dd5392a4e56fff33df6e4280286ab7632802838027852da49af1
+- document_id: 6x3027dy
+  url: https://magic.wizards.com/en/articles/archive/feature/seven-sketches-2010-03-24
+  page_key: magic.wizards.com/en/articles/archive/feature/seven-sketches-2010-03-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 17:53:47+00'
+  capture_id: 668125
+  wayback_url: https://web.archive.org/web/20220124175347id_/https://magic.wizards.com/en/articles/archive/feature/seven-sketches-2010-03-24
+  sha256: 75b0e631e6151460733de08b0cf71abcfdea5377d6648e0a87930aefe4f3cf53
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 174jamdh

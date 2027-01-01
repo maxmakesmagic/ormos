@@ -6,7 +6,9 @@ title: 2011 Hungary National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/hungary
     captured_at: '2013-06-15 22:06:52+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-hungary-national-championship-2009-05-13
+    lang_detected: en
+    capture_id: 600726
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-hungary-national-championship-2009-05-13
+    captured_at: '2022-05-23 20:03:19+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0247npqn
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/hungary
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:06:52+00'
   capture_id: 4007011
   wayback_url: https://web.archive.org/web/20130615220652id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/hungary
+  sha256: 567aee9df4d1e77b4fc3a632b7f1a271cba80690f4abdeafeddd482945c146e0
+- document_id: tjn19pzp
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-hungary-national-championship-2009-05-13
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-hungary-national-championship-2009-05-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 20:03:19+00'
+  capture_id: 600726
+  wayback_url: https://web.archive.org/web/20220523200319id_/https://magic.wizards.com/en/articles/archive/feature/2011-hungary-national-championship-2009-05-13
+  sha256: 0acfc19b5e1c081c311c7db10c0f754b402fb3bfc5f7f52ed3540a88778cfd93
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0247npqn

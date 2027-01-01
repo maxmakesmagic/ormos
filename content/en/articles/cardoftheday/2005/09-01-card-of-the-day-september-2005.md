@@ -6,10 +6,10 @@ title: Card of the Day - September, 2005
 published: '2005-09-01'
 column_slug: cardoftheday
 column: Card of the Day
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
-unresolved_authors:
-- Card of the Day
 metadata_evidence:
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/cotd/0905
@@ -26,12 +26,12 @@ metadata_evidence:
     captured_at: '2009-01-06 07:16:39+00'
     rule: registry.known_article
   authors:
-    page_key: wizards.com/default.asp?x=mtgcom/cotd/0905
+    page_key: magic.wizards.com/en/articles/archive/card-day-september-2005-2005-09-01
     lang_detected: en
-    capture_id: 1915728
-    url: http://www.wizards.com/default.asp?x=mtgcom/cotd/0905
-    captured_at: '2008-05-19 08:06:30+00'
-    rule: classic.byline
+    capture_id: 240821
+    url: https://magic.wizards.com/en/articles/archive/card-day-september-2005-2005-09-01
+    captured_at: '2022-01-23 07:09:41+00'
+    rule: drupal.div_author
   column:
     page_key: wizards.com/default.asp?x=mtgcom/cotd/0905
     lang_detected: en
@@ -49,6 +49,7 @@ sources:
   captured_at: '2009-01-06 07:16:39+00'
   capture_id: 772015
   wayback_url: https://web.archive.org/web/20090106071639id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0905
+  sha256: 6fcf9f3b4c9bbc729bbed18af41e2f16806d94b2019e084a1c6d65223e0fab46
 - document_id: 12nps585
   url: http://www.wizards.com/default.asp?x=mtgcom/cotd/0905
   page_key: wizards.com/default.asp?x=mtgcom/cotd/0905
@@ -57,6 +58,15 @@ sources:
   captured_at: '2008-05-19 08:06:30+00'
   capture_id: 1915728
   wayback_url: https://web.archive.org/web/20080519080630id_/http://www.wizards.com/default.asp?x=mtgcom/cotd/0905
+- document_id: b8g3f5bb
+  url: https://magic.wizards.com/en/articles/archive/card-day-september-2005-2005-09-01
+  page_key: magic.wizards.com/en/articles/archive/card-day-september-2005-2005-09-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 07:09:41+00'
+  capture_id: 240821
+  wayback_url: https://web.archive.org/web/20220123070941id_/https://magic.wizards.com/en/articles/archive/card-day-september-2005-2005-09-01
+  sha256: 0b0d9865356bfeac47bc5c73617638117062a2c6b5e99d4e433d56966ee502f4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 12nps585

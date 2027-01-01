@@ -40,6 +40,16 @@ sources:
   captured_at: '2022-07-02 16:26:51+00'
   capture_id: 1514356
   wayback_url: https://web.archive.org/web/20220702162651id_/https://magic.wizards.com/en/events/coverage/wc08/2008-worlds-video-deck-tech-monoblue-control-with-jacob-van-lunen-2008-12-13
+  sha256: 61f22511b07b7483d6594560638a9148584764fb79dd5ee7566c46a54bafd8c6
+- document_id: pnc0w0ms
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-monoblue-control-jacob-van-lunen-2008-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-monoblue-control-jacob-van-lunen-2008-12
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 08:39:14+00'
+  capture_id: 324086
+  wayback_url: https://web.archive.org/web/20210503083914id_/https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-video-deck-tech-monoblue-control-jacob-van-lunen-2008-12
+  sha256: 497ac85409f54ec037a370c0658ea89bd86369b598345b7282a5d108055535e0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v9vrh5ba

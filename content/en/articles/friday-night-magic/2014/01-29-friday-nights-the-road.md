@@ -48,6 +48,25 @@ sources:
   captured_at: '2022-06-28 09:55:10+00'
   capture_id: 698134
   wayback_url: https://web.archive.org/web/20220628095510id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-28
+  sha256: 5f494cbea5d8c11ce86bb3d185646876516afb30df8ecfd22a59b12132b81c3e
+- document_id: 7qyqg9br
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-29
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-29
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 18:46:40+00'
+  capture_id: 882547
+  wayback_url: https://web.archive.org/web/20221003184640id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-29
+  sha256: f3229871e57a65d499140ee54632865724c9faeddb31be1f6490cc68e40869fd
+- document_id: kyjn7m22
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-29
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 15:04:45+00'
+  capture_id: 627653
+  wayback_url: https://web.archive.org/web/20220125150445id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-%E2%80%9C-road%E2%80%9D-2014-01-29
+  sha256: bc139dc909ac33ec2c987c01521ac74093aaf3ab68a2c22f7b631752267eefae
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vs2fac4s

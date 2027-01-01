@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:01:03+00'
   capture_id: 517084
   wayback_url: https://web.archive.org/web/20140219230103id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/videodecktech8
+  sha256: 42b8e19620e688ae7a362dbe9d1464f1c1fab72e9f362fc670a52f32bb3de5c1
+- document_id: nwwykz82
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-teachings-guillaume-wafo-tapa-2010-09-04
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-teachings-guillaume-wafo-tapa-2010-09-04
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 05:18:47+00'
+  capture_id: 594355
+  wayback_url: https://web.archive.org/web/20211209051847id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-teachings-guillaume-wafo-tapa-2010-09-04
+  sha256: 4c36605327c365f29729aae0a3e0eb6a9864b350279c8a24227697b3729da06b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k1wrt7vq

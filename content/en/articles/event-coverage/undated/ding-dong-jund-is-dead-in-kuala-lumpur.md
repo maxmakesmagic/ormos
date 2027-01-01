@@ -167,7 +167,7 @@ Ding Yuan Leong (2-1)
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/01-15-grand-prixkuala-lumpur-event-information): Fact Sheet
+    [Info](/en/events/2010/kualalumpur10/grand-prixkuala-lumpur-event-information): Fact Sheet
 
 ## INFORMATION
 

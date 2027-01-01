@@ -49,6 +49,16 @@ sources:
   captured_at: '2021-10-22 17:03:07+00'
   capture_id: 600731
   wayback_url: https://web.archive.org/web/20211022170307id_/https://magic.wizards.com/en/articles/archive/feature/2011-latvia-national-championship-2009-04-27
+  sha256: bff99a740368efe5ce9df6995444253c653642c0d8867c460eac57c26eda6329
+- document_id: sqdr50mn
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/latvia
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/latvia
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:41:11+00'
+  capture_id: 4007239
+  wayback_url: https://web.archive.org/web/20130615214111id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/latvia
+  sha256: 01455de741a27fa3e2203b1925b8da2c9703392237438bd3f5e7b7d676ea4edc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m68ty7ah
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Latvia National Championship is National Championsh
 
 ### Contact information
 
-**Email**: kaupo@procard.ee  
+**Email**: <a href="mailto:" data-archived-email="kaupo@procard.ee">kaupo@procard.ee</a>
 **Telephone**: +37256702568 
 
 ### Format

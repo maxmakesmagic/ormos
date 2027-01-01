@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 16:54:28+00'
   capture_id: 569465
   wayback_url: https://web.archive.org/web/20130702165428id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video18
+  sha256: 1affb2f95d38447ea04c942813696aacb16ef5309f374f5df37a72d365fdbae8
+- document_id: d8rkav7j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-zoo-andre-coimbra-extended-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-zoo-andre-coimbra-extended-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 14:13:16+00'
+  capture_id: 596531
+  wayback_url: https://web.archive.org/web/20220525141316id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-zoo-andre-coimbra-extended-2009-11-21
+  sha256: b6953207477a844043486fd20114dbd8f544fcda03e2fbcc5e12a4d7deceb702
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 17yf4wdq

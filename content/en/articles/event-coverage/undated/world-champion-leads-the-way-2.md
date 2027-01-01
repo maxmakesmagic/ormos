@@ -123,7 +123,7 @@ Ken Ishimaru
 
     *by Brian David-Marshall*
 
-*   [Feature](/en/articles/event-coverage/2006/08-27-feature-the-top-8-player-profiles) - The Top 8 Player Profiles
+*   [Feature](/en/events/2006/jpnat06/feature-the-top-8-player-profiles) - The Top 8 Player Profiles
 
     *by Event Coverage Staff*
 

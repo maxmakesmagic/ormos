@@ -41,15 +41,33 @@ sources:
   captured_at: '2022-05-27 16:56:44+00'
   capture_id: 1198374
   wayback_url: https://web.archive.org/web/20220527165644id_/https://magic.wizards.com/en/articles/archive/tenth-edition-starter-game-2007-06-14
+  sha256: 9d55a042ea446430808bcc6c86b3aa73c1430f53108770664610db0a31bb9d24
+- document_id: ejh7t02p
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1355
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1355
+  lang: en
+  template: aspx
+  captured_at: '2013-06-05 18:00:00+00'
+  capture_id: 742624
+  wayback_url: https://web.archive.org/web/20130605180000id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1355
+  sha256: 17c7ff7a133ac92d2db38abd1c938384b4ca4d8de18b8d63608bc8e3c290dc59
+- document_id: ejh7t02p
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1355
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1355
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-09 09:29:16+00'
+  capture_id: 1854778
+  wayback_url: https://web.archive.org/web/20080509092916id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1355
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: c11bh8vc
-  capture_id: 1198374
-  url: https://magic.wizards.com/en/articles/archive/tenth-edition-starter-game-2007-06-14
-  wayback_url: https://web.archive.org/web/20220527165644id_/https://magic.wizards.com/en/articles/archive/tenth-edition-starter-game-2007-06-14
-  captured_at: '2022-05-27 16:56:44+00'
-  template: drupal
-  sha256: 9d55a042ea446430808bcc6c86b3aa73c1430f53108770664610db0a31bb9d24
+  document_id: ejh7t02p
+  capture_id: 742624
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1355
+  wayback_url: https://web.archive.org/web/20130605180000id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1355
+  captured_at: '2013-06-05 18:00:00+00'
+  template: aspx
+  sha256: 17c7ff7a133ac92d2db38abd1c938384b4ca4d8de18b8d63608bc8e3c290dc59
 render_recovery: []
 supplemental_sources:
 - url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1355
@@ -57,11 +75,11 @@ supplemental_sources:
   captured_at: '2013-06-05 18:00:00+00'
   sha256: 17c7ff7a133ac92d2db38abd1c938384b4ca4d8de18b8d63608bc8e3c290dc59
 ---
-[**Magic** Game Day](https://web.archive.org/web/20070614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/07gameday), if you haven't heard, is coming July 14th. It's a great day to kick back, take in some *Tenth Edition*, smash face with black-bordered versions of your old favorites, and celebrate the Big X.
+[**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day), if you haven't heard, is coming July 14th. It's a great day to kick back, take in some *Tenth Edition*, smash face with black-bordered versions of your old favorites, and celebrate the Big X.
 
 It's also an awesome time to introduce a friend or two to **Magic**. This year we've created these two-player starter products. Here, choose one. Go ahead, click on whichever one appeals to you.
 
-<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5" title="Choose starter pack 1"><img src="https://i.ormos.uk/4a/c9/4ac92d9742497edec1d3a1644cd967d4f96d12ed18d26beaaca298ee729ab948.jpg"></a></td>&#10;			<td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5" title="Choose starter pack 2"><img src="https://i.ormos.uk/28/6d/286d2f53b5c4853802db84b80947f29bdef4b580e3381ef40bbea6f613a69ae3.jpg"></a></td>&#10;			<td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5" title="Choose starter pack 3"><img src="https://i.ormos.uk/53/fc/53fcecb3d757eaf9a42e52b8b2c8222fb5577effe4bc91921a43f2724d4c7213.jpg"></a></td>&#10;			<td><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5" title="Choose starter pack 4"><img src="https://i.ormos.uk/f6/bf/f6bf622db0ac6b5ba26948c90ad9f37aaef67dc6a8e0d5dc7c23f733e5c6dfe2.jpg"></a></td>&#10;			<td><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4" title="Choose starter pack 5"><img src="https://i.ormos.uk/aa/1b/aa1b8051e606e266384928df5b243dfcf7861a9f50c5b6369455cb2b34d59177.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#reveal-div1" data-hide="reveal-div2 reveal-div3 reveal-div4 reveal-div5" title="Choose starter pack 1"><img src="https://i.ormos.uk/4a/c9/4ac92d9742497edec1d3a1644cd967d4f96d12ed18d26beaaca298ee729ab948.jpg"></a></td><td><a href="#reveal-div2" data-hide="reveal-div1 reveal-div3 reveal-div4 reveal-div5" title="Choose starter pack 2"><img src="https://i.ormos.uk/28/6d/286d2f53b5c4853802db84b80947f29bdef4b580e3381ef40bbea6f613a69ae3.jpg"></a></td><td><a href="#reveal-div3" data-hide="reveal-div1 reveal-div2 reveal-div4 reveal-div5" title="Choose starter pack 3"><img src="https://i.ormos.uk/53/fc/53fcecb3d757eaf9a42e52b8b2c8222fb5577effe4bc91921a43f2724d4c7213.jpg"></a></td><td><a href="#reveal-div4" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div5" title="Choose starter pack 4"><img src="https://i.ormos.uk/f6/bf/f6bf622db0ac6b5ba26948c90ad9f37aaef67dc6a8e0d5dc7c23f733e5c6dfe2.jpg"></a></td><td><a href="#reveal-div5" data-hide="reveal-div1 reveal-div2 reveal-div3 reveal-div4" title="Choose starter pack 5"><img src="https://i.ormos.uk/aa/1b/aa1b8051e606e266384928df5b243dfcf7861a9f50c5b6369455cb2b34d59177.jpg"></a></td></tr></tbody></table>
 
 <div id="reveal-div1" data-reveal="closed">
 
@@ -71,7 +89,7 @@ Voila! Okay. You've selected your starter game. Now if you were to bust it open,
 
 Note that the basic land pack contains a special treat for you, too—lands that feature a **sneak peek at *Lorwyn*, Magic's next large expert-level set** coming this October.
 
-![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)\
+![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)
 *They're so secret, we can't show you them here yet!*
 
 *Tenth Edition* is coming soon. [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day), July 14th, is the beginning of a new era. Don't miss out!
@@ -88,7 +106,7 @@ Voila! Okay. You've selected your starter game. Now if you were to bust it open,
 
 Note that the basic land pack contains a special treat for you, too—lands that feature a **sneak peek at *Lorwyn*, Magic's next large expert-level set** coming this October.
 
-![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)\
+![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)
 *They're so secret, we can't show you them here yet!*
 
 *Tenth Edition* is coming soon. [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day), July 14th, is the beginning of a new era. Don't miss out!
@@ -105,7 +123,7 @@ Voila! Okay. You've selected your starter game. Now if you were to bust it open,
 
 Note that the basic land pack contains a special treat for you, too—lands that feature a **sneak peek at *Lorwyn*, Magic's next large expert-level set** coming this October.
 
-![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)\
+![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)
 *They're so secret, we can't show you them here yet!*
 
 *Tenth Edition* is coming soon. [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day), July 14th, is the beginning of a new era. Don't miss out!
@@ -122,7 +140,7 @@ Voila! Okay. You've selected your starter game. Now if you were to bust it open,
 
 Note that the basic land pack contains a special treat for you, too—lands that feature a **sneak peek at *Lorwyn*, Magic's next large expert-level set** coming this October.
 
-![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)\
+![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)
 *They're so secret, we can't show you them here yet!*
 
 *Tenth Edition* is coming soon. [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day), July 14th, is the beginning of a new era. Don't miss out!
@@ -139,7 +157,7 @@ Voila! Okay. You've selected your starter game. Now if you were to bust it open,
 
 Note that the basic land pack contains a special treat for you, too—lands that feature a **sneak peek at *Lorwyn*, Magic's next large expert-level set** coming this October.
 
-![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)\
+![](https://i.ormos.uk/7e/64/7e6433b52d93cf322d2344464a0fa771cba126dfcdaa3b8b619bb433c94c7438.jpg)
 *They're so secret, we can't show you them here yet!*
 
 *Tenth Edition* is coming soon. [**Magic** Game Day](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day), July 14th, is the beginning of a new era. Don't miss out!

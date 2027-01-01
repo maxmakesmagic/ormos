@@ -6,7 +6,9 @@ title: 2011 Poland National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/poland
     captured_at: '2013-06-15 21:26:10+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-poland-national-championship-2009-06-22
+    lang_detected: en
+    capture_id: 600768
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-poland-national-championship-2009-06-22
+    captured_at: '2021-10-23 05:20:12+00'
+    rule: drupal.div_author
 sources:
 - document_id: 72fm997n
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/poland
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:26:10+00'
   capture_id: 4007572
   wayback_url: https://web.archive.org/web/20130615212610id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/poland
+  sha256: b87be7abdd9fcafe18d97a206d4fbfad83b99324a0ab245e98c96158a33bf175
+- document_id: ex9qgrxk
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-poland-national-championship-2009-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-poland-national-championship-2009-06-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 05:20:12+00'
+  capture_id: 600768
+  wayback_url: https://web.archive.org/web/20211023052012id_/https://magic.wizards.com/en/articles/archive/feature/2011-poland-national-championship-2009-06-22
+  sha256: e200ea90bc79f0e119a79cbc0f4468de031467bb2feb5534fcd84a5b24e18bfc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 72fm997n

@@ -6,7 +6,9 @@ title: Grand Prix Dallas/Fort Worth Event Information
 published: '2011-03-07'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: dallas11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/dallas11
     captured_at: '2013-06-29 14:08:26+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-dallasfort-worth-event-information-2011-03-07
+    lang_detected: en
+    capture_id: 629811
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-dallasfort-worth-event-information-2011-03-07
+    captured_at: '2022-05-23 02:53:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1ymyty9e
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/dallas11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-29 14:08:26+00'
   capture_id: 4001785
   wayback_url: https://web.archive.org/web/20130629140826id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/dallas11
+  sha256: 87c9ad366f1f220af0f50d9949d8b0c90f105493bd817d632e031611c592a242
 - document_id: 1ymyty9e
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/dallas11
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/dallas11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-29 02:58:41+00'
   capture_id: 721676
   wayback_url: https://web.archive.org/web/20130629025841id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/dallas11
+- document_id: 13hgy721
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-dallasfort-worth-event-information-2011-03-07
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-dallasfort-worth-event-information-2011-03-07
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 02:53:41+00'
+  capture_id: 629811
+  wayback_url: https://web.archive.org/web/20220523025341id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-dallasfort-worth-event-information-2011-03-07
+  sha256: 43c6a2a4e835f7574660bfe4d571ad8c6b97cd4cb74a1436fdf95ba194b52c18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1ymyty9e

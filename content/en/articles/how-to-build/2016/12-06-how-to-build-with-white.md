@@ -48,6 +48,16 @@ sources:
   captured_at: '2017-08-16 05:56:52+00'
   capture_id: 707376
   wayback_url: https://web.archive.org/web/20170816055652id_/http://magic.wizards.com/en/articles/archive/how-build/how-build-white-2016-12-06
+  sha256: bd7bd216abc967357e3d3e87fb62d8b8d022f688094cdab420b082998ebad31a
+- document_id: swbwchfn
+  url: https://magic.wizards.com/en/news/feature/how-build-white-2016-12-06
+  page_key: magic.wizards.com/en/news/feature/how-build-white-2016-12-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:53:31+00'
+  capture_id: 184310
+  wayback_url: https://web.archive.org/web/20240518025331id_/https://magic.wizards.com/en/news/feature/how-build-white-2016-12-06
+  sha256: 49aa6af95e360ee1b996bf8c8bb94531cfe4894e7281ffbc09e302cf6ebe3baa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8pbb8e4a

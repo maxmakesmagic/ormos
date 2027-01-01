@@ -49,29 +49,37 @@ sources:
   captured_at: '2021-10-21 21:55:54+00'
   capture_id: 600553
   wayback_url: https://web.archive.org/web/20211021215554id_/https://magic.wizards.com/en/articles/archive/feature/2008-japan-national-championships-2004-04-05
+  sha256: f0e4e47a00c575af77bb578ff682e3e51e85f743acc656cf6ca4fe4a8c29d7b2
+- document_id: bqs8e31w
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/nationals/japan
+  page_key: wizards.com/magic/tcg/events.aspx?x=events/nationals/japan
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 09:40:46+00'
+  capture_id: 3999968
+  wayback_url: https://web.archive.org/web/20130707094046id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=events/nationals/japan
+  sha256: 04beacc69cc76be33fe6f61367bf182843ec76fce7b93ae5cac4bd04ae49ed1b
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: 5f18a41d
-  capture_id: 600553
-  url: https://magic.wizards.com/en/articles/archive/feature/2008-japan-national-championships-2004-04-05
-  wayback_url: https://web.archive.org/web/20211021215554id_/https://magic.wizards.com/en/articles/archive/feature/2008-japan-national-championships-2004-04-05
-  captured_at: '2021-10-21 21:55:54+00'
-  template: drupal
-  sha256: f0e4e47a00c575af77bb578ff682e3e51e85f743acc656cf6ca4fe4a8c29d7b2
+  document_id: bqs8e31w
+  capture_id: 3999968
+  url: http://www.wizards.com/Magic/TCG/Events.aspx?x=events/nationals/japan
+  wayback_url: https://web.archive.org/web/20130707094046id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=events/nationals/japan
+  captured_at: '2013-07-07 09:40:46+00'
+  template: aspx
+  sha256: 04beacc69cc76be33fe6f61367bf182843ec76fce7b93ae5cac4bd04ae49ed1b
 render_recovery: []
 ---
 ### September 19-21, 2008
 
 ### Location
 
-Osanbashi Hall  
+![](https://i.ormos.uk/79/33/79339ff8b2299a4ed7e9027d8dfd98bde2ee62383ea25cf2e73fad8f0d1b8253.jpg)Osanbashi Hall
  1-1-4 Kaigan-doori, Naka-ku  
  Yokohama-shi, Kanagawa-ken  
-[www.osanbashi.com/hall/index.html](http://www.osanbashi.com/hall/index.html)
+[www.osanbashi.com/hall/index.html](https://web.archive.org/web/20130707094046/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.osanbashi.com/hall/index.html&origin=)
 
 ### Access
-
- 
 
 *   3 minutes' walk from the Osanbashi bus stop
 *   7 minutes' walk from Exit 3 of Nihon Oo-doori station, Minato Mirai line
@@ -85,17 +93,15 @@ The Japanese National Championship and associated Qualifier tournaments are open
 
 The Japanese National Championship invitation list is made up of the following:
 
- 
-
 *   2007 Pro Player of the Year
 *   2007 National Champion
 *   Members of the 2007 National Team, including alternate
-*   The top finishers of each Regional Qualifier tournament (see the [Japanese Regional Qualifier page](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/regionals/japan) for details).
+*   The top finishers of each Regional Qualifier tournament (see the [Japanese Regional Qualifier page](https://web.archive.org/web/20130411172736/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/regionals/japan) for details).
 *   All Japanese players with Level 2 or higher standing in the Pro Player's Club as of September 17, 2008.
 *   The Top 100 DCI Composite ranked Japanese players who were previously uninvited. DCI Composite invitations are based on the ratings published June 25, 2008.
 
 For a list of qualified players, please access the following link. This list will be updated regularly.  
-[2008 Japan National Championship Qualified Players](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/nationals/japaninv).
+[2008 Japan National Championship Qualified Players](https://web.archive.org/web/20090604002106/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/nationals/japaninv).
 
 ### Registration
 
@@ -105,11 +111,9 @@ Players are required to produce documentary proof of Japanese citizenship or per
 
 ### Format and Schedule
 
-*All Universal Tournament Rules and **Magic: The Gathering** Floor Rules are in effect for this event unless specifically overruled by information in this Format Document. For more information on tournament rules, see the [DCI Rules Document](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/utr/intro) page.*
+*All Universal Tournament Rules and **Magic: The Gathering** Floor Rules are in effect for this event unless specifically overruled by information in this Format Document. For more information on tournament rules, see the [DCI Rules Document](/en/articles/event-coverage/2002/12-29-2003-2004-dci-rules) page.*
 
 **Format**
-
- 
 
 *   Standard Constructed and Booster Draft
 *   Day 1 Booster Draft shall consist of 2 *Lorwyn* and 1 *Morningtide* boosters. Day 2 Booster Draft shall consist of 2 *Shadowmoor* and 1 *Eventide* boosters.
@@ -117,22 +121,16 @@ Players are required to produce documentary proof of Japanese citizenship or per
 
 **Tournament Length**
 
- 
-
 *   Day 1 will consist of 3 rounds of Standard followed by 4 rounds of Booster Draft.
 *   Day 2 will consist of 3 rounds of Booster Draft followed by 4 rounds of Standard Constructed.
 *   Each round is 60 minutes long.
 
 **Advancement**
 
- 
-
 *   All players may participate in all Swiss rounds.
 *   After Round 14, the Top 8 players will advance to Sunday's Top 8 single-elimination finals.
 
 **Top 8**
-
- 
 
 *   Top 8 matches will be best 3 of 5.
 *   The Top 8 will be Standard.
@@ -141,13 +139,9 @@ Players are required to produce documentary proof of Japanese citizenship or per
 
 **Invitations**
 
- 
-
 *   The Top 4 players receive invitations to the 2008 World Championships.
 
 **Notes**
-
- 
 
 *   The Japan National Championship will be run at 40K, with a Professional Rules Enforcement Level.
 *   Players are required to use the same Standard deck for Day 1, Day 2, and the Top 8.
@@ -172,11 +166,10 @@ Players are required to produce documentary proof of Japanese citizenship or per
 
 *All amounts are in USD*
 
-<table><tbody><tr><td>Place</td>&#10;			<td>Prize</td>&#10;			<td>Place</td>&#10;			<td>Prize</td>&#10;		</tr><tr><td><b>1</b></td>&#10;			<td>$3,000</td>&#10;			<td><b>17</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>2</b></td>&#10;			<td>$2,000</td>&#10;			<td><b>18</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>3</b></td>&#10;			<td>$1,200</td>&#10;			<td><b>19</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>4</b></td>&#10;			<td>$1,000</td>&#10;			<td><b>20</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>5</b></td>&#10;			<td>$750</td>&#10;			<td><b>21</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>6</b></td>&#10;			<td>$750</td>&#10;			<td><b>22</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>7</b></td>&#10;			<td>$750</td>&#10;			<td><b>23</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>8</b></td>&#10;			<td>$750</td>&#10;			<td><b>24</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>9</b></td>&#10;			<td>$400</td>&#10;			<td><b>25</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>10</b></td>&#10;			<td>$400</td>&#10;			<td><b>26</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>11</b></td>&#10;			<td>$400</td>&#10;			<td><b>27</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>12</b></td>&#10;			<td>$400</td>&#10;			<td><b>28</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>13</b></td>&#10;			<td>$400</td>&#10;			<td><b>29</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>14</b></td>&#10;			<td>$400</td>&#10;			<td><b>30</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>15</b></td>&#10;			<td>$400</td>&#10;			<td><b>31</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td><b>16</b></td>&#10;			<td>$400</td>&#10;			<td><b>32</b></td>&#10;			<td>$100</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;			<td colspan="2"><b>Total: </b>$15,000</td>&#10;		</tr></tbody></table>
+
+<table>&#10;    <tbody><tr>&#10;      <td>Place</td>&#10;      <td>Prize</td>&#10;      <td>Place</td>&#10;      <td>Prize</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>1</b>&#10;      </td>&#10;      <td>$3,000</td>&#10;      <td>&#10;        <b>17</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>2</b>&#10;      </td>&#10;      <td>$2,000</td>&#10;      <td>&#10;        <b>18</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>3</b>&#10;      </td>&#10;      <td>$1,200</td>&#10;      <td>&#10;        <b>19</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>4</b>&#10;      </td>&#10;      <td>$1,000</td>&#10;      <td>&#10;        <b>20</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>5</b>&#10;      </td>&#10;      <td>$750</td>&#10;      <td>&#10;        <b>21</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>6</b>&#10;      </td>&#10;      <td>$750</td>&#10;      <td>&#10;        <b>22</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>7</b>&#10;      </td>&#10;      <td>$750</td>&#10;      <td>&#10;        <b>23</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>8</b>&#10;      </td>&#10;      <td>$750</td>&#10;      <td>&#10;        <b>24</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>9</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>25</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>10</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>26</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>11</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>27</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>12</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>28</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>13</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>29</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>14</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>30</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>15</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>31</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>16</b>&#10;      </td>&#10;      <td>$400</td>&#10;      <td>&#10;        <b>32</b>&#10;      </td>&#10;      <td>$100</td>&#10;    </tr>&#10;    <tr>&#10;      <td colspan="2"> </td>&#10;      <td colspan="2">&#10;        <b>Total: </b>$15,000</td>&#10;    </tr>&#10;  </tbody></table>
 
 ### Ancillary Events
-
- 
 
 *   Open Qualifiers
 *   Pro Tour—Berlin Qualifier
@@ -193,7 +186,7 @@ Players are required to produce documentary proof of Japanese citizenship or per
  Sealed Qualifiers ¥3,500  
  Format: Standard or Sealed. All Open Qualifiers will be run as 32-person 5-round single-elimination tournaments. The winner of each tournament will qualify for the National Championship.
 
-**Important Notice:** The Open Qualifiers will be held at the Kawasaki-shi Kyouiku Bunka Kaikan (2-1-3 Fujimi, Kawasaki-ku, Kawasaki-shi, [www.city.kawasaki.jp/88/88kyobun/home/index.htm](http://www.city.kawasaki.jp/88/88kyobun/home/index.htm)), *not* at the Championship venue.
+**Important Notice:** The Open Qualifiers will be held at the Kawasaki-shi Kyouiku Bunka Kaikan (2-1-3 Fujimi, Kawasaki-ku, Kawasaki-shi, [www.city.kawasaki.jp/88/88kyobun/home/index.htm](https://web.archive.org/web/20130707094046/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.city.kawasaki.jp/88/88kyobun/home/index.htm&origin=)), *not* at the Championship venue.
 
 **PRO TOUR—BERLIN QUALIFIER TOURNAMENT**  
  When: Saturday, September 20 (Top 8 will be played on Sunday)  
@@ -219,12 +212,14 @@ The winner of the Qualifier tournament will receive an invitation and airfare to
 
 **ON-DEMAND TOURNAMENTS**
 
+
 *   Entry Fee/Constructed: ¥500
 *   Entry Fee/Draft: ¥1,200
 
 **SPECIAL GUEST ARTIST**
 
-*   [Darrell Riche](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/nationals/japanartist)
+
+*   [Darrell Riche](https://web.archive.org/web/20090604002108/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/nationals/japanartist)
 
 **FOR MORE INFORMATION**  
- Contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com.
+ Contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>.

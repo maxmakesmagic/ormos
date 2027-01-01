@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-01 03:52:46+00'
   capture_id: 537953
   wayback_url: https://web.archive.org/web/20130701035246id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video14
+  sha256: f5198ff71d875b5ce7d3e2aa528b7d3060d84927e6c7b1f22503a4db1776929f
+- document_id: 9rjef14f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-pack-1-pick-1-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-pack-1-pick-1-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 16:29:08+00'
+  capture_id: 597231
+  wayback_url: https://web.archive.org/web/20220819162908id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-pack-1-pick-1-2011-06-11
+  sha256: 04738bc0cf0fdc5311843edcb0e370e6693a70fe644b19385b0bb256c81fbce9
+- document_id: 9rjef14f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-pack-1-pick-1-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-pack-1-pick-1-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 07:08:30+00'
+  capture_id: 597237
+  wayback_url: https://web.archive.org/web/20220117070830id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-pack-1-pick-1-2011-06-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m126zemy

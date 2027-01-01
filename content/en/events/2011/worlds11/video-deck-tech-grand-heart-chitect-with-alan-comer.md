@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-02 17:11:04+00'
   capture_id: 574705
   wayback_url: https://web.archive.org/web/20130702171104id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/videodt3
+  sha256: 4968131effa462915909b27488faaab7b53748b6dcebc1e1d4a9d5dfb9f758a3
+- document_id: rtmnd7md
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grand-heart-chitect-alan-comer-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grand-heart-chitect-alan-comer-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 11:45:11+00'
+  capture_id: 593974
+  wayback_url: https://web.archive.org/web/20220812114511id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grand-heart-chitect-alan-comer-2011-11-17
+  sha256: 62728d6b5367aa4264514293cc72e36f3f184437e7c3081321c252fb176021b2
+- document_id: rtmnd7md
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grand-heart-chitect-alan-comer-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grand-heart-chitect-alan-comer-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 14:38:29+00'
+  capture_id: 593976
+  wayback_url: https://web.archive.org/web/20211207143829id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-grand-heart-chitect-alan-comer-2011-11-17-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s5bvkm9g

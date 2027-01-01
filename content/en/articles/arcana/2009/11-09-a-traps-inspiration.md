@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-12-14 10:59:43+00'
   capture_id: 356495
   wayback_url: https://web.archive.org/web/20091214105943id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/316
+  sha256: 76688417a2403e01c8397a05245c58568bebeba89248daa705949dce8b488a4c
+- document_id: tb1dmrh8
+  url: http://magic.wizards.com/en/articles/archive/arcana/traps-inspiration-2009-11-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/traps-inspiration-2009-11-09
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:30:08+00'
+  capture_id: 217199
+  wayback_url: https://web.archive.org/web/20170816213008id_/http://magic.wizards.com/en/articles/archive/arcana/traps-inspiration-2009-11-09
+  sha256: 9b30f4aeb0342f6816290a7d6ade622a212a19f1b0f65387418e369b49fd6fcc
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c03c2x8m

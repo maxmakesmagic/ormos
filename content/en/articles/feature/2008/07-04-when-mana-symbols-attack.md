@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Quick quiz: In a mono-white deck with all [Plains](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), what's the difference between a pair of 4/4 creatures costing 4G/W and the same pair of creatures costing G/W, G/W, G/W, G/W, G/W? Up until *Eventide*, the answer was: "Nothing." Then add *Eventide* and its ability word "chroma" to the mix. Now the answer is: "The pair of G/W, G/W, G/W, G/W, G/W creatures just became 9/9s."
 
-You've seen chroma previewed [on video](/en/articles/arcana/2008/07-01-eventide-video-2-chroma-2) and in [Kelly's article](/en/articles/seriousfun/2008/07-01-the-crux-of-the-matter). One thing to notice is that chroma is incredibly open-ended. Sometimes it counts mana symbols on the board. Sometimes it counts mana symbols in your hand. Sometimes it counts mana symbols in your library. Chroma can appear on sorceries, creatures, enchantments, or any card type at all.
+You've seen chroma previewed [on video](/en/articles/arcana/2008/07-01-eventide-video-2-chroma) and in [Kelly's article](/en/articles/seriousfun/2008/07-01-the-crux-of-the-matter). One thing to notice is that chroma is incredibly open-ended. Sometimes it counts mana symbols on the board. Sometimes it counts mana symbols in your hand. Sometimes it counts mana symbols in your library. Chroma can appear on sorceries, creatures, enchantments, or any card type at all.
 
 So with that in mind, let's look at a couple of potential chroma cards:
 

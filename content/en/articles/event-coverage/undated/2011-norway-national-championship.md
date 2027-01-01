@@ -6,7 +6,9 @@ title: 2011 Norway National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/norway
     captured_at: '2013-06-15 21:07:15+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-norway-national-championship-2009-05-04
+    lang_detected: en
+    capture_id: 600763
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-norway-national-championship-2009-05-04
+    captured_at: '2022-05-19 06:43:09+00'
+    rule: drupal.div_author
 sources:
 - document_id: n3994zfw
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/norway
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 21:07:15+00'
   capture_id: 4007474
   wayback_url: https://web.archive.org/web/20130615210715id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/norway
+  sha256: 91833af7ba8a8e0dcd5f02cb9b2b832d9e41307e5fc0775ee03f0a3ea9accf90
+- document_id: fzbr7pnf
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-norway-national-championship-2009-05-04
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-norway-national-championship-2009-05-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 06:43:09+00'
+  capture_id: 600763
+  wayback_url: https://web.archive.org/web/20220519064309id_/https://magic.wizards.com/en/articles/archive/feature/2011-norway-national-championship-2009-05-04
+  sha256: 7b10788307a7f66ff7f4587decaa028624d5497f319286735c12aaa1dd72245c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n3994zfw

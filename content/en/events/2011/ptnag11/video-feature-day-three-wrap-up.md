@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-03 16:54:33+00'
   capture_id: 537981
   wayback_url: https://web.archive.org/web/20130703165433id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video18
+  sha256: 5e7d673255a9982e05ca4f3e90956850419975b0c94ed6325c4b51bd7357c7b2
+- document_id: 4pmd5csh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 20:07:41+00'
+  capture_id: 596931
+  wayback_url: https://web.archive.org/web/20220817200741id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-06-11
+  sha256: 122a68afff0422f02740c84941a82e30fd810ac33015d89cb461bbfb68de1487
+- document_id: examp3hc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 15:56:44+00'
+  capture_id: 596937
+  wayback_url: https://web.archive.org/web/20220122155644id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-06-11-0
+  sha256: c2f3e0aeda1fafe5b22fa40b9f0a8fa4c2f958db5610a94acafdfa2f3a22f8eb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zqh5jf9a

@@ -48,6 +48,25 @@ sources:
   captured_at: '2021-10-17 12:37:42+00'
   capture_id: 698129
   wayback_url: https://web.archive.org/web/20211017123742id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights%E2%80%94guild-battle-2013-05-02
+  sha256: 7aef9f70b9978636522917b4277b427a63a67e4218292f2c3f92bd4601117608
+- document_id: nmgq5xnd
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/245c
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/245c
+  lang: en
+  template: aspx
+  captured_at: '2014-02-26 00:40:30+00'
+  capture_id: 595316
+  wayback_url: https://web.archive.org/web/20140226004030id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/245c
+  sha256: 2a0a17a91b2785eac99b1b6130f1705d6b3f19280acea5abc3f8d045eda18ebf
+- document_id: 5ssrrek5
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94guild-battle-2013-05-03
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94guild-battle-2013-05-03
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 11:20:42+00'
+  capture_id: 882534
+  wayback_url: https://web.archive.org/web/20220929112042id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights%E2%80%94guild-battle-2013-05-03
+  sha256: 413b06983c3bea558abee0057925723d299143f276a8ad83c51da856b2f3be14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vdeatkwg

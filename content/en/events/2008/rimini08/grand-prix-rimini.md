@@ -3,10 +3,12 @@ id: j9dgr0sn
 kind: event
 lang: en
 title: Grand Prix-Rimini
-published: null
+published: '2007-12-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: rimini08
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/rimini08
     captured_at: '2013-07-07 09:36:36+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+    lang_detected: en
+    capture_id: 702101
+    url: https://magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+    captured_at: '2022-10-03 19:03:02+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+    lang_detected: en
+    capture_id: 702101
+    url: https://magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+    captured_at: '2022-10-03 19:03:02+00'
+    rule: drupal.div_author
 sources:
 - document_id: j9dgr0sn
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/rimini08
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-07 09:36:36+00'
   capture_id: 4010134
   wayback_url: https://web.archive.org/web/20130707093636id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/rimini08
+  sha256: 193cac2a2cd332c0507b09892c2852bcfac814bbf3f5f9af008c4fc066d5a8f9
 - document_id: j9dgr0sn
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/rimini08
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/rimini08
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-10-02 19:43:49+00'
   capture_id: 816491
   wayback_url: https://web.archive.org/web/20081002194349id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/rimini08
+- document_id: f8kg3ry8
+  url: https://magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+  page_key: magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 19:03:02+00'
+  capture_id: 702101
+  wayback_url: https://web.archive.org/web/20221003190302id_/https://magic.wizards.com/en/articles/archive/grand-prix-rimini-2007-12-04
+  sha256: a4ac33d8d2d451831b08775db38ff06e5dd8df524778dfb402a428cc73227562
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: j9dgr0sn

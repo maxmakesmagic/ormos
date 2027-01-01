@@ -6,7 +6,9 @@ title: 'Draft Viewer: 1/6/2010'
 published: '2010-01-06'
 column_slug: draft-viewer
 column: Draft Viewer
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   column_correction:
@@ -37,6 +39,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/358
     captured_at: '2010-01-09 18:22:43+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/draft-viewer-162010-2010-01-06
+    lang_detected: en
+    capture_id: 302284
+    url: https://magic.wizards.com/en/articles/archive/draft-viewer-162010-2010-01-06
+    captured_at: '2022-01-25 16:52:13+00'
+    rule: drupal.div_author
 sources:
 - document_id: 79jn8z1n
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/358
@@ -46,6 +55,16 @@ sources:
   captured_at: '2010-01-09 18:22:43+00'
   capture_id: 326090
   wayback_url: https://web.archive.org/web/20100109182243id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/358
+  sha256: 46739e114e64fccd60a29182f16692e2f6c35e9688a3b4f3d44b6ab4f8da8658
+- document_id: w685v9w3
+  url: https://magic.wizards.com/en/articles/archive/draft-viewer-162010-2010-01-06
+  page_key: magic.wizards.com/en/articles/archive/draft-viewer-162010-2010-01-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 16:52:13+00'
+  capture_id: 302284
+  wayback_url: https://web.archive.org/web/20220125165213id_/https://magic.wizards.com/en/articles/archive/draft-viewer-162010-2010-01-06
+  sha256: a3c569b1799d75882afa9929c6d7af56d4999bc178df81d2aa4db16cdfb9e2a2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 79jn8z1n

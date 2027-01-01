@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-18 22:40:48+00'
   capture_id: 342106
   wayback_url: https://web.archive.org/web/20140218224048id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1324
+  sha256: bd230915419db8122da3d4e4d85c968f7f34080ff78b64e5bf84ae91afd0d076
+- document_id: n0rhtmsc
+  url: https://magic.wizards.com/en/articles/archive/arcana/spellslingers-has-arrived-2013-09-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/spellslingers-has-arrived-2013-09-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 19:33:13+00'
+  capture_id: 215308
+  wayback_url: https://web.archive.org/web/20211016193313id_/https://magic.wizards.com/en/articles/archive/arcana/spellslingers-has-arrived-2013-09-19
+  sha256: ce1e2dfd43c570deb421c29f69ac9cfb3b71bd7c2ada94143fe69d9eec62ff1f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: haec13eb

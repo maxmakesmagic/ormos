@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-02 04:48:15+00'
   capture_id: 537967
   wayback_url: https://web.archive.org/web/20130702044815id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video16
+  sha256: 76f01993a33963a9bea1d01731810eb492953770d8f03a4a8d7e2fa70acc06bb
+- document_id: 0a4t1pb8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-green-fresher-maker-christian-valenti-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-green-fresher-maker-christian-valenti-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 14:14:49+00'
+  capture_id: 594231
+  wayback_url: https://web.archive.org/web/20220811141449id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-green-fresher-maker-christian-valenti-2011-06-11
+  sha256: dfc8c9d7093f73ea038a925e98b4a49d04e5106ff112abe539a3d22dc0c39393
+- document_id: m7s92qma
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-green-fresher-maker-christian-valenti-2011-06--0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-green-fresher-maker-christian-valenti-2011-06--0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 23:29:58+00'
+  capture_id: 594229
+  wayback_url: https://web.archive.org/web/20220126232958id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-red-green-fresher-maker-christian-valenti-2011-06--0
+  sha256: 8d8e5505c2fe23a14b67d7f208b734a3d866e27878c12437a3c4ca1f76bf8bbe
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3ck5hw0m

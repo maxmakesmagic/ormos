@@ -186,7 +186,7 @@ Romão, Carlos E 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2008/08-21-grand-prixkansas-city): Fact Sheet
+*   [Info](/en/events/2008/kansascity08/grand-prixkansas-city): Fact Sheet
 
     *by Event Coverage Staff*
 

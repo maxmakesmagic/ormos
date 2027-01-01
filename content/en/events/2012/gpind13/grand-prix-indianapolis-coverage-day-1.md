@@ -142,7 +142,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2012/03-06-grand-prix-indianapolis-event-information): Fact Sheet
+    [Info](/en/events/2012/indianapolis12/grand-prix-indianapolis-event-information): Fact Sheet
 
 ## Saturday, 1:30 p.m. – Sealed Deck Building Exercise #1: The Pool
 

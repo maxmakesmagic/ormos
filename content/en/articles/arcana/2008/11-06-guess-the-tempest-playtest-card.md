@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-06-04 07:29:23+00'
   capture_id: 351081
   wayback_url: https://web.archive.org/web/20090604072923id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1715
+  sha256: 0ab93f231cd930726c24f83851152cccadbb0847dd794812c6c2966c2f41c18f
+- document_id: z7a62c41
+  url: https://magic.wizards.com/en/articles/archive/feature/guess-tempest-playtest-card-2008-11-06
+  page_key: magic.wizards.com/en/articles/archive/feature/guess-tempest-playtest-card-2008-11-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 11:02:17+00'
+  capture_id: 633466
+  wayback_url: https://web.archive.org/web/20211206110217id_/https://magic.wizards.com/en/articles/archive/feature/guess-tempest-playtest-card-2008-11-06
+  sha256: 83b8e390c10d64a110fcd91acfa7296145e474ed104887ed6de6e46212b1139b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 11w73ptc

@@ -82,7 +82,7 @@ render_recovery: []
 
 [![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/vi/KVbPX77lv_s/0.jpg)](#)
 
-*   [Yokohama Video Archive](/en/articles/event-coverage/2007/04-19-pro-tour-yokohama-video)
+*   [Yokohama Video Archive](/en/events/2007/ptyok07/pro-tour-yokohama-video)
 *   [Wizards of the Coast on YouTube.com](http://www.youtube.com/profile?user=wizardsmtg)
 
 ## TOP 8 DOWNLOADS

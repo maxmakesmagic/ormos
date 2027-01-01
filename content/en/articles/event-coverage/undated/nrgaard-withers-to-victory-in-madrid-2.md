@@ -154,7 +154,7 @@ Martin Bermejo, Daniel M 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](/en/articles/feature/2007/12-04-factsheet-tournament-information): Fact Sheet
+*   [Info](/en/events/2007/madrid08/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

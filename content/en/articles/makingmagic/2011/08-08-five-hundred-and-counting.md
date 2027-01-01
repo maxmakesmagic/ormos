@@ -216,7 +216,7 @@ The main purpose of this column was to explain what was going on with *Rise of t
 
 ![](https://i.ormos.uk/4c/1e/4c1e23d417f2cb5dc4b04b8a05567969e6227f956fc81d4705174508c83a10d8.jpg)  
 
-**Week #416 (December 14, 2009) – "[The Revenge of Mons](/en/articles/makingmagic/2009/12-14-the-revenge-of-mons-2)"**
+**Week #416 (December 14, 2009) – "[The Revenge of Mons](/en/articles/makingmagic/2009/12-14-the-revenge-of-mons)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 

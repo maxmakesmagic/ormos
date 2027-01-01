@@ -176,7 +176,7 @@ Ryan Young Hao-Wei, 2-1
     [Day 1 Blog](https://web.archive.org/web/20220526070648/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-kuala-lumpur-2014-day-1-coverage-2014-01-25)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2013/12-07-grand-prix-kuala-lumpur-event-information-2): Fact Sheet
+    [Info](/en/articles/feature/2013/12-07-grand-prix-kuala-lumpur-event-information): Fact Sheet
 
 ## INFORMATION
 

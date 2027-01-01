@@ -3,7 +3,7 @@ id: bkfckdkp
 kind: event
 lang: en
 title: Round 7 Standings
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand7
     captured_at: '2014-01-03 00:22:10+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-06-16
+    lang_detected: en
+    capture_id: 563599
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-06-16
+    captured_at: '2022-05-25 04:13:26+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: bkfckdkp
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand7
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:22:10+00'
   capture_id: 1093646
   wayback_url: https://web.archive.org/web/20140103002210id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand7
+  sha256: 3ae1af6e1ee91b7851e0b4f0d9c52fa209f983af898f8fca99e041c6d67e14ec
+- document_id: hccebkgp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:13:26+00'
+  capture_id: 563599
+  wayback_url: https://web.archive.org/web/20220525041326id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2006-06-16
+  sha256: c3d397af80c079aa7829bcc615a84cb972911512c7ba56d1ad63b297e9b939ca
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bkfckdkp

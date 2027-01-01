@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-03 22:48:22+00'
   capture_id: 532246
   wayback_url: https://web.archive.org/web/20131203224822id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video5
+  sha256: 73e4e0c5c68ae4f9ff8f9fdd64eb4501d28befc70ed4379b08419651dff1d39d
+- document_id: rjtystny
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-lucky-charms-deck-tech-david-sharfman-2013-02-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-lucky-charms-deck-tech-david-sharfman-2013-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 03:25:54+00'
+  capture_id: 597173
+  wayback_url: https://web.archive.org/web/20210503032554id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-lucky-charms-deck-tech-david-sharfman-2013-02-15
+  sha256: 6d503b5c44094ed95bd5e5034b23f88140cc6d0694899b3d0af2641c74374273
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: agnrkc7w

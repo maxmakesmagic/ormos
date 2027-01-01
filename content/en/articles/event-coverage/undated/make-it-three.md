@@ -151,7 +151,7 @@ Makihito Mihara, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/04-02-grand-prixsendai-event-information): Fact Sheet
+    [Info](/en/events/2010/sendai10/grand-prixsendai-event-information): Fact Sheet
 
 ## INFORMATION
 

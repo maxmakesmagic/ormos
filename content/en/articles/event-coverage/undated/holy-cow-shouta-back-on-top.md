@@ -162,7 +162,7 @@ Makihito Mihara, 2-0
     [Day 1](/en/articles/event-coverage/2011/04-23-grand-prix-kobe-day-1-coverage): Complete Coverage
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2011/02-02-grand-prix-kobe-event-information): Fact Sheet
+    [Info](/en/events/2011/kobe11/grand-prix-kobe-event-information): Fact Sheet
 
 ## INFORMATION
 

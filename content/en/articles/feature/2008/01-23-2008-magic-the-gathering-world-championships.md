@@ -154,7 +154,7 @@ Take part in a once-in-a-lifetime opportunity to hear from the minds behind the 
 
 Dive in to volumes of **Magic** history by reading in-depth coverage from past World Championships.
 
-*   [2007](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2): Peleg, Swiss Take Home World Titles
+*   [2007](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds): Peleg, Swiss Take Home World Titles
 *   [2006](https://web.archive.org/web/20080123000000/https://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions): Mihara, Dutch Crowned World Champions
 *   [2005](https://web.archive.org/web/20080123000000/https://magic.wizards.com/en/events/coverage/worlds-2005-japans-crowning-achievement): Japan's Crowning Achievement
 *   [2003-04](https://web.archive.org/web/20080123000000/https://magic.wizards.com/en/events/coverage/nuijten-nassif-dominate-worlds): Nuijten, Nassif dominate Worlds

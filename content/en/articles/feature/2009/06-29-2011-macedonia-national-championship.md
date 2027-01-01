@@ -49,6 +49,16 @@ sources:
   captured_at: '2021-10-19 08:57:35+00'
   capture_id: 600734
   wayback_url: https://web.archive.org/web/20211019085735id_/https://magic.wizards.com/en/articles/archive/feature/2011-macedonia-national-championship-2009-06-29
+  sha256: d965a50e52eb77c04f29ead707e39820b33fe78cab3e0d7a0943e6e5fa25e7ba
+- document_id: g09242m2
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/macedonia
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/macedonia
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 21:24:23+00'
+  capture_id: 4007314
+  wayback_url: https://web.archive.org/web/20130615212423id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/macedonia
+  sha256: 53ed2880b13bf7e181333bf273ef9930ba4f32134218b08a5a29b38005bdfb47
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zykrx6rs
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Macedonia National Championship is open to all citi
 
 ### Contact information
 
-**Email**: contact@goblingames.com.mk  
+**Email**: <a href="mailto:" data-archived-email="contact@goblingames.com.mk">contact@goblingames.com.mk</a>
 **Telephone**: +38971331133  
 **Website**: [www.goblingames.com.mk](http://www.goblingames.com.mk/) 
 

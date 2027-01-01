@@ -52,6 +52,16 @@ sources:
   captured_at: '2013-06-24 16:07:59+00'
   capture_id: 592711
   wayback_url: https://web.archive.org/web/20130624160759id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/219c
+  sha256: cb84e0b310164b2ce13f979e427c87844fe136ecb19ebd87546e2f7617a6f6b0
+- document_id: v73wkjwb
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-episode-8-2012-11-02
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-episode-8-2012-11-02
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 01:35:05+00'
+  capture_id: 935255
+  wayback_url: https://web.archive.org/web/20221003013505id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-episode-8-2012-11-02
+  sha256: 2d8575a0899505c6891f84c7794d041a34bd6b5efd44451fb4a25ebc8b48d38e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5trncpv3

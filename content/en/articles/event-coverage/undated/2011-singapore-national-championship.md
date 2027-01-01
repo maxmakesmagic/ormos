@@ -6,7 +6,9 @@ title: 2011 Singapore National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/singapore
     captured_at: '2013-06-15 22:27:41+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-singapore-national-championship-2009-04-27-0
+    lang_detected: en
+    capture_id: 600776
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-singapore-national-championship-2009-04-27-0
+    captured_at: '2021-10-22 21:46:27+00'
+    rule: drupal.div_author
 sources:
 - document_id: r8ygx9ds
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/singapore
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:27:41+00'
   capture_id: 4007722
   wayback_url: https://web.archive.org/web/20130615222741id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/singapore
+  sha256: 9995e26f545ef3bfc0675c517cb89fd239e085d569755116a3b421c10c17555e
+- document_id: vnhmzwpa
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-singapore-national-championship-2009-04-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-singapore-national-championship-2009-04-27-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 21:46:27+00'
+  capture_id: 600776
+  wayback_url: https://web.archive.org/web/20211022214627id_/https://magic.wizards.com/en/articles/archive/feature/2011-singapore-national-championship-2009-04-27-0
+  sha256: ea77196e12cf14be0ab2b7c98596cae0e4f2bf145bfbf302054656b1b1c8a08f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r8ygx9ds

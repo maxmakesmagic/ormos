@@ -198,7 +198,7 @@ Madison Jonas, 2-1
     [Day 1 Blog](/en/articles/event-coverage/2013/06-22-coverage-of-grand-prix-las-vegas-day-1)
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2013/06-03-grand-prix-las-vegas-event-information): Fact Sheet
+    [Info](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information): Fact Sheet
 
 ## INFORMATION
 

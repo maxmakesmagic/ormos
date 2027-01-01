@@ -6,7 +6,9 @@ title: 2011 Ukraine National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/ukraine
     captured_at: '2013-06-15 20:48:05+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-ukraine-national-championship-2009-04-27
+    lang_detected: en
+    capture_id: 600789
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-ukraine-national-championship-2009-04-27
+    captured_at: '2022-05-26 11:56:41+00'
+    rule: drupal.div_author
 sources:
 - document_id: 9he5bnd8
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/ukraine
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 20:48:05+00'
   capture_id: 4008016
   wayback_url: https://web.archive.org/web/20130615204805id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/ukraine
+  sha256: 1271ca58f257af595ed2673c80f5e67863e4a53f8fae9e41f9ab47cb999d17f1
+- document_id: k3etwmrq
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-ukraine-national-championship-2009-04-27
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-ukraine-national-championship-2009-04-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 11:56:41+00'
+  capture_id: 600789
+  wayback_url: https://web.archive.org/web/20220526115641id_/https://magic.wizards.com/en/articles/archive/feature/2011-ukraine-national-championship-2009-04-27
+  sha256: 8922f96095e1c3b6197341174305ab6dce243ef9e096b51455783a503efb730c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9he5bnd8

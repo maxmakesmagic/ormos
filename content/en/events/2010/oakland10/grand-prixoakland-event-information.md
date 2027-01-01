@@ -6,7 +6,9 @@ title: Grand Prix–Oakland Event Information
 published: '2010-01-06'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: oakland10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/oakland10
     captured_at: '2013-06-28 14:47:03+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93oakland-event-information-2010-01-06
+    lang_detected: en
+    capture_id: 629120
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93oakland-event-information-2010-01-06
+    captured_at: '2022-09-30 01:33:28+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0wg9b8wt
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/oakland10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-28 14:47:03+00'
   capture_id: 4010066
   wayback_url: https://web.archive.org/web/20130628144703id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/oakland10
+  sha256: cbccf16a8808cbf168332182d1dd13af21501aac764c0cd6a303011a2e3b5301
 - document_id: 0wg9b8wt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/oakland10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/oakland10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2011-09-13 17:12:55+00'
   capture_id: 816458
   wayback_url: https://web.archive.org/web/20110913171255id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/oakland10
+- document_id: epwzkgm9
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93oakland-event-information-2010-01-06
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93oakland-event-information-2010-01-06
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 01:33:28+00'
+  capture_id: 629120
+  wayback_url: https://web.archive.org/web/20220930013328id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93oakland-event-information-2010-01-06
+  sha256: 5965af896cea895add150f942a9703c5cfc7eaf8fd3780e180326b3cff2cb253
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0wg9b8wt

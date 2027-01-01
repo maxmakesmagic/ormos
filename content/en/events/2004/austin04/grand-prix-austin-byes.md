@@ -3,10 +3,12 @@ id: 3qy6nnz6
 kind: event
 lang: en
 title: Grand Prix Austin Byes
-published: null
+published: '2004-08-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: austin04
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=grandprix/austin04/byes
     captured_at: '2004-10-26 21:36:11+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+    lang_detected: en
+    capture_id: 629278
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+    captured_at: '2021-10-26 10:01:06+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+    lang_detected: en
+    capture_id: 629278
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+    captured_at: '2021-10-26 10:01:06+00'
+    rule: drupal.div_author
 sources:
 - document_id: 3qy6nnz6
   url: http://www.wizards.com/default.asp?x=grandprix/austin04/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2004-10-26 21:36:11+00'
   capture_id: 1784409
   wayback_url: https://web.archive.org/web/20041026213611id_/http://www.wizards.com/default.asp?x=grandprix/austin04/byes
+  sha256: 1b9e90ef712a6f5ae8c754a9ac717b2cefa8cdf15fd8473c604d1cf8c62027ce
+- document_id: 9p9z0ev9
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 10:01:06+00'
+  capture_id: 629278
+  wayback_url: https://web.archive.org/web/20211026100106id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-byes-2004-08-24
+  sha256: 976441b10527dd0b84142dffe4c7c24fb9c7e5db3e11a5a97d63eb091429e03d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3qy6nnz6

@@ -245,7 +245,7 @@ The [Pro Tour *Magic Origins*](/en/articles/event-coverage/undated/pro-tour-magi
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=fBChU1uVkhM">Pro Tour Shadows over Innistrad Open House: Transformational Moments</a>
 
-We go three for three on repeat archetypes with [Pro Tour Geneva Champion](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making) Mike Hron playing Bant Company to a 7-3 finish in Standard with a 5-1 record in Limited. You may recall Mike Hron recently winning a Team Limited Grand Prix alongside his Team Ultra PRO teammates Rich Hoaen and Justin Cohen, but he does not pursue *Magic* full-time, which may explain why he chose to run the more established Bant archetype over the Black-Green Aristocrats deck that landed in the Top 8 in the hands of Luis Scott-Vargas.
+We go three for three on repeat archetypes with [Pro Tour Geneva Champion](/en/events/2007/ptgen07/hrons-victory-years-in-the-making) Mike Hron playing Bant Company to a 7-3 finish in Standard with a 5-1 record in Limited. You may recall Mike Hron recently winning a Team Limited Grand Prix alongside his Team Ultra PRO teammates Rich Hoaen and Justin Cohen, but he does not pursue *Magic* full-time, which may explain why he chose to run the more established Bant archetype over the Black-Green Aristocrats deck that landed in the Top 8 in the hands of Luis Scott-Vargas.
 
 Mike Hron's tournament was a tale of two very different days. He squeaked into Day Two with all four of his losses already on his record. On Saturday he would not drop a match. He was perfect in Draft and then went 5-0 in Standard, dropping every single person he played deeper and deeper in the standings as he clawed his way back to the top tables.
 

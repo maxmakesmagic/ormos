@@ -102,7 +102,7 @@ Chan now gets to create his own **Magic** card, to be included in an upcoming se
 
     *by Event Coverage Staff*
 
-*   [Thursday Blog Archive](/en/articles/event-coverage/2007/10-19-2007-magic-invitational-blog): Get into the Cube, Hoaen on Hoaen, Rosewater Speaks, and Much More!
+*   [Thursday Blog Archive](/en/events/2007/mi07/2007-magic-invitational-blog-2): Get into the Cube, Hoaen on Hoaen, Rosewater Speaks, and Much More!
 
     *by Event Coverage Staff*
 

@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 19:03:05+00'
   capture_id: 524137
   wayback_url: https://web.archive.org/web/20140307190305id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video3
+  sha256: b0b3b083a508cf8509fb12203079944b9e648b59e3c462474cccecedb48b8baa
+- document_id: 5pqzvd4z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-fantasy-pro-tour-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-preview-fantasy-pro-tour-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 22:42:53+00'
+  capture_id: 597380
+  wayback_url: https://web.archive.org/web/20220814224253id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-fantasy-pro-tour-2012-05-11
+  sha256: 2397480663b0df1315552a7ec61d6557bdaaaee8729fc2769546d386ae93a7d8
+- document_id: 5pqzvd4z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-fantasy-pro-tour-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-preview-fantasy-pro-tour-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 06:01:04+00'
+  capture_id: 597385
+  wayback_url: https://web.archive.org/web/20211207060104id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-preview-fantasy-pro-tour-2012-05-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rhtq4szf

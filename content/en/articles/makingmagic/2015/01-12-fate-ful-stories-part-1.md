@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-01-23 01:09:13+00'
   capture_id: 879492
   wayback_url: https://web.archive.org/web/20220123010913id_/https://magic.wizards.com/en/articles/archive/making-magic/fate-ful-stories-part-1-2015-01-12
+  sha256: 8ee370145b04b4b91dddb65621fe71494231f2eb754d840ce551471aab847cb1
+- document_id: wwc206p6
+  url: http://magic.wizards.com/en/articles/archive/making-magic/fate-ful-stories-part-1-2014-01-12
+  page_key: magic.wizards.com/en/articles/archive/making-magic/fate-ful-stories-part-1-2014-01-12
+  lang: en
+  template: drupal
+  captured_at: '2015-01-18 05:01:20+00'
+  capture_id: 879436
+  wayback_url: https://web.archive.org/web/20150118050120id_/http://magic.wizards.com/en/articles/archive/making-magic/fate-ful-stories-part-1-2014-01-12
+  sha256: 43754c7d9d60e8b64e2bd5b26577186e8504edbc4480addc3b22272a85825480
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: n1fcftqs

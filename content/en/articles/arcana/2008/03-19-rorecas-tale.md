@@ -43,6 +43,7 @@ sources:
   captured_at: '2022-06-30 14:44:39+00'
   capture_id: 1151277
   wayback_url: https://web.archive.org/web/20220630144439id_/https://magic.wizards.com/en/articles/archive/rorecas-tale-2008-03-19
+  sha256: 07d1a9860734c9f830bad4bf4e703386b271f31dee290ba9aec6596bb1600200
 - document_id: wdffpvdr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1550
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1550
@@ -60,6 +61,15 @@ sources:
   captured_at: '2008-05-01 01:36:34+00'
   capture_id: 1858836
   wayback_url: https://web.archive.org/web/20080501013634id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1550
+- document_id: 91mtakyk
+  url: https://magic.wizards.com/en/news/feature/rorecas-tale-2008-03-19
+  page_key: magic.wizards.com/en/news/feature/rorecas-tale-2008-03-19
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:11:33+00'
+  capture_id: 191910
+  wayback_url: https://web.archive.org/web/20240518041133id_/https://magic.wizards.com/en/news/feature/rorecas-tale-2008-03-19
+  sha256: e2be83405f387d2ef03b2236c386b2093e83aeff97941ac1c363bf5d0e33d61f
 source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bmkpkzmw

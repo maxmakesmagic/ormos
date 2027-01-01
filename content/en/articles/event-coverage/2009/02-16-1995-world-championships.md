@@ -61,6 +61,6 @@ It took place in August 1995 at the Sea-Tac Red Lion. Players from nineteen nati
 
 *   [Report from the *Duelist* Companion](/en/articles/feature/2009/02-16-alexander-blumke-becomes-1995-magic-world-champion)
 
-*   [Championship Rules Challenge](/en/articles/feature/2009/02-16-championship-rules-challenge-2) (rules quiz from 1995)
+*   [Championship Rules Challenge](/en/articles/feature/2009/02-16-championship-rules-challenge) (rules quiz from 1995)
 
 *   [Some of the decklists](/en/articles/feature/2009/02-16-1995-world-championship-top-4-decks) (and a puzzle!)

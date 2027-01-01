@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-03 23:06:41+00'
   capture_id: 532182
   wayback_url: https://web.archive.org/web/20131203230641id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video13
+  sha256: 2c59b14eb9952b884c8ef54cfef1bdd12907334212ab48bfbc1c9d7aa6419824
+- document_id: myg9t7wr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-ive-got-feeling-deck-tech-denniz-rachid-2013-02-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-ive-got-feeling-deck-tech-denniz-rachid-2013-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:59:06+00'
+  capture_id: 594025
+  wayback_url: https://web.archive.org/web/20220118205906id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-ive-got-feeling-deck-tech-denniz-rachid-2013-02-16
+  sha256: 610b84d63b074fda4a5a8778c5e76197edbb19d1092eccd6925fc020a2bdd5ff
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: t8s07gt1

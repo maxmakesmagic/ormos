@@ -6,7 +6,9 @@ title: 'Video Deck Tech: HippoBlade with Caleb Durward'
 published: '2012-02-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt6
     captured_at: '2013-07-02 00:35:39+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+    lang_detected: en
+    capture_id: 1128774
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+    captured_at: '2022-08-10 08:55:07+00'
+    rule: drupal.div_author
 sources:
 - document_id: m5tdfwpd
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt6
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-02 00:35:39+00'
   capture_id: 530259
   wayback_url: https://web.archive.org/web/20130702003539id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt6
+  sha256: 1569b295f9baa74fef2939f03b2a5ea8b3b1a5f98eb8ea8104d682e93649b558
+- document_id: fdwjvgv9
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 08:55:07+00'
+  capture_id: 1128774
+  wayback_url: https://web.archive.org/web/20220810085507id_/https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+  sha256: 7e3371481694d0d0dcabf2e44cdf0d2879c51c5a5fd0ad79006905244ee4819e
+- document_id: mbj252wd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 09:30:18+00'
+  capture_id: 594017
+  wayback_url: https://web.archive.org/web/20220523093018id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-hippoblade-caleb-durward-2012-02-11
+  sha256: ad9da8b083a2faa15892fad1b5b097cbd14597f374104c2be89c27fea5c2bbf1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m5tdfwpd

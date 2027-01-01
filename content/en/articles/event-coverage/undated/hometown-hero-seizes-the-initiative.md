@@ -152,7 +152,7 @@ Follow live streaming video coverage of Grand Prix–Toronto at ggslive.com with
     [Day 1](/en/articles/event-coverage/2010/10-23-complete-day-1-coverage): Complete Coverage
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2010/07-23-grand-prixtoronto-event-information): Fact Sheet
+    [Info](/en/events/2010/toronto10/grand-prixtoronto-event-information): Fact Sheet
 
 ## INFORMATION
 

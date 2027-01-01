@@ -6,7 +6,9 @@ title: Grand Prix–Toronto Event Information
 published: '2010-07-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: toronto10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/toronto10
     captured_at: '2013-07-03 05:27:10+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93toronto-event-information-2010-07-23
+    lang_detected: en
+    capture_id: 629171
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93toronto-event-information-2010-07-23
+    captured_at: '2022-05-17 05:29:19+00'
+    rule: drupal.div_author
 sources:
 - document_id: 68bxrfpv
   url: https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/toronto10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-03 05:27:10+00'
   capture_id: 4003558
   wayback_url: https://web.archive.org/web/20130703052710id_/https://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/toronto10
+  sha256: 1ab56677824906a0871f08da129bceb1bdc02a76f5167c3dbea8596d1ba78f10
 - document_id: 68bxrfpv
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/toronto10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/toronto10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-02 10:55:41+00'
   capture_id: 721930
   wayback_url: https://web.archive.org/web/20130702105541id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/toronto10
+- document_id: 0413f97m
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93toronto-event-information-2010-07-23
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93toronto-event-information-2010-07-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 05:29:19+00'
+  capture_id: 629171
+  wayback_url: https://web.archive.org/web/20220517052919id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93toronto-event-information-2010-07-23
+  sha256: 6137750c35c04ed1d91293022279c68d0ce4c4d192159a194c9fe25fafd4ceb4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 68bxrfpv

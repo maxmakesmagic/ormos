@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-03-07 19:02:51+00'
   capture_id: 524152
   wayback_url: https://web.archive.org/web/20140307190251id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video6
+  sha256: 4df062dda82edef83e090d9f13bbf93d05b36c0a5f2cb23f871229e36f2a281f
+- document_id: js9n7mm1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/inside-rd-story-avacyn-restored-2012-05-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/inside-rd-story-avacyn-restored-2012-05-11
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 23:42:37+00'
+  capture_id: 437921
+  wayback_url: https://web.archive.org/web/20211205234237id_/https://magic.wizards.com/en/articles/archive/event-coverage/inside-rd-story-avacyn-restored-2012-05-11
+  sha256: 51c884f08102f07645881b55faefc49d684dec0fcb59638fb5c30b2158c35df6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hj8nxz28

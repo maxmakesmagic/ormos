@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-05-01 07:53:43+00'
   capture_id: 333432
   wayback_url: https://web.archive.org/web/20140501075343id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1044
+  sha256: 698fd2267a1d7a3896249c2a309ed0b203d31db59a8017527bec2cfccec1dc1b
+- document_id: 75x7nt21
+  url: https://magic.wizards.com/en/articles/archive/feature/whats-gem-2012-08-23
+  page_key: magic.wizards.com/en/articles/archive/feature/whats-gem-2012-08-23
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 20:23:58+00'
+  capture_id: 692135
+  wayback_url: https://web.archive.org/web/20220930202358id_/https://magic.wizards.com/en/articles/archive/feature/whats-gem-2012-08-23
+  sha256: 6078cf4d23051fe7d34071f0c01adf0f43b57d0252ccdd0fb725adf173b64bf0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e5s7yk7c

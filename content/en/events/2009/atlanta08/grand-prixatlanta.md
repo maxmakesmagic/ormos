@@ -3,10 +3,12 @@ id: mfzawv2z
 kind: event
 lang: en
 title: Grand Prix–Atlanta
-published: null
+published: '2008-10-14'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: atlanta08
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: http://wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/atlanta08&dcmp=ILC-MTGFPEV
     captured_at: '2013-10-19 20:16:21+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+    lang_detected: en
+    capture_id: 629012
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+    captured_at: '2021-10-17 23:02:16+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: mfzawv2z
   url: http://wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/atlanta08&dcmp=ILC-MTGFPEV
@@ -33,43 +42,43 @@ sources:
   captured_at: '2013-10-19 20:16:21+00'
   capture_id: 3996517
   wayback_url: https://web.archive.org/web/20131019201621id_/http://wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/atlanta08&dcmp=ILC-MTGFPEV
+  sha256: 79c8ce90fb3f9db5a08f6428bce1c955c60827bea953c213fbdc019bee727c5d
+- document_id: 68hjj0n3
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 23:02:16+00'
+  capture_id: 629012
+  wayback_url: https://web.archive.org/web/20211017230216id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+  sha256: 00484225e37460cbfd50e992ce9956d8a0ce96b4493d62cccd1e397ba2db9df4
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: mfzawv2z
-  capture_id: 3996517
-  url: http://wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/atlanta08&dcmp=ILC-MTGFPEV
-  wayback_url: https://web.archive.org/web/20131019201621id_/http://wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/atlanta08&dcmp=ILC-MTGFPEV
-  captured_at: '2013-10-19 20:16:21+00'
-  template: aspx
-  sha256: 79c8ce90fb3f9db5a08f6428bce1c955c60827bea953c213fbdc019bee727c5d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Narcomoeba
-  - Battlegrace Angel
-  - Counterspell
-  - Ancestral Recall
-  occurrences: 4
+  document_id: 68hjj0n3
+  capture_id: 629012
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+  wayback_url: https://web.archive.org/web/20211017230216id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93atlanta-2008-10-14
+  captured_at: '2021-10-17 23:02:16+00'
+  template: drupal
+  sha256: 00484225e37460cbfd50e992ce9956d8a0ce96b4493d62cccd1e397ba2db9df4
+render_recovery: []
 ---
-![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg "Grand Prix")
+![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 ### Pro Tour–Kyoto Qualifier  
  November 14th-16th
 
-**The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring $30,000 in cash prizes, invitations to the Pro Tour™ for the top 16 finishers, and exclusive foil promo cards for participants.** 
+**The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring $30,000 in cash prizes, invitations to the Pro Tour™ for the top 16 finishers, and exclusive foil promo cards for participants.**
 
 Atlanta ... the possibilities are endless. Experience a diverse and thriving cultural scene at the city's many theaters, museums, galleries, concert halls and other attractions. To enjoy Atlanta's present, one must experience the city's past. From Atlanta's role in the Civil War to the 1996 Centennial Olympic Games, Atlanta's historical attractions promise a day filled with education and entertainment. Atlanta is accessible with 80 percent of the United States' population within a two-hour flight of the city. Have your fun in and out of the tournament scene!
 
-**Grand Prix—Atlanta is presented by Unity Entertainment & Wizards of the Coast.** 
+**Grand Prix—Atlanta is presented by Unity Entertainment & Wizards of the Coast.**
 
 ### Tournament Location
 
- **[Georgia International Conference Center](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.gicc.com/&origin=)**  
- **2000 Convention Center Concourse**  
- **College Park, Georgia 30337** 
+**[Georgia International Conference Center](http://www.gicc.com/)**
+**2000 Convention Center Concourse**
+**College Park, Georgia 30337**
 
 ### Tournament Schedule
 
@@ -80,11 +89,11 @@ Atlanta ... the possibilities are endless. Experience a diverse and thriving cul
 
 ### Hotels
 
-**Unity Entertainment** has partnered with the Atlanta Airport Marriott to host our players at an amazing rate of $89 a night. To make reservations, please follow [this link directly to our group reservation page](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.marriott.com/hotels/travel/ATLAP?groupCode=CLGCLGA&app=resvlink&fromDate=11/13/08&toDate=11/17/08%20&origin=). 
+**Unity Entertainment** has partnered with the Atlanta Airport Marriott to host our players at an amazing rate of $89 a night. To make reservations, please follow [this link directly to our group reservation page](http://www.marriott.com/hotels/travel/ATLAP?groupCode=CLGCLGA&app=resvlink&fromDate=11/13/08&toDate=11/17/08%20).
 
 There is a complimentary shuttle that runs from the Atlanta-Hartsfield-Jackson International Airport to the hotel every 15 minutes during the day and every 30 minutes from midnight to 5AM.
 
-The hotel is [just under a mile and a half away from the Georgia International Conference Center](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.mapquest.com/mq/9-Xd15I*rX&origin=) so it is not out of the realm of possibility to walk to the venue or alternately a cab can be taken from the hotel for about $7.
+The hotel is [just under a mile and a half away from the Georgia International Conference Center](http://www.mapquest.com/mq/9-Xd15I*rX) so it is not out of the realm of possibility to walk to the venue or alternately a cab can be taken from the hotel for about $7.
 
 ### Entry Fee
 
@@ -129,8 +138,8 @@ If you wish to volunteer as a judge at Grand Prix– Atlanta, please contact:
 
 Erik Mock  
  Event Manager  
-<a href="mailto:" data-archived-email="UnityErik@earthlink.net">UnityErik@earthlink.net</a>\
-[www.UnityEntertainment.net](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.UnityEntertainment.net&origin=)  
+<a href="mailto:" data-archived-email="UnityErik@earthlink.net">UnityErik@earthlink.net</a>
+[www.UnityEntertainment.net](http://www.unityentertainment.net/)
  352-404-9500
 
 ### Notes
@@ -153,27 +162,24 @@ In the event that a player who wins an invitation to a Pro Tour stop at a Grand 
 *   All prizes are in U.S. Dollars.
     *Main Tournament Prize Schedule*
 
-    <table><tbody><tr><td><b>Finish</b></td><td><b>Prize</b></td><td><b>Pro Points</b></td></tr><tr><td>1</td><td>$3,500</td><td>8</td></tr><tr><td>2</td><td>$2,300</td><td>6</td></tr><tr><td>3-4</td><td>$1,500</td><td>5</td></tr><tr><td>5-8</td><td>$1,000</td><td>4</td></tr><tr><td>9-12</td><td>$600</td><td>3</td></tr><tr><td>13-16</td><td>$500</td><td>3</td></tr><tr><td>17-32</td><td>$400</td><td>2</td></tr><tr><td>33-64</td><td>$200</td><td>1</td></tr><tr><td colspan="3"><b>Total: $30,000</b></td></tr></tbody></table>
+    <table><tbody><tr><td><b>Finish</b></td><td><b>Prize</b></td><td><b>Pro Points</b></td>&#10;							</tr><tr><td>1</td><td>$3,500</td><td>8</td>&#10;							</tr><tr><td>2</td><td>$2,300</td><td>6</td>&#10;							</tr><tr><td>3-4</td><td>$1,500</td><td>5</td>&#10;							</tr><tr><td>5-8</td><td>$1,000</td><td>4</td>&#10;							</tr><tr><td>9-12</td><td>$600</td><td>3</td>&#10;							</tr><tr><td>13-16</td><td>$500</td><td>3</td>&#10;							</tr><tr><td>17-32</td><td>$400</td><td>2</td>&#10;							</tr><tr><td>33-64</td><td>$200</td><td>1</td>&#10;							</tr><tr><td colspan="3"><b>Total: $30,000</b></td>&#10;							</tr></tbody></table>
 
 ### Tournament Byes (Byes are not cumulative throughout the season or year)
 
 Byes will be given to players in the Grand Prix based on the following criteria:
 
->  ***Third-Round Byes***  
->  
+> ***Third-Round Byes***
 > 
 > *   Players with a Players Club level of 4 or higher
 > *   DCI players with a Limited rating of 2000 or higher. Byes do not pass down under any circumstances. Byes are based on the player's DCI Limited rating on the Wednesday before the Grand Prix.
 > *   Winners of Grand Prix– Atlanta Trials
 > 
->  ***Second-Round Byes***  
->  
+> ***Second-Round Byes***
 > 
 > *   Players with a Players Club level of 2 or 3
 > *   DCI players with a Limited rating of 1900 or higher. Byes do not pass down under any circumstances. Byes are based on the player's DCI Limited rating on the Wednesday before the Grand Prix.
 > 
->  ***First-Round Byes***  
->  
+> ***First-Round Byes***
 > 
 > *   Players with a Players Club level of 1
 > *   DCI players with a Limited rating of 1800 or higher. Byes do not pass down under any circumstances. Byes are based on the player's DCI Limited rating on the Wednesday before the Grand Prix.
@@ -200,17 +206,16 @@ Sunday, November 16th
 
 A complete list of public events being offered to include Type 2, Legacy and more for players at Grand Prix– Atlanta will be continually updated and available at:
 
-[www.UnityEntertainment.info](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.UnityEntertainment.info&origin=) 
+[www.UnityEntertainment.info](http://www.unityentertainment.info/)
 
 ### Artists
 
 We are proud to announce that we have convinced Mark Poole and Matt Stewart to come down to meet you at this event. 
 
-Matt is relatively new to the Magic scene, creating pieces since *Future Sight* for cards like Narcomoeba and Battlegrace Angel. You can find a list of all of the cards he has done at [Gatherer](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/gatherer/index.aspx?term=matt%20stewart&Field_Artist=on&setfilter=All%20sets). 
+Matt is relatively new to the Magic scene, creating pieces since *Future Sight* for cards like [Narcomoeba](https://web.archive.org/web/20081014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) and [Battlegrace Angel](https://web.archive.org/web/20081014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrace+Angel). You can find a list of all of the cards he has done at [Gatherer](https://web.archive.org/web/20081014000000/http://ww2.wizards.com/gatherer/index.aspx?term=matt%20stewart&Field_Artist=on&setfilter=All%20sets).
 
-Mark is more of a veteran to us cardboard slingers with old favorites like Counterspell and Ancestral Recall. You can find a [list of Mark's cards at Gatherer](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/gatherer/index.aspx?term=mark%20poole&Field_Artist=on&setfilter=All%20sets) as well.
+Mark is more of a veteran to us cardboard slingers with old favorites like [Counterspell](https://web.archive.org/web/20081014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and [Ancestral Recall](https://web.archive.org/web/20081014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall). You can find a [list of Mark's cards at Gatherer](https://web.archive.org/web/20081014000000/http://ww2.wizards.com/gatherer/index.aspx?term=mark%20poole&Field_Artist=on&setfilter=All%20sets) as well.
 
 **Registration Information**  
- 
 
 *   Players who want more specific local tournament should call Unity Entertainment @ 352-404-9500.

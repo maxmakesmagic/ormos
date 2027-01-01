@@ -335,7 +335,7 @@ I feel like every time I write one of these columns, Dan Jordan's name is going 
 
   
 
-If you want to see how this deck works, two-time Grand Prix Champion Shahar Shenhar (who posted a Top 64 finish) did a [Deck Tech](/en/articles/event-coverage/2012/10-19-video-deck-tech-uwr-delver) with Zac Hill early in the weekend featuring a similar build. 
+If you want to see how this deck works, two-time Grand Prix Champion Shahar Shenhar (who posted a Top 64 finish) did a [Deck Tech](/en/events/2012/ptrtr12/video-deck-tech-uwr-delver) with Zac Hill early in the weekend featuring a similar build.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw217_costa_2.jpg)*Matthew Costa* 
 

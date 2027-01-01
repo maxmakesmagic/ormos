@@ -3,7 +3,7 @@ id: nejdtf7r
 kind: event
 lang: en
 title: 'Feature: Rules Mayhem!'
-published: null
+published: '2006-10-21'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob06/feat4
     captured_at: '2014-01-03 00:05:53+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-rules-mayhem-2006-10-21
+    lang_detected: en
+    capture_id: 350397
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-rules-mayhem-2006-10-21
+    captured_at: '2022-08-08 04:11:05+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: nejdtf7r
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob06/feat4
@@ -41,6 +48,16 @@ sources:
   captured_at: '2007-09-09 18:28:01+00'
   capture_id: 2101940
   wayback_url: https://web.archive.org/web/20070909182801id_/http://www.wizards.com/default.asp?x=mtgevent/ptkob06/feat4
+  sha256: d4a4b62f870fa69257060c8818d7a96f914a93833d14fc03cc467239edf27a4b
+- document_id: j1v05h8p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-rules-mayhem-2006-10-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-rules-mayhem-2006-10-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 04:11:05+00'
+  capture_id: 350397
+  wayback_url: https://web.archive.org/web/20220808041105id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-rules-mayhem-2006-10-21
+  sha256: 69b8148d99636d1c265879b1360862674816e1692372778d6c0c7404ad41721c
 source_selection: An alternate source supplies a usable body or more table rows.
 archive_source:
   document_id: nejdtf7r

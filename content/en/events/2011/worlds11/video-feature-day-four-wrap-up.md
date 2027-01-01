@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-12-03 13:52:51+00'
   capture_id: 218321
   wayback_url: https://web.archive.org/web/20131203135251id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/video7&print=true
+  sha256: c7089676fa136bfbf49e0bd9b710e983f45ce1bdb88ff281ba32d374b5220db0
+- document_id: k2fkrgvk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-four-wrap-2011-11-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-four-wrap-2011-11-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 23:39:44+00'
+  capture_id: 596840
+  wayback_url: https://web.archive.org/web/20211026233944id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-four-wrap-2011-11-20
+  sha256: cfb59173d1769580f34803daa82d75b4e111617ac3e87c3c721a9e8262a06100
+- document_id: kv7r7bf4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-four-wrap-2011-11-20-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-four-wrap-2011-11-20-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 06:49:14+00'
+  capture_id: 596843
+  wayback_url: https://web.archive.org/web/20211203064914id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-four-wrap-2011-11-20-0
+  sha256: c6112d1e6dec72ce9384f2a612677fcc056ecd2af5ad9ee236dee8096e53aec0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zgkgsqe2

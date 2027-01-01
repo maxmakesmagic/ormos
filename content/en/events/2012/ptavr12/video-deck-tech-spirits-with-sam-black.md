@@ -40,6 +40,25 @@ sources:
   captured_at: '2014-03-07 19:01:41+00'
   capture_id: 524230
   wayback_url: https://web.archive.org/web/20140307190141id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/videodt7
+  sha256: 300fb95a304a3548c33c46c28751ac321c84b692a6cd09db1957fb5799cb521a
+- document_id: ds9mzt0f
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirits-sam-black-2012-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirits-sam-black-2012-05-12
+  lang: en
+  template: drupal
+  captured_at: '2016-05-25 11:19:07+00'
+  capture_id: 594319
+  wayback_url: https://web.archive.org/web/20160525111907id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirits-sam-black-2012-05-12
+  sha256: 9dc14547ab9a400a906af09a488fd6237ee3c62c47f9e86bf3fd057a0fc9469a
+- document_id: 2pbh0bkh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirits-sam-black-2012-05-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirits-sam-black-2012-05-12-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 21:00:55+00'
+  capture_id: 594326
+  wayback_url: https://web.archive.org/web/20211204210055id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-spirits-sam-black-2012-05-12-0
+  sha256: 28c1e8a986f477f6740fbcc60d9be30c513eba3fc34321a168f2f376f7fac4a3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ztmwvv2n

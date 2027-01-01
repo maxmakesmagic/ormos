@@ -3,10 +3,12 @@ id: 633m9zep
 kind: event
 lang: en
 title: Pro Tour–Amsterdam 2010 Format, Schedule, and Prizes
-published: null
+published: '2010-07-01'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: amsterdam10-format
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-format
     captured_at: '2010-12-30 09:21:57+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+    lang_detected: en
+    capture_id: 657316
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+    captured_at: '2021-06-15 00:37:44+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+    lang_detected: en
+    capture_id: 657316
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+    captured_at: '2021-06-15 00:37:44+00'
+    rule: drupal.div_author
 sources:
 - document_id: 633m9zep
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-format
@@ -33,6 +49,16 @@ sources:
   captured_at: '2010-12-30 09:21:57+00'
   capture_id: 4010364
   wayback_url: https://web.archive.org/web/20101230092157id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-format
+  sha256: bd229a6612ec7833c0858342e93ceaa0d4175eabfe0594ed68a60d093add89f1
+- document_id: 3nmy910b
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+  lang: en
+  template: drupal
+  captured_at: '2021-06-15 00:37:44+00'
+  capture_id: 657316
+  wayback_url: https://web.archive.org/web/20210615003744id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01
+  sha256: 756f5bdd59a75de66573123ad8819e229c2362da09e6ab45648def30658d28f0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 633m9zep

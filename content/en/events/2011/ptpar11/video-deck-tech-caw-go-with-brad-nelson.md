@@ -40,6 +40,33 @@ sources:
   captured_at: '2014-02-19 15:23:40+00'
   capture_id: 539215
   wayback_url: https://web.archive.org/web/20140219152340id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/videodecktech3
+  sha256: 1e2a4af1ea4abf39bf9ef661436199143212dbeeb3d8d2a4052f011799795c5b
+- document_id: zdeqws4b
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 08:47:24+00'
+  capture_id: 593796
+  wayback_url: https://web.archive.org/web/20220626084724id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-09
+  sha256: d90404a834e885ce5c98cc8e469ce57643e06649d9ad89fd2f65f13c0e84198c
+- document_id: zdeqws4b
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-10-0
+  lang: en
+  template: drupal
+  captured_at: '2015-09-10 13:51:18+00'
+  capture_id: 593803
+  wayback_url: https://web.archive.org/web/20150910135118id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-10-0
+- document_id: ne25hb9s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-10-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-10-1
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:37:10+00'
+  capture_id: 593809
+  wayback_url: https://web.archive.org/web/20220128033710id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-caw-go-brad-nelson-2011-02-10-1
+  sha256: ad1ba56faccb422aebe0de5692845c840a4e79794c0d1cf0567fc1a4488e5a3a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yw7ejze4

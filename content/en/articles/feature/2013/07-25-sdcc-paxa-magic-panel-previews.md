@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-02-17 23:27:49+00'
   capture_id: 596049
   wayback_url: https://web.archive.org/web/20140217232749id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/257d
+  sha256: 8d0d5476221baaa83fd075412d91e90612e6e9b7358eb090cd0f64f434ea226b
+- document_id: e1czr0xv
+  url: https://magic.wizards.com/en/articles/archive/making-magic/sdcc-paxa-magic-panel-previews-2013-07-25
+  page_key: magic.wizards.com/en/articles/archive/making-magic/sdcc-paxa-magic-panel-previews-2013-07-25
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 09:05:18+00'
+  capture_id: 907612
+  wayback_url: https://web.archive.org/web/20221004090518id_/https://magic.wizards.com/en/articles/archive/making-magic/sdcc-paxa-magic-panel-previews-2013-07-25
+  sha256: 15428a78383b566fa3d4a3c5388200e220f1fb0373e81e0cb490b884d41aae1e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: py4gy25k

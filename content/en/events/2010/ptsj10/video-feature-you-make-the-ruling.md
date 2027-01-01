@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 05:06:10+00'
   capture_id: 548490
   wayback_url: https://web.archive.org/web/20130702050610id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videojudge
+  sha256: 8d42b56068535b3a9a057cc3da6e6b54d9b15503bb0e48a9bf6935b50535224b
+- document_id: pqkf8d79
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-you-make-ruling-2010-05-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-you-make-ruling-2010-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 00:39:22+00'
+  capture_id: 597359
+  wayback_url: https://web.archive.org/web/20220123003922id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-you-make-ruling-2010-05-29
+  sha256: 6da6e2d0155aa85dc71553e2d00e424456608e41dd9c85d687202218e9af1be4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: apsm5t69

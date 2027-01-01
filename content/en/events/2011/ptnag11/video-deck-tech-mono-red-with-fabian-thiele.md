@@ -40,6 +40,25 @@ sources:
   captured_at: '2013-07-03 16:27:26+00'
   capture_id: 537940
   wayback_url: https://web.archive.org/web/20130703162726id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video12
+  sha256: f956d995310f8603fb970ab611b5b009cb8fc4305a315560d3b3ab6ecb7e8655
+- document_id: w1a1t0sr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-red-fabian-thiele-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-red-fabian-thiele-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 10:58:07+00'
+  capture_id: 594132
+  wayback_url: https://web.archive.org/web/20220815105807id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-red-fabian-thiele-2011-06-11
+  sha256: ffcb60c87102369f90d2a3ae941746ce2e1c82ff6f31dc4964e25a1d4ef5b208
+- document_id: t60v4q2m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-red-fabian-thiele-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-red-fabian-thiele-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 16:06:02+00'
+  capture_id: 594139
+  wayback_url: https://web.archive.org/web/20220122160602id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-red-fabian-thiele-2011-06-11-0
+  sha256: bc1a7447eca89bff45dcc18608ce3c052d8733fd3c0d369c7c2881ca01fd97e7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h6ak7rzw

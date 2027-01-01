@@ -82,7 +82,7 @@ April is going to be a treat for Flashback Draft fans, as we'll be offering oppo
 
 Flashback Drafts give players a chance to draft sets of the past and earn booster packs from those sets. Alongside [the next Cube](https://web.archive.org/web/20140324000000/https://magic.wizards.com/en/articles/archive/cubes-abound-magic-online-championship-and-magic-online-cube-march-2014-03-03), which runs March 19 to April 2, we have Flashback Drafts of the *Mirage* Block (March 19-26) and *Scars of Mirrodin* Block (March 26-April 2). Then, following the downtime on Wednesday, April 2, we'll keep the flashback fun going with rotating weekly Block Draft events of both the Swiss and single-elimination varieties. 
 
-Top players in the events get a little extra: The best of the best earn QPs for the [April MOCS season](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2#promos); get 15 QPs and you'll earn a [Force of Will](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) promo card! 
+Top players in the events get a little extra: The best of the best earn QPs for the [April MOCS season](/en/articles/feature/2013/11-04-2014-magic-online-championship-series#promos); get 15 QPs and you'll earn a [Force of Will](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) promo card!
 
 Without further ado, here are April's Flashback Drafts! 
 

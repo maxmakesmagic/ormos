@@ -75,7 +75,7 @@ Any time you are instructed to draw more than one card, you draw them one at a t
 ![Maze's End](https://i.ormos.uk/d7/b5/d7b5c374cf19c9afbaa5ae048bac69b0ec6ddb473416bba21d47ed9e50a59ac6.jpg)  
 **Maze's End** – *Dragon's Maze* mythic rare. Since we brought up the Gatekeepers on Tuesday and the Guildgates yesterday, it only stands to reason we show off the card that lets you fetch all those Gates. This is the promo card. 
 
-The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is complete! Be prepared for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on April 27–28! (The [Prerelease Primer](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer-2) can also help you get ready for it, so check that out as well!) 
+The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is complete! Be prepared for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on April 27–28! (The [Prerelease Primer](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer) can also help you get ready for it, so check that out as well!)
 
 ![Boros Guildgate](https://i.ormos.uk/e9/14/e914f6e8d4c96fb0112cf52ddd5d74cb37874f56bb9b5fb7cc9881788dedaf65.jpg)  
 **Boros Guildgate** – *Dragon's Maze* common. As this set has all ten guilds represented, it only makes sense to have all ten Guildgates represented. Right? But to make them extra-special for *Dragon's Maze* all the Guildgates have new zoomed-out art. What does that mean? Check out [this cool Arcana](/en/articles/feature/2013/04-17-zoomed-guildgates)! 
@@ -95,7 +95,7 @@ The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015
 ![Maze Sentinel](https://i.ormos.uk/0c/39/0c39dd0cb9e28cfc346fced65a00930d99988df7dadb1c945afadcfc2ee03f77.jpg)  
 **Maze Sentinel** – *Dragon's Maze* common. The Maze creatures are five monocolored cards that cost six. Marshall Sutcliffe talked about the cycle in [this preview article](/en/articles/limitedinformation/2013/04-17-totally-not-lost). 
 
-The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is complete! Be prepared for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on April 27–28! (Oh, and the [Prerelease Primer](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer-2) is also up today, so check that out as well!) 
+The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is complete! Be prepared for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on April 27–28! (Oh, and the [Prerelease Primer](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer) is also up today, so check that out as well!)
 
 ![Emmara Tandris](https://i.ormos.uk/6b/78/6b78b64409a7e14f4130bfdb4c595b87849079325e7dffcd04484e0b6852d171.jpg)  
 **Emmara Tandris** – *Dragon's Maze* rare. Aside from being the Selesnya Conclave's maze runner, Emmara is also a friend to Jace Beleren, as shown in [*The Secretist, Part Two*](/en/articles/makingmagic/2013/02-26-gatecrash-the-secretist-part-two) . 

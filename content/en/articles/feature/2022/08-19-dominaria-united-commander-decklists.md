@@ -49,15 +49,33 @@ sources:
   captured_at: '2024-06-13 20:35:56+00'
   capture_id: 170305
   wayback_url: https://web.archive.org/web/20240613203556id_/https://magic.wizards.com/en/news/feature/dominaria-united-commander-decklists-2022-08-19
+  sha256: b1683cc1af90c189e521fcf9b874e179bb671d176bf385036693074ad21c505c
+- document_id: x3mjzvh3
+  url: https://magic.wizards.com/en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  page_key: magic.wizards.com/en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  lang: en
+  template: drupal
+  captured_at: '2022-09-04 15:26:51+00'
+  capture_id: 619526
+  wayback_url: https://web.archive.org/web/20220904152651id_/https://magic.wizards.com/en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  sha256: 574608b619ae69c4a6d684816d46aff17f6fcda4c1df778f9b2a5d870412c3e5
+- document_id: x3mjzvh3
+  url: https://magic.wizards.com//en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  page_key: magic.wizards.com//en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 09:33:57+00'
+  capture_id: 619522
+  wayback_url: https://web.archive.org/web/20220820093357id_/https://magic.wizards.com//en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
 source_selection: The catalog's primary source rendered.
 archive_source:
-  document_id: t33j755f
-  capture_id: 170305
-  url: https://magic.wizards.com/en/news/feature/dominaria-united-commander-decklists-2022-08-19
-  wayback_url: https://web.archive.org/web/20240613203556id_/https://magic.wizards.com/en/news/feature/dominaria-united-commander-decklists-2022-08-19
-  captured_at: '2024-06-13 20:35:56+00'
-  template: contentful
-  sha256: b1683cc1af90c189e521fcf9b874e179bb671d176bf385036693074ad21c505c
+  document_id: x3mjzvh3
+  capture_id: 619526
+  url: https://magic.wizards.com/en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  wayback_url: https://web.archive.org/web/20220904152651id_/https://magic.wizards.com/en/articles/archive/feature/dominaria-united-commander-decklists-2022-08-19
+  captured_at: '2022-09-04 15:26:51+00'
+  template: drupal
+  sha256: 574608b619ae69c4a6d684816d46aff17f6fcda4c1df778f9b2a5d870412c3e5
 render_recovery:
 - code: deck_widget_requires_review
   element: a
@@ -98,15 +116,8 @@ Dihada, Binder of Wills and Shanid, Sleepers' Scourge are traditional foil cards
 <h3>Main deck (99)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (28)</h4>
+<h4>Creature (21)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShanid,%5D+%5BSleepers%27%5D+%5BScourge%5D">Shanid, Sleepers' Scourge</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZeriam,%5D+%5BGolden%5D+%5BWind%5D">Zeriam, Golden Wind</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladewing,%5D+%5BDeathless%5D+%5BTyrant%5D">Bladewing, Deathless Tyrant</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCadric,%5D+%5BSoul%5D+%5BKindler%5D">Cadric, Soul Kindler</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoira,%5D+%5BUrborg%5D+%5BHaunt%5D">Moira, Urborg Haunt</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BPeregrine%5D+%5BDynamo%5D">The Peregrine Dynamo</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerrak,%5D+%5BWarped%5D+%5BSengir%5D">Verrak, Warped Sengir</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdriana,%5D+%5BCaptain%5D+%5Bof%5D+%5Bthe%5D+%5BGuard%5D">Adriana, Captain of the Guard</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlesha,%5D+%5BWho%5D+%5BSmiles%5D+%5Bat%5D+%5BDeath%5D">Alesha, Who Smiles at Death</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5BKin-Tree%5D+%5BSpirit%5D">Anafenza, Kin-Tree Spirit</a></li>
@@ -155,10 +166,8 @@ Dihada, Binder of Wills and Shanid, Sleepers' Scourge are traditional foil cards
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Artifact (17)</h4>
+<h4>Artifact (15)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BHourglass%5D+%5BPendant%5D">Gerrard's Hourglass Pendant</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BReaver%5D+%5BCleaver%5D">The Reaver Cleaver</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackblade%5D+%5BReforged%5D">Blackblade Reforged</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BMonument%5D">Bontu's Monument</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BSphere%5D">Commander's Sphere</a></li>
@@ -213,6 +222,20 @@ Dihada, Binder of Wills and Shanid, Sleepers' Scourge are traditional foil cards
 <li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
 </ul>
 </div>
+<div class="archive-deck-group">
+<h4>Other (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shanid%2C+Sleepers%27+Scourge">Shanid, Sleepers' Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zeriam%2C+Golden+Wind">Zeriam, Golden Wind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladewing%2C+Deathless+Tyrant">Bladewing, Deathless Tyrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cadric%2C+Soul+Kindler">Cadric, Soul Kindler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gerrard%27s+Hourglass+Pendant">Gerrard's Hourglass Pendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moira%2C+Urborg+Haunt">Moira, Urborg Haunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+Peregrine+Dynamo">The Peregrine Dynamo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verrak%2C+Warped+Sengir">Verrak, Warped Sengir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+Reaver+Cleaver">The Reaver Cleaver</a></li>
+</ul>
+</div>
 </div>
 </div>
 <div class="archive-deck-extra">
@@ -241,13 +264,8 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 <h3>Main deck (99)</h3>
 <div class="archive-deck-groups">
 <div class="archive-deck-group">
-<h4>Creature (26)</h4>
+<h4>Creature (21)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJenson%5D+%5BCarthalion,%5D+%5BDruid%5D+%5BExile%5D">Jenson Carthalion, Druid Exile</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BHellkite%5D">Two-Headed Hellkite</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTiller%5D+%5BEngine%5D">Tiller Engine</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallaji%5D+%5BWayfarer%5D">Fallaji Wayfarer</a></li>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BSpawn%5D">Primeval Spawn</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchelos,%5D+%5BLagoon%5D+%5BMystic%5D">Archelos, Lagoon Mystic</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtla%5D+%5BPalani,%5D+%5BNest%5D+%5BTender%5D">Atla Palani, Nest Tender</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BStrix%5D">Baleful Strix</a></li>
@@ -272,9 +290,8 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Sorcery (14)</h4>
+<h4>Sorcery (13)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIridian%5D+%5BMaelstrom%5D">Iridian Maelstrom</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D">Cultivate</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuneblast%5D">Duneblast</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplore%5D">Explore</a></li>
@@ -291,9 +308,8 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Instant (10)</h4>
+<h4>Instant (9)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnite%5D+%5Bthe%5D+%5BCoalition%5D">Unite the Coalition</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D">Abzan Charm</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D">Beast Within</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
@@ -306,9 +322,8 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Artifact (6)</h4>
+<h4>Artifact (5)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BObelisk%5D">Obsidian Obelisk</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSignet%5D">Arcane Signet</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D">Coalition Relic</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D">Fellwar Stone</a></li>
@@ -317,9 +332,8 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 </ul>
 </div>
 <div class="archive-deck-group">
-<h4>Enchantment (4)</h4>
+<h4>Enchantment (3)</h4>
 <ul>
-<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BCannons%5D">Mana Cannons</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BGrowth%5D">Abundant Growth</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BNexus%5D">Maelstrom Nexus</a></li>
 <li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5Bthe%5D+%5BWorld%5D+%5BTree%5D">Path to the World Tree</a></li>
@@ -361,6 +375,20 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
 <li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jenson+Carthalion%2C+Druid+Exile">Jenson Carthalion, Druid Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Two-Headed+Hellkite">Two-Headed Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tiller+Engine">Tiller Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unite+the+Coalition">Unite the Coalition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallaji+Wayfarer">Fallaji Wayfarer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iridian+Maelstrom">Iridian Maelstrom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Cannons">Mana Cannons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Spawn">Primeval Spawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obsidian+Obelisk">Obsidian Obelisk</a></li>
 </ul>
 </div>
 </div>

@@ -33,6 +33,24 @@ sources:
   captured_at: '2003-11-28 05:46:42+00'
   capture_id: 1572686
   wayback_url: https://web.archive.org/web/20031128054642id_/http://www.wizards.com/default.asp?x=grandprix/yokohama03/trials,,ja&tablesort=5b
+  sha256: 152748251249ca301b3d697de6f8b1e2005c324255a24cc1a6bcbf587dc13ad3
+- document_id: hbf98asx
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/yokohama03/trials
+  page_key: wizards.com/magic/magazine/article.aspx?x=grandprix/yokohama03/trials
+  lang: fr
+  template: aspx
+  captured_at: '2009-06-03 23:20:30+00'
+  capture_id: 314994
+  wayback_url: https://web.archive.org/web/20090603232030id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/yokohama03/trials
+  sha256: 3ebe80c9388504fcf0f54e21e642d2cd8daac7ab83be9a5051e87dcb8249f6f3
+- document_id: hbf98asx
+  url: http://www.wizards.com/default.asp?x=grandprix/yokohama03/trials
+  page_key: wizards.com/default.asp?x=grandprix/yokohama03/trials
+  lang: fr
+  template: classic_asp
+  captured_at: '2005-03-18 10:54:36+00'
+  capture_id: 1786809
+  wayback_url: https://web.archive.org/web/20050318105436id_/http://www.wizards.com/default.asp?x=grandprix/yokohama03/trials
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0fza5cx7

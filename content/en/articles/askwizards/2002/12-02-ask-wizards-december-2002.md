@@ -49,6 +49,7 @@ sources:
   captured_at: '2014-02-14 00:09:18+00'
   capture_id: 770468
   wayback_url: https://web.archive.org/web/20140214000918id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/1202
+  sha256: 4a3de6bb094a01f3d87cacb25ffca66752e94360896d7ff9eace2bf746d86569
 - document_id: jhaytk7a
   url: http://www.wizards.com/default.asp?x=mtgcom/askwizards/1202,0
   page_key: wizards.com/default.asp?x=mtgcom/askwizards/1202
@@ -57,6 +58,15 @@ sources:
   captured_at: '2006-01-03 19:03:35+00'
   capture_id: 1912319
   wayback_url: https://web.archive.org/web/20060103190335id_/http://www.wizards.com/default.asp?x=mtgcom/askwizards/1202,0
+- document_id: 31n9j3zr
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-december-2002-2002-12-02
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-december-2002-2002-12-02
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 14:08:08+00'
+  capture_id: 222190
+  wayback_url: https://web.archive.org/web/20220525140808id_/https://magic.wizards.com/en/articles/archive/ask-wizards-december-2002-2002-12-02
+  sha256: 7c11fa5926b2be423b7eb16c0b9b2d4621b377b71ec805cfcfc4f882623bfe19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jhaytk7a

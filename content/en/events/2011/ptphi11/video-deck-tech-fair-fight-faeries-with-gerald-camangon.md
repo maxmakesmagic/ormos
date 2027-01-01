@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Fair-fight Faeries with Gerald Camangon'
 published: '2011-09-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video8
     captured_at: '2013-07-07 01:54:50+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+    lang_detected: en
+    capture_id: 1228323
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+    captured_at: '2021-05-03 18:12:47+00'
+    rule: drupal.div_author
 sources:
 - document_id: h494vq7e
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video8
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-07-07 01:54:50+00'
   capture_id: 544593
   wayback_url: https://web.archive.org/web/20130707015450id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video8
+  sha256: 584365f941be1e5f4fe9940ece9da1197424c68f4e81ea47f382da3ad862a536
+- document_id: 989q8y26
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:12:47+00'
+  capture_id: 1228323
+  wayback_url: https://web.archive.org/web/20210503181247id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+  sha256: 7bb215b87b2920b0f47b0c85cdc654a4321e4ba7e974caa5561d97244dbd4bd4
+- document_id: hvch74f9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 07:36:08+00'
+  capture_id: 593926
+  wayback_url: https://web.archive.org/web/20220525073608id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-fair-fight-faeries-gerald-camangon-2011-09-03
+  sha256: 7382f1898e1dd151afd2c8d6b62d22bda10165866b45c422e4546dad0ec7856c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h494vq7e

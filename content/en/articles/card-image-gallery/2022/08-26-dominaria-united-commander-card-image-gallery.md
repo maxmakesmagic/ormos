@@ -61,7 +61,7 @@ render_recovery: []
 ---
 Check out the latest Box Toppers and Commander deck cards revealed from [*Dominaria United*](https://web.archive.org/web/20220826000000/https://magic.wizards.com/products/dominaria-united) below. To view the regular cards, check out our [*Dominaria United* Card Image Gallery](/en/articles/card-image-gallery/2022/08-26-dominaria-united-card-image-gallery). To see Booster Fun variant and promo versions of cards, check out our [*Dominaria United* Variant Card Image Gallery](/en/articles/card-image-gallery/2022/07-21-dominaria-united-variant-card-image-gallery).
 
-You can also view the [complete *Dominaria United* Commander decklists now](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists-2)!
+You can also view the [complete *Dominaria United* Commander decklists now](/en/articles/feature/2022/08-19-dominaria-united-commander-decklists)!
 
 *Dominaria United* releases September 9 and will be available at [your local game store](https://web.archive.org/web/20220826000000/https://locator.wizards.com/), [online through Amazon](https://gtly.to/HZV8BGWl_), and everywhere else *Magic* is sold.
 

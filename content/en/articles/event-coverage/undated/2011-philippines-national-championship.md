@@ -6,7 +6,9 @@ title: 2011 Philippines National Championship
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/philippines
     captured_at: '2013-06-15 22:41:17+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/2011-philippines-national-championship-2009-04-27-0
+    lang_detected: en
+    capture_id: 600767
+    url: https://magic.wizards.com/en/articles/archive/feature/2011-philippines-national-championship-2009-04-27-0
+    captured_at: '2021-10-21 12:36:30+00'
+    rule: drupal.div_author
 sources:
 - document_id: 15kx24rf
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/philippines
@@ -25,6 +34,16 @@ sources:
   captured_at: '2013-06-15 22:41:17+00'
   capture_id: 4007547
   wayback_url: https://web.archive.org/web/20130615224117id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/philippines
+  sha256: 938e50eeb881b69993fceaee3d41ed326f431d064085bb7b52d0f6dbab81de69
+- document_id: 0ff3a5ed
+  url: https://magic.wizards.com/en/articles/archive/feature/2011-philippines-national-championship-2009-04-27-0
+  page_key: magic.wizards.com/en/articles/archive/feature/2011-philippines-national-championship-2009-04-27-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 12:36:30+00'
+  capture_id: 600767
+  wayback_url: https://web.archive.org/web/20211021123630id_/https://magic.wizards.com/en/articles/archive/feature/2011-philippines-national-championship-2009-04-27-0
+  sha256: 88167e2013fbf3ffc9fb4db85db9f3cff4e10846d19cc6e72637f9f641ba6079
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 15kx24rf

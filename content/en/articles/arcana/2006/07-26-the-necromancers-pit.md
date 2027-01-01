@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-05-03 18:27:46+00'
   capture_id: 1850148
   wayback_url: https://web.archive.org/web/20080503182746id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1128
+  sha256: f4453fb14427cdc35388aa6db664ddd411a45a289f0c9ea3e148892847fb23a0
+- document_id: xvfek499
+  url: https://magic.wizards.com/en/articles/archive/necromancer%E2%80%99s-pit-2006-07-26
+  page_key: magic.wizards.com/en/articles/archive/necromancer%E2%80%99s-pit-2006-07-26
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 23:35:36+00'
+  capture_id: 1082265
+  wayback_url: https://web.archive.org/web/20220702233536id_/https://magic.wizards.com/en/articles/archive/necromancer%E2%80%99s-pit-2006-07-26
+  sha256: 80c0d207110f758471ec28b1b17e6e637923a7306a32babd7bb87ca114aa49a7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0qv1pyhn

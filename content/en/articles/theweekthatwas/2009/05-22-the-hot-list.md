@@ -173,7 +173,7 @@ Parth was excited about the buzz surrounding the deck and wanted to make sure th
 
 "I got the deck list from a friend/playgroup member two nights before Regionals," he explained. "He got it from a friend of his, Chris Davis, who's the designer of the original deck. My own changes were only minor tweaks to the sideboard. The main deck itself is very efficient and powers out the combo very quickly and consistently."
 
-Rashad Miller has played the deck to two PE Top 8s on **Magic Online** and it seems certain that for the upcoming Grand Prix in [Barcelona](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/node/634871) and [Tacoma](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information) this deck will now be one of the major players. 
+Rashad Miller has played the deck to two PE Top 8s on **Magic Online** and it seems certain that for the upcoming Grand Prix in [Barcelona](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/node/634871) and [Tacoma](/en/events/2009/seattle09/grand-prixseattle-tacoma-event-information) this deck will now be one of the major players.
 
 "I think it's great that the deck is gaining popularity. It's a fun deck to play and obviously very powerful," said Parth of the deck's notoriety from his performance. "Everyone knows this Standard format has much left to be explored and I think this is just a start. My team—20,000 Leagues Under the Pro Tour—is also very excited about the deck being in the spotlight. It's thanks to the deck's designer and the help of my team that I was able to do well with this deck."
 

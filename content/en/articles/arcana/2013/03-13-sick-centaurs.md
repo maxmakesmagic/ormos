@@ -49,6 +49,16 @@ sources:
   captured_at: '2014-06-09 07:15:22+00'
   capture_id: 336842
   wayback_url: https://web.archive.org/web/20140609071522id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1188
+  sha256: 0c7c593f24eb0570462513943405452e5d5bed7890643d0aa054867966e35964
+- document_id: 8qfyjkwr
+  url: https://magic.wizards.com/en/articles/archive/feature/sick-centaurs-2013-03-13
+  page_key: magic.wizards.com/en/articles/archive/feature/sick-centaurs-2013-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 05:36:51+00'
+  capture_id: 670003
+  wayback_url: https://web.archive.org/web/20220810053651id_/https://magic.wizards.com/en/articles/archive/feature/sick-centaurs-2013-03-13
+  sha256: b361b55b1a8525a90206e04f87ad8f86fd74f24c194006b08792cd2b234a2b85
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 40wyy78a

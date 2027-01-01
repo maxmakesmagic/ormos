@@ -6,7 +6,9 @@ title: Grand Prix Boston-Worcester Event Information
 published: '2012-08-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: boston12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/boston12&print=true
     captured_at: '2013-07-04 06:05:13+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-boston-worcester-event-information-2012-08-11
+    lang_detected: en
+    capture_id: 629407
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-boston-worcester-event-information-2012-08-11
+    captured_at: '2022-01-20 18:02:49+00'
+    rule: drupal.div_author
 sources:
 - document_id: feq8jg4j
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/boston12&print=true
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-04 06:05:13+00'
   capture_id: 244828
   wayback_url: https://web.archive.org/web/20130704060513id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/boston12&print=true
+  sha256: 081707b395604a50a629b89cd7a4284637fb38dcaebb9b11f63c174ea53bcc3b
 - document_id: feq8jg4j
   url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/boston12
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/boston12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-29 14:18:57+00'
   capture_id: 4001598
   wayback_url: https://web.archive.org/web/20130629141857id_/https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/boston12
+- document_id: ckheda5n
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-boston-worcester-event-information-2012-08-11
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-boston-worcester-event-information-2012-08-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 18:02:49+00'
+  capture_id: 629407
+  wayback_url: https://web.archive.org/web/20220120180249id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-boston-worcester-event-information-2012-08-11
+  sha256: 6bb2dc883a4517e680243346b2738613a493dee49f267240e4c5369ed21a3f94
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: feq8jg4j

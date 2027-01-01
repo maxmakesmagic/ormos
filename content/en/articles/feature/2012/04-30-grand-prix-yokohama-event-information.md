@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-08-11 18:22:01+00'
   capture_id: 632591
   wayback_url: https://web.archive.org/web/20220811182201id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-event-information-2012-04-30
+  sha256: 9255e74dcaf951e3399c4375f81e9ba56e535593e82824ff2fb041f1caeb2fd7
+- document_id: 07sb41fq
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-event-information-2012-06-21
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-event-information-2012-06-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 12:27:41+00'
+  capture_id: 632593
+  wayback_url: https://web.archive.org/web/20211023122741id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-yokohama-event-information-2012-06-21
+  sha256: 70b60196b8ec5998754564e2e668fc9b7176c1bcdf2702619671d4688407346c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 21cqgsx5

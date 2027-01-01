@@ -49,6 +49,7 @@ sources:
   captured_at: '2022-03-30 03:21:54+00'
   capture_id: 1129036
   wayback_url: https://web.archive.org/web/20220330032154id_/https://magic.wizards.com/en/articles/archive/original-magic-rulebook-2004-12-25
+  sha256: fe42dd3207f346fac0d1255fa5ffee21d46a1a579da8e977090f68d66e3c0e75
 - document_id: p3mb5a8x
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/jc20
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/jc20
@@ -65,6 +66,15 @@ sources:
   captured_at: '2005-03-22 01:33:11+00'
   capture_id: 1951657
   wayback_url: https://web.archive.org/web/20050322013311id_/http://www.wizards.com/default.asp?x=mtgcom/daily/jc20,,de
+- document_id: z4cm0166
+  url: https://magic.wizards.com/en/news/feature/original-magic-rulebook-2004-12-25
+  page_key: magic.wizards.com/en/news/feature/original-magic-rulebook-2004-12-25
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:20:41+00'
+  capture_id: 188479
+  wayback_url: https://web.archive.org/web/20240518042041id_/https://magic.wizards.com/en/news/feature/original-magic-rulebook-2004-12-25
+  sha256: 4d647991958c811a5bcb017a47af4b2f9c05dbfe7e762ed07d6c7c408df9601e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p3mb5a8x

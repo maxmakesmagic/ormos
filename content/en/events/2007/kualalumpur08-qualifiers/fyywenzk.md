@@ -62,7 +62,7 @@ render_recovery:
 *   [North America](/en/events/2007/kualalumpur08-northamerica/pro-tour-kuala-lumpur-qualifier-season)
 *   [Europe](/en/events/2007/kualalumpur08-europe/pro-tour-kuala-lumpur-08-qualifiers-4)
 *   [Great Britain and Ireland](/en/events/2007/kualalumpur08-uk/pro-tour-kuala-lumpur-08-qualifiers)
-*   [Latin America](/en/events/2007/kualalumpur08-la/pro-tour-kuala-lumpur-2008-qualifiers-2)
+*   [Latin America](/en/events/2007/kualalumpur08-la/pro-tour-kuala-lumpur-2008-qualifiers)
 *   [Asia](/en/events/2007/kualalumpur08-asia/pro-tour-kuala-lumpur-08-qualifiers)
 *   [Japan](/en/events/2007/kualalumpur08-japan/pro-tour-kuala-lumpur-08-qualifiers)
 *   [Australia and New Zealand](/en/events/2007/kualalumpur08-aunz/pro-tour-kuala-lumpur-08-qualifiers)

@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-02-19 00:03:19+00'
   capture_id: 539228
   wayback_url: https://web.archive.org/web/20140219000319id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/videodecktech5
+  sha256: 4bc1860d98bf0abee5af9d4632d506fd45c8fdd59a6a33e38b424bf14f422985
+- document_id: cpdc7fys
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-quest-frank-karsten-2011-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-quest-frank-karsten-2011-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 11:29:48+00'
+  capture_id: 594156
+  wayback_url: https://web.archive.org/web/20220704112948id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-quest-frank-karsten-2011-02-11
+  sha256: 9e5a3b26df5e5c5fcbb8a2bca2c5b6cd34aced8584fb7efdba8502ea6ef35c43
+- document_id: cpdc7fys
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-quest-frank-karsten-2011-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-quest-frank-karsten-2011-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 17:58:20+00'
+  capture_id: 594161
+  wayback_url: https://web.archive.org/web/20220128175820id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-quest-frank-karsten-2011-02-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m061q93g

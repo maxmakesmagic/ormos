@@ -48,6 +48,16 @@ sources:
   captured_at: '2022-01-17 09:23:35+00'
   capture_id: 698136
   wayback_url: https://web.archive.org/web/20220117092335id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-darkness-2014-03-17
+  sha256: d87407b6d52dc5a601617cf16cf9698d4a980caf70c9574cea8490f5c0660ae0
+- document_id: 1k3y47s0
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-darkness-2014-03-18
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-darkness-2014-03-18
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 05:24:29+00'
+  capture_id: 882567
+  wayback_url: https://web.archive.org/web/20220930052429id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-darkness-2014-03-18
+  sha256: 57a49fc35d31dd8f85abd57b95299d441fb61611077d80adfbbf92bdd13b91cd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kkmv6t73

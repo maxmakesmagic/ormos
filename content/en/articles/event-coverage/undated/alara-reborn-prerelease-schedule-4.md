@@ -6,7 +6,9 @@ title: Alara Reborn Prerelease Schedule
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -16,6 +18,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/prereleases/uk
     captured_at: '2009-06-12 21:18:40+00'
     rule: aspx.article_heading
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/alara-reborn-prerelease-schedule-2009-03-31-2
+    lang_detected: en
+    capture_id: 603683
+    url: https://magic.wizards.com/en/articles/archive/feature/alara-reborn-prerelease-schedule-2009-03-31-2
+    captured_at: '2021-12-08 04:06:37+00'
+    rule: drupal.div_author
 sources:
 - document_id: nk8j709d
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/prereleases/uk
@@ -25,6 +34,16 @@ sources:
   captured_at: '2009-06-12 21:18:40+00'
   capture_id: 4008159
   wayback_url: https://web.archive.org/web/20090612211840id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/prereleases/uk
+  sha256: b57ebbd53f6383226dca557416204c7007ce88e37d05f4495451835851e4b988
+- document_id: 6nkbmyks
+  url: https://magic.wizards.com/en/articles/archive/feature/alara-reborn-prerelease-schedule-2009-03-31-2
+  page_key: magic.wizards.com/en/articles/archive/feature/alara-reborn-prerelease-schedule-2009-03-31-2
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 04:06:37+00'
+  capture_id: 603683
+  wayback_url: https://web.archive.org/web/20211208040637id_/https://magic.wizards.com/en/articles/archive/feature/alara-reborn-prerelease-schedule-2009-03-31-2
+  sha256: 9a8088604f52289931e2ff1c90cfde9974d96961d7b5ec52389a8669d43fa7cf
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nk8j709d

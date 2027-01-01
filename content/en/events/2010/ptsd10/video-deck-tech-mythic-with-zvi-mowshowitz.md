@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 11:28:00+00'
   capture_id: 546668
   wayback_url: https://web.archive.org/web/20130702112800id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/dt3
+  sha256: a7d8d3e2906d5e56279054431025cc9d87216902db105d80328cac97da9c484f
+- document_id: jpb1fe4r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mythic-zvi-mowshowitz-2010-02-20
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mythic-zvi-mowshowitz-2010-02-20
+  lang: en
+  template: drupal
+  captured_at: '2021-04-17 20:55:29+00'
+  capture_id: 594166
+  wayback_url: https://web.archive.org/web/20210417205529id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mythic-zvi-mowshowitz-2010-02-20
+  sha256: 259f490244fe538e27345fb2bd137541b2e74cd06eb35e1501f66c240e7eb551
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y5akem3w

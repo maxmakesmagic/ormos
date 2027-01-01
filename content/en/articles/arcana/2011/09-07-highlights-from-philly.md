@@ -78,9 +78,9 @@ This past weekend was Magic Weekend Philadelphia, which we covered in [extensive
 
 ### Video
 
-*   **[Mono-Blue Infect Deck Tech](/en/articles/event-coverage/2011/09-03-video-deck-tech-mono-blue-infect-with-sam-black)** with Sam Black
+*   **[Mono-Blue Infect Deck Tech](/en/events/2011/ptphi11/video-deck-tech-mono-blue-infect-with-sam-black)** with Sam Black
 
-*   **[*Innistrad* Previews](/en/articles/event-coverage/2011/09-02-video-feature-innistrad-previews-with-aaron-forsythe)** with Aaron Forsythe
+*   **[*Innistrad* Previews](/en/events/2011/ptphi11/video-feature-innistrad-previews-with-aaron-forsythe)** with Aaron Forsythe
 
 ### The Modern Format
 

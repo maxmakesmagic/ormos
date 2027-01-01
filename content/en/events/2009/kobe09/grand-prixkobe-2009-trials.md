@@ -3,10 +3,12 @@ id: 6xgttjdy
 kind: event
 lang: en
 title: Grand Prix–Kobe 2009 Trials
-published: null
+published: '2009-01-23'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kobe09
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe09/trials
     captured_at: '2013-04-11 22:53:01+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+    lang_detected: en
+    capture_id: 629087
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+    captured_at: '2022-05-19 09:40:05+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+    lang_detected: en
+    capture_id: 629087
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+    captured_at: '2022-05-19 09:40:05+00'
+    rule: drupal.div_author
 sources:
 - document_id: 6xgttjdy
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe09/trials
@@ -33,6 +49,16 @@ sources:
   captured_at: '2013-04-11 22:53:01+00'
   capture_id: 4002088
   wayback_url: https://web.archive.org/web/20130411225301id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/kobe09/trials
+  sha256: 4ab0a8d68c6ceeec9e19bfc7a007164e9ee4ccedc07642d104111e20de503973
+- document_id: 8ad2x6a2
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 09:40:05+00'
+  capture_id: 629087
+  wayback_url: https://web.archive.org/web/20220519094005id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kobe-2009-trials-2009-01-23
+  sha256: 186ae6be1672889de7659d6525dfc81a9c614b09fead9ea5db8052d63b851b0f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6xgttjdy

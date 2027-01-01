@@ -3,10 +3,12 @@ id: peqe25n3
 kind: event
 lang: en
 title: Pro Tour Paris 2011 Event Information
-published: null
+published: '2010-11-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: paris11-format
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/paris11-format
     captured_at: '2011-09-16 18:47:33+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+    lang_detected: en
+    capture_id: 659299
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+    captured_at: '2022-01-19 13:44:40+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+    lang_detected: en
+    capture_id: 659299
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+    captured_at: '2022-01-19 13:44:40+00'
+    rule: drupal.div_author
 sources:
 - document_id: peqe25n3
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/paris11-format
@@ -33,6 +49,16 @@ sources:
   captured_at: '2011-09-16 18:47:33+00'
   capture_id: 4004278
   wayback_url: https://web.archive.org/web/20110916184733id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/paris11-format
+  sha256: d8a6aa22630c1397b9d836ebd08ceab00d4904ffe53719116eff0b9f4c74d38c
+- document_id: n3yrgr04
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 13:44:40+00'
+  capture_id: 659299
+  wayback_url: https://web.archive.org/web/20220119134440id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-paris-2011-event-information-2010-11-24
+  sha256: b3e408f1cb48cd46df55d8fa2b8c43b99d1af5b39320bf9053891b560d9778d4
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: peqe25n3

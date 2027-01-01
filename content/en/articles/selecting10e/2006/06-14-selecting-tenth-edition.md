@@ -218,7 +218,7 @@ Ready to put on your R&D hat and make history? Click below and get it started!
 
 ### Week 8
 
-[**Fallen Angel vs. Nantuko Husk**](/en/articles/selecting10e/2006/08-02-selecting-tenth-edition-week-8-2) - Nantuko Husk WINS!
+[**Fallen Angel vs. Nantuko Husk**](/en/articles/selecting10e/2006/08-02-selecting-tenth-edition-week-8) - Nantuko Husk WINS!
 
 ### Week 7
 

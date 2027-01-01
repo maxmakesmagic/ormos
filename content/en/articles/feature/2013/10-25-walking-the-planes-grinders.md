@@ -52,6 +52,16 @@ sources:
   captured_at: '2013-11-26 00:55:22+00'
   capture_id: 598769
   wayback_url: https://web.archive.org/web/20131126005522id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/270d
+  sha256: 88274e56d1ba8763a3d60ccd0cb144aabed5e9a77db1c69328635e8942dfd3ca
+- document_id: e8cj81vw
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-grinders-2013-10-25
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-grinders-2013-10-25
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 01:42:58+00'
+  capture_id: 935257
+  wayback_url: https://web.archive.org/web/20220517014258id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-grinders-2013-10-25
+  sha256: 1e920def8bb6bb70ddb2ded5223e1986eccbe737b5da5af1df07201cea8cd91d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w7ekn0sr

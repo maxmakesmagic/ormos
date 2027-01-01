@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 09:20:49+00'
   capture_id: 548482
   wayback_url: https://web.archive.org/web/20130702092049id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videohighlights
+  sha256: 010a75c3b712a64cae339af212a282544d1023245a94dd37042a02c767e62e5a
+- document_id: 7ncf387j
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-finals-highlights-2010-05-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-finals-highlights-2010-05-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:36:22+00'
+  capture_id: 597113
+  wayback_url: https://web.archive.org/web/20220128033622id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-finals-highlights-2010-05-30
+  sha256: 257b70101960297325269267b15a8250ebe06dccc5a9b95aba7863df2eb3f4f0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ermaj7zv

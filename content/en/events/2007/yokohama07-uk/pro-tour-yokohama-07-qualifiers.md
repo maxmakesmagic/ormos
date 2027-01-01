@@ -3,10 +3,12 @@ id: xf3qrqds
 kind: event
 lang: en
 title: Pro Tour Yokohama '07 - Qualifiers
-published: null
+published: '2007-01-04'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: yokohama07-uk
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-uk
     captured_at: '2009-06-03 14:44:15+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+    lang_detected: en
+    capture_id: 1144717
+    url: https://magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+    captured_at: '2021-10-21 18:49:12+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+    lang_detected: en
+    capture_id: 1144717
+    url: https://magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+    captured_at: '2021-10-21 18:49:12+00'
+    rule: drupal.div_author
 sources:
 - document_id: xf3qrqds
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-uk
@@ -33,6 +49,7 @@ sources:
   captured_at: '2009-06-03 14:44:15+00'
   capture_id: 820308
   wayback_url: https://web.archive.org/web/20090603144415id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-uk
+  sha256: 6425a4b295909925466e80b5febef49ecce835bc1968795958b802c22b6a1b5a
 - document_id: xf3qrqds
   url: http://www.wizards.com/default.asp?x=mtgcom/protour/yokohama07-uk
   page_key: wizards.com/default.asp?x=mtgcom/protour/yokohama07-uk
@@ -41,6 +58,15 @@ sources:
   captured_at: '2008-06-14 05:19:35+00'
   capture_id: 2028006
   wayback_url: https://web.archive.org/web/20080614051935id_/http://www.wizards.com/default.asp?x=mtgcom/protour/yokohama07-uk
+- document_id: xphya4px
+  url: https://magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+  page_key: magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 18:49:12+00'
+  capture_id: 1144717
+  wayback_url: https://web.archive.org/web/20211021184912id_/https://magic.wizards.com/en/articles/archive/pro-tour-yokohama-07-qualifiers-2007-01-04
+  sha256: 78ed3689e86ac486adb198fdac2a0412ff647c4fad838795c516d46683254137
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xf3qrqds

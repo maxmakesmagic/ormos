@@ -6,7 +6,9 @@ title: Card of the Day - October, 2011
 published: '2011-10-03'
 column_slug: cardoftheday
 column: Card of the Day
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,13 @@ metadata_evidence:
     captured_at: '2013-05-20 06:35:09+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/card-day-october-2011-2011-10-03
+    lang_detected: en
+    capture_id: 611867
+    url: https://magic.wizards.com/en/articles/archive/feature/card-day-october-2011-2011-10-03
+    captured_at: '2022-07-07 12:54:03+00'
+    rule: drupal.div_author
 sources:
 - document_id: mq4nn8jc
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/cardoftheday/1011
@@ -40,6 +49,16 @@ sources:
   captured_at: '2013-05-20 06:35:09+00'
   capture_id: 382922
   wayback_url: https://web.archive.org/web/20130520063509id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/cardoftheday/1011
+  sha256: 0c5bf44a7b71cfb80f1a66af6bf4078fb4e137bbbb9921b6d13c6f0064a6664c
+- document_id: tqe7qxvh
+  url: https://magic.wizards.com/en/articles/archive/feature/card-day-october-2011-2011-10-03
+  page_key: magic.wizards.com/en/articles/archive/feature/card-day-october-2011-2011-10-03
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 12:54:03+00'
+  capture_id: 611867
+  wayback_url: https://web.archive.org/web/20220707125403id_/https://magic.wizards.com/en/articles/archive/feature/card-day-october-2011-2011-10-03
+  sha256: 24357f4270b9e87b72af5700ee4d28263a7e9b836c467a35cc10a885310381ec
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mq4nn8jc

@@ -68,7 +68,7 @@ archive_source:
   sha256: eb65962fd79f40c2754ff4d17a5c98ecfbabb942c0a67012ed7f8f1e018692f2
 render_recovery: []
 ---
-**Update 03/11/2014:** ***Magic** 2015* PTQ events have been canceled. Please read Executive Producer Worth Wollpert's [announcement](/en/articles/feature/2014/03-11-important-announcement-changes-to-mtgo-ptq-and-mocs-schedules) for more information.
+**Update 03/11/2014:** ***Magic** 2015* PTQ events have been canceled. Please read Executive Producer Worth Wollpert's [announcement](/en/articles/magiconline/2014/03-11-changes-to-mtgo-ptq-and-mocs-schedules) for more information.
 
 What Is a Magic Online Pro Tour Qualifier?
 

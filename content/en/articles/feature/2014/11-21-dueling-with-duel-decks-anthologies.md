@@ -49,6 +49,16 @@ sources:
   captured_at: '2016-05-06 01:00:13+00'
   capture_id: 621710
   wayback_url: https://web.archive.org/web/20160506010013id_/http://magic.wizards.com/en/articles/archive/feature/dueling-duel-decks-anthologies-2014-11-21
+  sha256: 02ddbeb06053b5e3ad823d00afc33a878fc401b2d97420ea4938c4e8b892bdb9
+- document_id: e1e9dttc
+  url: http://magic.wizards.com/en/articles/archive/feature/dueling-duel-decks-anthologies-2014-11-24
+  page_key: magic.wizards.com/en/articles/archive/feature/dueling-duel-decks-anthologies-2014-11-24
+  lang: en
+  template: drupal
+  captured_at: '2014-12-08 06:52:00+00'
+  capture_id: 621718
+  wayback_url: https://web.archive.org/web/20141208065200id_/http://magic.wizards.com/en/articles/archive/feature/dueling-duel-decks-anthologies-2014-11-24
+  sha256: ff449caf2d4e73425fe984a877ab5d28d16d9dfaa62e7c74c7244eb6b44d0f51
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: v7wfcbsz

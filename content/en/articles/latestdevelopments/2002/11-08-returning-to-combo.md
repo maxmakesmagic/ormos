@@ -120,7 +120,7 @@ All in all I think mana engines (and other combo decks) are a healthy, important
 
 So it looks like, on balance, you guys agree more with me than with Mike Elliot. There are actually more of you who dislike Bribery than I realized, but those of you who like the card seem to outnumber the naysayers by about 2 to 1.
 
-Mike and I were talking more this past week about these results and we were trying to understand more about exactly who makes up my reader base. By now most of you are probably familiar with the “Timmy, Johnny, and Spike” categories that R&D uses to think about **Magic** players – if you aren’t, then click [here](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3) to read Mark’s article on the subject. Then …
+Mike and I were talking more this past week about these results and we were trying to understand more about exactly who makes up my reader base. By now most of you are probably familiar with the “Timmy, Johnny, and Spike” categories that R&D uses to think about **Magic** players – if you aren’t, then click [here](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike) to read Mark’s article on the subject. Then …
 
 ### THIS WEEK’S POLL
 

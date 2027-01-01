@@ -49,6 +49,16 @@ sources:
   captured_at: '2022-05-21 23:20:46+00'
   capture_id: 600676
   wayback_url: https://web.archive.org/web/20220521232046id_/https://magic.wizards.com/en/articles/archive/feature/2011-belarus-national-championship-2009-04-27
+  sha256: a1bb7d75df014239973d14fd5c757313ba20c9abb558f56d9bea9fa93edb95b6
+- document_id: 331dx8tk
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/belarus
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/belarus
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 20:29:49+00'
+  capture_id: 4006328
+  wayback_url: https://web.archive.org/web/20130615202949id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/belarus
+  sha256: e29dabb5a876d32c03942ea71d3455ac33716a5eeed9ea19e5924fee7269e818
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a7d9q8gt
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Belarus National Championship is open to all citize
 
 ### Contact information
 
-**Email**: e.bulyshkin@gmail.com
+**Email**: <a href="mailto:" data-archived-email="e.bulyshkin@gmail.com">e.bulyshkin@gmail.com</a>
 
 ### Format
 

@@ -60,7 +60,7 @@ archive_source:
   sha256: b7f4984112162017330f9633b4df7c9c67e6b4ad24c0045d9047b00108008a37
 render_recovery: []
 ---
-Earn qualifier points throughout the 2014 **Magic Online** Championship Series, which ends on Wednesday, November 26, 2014, and try to qualify for the [2014 MOCS Player of the Year Championship](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2#poy). Check out the [Magic Online Championship Series Rules](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2) for eligibility and how to qualify.
+Earn qualifier points throughout the 2014 **Magic Online** Championship Series, which ends on Wednesday, November 26, 2014, and try to qualify for the [2014 MOCS Player of the Year Championship](/en/articles/feature/2013/11-04-2014-magic-online-championship-series#poy). Check out the [Magic Online Championship Series Rules](/en/articles/feature/2013/11-04-2014-magic-online-championship-series) for eligibility and how to qualify.
 
 **Congratulations to last year's Player of the Year Winners!**  
 Constructed - **Zwischenzug**  

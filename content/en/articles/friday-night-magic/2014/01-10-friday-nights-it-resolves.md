@@ -48,6 +48,34 @@ sources:
   captured_at: '2022-07-04 12:42:41+00'
   capture_id: 698137
   wayback_url: https://web.archive.org/web/20220704124241id_/https://magic.wizards.com/en/articles/archive/friday-night-magic/friday-nights-it-resolves-2014-01-09
+  sha256: 244482cf7cce3cd19c860e3ee62389465101b76f67548ad4bfd2f1c7eca6e308
+- document_id: 2db9eegw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/281b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/281b
+  lang: en
+  template: aspx
+  captured_at: '2014-02-18 22:58:11+00'
+  capture_id: 599334
+  wayback_url: https://web.archive.org/web/20140218225811id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/281b
+  sha256: 9b04f1fb05aedd12439fb4b4c7dcdead96d8fc0c46a138711c8d80984409a9d4
+- document_id: 7zfn9rn5
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-it-resolves-2014-01-10
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-it-resolves-2014-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 21:06:48+00'
+  capture_id: 882575
+  wayback_url: https://web.archive.org/web/20220519210648id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-it-resolves-2014-01-10
+  sha256: 0402370a7169626e62c6aef187b47f63cfb5c5adff9ff93f47d464f11c9c1845
+- document_id: wea49env
+  url: https://magic.wizards.com/en/articles/archive/friday-nights-it-revolves-2014-01-10
+  page_key: magic.wizards.com/en/articles/archive/friday-nights-it-revolves-2014-01-10
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 23:38:08+00'
+  capture_id: 698151
+  wayback_url: https://web.archive.org/web/20211018233808id_/https://magic.wizards.com/en/articles/archive/friday-nights-it-revolves-2014-01-10
+  sha256: 980cccfd4fdb950f8d8237513d9241b29d42ed18c855796116183f88d51ba7de
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rp4mqzfx

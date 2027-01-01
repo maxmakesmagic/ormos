@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 06:58:02+00'
   capture_id: 572731
   wayback_url: https://web.archive.org/web/20130630065802id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/videodecktech9
+  sha256: 9eb160f21525a8ad5af9e6357cc12b06f3125612efb9a756a4a83dffc97101f8
+- document_id: 51wm709p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-polymorph-aj-sacher-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-polymorph-aj-sacher-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 17:43:57+00'
+  capture_id: 594203
+  wayback_url: https://web.archive.org/web/20211203174357id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-polymorph-aj-sacher-2010-12-10
+  sha256: fc635aad5ea976ad86ecd6786678d56286b49a205543d92830850b17cd077815
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ac8fdgcr

@@ -33,6 +33,16 @@ sources:
   captured_at: '2013-07-01 07:56:08+00'
   capture_id: 538034
   wayback_url: https://web.archive.org/web/20130701075608id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video7
+  sha256: cd8070ed37739f982b781683195e3cbb5687c3b4c1fcb10d57bfd67a3b31f1de
+- document_id: fcv4qgab
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-control-marijn-lybaert-2015-08-14
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-control-marijn-lybaert-2015-08-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 11:20:08+00'
+  capture_id: 594149
+  wayback_url: https://web.archive.org/web/20220125112008id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-white-control-marijn-lybaert-2015-08-14
+  sha256: 7c63fb001ed37d565d242a4d57872efa60da3a9bf4b955d0dfe5b3b317637500
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: x1x6vb84

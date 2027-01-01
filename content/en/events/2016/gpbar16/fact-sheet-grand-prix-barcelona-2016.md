@@ -33,6 +33,7 @@ sources:
   captured_at: '2022-01-22 08:18:40+00'
   capture_id: 1523380
   wayback_url: https://web.archive.org/web/20220122081840id_/https://magic.wizards.com/en/events/premierplay/grandprix/fact-sheet-gpbar16
+  sha256: 0e2e229b04b2a6bf4002ab001d06614510e5c7501e6964c5ce682276122e25bb
 - document_id: ctcg6j38
   url: http://magic.wizards.com/en/events/premierplay/grandprix/fact-sheet-gpbcn16
   page_key: magic.wizards.com/en/events/premierplay/grandprix/fact-sheet-gpbcn16
@@ -41,6 +42,15 @@ sources:
   captured_at: '2016-02-08 21:46:52+00'
   capture_id: 1523411
   wayback_url: https://web.archive.org/web/20160208214652id_/http://magic.wizards.com/en/events/premierplay/grandprix/fact-sheet-gpbcn16
+- document_id: py3kc0ch
+  url: http://magic.wizards.com/en/node/976296
+  page_key: magic.wizards.com/en/node/976296
+  lang: en
+  template: drupal
+  captured_at: '2016-06-11 01:51:35+00'
+  capture_id: 2531887
+  wayback_url: https://web.archive.org/web/20160611015135id_/http://magic.wizards.com/en/node/976296
+  sha256: 5235491a58669027c0d8db1d867cf2abba42e929da7b3c89acc82a10705cecd6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ctcg6j38

@@ -6,7 +6,9 @@ title: Grand Prix Nashville Event Information
 published: '2012-03-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: nashville12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/nashville12
     captured_at: '2013-07-02 18:26:25+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-nashville-event-information-2012-03-13
+    lang_detected: en
+    capture_id: 631598
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-nashville-event-information-2012-03-13
+    captured_at: '2022-01-18 14:14:04+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0mx7mbe1
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/nashville12
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 18:26:25+00'
   capture_id: 721818
   wayback_url: https://web.archive.org/web/20130702182625id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/grandprix/nashville12
+  sha256: bb42ab53f260aff088a7c97d12bdf8a280004b058e5ea854951cff345452e861
 - document_id: 0mx7mbe1
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/nashville12
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/nashville12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-06-29 14:11:34+00'
   capture_id: 4002722
   wayback_url: https://web.archive.org/web/20130629141134id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/nashville12
+- document_id: yghjt7qw
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-nashville-event-information-2012-03-13
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-nashville-event-information-2012-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 14:14:04+00'
+  capture_id: 631598
+  wayback_url: https://web.archive.org/web/20220118141404id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-nashville-event-information-2012-03-13
+  sha256: ad079628bee1c53a76465da1498c07bb4e3c8b9e0b30a32d7df639e547d34560
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0mx7mbe1

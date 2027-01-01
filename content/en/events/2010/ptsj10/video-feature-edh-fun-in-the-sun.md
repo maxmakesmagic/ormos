@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 06:31:48+00'
   capture_id: 548475
   wayback_url: https://web.archive.org/web/20130702063148id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videoedh
+  sha256: 08d5da54e1a5cd2ba4ed2f7c47f872e2c5e1b25119dc7c25a4b9103c5ec2fdd8
+- document_id: qgegc73k
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-edh-fun-sun-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-edh-fun-sun-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 23:37:38+00'
+  capture_id: 597080
+  wayback_url: https://web.archive.org/web/20220122233738id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-edh-fun-sun-2010-05-28
+  sha256: 66c54700ee6b5a205f00f231f25568cbc24c1bfad56807a702f5e163a65340ad
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hxnetrr6

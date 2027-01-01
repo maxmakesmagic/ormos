@@ -3,10 +3,12 @@ id: 67p70r2r
 kind: event
 lang: en
 title: Grand Prix Detroit Byes
-published: null
+published: '2003-04-30'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: detroit03
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://wizards.com/default.asp?x=grandprix/detroit03/byes
     captured_at: '2003-06-30 16:24:25+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+    lang_detected: en
+    capture_id: 629856
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+    captured_at: '2021-10-25 07:06:06+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+    lang_detected: en
+    capture_id: 629856
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+    captured_at: '2021-10-25 07:06:06+00'
+    rule: drupal.div_author
 sources:
 - document_id: 67p70r2r
   url: http://wizards.com/default.asp?x=grandprix/detroit03/byes
@@ -33,6 +49,16 @@ sources:
   captured_at: '2003-06-30 16:24:25+00'
   capture_id: 1785037
   wayback_url: https://web.archive.org/web/20030630162425id_/http://wizards.com/default.asp?x=grandprix/detroit03/byes
+  sha256: 8cdf5a04a841b58f7c4931c016edd45a82b29aff9b6dc8ba13618336171aa369
+- document_id: bfh4ktxt
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 07:06:06+00'
+  capture_id: 629856
+  wayback_url: https://web.archive.org/web/20211025070606id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-detroit-byes-2003-04-30
+  sha256: ec39bf42b3cc9427a18155c5f1a6e5dd4f6dd2d591583270cddaf57bc60a8fde
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 67p70r2r

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 15:17:19+00'
   capture_id: 569425
   wayback_url: https://web.archive.org/web/20130702151719id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video15
+  sha256: a8a14cb21b57504a015794bee70ca485af4cc795001d1e0646ec14ff1d116928
+- document_id: 6ya9p655
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-friday-worlds-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-friday-worlds-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 01:30:39+00'
+  capture_id: 597121
+  wayback_url: https://web.archive.org/web/20210929013039id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-friday-worlds-2009-11-21
+  sha256: 84a324d29e125c6bc067ca7567989b35b08593f37198d3c805b948d4edfb4bfb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hy4bbcv1

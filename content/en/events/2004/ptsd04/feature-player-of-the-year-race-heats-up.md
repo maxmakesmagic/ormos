@@ -3,7 +3,7 @@ id: 2r87qf3e
 kind: event
 lang: en
 title: 'Feature: Player of the Year Race Heats Up'
-published: null
+published: '2004-05-15'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,pt&amp;tablesort=9
     captured_at: '2005-11-27 17:55:26+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-player-year-race-heats-2004-05-15
+    lang_detected: en
+    capture_id: 350259
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-player-year-race-heats-2004-05-15
+    captured_at: '2022-01-19 08:06:20+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 2r87qf3e
   url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,pt&amp;tablesort=9
@@ -33,6 +40,78 @@ sources:
   captured_at: '2005-11-27 17:55:26+00'
   capture_id: 1356141
   wayback_url: https://web.archive.org/web/20051127175526id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,pt&amp;tablesort=9
+  sha256: 930d6d54130a85c4c144dfacac704cb75216763c3861dde90c17a73fac28164e
+- document_id: ecf49kg7
+  url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,ja&amp;tablesort=9
+  page_key: wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,ja
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 08:42:53+00'
+  capture_id: 1356140
+  wayback_url: https://web.archive.org/web/20051129084253id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,ja&amp;tablesort=9
+  sha256: ff57a995fc8229b6a6d09184ed855f48caf6b671d23a90b8712449db446b7ef8
+- document_id: p0bkz5m9
+  url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,es&amp;tablesort=7
+  page_key: wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,es
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-02 18:43:50+00'
+  capture_id: 1355966
+  wayback_url: https://web.archive.org/web/20051202184350id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,es&amp;tablesort=7
+  sha256: 4ff75136c63e5f38b9b48e73c1418facdcbd276074ebc70561d480fe7c584aa9
+- document_id: t0n88tbd
+  url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,en,0&amp;tablesort=9
+  page_key: wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,en,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-27 18:21:10+00'
+  capture_id: 1356138
+  wayback_url: https://web.archive.org/web/20051127182110id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,en,0&amp;tablesort=9
+  sha256: e8bae6dc6fa5fb5ba3f3704518d08b31bfeea5981c5eda5dbde346d66f84859e
+- document_id: twvs37gy
+  url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,de&amp;tablesort=6
+  page_key: wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,de
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-30 13:44:11+00'
+  capture_id: 1355564
+  wayback_url: https://web.archive.org/web/20051130134411id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,de&amp;tablesort=6
+  sha256: 0e186cb0fa2ff4baa3e7a3448dc9b7c6dbaf940932800b6e3252897960f7b647
+- document_id: vmr6n08m
+  url: https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsd04/feat3
+  page_key: wizards.com/magic/magazine/events.aspx?x=mtgevent/ptsd04/feat3
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 14:52:44+00'
+  capture_id: 1116858
+  wayback_url: https://web.archive.org/web/20130630145244id_/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsd04/feat3
+  sha256: 65a6cb8cbc2819ba4fe673b5fe718d095913b769ae549c91828ca4d7adc3b669
+- document_id: vmr6n08m
+  url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3&amp;tablesort=7
+  page_key: wizards.com/default.asp?x=mtgevent/ptsd04/feat3
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-04 01:04:23+00'
+  capture_id: 1355963
+  wayback_url: https://web.archive.org/web/20051204010423id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3&amp;tablesort=7
+- document_id: y4ayjysm
+  url: http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,en&amp;tablesort=6
+  page_key: wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,en
+  lang: en
+  template: classic_asp
+  captured_at: '2005-11-29 08:42:04+00'
+  capture_id: 1355565
+  wayback_url: https://web.archive.org/web/20051129084204id_/http://wizards.com/default.asp?x=mtgevent/ptsd04/feat3,,en&amp;tablesort=6
+  sha256: 195dc07fbb1e6df2bed66800ef48da2ace79239b80105cc2a68cc6e6a75e6b3b
+- document_id: 8y7eca94
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-player-year-race-heats-2004-05-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-player-year-race-heats-2004-05-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 08:06:20+00'
+  capture_id: 350259
+  wayback_url: https://web.archive.org/web/20220119080620id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-player-year-race-heats-2004-05-15
+  sha256: 1d97c8d535bff821d9d6afccae1f1e2790142d4228cd8c000ba1ff0fb783447b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2r87qf3e

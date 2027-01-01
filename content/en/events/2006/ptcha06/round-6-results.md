@@ -3,7 +3,7 @@ id: 8p8sszrm
 kind: event
 lang: en
 title: Round 6 Results
-published: null
+published: '2006-06-16'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res6
     captured_at: '2014-01-03 01:15:42+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2006-06-16
+    lang_detected: en
+    capture_id: 555610
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2006-06-16
+    captured_at: '2022-05-25 03:16:19+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: 8p8sszrm
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res6
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:15:42+00'
   capture_id: 1093506
   wayback_url: https://web.archive.org/web/20140103011542id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/res6
+  sha256: 46e6cbb8f0cb8ca626a26c859ee49c81071ddd1352b4fdeaf8a7c1b2ffba3c8b
+- document_id: 3ew1q24p
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 03:16:19+00'
+  capture_id: 555610
+  wayback_url: https://web.archive.org/web/20220525031619id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2006-06-16
+  sha256: d7843044bfb8f0f8d44775a6d33155317263346a474b9de5fd801a10159f7410
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8p8sszrm

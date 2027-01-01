@@ -50,6 +50,16 @@ sources:
   captured_at: '2012-11-05 13:47:09+00'
   capture_id: 602963
   wayback_url: https://web.archive.org/web/20121105134709id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/62
+  sha256: 24aee90d503b585ddcf6af7c0ed4d330eb1587ca6ad570cd1134ef6abdbdc94f
+- document_id: ncye5bm9
+  url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93austin-review-2009-10-26
+  page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93austin-review-2009-10-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 12:26:45+00'
+  capture_id: 1144273
+  wayback_url: https://web.archive.org/web/20220523122645id_/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93austin-review-2009-10-26
+  sha256: 0de139a01819a0f63e3348060715fa1214a8589059f8dce9dc4e3c41bdf4bb97
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b9w5fn9s
@@ -69,7 +79,7 @@ The 2009 **Magic** Pro Tour showcased big names and big plays at [Pro Tour–Aus
 
 *   **[Feature: Pro Tour–Austin Extended Metagame Analysis](/en/articles/feature/2009/10-26-pro-touraustin-metagame-breakdown)**
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        &#10;        &#10;        <div id="magic1">Multi&#10;            </div>&#10;        &#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+*   [**Recap and Winner Interview**](http://webcast2.wizards.com/podcasts/09austin/austin_highlights.mp3) *by PT Austin* (15.6MB)
 
 Rich Hagon grabbed winner Brian Kibler for an in-depth interview moments after the Dragonmaster defeated Tsuyoshi Ikeda in the final. After a four-year absence from the game, Kibler has now made back-to-back Top 8s and put his name in the discussion for next year's Hall of Fame class. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 

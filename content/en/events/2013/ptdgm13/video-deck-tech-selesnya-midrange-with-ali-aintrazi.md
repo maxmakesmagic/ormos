@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-18 21:34:53+00'
   capture_id: 528175
   wayback_url: https://web.archive.org/web/20140218213453id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/video5
+  sha256: fb67ac2418f7b383b8c1f67f7976ad3b76548b00b563648958ea21f35accd955
+- document_id: b1y1hcpx
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-midrange-ali-aintrazi-2013-05-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-midrange-ali-aintrazi-2013-05-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 18:57:33+00'
+  capture_id: 594289
+  wayback_url: https://web.archive.org/web/20211023185733id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-selesnya-midrange-ali-aintrazi-2013-05-17
+  sha256: 4cd9e27aa89b74e47b75cbf5e7b227feafe7d76a37041fe744ae4d9b1d07884b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kvk5b0k0

@@ -3,10 +3,12 @@ id: 929djjge
 kind: event
 lang: en
 title: Grand Prix - Philadelphia
-published: null
+published: '2002-07-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: philadelphia02
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/philadelphia02/facts
     captured_at: '2013-07-01 11:17:19+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+    lang_detected: en
+    capture_id: 631740
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+    captured_at: '2022-08-14 04:01:08+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+    lang_detected: en
+    capture_id: 631740
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+    captured_at: '2022-08-14 04:01:08+00'
+    rule: drupal.div_author
 sources:
 - document_id: 929djjge
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/philadelphia02/facts
@@ -33,6 +49,7 @@ sources:
   captured_at: '2013-07-01 11:17:19+00'
   capture_id: 314579
   wayback_url: https://web.archive.org/web/20130701111719id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/philadelphia02/facts
+  sha256: 090cbd683a828be95b3003421cf8cf8293e2c09fde3a54548e666a0c6cd7e450
 - document_id: 929djjge
   url: http://www.wizards.com/default.asp?x=grandprix/philadelphia02/facts
   page_key: wizards.com/default.asp?x=grandprix/philadelphia02/facts
@@ -41,6 +58,15 @@ sources:
   captured_at: '2004-12-22 17:41:53+00'
   capture_id: 1785827
   wayback_url: https://web.archive.org/web/20041222174153id_/http://www.wizards.com/default.asp?x=grandprix/philadelphia02/facts
+- document_id: 08w67qce
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 04:01:08+00'
+  capture_id: 631740
+  wayback_url: https://web.archive.org/web/20220814040108id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-philadelphia-2002-07-16
+  sha256: adb4c75baca0e50d832299276d051c3dceb1be265f8ea8e2970c5d9a89a662b3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 929djjge

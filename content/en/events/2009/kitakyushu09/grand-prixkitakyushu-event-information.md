@@ -6,7 +6,9 @@ title: Grand Prix–Kitakyushu Event Information
 published: '2009-09-14'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: kitakyushu09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/kitakyushu09
     captured_at: '2013-07-06 13:28:50+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kitakyushu-event-information-2009-09-14
+    lang_detected: en
+    capture_id: 629078
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kitakyushu-event-information-2009-09-14
+    captured_at: '2022-01-21 15:53:47+00'
+    rule: drupal.div_author
 sources:
 - document_id: 7bvy8geg
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/kitakyushu09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 13:28:50+00'
   capture_id: 4009899
   wayback_url: https://web.archive.org/web/20130706132850id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/kitakyushu09
+  sha256: 9e167646d8c35d7b0c96d9b1386c7925be2422798dfdefaf17154962932f53c5
 - document_id: 7bvy8geg
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/kitakyushu09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/kitakyushu09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-03-05 05:03:54+00'
   capture_id: 816356
   wayback_url: https://web.archive.org/web/20100305050354id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/kitakyushu09
+- document_id: p9wzm408
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kitakyushu-event-information-2009-09-14
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kitakyushu-event-information-2009-09-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 15:53:47+00'
+  capture_id: 629078
+  wayback_url: https://web.archive.org/web/20220121155347id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93kitakyushu-event-information-2009-09-14
+  sha256: 11aae042c80d121a388bfb72bdf32e6226e820652c5d610462d12d9829d78c85
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7bvy8geg

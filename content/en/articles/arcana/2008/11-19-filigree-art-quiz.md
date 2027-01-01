@@ -49,6 +49,16 @@ sources:
   captured_at: '2009-06-04 07:29:43+00'
   capture_id: 351256
   wayback_url: https://web.archive.org/web/20090604072943id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1724
+  sha256: fc2e250980d530169843c2865ef9b9d8de73cab55c159014dd513206457a0e02
+- document_id: mhcvk8qd
+  url: https://magic.wizards.com/en/articles/archive/feature/filigree-art-quiz-2008-11-19
+  page_key: magic.wizards.com/en/articles/archive/feature/filigree-art-quiz-2008-11-19
+  lang: en
+  template: drupal
+  captured_at: '2022-03-16 19:30:29+00'
+  capture_id: 626503
+  wayback_url: https://web.archive.org/web/20220316193029id_/https://magic.wizards.com/en/articles/archive/feature/filigree-art-quiz-2008-11-19
+  sha256: 4b0ea031f36243a3ff2517ea3b8c8d8655d4f4cd36cecd8fce4ecd29ca0c3728
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e38jjgwq

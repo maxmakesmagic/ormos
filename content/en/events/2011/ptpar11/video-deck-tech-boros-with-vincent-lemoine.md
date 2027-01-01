@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-02-19 15:23:24+00'
   capture_id: 539238
   wayback_url: https://web.archive.org/web/20140219152324id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/videodecktech6
+  sha256: 65306c848047c865ed9f424e5008c6578019a88632816accc5883ecf99505aef
+- document_id: b6rbrqv5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-vincent-lemoine-2011-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-vincent-lemoine-2011-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 11:29:24+00'
+  capture_id: 593699
+  wayback_url: https://web.archive.org/web/20220703112924id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-vincent-lemoine-2011-02-11
+  sha256: 0f6a153d43cbc145bcb0cb27ec6f5d57fb34c8044c858182bc86b723a5c65d86
+- document_id: b6rbrqv5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-vincent-lemoine-2011-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-vincent-lemoine-2011-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 02:42:41+00'
+  capture_id: 593788
+  wayback_url: https://web.archive.org/web/20220128024241id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boros-vincent-lemoine-2011-02-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wqn8wkhg

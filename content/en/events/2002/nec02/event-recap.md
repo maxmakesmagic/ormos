@@ -3,7 +3,7 @@ id: s7vb6xyr
 kind: event
 lang: en
 title: Event Recap
-published: null
+published: '2002-06-12'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/nec02/recap
     captured_at: '2005-01-23 13:20:34+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/event-recap-2002-06-12
+    lang_detected: en
+    capture_id: 347202
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/event-recap-2002-06-12
+    captured_at: '2022-01-17 05:21:16+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: s7vb6xyr
   url: http://www.wizards.com/default.asp?x=sideboard/nec02/recap
@@ -33,6 +40,16 @@ sources:
   captured_at: '2005-01-23 13:20:34+00'
   capture_id: 2347746
   wayback_url: https://web.archive.org/web/20050123132034id_/http://www.wizards.com/default.asp?x=sideboard/nec02/recap
+  sha256: 3c3741e8c1c244080ca827e91cc1e8a2c8926f77150d68c885b548f75f0cc2a3
+- document_id: rkw7wppc
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/event-recap-2002-06-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/event-recap-2002-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 05:21:16+00'
+  capture_id: 347202
+  wayback_url: https://web.archive.org/web/20220117052116id_/https://magic.wizards.com/en/articles/archive/event-coverage/event-recap-2002-06-12
+  sha256: c04c9e2dc614f48b7196e28a005bc18d02cf7b92fd9e6264eb620be450717af7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s7vb6xyr

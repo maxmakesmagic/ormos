@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-24 03:59:55+00'
   capture_id: 558853
   wayback_url: https://web.archive.org/web/20130724035955id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/day1-ja
+  sha256: bbdc567a9a1e839e1d98a4bb5d9d1f61df672cf161f7b4c228bd314af32a5584
+- document_id: v46h05zv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/japanese-coverage-2008-magic-world-championships-day-1-2008-12-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/japanese-coverage-2008-magic-world-championships-day-1-2008-12-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 03:28:14+00'
+  capture_id: 440704
+  wayback_url: https://web.archive.org/web/20220524032814id_/https://magic.wizards.com/en/articles/archive/event-coverage/japanese-coverage-2008-magic-world-championships-day-1-2008-12-11
+  sha256: 4d718ff704af35daedacb7befa0f451113d5890c12ae712f9f3f8ce23384a389
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 52x5kdd3

@@ -6,7 +6,9 @@ title: Pro Tour Avacyn Restored Event Information
 published: '2012-03-28'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: avacynrestored12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12
     captured_at: '2014-03-07 19:03:51+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-avacyn-restored-event-information-2012-03-28
+    lang_detected: en
+    capture_id: 657462
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-avacyn-restored-event-information-2012-03-28
+    captured_at: '2021-10-21 17:59:11+00'
+    rule: drupal.div_author
 sources:
 - document_id: g6q1374d
   url: https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12
@@ -40,6 +49,7 @@ sources:
   captured_at: '2014-03-07 19:03:51+00'
   capture_id: 4004157
   wayback_url: https://web.archive.org/web/20140307190351id_/https://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12
+  sha256: 5514f964db260e8090cf1a844a5573faa385c7106b3e8b711bcfc7086eb8fe2d
 - document_id: g6q1374d
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/protour/avacynrestored12
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/protour/avacynrestored12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-02 20:18:12+00'
   capture_id: 722008
   wayback_url: https://web.archive.org/web/20130702201812id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/event/protour/avacynrestored12
+- document_id: 37ydencv
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-avacyn-restored-event-information-2012-03-28
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-avacyn-restored-event-information-2012-03-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 17:59:11+00'
+  capture_id: 657462
+  wayback_url: https://web.archive.org/web/20211021175911id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-avacyn-restored-event-information-2012-03-28
+  sha256: f3d2e4220d7f06c695dd429712e8b99f0e1022b5286a1349a3cf7c22a1d9e52b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g6q1374d

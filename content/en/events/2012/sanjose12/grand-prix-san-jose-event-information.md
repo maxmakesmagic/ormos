@@ -6,7 +6,9 @@ title: Grand Prix San Jose Event Information
 published: '2012-09-24'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sanjose12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sanjose12
     captured_at: '2014-02-17 22:34:53+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-san-jose-event-information-2012-09-24
+    lang_detected: en
+    capture_id: 632072
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-san-jose-event-information-2012-09-24
+    captured_at: '2021-10-23 04:58:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: 8qwst1af
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sanjose12
@@ -40,6 +49,7 @@ sources:
   captured_at: '2014-02-17 22:34:53+00'
   capture_id: 721890
   wayback_url: https://web.archive.org/web/20140217223453id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/sanjose12
+  sha256: 7981e4bb14bd0d365fd82ec301f0788bfb5594ba8ab5b7e3e734a6b7b64db738
 - document_id: 8qwst1af
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sanjose12
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/sanjose12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-05-20 10:41:11+00'
   capture_id: 4003303
   wayback_url: https://web.archive.org/web/20130520104111id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sanjose12
+- document_id: fntfcph6
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-san-jose-event-information-2012-09-24
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-san-jose-event-information-2012-09-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 04:58:46+00'
+  capture_id: 632072
+  wayback_url: https://web.archive.org/web/20211023045846id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-san-jose-event-information-2012-09-24
+  sha256: 38c42e63044d19e3fb179bb81343a80ef8b04b1528a45e61d2e6b9f57f9b4c55
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8qwst1af

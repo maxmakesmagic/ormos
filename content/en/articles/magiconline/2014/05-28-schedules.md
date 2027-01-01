@@ -125,7 +125,7 @@ Flashback Draft of the Week
 
 [Full Article](https://web.archive.org/web/20140528000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg_daily_other_02172014_ptqmagic2015) | [Top](https://web.archive.org/web/20140528000000/http://archive.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/calendar/2013#top)
 
-Click [here](/en/articles/daily-deck/2014/03-11-important-announcement-changes-to-mtgo-ptq-and-mocs-schedules) for details around changes to PTQ and MOCS Event schedules.
+Click [here](/en/articles/magiconline/2014/03-11-changes-to-mtgo-ptq-and-mocs-schedules) for details around changes to PTQ and MOCS Event schedules.
 
  
 
@@ -243,9 +243,9 @@ For specific entry and prize details, click the format links above to visit the�
 
   **Magic Online** Championship Series
 
-[Full Rules](/en/articles/feature/2013/11-04-2014-magic-online-championship-series-2) | [Top](https://web.archive.org/web/20140528000000/http://archive.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/calendar/2013#top)
+[Full Rules](/en/articles/feature/2013/11-04-2014-magic-online-championship-series) | [Top](https://web.archive.org/web/20140528000000/http://archive.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/calendar/2013#top)
 
-Click [here](/en/articles/daily-deck/2014/03-11-important-announcement-changes-to-mtgo-ptq-and-mocs-schedules) for details around changes to PTQ and MOCS Event schedules.   
+Click [here](/en/articles/magiconline/2014/03-11-changes-to-mtgo-ptq-and-mocs-schedules) for details around changes to PTQ and MOCS Event schedules. 
 Win Qualifying Points (QPs) from participating events between 05/28/2014 and 06/25/2014. All players who earned at least 15 Season 7 QPs will receive the Season 7 promo, Gaea's Cradle, on 06/25/2014.   
   
 

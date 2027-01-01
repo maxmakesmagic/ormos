@@ -63,6 +63,16 @@ sources:
   captured_at: '2014-06-04 01:27:04+00'
   capture_id: 601675
   wayback_url: https://web.archive.org/web/20140604012704id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/301c
+  sha256: f79be6d17dac93fc567a0b9502fda1cf803415cfeef6a78054edba50c1198349
+- document_id: 9nq4z9je
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-journey-nyx-2014-05-29
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-journey-nyx-2014-05-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 03:31:34+00'
+  capture_id: 882499
+  wayback_url: https://web.archive.org/web/20220529033134id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-night-countdown-pro-tour-journey-nyx-2014-05-29
+  sha256: 070ce9b60568832e9be2a58e70402787725fa86a694b502e56156637b292b973
 source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: xkxycb8a

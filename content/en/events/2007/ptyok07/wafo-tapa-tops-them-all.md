@@ -33,6 +33,7 @@ sources:
   captured_at: '2013-09-22 06:39:05+00'
   capture_id: 1125290
   wayback_url: https://web.archive.org/web/20130922063905id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/welcome
+  sha256: 0f5d2994bc76546b955e4e4b4ddcee3bedae87e02b9f6f54a7fbbdb19f428922
 - document_id: pbwag7n3
   url: http://www.wizards.com/default.asp?x=mtgevent/ptyok07/welcome
   page_key: wizards.com/default.asp?x=mtgevent/ptyok07/welcome
@@ -41,6 +42,32 @@ sources:
   captured_at: '2008-04-17 08:47:19+00'
   capture_id: 2112727
   wayback_url: https://web.archive.org/web/20080417084719id_/http://www.wizards.com/default.asp?x=mtgevent/ptyok07/welcome
+- document_id: hj0vj4cy
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptyok07_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_ptyok07_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 18:53:14+00'
+  capture_id: 829437
+  wayback_url: https://web.archive.org/web/20090603185314id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_ptyok07_welcome
+  sha256: d9cddc4e2dbc26695ee5feeb60cc8f05a5fe6d218d47160ec9f98195cc988b8a
+- document_id: f0jhry2s
+  url: https://magic.wizards.com/en/events/coverage/ptyoko07
+  page_key: magic.wizards.com/en/events/coverage/ptyoko07
+  lang: en
+  template: drupal
+  captured_at: '2022-11-07 11:02:58+00'
+  capture_id: 1498828
+  wayback_url: https://web.archive.org/web/20221107110258id_/https://magic.wizards.com/en/events/coverage/ptyoko07
+  sha256: 2c4df2cf818cc107434609376c9c049f5397edd1ba72ac305733e79ac70e62a2
+- document_id: f0jhry2s
+  url: http://magic.wizards.com/en/events/coverage/wafo-tapa-tops-them-all
+  page_key: magic.wizards.com/en/events/coverage/wafo-tapa-tops-them-all
+  lang: en
+  template: drupal
+  captured_at: '2016-08-03 00:56:56+00'
+  capture_id: 1513176
+  wayback_url: https://web.archive.org/web/20160803005656id_/http://magic.wizards.com/en/events/coverage/wafo-tapa-tops-them-all
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pbwag7n3

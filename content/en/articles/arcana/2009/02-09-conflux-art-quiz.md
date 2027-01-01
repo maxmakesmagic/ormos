@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-01-18 18:11:59+00'
   capture_id: 337309
   wayback_url: https://web.archive.org/web/20100118181159id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/121
+  sha256: 4acb65d945b1bf1f98ffd2a060413b6ff571a3dd74144e15db722471f9377134
+- document_id: bzd4wwkh
+  url: https://magic.wizards.com/en/articles/archive/feature/conflux-art-quiz-2009-02-09
+  page_key: magic.wizards.com/en/articles/archive/feature/conflux-art-quiz-2009-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 01:55:52+00'
+  capture_id: 616083
+  wayback_url: https://web.archive.org/web/20220703015552id_/https://magic.wizards.com/en/articles/archive/feature/conflux-art-quiz-2009-02-09
+  sha256: 2714727a61e4eca09336f0d589def3ef54b9e6c5f867b6b553c793d05dbb0736
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yzfj22r3

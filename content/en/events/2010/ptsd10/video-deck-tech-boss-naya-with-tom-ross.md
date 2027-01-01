@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 06:24:20+00'
   capture_id: 546654
   wayback_url: https://web.archive.org/web/20130702062420id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/dt1
+  sha256: 419c5d7a09a4456ee82092688df0784870285434502c25c55e3c169b7a819713
+- document_id: s1yt3ck8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boss-naya-tom-ross-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boss-naya-tom-ross-2010-02-19
+  lang: en
+  template: drupal
+  captured_at: '2021-04-21 10:40:18+00'
+  capture_id: 593791
+  wayback_url: https://web.archive.org/web/20210421104018id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-boss-naya-tom-ross-2010-02-19
+  sha256: b662829427ea68a97937d3f02677fe52411c1e873d59b50dbc07e9a5cd79927f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 04406gza

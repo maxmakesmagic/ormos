@@ -33,6 +33,16 @@ sources:
   captured_at: '2022-01-28 09:53:03+00'
   capture_id: 1524702
   wayback_url: https://web.archive.org/web/20220128095303id_/https://magic.wizards.com/en/events/premierplay/grandprix/fact-sheet-gppar16
+  sha256: dca14fbef7ac5aa65754b1d88e59fdc87b51511002eb6b3f51a18388d87d9f03
+- document_id: fxy4nzr1
+  url: http://magic.wizards.com/en/node/963931
+  page_key: magic.wizards.com/en/node/963931
+  lang: en
+  template: drupal
+  captured_at: '2016-06-11 00:28:17+00'
+  capture_id: 2531639
+  wayback_url: https://web.archive.org/web/20160611002817id_/http://magic.wizards.com/en/node/963931
+  sha256: 387274947cd08c4f7a3b2a8e43b5362d4329b8f0458164108ee979b156a6656e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a7x7wtfa

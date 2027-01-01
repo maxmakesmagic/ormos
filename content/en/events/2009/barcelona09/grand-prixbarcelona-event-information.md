@@ -6,7 +6,9 @@ title: Grand Prix–Barcelona Event Information
 published: '2009-03-27'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: barcelona09
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/barcelona09
     captured_at: '2013-07-06 10:08:46+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93barcelona-event-information-2009-03-27
+    lang_detected: en
+    capture_id: 629017
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93barcelona-event-information-2009-03-27
+    captured_at: '2022-07-04 22:29:22+00'
+    rule: drupal.div_author
 sources:
 - document_id: ecd0wxmt
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/barcelona09
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 10:08:46+00'
   capture_id: 4009791
   wayback_url: https://web.archive.org/web/20130706100846id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/barcelona09
+  sha256: 1efb45b2fe3323d4287f54ee63f6754071ffe68f2061b3f1a70ff750a9db72e3
 - document_id: ecd0wxmt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/barcelona09
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/grandprix/barcelona09
@@ -48,6 +58,15 @@ sources:
   captured_at: '2010-01-18 20:28:40+00'
   capture_id: 816181
   wayback_url: https://web.archive.org/web/20100118202840id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/barcelona09
+- document_id: 9dnv8qfb
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93barcelona-event-information-2009-03-27
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93barcelona-event-information-2009-03-27
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 22:29:22+00'
+  capture_id: 629017
+  wayback_url: https://web.archive.org/web/20220704222922id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93barcelona-event-information-2009-03-27
+  sha256: 84fcc548cb7604da028f6325393b3072838ca800947565a64450239c15999455
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ecd0wxmt
@@ -275,7 +294,7 @@ If you want to explore Barcelona, you can take a look at the website [www.bcn.es
 
 **Wizards of the Coast**  
  **Web**: [www.wizards.com](https://web.archive.org/web/20090327000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>
 **Phone**: +32.70.233.277
 
 **Venue address**  

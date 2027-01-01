@@ -3,10 +3,12 @@ id: mxtgv967
 kind: event
 lang: en
 title: Pro Tour Dragon's Maze Event Information
-published: null
+published: '2013-03-12'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: dragonsmaze13
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/dragonsmaze13
     captured_at: '2014-04-19 18:04:58+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+    lang_detected: en
+    capture_id: 657818
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+    captured_at: '2022-05-20 05:00:46+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+    lang_detected: en
+    capture_id: 657818
+    url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+    captured_at: '2022-05-20 05:00:46+00'
+    rule: drupal.div_author
 sources:
 - document_id: mxtgv967
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/dragonsmaze13
@@ -33,6 +49,16 @@ sources:
   captured_at: '2014-04-19 18:04:58+00'
   capture_id: 4004221
   wayback_url: https://web.archive.org/web/20140419180458id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/dragonsmaze13
+  sha256: c8672139e3197eab1005b708c250740f204f52d73e1acc48fc6e8f8a19e7bacd
+- document_id: zh1qjfeh
+  url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+  page_key: magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 05:00:46+00'
+  capture_id: 657818
+  wayback_url: https://web.archive.org/web/20220520050046id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-event-information-2013-03-12
+  sha256: 513a0182f8011be13f3b4985d63fc8daa35917a67f4a67715d17fa667072725f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mxtgv967

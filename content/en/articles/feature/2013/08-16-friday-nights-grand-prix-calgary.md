@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-08-24 22:50:33+00'
   capture_id: 596289
   wayback_url: https://web.archive.org/web/20130824225033id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/260
+  sha256: f262037fff621e6b87d85c7bf3fff583530c14e5f88856431410fa270b907bbf
+- document_id: 8d7bx2ye
+  url: https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%93-grand-prix-calgary-2013-08-16
+  page_key: magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%93-grand-prix-calgary-2013-08-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 13:54:47+00'
+  capture_id: 882541
+  wayback_url: https://web.archive.org/web/20220526135447id_/https://magic.wizards.com/en/articles/archive/making-magic/friday-nights-%E2%80%93-grand-prix-calgary-2013-08-16
+  sha256: 7ecb150fca1cde961b3ca77797098d4cecedee2b110584eb0503e56f93360f32
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ptnys394

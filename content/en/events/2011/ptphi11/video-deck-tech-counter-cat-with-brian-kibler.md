@@ -6,7 +6,9 @@ title: 'Video Deck Tech: Counter-Cat with Brian Kibler'
 published: '2011-09-03'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptphi11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video11
     captured_at: '2013-06-30 17:05:07+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+    lang_detected: en
+    capture_id: 1228309
+    url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+    captured_at: '2021-05-03 18:14:25+00'
+    rule: drupal.div_author
 sources:
 - document_id: 0feqwtka
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video11
@@ -40,6 +49,25 @@ sources:
   captured_at: '2013-06-30 17:05:07+00'
   capture_id: 542999
   wayback_url: https://web.archive.org/web/20130630170507id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/video11
+  sha256: a9fd3c122b9671b3a16a20e08f8bdd8737404dc713c8f01706ccb33c2ac0b518
+- document_id: x5h3mkf8
+  url: https://magic.wizards.com/en/articles/archive/video/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/video/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:14:25+00'
+  capture_id: 1228309
+  wayback_url: https://web.archive.org/web/20210503181425id_/https://magic.wizards.com/en/articles/archive/video/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+  sha256: 826a7645873aaab6e35f5268946808e1de4ba09c5381e4b9267ec5b41db25d59
+- document_id: 1sns7yg3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 07:26:49+00'
+  capture_id: 593833
+  wayback_url: https://web.archive.org/web/20220525072649id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-counter-cat-brian-kibler-2011-09-03
+  sha256: c43805ca0828ff86870f060fba688099179ace285f79d20dbf3892d151935f9a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0feqwtka

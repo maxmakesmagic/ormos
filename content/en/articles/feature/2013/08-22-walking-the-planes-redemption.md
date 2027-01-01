@@ -52,6 +52,25 @@ sources:
   captured_at: '2014-05-02 11:01:17+00'
   capture_id: 596430
   wayback_url: https://web.archive.org/web/20140502110117id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261d
+  sha256: 209baa718978bbe530ea3b88338767f96cd7216e0667164f3373f6f45339e581
+- document_id: wd6wzd7p
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-redemption-2013-08-22
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-redemption-2013-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 17:42:50+00'
+  capture_id: 935272
+  wayback_url: https://web.archive.org/web/20220925174250id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-redemption-2013-08-22
+  sha256: 6590ca92a3d02c29c3a5ce44b5854ad847c4aed4977de4a784a4eb60236abdc1
+- document_id: s5cgb8b0
+  url: http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-redemption-2013-08-21
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/walking-planes-redemption-2013-08-21
+  lang: en
+  template: drupal
+  captured_at: '2015-01-02 11:16:08+00'
+  capture_id: 285014
+  wayback_url: https://web.archive.org/web/20150102111608id_/http://magic.wizards.com/en/articles/archive/daily-deck/walking-planes-redemption-2013-08-21
+  sha256: 7642b63bfce83bbf31c8d78621e78ed4f0e1a8ed84dc816995822c7688a984a3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: xfhven4m

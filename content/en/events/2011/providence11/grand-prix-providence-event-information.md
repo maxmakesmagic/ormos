@@ -6,7 +6,9 @@ title: Grand Prix Providence Event Information
 published: '2011-04-13'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: providence11
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/providence11
     captured_at: '2013-07-06 08:56:47+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-providence-event-information-2011-04-13
+    lang_detected: en
+    capture_id: 631848
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-providence-event-information-2011-04-13
+    captured_at: '2021-09-27 06:57:50+00'
+    rule: drupal.div_author
 sources:
 - document_id: hvcvakxe
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/providence11
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-06 08:56:47+00'
   capture_id: 721861
   wayback_url: https://web.archive.org/web/20130706085647id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/providence11
+  sha256: 3f0b0aa9bb46cba3111cc942848f36afd079a0083e8bf23980fecc1ca6d3d975
 - document_id: hvcvakxe
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/providence11
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/providence11
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-03 03:03:34+00'
   capture_id: 4002993
   wayback_url: https://web.archive.org/web/20130703030334id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/providence11
+- document_id: rb328syn
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-providence-event-information-2011-04-13
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-providence-event-information-2011-04-13
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 06:57:50+00'
+  capture_id: 631848
+  wayback_url: https://web.archive.org/web/20210927065750id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-providence-event-information-2011-04-13
+  sha256: 2b0685bbe162298d86749851b0a900b4cfaebf9d144b39ac0ebe46978eb8134a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hvcvakxe

@@ -247,7 +247,7 @@ Tommi Hovi, 2-1
 
     *by Sideboard Staff*
 
-*   [Info](/en/articles/feature/2003/11-22-grand-prix-goteborg): Fact Sheet
+*   [Info](/en/events/2004/goteborg03/grand-prix-goteborg): Fact Sheet
 
     *by Sideboard Staff*
 

@@ -6,7 +6,11 @@ title: 'Video Deck Tech: Tezzeret with Shouta Yasooka'
 published: '2012-02-11'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: rich-hagon-a21ed988
+  name: Rich Hagon
+- slug: briandavidmarshall
+  name: Brian David-Marshall
 event_code: ptdka12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +35,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt9
     captured_at: '2013-07-01 07:55:42+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+    lang_detected: en
+    capture_id: 1128781
+    url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+    captured_at: '2021-10-26 10:02:52+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1y0mdaw7
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt9
@@ -40,6 +51,25 @@ sources:
   captured_at: '2013-07-01 07:55:42+00'
   capture_id: 530305
   wayback_url: https://web.archive.org/web/20130701075542id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/videodt9
+  sha256: 5fd51408928b1d8bb98f7cc86e0e6370a94887733f44ccb8fd5238e91fa98c5f
+- document_id: 5ty6t97n
+  url: https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 10:02:52+00'
+  capture_id: 1128781
+  wayback_url: https://web.archive.org/web/20211026100252id_/https://magic.wizards.com/en/articles/archive/organized-play/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+  sha256: a61f7bd5965c7d06a2a732edcb58a9da8f1c2466cdf7406894b0fb0ba6bd932f
+- document_id: cas44a4x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 09:21:56+00'
+  capture_id: 594389
+  wayback_url: https://web.archive.org/web/20220529092156id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-tezzeret-shouta-yasooka-2012-02-11
+  sha256: cc1c0a99a6bbdc501f2e86dd0cb0df43d27853b7518178b1cd6f82b3a009b189
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1y0mdaw7

@@ -50,6 +50,16 @@ sources:
   captured_at: '2010-01-22 12:02:31+00'
   capture_id: 589759
   wayback_url: https://web.archive.org/web/20100122120231id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/17e
+  sha256: 41f5e352e5808c8418c8209e9fd5fc3b18243953c103776d6c3b32e7f44db526
+- document_id: ynqsewtw
+  url: https://magic.wizards.com/en/articles/archive/2008-worlds-review-2008-12-19
+  page_key: magic.wizards.com/en/articles/archive/2008-worlds-review-2008-12-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 14:19:21+00'
+  capture_id: 137963
+  wayback_url: https://web.archive.org/web/20220818141921id_/https://magic.wizards.com/en/articles/archive/2008-worlds-review-2008-12-19
+  sha256: d30157ec67246dd34a41be4a375f9ad40c3877f7efffbca6b690c04f8f095de1
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ykp0pm26

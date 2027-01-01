@@ -49,6 +49,16 @@ sources:
   captured_at: '2005-11-13 21:45:21+00'
   capture_id: 1909718
   wayback_url: https://web.archive.org/web/20051113214521id_/http://wizards.com/default.asp?x=mtgcom/askwizards/0105,0
+  sha256: b364cdd468c9c1cdbd8fa3dce6a524c9948de46045855b4bd31354d01da9d52a
+- document_id: nbm1t4km
+  url: https://magic.wizards.com/en/articles/archive/feature/ask-wizards-january-2005-2005-01-03
+  page_key: magic.wizards.com/en/articles/archive/feature/ask-wizards-january-2005-2005-01-03
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 13:31:17+00'
+  capture_id: 607594
+  wayback_url: https://web.archive.org/web/20220522133117id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-january-2005-2005-01-03
+  sha256: 06191750440fd390df571f3dc6eb7852fa5d818bf8264b8950260e20a2d77289
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: dqwb54fd
@@ -298,7 +308,7 @@ render_recovery:
 
   
 
-<table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>January 13, 2005</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q:</b> &quot;I keep seeing references to the player types 'Timmy, Johnny, and Spike' but I don't know what they mean. Could you please explain?&quot; <br> --Wietse </p>&#10;<p><b>A:</b> From <b>Matt Place</b>, <b>Magic</b> R&amp;D:</p> &quot;'Timmy, Johnny, Spike' are terms we use here in R&amp;D to describe the different types of <b>Magic</b> players. To find out what each name means (and which one you are!), click on this link: '<a href="/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3">Timmy, Johnny, and Spike</a>'&quot; </td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>January 13, 2005</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q:</b> &quot;I keep seeing references to the player types 'Timmy, Johnny, and Spike' but I don't know what they mean. Could you please explain?&quot; <br> --Wietse </p>&#10;<p><b>A:</b> From <b>Matt Place</b>, <b>Magic</b> R&amp;D:</p> &quot;'Timmy, Johnny, Spike' are terms we use here in R&amp;D to describe the different types of <b>Magic</b> players. To find out what each name means (and which one you are!), click on this link: '<a href="/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike">Timmy, Johnny, and Spike</a>'&quot; </td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 

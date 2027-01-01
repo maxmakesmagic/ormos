@@ -399,7 +399,7 @@ render_recovery:
 
 ## 2008 Season
 
-**[2008 Pro Tour Kuala Lumpur](/en/articles/event-coverage/undated/the-magic-is-back-2)**  
+**[2008 Pro Tour Kuala Lumpur](/en/events/2008/ptkl08/the-magic-is-back)**
  1) Jon Finkel  
  2) Mario Pascoli  
  3) Marcio Carvalho  
@@ -409,7 +409,7 @@ render_recovery:
  7) Joel Calafell  
  8) Nicolai Herzog
 
-**[2008 Pro Tour Hollywood](/en/articles/event-coverage/undated/gindy-puts-name-in-lights-2)**  
+**[2008 Pro Tour Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights)**
  1) Charles Gindy  
  2) Jan Ruess  
  3) Shuhei Nakamura  
@@ -443,7 +443,7 @@ render_recovery:
 
 ## 2007 Season
 
-**[2007 Pro Tour Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making)**  
+**[2007 Pro Tour Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making)**
  1) Mike Hron  
  2) Takuya Osawa  
  3) Kenji Tsumura  
@@ -453,7 +453,7 @@ render_recovery:
  7) Willy Edel  
  8) Ervin Tormos
 
-**[2007 Pro Tour Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2)**  
+**[2007 Pro Tour Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all)**
  1) Guillaume Wafo-Tapa  
  2) Kazuya Mitamura  
  3) Mark Herberholz  
@@ -463,13 +463,13 @@ render_recovery:
  7) Masashi Oiso  
  8) Sebastian Thaler
 
-**[2007 Pro Tour San Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2)**  
+**[2007 Pro Tour San Diego](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego)**
  1) Chris Lachmann and Jacob Van Lunen  
  2) Kentaro Yamamoto and Yuta Takahashi  
  3) Eugene Harvey and John Fiorillo  
  4) Masami Kaneko and Genki Taru
 
-**[2007 Pro Tour Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2)**  
+**[2007 Pro Tour Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain)**
  1) Remi Fortier  
  2) Andre Mueller  
  3) Giulio Barra  
@@ -479,7 +479,7 @@ render_recovery:
  7) Sam Stein  
  8) Makihito Mihara
 
-**[2007 World Championships](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2)**  
+**[2007 World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds)**
  1) Uri Peleg  
  2) Patrick Chapin  
  3) Gabriel Nassif  
@@ -629,7 +629,7 @@ render_recovery:
  7) Tomohiro Yokosuka  
  8) Nicolas Labarre
 
-**[2004 Pro Tour Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam-3)**  
+**[2004 Pro Tour Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam)**
  1) Nicolai Herzog  
  2) Osamu Fujita  
  3) Anton Jonsson  

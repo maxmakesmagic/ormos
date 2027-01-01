@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-06-09 06:22:21+00'
   capture_id: 189540
   wayback_url: https://web.archive.org/web/20130609062221id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1204&print=true
+  sha256: 01389ef7126aa88c83745b3497e6b562acd0baf7d83c33bbe1ab1f846eeb5f63
+- document_id: 8cg6pqyg
+  url: https://magic.wizards.com/en/articles/archive/feature/mocs-pax-east-2013-04-04
+  page_key: magic.wizards.com/en/articles/archive/feature/mocs-pax-east-2013-04-04
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 13:29:54+00'
+  capture_id: 648317
+  wayback_url: https://web.archive.org/web/20220630132954id_/https://magic.wizards.com/en/articles/archive/feature/mocs-pax-east-2013-04-04
+  sha256: 6bc7f97c48e2552e6fb669ebaaeab0432c23b52dc2e15fd8f684a263ce204387
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tnha6k6t

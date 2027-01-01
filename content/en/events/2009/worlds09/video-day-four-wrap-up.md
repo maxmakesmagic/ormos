@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 06:47:37+00'
   capture_id: 569514
   wayback_url: https://web.archive.org/web/20130702064737id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video23
+  sha256: eed1c86ac7e9dd27fed80f3dfb8cd2d3e2c6d0561ac2e7bd6765fb024bf30592
+- document_id: 9y923569
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-day-four-wrap-2009-11-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-day-four-wrap-2009-11-22
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 03:30:13+00'
+  capture_id: 593642
+  wayback_url: https://web.archive.org/web/20220524033013id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-day-four-wrap-2009-11-22
+  sha256: 8794cad6e2400476a17ec75167627e5dd879c1ae53245b2df74c431ed3077857
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ndq5v68k

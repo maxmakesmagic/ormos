@@ -40,6 +40,24 @@ sources:
   captured_at: '2014-03-07 19:01:56+00'
   capture_id: 524162
   wayback_url: https://web.archive.org/web/20140307190156id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/video8
+  sha256: ea14a8fa0fe267756b3f89ee22385333a5bfe87793f0c53167e870b28ee00907
+- document_id: fpq4h3pv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2012-05-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2012-05-12
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 10:17:53+00'
+  capture_id: 597015
+  wayback_url: https://web.archive.org/web/20220815101753id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2012-05-12
+  sha256: b7b3888bd156466052505c2dee966248864762cade15e8a0b75a4a54d3df5cc1
+- document_id: fpq4h3pv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2012-05-12-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2012-05-12-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:17:49+00'
+  capture_id: 597019
+  wayback_url: https://web.archive.org/web/20220125031749id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-two-wrap-2012-05-12-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rk0t5nvr

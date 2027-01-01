@@ -49,6 +49,16 @@ sources:
   captured_at: '2008-02-28 12:27:29+00'
   capture_id: 1976702
   wayback_url: https://web.archive.org/web/20080228122729id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr314,0
+  sha256: 346580755e3573b041d61f8f7579166aa8be97d3b0f3b8b96338cfb799118fd2
+- document_id: wt7skbwp
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/440
+  page_key: wizards.com/default.asp?x=mtgcom/feature/440
+  lang: fr
+  template: classic_asp
+  captured_at: '2008-06-16 22:08:39+00'
+  capture_id: 2019551
+  wayback_url: https://web.archive.org/web/20080616220839id_/http://www.wizards.com/default.asp?x=mtgcom/feature/440
+  sha256: 8402e72784bf4c0100235c41062a974b6a43a602d82ccce7ff8f6404ee7196fa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3w8sab9j

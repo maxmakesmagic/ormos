@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-02 17:47:04+00'
   capture_id: 569560
   wayback_url: https://web.archive.org/web/20130702174704id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video6
+  sha256: a1847a53336ce954c3296f93183b85131f763cdf0aaeec7ca135c7e8b3297b27
+- document_id: hy0gqc77
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-standard-dredge-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-standard-dredge-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 06:31:27+00'
+  capture_id: 594343
+  wayback_url: https://web.archive.org/web/20170816063127id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-standard-dredge-2009-11-19
+  sha256: aed5d253bc4e0705f6cc2f8e15bdf044e1cc103c6bbda8d237b62101b1f7e1e8
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y7f4trhw

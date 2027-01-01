@@ -204,7 +204,7 @@ Willy Edel, 3-1
 
     *by Noah Weil*
 
-*   [Feature](/en/articles/event-coverage/2006/10-21-feature-rules-mayhem): Rules Mayhem!
+*   [Feature](/en/events/2006/ptkob06/feature-rules-mayhem): Rules Mayhem!
 
     *by Scott Johns*
 

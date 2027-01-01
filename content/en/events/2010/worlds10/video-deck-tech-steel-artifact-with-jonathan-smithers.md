@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-29 18:01:44+00'
   capture_id: 572712
   wayback_url: https://web.archive.org/web/20130629180144id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/videodecktech7
+  sha256: 6355a8192349a03913fc7328517ca3bc8266289690535ad7e815827507a841c1
+- document_id: rzfnkp2f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-steel-artifact-jonathan-smithers-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-steel-artifact-jonathan-smithers-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 09:52:13+00'
+  capture_id: 594351
+  wayback_url: https://web.archive.org/web/20211127095213id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-steel-artifact-jonathan-smithers-2010-12-10
+  sha256: 48214c5682a5b6c396a1f93a466d9fb0139095d0fe9af2ddc12a7a6e8fc55c6d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8fgmxkb0

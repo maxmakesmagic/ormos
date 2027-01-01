@@ -40,6 +40,16 @@ sources:
   captured_at: '2014-02-19 23:01:39+00'
   capture_id: 515938
   wayback_url: https://web.archive.org/web/20140219230139id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/video1
+  sha256: 9cf9a888761ed0e718a4f560469ff6f511e6dbc0bc0e7cff920d2f4e2cc7e48e
+- document_id: 6fzpwk1q
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2010-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2010-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 19:31:32+00'
+  capture_id: 597254
+  wayback_url: https://web.archive.org/web/20211208193132id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2010-09-03
+  sha256: 56de0efd91255d08f4b45caf84e0887af3b44b48293ebebe8d4e1b82a75ded1b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qvd23zpz

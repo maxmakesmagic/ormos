@@ -49,6 +49,16 @@ sources:
   captured_at: '2010-01-18 16:11:40+00'
   capture_id: 342059
   wayback_url: https://web.archive.org/web/20100118161140id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/132
+  sha256: e4a79e3ffea76a7f83426f027b60326333974f584e336ab4d80db1b0eb31ef75
+- document_id: 3xnj8e3r
+  url: https://magic.wizards.com/en/articles/archive/feature/forebodings-progenitus-2009-02-24
+  page_key: magic.wizards.com/en/articles/archive/feature/forebodings-progenitus-2009-02-24
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 11:46:03+00'
+  capture_id: 627275
+  wayback_url: https://web.archive.org/web/20220520114603id_/https://magic.wizards.com/en/articles/archive/feature/forebodings-progenitus-2009-02-24
+  sha256: fef8832483cf979912f67f71886574af0efb7f683db38cc41fc1abb21feeae85
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yc2har7j

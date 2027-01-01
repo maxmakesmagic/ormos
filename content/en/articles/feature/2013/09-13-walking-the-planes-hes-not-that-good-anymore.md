@@ -52,6 +52,16 @@ sources:
   captured_at: '2014-02-15 00:25:38+00'
   capture_id: 598124
   wayback_url: https://web.archive.org/web/20140215002538id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/264b
+  sha256: 390f3da583bd0f6f14f626baa68d664814a0478d276c66071c485e020628944a
+- document_id: 49w2t857
+  url: https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-hes-not-good-anymore-2013-09-13
+  page_key: magic.wizards.com/en/articles/archive/making-magic/walking-planes-hes-not-good-anymore-2013-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 10:24:28+00'
+  capture_id: 935258
+  wayback_url: https://web.archive.org/web/20220519102428id_/https://magic.wizards.com/en/articles/archive/making-magic/walking-planes-hes-not-good-anymore-2013-09-13
+  sha256: 57d2ea1cd4cbb43b6b38a889c68bb880b7ddbb37f0182258ac7d91f34f6bac30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tmt18223

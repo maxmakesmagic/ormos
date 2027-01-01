@@ -285,7 +285,7 @@ We are still in the early stages of
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/02-05-grand-prixhanover-event-information): Fact Sheet
+    [Info](/en/events/2009/hanover09/grand-prixhanover-event-information): Fact Sheet
 
   
 

@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-03 02:18:18+00'
   capture_id: 569585
   wayback_url: https://web.archive.org/web/20130703021818id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video8
+  sha256: 29c28ba4531ff0824effc538f4bc143d2e2de56ef9027f9ae75a53b2a5a4f7a4
+- document_id: fjn57ypz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-worlds-2009-day-one-wrap-2009-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-worlds-2009-day-one-wrap-2009-11-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-29 01:29:47+00'
+  capture_id: 597417
+  wayback_url: https://web.archive.org/web/20210929012947id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-worlds-2009-day-one-wrap-2009-11-19
+  sha256: 3afc79a051f289092d55f551bdba15b1cdb6884a73a0e4f4b5f29129bd449a03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y7m2t6ee

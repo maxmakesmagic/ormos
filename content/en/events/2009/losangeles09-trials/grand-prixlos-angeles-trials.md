@@ -3,10 +3,12 @@ id: 5q34ezqn
 kind: event
 lang: en
 title: Grand Prix–Los Angeles Trials
-published: null
+published: '2008-12-19'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: losangeles09-trials
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,20 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/losangeles09-trials&tablesort=4b
     captured_at: '2009-06-04 01:06:52+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+    lang_detected: en
+    capture_id: 700336
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+    captured_at: '2021-10-16 00:04:12+00'
+    rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+    lang_detected: en
+    capture_id: 700336
+    url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+    captured_at: '2021-10-16 00:04:12+00'
+    rule: drupal.div_author
 sources:
 - document_id: 5q34ezqn
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/losangeles09-trials&tablesort=4b
@@ -33,6 +49,16 @@ sources:
   captured_at: '2009-06-04 01:06:52+00'
   capture_id: 3997705
   wayback_url: https://web.archive.org/web/20090604010652id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/grandprix/losangeles09-trials&tablesort=4b
+  sha256: 1fd047344ba959dcff951c3d80d36d566e51faca19e73b770637c577aac62206
+- document_id: cfpsmv3r
+  url: https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+  page_key: magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 00:04:12+00'
+  capture_id: 700336
+  wayback_url: https://web.archive.org/web/20211016000412id_/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93los-angeles-trials-2008-12-19
+  sha256: ee9ec2159e712f9e6f629747e14de9c375ebed15d5139899702878e0c17daed9
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5q34ezqn

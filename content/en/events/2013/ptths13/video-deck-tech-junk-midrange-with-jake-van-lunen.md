@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 04:07:24+00'
   capture_id: 548879
   wayback_url: https://web.archive.org/web/20131216040724id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video10
+  sha256: a482a92cc602c72e711d7873ac81bf4208fd5a407e19cbdd6beda04d53c30f1d
+- document_id: dwfdmyen
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-junk-midrange-jake-van-lunen-2013-10-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-junk-midrange-jake-van-lunen-2013-10-12
+  lang: en
+  template: drupal
+  captured_at: '2021-01-26 23:36:39+00'
+  capture_id: 594056
+  wayback_url: https://web.archive.org/web/20210126233639id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-junk-midrange-jake-van-lunen-2013-10-12
+  sha256: 604b83933d97fa9ccd8fc8d7816b4563a338680f2e9e99a6fc8f27968081840e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nefaqff6

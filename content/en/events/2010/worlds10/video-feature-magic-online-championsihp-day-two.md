@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-06-30 09:31:57+00'
   capture_id: 572629
   wayback_url: https://web.archive.org/web/20130630093157id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/video9
+  sha256: 2acbde8d177a30ebd93ae5947d3c6ec19ecffa2e44f072a1924329893f27c82e
+- document_id: yxthajzd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-championsihp-day-two-2010-12-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-championsihp-day-two-2010-12-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 23:16:47+00'
+  capture_id: 597188
+  wayback_url: https://web.archive.org/web/20211208231647id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-magic-online-championsihp-day-two-2010-12-10
+  sha256: a2df4e68df85fbbbf2b7b9e5a7a3e1d9c150bd8f5fbe0bef02b9974c23cc6d17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hjxs4ey4

@@ -49,6 +49,7 @@ sources:
   captured_at: '2012-10-19 12:35:27+00'
   capture_id: 3736525
   wayback_url: https://web.archive.org/web/20121019123527id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0103
+  sha256: 5af87faf0d2bf9f4e0a90f8f2945182632fa86fdbc2d1afa98b07ae936718815
 - document_id: 2vtcz6w4
   url: http://wizards.com/default.asp?x=mtgcom/askwizards/0103,,de,0
   page_key: wizards.com/default.asp?x=mtgcom/askwizards/0103
@@ -57,6 +58,15 @@ sources:
   captured_at: '2005-09-24 00:44:29+00'
   capture_id: 1909624
   wayback_url: https://web.archive.org/web/20050924004429id_/http://wizards.com/default.asp?x=mtgcom/askwizards/0103,,de,0
+- document_id: 0p6w2a9s
+  url: https://magic.wizards.com/en/articles/archive/ask-wizards-january-2003-2003-01-06
+  page_key: magic.wizards.com/en/articles/archive/ask-wizards-january-2003-2003-01-06
+  lang: en
+  template: drupal
+  captured_at: '2022-03-07 07:21:00+00'
+  capture_id: 222275
+  wayback_url: https://web.archive.org/web/20220307072100id_/https://magic.wizards.com/en/articles/archive/ask-wizards-january-2003-2003-01-06
+  sha256: a8760a4af839ac8d34caffef732df6549c222ff1f719cf9dbfe26e358125b399
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2vtcz6w4
@@ -140,7 +150,7 @@ render_recovery:
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>January 24, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Why do most of the white creatures from the <i>Onslaught </i>set wear armor that looks like it was made out of wicker baskets?&quot;<br> --Matt Lotti, Winthrop, MA</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Brady Dommermuth, Magic</b> creative director:<br> &quot;Matt, long story. The idea behind the <i>Onslaught </i>set is that refugees from the rest of ruined Dominaria are arriving on the shores of Otaria, which isn't nearly as decimated as the rest of the planet. But these survivors are destitute - all they have is the rags they wear, some homemade tools and weapons, and maybe some relics salvaged from the embers of the Phyrexian Invasion.</p>&#10;                  <p>&quot;Because these new arrivals are so poor, I had this idea that the Clerics would fashion robes and 'armor' from the long grass of the Daru Plain (because that's pretty much all they have). It sounded like a cool idea in my head, and everyone went along with it. But when sketches of the grass garb came in from the concept artist who was in charge of developing the Clerics . . . well, you've seen the results. I wasn't happy with the sketches, but the art director at the time approved of them and thought they were good.</p>&#10;                  <p>&quot;To be fair, I think some of the Clerics turned out cool, such as <a>Battlefield Medic</a>, <a>Dawning Purist</a>, and <a>Ancestor's Prophet</a>. Others, um, could have been cooler. In short, a weak idea led to (what I think were) weak concept sketches, and the illustrators had some successes and some failures with the concept. Live and learn, right?&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table id="1-24-2003">&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>January 24, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Why do most of the white creatures from the <i>Onslaught </i>set wear armor that looks like it was made out of wicker baskets?&quot;<br> --Matt Lotti, Winthrop, MA</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Brady Dommermuth, Magic</b> creative director:<br> &quot;Matt, long story. The idea behind the <i>Onslaught </i>set is that refugees from the rest of ruined Dominaria are arriving on the shores of Otaria, which isn't nearly as decimated as the rest of the planet. But these survivors are destitute - all they have is the rags they wear, some homemade tools and weapons, and maybe some relics salvaged from the embers of the Phyrexian Invasion.</p>&#10;                  <p>&quot;Because these new arrivals are so poor, I had this idea that the Clerics would fashion robes and 'armor' from the long grass of the Daru Plain (because that's pretty much all they have). It sounded like a cool idea in my head, and everyone went along with it. But when sketches of the grass garb came in from the concept artist who was in charge of developing the Clerics . . . well, you've seen the results. I wasn't happy with the sketches, but the art director at the time approved of them and thought they were good.</p>&#10;                  <p>&quot;To be fair, I think some of the Clerics turned out cool, such as <a>Battlefield Medic</a>, <a>Dawning Purist</a>, and <a>Ancestor's Prophet</a>. Others, um, could have been cooler. In short, a weak idea led to (what I think were) weak concept sketches, and the illustrators had some successes and some failures with the concept. Live and learn, right?&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

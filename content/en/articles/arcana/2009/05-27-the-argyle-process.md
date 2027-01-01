@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-06-30 10:11:48+00'
   capture_id: 352405
   wayback_url: https://web.archive.org/web/20130630101148id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/198
+  sha256: a658edab487a6cbc10c7d29c0e5ec8f4aaeecfa4bd7af29cc023e387b9eb0508
+- document_id: h1bm8798
+  url: https://magic.wizards.com/en/articles/archive/feature/argyle-process-2009-05-27
+  page_key: magic.wizards.com/en/articles/archive/feature/argyle-process-2009-05-27
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 10:32:57+00'
+  capture_id: 605172
+  wayback_url: https://web.archive.org/web/20211203103257id_/https://magic.wizards.com/en/articles/archive/feature/argyle-process-2009-05-27
+  sha256: 32e9fb01f93d293e87222496d9f02e45aeafbe054db47c82873386af22cdfcb2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6teef4ya

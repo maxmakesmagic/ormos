@@ -50,6 +50,16 @@ sources:
   captured_at: '2010-09-10 01:24:24+00'
   capture_id: 605593
   wayback_url: https://web.archive.org/web/20100910012424id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/94
+  sha256: 34c58e70dbff45553c1d7207e72201cf17420c6df80c79909b6c36b6a0a52876
+- document_id: rstz2r8m
+  url: https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-juan-review-2010-06-07
+  page_key: magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-juan-review-2010-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 01:33:03+00'
+  capture_id: 1144360
+  wayback_url: https://web.archive.org/web/20220118013303id_/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-juan-review-2010-06-07
+  sha256: 07169d82316347e2a3424df4a6f0a15d7568be564a9a830a94abaa099b6c025f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m3fys0nz
@@ -71,7 +81,7 @@ The 2010 **Magic** Pro Tour season continued in [San Juan](/en/events/2010/ptsj1
 
 ### Winner Interview with Paulo Vitor Damo da Rosa
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        &#10;        &#10;        <div id="magic1">Multi&#10;            </div>&#10;        &#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+*   [**Interview with Paulo Vitor Damo da Rosa**](https://media.ormos.uk/d9/6f/d96fae4ed6cf44b27059c7cc54bf4f5d0d1f8fd2c32f0f5cbc106d9bd0cc701c.mp3) *by PT San Juan* (8.9MB)
 
 Pro Tour Statistician Rich Hagon sat down with San Juan champion Paulo Vitor Damo da Rosa just minutes after the trophy had been awarded. Paulo talks about his team's approach to the Block Constructed format, how he came back from losing his first two matches on Friday, his plan for drafting *Rise of the Eldrazi* in the Top 8, and much more. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 

@@ -6,7 +6,9 @@ title: Pro Tour San Diego Qualifier Season
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: sandiego07-northamerica
 detected_lang: en
 metadata_evidence:
@@ -24,6 +26,13 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-northamerica
     captured_at: '2009-06-03 16:07:42+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-12
+    lang_detected: en
+    capture_id: 1144710
+    url: https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-12
+    captured_at: '2021-10-28 09:40:49+00'
+    rule: drupal.div_author
 sources:
 - document_id: ajzwfzc8
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-northamerica
@@ -33,6 +42,16 @@ sources:
   captured_at: '2009-06-03 16:07:42+00'
   capture_id: 820117
   wayback_url: https://web.archive.org/web/20090603160742id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-northamerica
+  sha256: 5776d0f74a79b27342ffc22340637d51850a4525aa9c70b9e58ee94c120609ff
+- document_id: 4r007f6a
+  url: https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-12
+  page_key: magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 09:40:49+00'
+  capture_id: 1144710
+  wayback_url: https://web.archive.org/web/20211028094049id_/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-12
+  sha256: 56c823edbfd6350048da56f58809ead6c0518ce8cd877a534084a43c485c8dcd
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ajzwfzc8

@@ -40,6 +40,24 @@ sources:
   captured_at: '2013-07-01 16:25:13+00'
   capture_id: 537960
   wayback_url: https://web.archive.org/web/20130701162513id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/video15
+  sha256: 6c1ca8864c80d9a58b30c5e86048acc717daa0a7e741a9f9f03583e3a3407d67
+- document_id: zrm1r3sd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-inside-future-future-league-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-inside-future-future-league-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 13:38:07+00'
+  capture_id: 597145
+  wayback_url: https://web.archive.org/web/20220808133807id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-inside-future-future-league-2011-06-11
+  sha256: c415659ed5623fedae041032255e4e65bb5552b81aa2b42bb1f59b63a503040d
+- document_id: zrm1r3sd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-inside-future-future-league-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-inside-future-future-league-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 10:51:49+00'
+  capture_id: 597152
+  wayback_url: https://web.archive.org/web/20220129105149id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-inside-future-future-league-2011-06-11-0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ykg2eew8

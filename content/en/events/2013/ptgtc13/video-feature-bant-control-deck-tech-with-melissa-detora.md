@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-03 22:09:34+00'
   capture_id: 532261
   wayback_url: https://web.archive.org/web/20131203220934id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video7
+  sha256: 6e6dc5f858c406ceceb2b6635962b5635590ec9ed189faa3a606217467290507
+- document_id: hg8ds0zn
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-bant-control-deck-tech-melissa-detora-2013-02-15
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-bant-control-deck-tech-melissa-detora-2013-02-15
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 03:22:09+00'
+  capture_id: 596712
+  wayback_url: https://web.archive.org/web/20210503032209id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-bant-control-deck-tech-melissa-detora-2013-02-15
+  sha256: 3ef75228290bbb03ec5ecd1c458492f8182ae3eae602e3d2636cf070f7919021
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jvz6eyg3

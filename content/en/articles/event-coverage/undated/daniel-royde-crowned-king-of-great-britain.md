@@ -184,7 +184,7 @@ Jamie Hannah
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-2011-great-britain-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-great-britain-national-championship): Fact Sheet
 
 ## INFORMATION
 

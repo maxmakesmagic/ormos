@@ -138,7 +138,7 @@ All our competitors will be up bright and early to battle in best of five matche
 
 *   *by Event Coverage Staff*
 
-    [Day 1](/en/articles/event-coverage/2010/08-20-day-1-coverage-3):
+    [Day 1](/en/events/2010/gbnat10/day-1-coverage):
 
     Event Coverage
 
@@ -150,7 +150,7 @@ All our competitors will be up bright and early to battle in best of five matche
 
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/05-13-2011-great-britain-national-championship): Fact Sheet
+    [Info](/en/articles/event-coverage/undated/2011-great-britain-national-championship): Fact Sheet
 
   
 

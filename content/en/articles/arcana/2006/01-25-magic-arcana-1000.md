@@ -158,7 +158,7 @@ The term "Arcana" surely fits when we reveal arcane snippets of **Magic**'s past
 
 ### Other Odds and Ends
 
-You've also come to know Magic Arcana as a source for that slightly less categorizable **Magic** content -- [birth announcements](/en/articles/arcana/2004/01-22-the-rosewaters-design-a-new-split-card), [job openings](/en/articles/arcana/2004/11-20-magic-assistant-brand-manager-position), [April Fools' jokes](/en/articles/arcana/2004/04-01-artist-easter-eggs), [guessing games](/en/articles/arcana/2005/03-01-whos-that-spirit-2), [whiteboards of wisdom](/en/articles/arcana/2005/04-25-r-d-whiteboard-of-wisdom), [neato web tools](/en/articles/arcana/2005/07-14-draft-viewer-pro-tour-london-top-8), and, uh, [*Tijuana Nights*](/en/articles/arcana/2004/11-17-tijuana-nights-2)...
+You've also come to know Magic Arcana as a source for that slightly less categorizable **Magic** content -- [birth announcements](/en/articles/arcana/2004/01-22-the-rosewaters-design-a-new-split-card), [job openings](/en/articles/arcana/2004/11-20-magic-assistant-brand-manager-position), [April Fools' jokes](/en/articles/arcana/2004/04-01-artist-easter-eggs), [guessing games](/en/articles/arcana/2005/03-01-whos-that-spirit), [whiteboards of wisdom](/en/articles/arcana/2005/04-25-r-d-whiteboard-of-wisdom), [neato web tools](/en/articles/arcana/2005/07-14-draft-viewer-pro-tour-london-top-8), and, uh, [*Tijuana Nights*](/en/articles/arcana/2004/11-17-tijuana-nights-2)...
 
 ### We Look Forward to #2000
 

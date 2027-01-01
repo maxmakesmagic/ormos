@@ -188,7 +188,7 @@ Looking back at this stretch, I was on fire. It was Modern Week and I decided to
 
 ![](https://i.ormos.uk/b2/a8/b2a8252d46fc1cfc87343bc5fd62080f6bfecd0b1dbcacffca1afe20b1949cc6.jpg)
 
-This is the second part of my article on my talk to my daughter's class. It and the first part is one of the most-read articles I have ever written. ("[Timmy, Johnny, Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)" and [the revisit of that article](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3) are still #1 and #2.)
+This is the second part of my article on my talk to my daughter's class. It and the first part is one of the most-read articles I have ever written. ("[Timmy, Johnny, Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike)" and [the revisit of that article](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3) are still #1 and #2.)
 
 **Week #515 (November 14, 2011) – "[Grave Consequences, Part 1](/en/articles/makingmagic/2011/11-14-grave-consequences-part-1)"** 
 

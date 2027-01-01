@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-07-06 02:19:39+00'
   capture_id: 569500
   wayback_url: https://web.archive.org/web/20130706021939id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/video21
+  sha256: c07934f35df41f4bbb92f3e338fd4a90b2f52e1d46e06dccf3ca4a2bbfddde4d
+- document_id: e56btg9a
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-day-three-wrap-2009-11-21
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-day-three-wrap-2009-11-21
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 14:36:12+00'
+  capture_id: 593647
+  wayback_url: https://web.archive.org/web/20220525143612id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-day-three-wrap-2009-11-21
+  sha256: c2778f034283a6b125aa67beb3ebb2f4a88e9ad6af2a1ca1cb18d82595de1caa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mh38gzs8

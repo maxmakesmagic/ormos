@@ -6,7 +6,9 @@ title: Grand Prix Austin Event Information
 published: '2011-12-16'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: austin12
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/austin12
     captured_at: '2013-07-02 04:43:35+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-austin-event-information-2011-12-16
+    lang_detected: en
+    capture_id: 629281
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-event-information-2011-12-16
+    captured_at: '2022-01-18 20:44:27+00'
+    rule: drupal.div_author
 sources:
 - document_id: e18hadec
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/austin12
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-07-02 04:43:35+00'
   capture_id: 721605
   wayback_url: https://web.archive.org/web/20130702044335id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/austin12
+  sha256: a2a7e95d7d22752a813b94b5a06d97b933c48e71deacff4cf5a9af39a3c4a046
 - document_id: e18hadec
   url: https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/austin12
   page_key: wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/austin12
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-07-01 21:27:10+00'
   capture_id: 4001378
   wayback_url: https://web.archive.org/web/20130701212710id_/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/austin12
+- document_id: xj6h5qqf
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-event-information-2011-12-16
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix-austin-event-information-2011-12-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 20:44:27+00'
+  capture_id: 629281
+  wayback_url: https://web.archive.org/web/20220118204427id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix-austin-event-information-2011-12-16
+  sha256: b2f4e55d180f8878cb82ca901680b457b9aeeac1287b9de7a76cab4fa8d6c5c7
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: e18hadec

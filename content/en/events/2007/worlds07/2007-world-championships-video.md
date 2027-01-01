@@ -40,6 +40,7 @@ sources:
   captured_at: '2013-06-25 07:36:33+00'
   capture_id: 936553
   wayback_url: https://web.archive.org/web/20130625073633id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/video&print=true
+  sha256: 8f4491df2e706d43e00dcf89c32128b023c44df182d64712fd9d380a37768661
 - document_id: 2fxtetvv
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_worlds07_video
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_worlds07_video
@@ -56,6 +57,15 @@ sources:
   captured_at: '2008-06-17 02:16:54+00'
   capture_id: 2126237
   wayback_url: https://web.archive.org/web/20080617021654id_/http://www.wizards.com/default.asp?x=mtgevent/worlds07/video
+- document_id: hb8n3gfa
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2007-world-championships-video-2007-12-06
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2007-world-championships-video-2007-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:50:07+00'
+  capture_id: 323090
+  wayback_url: https://web.archive.org/web/20220118175007id_/https://magic.wizards.com/en/articles/archive/event-coverage/2007-world-championships-video-2007-12-06
+  sha256: 11c69bb07b9b530f62077d3493aebf9d62cecebcbaf26868bf3faa126b596748
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2fxtetvv
@@ -77,7 +87,7 @@ render_recovery:
   - Spinerock Knoll
   occurrences: 4
 ---
-Congratulations to Uri Peleg and the Switzerland National Team, your [2007 **Magic** World Champions](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3). Peleg defeated Patrick Chapin 3-1 in the Individual Final with a green-black Standard deck armed heavy-hitters such as Doran, the Siege Tower, Garruk Wildspeaker, and Liliana Vess, negating Chapin's explosive re-tooled Dragonstorm deck featuring Spinerock Knoll. The Swiss took down Austria in two games of the Two-Headed Giant World Team Final.
+Congratulations to Uri Peleg and the Switzerland National Team, your [2007 **Magic** World Champions](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds). Peleg defeated Patrick Chapin 3-1 in the Individual Final with a green-black Standard deck armed heavy-hitters such as Doran, the Siege Tower, Garruk Wildspeaker, and Liliana Vess, negating Chapin's explosive re-tooled Dragonstorm deck featuring Spinerock Knoll. The Swiss took down Austria in two games of the Two-Headed Giant World Team Final.
 
 If you want insight on how to play these decks from the best players in the world, or just want to watch some of the best **Magic** of the year, dive in to the full webcast archives linked below.
 
@@ -90,7 +100,7 @@ If you want insight on how to play these decks from the best players in the worl
 
  
 
-### Finals Highlights
+### <span id="finals"></span>Finals Highlights
 
 ### Game 1: Uri Peleg vs. Patrick Chapin
 
@@ -124,7 +134,7 @@ Edited by Evan Erwin
 
  
 
-### Hall of Fame
+### <span id="halloffame"></span>Hall of Fame
 
 ### Hall of Fame: Kai Budde
 
@@ -164,7 +174,7 @@ Pro Tour Historian Brian David-Marshall checks in with the five new Hall of Fame
 
  
 
-### Thursday
+### <span id="thursday"></span>Thursday
 
 ### Day One: Setting the Stage
 
@@ -192,7 +202,7 @@ Randy Buehler and Brian David-Marshall wrap up Day One at Worlds, going in-depth
 
  
 
-### Friday
+### <span id="friday"></span>Friday
 
 ### Day Two: Value Picks in Lorwyn
 
@@ -232,7 +242,7 @@ With the individual Swiss in the books, Randy and Brian check up on the names wh
 
  
 
-### Saturday
+### <span id="saturday"></span>Saturday
 
 ### Day Three: Welcome to Team Day
 
@@ -254,7 +264,7 @@ National Team day is over at the World Championships. Nothing stood in the way o
 
  
 
-### Sunday
+### <span id="sunday"></span>Sunday
 
 ### Quarterfinal Recap: Nassif vs. van Heeswijk
 

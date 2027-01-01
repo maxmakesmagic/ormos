@@ -49,6 +49,16 @@ sources:
   captured_at: '2021-10-24 20:18:40+00'
   capture_id: 600730
   wayback_url: https://web.archive.org/web/20211024201840id_/https://magic.wizards.com/en/articles/archive/feature/2011-israel-national-championship-2009-04-28
+  sha256: 33cbee3625f1b7ba5abc837eab48e4bb96154c53b834216af9c79a2f803db46f
+- document_id: p9y7svez
+  url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/israel
+  page_key: wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/israel
+  lang: en
+  template: aspx
+  captured_at: '2013-06-15 20:57:37+00'
+  capture_id: 4007120
+  wayback_url: https://web.archive.org/web/20130615205737id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/israel
+  sha256: e7056ba866eb0f094de05b8d35277688c07edc89d5ae25e30e59da888efdc343
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pfs269xp
@@ -69,7 +79,7 @@ The **Magic: the Gathering** Israel Championship is open to all citizens or perm
 
 ### Contact information
 
-**Email**: orr@mindgames.co.il  
+**Email**: <a href="mailto:" data-archived-email="orr@mindgames.co.il">orr@mindgames.co.il</a>
 **Telephone**: 972-54-4310182  
 **Website**: [www.mindgames.co.il](http://www.mindgames.co.il/)
 

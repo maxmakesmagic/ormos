@@ -132,7 +132,7 @@ Saitou, Tomoharu 2-0
       
 *   *by Event Coverage Staff*
 
-    [Info](/en/articles/feature/2009/07-24-grand-prixmelbourne-event-information): Fact Sheet
+    [Info](/en/events/2009/melbourne09/grand-prixmelbourne-event-information): Fact Sheet
 
 ## INFORMATION
 

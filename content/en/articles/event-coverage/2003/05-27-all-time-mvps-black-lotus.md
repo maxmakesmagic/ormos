@@ -32,6 +32,7 @@ sources:
   captured_at: '2006-01-01 02:40:23+00'
   capture_id: 2188950
   wayback_url: https://web.archive.org/web/20060101024023id_/http://www.wizards.com/default.asp?x=sideboard/feature/20030527a
+  sha256: 364b5a82655734db9432bb3656c3f0bd7e24982aabb172376723f9ab10960e6f
 - document_id: sxnb3ar7
   url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,de
   page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,de
@@ -88,6 +89,60 @@ sources:
   captured_at: '2004-10-29 04:05:55+00'
   capture_id: 2188993
   wayback_url: https://web.archive.org/web/20041029040555id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,pt
+- document_id: 1axqm9a9
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,ja,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,ja,0
+  lang: en
+  template: classic_asp
+  captured_at: '2004-12-26 20:29:45+00'
+  capture_id: 2188992
+  wayback_url: https://web.archive.org/web/20041226202945id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,ja,0
+  sha256: 622723b07babb48e77a26aeb9a51286bdee72b272fc1765b3e6eb5c969abc302
+- document_id: 1fe68rc7
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,it,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,it,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-01-04 07:50:31+00'
+  capture_id: 2188989
+  wayback_url: https://web.archive.org/web/20050104075031id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,it,0
+  sha256: 622723b07babb48e77a26aeb9a51286bdee72b272fc1765b3e6eb5c969abc302
+- document_id: fv026nhs
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,fr,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,fr,0
+  lang: en
+  template: classic_asp
+  captured_at: '2004-12-26 20:29:41+00'
+  capture_id: 2188986
+  wayback_url: https://web.archive.org/web/20041226202941id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,fr,0
+  sha256: 622723b07babb48e77a26aeb9a51286bdee72b272fc1765b3e6eb5c969abc302
+- document_id: q24qse42
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,en,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,en,0
+  lang: en
+  template: classic_asp
+  captured_at: '2004-11-21 11:39:12+00'
+  capture_id: 2188980
+  wayback_url: https://web.archive.org/web/20041121113912id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,en,0
+  sha256: d6f47b53016bf7e7a2bf91a380620e72e2d016fae418810ecd90e9c292051170
+- document_id: trb9ecwc
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,0
+  lang: en
+  template: classic_asp
+  captured_at: '2004-10-29 04:15:02+00'
+  capture_id: 2188995
+  wayback_url: https://web.archive.org/web/20041029041502id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,0
+  sha256: d6f47b53016bf7e7a2bf91a380620e72e2d016fae418810ecd90e9c292051170
+- document_id: x3255k93
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,es,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,es,0
+  lang: en
+  template: classic_asp
+  captured_at: '2004-12-26 20:29:37+00'
+  capture_id: 2188983
+  wayback_url: https://web.archive.org/web/20041226202937id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,es,0
+  sha256: 622723b07babb48e77a26aeb9a51286bdee72b272fc1765b3e6eb5c969abc302
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sxnb3ar7

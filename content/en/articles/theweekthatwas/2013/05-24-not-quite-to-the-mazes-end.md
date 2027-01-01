@@ -284,7 +284,7 @@ When we look back at this event—perhaps as inspiration for *Theros*-era Standa
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw248_nassif.jpg)
 
-"I always thought I would be talking about Limited," laughed Floridian Chris Fennell about his Studio B appearance to talk about his San Diego Zoo Constructed deck. He (15th) and David Sharfman (14th) both finished a match away from Top 8 playing this aggro strategy. You can see [a deck tech](/en/articles/event-coverage/2013/05-18-video-deck-tech-san-diego-zoo-with-chris-fennell) with the player who has the best Limited winning percentage at PT and GP play. If he can continue to back that kind of Limited play with sixty-card finishes to match, he might break through into a Sunday finish in the near future.
+"I always thought I would be talking about Limited," laughed Floridian Chris Fennell about his Studio B appearance to talk about his San Diego Zoo Constructed deck. He (15th) and David Sharfman (14th) both finished a match away from Top 8 playing this aggro strategy. You can see [a deck tech](/en/events/2013/ptdgm13/video-deck-tech-san-diego-zoo-with-chris-fennell) with the player who has the best Limited winning percentage at PT and GP play. If he can continue to back that kind of Limited play with sixty-card finishes to match, he might break through into a Sunday finish in the near future.
 
 <section class="archive-deck" data-deck id="chris_fennells_san_diego_zoo">
 <h2>Chris Fennell's San Diego Zoo</h2>

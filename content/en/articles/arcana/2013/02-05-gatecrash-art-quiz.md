@@ -49,6 +49,16 @@ sources:
   captured_at: '2013-05-16 06:01:45+00'
   capture_id: 336518
   wayback_url: https://web.archive.org/web/20130516060145id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1162
+  sha256: 49b85b5ffb369b3165a5c3d11e67de0c8efcc77d043de20f47cb23455b64766c
+- document_id: xj9vhy77
+  url: https://magic.wizards.com/en/articles/archive/feature/gatecrash-art-quiz-2013-02-05
+  page_key: magic.wizards.com/en/articles/archive/feature/gatecrash-art-quiz-2013-02-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 04:07:25+00'
+  capture_id: 628213
+  wayback_url: https://web.archive.org/web/20220703040725id_/https://magic.wizards.com/en/articles/archive/feature/gatecrash-art-quiz-2013-02-05
+  sha256: dcb18c3405db9f62c49595cf3d9da9336e9434dd92affb9c1849ac34b643de4a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0xy492cz

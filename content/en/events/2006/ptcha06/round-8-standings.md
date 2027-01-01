@@ -3,7 +3,7 @@ id: pmc3dt30
 kind: event
 lang: en
 title: Round 8 Standings
-published: null
+published: '2006-06-17'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand8
     captured_at: '2014-01-03 00:20:50+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-06-17
+    lang_detected: en
+    capture_id: 569321
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-06-17
+    captured_at: '2022-05-25 03:18:20+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: pmc3dt30
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand8
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 00:20:50+00'
   capture_id: 1093655
   wayback_url: https://web.archive.org/web/20140103002050id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand8
+  sha256: d2f5e629d16244f442b71bf742285d442db1d862543ecfd7bc8f9a5959746894
+- document_id: 1ykh6p2r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 03:18:20+00'
+  capture_id: 569321
+  wayback_url: https://web.archive.org/web/20220525031820id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2006-06-17
+  sha256: 21af6ccf13ee9445eefe6d0e168189188dfb97326ead3c92b5a6da9e59a8fd44
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: pmc3dt30

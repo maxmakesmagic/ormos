@@ -3,7 +3,7 @@ id: sxzdvp5f
 kind: event
 lang: en
 title: Round 9 Standings
-published: null
+published: '2006-06-17'
 column_slug: null
 column: null
 authors: []
@@ -24,6 +24,13 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand9
     captured_at: '2014-01-03 01:14:24+00'
     rule: url.event_code
+  published:
+    page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-06-17
+    lang_detected: en
+    capture_id: 579824
+    url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-06-17
+    captured_at: '2022-05-25 04:31:10+00'
+    rule: drupal.posted_in_date
 sources:
 - document_id: sxzdvp5f
   url: http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand9
@@ -33,6 +40,16 @@ sources:
   captured_at: '2014-01-03 01:14:24+00'
   capture_id: 1093663
   wayback_url: https://web.archive.org/web/20140103011424id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptcha06/stand9
+  sha256: c264553625b80f60c1197cc8c37cfc9356dfd9b63611b3f09d768992297365d4
+- document_id: a4437z5w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-06-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-06-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 04:31:10+00'
+  capture_id: 579824
+  wayback_url: https://web.archive.org/web/20220525043110id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2006-06-17
+  sha256: 1c5732a229ec664a72dc71723897845651a561a4da3a4b2aeb5460ef80831552
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sxzdvp5f

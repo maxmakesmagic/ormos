@@ -6,7 +6,9 @@ title: Grand Prix–Yokohama Event Information
 published: '2010-01-15'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 event_code: yokohama10
 detected_lang: en
 metadata_evidence:
@@ -31,6 +33,13 @@ metadata_evidence:
     url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/yokohama10
     captured_at: '2013-06-30 05:54:44+00'
     rule: url.event_code
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93yokohama-event-information-2010-01-15
+    lang_detected: en
+    capture_id: 629187
+    url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93yokohama-event-information-2010-01-15
+    captured_at: '2022-05-19 22:30:55+00'
+    rule: drupal.div_author
 sources:
 - document_id: 1rfm4zpp
   url: http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/yokohama10
@@ -40,6 +49,7 @@ sources:
   captured_at: '2013-06-30 05:54:44+00'
   capture_id: 4003793
   wayback_url: https://web.archive.org/web/20130630055444id_/http://www.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/yokohama10
+  sha256: e7231a6630463a33840d78a16fd991c53a666a50ff5b01bd57244f3dfcd97002
 - document_id: 1rfm4zpp
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/yokohama10
   page_key: wizards.com/magic/magazine/article.aspx?x=mtg/event/grandprix/yokohama10
@@ -48,6 +58,15 @@ sources:
   captured_at: '2013-05-06 09:24:15+00'
   capture_id: 721942
   wayback_url: https://web.archive.org/web/20130506092415id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/grandprix/yokohama10
+- document_id: 9fsb4hqz
+  url: https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93yokohama-event-information-2010-01-15
+  page_key: magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93yokohama-event-information-2010-01-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 22:30:55+00'
+  capture_id: 629187
+  wayback_url: https://web.archive.org/web/20220519223055id_/https://magic.wizards.com/en/articles/archive/feature/grand-prix%E2%80%93yokohama-event-information-2010-01-15
+  sha256: ea4b053dabbeb068e88a561bd7b7e4b0bc15f8e31f90af9a2ff2a3b17b7fae42
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1rfm4zpp

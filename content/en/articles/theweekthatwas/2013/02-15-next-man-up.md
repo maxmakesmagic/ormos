@@ -72,7 +72,7 @@ render_recovery: []
 
 <div class="drop-cap">
 
-I am clacking away at the keys of my laptop writing this even as the spectacle of [Pro Tour *Gatecrash*](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) is being assembled around us. My fellow coverage reporters on both the print and video side are giving me sidelong looks as my hands bang loudly on the keys during our preshow meeting to discuss all the points we will be hitting on this weekend, as well as some of the new bells and whistles that get added into the mix with each successive show. If you read [Rich Hagon](https://web.archive.org/web/20130518212842/http://www.wizards.com/magic/magazine/archive.aspx?author=rich%20hagon)'s [preview article this Monday](/en/articles/feature/2013/02-11-looking-forward-to-pro-tour-gatecrash) you may have seen some hint about some improvements you will be enjoying come Friday's action.
+I am clacking away at the keys of my laptop writing this even as the spectacle of [Pro Tour *Gatecrash*](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information) is being assembled around us. My fellow coverage reporters on both the print and video side are giving me sidelong looks as my hands bang loudly on the keys during our preshow meeting to discuss all the points we will be hitting on this weekend, as well as some of the new bells and whistles that get added into the mix with each successive show. If you read [Rich Hagon](https://web.archive.org/web/20130518212842/http://www.wizards.com/magic/magazine/archive.aspx?author=rich%20hagon)'s [preview article this Monday](/en/articles/event-coverage/2013/02-11-looking-forward-to-pro-tour-gatecrash) you may have seen some hint about some improvements you will be enjoying come Friday's action.
 
 </div>
 

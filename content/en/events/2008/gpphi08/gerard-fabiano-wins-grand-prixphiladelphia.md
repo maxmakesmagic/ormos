@@ -33,6 +33,7 @@ sources:
   captured_at: '2014-03-13 04:50:31+00'
   capture_id: 1059396
   wayback_url: https://web.archive.org/web/20140313045031id_/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi08/welcome
+  sha256: 19de04e2c4723518c4013192ca88c1deec8d17bc0cff942b8773d758b5140df8
 - document_id: y0kpvk90
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpphi08/welcome
   page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent/gpphi08/welcome
@@ -49,6 +50,24 @@ sources:
   captured_at: '2008-05-12 02:46:18+00'
   capture_id: 2070837
   wayback_url: https://web.archive.org/web/20080512024618id_/http://www.wizards.com/default.asp?x=mtgevent/gpphi08/welcome
+- document_id: st063hf9
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_gpphi08_welcome
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgevent_gpphi08_welcome
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 00:04:56+00'
+  capture_id: 829360
+  wayback_url: https://web.archive.org/web/20090604000456id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_gpphi08_welcome
+  sha256: f4a7764493f3529b4ad8c50cb88c2229e56d56bea7ddf818faa12ac52e50dceb
+- document_id: 0r3vmcqk
+  url: https://magic.wizards.com/en/events/coverage/gerard-fabiano-wins-grand-prix%E2%80%93philadelphia
+  page_key: magic.wizards.com/en/events/coverage/gerard-fabiano-wins-grand-prix%E2%80%93philadelphia
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 20:44:40+00'
+  capture_id: 17369
+  wayback_url: https://web.archive.org/web/20220125204440id_/https://magic.wizards.com/en/events/coverage/gerard-fabiano-wins-grand-prix%E2%80%93philadelphia
+  sha256: 902e4a2d64eba11c23ec135d5e651d754b8cdde26f2f619280d4dec6296f08e6
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: y0kpvk90

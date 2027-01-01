@@ -40,6 +40,16 @@ sources:
   captured_at: '2013-12-16 03:31:03+00'
   capture_id: 548885
   wayback_url: https://web.archive.org/web/20131216033103id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video4
+  sha256: 28f4752bec8de2856c8f803d0105ba242e5b89e029a5570b56d8281b95120abb
+- document_id: gqnfqkcb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-aggro-rob-dougherty-2013-10-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-aggro-rob-dougherty-2013-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 16:05:41+00'
+  capture_id: 593988
+  wayback_url: https://web.archive.org/web/20220521160541id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-green-white-aggro-rob-dougherty-2013-10-11
+  sha256: f5765220115b8e13ecb819f119664e1d1eb87c95642c617a306aa49391e952a5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p4pccsm8
