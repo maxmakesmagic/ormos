@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:01:52+00'
   template: aspx
   sha256: c52a959fc4115a96ad21629c69cd1bf7c2ad112cb9751812169c3b9901fc449b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:david.ong@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 2-3, 2011  
 **Event Location**: Esplanade  
@@ -134,4 +127,4 @@ Players not registered by 10:45 AM on July 2, 2011 may be denied entry to Thaila
 
 ### Contact information
 
-**Email**: david.ong@wizards.com
+**Email**: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>

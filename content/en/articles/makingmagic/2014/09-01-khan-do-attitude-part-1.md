@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:23:11+00'
   template: contentful
   sha256: 3349586c5c5f8ba8c1c5cf522887205939c1bf2e6fc0d4bb22f1757529b499c4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Khans of Tarkir* previews. This week and next, I'm going to tell the story of the set's design, as well as show off a couple preview cards. There's a lot of story to tell, so I'm not going to waste any more time and just jump right into it.
 
@@ -291,7 +284,7 @@ Click here to meet a very ruthless khan.
 
 ![](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)
 
-That's all I have for today. As always, I would love any feedback through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
+That's all I have for today. As always, I would love any feedback through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
 
 Join me next week for Part 2 of the story of *Kahn of Tarkir*'s design.
 

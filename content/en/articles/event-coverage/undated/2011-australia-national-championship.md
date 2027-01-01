@@ -34,28 +34,7 @@ archive_source:
   captured_at: '2013-06-30 04:29:42+00'
   template: aspx
   sha256: 6e640b2133205a93f107e76c8eff998eeb8e88c92bc3ac079580b8187c219ad6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Robert Teirney
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:dlow@grapevine.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Dave Low
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:lindsayheming@optusnet.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Lindsay Heming
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 23-24, 2011  
 **Event Location**: Rydges Lakeside  
@@ -70,7 +49,7 @@ The **Magic: the Gathering** Australia National Championship is an invitation-on
 
 ### Registration Requirements
 
-Players must have a signed waiver and consent form to compete in Australia Nationals. These forms will be available onsite at the event, can be downloaded [here](http://www.wizards.com/dci/downloads/AU_Nationals_Consent_Form_2011.pdf), or can be obtained by writing to Robert Teirney.
+Players must have a signed waiver and consent form to compete in Australia Nationals. These forms will be available onsite at the event, can be downloaded [here](http://www.wizards.com/dci/downloads/AU_Nationals_Consent_Form_2011.pdf), or can be obtained by writing to <a href="mailto:" data-archived-email="teirner@hasbro.com">Robert Teirney</a>.
 
 Minors (those under 18 years of age) must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
@@ -157,14 +136,14 @@ All prizes are in USD
 
 **Head Judge for this event will be Nathan Brewer, L3 Canberra** 
 
-For any additional information or if you are interested in Judging at this event please contact Robert Teirney.
+For any additional information or if you are interested in Judging at this event please contact <a href="mailto:" data-archived-email="teirner@hasbro.com">Robert Teirney</a>.
 
 ### Public Events
 
 In addition to Australian Nationals, the weekend will feature an exciting public events program with a wide range of events catering to players of all levels. This will include Last chance qualifiers (LCQ) and Nationals practice events Friday, Standard Constructed PTQ on Sunday and a host of other fun events. Public event schedule will be linked to this page when available.
 
-Public event Manager is Dave Low  
- For enquiriers about LCQs contact Lindsay Heming
+Public event Manager is <a href="mailto:" data-archived-email="dlow@grapevine.net.au">Dave Low</a>\
+ For enquiriers about LCQs contact <a href="mailto:" data-archived-email="lindsayheming@optusnet.com.au">Lindsay Heming</a>
 
 *   [Public Events Highlights](http://www.wizards.com/mtg/images/daily/events/aunat11/public_1.pdf)
 *   [Complete Public Events Information](http://www.wizards.com/mtg/images/daily/events/aunat11/public_full.pdf)

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:46+00'
   template: contentful
   sha256: e8e271f6a8a845a46d3620532d27985b5af9d0b4d4a0dbac934bea7ddb1845a5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Normally, mana is something you build up over time.
 
@@ -231,7 +224,7 @@ If they don't play a creature that the Avatar can deal with on turn three, then 
 
 There's plenty to think about—and it's a situation you're certainly likely to encounter variations of if you do enough *Ixalan* drafts.
 
-So what do you think? Agree? Disagree? Have thoughts? Sound off and let me know! You can reach me on [Twitter](http://www.twitter.com/gavinverhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or by emailing me (in English, please) at BeyondBasicsMagic@gmail.com.
+So what do you think? Agree? Disagree? Have thoughts? Sound off and let me know! You can reach me on [Twitter](http://www.twitter.com/gavinverhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or by emailing me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 May you always end up with the marshmallow you want,
 

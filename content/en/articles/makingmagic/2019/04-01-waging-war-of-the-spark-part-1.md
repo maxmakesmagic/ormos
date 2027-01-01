@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:27+00'
   template: contentful
   sha256: 481a3187be5e123a30255ad50af6dcbf5c6ef0558a120e9d6b464180e7fda8ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome, everyone, to the first week of *War of the Spark* previews! The design story of the set is a tale I've been dying to tell, so I'm glad it's finally here. The first part of the story is going to be about the set's focus on planeswalker cards—how it came about and what we needed to do to execute on it. Before we're done, I'll have not one, but two planeswalker preview cards to show you. If that doesn't get you to read on, then all is lost.
 
@@ -185,7 +178,7 @@ Before I go, it's time to show off my other planeswalker preview card—a member
 
 # The War Continues
 
-That's all the time I have for today. I hope today's column has given you a little better insight into what we had to do to include so many planeswalkers in the set. As always, I'm eager for your feedback on this column, on what we did with the planeswalkers in this set, and thoughts on *War of the Spark* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope today's column has given you a little better insight into what we had to do to include so many planeswalkers in the set. As always, I'm eager for your feedback on this column, on what we did with the planeswalkers in this set, and thoughts on *War of the Spark* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two as I talk about the Little Mechanic That Could.
 

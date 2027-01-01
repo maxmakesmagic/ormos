@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:53:44+00'
   template: contentful
   sha256: 059af2e4699b6d7346e2667474efef92eaa0b5e3ee5fab2bc89b2c93eeac0d20
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Happy mid-November!
 
@@ -213,7 +206,7 @@ And that about wraps up this look at countermagic! Hopefully you find it helpful
 
 As always, it's great to hear from you with what you're thinking. And as you saw at the beginning, I'm totally happy to field reader questions, too! If you're wondering something, there's a good chance you're not alone. Perhaps your question will inspire a future article.
 
-So, with that said, if you want to get in touch with me you can always tweet me on [Twitter](http://www.twitter.com/GavinVerhey), send me a message on my [Tumblr](http://www.gavinverhey.tumblr.com/), or e-mail me in English at BeyondBasicsMagic@Gmail.com.
+So, with that said, if you want to get in touch with me you can always tweet me on [Twitter](http://www.twitter.com/GavinVerhey), send me a message on my [Tumblr](http://www.gavinverhey.tumblr.com/), or e-mail me in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Have fun with counterspells; Happy Nothanksgiving! (And, if you celebrate American Thanksgiving, a happy early Thanksgiving to you as well!)
 

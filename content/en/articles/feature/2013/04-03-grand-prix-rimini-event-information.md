@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-20 18:36:02+00'
   template: drupal
   sha256: d0ca298b6416b58bd0796fbb8d29036650ca57f8bc310d15971e867608e73404
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gpwinner@tournamentcenter.eu%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/53/c9/53c9f0814ad43ac5fc11780c974b5bf9054ee33ab9d4cd688b7273e26cadaffe.jpg)**Information**
 
@@ -304,4 +297,4 @@ Tournament Organizer: [Dazzle Events](http://www.tournamentcenter.eu/)
  Italy  
 [Click here for map](http://goo.gl/maps/Ud6Og) 
 
-Top 64 payout information: gpwinner@tournamentcenter.eu
+Top 64 payout information: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu%20">gpwinner@tournamentcenter.eu</a>

@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -132,7 +125,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>April 30</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Do you think you'll ever print another ante card? 5-color is a pretty popular format, and I play in an ante league and know people that play in other ante leagues. Maybe you could sneak one ante card into each large expansion?&quot;<br>-- Eric Pettersen, San Francisco, CA</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Robert Gutschera</b>, Research &amp; Development:<br> &quot;Unfortunately, we probably won't print any more ante cards. We like ante in R&amp;D, but an awful lot of the people who play <b>Magic</b> don't, and they're unhappy when they get an ante card (it's just a dead card for them). Ante cards just don't work in tournaments, and most people don't want to open up a booster pack and get a card that can't be played in a tournament. Also, there are legal problems in some markets with ante (there are worries it might be considered gambling).</p>&#10;                  <p>&quot;Also, another reason we got rid of ante cards was that Richard was just too dangerous with <a>Demonic Attorney</a> in the environment.</p>&#10;                  <p>&quot;Ante is still fun, especially in limited formats and leagues where everyone starts from an even position. We often use it in our informal in-house leagues. I'd definitely encourage you to keep playing with it.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

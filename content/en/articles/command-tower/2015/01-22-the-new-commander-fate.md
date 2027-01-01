@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2015-11-28 11:34:50+00'
   template: drupal
   sha256: d2eae9314b630388d1edd1176714e9eea50accd822ffc39826453df08cb1bc4c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 deck_sources:
 - capture_id: 268473
   url: http://magic.wizards.com/en/articles/archive/command-tower/new-commander-fate-2015-01-22
@@ -567,7 +560,7 @@ The next few months are going to be a great time to experiment with new commande
 
 It's the theme of looking back to move forward that brings us to this week's question: **What was the last Commander deck you took apart, and why?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the deck and reasons
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

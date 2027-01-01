@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2005-01-26 23:06:50+00'
   template: classic_asp
   sha256: 6163e0007fce0896dba4368585481deae74d368f3358e4fa408e4dc6b19c6c40
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttarotarou2002@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tarotarou2002@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 はい、こんにちは景山です。ちょっと間が空いてしまいましたが、DCI 認定トーナメントに出ようの第四回目です。今回は前回の予告どおり、誰でも参加できる主な DCI 認定トーナメントの種類と、その概要、そして参加する際の注意点などを述べていきます。もうすぐグランプリ静岡もありますので、ご一読ください。
 
@@ -170,6 +163,6 @@ render_recovery:
 
 以上 7 つが、誰でも参加できる公認トーナメントです。これを読んで自分が出てみたい、あるいは自分にふさわしいトーナメントを見つけてもらえたら幸いです。では今回はこの辺で。
 
-なお、質問や読みたい内容の注文などはtarotarou2002@hotmail.comまでお送りください。
+なお、質問や読みたい内容の注文などは<a href="mailto:" data-archived-email="tarotarou2002@hotmail.com">tarotarou2002@hotmail.com</a>までお送りください。
 
 読者諸氏が楽しいトーナメントに恵まれますように。

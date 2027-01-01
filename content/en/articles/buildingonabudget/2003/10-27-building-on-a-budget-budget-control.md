@@ -277,13 +277,6 @@ render_recovery:
   labels:
   - '4,T: Draw a card.'
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -333,7 +326,7 @@ Until next time, 4,T: Draw a card.
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **NateHeiss** on ***Magic** Online*
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which archetype is the most difficult to play?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Beatdown<br>Control<br>Combo<br>Aggro-Control<br>Rogue<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

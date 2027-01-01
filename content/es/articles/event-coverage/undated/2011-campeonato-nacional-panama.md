@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:39:56+00'
   template: aspx
   sha256: adb6417fc7360cfe8880cc9ffe0ee174e01ae99392878f43d5613138fdeb2f94
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:William_Sun@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - William_Sun@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 21 de agosto de 2011  
 **Ubicación**: Arkham Hobbies, Hato Pintado por la calle del IPA, Edificio PH Gardenias  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Panamá de **Magic: The Gathering** está abierto a to
 
 ### Información de Contacto
 
-**Email**: William\_Sun@hotmail.com  
+**Email**: <a href="mailto:" data-archived-email="William_Sun@hotmail.com">William\_Sun@hotmail.com</a>\
 **Teléfono**: 6616-7450  
 **Website**: [www.MTGPanama.com](http://www.mtgpanama.com/)
 

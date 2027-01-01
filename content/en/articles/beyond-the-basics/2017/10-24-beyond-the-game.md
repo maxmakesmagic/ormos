@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-08-12 03:40:50+00'
   template: drupal
   sha256: c0d25292b130ea96da4be2c0b9f0e5460ad12cba229d0bb69ed659e0a8ed4d48
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 There are a lot of amazing, famous Pro Tour moments. The [called-shot Cruel Ultimatum](https://www.youtube.com/watch?v=beIoWu418rk). The ["million-to-one" Ignite Memories](https://www.youtube.com/watch?v=z8J5AQMZ8V0). And, of course, the [Lightning Helix heard around the world](https://www.youtube.com/watch?v=5vZv7ijdK2g).
 
@@ -277,7 +270,7 @@ Hall of Famer, noted attack bluffer, and current Wizard of the Coast Mike Turian
 
 Everything is part of the game. Remember that.
 
-I'd love to hear what you thought about this article. Please let me know! You can reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an e-mail (in English, please) at BeyondBasicsMagic@gmail.com.
+I'd love to hear what you thought about this article. Please let me know! You can reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 May you never blink at the wrong time,
 

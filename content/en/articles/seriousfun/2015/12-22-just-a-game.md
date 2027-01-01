@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-06 08:08:34+00'
   template: drupal
   sha256: cccdc7be30efa80e26d5fdc759d6e18da06c3eba10a7654f034598b81085c6e6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *With the end of the year nearly upon us, we're taking two weeks to revisit the best articles from DailyMTG in 2015. If you didn't catch some of these the first time around, do yourself a favor and read on. Then, join us back on December 28 as* Oath of the Gatewatch *previews get underway in earnest!*
 
@@ -169,7 +162,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

@@ -131,13 +131,6 @@ render_recovery:
   labels:
   - Armageddon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            theferrett@theferrett.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - theferrett@theferrett.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Wrath_of_God')
@@ -228,7 +221,7 @@ It doesn’t matter how dangerous those spells *actually* are; they only act bas
 
 Some groups will mangle anyone who dares to play Counterspells. Others will go after people who play land destruction like Armageddon. Still others will hit the guy they think is the best player, regardless of what deck he’s playing (and yes, there are ways to get around that), and others don’t really care, attacking people at random just ‘cause. 
 
-<table><tbody><tr><td>&#10;<p>By the way, if you live in the Cleveland area and shower on a regular basis, we’d love to see you in our multiplayer group! We’re just getting started, so don’t be intimidated; just email <a>theferrett@theferrett.com</a> and let’s get something set up!</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<p>By the way, if you live in the Cleveland area and shower on a regular basis, we’d love to see you in our multiplayer group! We’re just getting started, so don’t be intimidated; just email <a href="mailto:" data-archived-email="theferrett@theferrett.com">theferrett@theferrett.com</a> and let’s get something set up!</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 Learning what your group fears allows you to develop your strategy in blissful isolation, while the dude who has just inadvertently terrified everyone wastes time and cards dealing with his opponents. You might even try to steer people in someone else’s direction: “Hey, Phil - you *do* realize that Tim’s deck has a card that destroys the Elves you have on the table, right?”
 

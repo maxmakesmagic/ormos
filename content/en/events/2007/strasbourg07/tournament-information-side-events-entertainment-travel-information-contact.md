@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-01 04:33:30+00'
   template: aspx
   sha256: 4dd5d67dc9501cce00d9014a408e83e1cd04214109a91d239a0800be9396a691
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 19 & 20 May 2006
 
@@ -220,4 +213,4 @@ There are a Holliday inn, Hilton and Ibis hotel 10 minutes walking distance from
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 *With the end of the year nearly upon us, we're taking two weeks to revisit the best articles from DailyMTG in 2015. If you didn't catch some of these the first time around, do yourself a favor and read on. Then, join us back on December 28 as* Oath of the Gatewatch *previews get underway in earnest!* 
 
@@ -200,7 +193,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned/) 
 
-mtgseriousfun@gmail.com 
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

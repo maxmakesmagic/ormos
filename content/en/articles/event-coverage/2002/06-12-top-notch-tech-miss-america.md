@@ -264,13 +264,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 The summer is a strange time for internet Magic. As the championship season progresses, results roll in from Nationals around the world, and suddenly the competitors in those tournaments are freed from their silence about the Standard environment and make their discoveries known to the rest of us. It happened with Australian Nationals, with Ben Seck revealing the largely unknown Trenches deck after its success in his home country and in New Zealand, and again with German Nationals, as Kai laid down the law about Psychatog, explaining just why Standstill just doesn't measure up to the power of Probe. During the championship season, "tech" isn't promulgated as it is produced, but rather when it is convenient for those creating it to do so. Nationals' competitors have some vested interest in keeping their playtesting results secret, but once the mad dash for the national title is over, everything is free reign. At long last, U.S. Nationals have come and gone, and with it my self-imposed sabbatical from writing about the Standard environment has come to an end.
 
@@ -369,4 +362,4 @@ Perhaps the best part of the deck, however, is the sideboard. The power of white
 
 So there it is – Miss America. The deck has tested favorably against every major deck type, posting winning records against Tog, Trenches, g-u madness, and Opposition alike, not to mention slews of other less prominent decks. If I could make my deck choice for Nationals again, I'd play the same deck card-for-card. If Nationals were tomorrow, even still I'd play the same deck card-for-card. And if my tiebreakers had been just a bit better – well, how could such a patriotic deck NOT bring home the U.S. title? If you're sick of the rest of the predictable Standard environment and are looking for something outside the box, give Miss America a try. Just remember to sing. "Here she comes... Miss America..."
 
-As always, specific questions and comments are welcome at majesk@aol.com. Be aware that with Worlds coming up, I can't make deck recommendations for Standard or OBC, but I can comment on decks and ideas you send me – just be patient, and I'll try to get back to you as soon as I can. Good luck, and have fun.
+As always, specific questions and comments are welcome at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>. Be aware that with Worlds coming up, I can't make deck recommendations for Standard or OBC, but I can comment on decks and ideas you send me – just be patient, and I'll try to get back to you as soon as I can. Good luck, and have fun.

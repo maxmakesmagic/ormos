@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:11:39+00'
   template: contentful
   sha256: 1ba120d65387923c3d089b10f753ca7afcf70b0253852d0d9499c53f55c550bf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to my first *Kaldheim* preview article. Today and next week, I'll be walking you through the story of the set's design as well as showing off a cool preview card each week. I hope you enjoy the story of how *Kaldheim*'s design came to be.
 
@@ -300,7 +293,7 @@ The set also has a number of other Equipment, including two MDFC Gods that have 
 
 # You Can Lead a Norse to Water
 
-That's all the time I have for today. I hope you're enjoying *Kaldheim* so far. Next week, I'll get to our two named mechanics, boast and foretell, and talk about how snow ended up in the set. As always, I'm eager for your feedback about today's article or any of the components I talked about. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you're enjoying *Kaldheim* so far. Next week, I'll get to our two named mechanics, boast and foretell, and talk about how snow ended up in the set. As always, I'm eager for your feedback about today's article or any of the components I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of *Kaldheim*'s design story.
 

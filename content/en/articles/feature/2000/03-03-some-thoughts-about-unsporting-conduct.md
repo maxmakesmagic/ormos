@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-29 16:18:08+00'
   template: drupal
   sha256: 7f0825c29e2f44b12e774d293af24d9125781612fc0f9f9bb9cdbd7a07e9df6f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:cedric.nouveau@wanadoo.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cedric.nouveau@wanadoo.fr
-  occurrences: 1
+render_recovery: []
 ---
 *Cedric Nouveau*
 
@@ -131,6 +124,6 @@ I hope my opinion on these subjects will help some judges, and if you would like
 
 Cedric Nouveau, France  
  Judge level 3  
-cedric.nouveau@wanadoo.fr
+<a href="mailto:" data-archived-email="cedric.nouveau@wanadoo.fr">cedric.nouveau@wanadoo.fr</a>
 
 I would like to thanks Abde Allala, Matthieu Poujade and Cyril Grillon, level 3 and 4 judges, for their input on this topic, as well as Manuel Bevand for his comments on the article.

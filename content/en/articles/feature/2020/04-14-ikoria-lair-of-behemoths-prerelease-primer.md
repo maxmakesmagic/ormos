@@ -72,13 +72,6 @@ render_recovery:
   target: https://www.youtube.com/embed/hhj7mx1wfGM
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
 ---
 Who's ready for some monster mayhem?!
 
@@ -258,12 +251,12 @@ As I mentioned at the beginning, *Ikoria* is an absolutely wild set. From mutate
 
 Provided you're able to go get product or play online, definitely give it a try! You can always play online, or afterwards—*Ikoria* isn't going anywhere.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Ikoria* previews, and whenever you play with the set: have fun!
 
 —Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
 Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

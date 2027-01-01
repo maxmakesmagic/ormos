@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:53:36+00'
   template: contentful
   sha256: 9635c06956f0534024f0ada5c5bf5bf4da0e82ee2d558a6005bd4293f8582f2f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first *Innistrad: Crimson Vow* preview week. Today, I begin telling the story of the set's design, introduce you to the Vision Design team, and show off a cool new preview card. That said, on with the story.
 
@@ -201,7 +194,7 @@ Let me end by stressing that, as with *Innistrad: Midnight Hunt*, *Innistrad: Cr
 
 # Time for Coffin
 
-That's all the time I have for today. As always, I'm eager to hear your thoughts on today's column, Blood tokens, Vampires, or *Innistrad: Crimson Vow* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager to hear your thoughts on today's column, Blood tokens, Vampires, or *Innistrad: Crimson Vow* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of the *Innistrad: Crimson Vow* design story.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:40+00'
   template: contentful
   sha256: 1feb6f90c1bc2243166782faf32674c712bc130df0744a3f5ea354e252da14c6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 During the last two weeks, I talked about *Ravnica Allegiance*'s design. In those articles, I focused more on the mechanics. Now it's time to start talking about individual cards.
 
@@ -189,7 +182,7 @@ One of the ongoing challenges of *Magic* design is finding new resources to expl
 
 # The City Is Shutting Down
 
-That's all the time I have for today. I'm only to *G*, which means I'll have more cards to talk about next week. As always, I'm eager to hear your thoughts on today's column, any of the cards I talked about, or *Ravnica Allegiance* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I'm only to *G*, which means I'll have more cards to talk about next week. As always, I'm eager to hear your thoughts on today's column, any of the cards I talked about, or *Ravnica Allegiance* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I talk about more *Ravnica Allegiance* cards.
 

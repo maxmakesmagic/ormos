@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: fcde0726bcdbe5792d2058df23aea00ca67ed73116ca06fdd01674348ea0539f
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -200,7 +193,7 @@ One of the things I most enjoy about oil counters is their flexibility. Existing
 
 ## "You Compleat Me"
 
-That's all the time I have for today. As always, I'm eager for any feedback, be it on today's article, on any of the mechanics I talked about, or on *Phyrexia: All Will Be One* as a set. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager for any feedback, be it on today's article, on any of the mechanics I talked about, or on *Phyrexia: All Will Be One* as a set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of this story as I talk set design.
 

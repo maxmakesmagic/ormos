@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 85491a4de60a9123d7a7621a65ec9e4dcf09ed01af73bccf00d48ff8e566a6c3
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:esports@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - esports@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Invited Players
@@ -50,7 +43,7 @@ render_recovery:
 
 The following players are invited to Mythic Championship II London 2019.
 
-If you believe that your finish at a qualifying event is an error and you are not represented on the invitation list, please email esports@wizards.com.
+If you believe that your finish at a qualifying event is an error and you are not represented on the invitation list, please email <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a>.
 
 #### Last Updated: March 22, 2019
 

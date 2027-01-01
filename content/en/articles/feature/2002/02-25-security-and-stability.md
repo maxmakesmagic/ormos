@@ -70,14 +70,7 @@ archive_source:
   captured_at: '2005-03-23 00:09:59+00'
   template: classic_asp
   sha256: ff508d65dfdfa13e98e2d37646a59e5385eaf03897fc51fb06e4d04b4d82166a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 One of the more common comments I see on the **Magic** Online forums is, “How can Wizards keep the cards safe on their servers?” The perceived threats listed in the posts range from power outages to hackers to disastrous hardware failure. We here at Wizards and the fine folks at Leaping Lizard have been working on mechanisms to keep the data on the servers safe and secure for many months now.
 
@@ -110,4 +103,4 @@ John Doyle
 
 * * *
 
-*Comments? Email editor@wizards.com.*
+*Comments? Email <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

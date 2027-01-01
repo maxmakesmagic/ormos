@@ -59,13 +59,6 @@ archive_source:
   template: drupal
   sha256: db5749b3c3e5b7b889be03fdb32da173e35335f1fe1395677457ac1b76cf6261
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -76,7 +69,7 @@ render_recovery:
 ---
 The third round of Standard Showdown events is this weekend, but if you need inspiration for what to play, we'll be publishing decks from the previous weekend every Friday. If you want to just see deck lists, scroll down.
 
-I received a lot of cool decks (you can email standardshowdown@wizards.com to see your deck here next week), but I also received a lot of cool notes from players and stores just saying how much fun the event was. Here's just a few things people wrote while sending in their decklists:
+I received a lot of cool decks (you can email <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> to see your deck here next week), but I also received a lot of cool notes from players and stores just saying how much fun the event was. Here's just a few things people wrote while sending in their decklists:
 
 * * *
 

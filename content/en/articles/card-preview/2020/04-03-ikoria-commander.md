@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2024-05-18 02:23:46+00'
   template: contentful
   sha256: e8e2774313c3f1b702d66793c65b6b923fc16fb1adb930308710baa93fc5c6c2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's a whole new world of Commander—literally! Welcome to *Ikoria* Commander (IKO and C20) preview weekend. This is a year full of Commander, and we're kicking off our first dedicated Commander release of the year with a bang. Five decks, more total new cards than in any previous Commander decks . . . plus the return of some old favorites.
 
@@ -126,10 +119,10 @@ As I mentioned earlier, while the rest of the decks are thematically fit to *Iko
 
 # Commanding *Ikoria*
 
-And that's a little bit on how *Ikoria* Commander came to be—and what you can expect as the decks are revealed through this weekend! There's going to be a ton of previews, so stay tuned as those all come out. We're really looking toward the public reception to see how people enjoy these. We have *Commander Legends* later this year as well as two more decks hitting with *Zendikar Rising* and *Commander Legends*, so there's going to be a lot happening this year with Commander—and I really can't wait to see what you all think. Please let me know your thoughts as cards come out this weekend! I always want to hear your feedback—and that's how we can continue making Commander products better and better. You're welcome to send me a [tweet](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), message me on [Instagram](https://www.instagram.com/gavinverhey/), or even just email me at BeyondBasicsMagic@gmail.com. You'll be able to play with these first at the *Ikoria: Lair of Behemoths* Prerelease, so talk to your store and see if you can reserve a deck. In the meantime, enjoy *Ikoria: Lair of Behemoths* previews—it should be a monstrous time!
+And that's a little bit on how *Ikoria* Commander came to be—and what you can expect as the decks are revealed through this weekend! There's going to be a ton of previews, so stay tuned as those all come out. We're really looking toward the public reception to see how people enjoy these. We have *Commander Legends* later this year as well as two more decks hitting with *Zendikar Rising* and *Commander Legends*, so there's going to be a lot happening this year with Commander—and I really can't wait to see what you all think. Please let me know your thoughts as cards come out this weekend! I always want to hear your feedback—and that's how we can continue making Commander products better and better. You're welcome to send me a [tweet](http://www.twitter.com/gavinverhey), ask me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), message me on [Instagram](https://www.instagram.com/gavinverhey/), or even just email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. You'll be able to play with these first at the *Ikoria: Lair of Behemoths* Prerelease, so talk to your store and see if you can reserve a deck. In the meantime, enjoy *Ikoria: Lair of Behemoths* previews—it should be a monstrous time!
 
 —Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

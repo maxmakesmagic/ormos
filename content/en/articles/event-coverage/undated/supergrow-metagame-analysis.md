@@ -266,13 +266,6 @@ render_recovery:
   labels:
   - Price of Progress
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tMajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Majesk@aol.com
-  occurrences: 1
 ---
 ### 
 
@@ -370,4 +363,4 @@ Some matchups are, of course, more difficult than others, and the sideboarding p
 
 **Sligh:** While traditional Grow has significant problems with Sligh, SuperGrow actually looks forward to the matchup. With spot removal for Jackal Pups and Ball Lightnings, SuperGrow is much less pressured to commit creatures to the table to block, and because of this it is much more capable of waiting for threshold to play Werebears. These Werebears, in turn, soak up a great deal of the Sligh player's burn and open the window for Mystic Enforcer to make an appearance. Dragons are quite hard for any deck using damage based removal to kill, and Mystic Enforcer, despite a misprinting in its creature type (it should have been a dragon!), is no different. Winter Orb is the nail in the coffin, keeping Cursed Scroll at bay, and slowing the appearance of Ball Lightnings to a manageable pace. Sideboarding involves pulling the easy-to-kill Merfolk Looters for Meddling Mages, as well as the fourth Plow. Be wary of Price of Progress after boarding; despite your low land count, it's the Sligh player's best hope at beating you.
 
-**The Rest:** Extended is a wide open format, and there are many viable decks that can hold their own against the field - and even, as Josh Smith showed us in Houston, take home the prize. In this sort of field, one must keep in mind that SuperGrow isn't merely some metagame variation on Miracle Gro that performed well in one tournament. It is, it seems, simply another step in that deck's evolution, a more powerful and versatile iteration of an already powerful and versatile deck. The deck has tested well against everything I have thrown at it, from the expected (as I outlined above) to the more eccentric (Turboland, Wild Zombies, etc). It is my choice for the best deck to play in the current environment, and that's not just because it has 6/6 fliers in it. If you have any questions or comments regarding SuperGrow or this article, as always feel free to email me at Majesk@aol.com - I'm no longer inundated with exams, so I will do my best to get back to you in a timely fashion. Until then, good luck and have fun.
+**The Rest:** Extended is a wide open format, and there are many viable decks that can hold their own against the field - and even, as Josh Smith showed us in Houston, take home the prize. In this sort of field, one must keep in mind that SuperGrow isn't merely some metagame variation on Miracle Gro that performed well in one tournament. It is, it seems, simply another step in that deck's evolution, a more powerful and versatile iteration of an already powerful and versatile deck. The deck has tested well against everything I have thrown at it, from the expected (as I outlined above) to the more eccentric (Turboland, Wild Zombies, etc). It is my choice for the best deck to play in the current environment, and that's not just because it has 6/6 fliers in it. If you have any questions or comments regarding SuperGrow or this article, as always feel free to email me at <a href="mailto:" data-archived-email="Majesk@aol.com">Majesk@aol.com</a> - I'm no longer inundated with exams, so I will do my best to get back to you in a timely fashion. Until then, good luck and have fun.

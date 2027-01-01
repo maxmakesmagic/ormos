@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2005-11-11 16:22:08+00'
   template: classic_asp
   sha256: bbbe3135ace8380c647494da377297c4504563138c45d4722429ec32dbbc7aea
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcardgame@hobbyjapan.co.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cardgame@hobbyjapan.co.jp
-  occurrences: 1
+render_recovery: []
 ---
 **マジック：ザ・ギャザリング プロツアー・ヒューストン予選  
 2002 年 8 月 24 - 25 日**
@@ -159,7 +152,7 @@ render_recovery:
 *   シールドデッキ: ¥ 2,000
 
 **マジック・トレード・コーナー**  
-ブース出展をご希望の方へ：出展には電子メールによるブースの事前予約が必要です（当日の受付は行いません）。件名を必ず「GP-Sapporo Card Dealer」として、希望するブース数、代表者氏名、連絡先電話番号をご記入の上、cardgame@hobbyjapan.co.jpまでお申し込みください。事前予約締切は 8 月 9 日（金）となります。なお、マジック：ザ・ギャザリングの中古カード（シングルカードと呼ばれるもの）以外の扱いはご遠慮ください。
+ブース出展をご希望の方へ：出展には電子メールによるブースの事前予約が必要です（当日の受付は行いません）。件名を必ず「GP-Sapporo Card Dealer」として、希望するブース数、代表者氏名、連絡先電話番号をご記入の上、<a href="mailto:" data-archived-email="cardgame@hobbyjapan.co.jp">cardgame@hobbyjapan.co.jp</a>までお申し込みください。事前予約締切は 8 月 9 日（金）となります。なお、マジック：ザ・ギャザリングの中古カード（シングルカードと呼ばれるもの）以外の扱いはご遠慮ください。
 
 **アーティスト・サイン会／来日アーティスト**  
 rk post 氏（代表作：Jeska, Warrior Adept／熟達の戦士ジェスカ、Lightning Angel／稲妻の天使、他）

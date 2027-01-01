@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-05-20 11:15:54+00'
   template: aspx
   sha256: 97e9d29075725e22657f8a4ab9d8ac26c72c969cc8ce77874e15234003aa5aec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards of the Coast
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Gordian Knot Games
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/d4/5c/d45cbad04953b58b47bbb8cdb16dce2fe5f7fe69db3ae8bf73f10014d92420a0.jpg) 
 
@@ -243,7 +222,7 @@ Igor Kieryluk and Johannes Voss will be in attendance.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast Glen White (Gordian Knot Games)  
- Email: Wizards of the Coast | Gordian Knot Games  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">Wizards of the Coast</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Gordian Knot Games</a>\
  Phone:+44207 193 6603
 
 **Venue Address** 
@@ -252,4 +231,4 @@ Tejo Hall – Pavilhao Atlantico
  Rossio dos Olivais, Lote 2.13.01A  
  1990-231 Lisbon, Portugal 
 
-Top 64 payout information: GPPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="GPPrizes@GordianKnotGames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

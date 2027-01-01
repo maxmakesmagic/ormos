@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-03-05 18:02:11+00'
   template: aspx
   sha256: 7fe29836947bc99d9c0cd88aec0cad0b8cb5468ff677947c90c3d1c4b80822be
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rodetryp@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rodetryp@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/4d/c9/4dc9431ae871b184a1345a950c978059195307b54c4d80bddbf5c3382d6a40a4.jpg) 
 
@@ -155,7 +141,7 @@ Players must have a signed waiver and consent form to compete at Grand Prix Vanc
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Vancouver is Toby Elliott. Applications for stage staff and judge staff are closed. Judge certification will be available on site. Please contact John Alderfer at rodetryp@gmail.com for details and to arrange your certification. 
+ The Head Judge for Grand Prix Vancouver is Toby Elliott. Applications for stage staff and judge staff are closed. Judge certification will be available on site. Please contact John Alderfer at <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a> for details and to arrange your certification.
 
 **Notes**  
  
@@ -282,7 +268,7 @@ In addition, [Via Rail's](http://www.viarail.ca/) western transcontinental train
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/Magic/)  
  Web site: [www.professional-events.com](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone Number: 1-877-913-8881 
 
 **Venue Address**

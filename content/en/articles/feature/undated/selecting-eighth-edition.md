@@ -95,13 +95,6 @@ render_recovery:
   labels:
   - Boil
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:editor@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### Nostalgia, please have a seat
 
@@ -131,4 +124,4 @@ Stay tuned for the flavor text and basic land votes, coming up after we finish o
 
 * * *
 
-*Comments and questions may be directed to editor@wizards.com.*
+*Comments and questions may be directed to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

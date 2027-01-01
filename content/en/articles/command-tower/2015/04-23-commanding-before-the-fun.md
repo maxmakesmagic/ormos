@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 When you think of Commander I bet the first thing that comes to mind are the commanders.
 
@@ -743,7 +736,7 @@ This week's question is one that should be familiar to anyone's that built and p
 
 > **What is the most powerful card in one of your Commander decks, and why?**
 
-> *   Feedback via email, in English
+> *   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 > *   300 word limit to explain the card and why
 > *   **Sample decklist** (does not count against word limit)
 > *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

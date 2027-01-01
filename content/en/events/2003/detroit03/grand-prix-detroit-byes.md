@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2003-06-30 16:24:25+00'
   template: classic_asp
   sha256: 8cdf5a04a841b58f7c4931c016edd45a82b29aff9b6dc8ba13618336171aa369
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Detroit, go to the appropriat
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20030716030540/http://wizards.com/default.asp?x=grandprix/byes/euna1">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-2">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

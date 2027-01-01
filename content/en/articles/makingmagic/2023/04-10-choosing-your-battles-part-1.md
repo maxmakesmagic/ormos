@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 62e1057da2219f9df8f7611266ac8dcaf166610da0df944320f05d226b049a4e
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -369,7 +362,7 @@ This meant we wanted the back face to be a means to get a lot of Zombies. We end
 
 ## Uphill Battle
 
-That's all the time I have for today. As always, I'm eager to hear your thoughts on today's column, any of the battles or planes I talked about, or just *March of the Machine* as a whole. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager to hear your thoughts on today's column, any of the battles or planes I talked about, or just *March of the Machine* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Next week, I'll do part two (and then part three the week after that).
 

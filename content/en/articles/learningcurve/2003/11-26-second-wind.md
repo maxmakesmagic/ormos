@@ -333,13 +333,6 @@ render_recovery:
   labels:
   - Coercion
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 * * *
 
@@ -437,4 +430,4 @@ Thank you to everyone who wrote in with their suggestions and comments. I am sor
 
 * * *
 
-*Brian may be reached at brian@fightlikeapes.com.*
+*Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.*

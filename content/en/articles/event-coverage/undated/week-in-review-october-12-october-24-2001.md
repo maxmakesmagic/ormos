@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2004-11-23 06:01:13+00'
   template: classic_asp
   sha256: fb1f14553e889f774ae65f4d84dedb743436e7bd607f7cdcdee04cd1f001074b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -137,4 +130,4 @@ Reported by Sheldon Menery:
 
 "I was playing in Alaska's final Standard tournament before *Odyssey* becomes legal. I was playing a Fires variant. My opponent was playing a white-black good stuff deck. A few turns before, he had played Yawgmoth's Agenda, and was just beginning to gain control of the board. If I couldn't kill him next turn, I would probably lose. He had a Death Grasp in his graveyard and 10 land in play. It wouldn't kill me, but it would give him the life he needed to survive a few more turns. Then he decided to turn up the heat and get a few extra points of life. He played Dark Ritual, then tapped the rest of his mana. He then announced Death Grasp (from his hand - come to find out he had two more), bringing me down to 1 (or so he thought). I reminded him of the Agenda's restriction on one spell per turn. He got rather red and conceded the game."
 
-Got an interesting news story, comment, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

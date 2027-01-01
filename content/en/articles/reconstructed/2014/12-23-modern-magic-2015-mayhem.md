@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 12
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 *DailyMTG is catching you up on some of the best articles from the past year while our whole crew enjoys the holidays. We’re replaying some of our authors' most popular works and some of your favorites December 15–26, but don’t be surprised if we have a special present or two for you somewhere during the holidays…*
 
@@ -848,7 +841,7 @@ Modern Times
 
 I hope you enjoyed this week's take on Modern! There are a lot of pretty exciting decklists here—I'd love to know if you try out any of them! Please feel free to send me a [tweet](https://twitter.com/@GavinVerhey) or ask a question on my [Tumblr](http://gavinverhey.tumblr.com/) and I'll be sure to take a look at any feedback you might have.
 
-There's no deck building challenge this week—in two weeks' time, I'll be covering a little something else. However, that doesn't mean you can't still email me! If you have any cool decks to show off or topics you'd like to be covered at some point, feel free to email me at reconstructeddecks@gmail.com.
+There's no deck building challenge this week—in two weeks' time, I'll be covering a little something else. However, that doesn't mean you can't still email me! If you have any cool decks to show off or topics you'd like to be covered at some point, feel free to email me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 I'll be back next week with a look at competitive Standard right before the Pro Tour! If you're a competitive Standard player, you won't want to miss it. Talk with you then!
 

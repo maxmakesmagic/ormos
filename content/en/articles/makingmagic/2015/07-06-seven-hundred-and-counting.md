@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:08:37+00'
   template: contentful
   sha256: cd5284e0f20b840892ba28fbefad455c9847dc16f8e658ba8b396b1702ba1611
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Five weeks ago was my seven-hundredth week of writing "Making *Magic*" (having started back in January of 2002). Every hundred weeks, I have a column where I look back at all hundred weeks and grade each article on a scale of one to five stars. I do this for two reasons. One, it allows people who have read them all to look back and reminisce and perhaps reread a few with some hindsight. Two, it allows new readers who might be a bit overwhelmed by seven hundred weeks of content to have some idea which articles they might want to start with.
 
@@ -947,7 +940,7 @@ Every time I sit down to write one of these recap articles, it amazes me that, f
 
 As always, I want to take a moment to thank everyone behind the scenes who put this column together. I might be the face you see, but there is a whole team that works real hard to make it happen. Also, a special call out to Mike McArtor, my editor of most of these columns, who sadly passed away earlier this year—far too soon. We miss you, Mike.
 
-As always, I'm curious what you all thought. What column was the best of the hundred weeks? What was the worst? Did I grade anything incorrectly? I want to know. You can email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm curious what you all thought. What column was the best of the hundred weeks? What was the worst? Did I grade anything incorrectly? I want to know. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I get sural-y.
 

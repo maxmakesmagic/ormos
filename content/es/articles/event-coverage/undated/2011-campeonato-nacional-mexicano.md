@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:48:32+00'
   template: aspx
   sha256: 746bcb9b07e659870ee38ccbba42193fca8306d40ec1e8b32d77fd0f21e02b24
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:saul@necrotower.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saul@necrotower.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 27 y 28 de agosto de 2011  
 **Ubicación Nombre**: Centro de Convenciones Puebla – William O. Jenkins  
@@ -127,7 +120,7 @@ Los mejores jugadores recibirán además premios en producto de acuerdo a la asi
 
 ### Información de Contacto
 
-**Email**: saul@necrotower.com  
+**Email**: <a href="mailto:" data-archived-email="saul@necrotower.com">saul@necrotower.com</a>\
 **Telefono**: (55)53.35.18.88  
 **Website**: [www.necrotower.com](http://www.necrotower.com/)
 

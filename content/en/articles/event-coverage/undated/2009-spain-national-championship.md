@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2009-07-09 02:50:29+00'
   template: aspx
   sha256: 59a4998246b44d83e40895d5450b2386880033dfed0791efb4689db3bf375fdc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dci@devir.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@devir.es
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto:dci@devir.es '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@devir.es
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 17 - 19  
 **Event Location**: Hotel Vincci Granada  
@@ -59,7 +45,7 @@ The **Magic: the Gathering** Spain National Championship is an invitation-only e
 
 **Registration Requirements** 
 
-Players must have a signed waiver and consent form to compete in Spain Nationals. These forms will be available will be available onsite at the event or can be obtained by writing to dci@devir.es
+Players must have a signed waiver and consent form to compete in Spain Nationals. These forms will be available will be available onsite at the event or can be obtained by writing to <a href="mailto:" data-archived-email="dci@devir.es">dci@devir.es</a>
 
 Minors (those under 18 years of age) must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. *No exceptions!*
 
@@ -146,7 +132,7 @@ Pro Points table
   
 
 **Contact information**  
- dci@devir.es 
+ <a href="mailto:" data-archived-email="dci@devir.es">dci@devir.es</a>
 
 **Side Event** 
 

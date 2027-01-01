@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2013-06-29 01:14:15+00'
   template: aspx
   sha256: e5f92ad69551a2552bee26c32e9a29cd59c5da4a3864ef838fc700bc5379e4e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:david.ong@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:Sinclair.yuen@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Sinclair.yuen@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:angela.concepcion@heritagehotelmanila.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - angela.concepcion@heritagehotelmanila.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/21/5b/215b5f7fa38c1f9f81ad03342b292de86cc76280a7a30ae247d69f38172b974a.jpg) 
 
@@ -151,7 +130,7 @@ The main tournament at Grand Prix–Manila is open to **Magic** players of all a
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix-Manila will be announced soon. If you wish to volunteer as a judge at Grand Prix-Manila, please contact David Ong at david.ong@wizards.com or Sinclair Yuen at Sinclair.yuen@wizards.com.
+ The Head Judge for Grand Prix-Manila will be announced soon. If you wish to volunteer as a judge at Grand Prix-Manila, please contact David Ong at <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a> or Sinclair Yuen at <a href="mailto:" data-archived-email="Sinclair.yuen@wizards.com">Sinclair.yuen@wizards.com</a>.
 
 **Notes**  
  
@@ -275,7 +254,7 @@ Within the Mall of Asia Complex are two key public transport terminals with diff
 [Website](http://www.heritagehotelmanila.com/)  
  T: +63 2 854 8888  
  F: +0(632)854-8689  
- Email: angela.concepcion@heritagehotelmanila.com
+ Email: <a href="mailto:" data-archived-email="angela.concepcion@heritagehotelmanila.com">angela.concepcion@heritagehotelmanila.com</a>
 
 Complimentary scheduled shuttle is provide to and fro Mall of Asia ( Right beside SMX), please check with the hotel for exact timing during the period. Mention “**Magic:The Gathering** Grand Prix–Manila 2010” for a special rate.
 
@@ -288,7 +267,7 @@ Complimentary scheduled shuttle is provide to and fro Mall of Asia ( Right besid
 ### Contact Information
 
 Wizards of the Coast  
- Email: david.ong@wizards.com  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>\
  Phone:+65-63095279 
 
 **Venue Address** 

@@ -298,13 +298,6 @@ render_recovery:
   labels:
   - Rancid Earth
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -354,7 +347,7 @@ Until next week, may your hand be full of Time Walks.
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **NateHeiss** on ***Magic** Online*
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>What is your favorite Magic deck archetype?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Beatdown<br>Control<br>Aggro Control<br>Combo<br>Rogue<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

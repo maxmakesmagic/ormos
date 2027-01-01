@@ -58,49 +58,7 @@ archive_source:
   captured_at: '2022-01-20 18:35:28+00'
   template: drupal
   sha256: ec18dc0b059d4472012ef907f634db665be60b4af8fa0440ed3a9bf29c88b23c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:reservations@mecuremelbourne.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reservations@mecuremelbourne.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info_melbourne@hilton.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info_melbourne@hilton.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jolimont.res@mantra.com.auf
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jolimont.res@mantra.com.auf
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mefs@medina.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mefs@medina.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:nmcnamara@questapartments.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nmcnamara@questapartments.com.au
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/62/bd/62bdd2eb88d6386eb5a810e0159eeef21ae6609235e5046c8221fd2663672cdb.jpg)**Information**
 
@@ -168,7 +126,7 @@ The main tournament at Grand Prix–Melbourne is open to **Magic** players of al
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix-Melbourne is L4 Mark Brown. If you wish to volunteer as a judge at Grand Prix-Melbourne, please contact Robert Teirney at teirner@hasbro.com.
+ The Head Judge for Grand Prix-Melbourne is L4 Mark Brown. If you wish to volunteer as a judge at Grand Prix-Melbourne, please contact Robert Teirney at <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>.
 
 **Notes**  
 
@@ -280,7 +238,7 @@ The Mercure Hotel
  13 Spring Street  
  Melbourne VIC 3000  
  Reservations: 1300 65 65 65  
- Email: reservations@mecuremelbourne.com.au  
+ Email: <a href="mailto:" data-archived-email="reservations@mecuremelbourne.com.au">reservations@mecuremelbourne.com.au</a>\
 [www.mecure.com.au](http://www.mecure.com.au/)  
  15 minute walk 
 
@@ -289,7 +247,7 @@ Hilton on the Park – Melbourne
  East Melbourne VIC 3002  
  Reservations: Olivia Horsell  
  Ph: 03 9419 2000  
- Email:info\_melbourne@hilton.com.au  
+ Email:<a href="mailto:" data-archived-email="info_melbourne@hilton.com.au">info\_melbourne@hilton.com.au</a>\
 [www.hilton.com](http://www.hilton.com/)  
  10 minute walk 
 
@@ -298,7 +256,7 @@ Mantra Hotel Group
  Melbourne VIC 3002  
  Reservations: John Holland  
  Ph: 03 9940 2100  
- Email: jolimont.res@mantra.com.auf  
+ Email: <a href="mailto:" data-archived-email="jolimont.res@mantra.com.auf">jolimont.res@mantra.com.auf</a>\
  10 minute walk 
 
 Medina Executive Flinders Street  
@@ -306,7 +264,7 @@ Medina Executive Flinders Street
  88 Flinders Street  
  Melbourne VIC 3000  
  Reservations: 03 9536 0096  
- Email: mefs@medina.com.au  
+ Email: <a href="mailto:" data-archived-email="mefs@medina.com.au">mefs@medina.com.au</a>\
  10 minute walk 
 
 Grand Hyatt Melbourne  
@@ -328,7 +286,7 @@ Quest Apartments – Jolimont
  East Melbourne VIC 3002  
  Reservations: Natasha McNamara  
  03 9668 1200  
- Email: nmcnamara@questapartments.com.au  
+ Email: <a href="mailto:" data-archived-email="nmcnamara@questapartments.com.au">nmcnamara@questapartments.com.au</a>\
  10 minute walk 
 
 Sofitel Melbourne  
@@ -343,7 +301,7 @@ Sofitel Melbourne
 
 **Wizards of the Coast**  
 **Web**: [www.wizards.com](https://web.archive.org/web/20090724000000/http://www.wizards.com/)  
-**email**: teirner@hasbro.com  
+**email**: <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>\
 **Phone**: +612 9804 4122
 
 **Venue address**  

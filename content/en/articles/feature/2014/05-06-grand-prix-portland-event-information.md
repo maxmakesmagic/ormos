@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 16:33:27+00'
   template: drupal
   sha256: 9ce114680396716b7a80e29d98644aadcc3c1a9c5e5f3678fdfdf6119a310a98
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpport14/gp_portland_wide.jpg)**Information**
 
@@ -266,7 +259,7 @@ trimet.org/howtoride/maptripplanner.htm
 ### Contact Information
 
 Tournament Organizer: [Cascade Games](http://www.cascadegames.com/)  
- Email: questions@cascadegames.com 
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Information**
 

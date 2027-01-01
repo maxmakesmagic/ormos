@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 "*Every new beginning comes from some other beginning's end.*"
 
@@ -307,7 +300,7 @@ When the world of Commander and multiplayer opened before me, being limited to 6
 
 It's a new beginning for playing with [Kresh the Bloodbraided](https://web.archive.org/web/20150604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kresh+the+Bloodbraided), but it's likely the end of both my [Pharika, God of Affliction](https://web.archive.org/web/20150604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction) and [Mogis, God of Slaughter](https://web.archive.org/web/20150604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%2C+God+of+Slaughter) decks. That's my question for you: **What would you put into a Jund-colored Commander deck, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain why you chose the card
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

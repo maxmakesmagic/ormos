@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-28 21:57:19+00'
   template: drupal
   sha256: 09693305b88867a59a6ebf1ecb3f8e5d1f5952c4a945fe0119aab890c453ae3c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### **[Episode 19 - PAX, Theros and the Hero's Path - Oh My!](https://media.ormos.uk/cf/fc/cffce2dd6d9d6330261a7607c412cfdc7b8d6e9cbb0c5520b004542e12cdb73f.mp3)** - *(28:34)*  
  (9.81 MB)
@@ -81,7 +74,7 @@ The DailyMTG Podcast is on iTunes! You can visit its page [right here](https://i
 [**DailyMTG.com Podcast #15**](https://media.ormos.uk/00/c0/00c08aacf251e0ef594f332fa2e54b494cd5db1fac21cb7c0b157f7dd5a6df1e.mp3) *by Daily MTG* (8.3MB)  
 [**DailyMTG.com Podcast #14**](https://media.ormos.uk/78/65/786538a7de0a25a1045d0160e03a103f1da416b12e546ed84a26ce3570864f28.mp3) *by Daily MTG* (11.5MB)
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 ### Exclusive Preview
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:25:34+00'
   template: contentful
   sha256: 31ae62721551d2aa4be3c2c57a35172bc794043eafce672d34ef2d8e26903670
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Hello, everyone. Back in December, I wrote a two-part article all about variance and its role in game design. My intent was that it was going to be the last two articles before we took a break for the holidays. Apparently, I'm bad at counting, and I misjudged how many weeks I had left. This resulted in Part 1 being posted in December and Part 2 having to wait until all the previews and articles about *Theros Beyond Death* and *Unsanctioned* were finished. That took a while, so I heartily recommend you reread [Part 1](/en/articles/makingmagic/2019/12-17-variance-part-1) before reading Part 2. Again, Iapologizefor the delay. I hope today's article will be worth the wait.
 
@@ -210,7 +203,7 @@ I bring this up, because, at times, I've seen variance treated the same way, as 
 
 # Different Strokes
 
-That's all the time we have for today. I hope you've enjoyed this look at variance and how it affects *Magic* design (and game design in general). Again, I apologize for the lengthy gap between the two parts. As always, I'm eager to hear your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope you've enjoyed this look at variance and how it affects *Magic* design (and game design in general). Again, I apologize for the lengthy gap between the two parts. As always, I'm eager to hear your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for this year's "Nuts & Bolts" column.
 

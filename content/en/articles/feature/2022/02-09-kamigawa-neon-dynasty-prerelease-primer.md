@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:46:42+00'
   template: contentful
   sha256: 5e77816b770627d91a21b9a4d03b9e6d1bdf0a4c0370b8b726c82443a912c4e9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Welcome to *Kamigawa: Neon Dynasty*.
 
@@ -281,12 +274,12 @@ Channel? Ninjutsu? Reconfigure? All keywords that show up here, so come learn ho
 
 It's been a long time since original Kamigawa, and I can't wait for all of you to enjoy this plane and all the hard work we put into it. It's got some old elements, some new elements, and it combines these for a fresh experience.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or you can even send me an email at BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or you can even send me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 Whenever and however you play with the set, may you get all the technology you need. Talk with you again soon,
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

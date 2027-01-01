@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-03-09 10:47:42+00'
   template: aspx
   sha256: f509e32a77b66bdb8f113e0f48dc62186c3e75f9240cc4cac8bdd164832399d6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpprizes@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/74/83/74838cd0d6edb0d7987748ec6a245fe3896038d063a81f8f70fdb2292288aafc.jpg) 
 
@@ -226,8 +212,8 @@ rk post is scheduled to attend Grand Prix Barcelona.
 ### Contact Information
 
 Tournament Organizer: [Gordian Knot Games Ltd](http://www.gordianknotgames.co.uk/magicgrandprix.html)  
- Email: info@gordianknotgames.co.uk  
- Winning players should contact: gpprizes@gordianknotgames.co.uk
+ Email: <a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>\
+ Winning players should contact: <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">gpprizes@gordianknotgames.co.uk</a>
 
 **Venue Information**
 

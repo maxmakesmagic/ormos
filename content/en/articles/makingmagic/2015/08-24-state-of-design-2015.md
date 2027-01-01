@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:07:03+00'
   template: contentful
   sha256: c419724afd7f446211c1376c624b4af55d48b718256315c9d027cc564d6081b7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Once a year, I write a column where I examine how I feel the previous year of design went. The column, called the "State of Design," is modeled after a speech the US president gives once a year called the State of the Union. In today's column, I am going to examine what I felt went best about the last year of *Magic* design and also what went worst. I will also look at three goals I set for myself last year and grade how we did. This is my eleventh "State of Design." Here are the previous ten:
 
@@ -234,7 +227,7 @@ Now comes the time in my State of Design where I share the goals for next year. 
 
 **And That Was the Year That Was**
 
-One of the reasons I do a State of Design column each year is to let all of you know where I think design is at. An important part of this process is hearing from all of you about what you think. How was the last year of design for you? Write me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Googe+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). I am very curious to hear your opinions.
+One of the reasons I do a State of Design column each year is to let all of you know where I think design is at. An important part of this process is hearing from all of you about what you think. How was the last year of design for you? Write me an <a href="mailto:" data-archived-email="making.magic@Hotmail.com">email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Googe+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). I am very curious to hear your opinions.
 
 Join me next week when I revisit Vorthos and Mel(vin).
 

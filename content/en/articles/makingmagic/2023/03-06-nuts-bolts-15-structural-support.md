@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 73c9dc702532549fd86e3f3ec60905f36d26eb4205981c27d72d3c5c0b89f7ad
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -327,6 +320,6 @@ Finally, you want to have some cards that might not go in the deck outright, but
 
 I hope today's column gave you a lot of practical ideas for how to build your set. As I stressed multiple times, many of these topics are complex, so copying what we've done on a similar printed set is a great way to find a place to start.
 
-As always, I'm eager for any feedback, be it through email or my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). Let me know what you thought of today's article.
+As always, I'm eager for any feedback, be it through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). Let me know what you thought of today's article.
 
 Until next time, may you have as much fun building *Magic* sets as I do.

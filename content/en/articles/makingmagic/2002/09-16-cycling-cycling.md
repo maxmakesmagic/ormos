@@ -128,13 +128,6 @@ render_recovery:
   labels:
   - Inspiration
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmakingmagic@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - makingmagic@wizards.com
-  occurrences: 1
 ---
 ### Why R&D brings back old mechanics
 
@@ -208,4 +201,4 @@ Mark Rosewater
 
 * * *
 
-*Mark may be reached at makingmagic@wizards.com.*
+*Mark may be reached at <a href="mailto:" data-archived-email="makingmagic@wizards.com">makingmagic@wizards.com</a>.*

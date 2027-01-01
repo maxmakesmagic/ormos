@@ -73,13 +73,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
 ---
 Let's say you're a repairman working on the outside of the 61st story of the Empire State Building.
 
@@ -279,7 +272,7 @@ These decks have to be built carefully—and when done properly, they can be qui
 
 Any thoughts, questions, gameplay situations, or sweet brews with Eldritch Evolution? I'd love to hear from you!
 
-You can always reach me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/). That's the best way to find me—but if email is better for you, you can also write me at beyondbasicsmagic@gmail.com.
+You can always reach me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/). That's the best way to find me—but if email is better for you, you can also write me at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 I'll be back next week with a pair of *Eldritch Moon* preview cards, as we talk about building tribal decks. Until then, enjoy *Eldritch Moon* preview season—and may you always have just the tool for the job!
 

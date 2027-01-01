@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 11261acda9baf01a8987abf83e6419dc2a7f182f4314f92d632530ee5de8572c
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@play-mtg.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@play-mtg.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -195,5 +188,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [tournamentcenter.eu](http://magic.tournamentcenter.eu/)  
-**Email:** info@play-mtg.eu  
+**Email:** <a href="mailto:" data-archived-email="info@play-mtg.eu">info@play-mtg.eu</a>\
 **Phone:** +32.5359.0101

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 2aca818db2397193b22dc016c1508b908db055b7fb7026e348305ae5eb933347
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -279,7 +272,7 @@ That's another list that's going to slowly come out over time. We have a lot of 
 
 That's all the time I have for today. I hope this gave you all better insight into what *March of the Machine: The Aftermath* Epilogue Boosters are all about.
 
-As always, if you have any thoughts on Epilogue Boosters, the characters and events of *March of the Machine*, or on today's column, you can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, if you have any thoughts on Epilogue Boosters, the characters and events of *March of the Machine*, or on today's column, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the *March of the Machine* vision design handoff document.
 

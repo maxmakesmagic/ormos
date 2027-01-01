@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-28 12:37:25+00'
   template: drupal
   sha256: 3072d3cb093e1afedf16c8ae67236142502aad65b44020511f7011fa281fb880
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mairsil@x-press.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mairsil@x-press.net
-  occurrences: 1
+render_recovery: []
 ---
 ### A mini-guide to sleight of hand tricks
 
@@ -91,4 +84,4 @@ This is only a few tricks that people have done, and while some of them are very
 
 Chris Covington  
  Level III  
-mairsil@x-press.net
+<a href="mailto:" data-archived-email="mairsil@x-press.net">mairsil@x-press.net</a>

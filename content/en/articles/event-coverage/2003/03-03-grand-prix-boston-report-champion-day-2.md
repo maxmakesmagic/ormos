@@ -420,13 +420,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 Anyone who knows almost anything about me knows that, in general, I’m a night person. It’s not really so much that I prefer being awake at night, but rather that I stay up pretty much as long as I have something to do or someone to talk to. This gets really dangerous when friends of mine are spread out across time zones, because it often means that I’ll never get any sleep. What sleep I do get, then, I savor to the utmost. I even have the windows in my room in my fraternity house covered with tapestries so light doesn’t shine in and wake me up. This all leads to one very important detail that is quite relevant to Pro Tour and Grand Prix events: I hate alarm clocks with a passion that burns like the fires of a thousand suns. 
 
@@ -672,4 +665,4 @@ Matches 16-3, Games 26-11
 
 After the tournament finished, I went to a victory dinner with my mother and the big trophy I was carrying around was the subject of more than a few questions. People even honked at me as they were driving by in their cars and gave me the thumbs up. It was a really good feeling. It’s been almost six years since my last big tournament win, back at the third Grand Prix ever in Toronto in 1997 – so I’m now the answer to the trivia question “who has the longest stretch between Grand Prix wins?” I’m sure that little tidbit will make Mark Rosewater happy. I know winning makes me happy. I like it. I think I’ll do it more often.
 
-Thanks for reading – I hope you enjoyed this chronicle of my Grand Prix-Boston victory. I know I did. If you have any questions or comments specifically pertaining to this article, email me at majesk@aol.com. I can’t promise that I’ll get back to you right away, but I do read each and every email I get and I try to reply when I can. I’ve received a wealth of congratulations already and I appreciate every last bit of it. Thanks. Hopefully I’ll be able to write something like this again soon – say, PT-Venice? Until then… have fun, and good luck.
+Thanks for reading – I hope you enjoyed this chronicle of my Grand Prix-Boston victory. I know I did. If you have any questions or comments specifically pertaining to this article, email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>. I can’t promise that I’ll get back to you right away, but I do read each and every email I get and I try to reply when I can. I’ve received a wealth of congratulations already and I appreciate every last bit of it. Thanks. Hopefully I’ll be able to write something like this again soon – say, PT-Venice? Until then… have fun, and good luck.

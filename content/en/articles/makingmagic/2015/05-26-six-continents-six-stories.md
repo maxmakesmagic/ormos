@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 17:03:43+00'
   template: contentful
   sha256: 7b561a468fa96ce7dcbc28dc22f59d09e1ca6bae0a8a4754005efeb3ec85c9d7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Magic* Around the World Week! This week we're going to be talking all about *Magic* as it's played around the globe. One of the things I love about my job is the opportunity it provides me to travel. In my twenty years so far, *Magic* has gotten me to every continent save Antarctica, so for today's column I've decided to share six stories with you, one from each continent.
 
@@ -221,7 +214,7 @@ After each game completed, I would check in on the Long/Gordon match. Still shuf
 
 # Around the World in 3,000 Words
 
-And with that, my tales from around the globe come to an end. I hope you enjoyed getting a little peek at *Magic* played across every continent save the icy one. As always, I'm eager for feedback. Do you enjoy articles like this with a bunch of smaller stories? Yes or no, please let me know either through my email or on any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And with that, my tales from around the globe come to an end. I hope you enjoyed getting a little peek at *Magic* played across every continent save the icy one. As always, I'm eager for feedback. Do you enjoy articles like this with a bunch of smaller stories? Yes or no, please let me know either through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or on any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I go way, way back.
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2024-05-18 01:22:08+00'
   template: contentful
   sha256: 9bfe295c4257ef20548ff98e3117e262425d6f09830e00550721d4cfe8916895
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 [*March of the Machine*](https://web.archive.org/web/20230329000000/https://magic.wizards.com/products/march-of-the-machine) is a wild *Magic* set.
 
@@ -173,7 +166,7 @@ Enjoy the previews (you'll be seeing more plane previews during the Commander de
 
 Gavin
 
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

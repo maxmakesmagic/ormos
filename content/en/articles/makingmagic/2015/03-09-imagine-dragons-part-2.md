@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:15:02+00'
   template: contentful
   sha256: f1398ee0e8900b718c61f913a8dacf2415bdbdf9ed57d54413cc2ff8d94cc7c2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second *Dragons of Tarkir* Preview Week. This week, I'm going to continue the story of the set's design and also show off a cool new preview card. One you've seen before—well, kind of. As you'll see, Sarkhan really made quite a mess of Tarkir. If you haven't read [my article from last week](/en/articles/makingmagic/2015/03-03-imagine-dragons-part-1), I'd check it out, because today's article assumes you've read it.
 
@@ -195,7 +188,7 @@ Part of the problem was *Fate Reforged* had Dragons in it (quite a few, actually
 
 # See You Next Timeline
 
-That's all the time we have for today. We had a lot of fun making a "dragon set" so we hope you all have as much fun playing it. As always I'm eager for any feedback on today's column or the new set. You can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. We had a lot of fun making a "dragon set" so we hope you all have as much fun playing it. As always I'm eager for any feedback on today's column or the new set. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next time as I start telling some card-by-card design stories.
 

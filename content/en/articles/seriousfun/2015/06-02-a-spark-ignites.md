@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-08 08:32:46+00'
   template: drupal
   sha256: 7415333e33f5f0c210c510d2f805f6ea64e137010f5b0c5f12b9bba99d49c047
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 When I hear about origin stories, I think about superheroes. Characters like Spiderman, Superman, and Batman. These characters have origin stories. These characters have their stories told with pictures—with comic books. Naturally, when Blake told me he was looking for an origin story from me for Origins Stories Week, my thoughts went to comic books. I started digging and found a way to bring you my origin story in the way an origin story should be told.
 
@@ -93,4 +86,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

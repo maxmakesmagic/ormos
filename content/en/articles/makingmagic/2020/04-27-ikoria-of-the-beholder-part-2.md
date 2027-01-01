@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:21:43+00'
   template: contentful
   sha256: eea60a0c29e1c0f522f89555797631692e4b5cb056b23f5151200f15405a861a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started sharing some card-by-card design stories from *Ikoria: Lair of Behemoths*. I didn't finish, so this week, there's more tales to tell.
 
@@ -199,7 +192,7 @@ Her middle ability takes advantage of keyword counters being in the set. Many pl
 
 # *Ikoria* of the Liger
 
-That's all the stories I have to tell from *Ikoria*. I hope you guys enjoyed them. As always, I'm interested to hear your feedback on today's column, on any of the cards I talked about, or on *Ikoria* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the stories I have to tell from *Ikoria*. I hope you guys enjoyed them. As always, I'm interested to hear your feedback on today's column, on any of the cards I talked about, or on *Ikoria* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the *Ikoria: Lair of Behemoths* Vision Design document.
 

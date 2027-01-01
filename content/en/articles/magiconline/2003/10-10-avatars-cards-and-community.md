@@ -63,13 +63,6 @@ archive_source:
   template: classic_asp
   sha256: e515c93fa847285452b4819d38f271920007571174ba033496d114587e5a1641
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagicconduct@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magicconduct@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Morphling')
@@ -189,7 +182,7 @@ This past weekend, I was in a private chat room where one player made a rude, in
 
 "Why don't you report me?"
 
-I was stunned. I'm sitting there with a Wizards tag next to my name and this is the response I get? It's not like I even really need a screenshot to send into magicconduct@wizards.com. Who did this person think he was? I'll admit it. Had I the powers of an administrator, I'd have bounced the person for an hour or so just to make my point.
+I was stunned. I'm sitting there with a Wizards tag next to my name and this is the response I get? It's not like I even really need a screenshot to send into <a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a>. Who did this person think he was? I'll admit it. Had I the powers of an administrator, I'd have bounced the person for an hour or so just to make my point.
 
 However, instead of flying off the handle, I thought about the situation for a few minutes. I may have been *in* the chat room, but the comment wasn't directed towards me. I'm not even a member of a group likely to take offense to the comment. If I were an everyday ***Magic** Online* player, what would my options be? It's not like I somehow deserve better treatment than other players just because I work here.
 

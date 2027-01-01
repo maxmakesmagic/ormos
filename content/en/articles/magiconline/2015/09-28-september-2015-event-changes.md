@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-08-29 05:18:14+00'
   template: drupal
   sha256: 519f14ab8c60b30b3fb221ce226e80960418b984a74a77fa326e659ff5de3e9f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! I’m Lee Sharpe, the Digital Product Manager for *Magic Online* events here to talk to give you information on upcoming events on *Magic Online*! Also, if you haven’t already read the announcement yet for *Battle for Zendikar* Prelease and Release Events that also went up today, you can find that article [here](/en/articles/magiconline/2015/09-28-magic-online-battle-for-zendikar-prerelease-and-release-events).
 
@@ -173,7 +166,7 @@ Here is an overview of the coming weeks:
 *   Wednesday, October 28 during the downtime
     *   *Battle for Zendikar* Release events end
 
-As always, you can direct feedback to the official *Magic Online* [Twitter account](https://twitter.com/MagicOnline), my personal [Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at magiconlinefeedback@wizards.com.
+As always, you can direct feedback to the official *Magic Online* [Twitter account](https://twitter.com/MagicOnline), my personal [Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online* Events

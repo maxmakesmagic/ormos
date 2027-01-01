@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-12-03 21:47:46+00'
   template: aspx
   sha256: e72e028376aadb40b4eeef0cf76f2b9de8f71d38cf2931c5d24f47eb3d84d25e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c0/8d/c08d1d8d3f7239108f339f5dc24a855a15738b6f0677f36ce8f7946f7e04bd79.jpg)
 
@@ -99,9 +85,9 @@ The official Twitter hashtag for Pro Tour *Gatecrash* is [#ptgtc](http://twitter
 Pro Tour *Gatecrash* also features the [**Fantasy Pro Tour on Facebook**](https://apps.facebook.com/magicfantasyprotour/). Pick your roster of cards by type and earn points based on how many times those cards show up in decks that record at least 18 points in the 10 Constructed rounds of Swiss play. Compete against your friends to see who can best predict the Standard metagame! The new season of the Fantasy Pro Tour launches the week of January 28.
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Gatecrash*. Wizards of the Coast asks that all media requests be submitted by February 1 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Gatecrash*. Wizards of the Coast asks that all media requests be submitted by February 1 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, February 14 from 6 p.m. - 9 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, February 14 from 6 p.m. - 9 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -141,7 +127,7 @@ Single-card vendors [Card Haus](http://www.cardhaus.com/) and [Gaming Etc.](http
 *   Deck lists are required
 *   Check [**Magic** Tournament Rules](https://web.archive.org/web/20131203214746/http://www.wizards.com/WPN/Document.aspx?x=Magic_The_Gathering_Tournament_Rules) for Standard Constructed and Booster Draft format rules.
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <table>&#10;            <tbody><tr>&#10;              <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;              <td> </td>&#10;              <td>&#10;                <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;              </td>&#10;            </tr>&#10;            <tr>&#10;              <td colspan="3">&#10;                <table>&#10;                  <tbody><tr>&#10;                    <td>&#10;                      <p>&#10;                        <b>Time:</b> 6-9 p.m., Thursday, February 14 <br> 7:30-8:30 a.m., Friday, February 15</p>&#10;                      <p>&#10;                        <b>Location:</b> Palais des Congres <br> 1001 Place Jean-Paul-Riopelle <br> Montréal, QC H2Z 1H5, Canada </p>&#10;                      <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Gatecrash</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                      <p>&#10;                        <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                      </p>&#10;                      <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                      <p>To register, all participants must present one of the following forms of identification:</p>&#10;                      <ul>&#10;                        <li>a driver’s license, or</li>&#10;                        <li>a passport, or</li>&#10;                        <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                      </ul>&#10;                      <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                      <p>Players not registered by 8:30 a.m. on February 15, 2013 may be denied entry to the Pro Tour.</p>&#10;                      <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a>scott.larabee@wizards.com</a>.</p>&#10;                    </td>&#10;                  </tr>&#10;                </tbody></table>&#10;              </td>&#10;            </tr>&#10;          </tbody></table>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <table>&#10;            <tbody><tr>&#10;              <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;              <td> </td>&#10;              <td>&#10;                <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;              </td>&#10;            </tr>&#10;            <tr>&#10;              <td colspan="3">&#10;                <table>&#10;                  <tbody><tr>&#10;                    <td>&#10;                      <p>&#10;                        <b>Time:</b> 6-9 p.m., Thursday, February 14 <br> 7:30-8:30 a.m., Friday, February 15</p>&#10;                      <p>&#10;                        <b>Location:</b> Palais des Congres <br> 1001 Place Jean-Paul-Riopelle <br> Montréal, QC H2Z 1H5, Canada </p>&#10;                      <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Gatecrash</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                      <p>&#10;                        <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                      </p>&#10;                      <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                      <p>To register, all participants must present one of the following forms of identification:</p>&#10;                      <ul>&#10;                        <li>a driver’s license, or</li>&#10;                        <li>a passport, or</li>&#10;                        <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                      </ul>&#10;                      <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                      <p>Players not registered by 8:30 a.m. on February 15, 2013 may be denied entry to the Pro Tour.</p>&#10;                      <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;                    </td>&#10;                  </tr>&#10;                </tbody></table>&#10;              </td>&#10;            </tr>&#10;          </tbody></table>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 **Tournament Length**  
  

@@ -200,13 +200,6 @@ render_recovery:
   labels:
   - Balthor the Defiled
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### The evolution of legend cards and stories
 
@@ -234,4 +227,4 @@ Even though **Magic** cards may not tie in as closely to the story as they used 
 
 * * *
 
-*Send questions and comments to editor@wizards.com.*
+*Send questions and comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:08+00'
   template: contentful
   sha256: 50cbd1320a72afb73ed2187754b1ba7cace0fc3700fd5a9e27269420d94d8439
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Commander (2019 Edition)* previews. All this week, we'll be sharing with you the themes of the four decks and showing off preview cards. As we've done in past years, each day is going to show off a different deck along with preview cards from that deck. I'm going to begin by walking you through the overall structure for this year's *Commander 2019* decks and then talk specifically about today's featured deck and show off my preview cards—two brand-new and one reprint with new art.
 
@@ -183,7 +176,7 @@ Gerrard, even more so than Volrath, deserved a better card, and I'm happy he was
 
 # The Morph You Know
 
-That's all the time I have for today. I hope you're excited to see the new decks and play with the new cards. As I said up top, check in each day this week (for the next three days) to learn about each of the other *Commander (2019 Edition)* decks and see more preview cards. As always, if you have thoughts on today's column, including things on *Commander 2019*, morph, auramorph, Volrath, or anything else I've discussed here, please feel free to email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you're excited to see the new decks and play with the new cards. As I said up top, check in each day this week (for the next three days) to learn about each of the other *Commander (2019 Edition)* decks and see more preview cards. As always, if you have thoughts on today's column, including things on *Commander 2019*, morph, auramorph, Volrath, or anything else I've discussed here, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for a look into thematic parties.
 

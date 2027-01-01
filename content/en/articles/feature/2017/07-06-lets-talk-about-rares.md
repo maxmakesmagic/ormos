@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:50+00'
   template: contentful
   sha256: fcdb8db92e2b888be82ffd25736d251d441e5e87e2b59e7ea28b0c2661a472be
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 If you're a *Magic* player in tune to what's happening (which you probably are if you're reading this article!), there's a good chance you're headed down to your local *Hour of Devastation* Prerelease this weekend. (And if the word "Prerelease" doesn't mean anything to you, definitely check out my Prerelease primer [here](/en/articles/feature/2017/07-03-hour-of-devastation-prerelease-primer) and use the [store locator](https://web.archive.org/web/20170706000000/http://locator.wizards.com/) to find a Prerelease near you! My favorite kind of *Magic* event, there's nothing quite like a Prerelease.
 
@@ -177,7 +170,7 @@ Curious for more on this? I talked a lot about splashing in my article "[Making 
 
 It took me many years to not start building my Sealed deck by looking at which rares I opened—so hopefully this gives you a head start to break that habit! May this article give you some added help and direction when building your deck at a Prerelease this weekend.
 
-Have any questions or thoughts about this article or otherwise? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail (in English, please) at beyondbasicsmagic@gmail.com.
+Have any questions or thoughts about this article or otherwise? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Have a fabulous Prerelease, and I'll talk with you again next week! Enjoy everything *Hour of Devastation* has to offer.
 

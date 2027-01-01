@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-06-30 04:29:16+00'
   template: aspx
   sha256: 11e6ff914a43f79803c10cecf1de79989adbe96e99aac3af29e4758e53b740ba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:ron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Grand Prix—Okayama 2008**  
  **Magic: The Gathering Pro Tour—Kyoto Qualifier**  
@@ -100,7 +93,7 @@ Additionally, Wizards of the Coast is happy to partner with the restaurant Aya, 
 **Contact for Non-Japanese Players**  
  Ron Foster, Japan Organized Play Manager  
  Fax: +1-425-687-8287  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **ENTRY FEE**  
  ¥ 3,500 (¥ 4,000 on Saturday)

@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 With each new set, I like to take a look at the cards to see how they function in multiplayer games. I'm looking for that card that gets an extra benefit in games with multiple players. [Whisperwood Elemental](https://web.archive.org/web/20150120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) is a great card, but it doesn't get better with extra opponents. I want cards that go from good to great, or great to awesome, simply because there are more opponents.
 
@@ -312,4 +305,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

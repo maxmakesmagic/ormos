@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to Choose Two Week here on DailyMTG! While this is an indirect way to talk about the Commands from *Dragons of Tarkir*, the Commands themselves are representative of the idea of options in *Magic*. [Murder](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) does one thing, and it does it well, but you are limited. The card simply kills a creature and nothing else. [Dreadbore](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) offers a little variety! Charms gave you more options but, to keep the casting cost low, their abilities weren't generally all that exciting. Then Commands came along, and the idea of a versatile card that can affect a game in big way, in a variety of ways, was truly born.
 
@@ -268,4 +261,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

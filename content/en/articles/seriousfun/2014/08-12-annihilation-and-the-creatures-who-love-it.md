@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to Annihilation Week! This is the perfect time for me to bring you a Top 10 List of Mass Creature Kill (aka [Wrath of God](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) or "Wrath") cards. Unfortunately, [I did that during God Week](https://web.archive.org/web/20140812000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/292), thinking at the time that it would be funny to talk about what angry gods do, rather than the gods themselves. And now here we are in Annihilation Week.
 
@@ -341,4 +334,4 @@ The only downside is that it is vulnerable to other removal. This is a real issu
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

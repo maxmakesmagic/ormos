@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 5e31d5977506964df092b9cd3129c687d0d77072d99788282ba126ed9f4f7bf4
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:contact@bazaar-of-moxen.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@bazaar-of-moxen.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -213,4 +206,4 @@ Magali Villeneuve is a fantasy illustrator. She has mainly worked on licences su
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Bazaar of Moxen](http://bazaar-of-moxen.com/en/index.html)  
-**Email:** contact@bazaar-of-moxen.com
+**Email:** <a href="mailto:" data-archived-email="contact@bazaar-of-moxen.com">contact@bazaar-of-moxen.com</a>

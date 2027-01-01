@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:41:17+00'
   template: aspx
   sha256: 938e50eeb881b69993fceaee3d41ed326f431d064085bb7b52d0f6dbab81de69
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Sinclair.yuen@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Sinclair.yuen@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 13-14, August 2011  
 **Event Location**: SMX Convention Centre Meeting room 7-9  
@@ -140,7 +133,7 @@ Registration for Philippines Nationals will be open at the event venue from 3 P.
 
 ### Contact information
 
-**Email**: Sinclair.yuen@wizards.com
+**Email**: <a href="mailto:" data-archived-email="Sinclair.yuen@wizards.com">Sinclair.yuen@wizards.com</a>
 
 ### Additional information
 

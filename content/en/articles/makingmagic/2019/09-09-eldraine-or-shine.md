@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:46+00'
   template: contentful
   sha256: ef25928be8eea4863db5387032e0537c2bccbc47effad9d819ed8c9ff26b5bfe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Throne of Eldraine* previews. Today, I'm going to walk you through how the set ended up being Camelot meets *Grimms' Fairy Tales*. As last week's article hinted at, it's a story that took place over many years. I'll be sharing that story today. Also, before today's article wraps up, I'll being showing off a number of cool preview cards.
 
@@ -255,7 +248,7 @@ The end result of all this is that *Throne of Eldraine* has a very different fee
 
 # Happily Ever After . . . For Now
 
-That's all the time I have for today. Join me next week when I'll start explaining how the set got put together and how the mechanics got made. I'm always eager to hear your feedback (on today's article or *Throne of Eldraine*), but as this set is one I'm especially proud of, I'm even more eager than usual. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Join me next week when I'll start explaining how the set got put together and how the mechanics got made. I'm always eager to hear your feedback (on today's article or *Throne of Eldraine*), but as this set is one I'm especially proud of, I'm even more eager than usual. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as we start talking about the world of Eldraine.
 

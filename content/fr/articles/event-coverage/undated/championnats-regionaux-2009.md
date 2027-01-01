@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2009-06-02 10:43:33+00'
   template: aspx
   sha256: 859cafcf67e58d72c4a66572afe80e13f296a581e2bc186731afe8e8265c856e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:damien.guillemard@hasbro.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Damien Guillemard, DCI Manager France
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv-fr@hasbro.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@hasbro.fr
-  occurrences: 1
+render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <b>Prochains Championnats régionaux</b>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;      <h3>Février à Avril 2009</h3>&#10;      <b>Pour découvrir la liste complète des Championnats Régionaux et vous préinscrire, <a href="http://www.wizards-registration.com/intro.php">cliquez ici !</a></b>&#10;      <hr>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -100,7 +86,7 @@ Gratuit !
 
 Un joueur ne peut jouer qu'un seul Championnat Régional par an, et qui doit correspondre à la région administrative où il est domicilié.
 
-En cas d'indisponibilité justifiée lors de son Championnat Régional, un joueur peut faire une demande de dérogation, auprès de **Damien Guillemard, DCI Manager France** .
+En cas d'indisponibilité justifiée lors de son Championnat Régional, un joueur peut faire une demande de dérogation, auprès de **<a href="mailto:" data-archived-email="damien.guillemard@hasbro.fr">Damien Guillemard, DCI Manager France</a>** .
 
 Les joueurs étant déjà qualifiés au Championnat de France 2009 ne peuvent participer aux Championnats Régionaux 2008. Sont concernés :
 
@@ -118,6 +104,6 @@ Les joueurs doivent se pré-inscrire :
 
 *   par internet [http://www.wizards-registration.com](http://www.wizards-registration.com/)  
 
-Les joueurs qui ont des questions générales sur le jeu de cartes **Magic: The Gathering**, sur Wizards of the Coast, Inc., les Pro Tour **Magic: The Gathering**, l'Arena - ligue pour **Magic: The Gathering**, la DCI, les tournois qualificatifs, les Championnats du Monde **Magic**, les Championnats Nationaux, les Championnats Régionaux ou les Super Series, peuvent contacter **le Service Consommateur Wizards of the Coast-France** par e-mail : custserv-fr@hasbro.fr
+Les joueurs qui ont des questions générales sur le jeu de cartes **Magic: The Gathering**, sur Wizards of the Coast, Inc., les Pro Tour **Magic: The Gathering**, l'Arena - ligue pour **Magic: The Gathering**, la DCI, les tournois qualificatifs, les Championnats du Monde **Magic**, les Championnats Nationaux, les Championnats Régionaux ou les Super Series, peuvent contacter **le Service Consommateur Wizards of the Coast-France** par e-mail : <a href="mailto:" data-archived-email="custserv-fr@hasbro.fr">custserv-fr@hasbro.fr</a>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Qu’est ce que la DCI ?</h3>&#10;      <p>La DCI est l’organisme international qui gère les tournois et le Jeu Organisé pour Wizards of the Coast et les jeux Avalon Hill. Si vous ne connaissez pas la DCI, vous trouverez <a href="/en/articles/event-coverage/2002/12-29-dci-homepage">ici</a> toutes les informations sur les différents programmes de la DCI.</p>&#10;      <p>Avoir un numéro DCI est facile et gratuit. Il suffit de participer à un tournoi homologué par la DCI. Vous pourrez trouver une liste de tous les prochains tournois dans notre section <a href="https://web.archive.org/web/20090602104333/http://webapp.wizards.com/dcitournament/">tournament locator</a>.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

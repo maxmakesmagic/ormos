@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Most of you have heard of Comic-Con, PAX, and Gen Con. These massive conventions are well-known throughout the gaming community. Gaming companies tend to release information about future games at these conventions. Large tournaments are held in conjunction with the rest of the conventions. Thousands of people show up each year to be part of these conventions.
 
@@ -175,7 +168,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

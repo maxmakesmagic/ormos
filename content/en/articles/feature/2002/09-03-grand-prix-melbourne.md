@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-10-29 19:50:04+00'
   template: drupal
   sha256: e8ee17acf7e83ec3f9981a345e210932bfcce1bda4de665c015f9b40201b5c4f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:vargs@tpg.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - vargs@tpg.com.au
-  occurrences: 1
+render_recovery: []
 ---
 The Magic: The Gathering Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -120,7 +113,7 @@ The main tournament at Grand Prix-Melbourne is open to **Magic** players of all 
 **SIDE EVENTS**  
 **CONTACT: Andrew Varga**  
 **PHONE: +61 417 029 122 (0417 029 122)**  
-**EMAIL: vargs@tpg.com.au**
+**EMAIL: <a href="mailto:" data-archived-email="vargs@tpg.com.au">vargs@tpg.com.au</a>**
 
 ### Grand Prix Melbourne – Side Event Schedule
 

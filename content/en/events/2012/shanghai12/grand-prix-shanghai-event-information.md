@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-07-01 07:12:19+00'
   template: aspx
   sha256: bb0b638492541fda62d52a3700b6c1e3de8a80d4d03e3869588b36a8511e1c2c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:shane.xu@hasbro.com.hk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Shane Xu
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/09/9e0968b75f04eb89f4445fb3f6c46b92aa2cfc01423f1728f1f53a36283d7709.jpg) 
 
@@ -128,7 +121,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Shanghai 2012 is TBA. Please contact Shane Xu if you are interested in judging at Grand Prix Shanghai as a volunteer.
+ The Head Judge for Grand Prix Shanghai 2012 is TBA. Please contact <a href="mailto:" data-archived-email="shane.xu@hasbro.com.hk">Shane Xu</a> if you are interested in judging at Grand Prix Shanghai as a volunteer.
 
 **Notes**  
  
@@ -354,7 +347,7 @@ For more travel information of Shanghai, please [visit this website](http://www.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: Shane Xu  
+ Email: <a href="mailto:" data-archived-email="shane.xu@hasbro.com.hk">Shane Xu</a>\
  Phone: :+86-21-61711966 / +86-13402010037
 
 **Venue Address** 

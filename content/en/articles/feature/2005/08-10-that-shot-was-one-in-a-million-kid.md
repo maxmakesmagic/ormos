@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:johnklauk@wotcdelegates.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - johnklauk@wotcdelegates.org
-  occurrences: 1
 ---
 Do you absolutely love playing the **Magic: The Gathering®** card game?
 
@@ -229,7 +222,7 @@ Remember, getting younger players involved in **Magic** will only help this phen
 Catch Ya’ll Later,  
  John H. Klauk  
  Klaukwork Wizard on Magic  
-johnklauk@wotcdelegates.org
+<a href="mailto:" data-archived-email="johnklauk@wotcdelegates.org">johnklauk@wotcdelegates.org</a>
 
 \*Make sure if you plan on competing in the JSS Open event, that you are familiar with this deck and how it works. It is by far the most powerful deck and resilient deck currently in the Standard environment (IMHO and experience).
 

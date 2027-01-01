@@ -130,13 +130,6 @@ render_recovery:
   labels:
   - Rabid Elephant
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Grand Prix-Heidelberg
 
@@ -219,4 +212,4 @@ Wolfgang Eder was playing against Kai Budde at Grand Prix-Heidelberg. Things loo
 
 After deliberating the board for a few momente, Eder chose to block one of Budde's creatures instead. Not only did he choose to block with Halberdier, letting Budde trample all but one point of damage through, but he blocked... a Rabid Elephant! An Elephant got +2/+2, letting Budde deal 16 points of damage to Eder instead - just enough to win the game he was surely going to lose otherwise.
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

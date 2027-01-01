@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 I love a card that makes it plainly obvious what you should do with it yet offers all sorts of options. [Chainer, Dementia Master](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master) is an example of an old-school card that makes it really clear what it wants you to do, but leaves you with so many options!
 
@@ -317,7 +310,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

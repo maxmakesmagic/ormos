@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: b3a0ac789e6d3b908e34cf69041c7f4b8a6afca853c3eab364b06635e901c1c0
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Fork')
@@ -606,7 +599,7 @@ Speaking of people who haven’t qualified for the Pro Tour or received any Gran
 *   He has played **Magic** for four years now (since Rath block), and came into the game through *Portal*.
 *   He has been writing on casual play formats for two and a half years, and has done high-profile tournament reporting for a little over a year. Forums have been both on-line (The Dojo, Star City, [Sideboard](https://web.archive.org/web/20020101000000/http://www.wizards.com/sideboard/)) and print (*Scrye*, *Sideboard*).
 *   He plays Magic with a group of friends every Thursday evening.
-*   His email address is seriousfun@wizards.com. He has not, to his memory, failed to respond to a reader email.
+*   His email address is <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. He has not, to his memory, failed to respond to a reader email.
 
 ![](https://i.ormos.uk/cd/d7/cdd7b3400fe287d0df3c893e70f4dae0fc356f75f1e42880c29f34b9d5a70d64.jpg)
 
@@ -670,8 +663,8 @@ If none of this is to your taste… well, you’re a tough customer, aren’t yo
 
 ![](https://i.ormos.uk/8b/c4/8bc44adb1bc5bc66b898a34cb16ccb35f61e1c5227fa76be6a569f86f8adc60f.jpg)
 
-Reactions to my ideas, thoughts on fun play, and other comments are always welcome at seriousfun@wizards.com.
+Reactions to my ideas, thoughts on fun play, and other comments are always welcome at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

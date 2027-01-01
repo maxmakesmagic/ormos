@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2002-06-14 23:51:49+00'
   template: classic_asp
   sha256: 6c811b8b48b7bbc3bce565278f605a69ce29a41babedfd204e866fe24c2a30ca
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Nagoya, go to the appropriate
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-may-june-2003-season">A-O</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2004-january-2005-season">P-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email Scott Larabee at scott@wizards.com
+For questions about this page, please email Scott Larabee at <a href="mailto:" data-archived-email="scott@wizards.com">scott@wizards.com</a>

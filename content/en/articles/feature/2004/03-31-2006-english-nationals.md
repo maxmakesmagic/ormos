@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-25 08:56:40+00'
   template: drupal
   sha256: 5f9d7ec523a01129228f9b4ea15f076e794404e0e30a5c5ba51e5132a7ff2733
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:singlel@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
+render_recovery: []
 ---
 *   **The 2006 English Nationals is underway!** [Click here](https://web.archive.org/web/20040331000000/https://magic.wizards.com/en/events/coverage/final-champion-crowned) for all the information live from the tournament floor!  
   
@@ -118,7 +104,7 @@ render_recovery:
   
 **ENGLISH NATIONALS** players can register from 4:00 P.M. – 8:00 P.M. on Friday, 28th July at the tournament site. Late registration will take place from 8:00 A.M – 8:45 A.M. on Saturday, 29th August.  
   
- If you anticipate any difficulty registering during the official registration hours, please contact Lee Singleton on 07884 232 593 or Email
+ If you anticipate any difficulty registering during the official registration hours, please contact Lee Singleton on 07884 232 593 or <a href="mailto:" data-archived-email="singlel@hasbro.co.uk">Email</a>
 
 **Tournament Format and Schedule**
 
@@ -200,8 +186,8 @@ For a full list of Last Chance Qualifiers and Side Events please click [here](/e
  Player Coordinator  
  Tom Russell  
  Tel.: 08457 125 599  
-Email  
+<a href="mailto:" data-archived-email="wizards@hasbro.co.uk">Email</a>
 
 Magic Rules Questions  
  Tel: 08457 125 599  
-Email
+<a href="mailto:" data-archived-email="wizards@hasbro.co.uk">Email</a>

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-08-15 23:00:03+00'
   template: drupal
   sha256: 1368fe340082adf3ed567e63d4a3bda925a710d79bdf35ee6b2e5eee9c0c7f82
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:lorddude@dudepainter.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lorddude@dudepainter.com
-  occurrences: 1
+render_recovery: []
 ---
 ## Four questions Matt hears most from Magic players.
 
@@ -109,7 +102,7 @@ Soon after Dude signs his contract as an Independent Contractor—not an employe
 
 Soon he will get an email from Jarvis that looks something like this:
 
-> Art Commissioned to Dude Painter -- lorddude@dudepainter.com  
+> Art Commissioned to Dude Painter -- <a href="mailto:" data-archived-email="lorddude@dudepainter.com">lorddude@dudepainter.com</a>
 >   
 >  ART ID: 5555555 TITLE: \[Raging Rigger\]\*  
 >  SIZE: 2 1/16" (52mm) wide x 1 1/2" (38mm) tall PRICE: $X SKETCH DUE: 6/26/2013 12:00:00 AM ART DUE: 7/24/2013 12:00:00 AM  

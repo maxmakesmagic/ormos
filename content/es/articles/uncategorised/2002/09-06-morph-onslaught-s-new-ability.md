@@ -111,13 +111,6 @@ render_recovery:
   labels:
   - Camouflage
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### Reglas e interacciones
 
@@ -229,4 +222,4 @@ Ahora mismo, no muy bien. Distribuiremos erratas para ambas cartas en la próxim
 
 * * *
 
-*Send questions and comments to editor@wizards.com.*
+*Send questions and comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

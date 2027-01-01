@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-08 20:30:20+00'
   template: drupal
   sha256: 42b52b3ef964640f93b01e9a2b8140f2a5e57cb0a6e2c5fda66514f7472eec53
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:investigations@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - investigations@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Happy New Year, everyone! In the spirit of new beginnings, I'm here today to discuss an event that happened at the very end of 2015, what Wizards has learned from it, and how we plan to move forward in 2016.
 
@@ -83,6 +76,6 @@ In response to the suspensions, many players in the community expressed concern 
 
 While it of course isn't your job to help us with leaks, and you didn't sign a nondisclosure agreement with us, there are two reasons I hope will convince you it's the right thing to do. Firstly, leaks really do damage both the player experience of a set being unveiled and the resulting play participation and sales of that set. Let your fellow fans enjoy the preview season, and respect the work of the people both at Wizards and at the fan sites who strive to make a set's reveal as exciting as possible. Secondly, just as with stolen physical property, there are laws around stolen intellectual property. Don't open yourself up to being implicated later—be a part of the solution instead. And know that we of course handle the root of any leak extremely severely.
 
-So, what if you are a person who finds him- or herself in the rare situation of being in possession of or having seen leaked material? You can email investigations@wizards.com with information about what you've found, where you found it, and so on. We have had many instances in the past of players proactively coming to us with unauthorized information they've stumbled across, and we've been fortunate to avoid a number of significant leaks because of their help. (Hero of *Return to Ravnica*, you know who you are!) While each leak is investigated as an individual incident, I want to emphasize that we've never suspended a player who has proactively come forward to us with confidential information before it's leaked publically when they had no part in acquiring it.
+So, what if you are a person who finds him- or herself in the rare situation of being in possession of or having seen leaked material? You can email <a href="mailto:" data-archived-email="investigations@wizards.com">investigations@wizards.com</a> with information about what you've found, where you found it, and so on. We have had many instances in the past of players proactively coming to us with unauthorized information they've stumbled across, and we've been fortunate to avoid a number of significant leaks because of their help. (Hero of *Return to Ravnica*, you know who you are!) While each leak is investigated as an individual incident, I want to emphasize that we've never suspended a player who has proactively come forward to us with confidential information before it's leaked publically when they had no part in acquiring it.
 
 The final thing I want to say is that the initial suspension and the results of the appeals of those players came out of an ongoing legal investigation regarding a leak of proprietary and confidential information, not an Organized Play investigation. They are independent processes, and we don't want players seeing these two systems as interchangeable, as they serve very different purposes. Through these appeals, it became clear to us that there are improvements we can make, including how we communicate with players under investigation. We're taking this as an opportunity to reevaluate the process and will be making adjustments to be more transparent with those involved in the future.

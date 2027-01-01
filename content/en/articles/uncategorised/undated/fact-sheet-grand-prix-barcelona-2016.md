@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 5235491a58669027c0d8db1d867cf2abba42e929da7b3c89acc82a10705cecd6
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -174,4 +167,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [tournamentcenter.eu](http://magic.tournamentcenter.eu/)  
-**Email:** info@tournamentcenter.eu
+**Email:** <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>

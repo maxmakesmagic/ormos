@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-06-24 02:30:29+00'
   template: contentful
   sha256: 8313447ffd5b93d032ed5de345b3d8fc7566bf4f9176937c9ad29943c50873b8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Let's hop in our time machines back to the grand ol' year of 2004.
 
@@ -207,7 +200,7 @@ And with that, we're at the end of this look at indestructible!
 
 Hopefully this article helped expand your mind to the thoughts and possibilities indestructible can offer. It's one of *Magic*'s most powerful mechanics. Use it well!
 
-Have any thoughts, suggestions, or otherwise? I'd love to hear from you! Feel free to send me a [tweet](http://www.twitter.com/gavinverhey), ask me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or email me (in English, please) at BeyondBasicsMagic@gmail.com.
+Have any thoughts, suggestions, or otherwise? I'd love to hear from you! Feel free to send me a [tweet](http://www.twitter.com/gavinverhey), ask me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or email me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week with more Beyond the Basics. Talk with you again then!
 

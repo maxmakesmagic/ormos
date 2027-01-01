@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:33:34+00'
   template: contentful
   sha256: 2c1cd12a1c9f0a19a5b44843fa8659a98319b68dc31b61fa42519b8be66114e4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to previews for *Magic: The Gathering*'s *Universes Beyond Warhammer 40,000* Commander decks. Ethan Fleischer was the lead designer for the four *Magic x Warhammer 40,000* Commander decks, and his article telling the design story of the product will be available to readers next Monday, September 19, so I've decided to take a step back and talk about the larger issues of designing for a *Universes Beyond* product. I'll be using *Magic x* *Warhammer 40,000* for many of my examples, and I will touch on some of the issues that Ethan will be going more in depth on. Also, I have a cool *Magic x Warhammer 40,000* preview card to show off.
 
@@ -171,7 +164,7 @@ Before I wrap up for today, I have one last thing to do. I have a *Magic x Warha
 
 ![Deathleaper, Terror Weapon](https://media.wizards.com/2022/40k/en_sSwrgEiTpX.png)
 
-I hope today has helped illuminate how we in R&D think about *Universes Beyond* from a design standpoint. There are a lot of cool *Universes Beyond* products being worked on, many of which we haven't announced yet, so I'm excited for you all to get a chance to see them. As always, I'm eager for any feedback, be it on today's column, on *Magic x Warhammer 40,000*, or on *Universes Beyond* in general. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+I hope today has helped illuminate how we in R&D think about *Universes Beyond* from a design standpoint. There are a lot of cool *Universes Beyond* products being worked on, many of which we haven't announced yet, so I'm excited for you all to get a chance to see them. As always, I'm eager for any feedback, be it on today's column, on *Magic x Warhammer 40,000*, or on *Universes Beyond* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week when I finally get to talk about the design of *Unfinity* and previews begin.
 

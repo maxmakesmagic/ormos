@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-12-03 09:12:28+00'
   template: drupal
   sha256: 32f2d4f06a54b32b8e0a18281e6c7d4662662aaadfd41882c1a2eee813f3a9a2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 [What and Where](#whatwhere)  
 [Accommodations](#accommodations)  
@@ -134,14 +127,14 @@ On Saturday and Sunday, meet with the deck doctor, Pro Player Warren Marsh, for 
 
 #### Questions:
 
-You should receive your player packet by May 8, 2001. If you have not received it by this date, please contact Andy Heckt by phone at (425) 254-2941, or by email at heckt@wizards.com.
+You should receive your player packet by May 8, 2001. If you have not received it by this date, please contact Andy Heckt by phone at (425) 254-2941, or by email at <a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>.
 
 #### Player Contact:
 
 Andy Heckt  
  If calling in North America: (425) 254-2941  
  If calling from overseas: ++1-425-254-2941  
- Email: heckt@wizards.com  
+ Email: <a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>\
  FAX: (425) 687-8259
 
 WALT DISNEY WORLD, Magic Kingdom, Disney's Animal Kingdom, and Epcot are registered trademarks of Disney. Disney's Wide World of Sports is a trademark of Disney, ©Disney.

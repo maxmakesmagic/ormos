@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 This was going to be good.
 
@@ -677,7 +670,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned) 
 
-mtgseriousfun@gmail.com 
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

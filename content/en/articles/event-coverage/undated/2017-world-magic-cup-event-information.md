@@ -43,20 +43,6 @@ archive_source:
   template: drupal
   sha256: b62911d6eb5cf603f7a7094040178465a66851c4e1fe783460fa2759772d24f9
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PremierPlay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PremierPlay@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## General Information
@@ -101,7 +87,7 @@ Watch live video coverage of the 2017 World *Magic* Cup on [twitch.tv/magic](htt
 
 Registration takes place on Thursday, November 30, from 4 p.m. - 7 p.m. local time, at the World *Magic* Cup venue.
 
-If you are unable to attend the official player registration that day, please email PremierPlay@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration that day, please email <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
 Players must have a signed waiver and consent form to compete at the World *Magic* Cup. Forms will be available onsite.
 
@@ -198,7 +184,7 @@ See the 2017 World *Magic* Cup as it unfolds on the *Magic: The Gathering* Faceb
 
 ## Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for the 2017 World *Magic* Cup. Wizards of the Coast asks that all media requests be submitted according to this schedule:
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the 2017 World *Magic* Cup. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 Video coverage: By November 3 (4 weeks prior to the event)
 

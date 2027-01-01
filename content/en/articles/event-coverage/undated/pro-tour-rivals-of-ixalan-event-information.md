@@ -43,20 +43,6 @@ archive_source:
   template: drupal
   sha256: c8dae5101f8a5d3d0ee084b4a8da7d2d229bbc0351321b7861e2310b77589c1f
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -105,9 +91,9 @@ Follow live streaming video coverage of Pro Tour *Rivals of Ixalan* on [twitch.t
 
 Registration takes place on Thursday, February 1 from 3 p.m. - 6 p.m. at the Pro Tour venue.
 
-If you are unable to attend the official player registration that day, please email premierplay@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration that day, please email <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
-Players must have a signed waiver and consent form to compete at Pro Tour *Rivals of Ixalan*. Forms are available onsite or can be obtained by contacting premierplay@wizards.com.
+Players must have a signed waiver and consent form to compete at Pro Tour *Rivals of Ixalan*. Forms are available onsite or can be obtained by contacting <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a>.
 
 Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
@@ -203,7 +189,7 @@ In addition to that, the on-site vendor is offering some cool exclusives at this
 
 ## Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for this Pro Tour. Wizards of the Coast asks that all media requests be submitted per this schedule:
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for this Pro Tour. Wizards of the Coast asks that all media requests be submitted per this schedule:
 
 Video coverage: By January 5
 

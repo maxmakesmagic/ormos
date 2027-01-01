@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:33+00'
   template: contentful
   sha256: efc39beb2858abb7706577d56158344d70cbe751fda8184b389b03865992e93c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Two weeks ago, I began the vision design story of *War of the Spark* talking about how we got the Planeswalker theme in the set. [Last week](/en/articles/makingmagic/2019/04-08-waging-war-of-the-spark-part-2), I introduced my Design team and talked about how proliferate finally returned. Today's column is the third and final part of my story. I'm going to be talking about how we captured the war part of the Planeswalker war. I'll walk through a mechanic we didn't use and then explain how we created amass, the last mechanic in the set. I'll end by showing off a preview card with the amass mechanic. I hope that sounds fun. Let's get started.
 
@@ -173,7 +166,7 @@ I'm curious to see how big of an Army all of you will be able to create.
 
 # *War* of Words
 
-That's all the time I have for today. I hope you enjoyed learning about the mechanic that never was as well as the origins of the amass mechanic. As always, I'm eager to hear your feedback on my column, *War of the Spark*, or the amass mechanic. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you enjoyed learning about the mechanic that never was as well as the origins of the amass mechanic. As always, I'm eager to hear your feedback on my column, *War of the Spark*, or the amass mechanic. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll start my card-by-card design stories from *War of the Spark*.
 

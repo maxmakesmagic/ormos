@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 2c87fb286d391c45cb40837cb5980058cb12acac3e69adeb4e345d04a6d37149
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -218,5 +211,5 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORAMATION
 
 **Tournament Organizer:[](http://magic.tournamentcenter.eu/)**[tournamentcenter.eu](http://tournamentcenter.eu/en/magic-gathering/tournaments/grand-prix-stockholm-alvsjo-stockholms-lan)  
-**Email:** info@tournamentcenter.eu  
+**Email:** <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>\
 **Phone:** 053 39 88 83

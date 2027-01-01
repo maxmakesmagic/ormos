@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2004-04-11 10:28:15+00'
   template: classic_asp
   sha256: bc8170fd5edd9a09a78cb40a9bea8008d862d6c819599a07b7a33114a2ee911c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Madrid, go to the appropriate
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20040508203613/http://www.wizards.com/default.asp?x=grandprix/byes/euna1">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-2">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

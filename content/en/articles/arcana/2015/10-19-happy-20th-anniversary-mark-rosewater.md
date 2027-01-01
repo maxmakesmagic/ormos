@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2016-05-04 14:59:58+00'
   template: drupal
   sha256: a2a718c132b08e70223eacf663b614553128947ca261a950fcdfbaa33281445d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
-Tomorrow, October 20, is the official, on-the-nose anniversary of Mark Rosewater starting at Wizards of the Coast. We'll be celebrating in our own ways, but you should feel free to wish him a happy 20 years by email or through any of his social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Tomorrow, October 20, is the official, on-the-nose anniversary of Mark Rosewater starting at Wizards of the Coast. We'll be celebrating in our own ways, but you should feel free to wish him a happy 20 years by <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of his social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 But in the meantime, we wanted to create a small tribute to Mark and the mountains of work (and work on Mountains) he's contributed to Wizards of the Coast and *Magic: The Gathering* over the past 20 years. So below you'll find a few stories and tributes to Mark from some of the people who know him best.
 

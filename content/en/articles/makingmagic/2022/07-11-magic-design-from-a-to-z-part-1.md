@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:38:30+00'
   template: contentful
   sha256: 6e6e1d11cbfecde51bfda3e608d8732a14b0ba17ac9f430499a573533c78eed2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 For today's column, as well as the next two, I thought it would be fun to tell a bunch of short stories about *Magic* design. I've picked 26 cards and sorted them A through Z. For each card, I'll tell a fun story about its design. I tried to pick stories I haven't told, but there are a few favorites that I couldn't find written down in any articles that I might have told elsewhere (and it's just hard not to repeat anything with the amount of material I produce). I hope you enjoy them.
 
@@ -253,7 +246,7 @@ Infinity Elemental
 
 # You Can Alphabet I'll Continue This
 
-That's all the time I have for now. I hope you've enjoyed the stories. As always, I'm eager to hear your feedback. Do you enjoy these types of articles? Are there different types of stories you'd like to hear? You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+That's all the time I have for now. I hope you've enjoyed the stories. As always, I'm eager to hear your feedback. Do you enjoy these types of articles? Are there different types of stories you'd like to hear? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week when I pick up where we left off.
 

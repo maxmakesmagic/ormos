@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:02:49+00'
   template: contentful
   sha256: 7c5012345c8dcadce2ecbbb02f09d8ae792ba0d84151e77f7483da3bc2e91a37
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/08-02-odds-ends-adventures-in-the-forgotten-realms-part-1), I started answering your questions about *Dungeons & Dragons: Adventures in the Forgotten Realms*. I had a lot of good questions, so I'm going to continue answering them today.
 
@@ -197,7 +190,7 @@ The key lesson for me was that if used properly in a way that enhanced the fun o
 
 # "No More Questions, Please"
 
-That's all the time I have for today. As always, I'm eager to get any feedback on today's column, on any of the answers I gave, or on *Adventures in the Forgotten Realms* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager to get any feedback on today's column, on any of the answers I gave, or on *Adventures in the Forgotten Realms* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for this year's State of Design article.
 

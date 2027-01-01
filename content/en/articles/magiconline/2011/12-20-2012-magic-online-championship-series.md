@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-06-29 22:31:32+00'
   template: drupal
   sha256: 675d5d1f0c02c9b7a887a8c21e6d52330b166deef5a6fae67f177038795a8539
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/61/f8/61f83bf78df7b3cd5a7ccc53772f71a8a88b6e38c29e1fbc9e0b575a09c455cc.jpg)
 
@@ -197,7 +190,7 @@ In the event that a season winner is determined to be ineligible to participate 
 
 The winner of each End-of-Season Championship will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win an End-of-Season Championship and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2012 **Magic Online** Championship and verify your personal information. 
+If you win an End-of-Season Championship and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2012 **Magic Online** Championship and verify your personal information.
 
 **MAGIC ONLINE CHAMPIONSHIP SERIES PLAYER OF THE YEAR CHAMPIONSHIP DETAILS**  
 *START TIME:* Saturday, December 15, 2012, at 11:00 AM PST (19:00 UTC).  

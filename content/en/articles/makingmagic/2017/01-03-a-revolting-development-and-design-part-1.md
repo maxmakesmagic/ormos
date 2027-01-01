@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:48+00'
   template: contentful
   sha256: 6d0459c766de0caf240e1c3d001edf98f9e9c793cfc2cff35957d3347e20293b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's time for *Aether Revolt* Preview Week! (Small sets get one week of previews.) I'm going to introduce you to the *Aether Revolt* design team and walk you through how the second set in the *Kaladesh* block came into being. I even have a pretty cool preview card to show you before we're done. Hopefully, that sounds like fun.
 
@@ -204,7 +197,7 @@ Ben was skeptical at first. Erik's suggestion was essentially an artifact versio
 
 # But Wait There's More
 
-I've run out of time and have only gotten to one of the two new mechanics. Luckily, this is just Part 1, which means I have more time next week to finish my story. As always, I'm eager to hear your feedback, both about today's column and *Aether Revolt*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+I've run out of time and have only gotten to one of the two new mechanics. Luckily, this is just Part 1, which means I have more time next week to finish my story. As always, I'm eager to hear your feedback, both about today's column and *Aether Revolt*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week for Part 2 and revolt.
 

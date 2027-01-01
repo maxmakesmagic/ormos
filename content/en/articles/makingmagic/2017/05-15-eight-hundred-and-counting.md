@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:59+00'
   template: contentful
   sha256: d65b1a8481f0189c9d5b658cb5b50d45e9a619f30b9088c8e96d85828f264e62
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Three weeks ago was my 800th week of writing Making *Magic* (I started back in January of 2002). As is tradition, every hundred weeks I write a column where I look back at the last hundred weeks and grade each article on a scale of one to five stars. I do this for two reasons. One, it serves to keep record of all my articles for people who want to go back and find a particular one. Two, it acts as a resource for newer readers who want some idea where to start when diving into the ever-growing pool of Making *Magic* articles.
 
@@ -913,7 +906,7 @@ I'm always surprised how quickly these "Hundred and Counting" articles seem to p
 
 As I always do, I want to take a moment to thank everyone behind the scenes who helps put this column together. It might seem like it's just me every week, but a whole bunch of people work behind the scenes—editing, creating graphics, coding the links, ensuring I'm writing on topic, etc.—making Making *Magic* look good.
 
-I'll leave today asking all of you which of my last hundred columns was your favorite. Is there something I did you want me to do again? Which column is your least favorite? Is there a certain thing I should never do again? Did I grade anything incorrectly? I want to know. So please, write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+I'll leave today asking all of you which of my last hundred columns was your favorite. Is there something I did you want me to do again? Which column is your least favorite? Is there a certain thing I should never do again? Did I grade anything incorrectly? I want to know. So please, write me an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week as I start answering your questions about *Amonkhet*.
 

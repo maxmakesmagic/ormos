@@ -47,6 +47,11 @@ _UNKNOWN_PUBLICATION_DAYS = frozenset({date(1969, 12, 31), date(1970, 1, 1)})
 _RAW_TABLE = re.compile(r"<table\b[^>]*>.*?</table\s*>", re.IGNORECASE | re.DOTALL)
 _RAW_DECK = re.compile(r'<section class="archive-deck"[^>]*>.*?</section>', re.DOTALL)
 _TABLE_INTERRUPTION = re.compile(r"\n[ \t]*\n")
+_NESTED_EMAIL = re.compile(
+    r'(<a\b[^>]*\sdata-archived-email="[^"]*"[^>]*>[^<]*)'
+    r'<a href="mailto:[^"]*">([^<]*)</a>'
+)
+_EMAIL_RECIPIENT = re.compile(r'(<a\b[^>]*?\shref=")(?i:mailto:)[^"]*"')
 _LISTING_COLUMNS = {
     "decks",
     "decks-of-the-week",
@@ -236,7 +241,14 @@ def render_body(markdown: str) -> str:
         markdown,
         options=cmarkgfm.Options.CMARK_OPT_UNSAFE,
     )
+    # GFM can link an address inside an existing HTML anchor. Unwrap that
+    # inner link before the sanitizer splits the two anchors into siblings.
+    if "data-archived-email" in html:
+        html = _NESTED_EMAIL.sub(r"\1\2", html)
     clean = _BODY_CLEANER.clean(html)
+    # Keep old contacts out of drafts, including addresses GFM linked on its own.
+    if "mailto:" in clean.lower():
+        clean = _EMAIL_RECIPIENT.sub(r'\1mailto:"', clean)
     # Adjust the converted markup before inserting it into the page template.
     clean = clean.replace("<img ", '<img loading="lazy" decoding="async" ')
     return clean.replace(

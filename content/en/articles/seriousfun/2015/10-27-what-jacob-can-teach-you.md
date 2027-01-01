@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 19:26:39+00'
   template: drupal
   sha256: addc02841e2529775cc1e6352eb736f86e029fe697537395f38cf3563432b197
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 As many of you know, in addition to being a casual player, I'm also a tournament organizer. I've been running tournaments for a group of young kids at my local community library. It has been going on for over five years now and is more popular than ever. I have a player base that gets excited about each set and I have hit the capacity for my events weeks in advance.
 
@@ -147,4 +140,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

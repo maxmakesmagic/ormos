@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:57:49+00'
   template: aspx
   sha256: d9cd024401c12d49f4bb9064c2d70b8c0f68e9bcdd594236748628657c0acd53
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dracovizcaya@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dracovizcaya@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 13 y 14 de agosto de 2011  
 **Ubicación Nombre**: C.C. Vizcaya 335, 3 Piso  
@@ -125,7 +118,7 @@ Los mejores jugadores recibirán además premios en producto de acuerdo a la asi
 
 ### Información de Contacto
 
-**Email**: dracovizcaya@hotmail.com  
+**Email**: <a href="mailto:" data-archived-email="dracovizcaya@hotmail.com">dracovizcaya@hotmail.com</a>\
 **Telefono**: 57 4 334 1087 
 
 ### Más información

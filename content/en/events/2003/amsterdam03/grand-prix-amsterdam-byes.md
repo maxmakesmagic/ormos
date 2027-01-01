@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2003-06-30 16:09:55+00'
   template: classic_asp
   sha256: 9bd4111f1dde0c0861309bd0d915adb63d18cd2a9f60b1226671d2cb8bfc9265
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of ratings byes your team has for Grand Prix-Amsterdam, go to
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-may-june-2003-season">A-O</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2004-january-2005-season">P-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

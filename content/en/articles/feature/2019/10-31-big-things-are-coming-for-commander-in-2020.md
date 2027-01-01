@@ -66,21 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:32+00'
   template: contentful
   sha256: d09ccc6684a506d1586c35d2cab5e3627da55ea08c829410d7b3e416726c3199
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beyondbasicsmagic@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 It's a great time to be a Commander player!
 
@@ -268,12 +254,12 @@ We've been working on a ton of stuff for Commander players—and in 2020, it's f
 
 As a result, feedback is more important than ever. What do you think about these products? What would you like to see that we aren't already doing? Please, let me know! Your comments will help shape the future of this format.
 
-You can always reach me over on Twitter, by asking me a question on Tumblr, sending an Instagram message, or good ol' fashioned email at Beyondbasicsmagic@gmail.com.
+You can always reach me over on Twitter, by asking me a question on Tumblr, sending an Instagram message, or good ol' fashioned email at <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">Beyondbasicsmagic@gmail.com</a>.
 
 Here's to revving up for the best year in *Commander* history!
 
 —Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
 Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

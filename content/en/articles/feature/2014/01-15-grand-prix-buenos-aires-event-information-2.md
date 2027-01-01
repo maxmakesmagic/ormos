@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-01 06:00:02+00'
   template: drupal
   sha256: a55ffbccb8aa458b10653e481d2e0ce951d1376b898583e1e4612a272d3003ef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dominariacomics@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dominariacomics@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpba14/gp_buenosaires_wide.jpg)**Information**
 
@@ -236,7 +229,7 @@ See [http://www.gpbue.com/en/guia-turistica/](http://www.gpbue.com/en/guia-turis
 
 Tournament Organizer: [Dominaria Comics](http://www.facebook.com/pages/Dominaria-Comics/257634360947994?ref=hl)  
  Web site: [http://www.gpbue.com/](http://www.gpbue.com/)  
- Email:dominariacomics@gmail.com  
+ Email:<a href="mailto:" data-archived-email="dominariacomics@gmail.com">dominariacomics@gmail.com</a>\
  Phone Number: +54 11 4711-0312 
 
 **Tournament Location**  

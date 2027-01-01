@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-04-26 22:41:12+00'
   template: drupal
   sha256: 42a956988cd9c70dcf44cde9a887fd4021487e3f6c0d4d9fdc127e02cdfd2eac
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 The *Khans of Tarkir* preview weeks are over, which means it's time to start telling some card-by-card design stories. This set in particular also has a bunch of cycle-by-cycle design stories and I promise to get to those as well. Enough set-up, let's get to the part where I start telling design stories.
 
@@ -223,7 +216,7 @@ I tucked the idea away like I do all requests. Then one day, during *Khans of Ta
 
 # "*Khan* I Buy a Vowel?"
 
-That's all the time I have for today. As always, I'm eager to hear any feedback about today's article. Feel free to send me an email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As always, I'm eager to hear any feedback about today's article. Feel free to send me an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the second and final part of my card-by-card design stories of *Khans of Tarkir*.
 

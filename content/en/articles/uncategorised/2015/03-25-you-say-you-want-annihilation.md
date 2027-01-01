@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-06 07:03:22+00'
   template: drupal
   sha256: 894d29b1551cd7955b829ad5ab2ec86ee892f186173ec04165410e873c06570f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:askwizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *We are remembering Mike McArtor by taking a look at some of the best articles he produced while working a job he clearly loved. This is only a glimpse into Mike’s world, but as we all reflect on this loss, we wanted to highlight some of the joy he brought to us through his own words.*
 
@@ -98,6 +91,6 @@ And in case you wonder about my sources, I go always to at least three:
 2.  [Oxford Dictionaries Online](http://www.oxforddictionaries.com/)
 3.  [Online Etymology Dictionary](http://www.etymonline.com/index.php)
 
-I'm always on the lookout for more sources, though, so if you know of any let me know via email or on [Twitter](https://twitter.com/MKMEdits)!
+I'm always on the lookout for more sources, though, so if you know of any let me know via <a href="mailto:" data-archived-email="askwizards@wizards.com">email</a> or on [Twitter](https://twitter.com/MKMEdits)!
 
 Thanks for reading!

@@ -51,13 +51,6 @@ archive_source:
   template: aspx
   sha256: 3bdeeabd3367742d7a8ffd41d11de6d60254904aee65ac52ee742a9980f22779
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott_j_marshall_jr@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott_j_marshall_jr@yahoo.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Call_of_the_Herd')
@@ -123,7 +116,7 @@ Crown Plaza (Formerly Holiday Inn DIA) ($80 room night negotiated, room availabi
 
 > The Head Judge for Grand Prix–Denver is TBD.
 > 
-> If you wish to volunteer as a judge at Grand Prix–Denver, please contact scott\_j\_marshall\_jr@yahoo.com.
+> If you wish to volunteer as a judge at Grand Prix–Denver, please contact <a href="mailto:" data-archived-email="scott_j_marshall_jr@yahoo.com">scott\_j\_marshall\_jr@yahoo.com</a>.
 
 ### Notes
 

@@ -73,14 +73,7 @@ archive_source:
   captured_at: '2021-10-22 01:58:47+00'
   template: drupal
   sha256: 28ceee543be752f299c1da09b159038515dec68bf70879d414e8cc2a17aba111
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 As we near [GP Vienna](https://web.archive.org/web/20140220000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/vienna14) (March 21-23), we would like to inform players of some additional on-site requirements implemented by Vienna authorities. 
 
@@ -91,4 +84,4 @@ As is standard practice in this region for large public events:
 
 Any player under the age of 18 who does not present the proper documentation or meet the requirements above will not be allowed entry into events.
 
-For more information on GP Vienna, please visit the Tournament organizer's website [here](http://www.gordianknotgames.co.uk/magicgrandprix.html). With any specific questions, you can contact the event organizer at info@gordianknotgames.co.uk.
+For more information on GP Vienna, please visit the Tournament organizer's website [here](http://www.gordianknotgames.co.uk/magicgrandprix.html). With any specific questions, you can contact the event organizer at <a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>.

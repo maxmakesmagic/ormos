@@ -43,125 +43,6 @@ archive_source:
   template: drupal
   sha256: 6f17ea995dae14431f5a38d2c678c4adadb5ae7081cd912891a847ddb3ef42e1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PremierPlay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PremierPlay@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:ptqfeedback@wizards.com?subject=PTQ%20Feedback
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - click here
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mail@auenland.de
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:manuel@megagames.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgvalet@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:314446757@qq.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:contact@darksphere.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:contact@cartajeu.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:privati@magicstore.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:tomasz.bartlomiejczuk@galaktykagier.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mark@redevolutiondesign.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jeff@enchantedgrounds.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@jacksonvillegamecenter.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jason@dreamersvault.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Ron@mrniceguygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@themagicarena.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -203,7 +84,7 @@ The following players may ***not*** compete in Regional Pro Tour Qualifiers for 
 *   Players that are members of the Pro Tour Hall of Fame.
 *   Players that are otherwise already qualified for Pro Tour *Amonkhet*.
 
-If you have any questions as to your eligibility to play in a particular Preliminary Pro Tour Qualifier, please email your inquiry to PremierPlay@wizards.com.
+If you have any questions as to your eligibility to play in a particular Preliminary Pro Tour Qualifier, please email your inquiry to <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a>.
 
 Complete information about invitations to Pro Tours can be found in the [*Magic: The Gathering* Invitation Policy](https://web.archive.org/web/20220120152057/http://wpn.wizards.com/en/document/magic-premier-event-invitation-policy).
 
@@ -273,7 +154,7 @@ Players who have general questions about the *Magic: The Gathering* trading card
 
 The round of Regional Pro Tour Qualifiers taking place between March 4 and March 11, 2017 will have two *Magic Online* Regional Pro Tour Qualifiers in which qualified players may participate. The first will take place on March 4 at 2 p.m. PT, and the second one will take place March 11 at 5 a.m. PT.
 
-To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qualified to compete in that round of Regional Pro Tour Qualifiers must send an email to PremierPlay@wizards.com with the following elements:
+To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qualified to compete in that round of Regional Pro Tour Qualifiers must send an email to <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a> with the following elements:
 
 *   The title of the email should be "*Magic Online* RPTQ."
 
@@ -296,10 +177,10 @@ The prize structures for *Magic Online* Regional Pro Tour Qualifiers differ from
 
 ## TELL US ABOUT YOUR REGIONAL PTQ!
 
-Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please click here and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
+Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a href="mailto:" data-archived-email="ptqfeedback@wizards.com?subject=PTQ%20Feedback">click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
 
 Your feedback is very valuable. Thank you in advance for your time!
 
 ## LOCATIONS
 
-<table><colgroup><col><col><col><col><col><col><col><col></colgroup><tbody><tr><td>LCQ</td>&#10;			<td>Start Date</td>&#10;			<td>Format</td>&#10;			<td>Venue</td>&#10;			<td>City</td>&#10;			<td>Region</td>&#10;			<td>Country</td>&#10;			<td>Email</td>&#10;		</tr><tr><td>3/3/2017</td>&#10;			<td>3/4/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=353798&amp;addrid=353798&amp;p=Nordrhein-Westfalen">Auenland</a></td>&#10;			<td>Dortmund</td>&#10;			<td>Nordrhein-Westfalen</td>&#10;			<td>Germany</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=352480&amp;addrid=352480&amp;p=New%20South%20Wales">Mega Games</a></td>&#10;			<td>Penrith</td>&#10;			<td>New South Wales</td>&#10;			<td>Australia</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=375346&amp;addrid=375346&amp;p=S%C3%A3o%20Paulo">Terramedia</a></td>&#10;			<td>Sao Paulo</td>&#10;			<td>São Paulo</td>&#10;			<td>Brazil</td>&#10;			<td> </td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=287949&amp;addrid=287949&amp;p=Quebec">Le Valet d'Coeur</a></td>&#10;			<td>Montreal</td>&#10;			<td>Quebec</td>&#10;			<td>Canada</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=374398&amp;addrid=374398&amp;p=Shanghai">冠军卡牌/Champion Card Store</a></td>&#10;			<td>上海</td>&#10;			<td>Shanghai</td>&#10;			<td>China</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=332148&amp;addrid=332148&amp;p=England">Dark Sphere</a></td>&#10;			<td>London</td>&#10;			<td> </td>&#10;			<td>England</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=345359&amp;addrid=345359&amp;p=Est">Carta’jeu</a></td>&#10;			<td>Lyon</td>&#10;			<td>Est</td>&#10;			<td>France</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376028&amp;addrid=376028&amp;p=Bologna">Hotel Amadeus</a></td>&#10;			<td>Bologna</td>&#10;			<td>Bologna</td>&#10;			<td>Italy</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376141&amp;addrid=376141&amp;p=Opolskie">Miedzyszkolny Osrodek Sportowy</a></td>&#10;			<td>Pruszkow</td>&#10;			<td>Opolskie</td>&#10;			<td>Poland</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=366070&amp;addrid=366070&amp;p=Singapore%20-%20No%20State">Grey Ogre Games</a></td>&#10;			<td>Singapore</td>&#10;			<td>Singapore - No State</td>&#10;			<td>Singapore</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=349820&amp;addrid=349820&amp;p=California">ChannelFireball Game Center</a></td>&#10;			<td>Santa Clara</td>&#10;			<td>California</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=364866&amp;addrid=364866&amp;p=Colorado">Enchanted Grounds - Littleton</a></td>&#10;			<td>Littleton</td>&#10;			<td>Colorado</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=363479&amp;addrid=363479&amp;p=Florida">Jacksonville Game Center</a></td>&#10;			<td>Jacksonville</td>&#10;			<td>Florida</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376429&amp;addrid=376429&amp;p=Minnesota">Legion Games (Dreamers Vault Games - Burnsville)</a></td>&#10;			<td>Burnsville</td>&#10;			<td>Minnesota</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354850&amp;addrid=354850&amp;p=Pennsylvania">Mr Nice Guy Games</a></td>&#10;			<td>Monroeville</td>&#10;			<td>Pennsylvania</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=360081&amp;addrid=360081&amp;p=Tennessee">Greater Memphis Magic Arena</a></td>&#10;			<td>Memphis</td>&#10;			<td>Tennessee</td>&#10;			<td>United States</td>&#10;			<td><a>Email</a></td>&#10;		</tr></tbody></table>
+<table><colgroup><col><col><col><col><col><col><col><col></colgroup><tbody><tr><td>LCQ</td>&#10;			<td>Start Date</td>&#10;			<td>Format</td>&#10;			<td>Venue</td>&#10;			<td>City</td>&#10;			<td>Region</td>&#10;			<td>Country</td>&#10;			<td>Email</td>&#10;		</tr><tr><td>3/3/2017</td>&#10;			<td>3/4/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=353798&amp;addrid=353798&amp;p=Nordrhein-Westfalen">Auenland</a></td>&#10;			<td>Dortmund</td>&#10;			<td>Nordrhein-Westfalen</td>&#10;			<td>Germany</td>&#10;			<td><a href="mailto:" data-archived-email="mail@auenland.de">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=352480&amp;addrid=352480&amp;p=New%20South%20Wales">Mega Games</a></td>&#10;			<td>Penrith</td>&#10;			<td>New South Wales</td>&#10;			<td>Australia</td>&#10;			<td><a href="mailto:" data-archived-email="manuel@megagames.com.au">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=375346&amp;addrid=375346&amp;p=S%C3%A3o%20Paulo">Terramedia</a></td>&#10;			<td>Sao Paulo</td>&#10;			<td>São Paulo</td>&#10;			<td>Brazil</td>&#10;			<td> </td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=287949&amp;addrid=287949&amp;p=Quebec">Le Valet d'Coeur</a></td>&#10;			<td>Montreal</td>&#10;			<td>Quebec</td>&#10;			<td>Canada</td>&#10;			<td><a href="mailto:" data-archived-email="mtgvalet@hotmail.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=374398&amp;addrid=374398&amp;p=Shanghai">冠军卡牌/Champion Card Store</a></td>&#10;			<td>上海</td>&#10;			<td>Shanghai</td>&#10;			<td>China</td>&#10;			<td><a href="mailto:" data-archived-email="314446757@qq.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=332148&amp;addrid=332148&amp;p=England">Dark Sphere</a></td>&#10;			<td>London</td>&#10;			<td> </td>&#10;			<td>England</td>&#10;			<td><a href="mailto:" data-archived-email="contact@darksphere.co.uk">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=345359&amp;addrid=345359&amp;p=Est">Carta’jeu</a></td>&#10;			<td>Lyon</td>&#10;			<td>Est</td>&#10;			<td>France</td>&#10;			<td><a href="mailto:" data-archived-email="contact@cartajeu.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376028&amp;addrid=376028&amp;p=Bologna">Hotel Amadeus</a></td>&#10;			<td>Bologna</td>&#10;			<td>Bologna</td>&#10;			<td>Italy</td>&#10;			<td><a href="mailto:" data-archived-email="privati@magicstore.it">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376141&amp;addrid=376141&amp;p=Opolskie">Miedzyszkolny Osrodek Sportowy</a></td>&#10;			<td>Pruszkow</td>&#10;			<td>Opolskie</td>&#10;			<td>Poland</td>&#10;			<td><a href="mailto:" data-archived-email="tomasz.bartlomiejczuk@galaktykagier.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=366070&amp;addrid=366070&amp;p=Singapore%20-%20No%20State">Grey Ogre Games</a></td>&#10;			<td>Singapore</td>&#10;			<td>Singapore - No State</td>&#10;			<td>Singapore</td>&#10;			<td><a href="mailto:" data-archived-email="mark@redevolutiondesign.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=349820&amp;addrid=349820&amp;p=California">ChannelFireball Game Center</a></td>&#10;			<td>Santa Clara</td>&#10;			<td>California</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="events@channelfireball.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=364866&amp;addrid=364866&amp;p=Colorado">Enchanted Grounds - Littleton</a></td>&#10;			<td>Littleton</td>&#10;			<td>Colorado</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="jeff@enchantedgrounds.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=363479&amp;addrid=363479&amp;p=Florida">Jacksonville Game Center</a></td>&#10;			<td>Jacksonville</td>&#10;			<td>Florida</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="info@jacksonvillegamecenter.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=376429&amp;addrid=376429&amp;p=Minnesota">Legion Games (Dreamers Vault Games - Burnsville)</a></td>&#10;			<td>Burnsville</td>&#10;			<td>Minnesota</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="jason@dreamersvault.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=354850&amp;addrid=354850&amp;p=Pennsylvania">Mr Nice Guy Games</a></td>&#10;			<td>Monroeville</td>&#10;			<td>Pennsylvania</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="Ron@mrniceguygames.com">Email</a></td>&#10;		</tr><tr><td>3/4/2017</td>&#10;			<td>3/5/2017</td>&#10;			<td>Standard</td>&#10;			<td><a href="https://web.archive.org/web/20220120152057/http://locator.wizards.com/#brand=magic&amp;a=location&amp;loc=360081&amp;addrid=360081&amp;p=Tennessee">Greater Memphis Magic Arena</a></td>&#10;			<td>Memphis</td>&#10;			<td>Tennessee</td>&#10;			<td>United States</td>&#10;			<td><a href="mailto:" data-archived-email="events@themagicarena.com">Email</a></td>&#10;		</tr></tbody></table>

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-20 03:20:51+00'
   template: drupal
   sha256: 3b1f6ee6e052d2524ab8f13d78062d7d0e0acf81485f559f65c8cd13b3b15bee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BunnyMAXX@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BunnyMAXX@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Sometimes I start to lose sight of the fact that **Magic** is a game. I am always thinking about what decks are out there and what will do best in the current metagame, or I am preparing to judge the next event I am going to. I don’t have nearly as much time as I would like to just play **Magic**.
 
@@ -103,4 +96,4 @@ Much like the Rainbow format, you win once the three players who are playing a g
 
 **Fun is Good**
 
-I already have six of the guild decks built, and I am looking for enough people that can all get together at the same time to play this format. I don’t know if this format ever has or ever will be playing, but it seems like it could be a lot of fun. If you and your friends have the chance to play Guild Battles, or if you have any comments about any of these formats, send me an email at BunnyMAXX@hotmail.com and let me know what you think.
+I already have six of the guild decks built, and I am looking for enough people that can all get together at the same time to play this format. I don’t know if this format ever has or ever will be playing, but it seems like it could be a lot of fun. If you and your friends have the chance to play Guild Battles, or if you have any comments about any of these formats, send me an email at <a href="mailto:" data-archived-email="BunnyMAXX@hotmail.com">BunnyMAXX@hotmail.com</a> and let me know what you think.

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2004-09-17 08:45:09+00'
   template: classic_asp
   sha256: 3be78125c387fd5930576578108e8ffb54ffb8a2289766bd3ccc984890bc8541
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjwg@dartmouth.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jwg@dartmouth.edu
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -193,4 +186,4 @@ Both the tutors and the Bloodsucker are appealing, but the double black cost wil
 1 Bog Wreckage
 1 Swamp
 
-This deck is a bit less aggressive than Steve's original build, but what it sacrifices in speed and mana consistency, it makes up for in bonus removal. Some of you out there might disagree with these changes. In fact, I hope that many of you do. I chose to use this deck as an example not because it allowed me to correct mistakes in deckbuilding, but because it allows me to show you some different approaches to *Odyssey* sealed. Some choices are obvious (playing green), but others aren't. Until the **Magic** community has had more time to play *Odyssey* sealed, we won't know for sure the relative power of cards within the format and within each deck archetype. I hope to continue this series by looking at other interesting sealed decks that pose difficult deck building questions. If any of you out there have a particularly difficult to build or interesting sealed deck, send it in (jwg@dartmouth.edu) and maybe I'll review it in my next article. And, as always questions and feedback are welcome, but please do not be offended if I can't respond to every email I receive (law school applications take a slightly higher priority than **Magic** right now). I will do my best to respond to as many letters as I can. See you next time.
+This deck is a bit less aggressive than Steve's original build, but what it sacrifices in speed and mana consistency, it makes up for in bonus removal. Some of you out there might disagree with these changes. In fact, I hope that many of you do. I chose to use this deck as an example not because it allowed me to correct mistakes in deckbuilding, but because it allows me to show you some different approaches to *Odyssey* sealed. Some choices are obvious (playing green), but others aren't. Until the **Magic** community has had more time to play *Odyssey* sealed, we won't know for sure the relative power of cards within the format and within each deck archetype. I hope to continue this series by looking at other interesting sealed decks that pose difficult deck building questions. If any of you out there have a particularly difficult to build or interesting sealed deck, send it in (<a href="mailto:" data-archived-email="jwg@dartmouth.edu">jwg@dartmouth.edu</a>) and maybe I'll review it in my next article. And, as always questions and feedback are welcome, but please do not be offended if I can't respond to every email I receive (law school applications take a slightly higher priority than **Magic** right now). I will do my best to respond to as many letters as I can. See you next time.

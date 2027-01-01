@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 The dragons are here!
 
@@ -371,7 +364,7 @@ It's not just Tarkir that looks different in this new world—the world of Stand
 
 **Deadline:** Tuesday, January 13, at 6 p.m. Pacific Time.
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -385,7 +378,7 @@ Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath sh
 
 …and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x [Lightning Bolt](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 The entire list of cards will be out in the [Card Image Gallery](/en/articles/card-image-gallery/2015/01-13-fate-reforged) this week, so I set the deadline to next Tuesday so, if you want to wait, you can take as long as possible to pour through all of the new tools in *Fate Reforged* and make some truly exciting new decks. I, for one, can't wait to see what you come up with!
 

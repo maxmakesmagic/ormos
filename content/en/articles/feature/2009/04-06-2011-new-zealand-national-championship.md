@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-01-21 12:54:34+00'
   template: drupal
   sha256: 47815f98dc54a652b4d70974e418095cba3bfd1f53d760fa68947c0f7fa2a855
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Robert Teirney
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:alan@cantripgames.co.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Alan Hale
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:h3060-re03@accor.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - h3060-re03@accor.com
-  occurrences: 1
+render_recovery: []
 ---
 *Please note – While it was out intention to bring Nationals to Christchurch this year, the considerable damage to the city infrastructure during the recent Earthquake has unfortunately meant we needed to move the location of this marquee event in 2011. It is our strong intention to return to Christchurch in 2012.*
 
@@ -96,7 +75,7 @@ The **Magic: the Gathering** New Zealand National Championship is an invitation-
 
 ### Registration Requirements
 
-Players must have a signed waiver and consent form to compete in New Zealand Nationals. These forms will be available will be available onsite at the event or can be obtained by writing to Robert Teirney
+Players must have a signed waiver and consent form to compete in New Zealand Nationals. These forms will be available will be available onsite at the event or can be obtained by writing to <a href="mailto:" data-archived-email="teirner@hasbro.com">Robert Teirney</a>
 
 Minors (those under 18 years of age) must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
@@ -189,7 +168,7 @@ For any additional information or if you are interested in Judging at this event
 
 In addition to New Zealand Nationals, the weekend will feature an exciting public events program with a wide range of events catering to players of all levels. This will include Last chance qualifiers (LCQ) and Nationals practice events Friday, a Standard Constructed PTQ on Sunday and a host of other fun events that will appeal to players of all levels. Have a friend who is new to the game? Bring them along as there will be learn to play opportunities all weekend. Public event schedule will be linked to this page when available.
 
-Public event Manager is Alan Hale, [Cantrip Games](http://www.cantripgames.co.nz/).
+Public event Manager is <a href="mailto:" data-archived-email="alan@cantripgames.co.nz">Alan Hale</a>, [Cantrip Games](http://www.cantripgames.co.nz/).
 
 *   [Public events schedule](/en/articles/feature/2009/05-13-2011-new-zealand-national-championship-public-events)
 
@@ -201,5 +180,5 @@ Auckland is a visitor’s paradise with a huge range of accommodation options. A
 
 Novotel and Ibis Auckland Ellerslie  
  Phone: +64 9 529 9090  
- Email: h3060-re03@accor.com  
+ Email: <a href="mailto:" data-archived-email="h3060-re03@accor.com">h3060-re03@accor.com</a>\
 [http://www.aucklandnz.com/](http://www.aucklandnz.com/)

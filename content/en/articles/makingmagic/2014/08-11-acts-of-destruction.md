@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:26:32+00'
   template: contentful
   sha256: d2d691b550ac93ab03da1b461acd7643c1750c6751e2fce1fdb4a8c8715027f0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Annihilation Week. In honor of *From the Vault: Annihilation*, this week is dedicated to all things destructive. I thought of various topics to talk about, and in the end, I decided to talk about one of my favorite things—the *Magic* color pie. I am going to spend today's column looking at each color and talk about how it "destroys" things. I often talk about the color pie in general terms, but today I'll be going in depth on one particular aspect.
 
@@ -507,7 +500,7 @@ Watching the World Burn
 
 Whew! That's all (well most, I'm sure I forgot a thing or two) of the "destruction" abilities in each of the colors. Make sure to check out [*From the Vault: Annihilation*](https://web.archive.org/web/20140811000000/https://magic.wizards.com/node/257771) to see some iconic destruction cards from throughout *Magic*'s history.
 
-I'm curious how you felt about today's article, as it was a little more textbook and a little less normal-article. Would you like to see more articles of this type in the future? Let me know either through my email or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
+I'm curious how you felt about today's article, as it was a little more textbook and a little less normal-article. Would you like to see more articles of this type in the future? Let me know either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
 
 Join me next week for my annual State of Design article.
 

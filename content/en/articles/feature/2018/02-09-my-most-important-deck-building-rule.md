@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:35+00'
   template: contentful
   sha256: a8ebb8af89d144dadcc2bae54f51613aee2205e77dd588e08ed8d6d4f74d4225
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 There are a lot of pieces of strategic advice you pick up over time. Some of these pieces are relatively simple: Counter your opponent's card-drawing spells in a control mirror. Play about seventeen lands in your Draft deck. And, of course: [Bolt](https://web.archive.org/web/20180209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) the turn-one [Bird](https://web.archive.org/web/20180209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise).
 
@@ -231,7 +224,7 @@ But where you can, use your mission statement as your guiding light. Follow it, 
 
 Hopefully this was a useful look at deck design you can now take back and use to improve your own decks. I know it has certainly helped me improve mine!
 
-Have any thoughts or questions? I'd love to hear from you! Send me what's on your mind by firing off a [tweet](http://www.twitter.com/gavinverhey), asking me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please) at BeyondBasicsMagic@gmail.com.
+Have any thoughts or questions? I'd love to hear from you! Send me what's on your mind by firing off a [tweet](http://www.twitter.com/gavinverhey), asking me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have fun, and may all your decks now have mission statements!
 

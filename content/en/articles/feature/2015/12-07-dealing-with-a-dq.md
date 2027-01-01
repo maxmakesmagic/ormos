@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-02 11:34:45+00'
   template: drupal
   sha256: 43ee926ed9f3710d3ecd2b40b2452d876929fc870d4ebc832d4a88e9dde64a33
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dci@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Nat Fairbanks*
 
@@ -85,6 +78,6 @@ The next step is to carefully explain to the player your view of their action, a
 
 Most players will react much better than that, and will usually admit their wrongdoing and apologize. It's important not to waiver in your determination to DQ, but certainly acknowledge that their actions post DQ were appropriate. If a judge backs down on a DQ (without a change in facts of the case) then the DQ becomes a watered down penalty. Since there is no more significant penalty an individual judge can hand out, it's vital to keep the DQ as a dreadful penalty. Don't wield it like a club, but a player should understand that they have done a significant wrong when a DQ is handed out, and it has real meaning with you as a judge.
 
-After you have finished dealing with the player the next step is to collect all the notes and material you based your decision on and write an incident report. In addition to the brief description of the DQ in DCI Reporter (assuming you are using it) you should write a much more detailed description of the facts so that it can be reported to the DCI. The DCI may determine that a further investigation is needed, and your report is the first step to making that decision. Without an unbiased, detailed description of the DQ written down as soon as possible it is likely that details will be forgotten. Once you have written up your description you need to send it to the DCI. Someone will contact you if more information is needed, however a good incident report should rarely need follow up from the DCI. Your incident report should be emailed to John Grant at dci@wizards.com or mailed in if you have no email access.
+After you have finished dealing with the player the next step is to collect all the notes and material you based your decision on and write an incident report. In addition to the brief description of the DQ in DCI Reporter (assuming you are using it) you should write a much more detailed description of the facts so that it can be reported to the DCI. The DCI may determine that a further investigation is needed, and your report is the first step to making that decision. Without an unbiased, detailed description of the DQ written down as soon as possible it is likely that details will be forgotten. Once you have written up your description you need to send it to the DCI. Someone will contact you if more information is needed, however a good incident report should rarely need follow up from the DCI. Your incident report should be emailed to John Grant at <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a> or mailed in if you have no email access.
 
 No matter how much you run through a DQ scenario in your head, nothing beats actual experience. The next time you have the chance to work with a more experienced judge be sure to ask them about how they deal with difficult situations, and let them know you are interested in gaining experience. Experience with DQing a player is vital if you want to advance to high levels of certification.

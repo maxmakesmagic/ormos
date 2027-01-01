@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-01 14:43:06+00'
   template: aspx
   sha256: c5a1bf666b9855a335137f26ac2aa4336a41b6d7a462af9f184a0cb9ac636709
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dieter.schoeters@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dieter.schoeters@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/39/91/3991b1709ebde36e1eb5ed37825845680021da8541f5a48945aaafb7c5066478.jpg) 
 
@@ -319,7 +305,7 @@ Temporim Cité Internationale 3\* apartment hotel: 104 apartments
 ### Contact Information
 
 Wizards of the Coast  
- Email: custserv@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
  Telephone: +32.70.233.277 
 
 **Venue Address** 
@@ -330,4 +316,4 @@ Cité Centre de Congrès Lyon
  69463  
  France 
 
-Prize payout information for top 64 finishing players: dieter.schoeters@hasbro.be
+Prize payout information for top 64 finishing players: <a href="mailto:" data-archived-email="dieter.schoeters@hasbro.be">dieter.schoeters@hasbro.be</a>

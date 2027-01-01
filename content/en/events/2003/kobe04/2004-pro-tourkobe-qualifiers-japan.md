@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-03-01 07:42:29+00'
   template: classic_asp
   sha256: 9d2a57b50af81930c9f7b25eb8a884ad5e65d3743eaf347ff0f862a17954a64a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [日本語の案内](/ja/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan)
 
@@ -77,6 +70,6 @@ Players already holding an invitation to Pro Tour—Kobe are prohibited from par
 
 ### Registration Information
 
-Preregistration is required for all Pro Tour—Kobe Qualifier tournaments. Players must register no later than 10 days before the event they wish to participate in. Players may register by contacting Ron Foster, Wizards of the Coast Japan Organized Play Manager, at ron.foster@wizards.com.
+Preregistration is required for all Pro Tour—Kobe Qualifier tournaments. Players must register no later than 10 days before the event they wish to participate in. Players may register by contacting Ron Foster, Wizards of the Coast Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>.
 
 <table><tbody><tr><td><a href="/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan"><b>Event</b></a></td>&#10;<td><a href="/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan"><b>Date</b></a></td>&#10;<td><a href="/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan"><b>Location</b></a></td>&#10;<td><a href="/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan"><b>Address</b></a></td>&#10;<td><a href="/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan"><b>Invites</b></a></td>&#10;</tr>&#10;<tr><td>Hiroshima</td>&#10;<td>2003/12/13</td>&#10;<td>Hiroshima Green Arena</td>&#10;<td>4-1 Motomachi, Naka-ku, Hiroshima-shi, Hiroshima-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Tokyo1</td>&#10;<td>2003/12/13</td>&#10;<td>Zenriren Building</td>&#10;<td>1-36-4 Yoyogi, Shibuya-ku, Tokyo-to</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Nagoya</td>&#10;<td>2003/12/20</td>&#10;<td>Nagoya Waterfront Center</td>&#10;<td>2-1-17 Irifune, Minato-ku, Nagoya-shi, Aichi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Osaka1</td>&#10;<td>2003/12/20</td>&#10;<td>Yodogawa Municipal Center</td>&#10;<td>2-1-5 Nonaka-minami, Yodogawa-ku, Osaka-shi, Osaka-fu</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Sapporo</td>&#10;<td>2003/12/28</td>&#10;<td>Kaderu 2.7</td>&#10;<td>Kita 2-jou Nishi 7, Chuuou-ku, Sapporo-shi, Hokkaido</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Tokyo2</td>&#10;<td>2003/12/28</td>&#10;<td>Zenriren Building</td>&#10;<td>1-36-4 Yoyogi, Shibuya-ku, Tokyo-to</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Shikoku</td>&#10;<td>2004/01/04</td>&#10;<td>Marugame Municipal Hall</td>&#10;<td>2-4-20 Oote-machi, Marugame-shi, Kagawa-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Osaka2</td>&#10;<td>2004/01/10</td>&#10;<td>Nishi-ku Municipal Center</td>&#10;<td>4-2-7 Kita-horie, Nishi-ku, Osaka-shi, Osaka-fu</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Chiba</td>&#10;<td>2004/01/11</td>&#10;<td>Chiba-ken Roudousha Fukushi Center</td>&#10;<td>4-4 Chiba-maki, Chuuou-ku, Chiba-shi, Chiba-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Fukuoka</td>&#10;<td>2004/01/11</td>&#10;<td>Sawara Municipal Center</td>&#10;<td>2-2-1 Momochi, Sawara-ku, Fukuoka-shi, Fukuoka-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Matsumoto</td>&#10;<td>2004/01/11</td>&#10;<td>Nagano-ken Riyou Kaikan</td>&#10;<td>2-5-3 Chuuou, Matsumoto-shi, Nagano-ken</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Tokyo3</td>&#10;<td>2004/01/17</td>&#10;<td>Zenriren Building</td>&#10;<td>1-36-4 Yoyogi, Shibuya-ku, Tokyo-to</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Sendai</td>&#10;<td>2004/01/18</td>&#10;<td>Heanel Sendai</td>&#10;<td>2-12-7 Hon-chou, Aoba-ku, Sendai-shi, Miyagi-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Okayama</td>&#10;<td>2004/01/25</td>&#10;<td>Okayama Orange Hall</td>&#10;<td>15-101 Toiya-chou, Okayama-shi, Okayama-ken</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Kyoto</td>&#10;<td>2004/01/31</td>&#10;<td>Asny Yamashima</td>&#10;<td>92 Takehana Takenokaidou-chou, Yamashima-ku, Kyoto-shi, Kyoto-fu</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Kawasaki</td>&#10;<td>2004/01/31</td>&#10;<td>Epoch Nakahara</td>&#10;<td>6-22-5 Kami-odanaka, Nakahara-ku, Kawasaki-shi, Kanagawa-ken</td>&#10;<td>2</td>&#10;</tr>&#10;</tbody></table>

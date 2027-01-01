@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:53:54+00'
   template: contentful
   sha256: 7651dfb0a2dfc6ae90c1318dc77d84358ab6b630fb50ea76e9ee6429ead444cb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 In February, I introduced you all (well, those of you that don't read my blog) to something known as the Storm Scale. It's used to talk about how likely something, usually a mechanic, is to return to a Standard-legal set. In the first article I examined the [mechanics of *Khans of Tarkir* block](/en/articles/makingmagic/2016/12-20-storm-scale-khans-of-tarkir-block).
 
@@ -777,7 +770,7 @@ I believe we'll do colorless mana as a cost again one day, but not until we find
 
 # Taking the Scale by Storm
 
-That's it for today. As always, I hope you enjoyed my peek at which mechanics we have hopes of seeing again. I'd like to thank Ben Hayes and Mel Li for helping me gather all the data I needed for this article. As always, I'm interested to hear your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's it for today. As always, I hope you enjoyed my peek at which mechanics we have hopes of seeing again. I'd like to thank Ben Hayes and Mel Li for helping me gather all the data I needed for this article. As always, I'm interested to hear your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explore a metaphor about *Magic* I've used for years.
 

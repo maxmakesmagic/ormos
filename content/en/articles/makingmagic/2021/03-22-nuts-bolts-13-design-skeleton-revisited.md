@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2023-10-04 23:48:38+00'
   template: contentful
   sha256: b77beff9fbf01a5c7abc7717f25bef58a0b45b5e8486f37ac4eea7611f11d5a8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 In the first quarter of every year, I write a series called "Nuts & Bolts" where I talk about the nitty-gritty of how to make a *Magic* set. The series is aimed at amateur *Magic* designers, but I hope it's interesting to everyone else as a means to peek behind the curtain and see how exactly we handle the minutiae of the job.
 
@@ -644,7 +637,7 @@ If you find your set needs nonbasic lands, there are several ways to add them to
 
 # Rank and Set File
 
-That is the default design skeleton for common and uncommon. I know today's column was super technical, but I hope it will be a big boon for all the amateur *Magic* designers out there. As always, I'm eager for your feedback on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That is the default design skeleton for common and uncommon. I know today's column was super technical, but I hope it will be a big boon for all the amateur *Magic* designers out there. As always, I'm eager for your feedback on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the start of the design story for *Strixhaven: School of Mages*.
 

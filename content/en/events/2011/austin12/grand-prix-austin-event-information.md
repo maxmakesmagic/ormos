@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-07-02 04:43:35+00'
   template: aspx
   sha256: a2a7e95d7d22752a813b94b5a06d97b933c48e71deacff4cf5a9af39a3c4a046
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/49/a7/49a709340915b982be49cf136a58ffab587dcd219a45a0636cc18d05017f8600.jpg) 
 
@@ -230,7 +223,7 @@ A room block has been reserved at the Hampton Inn next to the Convention Center 
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://legionevents.com/magic/grand-prix-austin-tx)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone: (608) 616-0841 
 
 **Venue Address** 

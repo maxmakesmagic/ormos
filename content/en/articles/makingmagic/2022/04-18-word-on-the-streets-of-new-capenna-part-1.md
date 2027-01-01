@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: f08897cd54bcd3a90acee5d0fd990bcdf9ab62b191ec4789e71de1c4e1752a4b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -324,7 +317,7 @@ Nonetheless, this is the card where things got mucky. Luckily, they figured it o
 
 # *Street* Closing
 
-It was fun diving in deep on just one cycle. As you can see, there are several moving parts and issues to worry about, so while R&D likes adding Charms to sets, they require a lot of work. As always, I'm eager for any feedback on today's column, on the Charms, or on *Streets of New Capenna* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater) ).
+It was fun diving in deep on just one cycle. As you can see, there are several moving parts and issues to worry about, so while R&D likes adding Charms to sets, they require a lot of work. As always, I'm eager for any feedback on today's column, on the Charms, or on *Streets of New Capenna* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater) ).
 
 Join me next week for more *Streets of New Capenna* card-by-card design stories. I promise to talk about cards other than Charms.
 

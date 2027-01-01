@@ -499,13 +499,6 @@ render_recovery:
   labels:
   - Treachery
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tadrianlsullivan@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - adrianlsullivan@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -602,4 +595,4 @@ With all of that said, I'm curious about something mostly different. In a few sh
 See you all next week! 
 
 \- Adrian Sullivan  
-adrianlsullivan@yahoo.com
+<a href="mailto:" data-archived-email="adrianlsullivan@yahoo.com">adrianlsullivan@yahoo.com</a>

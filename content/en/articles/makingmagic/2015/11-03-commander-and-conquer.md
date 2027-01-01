@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:25:04+00'
   template: contentful
   sha256: b5ab8d723e3b914c961a891576957a3a56d2663d612d9c9579b926fd85ec527b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Commander (2015 Edition)* Preview Week. Players on social media have been clamoring for news on this product for months now, so I'm happy for us to finally get a whole week to talk about it. As always, I'm going to focus on the design of the set, but I'm going to pull back a little bit to talk about how the *Commander* product line requires a larger plan. I'm going to walk through many of the key features of the design and, of course, show off a cool preview card (a commander no less).
 
@@ -219,7 +212,7 @@ Myriad accomplished three important things. One, it helped end games, as it coul
 
 # Multiplay's the Thing
 
-That's all I have for today. I hope all of you who have been clamoring for some news about *Commander (2015 Edition)* are happy. As always, I'm interested in hearing your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. I hope all of you who have been clamoring for some news about *Commander (2015 Edition)* are happy. As always, I'm interested in hearing your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 You won't be able to join me next week, as *Magic Online* is taking over the site for a week, but I'll be back the week after with a new mailbag column.
 

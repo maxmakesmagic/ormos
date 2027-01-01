@@ -350,13 +350,6 @@ render_recovery:
   labels:
   - Obliterate
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tk2_miruru@mail.goo.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - k2_miruru@mail.goo.ne.jp
-  occurrences: 1
 ---
 ### 変化したメタゲーム
 
@@ -748,7 +741,7 @@ GP 仙台における Trix の台頭は、 Malka-Death に代表されるダメ�
 
 （文中敬称略） 
 
-この記事に関する質問、意見等ありましたら＜k2\_miruru@mail.goo.ne.jp＞まで。
+この記事に関する質問、意見等ありましたら＜<a href="mailto:" data-archived-email="k2_miruru@mail.goo.ne.jp">k2\_miruru@mail.goo.ne.jp</a>＞まで。
 
 \*\*\*\*\* \*\*\*\*\* \*\*\*\*\* \*\*\*\*\* \*\*\*\*\*
 

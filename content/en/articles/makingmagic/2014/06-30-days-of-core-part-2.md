@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 03:35:52+00'
   template: contentful
   sha256: 14753623ee0f90cede757ea15a0442a08b241519a4366ad0168e0215041ede99
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second and final *Magic 2015* Preview Week. [Last week](/en/articles/makingmagic/2014/06-23-days-of-core-part-1), I introduced you to the design team, showed off a preview card with the returning convoke keyword and explained how the outside-designer cards came to be. But *Magic 2015* has more goodies to talk about and I have another preview card, so I'm back for Part 2. If you haven't read Part 1, I suggest you give it a read, as it's kind of required reading for today's column.
 
@@ -217,7 +210,7 @@ Patient readers, I'd like to introduce you to a little card called Necromancer's
 
 As a Zombie fan, I was quite excited to get to show off this little beauty. Hopefully, some of you can think up fun things to do with it.
 
-Okay, now I think I'm finished. I hope you enjoyed my jaunt through *Magic 2015* design. As always, I want to hear your feedback, whether it's through my email or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
+Okay, now I think I'm finished. I hope you enjoyed my jaunt through *Magic 2015* design. As always, I want to hear your feedback, whether it's through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
 
 Join me next week when I take another pass through *Magic 2015*; this time with lots of card-by-card design stories.
 

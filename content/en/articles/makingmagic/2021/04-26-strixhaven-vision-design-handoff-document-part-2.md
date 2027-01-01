@@ -77,13 +77,6 @@ archive_source:
   template: contentful
   sha256: 61cfe854ed479a86d6f72840d17d39f97f24a473e4b88f570be03751c3260cfa
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -373,7 +366,7 @@ As I mention at the end of all my design handoff articles, this document is just
 
 * * *
 
-And that is the design handoff document for *Strixhaven*. These have proven very popular, so I plan to keep publishing them. As always, I'm eager to hear your feedback on this document, on this column, or on *Strixhaven* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that is the design handoff document for *Strixhaven*. These have proven very popular, so I plan to keep publishing them. As always, I'm eager to hear your feedback on this document, on this column, or on *Strixhaven* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I answer all your questions about *Strixhaven*.
 

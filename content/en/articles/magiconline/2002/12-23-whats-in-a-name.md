@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-04-04 17:04:50+00'
   template: classic_asp
   sha256: 4d281e074d0f95611cd31578a4d1feb8fec82c16f7c0f502d889a564f4729550
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tCasualformat1@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Casualformat1@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Submit Your Ideas For CF1
 
@@ -83,4 +76,4 @@ Casual Format 1 is a Constructed format where you may only have one of any card 
 
 While a great deal of time and effort went into delivering the name "Casual Format 1," we understand that players might like a somewhat more...original name for it. So, we're asking you, the ***Magic** Online* community, to give us your ideas for the final name of Casual Format 1.
 
-Send your suggestions to Casualformat1@wizards.com. We'll collect the names, run them up the flagpole, and then have you vote on the most popular submissions.
+Send your suggestions to <a href="mailto:" data-archived-email="Casualformat1@wizards.com">Casualformat1@wizards.com</a>. We'll collect the names, run them up the flagpole, and then have you vote on the most popular submissions.

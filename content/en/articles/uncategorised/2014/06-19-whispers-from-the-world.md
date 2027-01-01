@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 ---
 In multiplayer games, honesty is not always the best policy.
 
@@ -736,7 +729,7 @@ I'll admit that Selvala isn't as exciting to me as other choices, but I doubt th
 
 However, our time for conspiring on such matters is at an end. This week, I have a question that I'm sure will take flight on its own: **What are the best Angels in Commander, and why?**
 
-*   Feedback via email
+*   Feedback via <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">email</a>
 *   300-word limit to explain which Angels, and why
 *   **Sample decklist is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type (Submissions that don't follow this rule will be ignored.)

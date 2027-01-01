@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Never give up.
 
@@ -207,7 +200,7 @@ Sylvan Offering is a great card for multiplayer games. There is always a chance 
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned/)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

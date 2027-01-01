@@ -49,21 +49,7 @@ archive_source:
   captured_at: '2022-07-03 11:53:08+00'
   template: drupal
   sha256: 52121fb141cada07cd8ed475039ee6248be59e32d4b548a88f7225bb21b89f3a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:banquetes1@hotelimperial.com.mx
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - banquetes1@hotelimperial.com.mx
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:saul@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saul@necrotower.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cf/f1/cff10fa2a8a25ddcc3a9bf6a54b28ec895cc9213408592aae3326c685261281f.jpg)  
 
@@ -277,7 +263,7 @@ A room block has been set up at the Hotel Imperial, one block away from the venu
 
 Please call or email Alejandra Cabrera for more information:  
  Phone: +52 (55) 57.05.49.11 ext.249  
- Email: banquetes1@hotelimperial.com.mx
+ Email: <a href="mailto:" data-archived-email="banquetes1@hotelimperial.com.mx">banquetes1@hotelimperial.com.mx</a>
 
 Travel Information
 
@@ -296,7 +282,7 @@ You can check a [map of the area](https://plus.google.com/106273674873973785681/
 Contact Information
 
 Tournament Organizer: [Grupo Necrotower / Saul Arreola](http://www.necrotower.com/)  
- Email: saul@necrotower.com  
+ Email: <a href="mailto:" data-archived-email="saul@necrotower.com">saul@necrotower.com</a>\
  Phone Number: +52 (55) 53.35.18.88 
 
 **Venue Information**

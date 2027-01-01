@@ -75,13 +75,6 @@ archive_source:
   template: drupal
   sha256: 625d429a83f27a3f4eb1134e9ae14f0cce383c46263a1ad8cc743014be33a09b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -120,7 +113,7 @@ Similar to previous Gauntlet events on *Magic Online*, you played your matches 
 
 We wanted to find a way to highlight the new cards in *Adventures in the Forgotten Realms*, while also leveraging *Magic Online*’s strengths—namely its massive card pool. Creating twelve unique decklists, each with their own playstyles and featuring the twelve Class enchantments from the set, highlights this newfound *Magic Online* agency by mirroring one of the very first choices you make when playing *Dungeons & Dragons*: choosing your class!
 
-We’re always looking for ways to bring you different kinds of sweet experiences, and we hope this new way to play *Magic* brings you joy. You can always let us know your thoughts by emailing magiconlinefeedback@wizards.com or mentioning [@MagicOnline](https://twitter.com/MagicOnline) on Twitter.
+We’re always looking for ways to bring you different kinds of sweet experiences, and we hope this new way to play *Magic* brings you joy. You can always let us know your thoughts by emailing <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a> or mentioning [@MagicOnline](https://twitter.com/MagicOnline) on Twitter.
 
 Thank you for sticking with us, and may you find the class that resonates the most with you!
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-14 05:45:58+00'
   template: drupal
   sha256: 58107ac8caedf6610e04fd8099962bf92c3861dd43513c690294411195d22fb0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Vorthos Week! When I think "Vorthos," I think Mike Linnemann. Mike has been waving the Vorthos flag at GatheringMagic for a long time, and is the image of a Vorthos for many of us who have been reading his work all along. Mike is mostly focused on the art aspect of Vorthos, but he also has his fingers in a variety of projects any Vorthos would love. I thought I would use this week to introduce Mike and his projects to those of you who aren't aware of what he brings to the *Magic* community.
 
@@ -189,7 +182,7 @@ Finally, keep an eye on my Twitter feed; Mike's undefeated IronRoot Chef streak 
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned)  
-mtgseriousfun@gmail.com  
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>\
   
 
  

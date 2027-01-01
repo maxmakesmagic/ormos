@@ -68,20 +68,6 @@ render_recovery:
   - Everflowing Chalice
   - Admonition Angel
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:judge@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/30/18/3018a671714fcc5bf38d16cd0a0eae2c36aac02d6560826bb2a7ae5bc79ce7ce.jpg) 
 
@@ -159,7 +145,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for this event is Sheldon Menery. The judge staff for this event has been finalized. Questions should be directed to judge@pastimes.net.
+ The head judge for this event is Sheldon Menery. The judge staff for this event has been finalized. Questions should be directed to <a href="mailto:" data-archived-email="judge@pastimes.net">judge@pastimes.net</a>.
 
 **Notes**  
  
@@ -270,7 +256,7 @@ For a complete schedule of Public Events, visit [www.pastimes.net](http://www.pa
 
 ### Contact Information
 
-For additional information, email info@pastimes.net.
+For additional information, email <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>.
 
 **Venue Information**  
  Fort Worth Convention Center  

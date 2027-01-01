@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 49d56e46f6230ab845d09ca77eb78b64715dfb2fdc676a06a11aa4e68449a851
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tjcollect@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -246,5 +239,5 @@ A farmboy from Illinois with a gift for sketching, rk post has become one of *Ma
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [TJ Collectibles](http://www.tjcollectibles.com/)  
-**Email:** tjcollect@aol.com  
+**Email:** <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>\
 **Phone:** 508-404-8245

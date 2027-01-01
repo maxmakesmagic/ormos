@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2007-08-07 12:15:55+00'
   template: classic_asp
   sha256: 2d5dd7c7e3d5509e9c0af67b01e12d672ddb8e0461edc928424446c6ecad464f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            magiceurope@hasbro.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiceurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -100,7 +93,7 @@ SAZKA ARENA je nejmodernějším víceúčelovým stánkem pro sport, kulturu, z
 
 **Hráčské fórum:**  
 *Pokud máte jakékoli nápady, příběhy, či vtipy, o které byste se chtěli podělit s ostatními hráči, nebo zde postrádáte něco, o čem byste si chtěli opravdu přečíst, dejte nám prosím vědět. Zároveň se zkuste kouknout na [Olivierův koutek](https://web.archive.org/web/20070102131550/http://www.wizards.com/default.asp?x=events/olivierscorner/main) kde můžete najít zajímavé příběhy o známých i méně známých hráčích.  
- Můžete nás též kontaktovat na adrese: magiceurope@hasbro.be*
+ Můžete nás též kontaktovat na adrese: <a href="mailto:" data-archived-email="magiceurope@hasbro.be">magiceurope@hasbro.be</a>*
 
   
 ![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

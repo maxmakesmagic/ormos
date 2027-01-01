@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:42+00'
   template: contentful
   sha256: 7ec25bbea090c0e01e60e1408d1fb13306e9ec72fe2de0af3cc2b0bf2d9319bd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Back in January of 2005, I wrote an article called "[A Few Words with R&D](/en/articles/makingmagic/2005/01-24-a-few-words-from-r-d)" where I shared a bunch of R&D slang with my readers. Recently, I stumbled upon the article and realized how much has changed with R&D slang since I wrote that article eleven years ago, so I've decided to write an updated version with a whole bunch of new slang.
 
@@ -317,7 +310,7 @@ Characteristic creatures are not found in every block but are meant to exist mor
 
 # Slang Ten (Well, Actually a Lot More Than That)
 
-That's all the time I have for today. I didn't hit all the slang, and I was a bit more focused on the design-centric slang as that's what I come into contact every day. As always, I'm curious to hear your thoughts on today's article. You can write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+That's all the time I have for today. I didn't hit all the slang, and I was a bit more focused on the design-centric slang as that's what I come into contact every day. As always, I'm curious to hear your thoughts on today's article. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I get into some fights. Until then, may you have fun with R&D slang.
 

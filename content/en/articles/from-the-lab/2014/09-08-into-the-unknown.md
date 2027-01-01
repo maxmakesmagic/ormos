@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgcannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcannon@gmail.com
-  occurrences: 1
 ---
 *Khans of Tarkir* is fast approaching, and we're starting to get a glimpse of what the set is all about: five warring clans, five unique mechanics, and a reverence for five different aspects of the ancient dragons. However, not everything in this world is divided by clan. Some things exist that are beyond the lines in the sand drawn by greedy khans.
 
@@ -245,7 +238,7 @@ Now, as we look toward the release of *Khans of Tarkir*, I have a challenge for 
 
 The challenge will be open for two weeks, starting today, and at some point in future weeks I'll highlight a few of my favorite submissions here in the column. Now, a few technical notes.
 
-*   All decks should be sent in to mtgcannon@gmail.com.
+*   All decks should be sent in to <a href="mailto:" data-archived-email="mtgcannon@gmail.com">mtgcannon@gmail.com</a>.
 *   Decks should be formatted with one card per line with just the numeric quantity and the name of the card. No "2x," etc. Do not separate cards by type.
 *   Please include a name that I can use in the article if your submission is chosen, as well as a description of the deck.
 

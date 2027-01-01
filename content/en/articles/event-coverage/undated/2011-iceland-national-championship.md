@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:32:36+00'
   template: aspx
   sha256: 831a76f1747aa3f50b1dce896a8470e77274e52ab83ac9bf70bafcad46a6589b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:unnsteinnb@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - unnsteinnb@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 18 September 2011  
 **Location**: Pegasus Oyuncak, Ihlamurdere Caddesi Mısırlıbahce Sokak No:3/A Besiktas  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Iceland Championship is open to all citizens or per
 
 ### Contact information
 
-**Email**: unnsteinnb@gmail.com
+**Email**: <a href="mailto:" data-archived-email="unnsteinnb@gmail.com">unnsteinnb@gmail.com</a>
 
 ### Format
 

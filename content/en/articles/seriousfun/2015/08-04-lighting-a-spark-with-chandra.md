@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to Chandra Week! This is the week where I convince you that [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh) is worth playing in your decks. I'm going to show you that flipping Chandra, while nowhere near as easy as [Liliana, Heretical Healer](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Heretical+Healer), is still pretty straightforward. Then I'm going to show you the true multiplayer power of [Chandra, Roaring Flame](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Roaring+Flame). Let's get to it!
 
@@ -196,7 +189,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

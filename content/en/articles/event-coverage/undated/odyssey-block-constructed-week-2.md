@@ -504,13 +504,6 @@ render_recovery:
   labels:
   - Terravore
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -661,4 +654,4 @@ Can any combo decks work in this format? There are a few cards that are worth lo
 *   Nefarious Lich and Confessor - cycle through your library to find... what?
 *   Balancing Act, Terravore, sac lands - This deck works in Standard. Can it work in block?
 
-Please email deck lists, testing results and ideas to me at ashv80@hotmail.com. I would also like to encourage you to post your ideas and discuss mine on the message boards linked to at the bottom of this article.
+Please email deck lists, testing results and ideas to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>. I would also like to encourage you to post your ideas and discuss mine on the message boards linked to at the bottom of this article.

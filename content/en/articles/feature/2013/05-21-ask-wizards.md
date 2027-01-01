@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-01-24 06:18:39+00'
   template: drupal
   sha256: e1f2195730f5e4cb04e08f2fda06a462849226ce2fb99bac1074cf4a77c5421b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
  **Q: Which maze runner finished the Implicit Maze in first? And what is the reward for finishing the maze?  
  —Matthias** 

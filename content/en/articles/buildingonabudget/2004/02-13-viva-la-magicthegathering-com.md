@@ -301,13 +301,6 @@ render_recovery:
   labels:
   - Cabal Interrogator
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -383,7 +376,7 @@ Until next time, tap to prevent 1.
 
 \- Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
  NateHeiss on ***Magic** Online*
 
 \*Note that sometimes this series of articles actually makes the cards in them go up in price, so please don't hurt me if the deck costs a little more than 30 tickets after a few days.

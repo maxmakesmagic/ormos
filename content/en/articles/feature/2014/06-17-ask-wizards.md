@@ -50,16 +50,9 @@ archive_source:
   captured_at: '2022-01-26 08:13:21+00'
   template: drupal
   sha256: 8a4d51b9825b7e611c4551443712886f2eea0b8308b3c031928b998720c36682
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
  **Q: How can I get my question answered?**
 

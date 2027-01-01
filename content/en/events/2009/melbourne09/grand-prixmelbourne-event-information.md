@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2013-07-02 05:54:37+00'
   template: aspx
   sha256: 552fe4239baedcf84c29c9f06fdf265ab7ddc202b382ba2503b042c53ccf337f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/62/bd/62bdd2eb88d6386eb5a810e0159eeef21ae6609235e5046c8221fd2663672cdb.jpg) 
 
@@ -131,7 +124,7 @@ The main tournament at Grand Prix–Melbourne is open to **Magic** players of al
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix-Melbourne is L4 Mark Brown. If you wish to volunteer as a judge at Grand Prix-Melbourne, please contact Robert Teirney at teirner@hasbro.com.
+ The Head Judge for Grand Prix-Melbourne is L4 Mark Brown. If you wish to volunteer as a judge at Grand Prix-Melbourne, please contact Robert Teirney at <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>.
 
 **Notes**  
  

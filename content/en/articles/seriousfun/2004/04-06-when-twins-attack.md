@@ -374,13 +374,6 @@ render_recovery:
   labels:
   - Orim's Thunder
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 ### Two combat-ready cards you may be overlooking
 
@@ -432,4 +425,4 @@ This is a deck where holding mana open is really important. The threat of instan
 
 I'll say it again – because of the dominance of artifacts in this block, I believe casual players will be coming back to *Mirrodin*, *Darksteel*, and (I'm guessing) *Fifth Dawn* for some time. They'll always fit in just about any color deck, and even the low-key cards we've seen today have something to offer the intrepid deckbuilder.
 
-*You may contact Anthony at seriousfun@wizards.com. Anthony loves to hear back from his readers, but cannot provide deck help, no matter how obscure the card.*
+*You may contact Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Anthony loves to hear back from his readers, but cannot provide deck help, no matter how obscure the card.*

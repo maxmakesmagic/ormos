@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 8
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 Ahhhh. Take a whiff of the air. It smells like…the past. The sulfur is fresher and there's a hint of dragons.
 
@@ -686,7 +679,7 @@ Pick one of these archetypes, try and make the best build you can, and let's see
 
 **Deadline:** Monday, January 19 at 6 p.m. Pacific Time.
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -700,7 +693,7 @@ Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath sh
 
 …and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x [Lightning Bolt](https://web.archive.org/web/20150113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-**Please send your decks to** reconstructeddecks@gmail.com**.**
+**Please send your decks to** <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>**.**
 
 I'm excited to see how this goes! It's a fun chance to see deck building evolve: someone starts with an initial idea, I make some comments on it, you tweak it, and then I look at your modifications in depth. In some sense it's like a deck building version of the [telephone game](http://en.wikipedia.org/wiki/Chinese_whispers), but more interestingly it's a way to see how decks get tuned over time. Have fun with it!
 

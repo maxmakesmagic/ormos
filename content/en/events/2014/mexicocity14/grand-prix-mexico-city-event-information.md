@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-06-01 06:47:49+00'
   template: aspx
   sha256: 58dcb607fd0997f398ddba4058166a41d0f46659272018225e4dfd2dc8e0cfed
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:banquetes1@hotelimperial.com.mx
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - banquetes1@hotelimperial.com.mx
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:saul@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saul@necrotower.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cf/f1/cff10fa2a8a25ddcc3a9bf6a54b28ec895cc9213408592aae3326c685261281f.jpg) 
 
@@ -252,7 +238,7 @@ Lucas Graciano and rk post will be our special guests for this event. They will 
 
  
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Hotel Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> A room block has been set up at the Hotel Imperial, one block away from the venue.<br> The rate for a double room is: $960 pesos per night, taxes included. </p>&#10;                  <p> Please call or email Alejandra Cabrera for more information:<br> Phone: +52 (55) 57.05.49.11 ext.249 <br> Email: <a>banquetes1@hotelimperial.com.mx</a></p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Hotel Information</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> A room block has been set up at the Hotel Imperial, one block away from the venue.<br> The rate for a double room is: $960 pesos per night, taxes included. </p>&#10;                  <p> Please call or email Alejandra Cabrera for more information:<br> Phone: +52 (55) 57.05.49.11 ext.249 <br> Email: <a href="mailto:" data-archived-email="banquetes1@hotelimperial.com.mx">banquetes1@hotelimperial.com.mx</a></p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Travel Information
 
@@ -273,7 +259,7 @@ You can check a [map of the area](https://plus.google.com/106273674873973785681/
 ### Contact Information
 
 Tournament Organizer: [Grupo Necrotower / Saul Arreola](http://www.necrotower.com/)  
- Email: saul@necrotower.com  
+ Email: <a href="mailto:" data-archived-email="saul@necrotower.com">saul@necrotower.com</a>\
  Phone Number: +52 (55) 53.35.18.88 
 
 **Venue Information**

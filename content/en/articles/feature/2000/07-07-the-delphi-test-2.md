@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-06-28 06:36:45+00'
   template: drupal
   sha256: 1234393dd2e3c42b728bd2cd19b78c0e4256784744a37d7c1de2172dc6b31866
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Kastberg@Vip.Cybercity.dk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kastberg@Vip.Cybercity.dk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Delphi_Group@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Delphi_Group@hotmail.com
-  occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:Kastberg@vip.cybercity.dk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kastberg@vip.cybercity.dk
-  occurrences: 3
+render_recovery: []
 ---
 *Michael Kastberg*
 
@@ -89,7 +68,7 @@ render_recovery:
 
 Michael Kastberg, Delphi Test Project Manager  
  Certified Level III Judge, Denmark  
-Kastberg@Vip.Cybercity.dk
+<a href="mailto:" data-archived-email="Kastberg@Vip.Cybercity.dk">Kastberg@Vip.Cybercity.dk</a>
 
 Copyright (c) 2000 Michael Kastberg. All rights reserved. This test may be freely distributed but is for personal use only. Any public use of this test requires the express written consent of the author. This test may not be sold or included in any compilation (book, magazine, disk, CD-ROM, or otherwise) that is for sale without the express written consent of the author. It may also not be a part of any official test without the express written consent of the author.
 
@@ -99,7 +78,7 @@ Wizards of the Coast(r) and Magic: The Gathering(r) are registered trademarks of
 
 The Delphi Group has created this test as a learning tool for Magic: the Gathering players and judges everywhere. If the Delphi test helped you play Magic: the Gathering better or helped you pass a judge exam, then we want to know!
 
-E-mail the Delphi\_Group at: Delphi\_Group@hotmail.com Answers will be forwarded on requests to: Delphi\_Group@hotmail.com or Kastberg@vip.cybercity.dk.  
+E-mail the Delphi\_Group at: <a href="mailto:" data-archived-email="Delphi_Group@hotmail.com">Delphi\_Group@hotmail.com</a> Answers will be forwarded on requests to: <a href="mailto:" data-archived-email="Delphi_Group@hotmail.com">Delphi\_Group@hotmail.com</a> or <a href="mailto:" data-archived-email="Kastberg@vip.cybercity.dk">Kastberg@vip.cybercity.dk</a>.\
  Finally, a big Thank You to:  
  Paul Barclay, Russell Bulmer, John Carter, Laurie Cheers, and Ingo Warnke (the Delphi Group) for their assistance in creating this test. Their help was invaluable.
 
@@ -1265,10 +1244,10 @@ Replenish (3W, Sorcery)
      > **d)** 9
      > **e)** There is no way to determine an answer with the information provided.
 
-Answer keys will be forwarded on requests to: Delphi\_Group@hotmail.com or Kastberg@vip.cybercity.dk  
+Answer keys will be forwarded on requests to: <a href="mailto:" data-archived-email="Delphi_Group@hotmail.com">Delphi\_Group@hotmail.com</a> or <a href="mailto:" data-archived-email="Kastberg@vip.cybercity.dk">Kastberg@vip.cybercity.dk</a>\
  Delphi 2 has been brought to you by:  
  Michael Kastberg  
-Kastberg@vip.cybercity.dk  
+<a href="mailto:" data-archived-email="Kastberg@vip.cybercity.dk">Kastberg@vip.cybercity.dk</a>\
  The Delphi Group  
  Paul Barclay, Russell Bulmer, John Carter, Laurie Cheers, and Ingo Warnke  
-Delphi\_Group@hotmail.com
+<a href="mailto:" data-archived-email="Delphi_Group@hotmail.com">Delphi\_Group@hotmail.com</a>

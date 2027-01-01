@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:34+00'
   template: contentful
   sha256: dbc4acef4203fecd230df77cf1a64a5f29dd9a90ee5aa288d0c1aaabbda04d4f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Most often when I talk about *Magic* design, it's from the vantage point of creating a single set. Today's article is pulling back the camera a bit further to show how we create not a single set, but a larger canvas, in this case, the Bolas Arc (aka, the three years of sets that were the latest Nicol Bolas–focused story—from *Kaladesh* through *War of the Spark*). I'm choosing the Bolas Arc for a few reasons. One, we chose the Planes/sets for it all in one sitting, so I can walk through how we thought about how sets interact with one another. Two, as *War of the Spark* came out earlier this year, it allows me to talk about all the components since they're all now public. Three, it went through a bunch of interesting changes along the way, which makes for a cool story.
 
@@ -228,7 +221,7 @@ Block #6: Planeswalker War (on Ravnica)
 
 Anyway, we had our rough list. The next task was to kick the wheels and make sure that all our choices would add up to a successful total package for us to shop around the building. This meant that the Creative team had to ensure each Plane had enough to build a world around, and I had the task of making sure that each world had an overall mechanical identity. Block #5? No problem. Block #3? I'd have to think about it.
 
-We're out of time for today, so our story will continue next week. I'm curious how you're enjoying this look at a different part of the process. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+We're out of time for today, so our story will continue next week. I'm curious how you're enjoying this look at a different part of the process. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 16
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 *Khans of Tarkir* is finally here!
 
@@ -1062,7 +1055,7 @@ Ah, the first look at a reader's deck in post-*Khans of Tarkir* Standard is in t
 **Restrictions:** None!  
 **Deadline:** September 22, at 6 p.m. Pacific Time
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -1075,7 +1068,7 @@ YOURNAME'S DECKLIST
 
 ...and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x [Lightning Bolt](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 I hope you enjoyed this take on Tarkir! If you align yourself with the Jeskai, perhaps try and find some of the cards for it at [this weekend's Prerelease](/en/articles/feature/2014/09-15-khans-of-tarkir-prerelease-primer). If you have any feedback on this article at all, be sure to send me a [tweet](https://twitter.com/@GavinVerhey) or ask me a question on [Tumblr](http://gavinverhey.tumblr.com/) and I'll be sure to take a look!
 

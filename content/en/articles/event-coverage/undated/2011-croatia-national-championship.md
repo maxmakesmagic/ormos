@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:32:54+00'
   template: aspx
   sha256: cb9bcf0678f5b530721fdd33cc196724e2b22d3d05f75a95ec876f6de200bd0f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:ivan.petkovic@cromtg.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ivan.petkovic@cromtg.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 27-28 August, 2011  
 **Event Location**: Carta Magica  
@@ -101,7 +94,7 @@ TBA, Please check [www.cromtg.com](http://www.cromtg.com/) for details.
 ### Contact information
 
 Telephone: 00385992441253  
- Email: ivan.petkovic@cromtg.com  
+ Email: <a href="mailto:" data-archived-email="ivan.petkovic@cromtg.com">ivan.petkovic@cromtg.com</a>\
  Website: [www.cromtg.com](http://www.cromtg.com/)
 
 ### Public Events

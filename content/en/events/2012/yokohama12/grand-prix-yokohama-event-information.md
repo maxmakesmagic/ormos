@@ -85,13 +85,6 @@ render_recovery:
   - Mirran Crusader
   - Garruk Relentless
   occurrences: 36
-- code: unsupported_link
-  element: a
-  target: mailto:shiro.wakayama@hareruyamtg.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - shiro.wakayama@hareruyamtg.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/5c/36/5c36bb059320f77b6d93533e99a269fa2b887b6d5a860732e7a600864962d71a.jpg) 
 
@@ -268,7 +261,7 @@ Yokohama is located approximately 30 minutes south of Tokyo, and is connected by
 ### Contact Information
 
 Grand Prix Yokohama is sponsored by GoodGames Inc., owners of CARDSHOP HARERUYA  
- Email: shiro.wakayama@hareruyamtg.com  
+ Email: <a href="mailto:" data-archived-email="shiro.wakayama@hareruyamtg.com">shiro.wakayama@hareruyamtg.com</a>\
  Phone: 03-6233-9444
 
 **Venue Address** 

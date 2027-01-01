@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:50+00'
   template: contentful
   sha256: 3cce8c59ac6c7471badf920c347be573b6dc0b9279115bf41250f018942e4f51
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Every *Magic* set is full of new cards and abilities to discover—and *Amonkhet* brings a bounty of exciting new riches to try.
 
@@ -165,7 +158,7 @@ You can expect Spring to Mind, and many of its aftermath brethren, to be powerho
 
 After all, in the world of Amonkhet, you're going to need all the help you can get to survive all Five Trials.
 
-If you have any comments or questions at all, please send them my way! It's always great to hear from you. I can be reached on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email (in English, please) to BeyondBasicsMagic@gmail.com.
+If you have any comments or questions at all, please send them my way! It's always great to hear from you. I can be reached on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email (in English, please) to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I hope you enjoyed this advance look at Spring to Mind and *Amonkhet*! Be sure to look ahead to try and find a [Prerelease near you](https://web.archive.org/web/20170413000000/http://locator.wizards.com/) to go check out the set in person.
 

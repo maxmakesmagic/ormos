@@ -548,13 +548,6 @@ render_recovery:
   labels:
   - Rancor
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Angelic[Curator')
@@ -706,4 +699,4 @@ It’s good to see Wizards give this kind of longer-term support for double stri
 
 * * *
 
-*You may email Anthony at seriousfun@wizards.com. Regrettably, Anthony cannot help readers with their decks. But he can tell you this: don’t try to equip an Angelic Curator!*
+*You may email Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Regrettably, Anthony cannot help readers with their decks. But he can tell you this: don’t try to equip an Angelic Curator!*

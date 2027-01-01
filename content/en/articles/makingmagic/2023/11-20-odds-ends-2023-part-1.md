@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: d4bdd23583b4630f4e6da1dcd8404027cc14cba6135dddeae3cb9ab29e73977e
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -201,7 +194,7 @@ Changing the word for the card type doesn't change how we feel about the card ty
 
 ## "Answer Me This"
 
-That's all the time I have for today. As always, if you have any feedback on today's column or on any of my answers, feel free to email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, if you have any feedback on today's column or on any of my answers, feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of this column.
 

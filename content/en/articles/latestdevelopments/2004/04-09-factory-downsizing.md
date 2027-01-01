@@ -366,13 +366,6 @@ render_recovery:
   labels:
   - March of the Machines
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tlatestdevelopments@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -518,6 +511,6 @@ It's interesting that all the allied pairs ranked above all the enemy pairs. I s
 
 * * *
 
-*Aaron may be reached at latestdevelopments@wizards.com.*
+*Aaron may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*
 
 \*: Check out Philip Stanton's excellent current [Type 1 metagame breakdown](https://web.archive.org/web/20040409000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/expandnews.php?Article=7054&origin=mtgcom_daily_af9) on StarCityGames for an in-depth look at what the "biggest format" looks like.

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 18:39:30+00'
   template: drupal
   sha256: 4a761c8f374f0df3c2037f84dc6a148895708d4c76601392cc6910a60b1603ac
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dave@twctournaments.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dave@twctournaments.com
-  occurrences: 1
+render_recovery: []
 ---
 *Dave Taylor*
 
@@ -125,4 +118,4 @@ Other problems that may occur, such as deck list problems, I believe should be h
 
 I hope this article is enlightening to people that wish to become Judges or those of you that mentor and help younger or less experienced Judges. Many of the philosophies in this article are based on my experiences as a player and my new recent experiences as a Judge, both at larger events and smaller events, as well as even online. Other philosophies come from other articles on the Judge website that I've read over the past year as well as Dorian Anders from Philadelphia.
 
-If you'd like to discuss some of these points with me, or have more suggestions that I can add, feel free to email me at dave@twctournaments.com. I'd appreciate hearing from other Judges on these points.
+If you'd like to discuss some of these points with me, or have more suggestions that I can add, feel free to email me at <a href="mailto:" data-archived-email="dave@twctournaments.com">dave@twctournaments.com</a>. I'd appreciate hearing from other Judges on these points.

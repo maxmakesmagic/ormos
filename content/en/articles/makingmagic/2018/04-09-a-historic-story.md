@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:41:30+00'
   template: contentful
   sha256: 38e7e98a4595d80af17e0e5c105f1fb0b4960b78cead2195d9ebe0cf0d7844a3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 In design, sometimes things go easily, and sometimes they don't. Today's article is about an example of the latter, a mechanic that was on the verge of being removed from *Dominaria* for almost all of set design and the lengthy steps I took to save it. It's finally time for me to tell the historic story of the historic mechanic. Also, I have a preview card to show off that'll trigger your historic payoffs, a legendary character that I co-created (along with Michael Ryan).
 
@@ -219,7 +212,7 @@ Click below to meet Multani, Yavimaya's Avatar.
 
 ![](https://media.wizards.com/2018/dom/en_auISUzvrw8.png)
 
-I hope you enjoyed today's article. I don't always go in depth on a single mechanic as much as I did in this one, so I hope you all enjoyed it. As always, I'm eager to hear your feedback not just on today's article but also on the historic mechanic. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed today's article. I don't always go in depth on a single mechanic as much as I did in this one, so I hope you all enjoyed it. As always, I'm eager to hear your feedback not just on today's article but also on the historic mechanic. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start sharing some *Dominaria* card-by-card design stories.
 

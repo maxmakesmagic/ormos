@@ -34,98 +34,7 @@ archive_source:
   captured_at: '2010-01-06 18:31:18+00'
   template: aspx
   sha256: 0ae0d0c9f8386d2b92421dd8cd2b07cf98b07e1ce8d3bc0feb4ff0c070ebbb3a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:infinity@chariot.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:michael@qldpe.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:glenn@mindgamesalbury.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dubbo_mtg@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ralphey@mtgmelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:scott_paisley@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:lindsayheming@optusnet.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:xparea52gw@ellisonhawker.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ksammut@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:james@gameplayer.co.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:genis@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:chris@nzmagic.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:bigbaddadnz@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -172,4 +81,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Country</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>City</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>TO</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Date</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Venue</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Address</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Phone </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Email</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Adelaide</td>&#10;    <td>Lee Copus</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Infinity Games</td>&#10;    <td>92 Currie St, Adelaide</td>&#10;    <td>(08) 8410 2404</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Brisbane</td>&#10;    <td>Mike Puccini</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Wooloongabba Bridge Club</td>&#10;    <td>67 Ipswich Rd, Brisbanne</td>&#10;    <td>0424 585 701</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Canberra</td>&#10;    <td>Glenn Doyle</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>ANU John Deadman Room</td>&#10;    <td>Canberra</td>&#10;    <td>(02) 6248 7722</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Dubbo</td>&#10;    <td>Angus Foster</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Dubbo RSL</td>&#10;    <td>Cnr Brisbane &amp; Wingewarra Sts, Dubbo</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Melbourne</td>&#10;    <td>Russell Alphey</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Melbourne High School </td>&#10;    <td>corner of Chapel Street and Alexandra Ave, South Yarra</td>&#10;    <td>(03) 96700102</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Perth</td>&#10;    <td>Scott Paisley</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Stadium Sports Bar Function Room</td>&#10;    <td>1120 Albany Highway, Bentley</td>&#10;    <td>0431 895 475</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Sydney</td>&#10;    <td>Lindsay Heming</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Good Games Burwood</td>&#10;    <td>96 Shaftsbury Rd, Burwood</td>&#10;    <td>0423 311 178</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Tasmania</td>&#10;    <td>Heath </td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Mid City Hotel</td>&#10;    <td>cnr Elizabeth &amp; Bathurst St, Hobart</td>&#10;    <td>(03) 6234 2465</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Townsville</td>&#10;    <td>Kerry Sammut</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Wulguru Community Centre</td>&#10;    <td>14 Edison St Wulguru</td>&#10;    <td>(07) 47792408</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Auckland</td>&#10;    <td>James White</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Parnell Conference Centre</td>&#10;    <td>545 Parnell Rd, Parnell Auckland</td>&#10;    <td> 021 42 6366</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Wellington</td>&#10;    <td>Gene Brumby</td>&#10;    <td>Sunday may 17</td>&#10;    <td>Turnbull House</td>&#10;    <td>11 Bowen St, CBD Wellington</td>&#10;    <td> 021 259 4849</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Christchurch</td>&#10;    <td>Chris Williams</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Wizards Retreat</td>&#10;    <td>Nova Place, Christchurch.</td>&#10;    <td> 021 164 4561</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Hamilton</td>&#10;    <td>Dave Williams</td>&#10;    <td>Sunday May 17</td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td>027 44 84877</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Country</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>City</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>TO</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Date</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Venue</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Address</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Phone </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009">&#10;        <b>Email</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Adelaide</td>&#10;    <td>Lee Copus</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Infinity Games</td>&#10;    <td>92 Currie St, Adelaide</td>&#10;    <td>(08) 8410 2404</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="infinity@chariot.net.au">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Brisbane</td>&#10;    <td>Mike Puccini</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Wooloongabba Bridge Club</td>&#10;    <td>67 Ipswich Rd, Brisbanne</td>&#10;    <td>0424 585 701</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="michael@qldpe.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Canberra</td>&#10;    <td>Glenn Doyle</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>ANU John Deadman Room</td>&#10;    <td>Canberra</td>&#10;    <td>(02) 6248 7722</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="glenn@mindgamesalbury.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Dubbo</td>&#10;    <td>Angus Foster</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Dubbo RSL</td>&#10;    <td>Cnr Brisbane &amp; Wingewarra Sts, Dubbo</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dubbo_mtg@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Melbourne</td>&#10;    <td>Russell Alphey</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Melbourne High School </td>&#10;    <td>corner of Chapel Street and Alexandra Ave, South Yarra</td>&#10;    <td>(03) 96700102</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ralphey@mtgmelb.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Perth</td>&#10;    <td>Scott Paisley</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Stadium Sports Bar Function Room</td>&#10;    <td>1120 Albany Highway, Bentley</td>&#10;    <td>0431 895 475</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="scott_paisley@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Sydney</td>&#10;    <td>Lindsay Heming</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Good Games Burwood</td>&#10;    <td>96 Shaftsbury Rd, Burwood</td>&#10;    <td>0423 311 178</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="lindsayheming@optusnet.com.au">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Tasmania</td>&#10;    <td>Heath </td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Mid City Hotel</td>&#10;    <td>cnr Elizabeth &amp; Bathurst St, Hobart</td>&#10;    <td>(03) 6234 2465</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="xparea52gw@ellisonhawker.com.au">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>AU</td>&#10;    <td>Townsville</td>&#10;    <td>Kerry Sammut</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Wulguru Community Centre</td>&#10;    <td>14 Edison St Wulguru</td>&#10;    <td>(07) 47792408</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ksammut@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Auckland</td>&#10;    <td>James White</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Parnell Conference Centre</td>&#10;    <td>545 Parnell Rd, Parnell Auckland</td>&#10;    <td> 021 42 6366</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="james@gameplayer.co.nz">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Wellington</td>&#10;    <td>Gene Brumby</td>&#10;    <td>Sunday may 17</td>&#10;    <td>Turnbull House</td>&#10;    <td>11 Bowen St, CBD Wellington</td>&#10;    <td> 021 259 4849</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="genis@paradise.net.nz">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Christchurch</td>&#10;    <td>Chris Williams</td>&#10;    <td>Saturday May 16.</td>&#10;    <td>Wizards Retreat</td>&#10;    <td>Nova Place, Christchurch.</td>&#10;    <td> 021 164 4561</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="chris@nzmagic.net.nz">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>NZ</td>&#10;    <td>Hamilton</td>&#10;    <td>Dave Williams</td>&#10;    <td>Sunday May 17</td>&#10;    <td> </td>&#10;    <td> </td>&#10;    <td>027 44 84877</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="bigbaddadnz@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

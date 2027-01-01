@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-06 05:42:38+00'
   template: aspx
   sha256: 7fc5bfa9329ae3838a6da9988deba0ab0dbb380851d9695a6b7e0463be44867d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:nick@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nick@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f6/06/f60654325d0a3f92a60b938ee30bf9fb823834fdfd3ce9ecf820b09d1037052c.jpg) 
 
@@ -159,7 +145,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- If you are interested in being on staff for this event, please email nick@pastimes.net.
+ If you are interested in being on staff for this event, please email <a href="mailto:" data-archived-email="nick@pastimes.net">nick@pastimes.net</a>.
 
 * * *
 
@@ -238,7 +224,7 @@ Information coming soon.
 ### Contact Information
 
 Tournament Organizer: [Pastimes](http://www.pastimes.net/)  
- Email: info@pastimes.net
+ Email: <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>
 
 **Venue Address** 
 

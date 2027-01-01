@@ -634,13 +634,6 @@ render_recovery:
   labels:
   - Nantuko Shade
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
 ---
 *Counterspell* it is. After utterly demolishing Fact or Fiction (and Impulse, which barely registered a blip next to the two more powerful spells), it’s obvious why people wanted to see the Counterspell: power and nostalgia. Counterspell is out of *Eighth Edition*; it’s one of the hottest topics in **Magic** right now. This is quite possibly the largest upheaval in the core set since Revised, which took out Black Lotus, Ancestral Recall and the other power cards. The last major shift close to this magnitude was the release of *Seventh Edition*, which rotated out Armageddon, white weenie’s most powerful spell. As with the loss of ‘Geddon, the loss of Counterspell will cause immediate and major shifts in the metagame that will change the landscape of Standard.
 
@@ -704,6 +697,6 @@ Counterspell was always a cut above its variants. Now, in an environment without
 
 Which card do you think should be the next All-Time MVP? Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don’t worry; we’ll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Mother of Runes<br><figure class="card-frame"><a><img alt="Mother of Runes" src="https://i.ormos.uk/eb/0b/eb0b9db782c872a40bdb8deeb8577d4ecb16efbe82a0ae3d7d416cb6854fd2a1.jpg"></a></figure><br>Ramosian Sergeant<br><figure class="card-frame"><a><img alt="Ramosian Sergeant" src="https://i.ormos.uk/b4/6b/b46bb14699e51aa9d14c83a73ddc048b7f077fc33f94af47aaf675e80d373609.jpg"></a></figure><br>Savannah Lions<br><figure class="card-frame"><a><img alt="Savannah Lions" src="https://i.ormos.uk/6c/c2/6cc2068b4ee5375e881d453762298001e49f3087508adcd0e0c7b634ba43457b.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

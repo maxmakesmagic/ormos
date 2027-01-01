@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-06-23 20:18:56+00'
   template: aspx
   sha256: 9446990ed56615ac4913004447f9820714c6a5c70a993d8a892ec4231ecd862c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:op@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - op@starcitygames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpmia13/gp_miami_wide.jpg) 
 
@@ -274,7 +267,7 @@ Visit [magicgp.com](http://www.magicgp.com/) for travel information.
 ### Contact Information
 
 Tournament Organizer: [StarCityGames.com](http://www.magicgp.com/)  
- Email: op@starcitygames.com  
+ Email: <a href="mailto:" data-archived-email="op@starcitygames.com">op@starcitygames.com</a>\
  Phone: 540.767.4263 x280 
 
 **Venue Address**

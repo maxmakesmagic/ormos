@@ -42,87 +42,10 @@ archive_source:
   captured_at: '2005-04-04 04:16:10+00'
   template: classic_asp
   sha256: f602b1732597bf2d537fe5b04c2f27fb467cb743e59f254ad06103ca3c5163a3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tplay@thegamesclub.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - play@thegamesclub.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkevins@uk-gamers.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kevins@uk-gamers.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjim@gamersrealm.ie"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jim@gamersrealm.ie
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmrbunny@dial.pipex.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mrbunny@dial.pipex.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\taltrinchamgamers@supanet.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - altrinchamgamers@supanet.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tStephen.Avann@synectics-solutions.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Stephen.Avann@synectics-solutions.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ta.green24@ntlworld.com "
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - a.green24@ntlworld.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbill@magicmon.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bill@magicmon.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\t info@theplaceforgames.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@theplaceforgames.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjim.grimmett@curiosity-shoppe.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jim.grimmett@curiosity-shoppe.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tdarryltweedale@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - darryltweedale@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 ### United Kingdom
 
 Each of the following events provides a £350 Travel Award
 
-<table><tbody><tr><td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Date</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">City</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Organiser</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Contact Tel</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Contact Email</a></td>&#10;</tr>&#10;<tr><td>10/07/2004</td>&#10;<td>Newport</td>&#10;<td>Claire Williams</td>&#10;<td>(+44) 8457 12 55 99</td>&#10;<td>wizards</td>&#10;</tr>&#10;<tr><td>17/07/2004</td>&#10;<td>London</td>&#10;<td>The Games Club</td>&#10;<td>(+44) 7958 224 084 </td>&#10;<td><a>play@thegamesclub.co.uk</a></td>&#10;</tr>&#10;<tr><td>25/07/2004</td>&#10;<td>Doncaster</td>&#10;<td>Kevin Scott</td>&#10;<td>(+44) 845 6441113</td>&#10;<td><a>kevins@uk-gamers.net</a></td>&#10;</tr>&#10;<tr><td>31/07/2004</td>&#10;<td>Galway</td>&#10;<td>Jim Neary</td>&#10;<td>(+353) 91 563 006</td>&#10;<td><a>jim@gamersrealm.ie</a></td>&#10;</tr>&#10;<tr><td>31/07/2004</td>&#10;<td>Bradford</td>&#10;<td>Ben Martin</td>&#10;<td>(+44) 7785 287419</td>&#10;<td><a>mrbunny@dial.pipex.com</a></td>&#10;</tr>&#10;<tr><td>01/08/2004</td>&#10;<td>Manchester</td>&#10;<td>Altrincham Gamers</td>&#10;<td>(+44) 161 374 3698</td>&#10;<td><a>altrinchamgamers@supanet.com</a></td>&#10;</tr>&#10;<tr><td>08/08/2004</td>&#10;<td>Birmingham</td>&#10;<td>Stephen Avann</td>&#10;<td>(+44) 7989 201 808</td>&#10;<td><a>Stephen.Avann@synectics-solutions.com</a></td>&#10;</tr>&#10;<tr><td>14/08/2004</td>&#10;<td>Nottingham</td>&#10;<td>David Sissons</td>&#10;<td>(+44) 798 0930607</td>&#10;<td><a>a.green24@ntlworld.com </a></td>&#10;</tr>&#10;<tr><td>21/08/2004</td>&#10;<td>Belfast</td>&#10;<td>Bill Manwaring</td>&#10;<td> </td>&#10;<td><a>bill@magicmon.co.uk</a></td>&#10;</tr>&#10;<tr><td>28/08/2004</td>&#10;<td>Colchester</td>&#10;<td>The Place for Games LTd</td>&#10;<td>(+44) 1844 355730</td>&#10;<td><a> info@theplaceforgames.com</a></td>&#10;</tr>&#10;<tr><td>04/09/2004</td>&#10;<td>Bath</td>&#10;<td>Jim Grimmit</td>&#10;<td>(+44) 7989 595 399</td>&#10;<td><a>jim.grimmett@curiosity-shoppe.com</a></td>&#10;</tr>&#10;<tr><td>12/09/2004</td>&#10;<td>High Wycombe</td>&#10;<td>The Place for Games LTd</td>&#10;<td>(+44) 1844 355730</td>&#10;<td><a> info@theplaceforgames.com</a></td>&#10;</tr>&#10;<tr><td>TBC</td>&#10;<td>Edinburgh</td>&#10;<td>Darryl Tweedale</td>&#10;<td>(+44) 131 553 1139</td>&#10;<td><a>darryltweedale@yahoo.com</a></td>&#10;</tr>&#10;<tr><td> </td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Date</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">City</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Organiser</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Contact Tel</a></td>&#10;<td><a href="/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2">Contact Email</a></td>&#10;</tr>&#10;<tr><td>10/07/2004</td>&#10;<td>Newport</td>&#10;<td>Claire Williams</td>&#10;<td>(+44) 8457 12 55 99</td>&#10;<td>wizards</td>&#10;</tr>&#10;<tr><td>17/07/2004</td>&#10;<td>London</td>&#10;<td>The Games Club</td>&#10;<td>(+44) 7958 224 084 </td>&#10;<td><a href="mailto:" data-archived-email="play@thegamesclub.co.uk">play@thegamesclub.co.uk</a></td>&#10;</tr>&#10;<tr><td>25/07/2004</td>&#10;<td>Doncaster</td>&#10;<td>Kevin Scott</td>&#10;<td>(+44) 845 6441113</td>&#10;<td><a href="mailto:" data-archived-email="kevins@uk-gamers.net">kevins@uk-gamers.net</a></td>&#10;</tr>&#10;<tr><td>31/07/2004</td>&#10;<td>Galway</td>&#10;<td>Jim Neary</td>&#10;<td>(+353) 91 563 006</td>&#10;<td><a href="mailto:" data-archived-email="jim@gamersrealm.ie">jim@gamersrealm.ie</a></td>&#10;</tr>&#10;<tr><td>31/07/2004</td>&#10;<td>Bradford</td>&#10;<td>Ben Martin</td>&#10;<td>(+44) 7785 287419</td>&#10;<td><a href="mailto:" data-archived-email="mrbunny@dial.pipex.com">mrbunny@dial.pipex.com</a></td>&#10;</tr>&#10;<tr><td>01/08/2004</td>&#10;<td>Manchester</td>&#10;<td>Altrincham Gamers</td>&#10;<td>(+44) 161 374 3698</td>&#10;<td><a href="mailto:" data-archived-email="altrinchamgamers@supanet.com">altrinchamgamers@supanet.com</a></td>&#10;</tr>&#10;<tr><td>08/08/2004</td>&#10;<td>Birmingham</td>&#10;<td>Stephen Avann</td>&#10;<td>(+44) 7989 201 808</td>&#10;<td><a href="mailto:" data-archived-email="Stephen.Avann@synectics-solutions.com">Stephen.Avann@synectics-solutions.com</a></td>&#10;</tr>&#10;<tr><td>14/08/2004</td>&#10;<td>Nottingham</td>&#10;<td>David Sissons</td>&#10;<td>(+44) 798 0930607</td>&#10;<td><a href="mailto:" data-archived-email="a.green24@ntlworld.com">a.green24@ntlworld.com </a></td>&#10;</tr>&#10;<tr><td>21/08/2004</td>&#10;<td>Belfast</td>&#10;<td>Bill Manwaring</td>&#10;<td> </td>&#10;<td><a href="mailto:" data-archived-email="bill@magicmon.co.uk">bill@magicmon.co.uk</a></td>&#10;</tr>&#10;<tr><td>28/08/2004</td>&#10;<td>Colchester</td>&#10;<td>The Place for Games LTd</td>&#10;<td>(+44) 1844 355730</td>&#10;<td><a href="mailto:" data-archived-email="info@theplaceforgames.com"> info@theplaceforgames.com</a></td>&#10;</tr>&#10;<tr><td>04/09/2004</td>&#10;<td>Bath</td>&#10;<td>Jim Grimmit</td>&#10;<td>(+44) 7989 595 399</td>&#10;<td><a href="mailto:" data-archived-email="jim.grimmett@curiosity-shoppe.com">jim.grimmett@curiosity-shoppe.com</a></td>&#10;</tr>&#10;<tr><td>12/09/2004</td>&#10;<td>High Wycombe</td>&#10;<td>The Place for Games LTd</td>&#10;<td>(+44) 1844 355730</td>&#10;<td><a href="mailto:" data-archived-email="info@theplaceforgames.com"> info@theplaceforgames.com</a></td>&#10;</tr>&#10;<tr><td>TBC</td>&#10;<td>Edinburgh</td>&#10;<td>Darryl Tweedale</td>&#10;<td>(+44) 131 553 1139</td>&#10;<td><a href="mailto:" data-archived-email="darryltweedale@yahoo.com">darryltweedale@yahoo.com</a></td>&#10;</tr>&#10;<tr><td> </td>&#10;</tr>&#10;</tbody></table>

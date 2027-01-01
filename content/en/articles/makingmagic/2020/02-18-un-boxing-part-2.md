@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 16:33:42+00'
   template: contentful
   sha256: 1b2d903ebc0d1daccf9417bc9ef8794e243ff6339d73dd80b2d0d8b3c7420c3b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/02-11-un-boxing-part-1), I began talking about the design of *Unsanctioned*, a silver-bordered box set coming out on February 29. Today is the second part of that story. I'm walking through the design of each of the sixteen new designs for the product.
 
@@ -203,7 +196,7 @@ What if the tokens were not just anything but specifically had to be dice? What 
 
 # *Un-* Singular Sensation
 
-Again, I've run out of time. I hope you are all enjoying these stories as much as I enjoy telling them. If you have any comments about the article, *Unsanctioned*, or any of the cards I've talked about today, feel free to email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+Again, I've run out of time. I hope you are all enjoying these stories as much as I enjoy telling them. If you have any comments about the article, *Unsanctioned*, or any of the cards I've talked about today, feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 3.
 

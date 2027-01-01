@@ -443,13 +443,6 @@ render_recovery:
   labels:
   - Talon of Pain
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tadrianlsullivan@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - adrianlsullivan@yahoo.com
-  occurrences: 1
 ---
 ### The Creative Echo
 
@@ -527,4 +520,4 @@ Last week I asked everyone what they thought of my story investigating Talon of 
 Unlike a lot of previous polls, this one was much more spread out. With such an even split I expect that I might occasionally do something like this as a change of pace. As always, thanks for the feedback. It is greatly appreciated. I am still considering which card to cover for next week's article. If you want to help decide what it is, send me an e-mail with the Subject Line "Next Week's Card" and let me know what you'd like to see. 
 
 \- Adrian Sullivan  
-adrianlsullivan@yahoo.com
+<a href="mailto:" data-archived-email="adrianlsullivan@yahoo.com">adrianlsullivan@yahoo.com</a>

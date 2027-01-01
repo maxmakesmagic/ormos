@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:candres@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - candres@gmail.com
-  occurrences: 1
 ---
 *With the end of the year nearly upon us, we're taking two weeks to revisit the best articles from DailyMTG in 2015. If you didn't catch some of these the first time around, do yourself a favor and read on. Then, join us back on December 28 as* Oath of the Gatewatch *previews get underway in earnest!*
 
@@ -351,4 +344,4 @@ If Urza feels guilty about the tragic end of the war, Mishra's deck gets to bene
 </div>
 </section>
 
-I hope you enjoyed this look into *Magic*'s distant past. If you put these decks together and try them out, email me your best gameplay stories at candres@gmail.com. Otherwise, I'd love to hear what custom duel deck you'd like to make. I might even take on your suggestion in a future article!
+I hope you enjoyed this look into *Magic*'s distant past. If you put these decks together and try them out, email me your best gameplay stories at <a href="mailto:" data-archived-email="candres@gmail.com">candres@gmail.com</a>. Otherwise, I'd love to hear what custom duel deck you'd like to make. I might even take on your suggestion in a future article!

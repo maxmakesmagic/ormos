@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:41:42+00'
   template: contentful
   sha256: 552c24e71dc8a484ce0e98423270ec8d5ced4e452e830eb86600c8a5de60267e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Four weeks ago](/en/articles/greatdesignersearch3/2018/02-06-essay-what-you-will), I walked you through the first trial (the essay test) of the *Great Designer Search 3* (GDS3). [Two](/en/articles/greatdesignersearch3/2018/02-20-make-a-choice-part-2) and [three weeks ago](/en/articles/greatdesignersearch3/2018/02-13-make-a-choice-part-1), I walked you through the second trial (the multiple-choice test). That means today it's time to walk you through the third and final trial—the design test. I'm going to show you what the test was, then I'll walk you through how I would tackle it.
 
@@ -470,7 +463,7 @@ The final piece is naming. The contestants aren't being graded on the "creative 
 
 And that, my friends, is how I would tackle the design test. Obviously, there's a lot more that goes into it. Colors, card types, rarities—each has their own design requirements and each requires attacking the design slightly differently, but I only get so many words for my column.
 
-As always, I'm eager for feedback both on this column and on the design test in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm eager for feedback both on this column and on the design test in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Next week I'm going to be covering a topic I assumed I'd covered before but failed to find for this column when I looked it up: I'm going to be talking about how to design for each rarity.
 

@@ -221,20 +221,6 @@ render_recovery:
   labels:
   - Psychatog
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcuatt803@occn.zaq.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cuatt803@occn.zaq.ne.jp
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkeita-mori@hkg.odn.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - keita-mori@hkg.odn.ne.jp
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)さて、今回は残りのデッキの中から、興味深いデッキを見ていきたい。  
  まずは、メタの中心に飛び込んでしまったために結果を残せなかった対立デッキである。
@@ -820,7 +806,7 @@ render_recovery:
 
 つまり、対《サイカトグ》は意識しすぎても困らないのではないだろうか？ 
 
-私の記事に関するご意見、ご質問などはこちらへ cuatt803@occn.zaq.ne.jp
+私の記事に関するご意見、ご質問などはこちらへ <a href="mailto:" data-archived-email="cuatt803@occn.zaq.ne.jp">cuatt803@occn.zaq.ne.jp</a>
 
 \*\*\*\*\* \*\*\*\*\* \*\*\*\*\* \*\*\*\*\* \*\*\*\*\*
 
@@ -838,6 +824,6 @@ render_recovery:
 
 上記 2 点へのご応募と問い合わせ、また、その他ご意見ご要望がございましたら、下記の Mail Address までご一報くださいませ。
 
-keita-mori@hkg.odn.ne.jp
+<a href="mailto:" data-archived-email="keita-mori@hkg.odn.ne.jp">keita-mori@hkg.odn.ne.jp</a>
 
 サイドボードオンライン日本語版編集者　森慶太

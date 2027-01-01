@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-09-21 15:03:22+00'
   template: aspx
   sha256: 2d3d2431b038388a2c2b51a6cfcaee641ce1939c94d468c40cbc4c18bfaf5e06
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/1e/2b/1e2b2bd7708923b67fa207e398b725e15d4e4f88f510cdc39616f165618d49c5.jpg) 
 
@@ -116,7 +109,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for **Magic** Weekend Philadelphia. Wizards of the Coast asks that all media requests be submitted by August 19 (two weeks prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for **Magic** Weekend Philadelphia. Wizards of the Coast asks that all media requests be submitted by August 19 (two weeks prior to the event).
 
  
 

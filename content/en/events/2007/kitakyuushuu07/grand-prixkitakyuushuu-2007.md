@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-06-30 21:13:08+00'
   template: aspx
   sha256: 959b0e51bce607dbf0d8eb2a34926e94154d00d1475688e0ccf6fa4a448a231a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 [Trial Schedule](/en/events/2007/kitakyuushuu07-trials/grand-prixkitakyuushuu) 
 
@@ -91,7 +84,7 @@ The format for Grand Prix—Kitakyuushuu is *Lorwyn* Limited (Sealed Deck + Boos
 **Contact for Non-Japanese Players**  
  Ron Foster, Japan Organized Play Manager  
  Fax: +1-425-687-8287  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **TOURNAMENT** 
 
@@ -102,7 +95,7 @@ The main tournament at Grand Prix—Kitakyuushuu is open to **Magic** players of
 
 **Judges**  
  The Head Judge for Grand Prix—Kitakyuushuu will be Kazuhiro Wakatsuki (Level 3, Japan).  
- If you wish to volunteer as a judge at Grand Prix—Kitakyuushuu, please contact Ron Foster at ron.foster@wizards.com by October 23.
+ If you wish to volunteer as a judge at Grand Prix—Kitakyuushuu, please contact Ron Foster at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a> by October 23.
 
 ![](http://www.wizards.com/grandprix/images/kitakyuushuu07_spiritmonger.jpg) **Tournament Divisions and Prizes**  
  All participants of Grand Prix—Kitakyuushuu will receive a ¥200 discount coupon valid for any on-demand tournament, as well as a special Spiritmonger premium card.

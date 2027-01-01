@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-23 03:55:32+00'
   template: drupal
   sha256: 798183825ba05e5fddd431dd418943ab7976e00976d9b6bbe5e756c4c3aea748
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Ciudad De Las Artes Y Las Ciencias  
  October 12-14, 2007
@@ -121,7 +114,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on October 12 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at (206) 793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 ### Tournament Location
 

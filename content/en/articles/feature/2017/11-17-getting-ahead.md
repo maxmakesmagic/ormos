@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:06+00'
   template: contentful
   sha256: 10d2a3cffc54a83a708736d88c0aaa26c89ab6a35996e3d217c2cd4b90cc2b98
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Welcome back to Beyond the Basics, everybody! Today I have quite the whopper of an article for you, including a brand-new preview card!
 
@@ -197,7 +190,7 @@ I look forward to seeing what kind of antics ensue at the top level of play.
 
 Well, I think that's about all I could possibly say for today. Hopefully, you found this look into teams useful! Now you know everything you need to make the process of creating yours a smooth one.
 
-Have any thoughts or comments? Please, let me know! You can reach me on [Twitter](http://www.twitter.com/gavinverhey) or [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an email at BeyondBasicsMagic@gmail.com.
+Have any thoughts or comments? Please, let me know! You can reach me on [Twitter](http://www.twitter.com/gavinverhey) or [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll talk with you again next week. Enjoy the rest of preview season, and I hope your decks get ready!
 

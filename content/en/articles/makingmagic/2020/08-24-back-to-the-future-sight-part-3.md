@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:17:37+00'
   template: contentful
   sha256: d0e6cd15fcda1092472aa0381c36372ab1f270e46331310f14c52852c218a7fd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Three weeks ago](/en/articles/makingmagic/2020/08-03-back-to-the-future-sight) and [two weeks ago](/en/articles/makingmagic/2020/08-10-back-to-the-future-sight-part-2), I talked about the futureshifted cards from *Future Sight*, explaining how they got designed and how they may or may not have eventually found their way into a future set. I went through and addressed whether they've already been reprinted or were almost reprinted. And for those that haven't been reprinted, I predicted their chances of seeing a reprint in the future and will continue to do so today.
 
@@ -384,7 +377,7 @@ This is another futureshifted card that could easily have been non-futureshifted
 
 # Days of *Future* Past
 
-Whew! After three weeks. I'm finally done. I hope you enjoyed my look back at one of the odder subsets of cards I've ever been responsible for. As always, I'm eager to hear any feedback on this column or any of the cards I talked about. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+Whew! After three weeks. I'm finally done. I hope you enjoyed my look back at one of the odder subsets of cards I've ever been responsible for. As always, I'm eager to hear any feedback on this column or any of the cards I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for the start of *Zendikar Rising* previews.
 

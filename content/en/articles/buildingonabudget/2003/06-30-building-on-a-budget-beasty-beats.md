@@ -347,13 +347,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### As Subtle As A Freight Train
 
@@ -398,5 +391,5 @@ Until next time, may your Stone Rains cost ![1 Mana](https://i.ormos.uk/6b/4c/6b
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
  Nate Heiss On ***Magic** Online*

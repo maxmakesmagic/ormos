@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-05-20 08:14:42+00'
   template: aspx
   sha256: 9d6ac17ed437b953d7df02dcb8ce7e460d124508dca3bec794599ce8cd1cb50b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.teirney@ap.hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.teirney@ap.hasbro.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/9a/fb/9afb4a4aa11151bf062bb5ec3e5cb617ee2b74f7e71dea9333541a7a35f7f635.jpg) 
 
@@ -218,7 +211,7 @@ More than 20 international airlines serve Auckland International Airport, which 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: robert.teirney@ap.hasbro.com  
+ Email: <a href="mailto:" data-archived-email="robert.teirney@ap.hasbro.com">robert.teirney@ap.hasbro.com</a>\
  Phone: +612 9804 4122
 
 **Venue Address** 

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: efcd940c08b0a43d6d940645add2611f00d9f24b74923dfac9b0d3cb5d9a5de2
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -251,7 +244,7 @@ It was important that the card felt specifically anti-Human to help play up the 
 
 ## "Storytime Is Over"
 
-That's all the time I have for today. I hope you enjoyed my stories. If you have any feedback about today's column, any of the cards I talked about, or *Commander Masters* in general, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed my stories. If you have any feedback about today's column, any of the cards I talked about, or *Commander Masters* in general, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two.
 

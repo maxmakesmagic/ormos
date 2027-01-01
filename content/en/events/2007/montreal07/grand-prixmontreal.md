@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-07-07 11:34:34+00'
   template: aspx
   sha256: badfb58b1eb7c0bd4e6f4284d27adf48a0f6028fdbbedbaa8ca3cfb0b6ebb16e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tournoismontreal@sympatico.ca
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tournoismontreal@sympatico.ca
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring $30,000 in cash prizes, invitations to the Pro Tour for the top 16 finishers, and exclusive foil promo cards for participants.
 
@@ -122,7 +115,7 @@ All participants in the Grand Prix will be given a *Time Spir*al Tournament Pack
 
 The Head Judge for Grand Prix–Montreal will be **Jason Ness**.
 
-If you wish to volunteer as a judge at Grand Prix–Montreal, please contact tournoismontreal@sympatico.ca
+If you wish to volunteer as a judge at Grand Prix–Montreal, please contact <a href="mailto:" data-archived-email="tournoismontreal@sympatico.ca">tournoismontreal@sympatico.ca</a>
 
 ### Notes
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-13 18:13:02+00'
   template: drupal
   sha256: d06d981856af059d90f2d0d195edaf694821c90174f6be730869c039885947e5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is a global game.
 
@@ -255,7 +248,7 @@ Now, the big question I'm sure you're all wondering: will we be doing more of th
 
 So, what do you think? Tell us!
 
-I would love to hear from you! Please feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me at BeyondBasicsMagic@gmail.com, and I'll be sure to see whatever you say. What do you think of this product? Would you like us to revisit this world and its characters? What countries would you want us to build settings around next? Let me know!
+I would love to hear from you! Please feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>, and I'll be sure to see whatever you say. What do you think of this product? Would you like us to revisit this world and its characters? What countries would you want us to build settings around next? Let me know!
 
 Many hours of hard work and discussion went into this first iteration of the *Global Series*, and I hope you'll enjoy this slightly different, yet plenty magical, take on the game we all love. Enjoy!
 

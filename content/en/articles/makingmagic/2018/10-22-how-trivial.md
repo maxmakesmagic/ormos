@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 01:45:01+00'
   template: contentful
   sha256: bd95fda32783929ded1f2ae1feb2171843b0c6b9d9e89d0ca52398e561c4d4d9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Hello, everyone. As this is *Magic*'s 25th anniversary, I thought it would be fun to do a trivia column testing knowledge about the game from over the years. I'm going to first ask 30 trivia questions (one from each year plus a few bonus ones). I will then give you the answers and you can see how well you did. That said, on with the quiz.
 
@@ -561,7 +554,7 @@ Now it's time to add up your correct answers and see how you did:
 
 # Pencils Down
 
-I hope you all enjoyed today's trivia column. Let me know what you thought of it and if you'd like to see more trivia columns in the future. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you all enjoyed today's trivia column. Let me know what you thought of it and if you'd like to see more trivia columns in the future. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I answer your questions about *Guilds of Ravnica*.
 

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: mailto:mtgcannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcannon@gmail.com
-  occurrences: 1
 ---
 *DailyMTG is catching you up on some of the best articles from the past year while our whole crew enjoys the holidays. We’re replaying some of our authors' most popular works and some of your favorites December 15–26, but don’t be surprised if we have a special present or two for you somewhere during the holidays…*
 
@@ -536,6 +529,6 @@ Most of the villagers made no move, but my cousin Balig and I stepped forward an
 
 # The Battle is Over. The War Has Just Begun.
 
-Now that we've explored all five clans through the eyes of readers like you, it's time for me to get back to work. Who do you think won the battle here today? What was your favorite deck? Let me know on Twitter through [@MTGCannon](https://twitter.com/MTGCannon/), or send an email to mtgcannon@gmail.com. If you have any Johnny-licious decks of your own you'd like to share, send those in as well. Who knows? Maybe you'll see one of them right here in a future article.
+Now that we've explored all five clans through the eyes of readers like you, it's time for me to get back to work. Who do you think won the battle here today? What was your favorite deck? Let me know on Twitter through [@MTGCannon](https://twitter.com/MTGCannon/), or send an email to <a href="mailto:" data-archived-email="mtgcannon@gmail.com">mtgcannon@gmail.com</a>. If you have any Johnny-licious decks of your own you'd like to share, send those in as well. Who knows? Maybe you'll see one of them right here in a future article.
 
 Speaking of future articles, check back next week to see how I try to beat the odds and take down multiple opponents at the same time. Until then, may your clan's banner keep on flying. See ya!

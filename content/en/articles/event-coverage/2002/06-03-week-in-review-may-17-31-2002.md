@@ -158,13 +158,6 @@ render_recovery:
   labels:
   - Mirari
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### The Extended Rotation
 
@@ -244,4 +237,4 @@ During the Prerelease, two of the younger teen **Magic** players went out to the
 
 Those of you viewing the picture will note that at one point, however, the glass slant... well... stops. As did the players, fortunately not dumping over the edge and splatting. However, they were unable to traverse to a safe place from where they were, and eventually were spotted and a public safety officer had to drive in a cherry picker to rescue them from their location.
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

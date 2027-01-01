@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:45:32+00'
   template: contentful
   sha256: 8470354ec62f055ca3c5fa9b38222e5367c0841880a28d8797f7562f40ba0c70
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 When *Unhinged* was announced, I wrote an article called "[Get It?](/en/articles/feature/2004/08-16-get-it)" where I explained a whole bunch of jokes we'd stuck into *Unglued*. Then when *Unstable* was announced, I wrote a two-part article called "Get It? *Unhinged* Edition" ([Part 1](/en/articles/makingmagic/2017/08-14-get-it-unhinged-edition-part-1) and [Part 2](/en/articles/makingmagic/2017/08-21-get-it-unhinged-edition-part-2)) where I talked about many of the jokes from *Unhinged*. This article has been on my to-do list since we announced *Unfinity*, and today, I finally got around to it.
 
@@ -424,7 +417,7 @@ One of the things *Un-* sets enjoy doing is making references to other cards als
 
 # "You've Been a Great Audience"
 
-That's all the jokes for today. If you've never had the pleasure of looking at *Unstable*, there's a lot more comedy built into the set. [Take a look here](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&set=+%5b%22Unstable%22%5d) to see all the cards. As always, I'm eager to hear your feedback on today's article, on any of the cards I talked about, on *Unstable* as a set, or on *Un-* cards as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the jokes for today. If you've never had the pleasure of looking at *Unstable*, there's a lot more comedy built into the set. [Take a look here](https://web.archive.org/web/20220321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&set=+%5b%22Unstable%22%5d) to see all the cards. As always, I'm eager to hear your feedback on today's article, on any of the cards I talked about, on *Unstable* as a set, or on *Un-* cards as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about what being deciduous is all about.
 

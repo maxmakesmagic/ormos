@@ -125,13 +125,6 @@ render_recovery:
   labels:
   - here
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -162,4 +155,4 @@ And that's that for this week… Remember that your vote counts! Be sure to cast
 
 * * *
 
-*I may be reached at editor@wizards.com.*
+*I may be reached at <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

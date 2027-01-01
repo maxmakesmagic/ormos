@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:50:45+00'
   template: contentful
   sha256: 2bb5bc65b5d4f441bf76c4b8e2a2706b7ae1c0ffe357403eda9eb65b3fbe08ca
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* tournaments are some of the most fun you can have playing the game.
 
@@ -203,7 +196,7 @@ Hopefully this helped walk you through what to expect at your first in-store eve
 
 And when in doubt? Feel free to ask people for help! Generally, *Magic* players are open to helping people out. If you're not sure what the next step to take in a store is, find somebody who can walk you through it. We were all new once, after all.
 
-Was this helpful for you? Would you like to see more like this? Would an article about going to play in your first major tournament, like a Grand Prix, be useful as well? Let me know! [Tweet](http://www.twitter.com/gavinverhey) at me, ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or feel free to email me (in English, please) at BeyondBasicsMagic@gmail.com.
+Was this helpful for you? Would you like to see more like this? Would an article about going to play in your first major tournament, like a Grand Prix, be useful as well? Let me know! [Tweet](http://www.twitter.com/gavinverhey) at me, ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or feel free to email me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week. Your mission in the meanwhile: go check out a tournament this week and have a blast! Let me know how it goes.
 

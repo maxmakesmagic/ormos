@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-20 06:49:22+00'
   template: contentful
   sha256: 60a9757f670523d547d69f266fc5c91a7c6f407c54e6e678bb69564aba07c066
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Often, when I do a design article about a set, I try to talk about all the aspects of the set. To do so, I usually hit the highlights of the design for any one particular mechanic, giving you all a condensed overview of what happened. Every once in a while, though, there's a mechanic that went through enough changes that it warrants a whole article. Sagas are one such mechanic. Today, I'm going to start from the very beginning and walk you through each phase of evolution as it happened, not just in vision design but all the way through set design and up until print.
 
@@ -224,7 +217,7 @@ The one last change had to do with how the Sagas were templated. We had a decisi
 
 # Happily Ever After
 
-And that is how Sagas went from a blip of an idea to a new enchantment subtype. I'm super excited about how they turned out, and I hope you all enjoy them as much as I do. As always, I'm eager to hear feedback from all of you. It could be about this column, Sagas, or any aspect of *Dominaria*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is how Sagas went from a blip of an idea to a new enchantment subtype. I'm super excited about how they turned out, and I hope you all enjoy them as much as I do. As always, I'm eager to hear feedback from all of you. It could be about this column, Sagas, or any aspect of *Dominaria*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I answer your questions about *Dominaria*.
 

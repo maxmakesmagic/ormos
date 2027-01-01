@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:18:21+00'
   template: contentful
   sha256: af0a79c786d426397c8c680487641b0186c426b834f96c947463109dac144f3e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Sultai Week! This week, we'll be talking all about the Black-Green-Blue wedge. As this is the fourth of five clan weeks, I'll be continuing my look at how the three colors from each clan get along. To do this, I'll put all three colors in a room together and interview them. I've previously interviewed the colors from [Abzan](/en/articles/makingmagic/2014/09-29-we-will-survive), [Jeskai](/en/articles/makingmagic/2014/11-04-smart-thinking), and [Mardu](/en/articles/makingmagic/2014/11-18-finishing-first). If you are interested in reading more about the color philosophies, you can check out my [color pie page](https://web.archive.org/web/20150203000000/http://magic.wizards.com/en/content/color-pie) where I talk about the topic at great length (in more than 20 articles).
 
@@ -493,7 +486,7 @@ The most dangerous warrior is one who understands what he or she is capable of d
 
 **Thanks to all my guests for another interesting interview.**
 
-I hope you all enjoyed this interview as much as the last three. As always, I would love to hear any feedback, positive or negative, through either my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you all enjoyed this interview as much as the last three. As always, I would love to hear any feedback, positive or negative, through either my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we'll see what manifests.
 

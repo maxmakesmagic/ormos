@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:04+00'
   template: contentful
   sha256: 73470dbc3708ebd1190067e28be8713bd8c0c080525eb5bc917b9fd28e797586
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Rock, paper, and scissors.
 
@@ -189,7 +182,7 @@ Which will prevail? Tune in to [twitch.tv/magic](https://go.twitch.tv/magic) sta
 
 But regardless of what happens there, hopefully the next time you end up working in a format like this, you'll find yourself better armed to deal with it. It's a tricky situation—and a place where practice and tactical deck changes can make a huge impact.
 
-Have any thoughts on this article at all? Please, let me know! I'd love to hear from you. You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please!) at BeyondBasicsMagic@gmail.com.
+Have any thoughts on this article at all? Please, let me know! I'd love to hear from you. You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please!) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll talk with you again next week. Enjoy the Pro Tour!
 

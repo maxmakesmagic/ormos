@@ -578,13 +578,6 @@ render_recovery:
   labels:
   - Island
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 It's coming. Just over the horizon, it marks the day of reckoning for thousands of **Magic** players across the country, playing for prizes, bragging rights, and eight coveted invitations to Orlando, Florida, to compete with the nation's best for a spot on the U.S. National Team. It's April 13th, the day of the U.S. Regional Championships, and perhaps the single most immense day of **Magic** throughout the year. Last year's Regional Championships saw players come out of the woodwork in droves, driving tournaments to eight, nine, or even ten rounds of Swiss, testing the endurance as well as the skills of the competitors. This year promises to be no different.
 
@@ -699,4 +692,4 @@ This list is untested, but ought to provide some idea as to what sort of design 
 
 Keep in mind that this is just a rough sketch, and can in all likelihood be improved upon immensely, perhaps even with the addition of another color. In any event, if you want to go the beatdown route, but you just can't pry yourself away from your islands and countermagic because you're some kind of paranoid control freak, u-g is probably your best bet. If not, be prepared for degenerate Rootwalla-Mongrel-Arrogant Wurm-Roar draws - they happened in Osaka, and they'll happen to you. Just remember that Wild Mongrel and Merfolk Looter must be shot on sight whenever possible - in u-g decks, they're public enemy number one. 
 
-Keep reading www.sideboard.com for part two of this look at the Regionals metagame, which will cover the control and combo decks in the formats. As always, feel free to email me at majesk@aol.com - I have been lax in replying to my email of late, but will make a concerted effort to get back to everyone who emails me before Regionals. Until then, good luck, and keep up your playtesting.
+Keep reading www.sideboard.com for part two of this look at the Regionals metagame, which will cover the control and combo decks in the formats. As always, feel free to email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a> - I have been lax in replying to my email of late, but will make a concerted effort to get back to everyone who emails me before Regionals. Until then, good luck, and keep up your playtesting.

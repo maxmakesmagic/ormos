@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-24 12:12:44+00'
   template: drupal
   sha256: 4169e0551c63f5e7f587b4d710f15241bfbeae8b2cf6862b029e773a692f5ad0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,7 +68,7 @@ This is the biweekly audio podcast for DailyMTG.com.
 
 The Daily MTG Podcast is on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130409000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 **[Episode 13 - Rendered Silently](https://media.ormos.uk/8e/c4/8ec4462fce9c225ceebced9583fac99c864cfe45f61631ee79d34073f757f8db.mp3):** Trick, Tifa, and Gavin talk with R&D's Sam Stoddard about *Dragon's Maze*, from the new mechanic, fuse, to Ral Zarek, and maze runners to our exclusive preview, Render Silent! *(28:36)*  
  (9.8 MB)

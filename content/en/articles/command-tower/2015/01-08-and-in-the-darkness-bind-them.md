@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 *Fate Reforged* has been a wild ride so far. Seeing the tweaks and turns of returning and [new mechanics](/en/articles/feature/2014/12-29-mechanics-of-fate-reforged) was something I expected. It feels natural to see things like bolster and dash alongside delve and ferocious.
 
@@ -279,7 +272,7 @@ Also, I'm just greedy and want one more way to buy up all the creatures I can.
 
 As the [*Fate Reforged* Card Image Gallery](/en/articles/card-image-gallery/2015/01-13-fate-reforged) fills out I have my mind whirling with new deck possibilities and updates to some of my favorite classics. That leads me to today's question: **Which new legendary creature are you making a Commander deck for first?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the commander and why
 *   **Sample decklist or list of cards you'll use is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

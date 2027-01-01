@@ -84,13 +84,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:blah@blah.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - blah@blah.com
-  occurrences: 3
 ---
 ## Why snakes have Anthony's vote this Election Day
 
@@ -221,10 +214,10 @@ Yay snakes!
 
 ### A Not-So-Venemous Note For Emailers
 
-I have found an increasing occurrence of the blah@blah.com address in emails to me. This represents a generic address that certain telecommunications customers can use in sending emails. As a strong advocate of information privacy, I understand your desire to remain anonymous. (Some of you appear to have more reason than others to remain anonymous – follow that instinct!)
+I have found an increasing occurrence of the <a href="mailto:" data-archived-email="blah@blah.com">blah@blah.com</a> address in emails to me. This represents a generic address that certain telecommunications customers can use in sending emails. As a strong advocate of information privacy, I understand your desire to remain anonymous. (Some of you appear to have more reason than others to remain anonymous – follow that instinct!)
 
-However, you should know two things: (1) while I try to respond to every reader email, I cannot respond to emails that use this address; and (2) if I cannot respond to an email, I don't spend as much time reading it. Hey, it's who I am. Maybe a couple of seconds out of courtesy…then I'm done. I assume an email coming from blah@blah.com (or any similar service) is from someone who wants to say something quickly and spur no action. Personally, I prefer to spend my time and energy on those readers interested in conversations, either via email or the message boards.
+However, you should know two things: (1) while I try to respond to every reader email, I cannot respond to emails that use this address; and (2) if I cannot respond to an email, I don't spend as much time reading it. Hey, it's who I am. Maybe a couple of seconds out of courtesy…then I'm done. I assume an email coming from <a href="mailto:" data-archived-email="blah@blah.com">blah@blah.com</a> (or any similar service) is from someone who wants to say something quickly and spur no action. Personally, I prefer to spend my time and energy on those readers interested in conversations, either via email or the message boards.
 
-If you're sending from an anonymous address like blah@blah.com and want a reply, include a working alternate address prominently in the text of your email. Thank you.
+If you're sending from an anonymous address like <a href="mailto:" data-archived-email="blah@blah.com">blah@blah.com</a> and want a reply, include a working alternate address prominently in the text of your email. Thank you.
 
 *Anthony cannot provide deck help. His attention is cast skyward, in search of gliding paradise tree snakes.*

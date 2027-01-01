@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2023-09-23 03:11:26+00'
   template: contentful
   sha256: 4db6bd5b9f5da84505788137d26679ae8ed03ebffc9b981554c7703d1e84947e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 For every set, I like to look at several cards and talk about their design stories. This and next week, I'll be doing that for *Innistrad: Crimson Vow*.
 
@@ -342,7 +335,7 @@ The next version gave them reach and a means to permanently pump creatures. The 
 
 # "There Will Be Blood"
 
-That's all the time I have for today to talk about *Innistrad: Crimson Vow* cards. As always, I'm eager for any feedback you have on today's article, any of the cards I talked about, or on the set *Innistrad: Crimson Vow* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today to talk about *Innistrad: Crimson Vow* cards. As always, I'm eager for any feedback you have on today's article, any of the cards I talked about, or on the set *Innistrad: Crimson Vow* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I share more card-by-card design stories from *Innistrad: Crimson Vow*.
 

@@ -34,20 +34,13 @@ archive_source:
   captured_at: '2013-06-29 09:23:21+00'
   template: aspx
   sha256: 03ff3277f3e066f1fa71c59c58c799e5884a44645fee57d6d926310d0d029cf6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:wizards@hasbro.de"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.de
-  occurrences: 1
+render_recovery: []
 ---
 Datum: 29.-31. August 2008  
 
 <table><tbody><tr><td>Adresse:</td><td>Hannover Congress Centrum<br>Glassaal<br>Clausewitzstraße 6<br>30175 Hannover</td></tr></tbody></table>
 
-Kontaktinfo: wizards@hasbro.de
+Kontaktinfo: <a href="mailto:" data-archived-email="wizards@hasbro.de">wizards@hasbro.de</a>
 
 Zeitplan:  
 

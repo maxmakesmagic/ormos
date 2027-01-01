@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2014-06-29 02:07:26+00'
   template: drupal
   sha256: 7220f95504beba56c2777c48ab741a59c86685d86ed76747e60083e34d1286c1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Update 05/28/2014:** The 2014 **Magic Online** Championship Series has been temporarily postponed. [Read more on this](/en/articles/feature/2014/05-28-magic-online-may-2014-events-update) in Worth Wollpert's announcement.
 
@@ -252,7 +245,7 @@ Each Season Finals event features its own format and follows the schedule below.
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2014 **Magic Online** Championship and verify your personal information.
 
 2014 Magic Online Championship Series Player of the Year Championship
 

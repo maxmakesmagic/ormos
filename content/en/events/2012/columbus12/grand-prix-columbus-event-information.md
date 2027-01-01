@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-07 10:09:56+00'
   template: aspx
   sha256: 7064872cec290432edd8ed9ac614dba816398772c9decb9ab08b944dcb69567e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judgebriggs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judgebriggs@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/de/70/de7085b32b072013182fafa500cd69eb5f8c9aee7c96f3e33b6bebfd68a3faa9.jpg) 
 
@@ -138,7 +124,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- The Head Judge for Grand Prix Columbus is Chris Richter. If you are a judge interested in volunteering, please submit an application through DCI Family at [www.dcifamily.org/event/461](http://www.dcifamily.org/event/461/). If you have any questions regarding judging, please contact Steven Briggs at judgebriggs@gmail.com. We are accepting applicants until May 21, 2012. Send your applications early; we will consider all applications as they are received. Judge certification will be available on site.
+ The Head Judge for Grand Prix Columbus is Chris Richter. If you are a judge interested in volunteering, please submit an application through DCI Family at [www.dcifamily.org/event/461](http://www.dcifamily.org/event/461/). If you have any questions regarding judging, please contact Steven Briggs at <a href="mailto:" data-archived-email="judgebriggs@gmail.com">judgebriggs@gmail.com</a>. We are accepting applicants until May 21, 2012. Send your applications early; we will consider all applications as they are received. Judge certification will be available on site.
 
 * * *
 
@@ -283,7 +269,7 @@ Go birding at the [Grange Insurance Audubon Center](http://grange.audubon.org/),
 ### Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="info@questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 (toll free US and Canada)
 
 **Venue Address** 

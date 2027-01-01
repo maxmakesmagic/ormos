@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: f020abd072f1b3dec80586f5c0cc8f18fccdf24251eebea380d1ef913281e7b7
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/69e48438
@@ -228,7 +221,7 @@ This card, originally rare (although to be fair, that was the highest rarity at 
 
 ## The Student Becomes the Remaster
 
-That's all the time I have for today. I hope you enjoyed hearing about the creation of *Dominaria Remastered*. As always, I'm eager to hear your feedback about today's column or *Dominaria Remastered*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed hearing about the creation of *Dominaria Remastered*. As always, I'm eager to hear your feedback about today's column or *Dominaria Remastered*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I answer reader questions about *The Brothers' War*.
 

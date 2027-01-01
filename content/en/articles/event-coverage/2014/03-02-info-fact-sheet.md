@@ -41,21 +41,7 @@ archive_source:
   captured_at: '2022-07-05 00:15:58+00'
   template: drupal
   sha256: 66fe8fb470b8ea470bbcb1b8a6198173c88d2975277d0cef2dd5ae55d9be0b5c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpprizes@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 #### Grand Prix Barcelona Event Information
 
@@ -225,8 +211,8 @@ rk post is scheduled to attend Grand Prix Barcelona.
 ### Contact Information
 
 Tournament Organizer: [Gordian Knot Games Ltd](http://www.gordianknotgames.co.uk/magicgrandprix.html)  
- Email: info@gordianknotgames.co.uk  
- Winning players should contact: gpprizes@gordianknotgames.co.uk
+ Email: <a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>\
+ Winning players should contact: <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">gpprizes@gordianknotgames.co.uk</a>
 
 **Venue Information**
 

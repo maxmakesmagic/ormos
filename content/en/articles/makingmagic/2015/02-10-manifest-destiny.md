@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:18:48+00'
   template: contentful
   sha256: 8b7cb636991e4f5599bb2e429fada97e7c831720f7faee4b037ec9d9d8a99c79
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's Manifest Week, so we'll be talking all about *Fate* *Reforged*'s new proto-morph mechanic. As I already talked about manifest's design during [preview weeks](/en/articles/makingmagic/2014/12-30-whims-of-fate-reforged-part-1), I thought I'd use my article today to talk in depth about a number of questions players have about manifest.
 
@@ -237,7 +230,7 @@ I know Matt Tabak spent a lot of time on this question. He often joked with me h
 
 # It's a Manifesto!
 
-That's all the time we have for today. I hope I was able to answer a lot of the questions people have about the manifest mechanic. I hope that you all have had a chance to play with it and agree with us that it is fun enough to be worth its inclusion in the set. As always, I am happy to hear any feedback on today's article or any of the info within. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope I was able to answer a lot of the questions people have about the manifest mechanic. I hope that you all have had a chance to play with it and agree with us that it is fun enough to be worth its inclusion in the set. As always, I am happy to hear any feedback on today's article or any of the info within. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll take you to our leaders.
 

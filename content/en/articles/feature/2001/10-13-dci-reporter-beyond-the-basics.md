@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-06 20:54:41+00'
   template: drupal
   sha256: f475c48be75f63acded38f8bf37d62882dca30ca900aa438236e7292202d074a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MadMage682@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MadMage682@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 *Matt Villamaino*
 
@@ -77,7 +70,7 @@ The purpose of DCI Reporter: Beyond the Basics is to solve problems that arise d
 
 In some circumstances there is more than one way to fix a problem. When this is the case, I will list both methods along with which might be the better one to use.
 
-Suggestions on problems to fix are also welcome. Please e-mail them and any other comments to MadMage682@aol.com.
+Suggestions on problems to fix are also welcome. Please e-mail them and any other comments to <a href="mailto:" data-archived-email="MadMage682@aol.com">MadMage682@aol.com</a>.
 
 I strongly recommend practicing all these problems before doing it in a tournament. Just set up a tournament, name it practice, enroll 8-16 players and go through the steps found here.
 

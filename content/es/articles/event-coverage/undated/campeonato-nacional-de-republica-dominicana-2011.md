@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:40:01+00'
   template: aspx
   sha256: 69b6c0c01cd7fccfd131866fe4791911e3845022de647fc230f1aa00021923e9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:nomada52000@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nomada52000@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 13 de Agosto de 2011  
 **Ubicación**: Pabellon de Ajedrez Estadio Olimpico, Avenida Maximo Gomez, Estadio Olimpico.  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Republica Dominicana de **Magic: The Gathering** está
 
 ### Información de Contacto
 
-**Email**: nomada52000@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="nomada52000@gmail.com">nomada52000@gmail.com</a>\
 **Telefono**: 809-868-0924  
 **Website**: [Arsenio Gaming Club](http://www.facebook.com/pages/Arsenio-Gaming-Club/354939471239)
 

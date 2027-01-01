@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:11:38+00'
   template: aspx
   sha256: 892d56e132d1e525179a11638c7023bbde0cbc6ba6b3a2a1c0deeeb18330df55
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:contact@gamesstop.ro"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@gamesstop.ro
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 20 August 2011  
 **Location**: CODECS, str. Agricultori, nr. 37-39, sect. 2  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Romania Championship is open to all citizens or per
 
 ### Contact information
 
-**Email**: contact@gamesstop.ro  
+**Email**: <a href="mailto:" data-archived-email="contact@gamesstop.ro">contact@gamesstop.ro</a>\
 **Telephone**: 0372776206  
 **Website**: [www.gamesstop.ro](http://www.gamesstop.ro/)
 

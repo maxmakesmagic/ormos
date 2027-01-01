@@ -222,13 +222,6 @@ render_recovery:
   labels:
   - Starstorm
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### *Onslaught* Block Constructed Face Time
 
@@ -272,5 +265,5 @@ The next card I would add is Form of the Dragon. This card fits so nicely into t
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **Nateheiss** on ***Magic** Online*

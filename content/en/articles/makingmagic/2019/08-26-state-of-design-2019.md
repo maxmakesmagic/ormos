@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:29:50+00'
   template: contentful
   sha256: 036a417d1ebce7d4c843741cdf5c6a245bcaeb8c4586821c2775f01073d1c2b4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 When I became head designer back in 2003, I decided I wanted to write a yearly article based on the US president's State of the Union speech where I look back at the last year of *Magic* and analyze how I felt the design went. This is my fifteenth "State of Design" column. (I started writing the articles in 2005, as it was the first year that the work I oversaw as head designer came out.) Here are the links to my last fourteen columns:
 
@@ -286,7 +279,7 @@ As I stated with *War of the Spark*, the planeswalker theme was popular, but not
 
 In general, I believe this last year was a good one for *Magic* design, but I leave with the takeaway that players seem more enamored when we're willing to push boundaries and try new things than when we just stick with the status quo. *War of the Spark* and *Modern Horizons* seem to be the breakaway sets of this year and both took pretty big risks, design-wise. Luckily, looking forward, we're definitely not resting on our laurels and will be trying some new things. I'm interested to write this a year from now and see how much of it went.
 
-I'm always eager for feedback, but especially with my "State of Design" articles. I told you what I thought of the last year. I'm eager to hear what you thought (both of this last year of design and my take on it). You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+I'm always eager for feedback, but especially with my "State of Design" articles. I told you what I thought of the last year. I'm eager to hear what you thought (both of this last year of design and my take on it). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I . . . well, you'll just have to be patient.
 

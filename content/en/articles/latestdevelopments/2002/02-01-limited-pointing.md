@@ -86,14 +86,7 @@ archive_source:
   captured_at: '2022-08-17 05:04:51+00'
   template: drupal
   sha256: 2b796dfc232b770d155e8cdc4ce7ce1acaba4ecace83032badc21d706778a104
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:latestdevelopments@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - latestdevelopments@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 You’ve just been hired by Wizards of the Coast. You got your dream job – developing *Magic* cards! About halfway through development work on *Torment*, the lead developer says, “OK, it’s time to point the set for Limited.”
 
@@ -185,4 +178,4 @@ Click here to take the [Limited Pointing Survey!](https://web.archive.org/web/20
 
 * * *
 
-*Randy may be reached at latestdevelopments@wizards.com.*
+*Randy may be reached at <a href="mailto:" data-archived-email="latestdevelopments@wizards.com">latestdevelopments@wizards.com</a>.*

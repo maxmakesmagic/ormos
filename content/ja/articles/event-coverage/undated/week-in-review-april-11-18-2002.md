@@ -70,13 +70,6 @@ render_recovery:
   occurrences: 1
 - code: unsupported_link
   element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:autoCardWindowSR('Dance[of[Many')
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -174,7 +167,7 @@ Top 8 に入れずに終わったプレイヤーの中には、今週発表さ�
 
 ### Coming Up: More Nationals
 
-キミの国で Nationals がすでに開催されている場合は、Coverage へのリンクと、勝ち上がったデッキを ashv80@hotmail.com 宛にご一報を。 
+キミの国で Nationals がすでに開催されている場合は、Coverage へのリンクと、勝ち上がったデッキを <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> 宛にご一報を。
 
 ### マジック小噺 ― Magic Trivia
 
@@ -211,4 +204,4 @@ Raphael Levy の話：
 
 *僕の《囁く影》にブロックされるから攻撃できず、結局このターンに僕を殺すことができなかった彼は、僕にターンを渡した。 僕は、彼が親切にリアニメートしてくれた《囁く影》で攻撃して、彼に引導を渡したのさ」* 
 
-みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは ashv80@hotmail.com へメールにて連絡を。
+みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールにて連絡を。

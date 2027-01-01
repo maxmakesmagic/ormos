@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:23:24+00'
   template: contentful
   sha256: 5cd78c62df2c0a1d75bfa6886fe2f521b795d2afbec69b3ae96dd2a1a7d8cf10
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Many weeks back, I wrote my yearly "[State of Design](/en/articles/makingmagic/2014/08-18-state-of-design-2014)" article, where I evaluated the previous year of design. The major topic of the article was the *Theros* block, which had been the majority of the design work done during that year. In response to that article, I got a lot of feedback from players, many of which expressed the same complaint: They had really wanted *Theros* block to be to enchantments what *Mirrodin* block had been to artifacts. This question kept coming up on my [blog](http://markrosewater.tumblr.com/), but I felt it was too complex a topic to answer there.
 
@@ -187,7 +180,7 @@ Now we get to the part where we start to see the interrelation between your comp
 
 My goal of today's article was to pick up a proverbial rock and show you all the little insects crawling around beneath it. I spend a lot of time in this column discussing big-picture vision, but it's important to understand that most of the work isn't coming up with the idea, but figuring out how to make the idea actually work. Volume is a very good example of something every designer (and developer) has to care about and spend a great deal of time on, but that most game players probably never think twice about. A mechanic has so many cards because, well, that's how many cards the designer made. As today's article tries to show you, it's much more complicated than it might appear at first blush. And it requires a lot of math, so pay attention to what your math teacher has to say, kids. It really *is* going to matter.
 
-Today's article was much more nuts and bolts-y than normal (and way more math-y), so I'm very curious what you all thought of it. You can email me or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+Today's article was much more nuts and bolts-y than normal (and way more math-y), so I'm very curious what you all thought of it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I go mano a mano a mano.
 

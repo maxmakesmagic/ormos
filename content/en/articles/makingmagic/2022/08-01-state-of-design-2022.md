@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:41:50+00'
   template: contentful
   sha256: 9704ebf291e347a2dde8c472598441a39aa7f62b9867305ae9daf928099a705a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 Back in December of 2003, I became the head designer for *Magic*. One of the things I decided I wanted to do was write an article at the end of every *Magic* "year" where I discuss all the sets that came out in the last year and talk about how I felt the design went. I modeled my article after the US State of the Union speech the president gives once a year. My first column appeared in 2005, as that was the year that the first full "*Magic* year" of sets I oversaw were released.
 
@@ -351,7 +344,7 @@ The set mostly brought back old mechanics, and even when it made something new, 
 
 I've come to the end of this year's column. As always, the goal is to try to look back with an honest understanding of how our work was received by the audience. It's only by looking at the past that we can learn how to improve in the future. I want to thank everyone who took time to give me your feedback about any of the sets I talked about.
 
-I'm curious to see your feedback on today's column and all my thoughts on sets from over the last year. Email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with your thoughts.
+I'm curious to see your feedback on today's column and all my thoughts on sets from over the last year. <a href="mailto:" data-archived-email="making.magic@hotmail.com">Email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with your thoughts.
 
 Join me next week when I look back at the original *Ravnica* design handoff document.
 

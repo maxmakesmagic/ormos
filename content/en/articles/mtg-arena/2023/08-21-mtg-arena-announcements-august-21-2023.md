@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:23:57+00'
   template: contentful
   sha256: a22db58eb27fe7b98a6e9a74b5c835a2be1212ead07ea1a540fc166b2395408f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGAEarlyAccess@Wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGAEarlyAccess@Wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 **In this edition:**
 
@@ -165,11 +158,11 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 
 *(Please note, not all applicants will receive a response. Thank you for your patience and understanding.)* 
 
-*   North America: If you've participated in an Early Access/Streamer Event in the past, you'll automatically receive an invitation to this Streamer Event. If you haven't yet but would like to, email MTGAEarlyAccess@Wizards.com with links to your content to apply.
+*   North America: If you've participated in an Early Access/Streamer Event in the past, you'll automatically receive an invitation to this Streamer Event. If you haven't yet but would like to, email <a href="mailto:" data-archived-email="MTGAEarlyAccess@Wizards.com">MTGAEarlyAccess@Wizards.com</a> with links to your content to apply.
 *   Europe:[@Wizards\_MagicEU](https://twitter.com/Wizards_MagicEU), [@Wizards\_MagicFR](https://twitter.com/wizards_magicfr), [@Wizards\_MagicES](https://twitter.com/wizards_magices), [@Wizards\_MagicIT](https://twitter.com/wizards_magicit), [@Wizards\_MagicGR](https://twitter.com/wizards_magicDE)
 *   Japan: [@MTGArenaJP](https://twitter.com/MTGArenaJP), [@mtgJP](https://twitter.com/mtgjp)
 *   APAC: [MTG Facebook APAC](https://www.facebook.com/MagicTheGathering.apac/?eid=ARCcUzt4CMgWIamxVPXQoEi3UD2GsSFyCtRf7DVvhPHwqruwFjrO8IP60E-nzG2piSYyWTFO45MeD-iu), [MTG Facebook Korea](https://www.facebook.com/MagicTheGathering.kr/?eid=ARC7vDQUXwMxjjMDVxFSA_5vCf6CnXD04mEArAYZMX8ouqgyNqvjcH5zumnf6gACDUinBrfRvSu6YDyR), [KR Game Lounge](https://game.naver.com/lounge/mtgko/home)
-*   LATAM: email MTGAEarlyAccess@Wizards.com with links to your content to apply.
+*   LATAM: email <a href="mailto:" data-archived-email="MTGAEarlyAccess@Wizards.com">MTGAEarlyAccess@Wizards.com</a> with links to your content to apply.
 
 ## Earn XP for Playing *Magic* at a WPN Store in September
 

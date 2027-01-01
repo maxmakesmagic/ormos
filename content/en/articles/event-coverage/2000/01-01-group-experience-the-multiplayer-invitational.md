@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-01-23 04:24:54+00'
   template: drupal
   sha256: f866f25393e933e3aa0d6a098f657273a448a2dab728371bc1bcfded377c8f5a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:alongi@usinternet.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alongi@usinternet.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/dd/19/dd191a4bbd076510810a1f5431da1d30f2b29218e56298134dad67a80b325942.jpg)
 
@@ -162,4 +155,4 @@ I'll write more about how the deck works, and the dynamics of the game, under se
 
 Peace,  
  Anthony Alongi  
-alongi@usinternet.com
+<a href="mailto:" data-archived-email="alongi@usinternet.com">alongi@usinternet.com</a>

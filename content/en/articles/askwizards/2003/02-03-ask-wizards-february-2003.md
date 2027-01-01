@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -115,17 +108,10 @@ render_recovery:
   - Cephalid Looter
   - Fleeting Aven
   occurrences: 48
-- code: unsupported_link
-  element: a
-  target: mailto:custerv@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Customer Service
-  occurrences: 1
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>February 28, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;How did the terms Standard, Extended, and Rochester Draft come about?&quot;<br> --Matt Nguyen, Irvine, CA</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Skaff Elias</b>, Senior VP of R&amp;D:<br> &quot;Rochester Draft was named first. The name came about because in the early days of magic, we invented a draft format, and first showed it off at a convention in Rochester, NY, in late 1993 or early 1994. We had many different draft formats floating around at the time, and after saying repeatedly, &quot;Let's run a draft like we did in Rochester,&quot; we skipped a step and began to call it Rochester Draft.</p>&#10;                  <p>&quot;The format we currently call 'Standard' was originally called Type 2 (Type 1 was our name for the current 'Classic' format). These tournaments were called Type 1 and Type 2 because they were the first and second formats we officially named and sanctioned in Constructed play. These names aren't very interesting or informative, especially for newcomers. We decided to go with more descriptive names which were media-friendly as well, and so adopted the current terminology of Standard, Extended, and Classic, for obvious reasons. Standard is the 'normal' tournament format that we expect to be played the most, Extended is Standard with cards from a few extra years, and Classic is the format where cards, no matter how old, can be played.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -171,7 +157,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>February 13, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/24/ed/24ed5be5578a04d4bd33e38ab1834ea7e497fbcee8f490f096ac18a1ccfd9f54.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Today I purchased an <a href="https://web.archive.org/web/20121024092618/http://www.wizards.com/magic/displaythemedeck.asp?set=legions&amp;decknum=1&amp;lang=en">Elvish Rage</a> deck, but to my surprise it contained <a>Snarling Undorak</a> instead of <a>Taunting Elf</a>, is this an odd mistake?&quot;<br> --Alfons Couscheir, Nijmegen Netherlands</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Randy Buehler</b>, Director of <b>Magic </b>R&amp;D:<br> &quot;We messed up. The deck was supposed to include a <a>Taunting Elf</a>, but the film sheet that we sent to the printer had a <a>Snarling Undorak</a> in its place, accidentally. The reason this error happened is kind of interesting -- the guy who put that deck together looked up <a>Taunting Elf</a> in our database and then wrote down the code number for it without realizing that he was looking at the <i>Urza's Destiny</i> version of it. He wrote down &quot;green common #3&quot; because that's what <a>Taunting Elf</a> was back in <i>Destiny</i>, but green common #3 from <i>Onslaught </i>was <a>Snarling Undorak</a>. Oops. Since that event happened we have changed our internal processes to include a built-in double-check and we don't think we'll make this kind of mistake again in the future. Meanwhile, if you bought the deck and you really need a <a>Taunting Elf</a>, you can contact <a>Customer Service</a>. Finally, if you buy the deck in <i><b>Magic </b>Online</i>, you will get the correct deck (with the Elf and not the Undorak).&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>February 13, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/24/ed/24ed5be5578a04d4bd33e38ab1834ea7e497fbcee8f490f096ac18a1ccfd9f54.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;Today I purchased an <a href="https://web.archive.org/web/20121024092618/http://www.wizards.com/magic/displaythemedeck.asp?set=legions&amp;decknum=1&amp;lang=en">Elvish Rage</a> deck, but to my surprise it contained <a>Snarling Undorak</a> instead of <a>Taunting Elf</a>, is this an odd mistake?&quot;<br> --Alfons Couscheir, Nijmegen Netherlands</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Randy Buehler</b>, Director of <b>Magic </b>R&amp;D:<br> &quot;We messed up. The deck was supposed to include a <a>Taunting Elf</a>, but the film sheet that we sent to the printer had a <a>Snarling Undorak</a> in its place, accidentally. The reason this error happened is kind of interesting -- the guy who put that deck together looked up <a>Taunting Elf</a> in our database and then wrote down the code number for it without realizing that he was looking at the <i>Urza's Destiny</i> version of it. He wrote down &quot;green common #3&quot; because that's what <a>Taunting Elf</a> was back in <i>Destiny</i>, but green common #3 from <i>Onslaught </i>was <a>Snarling Undorak</a>. Oops. Since that event happened we have changed our internal processes to include a built-in double-check and we don't think we'll make this kind of mistake again in the future. Meanwhile, if you bought the deck and you really need a <a>Taunting Elf</a>, you can contact <a href="mailto:" data-archived-email="custerv@wizards.com">Customer Service</a>. Finally, if you buy the deck in <i><b>Magic </b>Online</i>, you will get the correct deck (with the Elf and not the Undorak).&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

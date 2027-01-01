@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 18:04:02+00'
   template: drupal
   sha256: 46098acb20b1ab10db322c644928f221020bb2cc85b45df22acfee0fb5ce9135
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -83,7 +76,7 @@ The DailyMTG Podcast is on iTunes! You can visit its page [right here](https://i
 [**DailyMTG.com Podcast #19**](https://media.ormos.uk/cf/fc/cffce2dd6d9d6330261a7607c412cfdc7b8d6e9cbb0c5520b004542e12cdb73f.mp3) *by Daily MTG* (9.8MB)  
 [**DailyMTG.com Podcast #18**](https://media.ormos.uk/28/72/2872fc4dd41c64910b7c58cfdafbf47da2d250c94b93d82506ae6962f5b7a99d.mp3) *by Daily MTG* (14.3MB)
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 ### The Hosts:
 

@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-01-28 03:48:28+00'
   template: drupal
   sha256: 93efa4de6adc246819312b5f0fd08e4e11e9fe89eac79b7ea3eb93e380ee0602
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'mailto:'
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alongi@usinternet.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Casual Musings by Anthony Alongi
 
@@ -106,4 +99,4 @@ See you all next Friday.
 
 Paxus Maximus,  
  Anthony Alongi  
-alongi@usinternet.com
+<a href="mailto:" data-archived-email="alongi@usinternet.com">alongi@usinternet.com</a>

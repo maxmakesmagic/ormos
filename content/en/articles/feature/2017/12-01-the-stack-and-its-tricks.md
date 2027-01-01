@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:59+00'
   template: contentful
   sha256: d622c9bdccf236a01be959f49e1c4aba0d4d8178a8e37c643657fb1ca953c4b0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 The stack.
 
@@ -307,7 +300,7 @@ Whether using [Remand](https://web.archive.org/web/20171201000000/https://gather
 
 Careful finesse is required to take full advantage of the stack, but once you understand how it works, you have the tools you need to swing these situations in your favor.
 
-Hopefully you found this useful! I'd love to hear what you thought. Did you feel like this article was missing something? What are some of your favorite stack tricks? Tell me by sending a [tweet](http://www.twitter.com/gavinverhey), messaging me on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at BeyondBasicsMagic@Gmail.com.
+Hopefully you found this useful! I'd love to hear what you thought. Did you feel like this article was missing something? What are some of your favorite stack tricks? Tell me by sending a [tweet](http://www.twitter.com/gavinverhey), messaging me on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Talk with you again soon!
 

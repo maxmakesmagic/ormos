@@ -75,13 +75,6 @@ archive_source:
   template: aspx
   sha256: 60081bfc617536237b8828836d837a60f48affb62880cc03ec2a267c6ddc9d16
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Elvish_Champion')
@@ -806,7 +799,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 *February 28, 2002* 
 

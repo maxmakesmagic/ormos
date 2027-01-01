@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:47+00'
   template: contentful
   sha256: b9c91aa27256f94c42ee6223a7480284413590b637327513e02cf203bb8ac7f3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You do it in every game you play. You do it most turns of the game (hopefully), and sometimes even several times a turn.
 
@@ -207,7 +200,7 @@ You'd be surprised how much power how you tap your lands can command—both for 
 
 And what better place to try and practice these than the Prerelease this weekend? Go forth and apply some of these lessons as you face the tough Trials of *Amonkhet*! (You can find out more information on that by clicking [here](https://web.archive.org/web/20170420000000/http://magic.wizards.com/en/event-types/prerelease).)
 
-Have any thoughts or comments? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email in English to BeyondBasicsMagic@gmail.com.
+Have any thoughts or comments? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email in English to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have fun, and may you never find yourself tapped out of the color you need.
 

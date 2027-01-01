@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-24 16:19:02+00'
   template: drupal
   sha256: 1fa70272fb8800e55fbe0aa0b0dfbff2e5e3e077c4dde70e7495540ad225b72d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/48/a7/48a7bccd5a232a7d7657ad978f8a33e34c5c1bac559626e0a36babd1e1b9b0a7.jpg)
 
@@ -135,9 +121,9 @@ Other hall attractions include:
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](https://web.archive.org/web/20130812000000/https://magic.wizards.com/en/articles/archive/magicthegatheringcom-author-archive-magicthegatheringcom-staff-2003-02-06): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Theros*. Wizards of the Coast asks that all media requests be submitted by September 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Theros*. Wizards of the Coast asks that all media requests be submitted by September 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, October 10 from 5 p.m. - 11 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, October 10 from 5 p.m. - 11 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -204,7 +190,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on October 11, 2013 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 **Tournament Length**  
 

@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 01:53:05+00'
   template: contentful
   sha256: 7981c2b24243134deb76d271bccab34b93e274154a3fb2c0dcf40de3059b9934
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/11-01-from-vow-on-part-1), I started telling the story of *Innistrad: Crimson Vow*'s design. This week I'll continue doing that. Last week was all about the Vampires, so this week I'll talk about the Zombies, Spirits, Werewolves, and Humans. Before I get to that, though, I want to let Adam Prosak (who co-led the set design for the set) introduce his Set Design team.
 
@@ -227,7 +220,7 @@ Before moving on, I do want to say a quick word about the challenge of designing
 
 # Monster Mash
 
-And that, in three thousand or so words, is how all the non-Vampires came to get designed in *Innistrad: Crimson Vow*. I'm excited for you all to get to play with the set, as there are a lot of inherent synergies between all the mechanics I talked about today that will come out when you play the set. As always, I'm eager for any feedback, either on the article, any of the mechanics I talked about, or on *Innistrad: Crimson Vow* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that, in three thousand or so words, is how all the non-Vampires came to get designed in *Innistrad: Crimson Vow*. I'm excited for you all to get to play with the set, as there are a lot of inherent synergies between all the mechanics I talked about today that will come out when you play the set. As always, I'm eager for any feedback, either on the article, any of the mechanics I talked about, or on *Innistrad: Crimson Vow* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I start telling my card-by-card stories about cards from the set.
 

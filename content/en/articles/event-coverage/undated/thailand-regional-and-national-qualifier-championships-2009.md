@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2009-06-01 21:37:00+00'
   template: aspx
   sha256: f8ad282b742c9335064325000ec9dd4fafaef918ddd272fbd32422633e82b7a6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:arthit16@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -82,4 +75,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bangkok</td>&#10;    <td>Arthiti Eurkittiroj </td>&#10;    <td>June 6</td>&#10;    <td>Amerin Plaza 4F</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bangkok</td>&#10;    <td>Arthiti Eurkittiroj </td>&#10;    <td>June 26</td>&#10;    <td>Amerin Plaza 4F</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bangkok</td>&#10;    <td> Arthiti Eurkittiroj </td>&#10;    <td>June 26</td>&#10;    <td>Amerin Plaza 4F</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bangkok</td>&#10;    <td>Arthiti Eurkittiroj </td>&#10;    <td>June 6</td>&#10;    <td>Amerin Plaza 4F</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="arthit16@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bangkok</td>&#10;    <td>Arthiti Eurkittiroj </td>&#10;    <td>June 26</td>&#10;    <td>Amerin Plaza 4F</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="arthit16@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Bangkok</td>&#10;    <td> Arthiti Eurkittiroj </td>&#10;    <td>June 26</td>&#10;    <td>Amerin Plaza 4F</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="arthit16@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

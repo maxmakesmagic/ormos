@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-01-23 13:20:34+00'
   template: classic_asp
   sha256: 3c3741e8c1c244080ca827e91cc1e8a2c8926f77150d68c885b548f75f0cc2a3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttjcollect@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tjcollect@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/71/19/7119e0eaec75d066e68689c035b2b58d226a4b184948748b94f66f3cd7369829.jpg)
 
@@ -63,4 +56,4 @@ With players of various skill levels qualified for the event, the metagame was v
 
 Once in the Top 8, it was smooth sailing for eventual winner Kush Patel. His version of 'Tog was custom-built to win the mirror match, with Chainer's Edicts, Deep Analysis, and even Gainsays main deck. Patel was one of 2 TJ Collectibles players in the Top 8. The only other store to place two of its players in the Top 8 was Savage Games, with Crossroad Games, Dragon's Lair, Lennox Sports Cards and Looney Toonz each represented by one competitor. Crossroad Games was the most successful shop represented at the tournament, placing seven of its players in the Top 16. 
 
-What's next for the NEC? Tournament organizer Tom Shea will be looking to take the event nationwide, or at least extend it into the Northeast rather than New England challenge, to include stores from New York, New Jersey, Pennsylvania and other nearby states. If you are a storeowner interested in participating next year, you can contact Tom at 508-473-5874, or by email at tjcollect@aol.com.
+What's next for the NEC? Tournament organizer Tom Shea will be looking to take the event nationwide, or at least extend it into the Northeast rather than New England challenge, to include stores from New York, New Jersey, Pennsylvania and other nearby states. If you are a storeowner interested in participating next year, you can contact Tom at 508-473-5874, or by email at <a href="mailto:" data-archived-email="tjcollect@aol.com">tjcollect@aol.com</a>.

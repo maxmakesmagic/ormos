@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-27 05:29:17+00'
   template: drupal
   sha256: 24cacc498002749c49687a0db9e29e32b1e777a3c57ae3e53ae498a66f0031ae
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wongdk@alumni.duke.edu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wongdk@alumni.duke.edu
-  occurrences: 1
+render_recovery: []
 ---
 At Pro Tour Columbus 2004, John Carter led a pair of judge workshops covering the requirements for and responsibilities of the various levels of certification. The first was only for level 2's interested in testing for advancement in the near future and focused on the expectations of level 3 judges, while the second was open to all judges and covered the guidelines for candidates for level 1, 2, and 3. The judge website has a detailed explanation of the requirements for each judge level – so what more could there possibly be to warrant six hours of discussion over two days? This is your chance to find out.
 
@@ -125,4 +118,4 @@ The guidelines presented in this article are just that – only guidelines. Each
 As always, further discussion on dcijudge-l is encouraged; private feedback via email is also welcome.
 
 Daniel Wong  
-wongdk@alumni.duke.edu
+<a href="mailto:" data-archived-email="wongdk@alumni.duke.edu">wongdk@alumni.duke.edu</a>

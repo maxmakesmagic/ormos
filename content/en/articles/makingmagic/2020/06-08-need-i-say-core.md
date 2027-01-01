@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:24:23+00'
   template: contentful
   sha256: 63b2e184f4ead1d4b565da3e51543638e3fbe1d6d7fd7071f955b3d5e2b3f5c3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Our story begins many years ago at the very first R&D hackathon. The hackathons are an exercise we do in R&D where we take the week off from our normal responsibilities and focus exclusively on a task for a week. The goal of the first hackathon was to find more innovation products (it's a slot we do every year which has included things like *Conspiracy*, *Planechase*, and the *Un-* sets). The "winner" of the hackathon would be selected for the 2019 innovation product slot. That would end up being a product that Ethan Fleischer and I proposed—what we pitched as *Time Spiral 2*, a supplemental product with a higher complexity level aimed at more enfranchised players. This is what would become *Modern Horizons*. But today's story is not about that hackathon team.
 
@@ -167,7 +160,7 @@ You'll notice Ugin gets a showcase frame. As he was a planeswalker card in the s
 
 # *Core* to Come
 
-That's all the time I have for today. I'll be back next week with more goodies from *Core Set 2021*. I hope you enjoyed today's article. As always, if you have any feedback, I'd love to hear it, so please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I'll be back next week with more goodies from *Core Set 2021*. I hope you enjoyed today's article. As always, if you have any feedback, I'd love to hear it, so please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more *Core Set 2021*.
 

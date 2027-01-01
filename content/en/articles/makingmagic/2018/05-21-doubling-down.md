@@ -93,13 +93,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 ---
 Hello everyone, and welcome to *Battlebond* Week. Normally during a preview week, I introduce the design team, talk about the design of the set, and show off a preview card. But I didn't work on *Battlebond*, and Gavin, who was the lead designer for the set, was interesting in introducing the design team and talking all about the design. So I decided that for my *Battlebond* column, I would venture off into a different direction and talk about one card from the set.
 
@@ -337,7 +330,7 @@ Eventually *Ravnica* came out, and [Doubling Season](https://web.archive.org/web
 
 # Double Over
 
-And that is how just one card in *Battlebond* came to be. Hopefully, you've enjoyed my deep dive into the design of a single card and perhaps have learned a little more about some of my biggest influences as a *Magic* player and designer. As always, I'm eager to hear your feedback on today's column—about both [Doubling Season](https://web.archive.org/web/20180521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) and spending the whole column on a single design. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is how just one card in *Battlebond* came to be. Hopefully, you've enjoyed my deep dive into the design of a single card and perhaps have learned a little more about some of my biggest influences as a *Magic* player and designer. As always, I'm eager to hear your feedback on today's column—about both [Doubling Season](https://web.archive.org/web/20180521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) and spending the whole column on a single design. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I continue answering your questions about *Dominaria*.
 

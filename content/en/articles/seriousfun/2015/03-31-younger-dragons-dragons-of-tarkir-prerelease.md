@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-04 13:05:56+00'
   template: drupal
   sha256: 883ac36532744905a3ce29aa6d893f3c906e96ae19de7e09293181a194a1dc08
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 My regular readers know that I run tournaments for the local players. We get together at our local community library (the store that sponsors the tournaments is far too small) and take it over for a Sunday afternoon. Griffin, the player who started the library's *Magic* Club, and I show up an hour early and start setting everything up. We bring everything but the chairs. Tables, laptop, cards, prizes, lands. Everything. We get it all set up, then everyone starts to arrive. Everyone has preregistered weeks earlier, and we fit everyone in every nook and cranny the library has. At that point, it becomes just like every other Prerelease with deck building, four rounds of playing, door prizes, and the general fun feel of a Prerelease. Although there is one difference: no one is over seventeen.
 
@@ -147,7 +140,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

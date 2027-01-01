@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:13:40+00'
   template: contentful
   sha256: 91280ae2a62730ed5128dd481781462e316a3b5d0087bd8e0c8b6ae3fd7463d9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Exploit Week where we're going to focus on the favorite mechanic of Silumgar and his followers. During the [preview weeks](/en/articles/makingmagic/2015/03-09-imagine-dragons-part-2), I touched upon how we created exploit and talked briefly about how we had messed around with a similar mechanic during *Onslaught* design. I think I gave the impression that the two designs were linked—that we created it during *Onslaught* design, didn't use it, put it away, and then pulled it out of a drawer during *Dragons of Tarkir* design. The truth is that the creation of the two mechanics actually started from completely different places and only lined up through coincidence. This phenomenon is known as parallel design and happens quite a bit. I was going to use today's column to explain the phenomenon and walk through the types that exist and what lessons we can take away once we're aware of it.
 
@@ -197,7 +190,7 @@ The final lesson from parallel design is that the path to a good design is not a
 
 # Parallel Parking
 
-I hope today's column allowed you to take a look at a different aspect of design, one that is much less visible from the finished product. As always, I am eager to hear any feedback on today's column. You can write to me through my email or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). 
+I hope today's column allowed you to take a look at a different aspect of design, one that is much less visible from the finished product. As always, I am eager to hear any feedback on today's column. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). 
 
 Join me next week when I go back to the very beginning.
 

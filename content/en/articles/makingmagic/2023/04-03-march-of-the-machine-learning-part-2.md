@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: c47ece5d3e2c6ed43385fdfaecbbef39852edbfac718810f5979c2d571759091
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -255,7 +248,7 @@ Now that we've gotten through the mechanics, I want to end today's column by bri
 
 ## *Machine* Maintenance
 
-That's all the time I have for today. I hope you enjoyed learning about the set design of *March of the Machine*. As always, I'm eager for your feedback, be it on today's article, any of the mechanics I talked about, or *March of the Machine* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed learning about the set design of *March of the Machine*. As always, I'm eager for your feedback, be it on today's article, any of the mechanics I talked about, or *March of the Machine* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I start my card-by-card design stories from *March of the Machine*.
 

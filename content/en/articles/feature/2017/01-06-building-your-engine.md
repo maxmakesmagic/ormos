@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:50+00'
   template: contentful
   sha256: 714c4b34d3d574135c50accdaa6af6b9078d017023a139fca2ca00cb87bd2138
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Start your engines!
 
@@ -181,7 +174,7 @@ Hopefully you enjoyed your first look at Paradox Engine—and this look at build
 
 Every combo deck is different to build depending on the unique nature of the piece, but this scaffolding should help you get started on building whatever you need to. Go forth and combo out!
 
-If you have any thoughts or comments on this article, I'd love to hear from you! You can always reach me by [sending over a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending an email in English to BeyondBasicsMagic@gmail.com.
+If you have any thoughts or comments on this article, I'd love to hear from you! You can always reach me by [sending over a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending an email in English to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 May all of your Paradoxes come true.
 

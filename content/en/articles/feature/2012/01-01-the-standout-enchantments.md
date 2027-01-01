@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-26 13:47:09+00'
   template: drupal
   sha256: 2f1cbd462556e67038629acda75d21982e74eb5250ee24378742f2f556445c39
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:uncommonknowledge@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - uncommonknowledge@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Of all the cards in **Magic: The Gathering**, the most maligned card type is the Enchant Creature. I can't say they don't deserve the bad rap; creature enchantments fundamentally share a number of weaknesses. To begin with, you need to have a creature in play in order to even cast an Enchant Creature. Then, the enchanted creature stands to lose you card advantage should it be destroyed, bounced, or otherwise removed from the board. Even defensively oriented spells such as Pacifism and Gaseous Form give your opponent the option to bring their enchanted creature back to full usefulness, through either bounce or enchantment removal. With the deficiencies of needing a target, losing card economy, and giving your opponent options, why would one ever choose to play this type of spell? Because some of them are so powerful in effect that they simply cannot be ignored. This week I’m taking a look back at what I consider the ten most powerful Enchant Creature spells ever printed.
 
@@ -646,4 +639,4 @@ Do you agree? Disagree? Have your own opinion? Let it out on our [message boards
 
 * * *
 
-*Ben may be reached at uncommonknowledge@wizards.com.*
+*Ben may be reached at <a href="mailto:" data-archived-email="uncommonknowledge@wizards.com">uncommonknowledge@wizards.com</a>.*

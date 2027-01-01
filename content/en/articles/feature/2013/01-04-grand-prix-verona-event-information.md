@@ -58,35 +58,7 @@ archive_source:
   captured_at: '2022-01-28 20:53:23+00'
   template: drupal
   sha256: 68e957e227d7c756cb739ce52780607da6d39ae38b99998c6b61ea784b3ea20a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:decklist@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - decklist@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpwinner@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/5d/8c/5d8c531760e1cad77db4fae9462ae55874fed2d9414f06f14eee9b521d69361c.jpg)**Information**
 
@@ -163,7 +135,7 @@ Follow live streaming video coverage of Grand Prix Verona at twitch.tv/magicprot
 *   Skip the player meeting
 *   Late arrival up to the number of byes earned (you should be on site one hour before the start of your round)
 
-If you register with sleep-in, you have to send your decklist by e-mail to decklist@tournamentcenter.eu before Wednesday March 6, 20:00.  
+If you register with sleep-in, you have to send your decklist by e-mail to <a href="mailto:" data-archived-email="decklist@tournamentcenter.eu">decklist@tournamentcenter.eu</a> before Wednesday March 6, 20:00.\
  If we don't receive your decklist or if it contains errors, you will be subject to the appropriate penalties (such as a game loss). At the event, you just have to go to the Side Events Stage before the start of your round to hand in your Media Publicity Form, and to collect your participation foil.
 
 The main tournament at Verona is open to **Magic** players of all ages. 
@@ -301,7 +273,7 @@ Discover Verona at [Wikitravel](http://wikitravel.org/en/Verona). Check the trav
 ### Contact Information
 
 Tournament Organizer: SA (Wizards of the Coast), represented by Dazzle Events BVBA  
- Email: wizards@hasbro.co.uk / info@tournamentcenter.eu  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> / <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>\
  Phone: 1-877-913-8881 
 
 **Venue Address** 
@@ -314,4 +286,4 @@ Verona Fiere – Hall 1
 [www.veronafiere.it](http://www.veronafiere.it/)  
 [Click here for map](http://goo.gl/maps/mbG8M) 
 
-Top 64 payout information: gpwinner@tournamentcenter.eu
+Top 64 payout information: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu">gpwinner@tournamentcenter.eu</a>

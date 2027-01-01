@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-05-20 10:40:59+00'
   template: aspx
   sha256: 1f7cbec78703e599343df07d56593e1c82dec4a7e43fe7d0b18aaa0c9f066d3b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:alex.bastecki@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - alex.bastecki@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/6b/d3/6bd397d0567a27744ec9994426ea16c31aaf99023e73785f2bbde5a8215f60a1.jpg) 
 
@@ -137,7 +123,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Staff**  
- The Head Judge for Grand Prix Philadelphia is Christopher Richter. If you are a judge interested in volunteering, please submit an application through [Judge Apps here](http://apps.magicjudges.org/events/40/). If you have any questions regarding judging, please contact Alex Bastecki at alex.bastecki@gmail.com. We are accepting applicants until August 31, 2012. Send your applications early! Judge certification will be available on site.
+ The Head Judge for Grand Prix Philadelphia is Christopher Richter. If you are a judge interested in volunteering, please submit an application through [Judge Apps here](http://apps.magicjudges.org/events/40/). If you have any questions regarding judging, please contact Alex Bastecki at <a href="mailto:" data-archived-email="alex.bastecki@gmail.com">alex.bastecki@gmail.com</a>. We are accepting applicants until August 31, 2012. Send your applications early! Judge certification will be available on site.
 
 **Notes**  
  
@@ -247,7 +233,7 @@ Steve Prescott will be at Grand Prix Philadelphia, with more artists to be added
 
 Tournament Organizer: Professional Event Services  
  Web site: [www.professional-events.com](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 (toll free US and Canada)
 
 **Venue Address**

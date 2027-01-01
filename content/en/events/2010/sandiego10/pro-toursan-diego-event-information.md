@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-02 08:26:54+00'
   template: aspx
   sha256: e3ceb378a3bd74cb95c778e271d090607bce74880aa28e8f1bcc8b3907f4565f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/8e/36/8e3699533f70db0b1456e65c575c34e3c8f92c3b5f28a520fa2b72430730505e.jpg) 
 
@@ -98,7 +84,7 @@ San Diego, California has the nicest weather in the United States of America. Th
 
 This will be the fourth time the Pro Tour has come to San Diego. Previous stops provided such memorable events as [Farid Meraghni's crowning achievement](https://web.archive.org/web/20100113000000/http://www.wizards.com/sideboard/event.asp?event=PTSD02) in his 2002 Rookie of the Year season, [Nicolai Herzog's remarkable win in 2004](/en/events/2004/ptsd04/live-coverage-of-2004-pro-tour-san-diego) (in back-to-back Limited Pro Tours), and the [Sliver-fueled triumph of Chris Lachmann and Jacob Van Lunen](/en/events/2007/ptsdg07/sliver-kids-stun-san-diego) in 2007's Two-Headed Giant event.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Registration and Player Party</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Join your fellow players for the Pro Tour–San Diego Player Party! Come enjoy the great food and <b>Magic </b> drafting!</p>&#10;                  <p>&#10;                    <b>San Diego Convention Center</b>&#10;                    <br> Exhibit Hall D <br> 111 West Harbor Drive <br> San Diego, CA 92101 <br><a href="http://www.visitsandiego.com/maps/">Map</a><br><b>Time:</b> 6 p.m. - 10 p.m., Thursday, February 18 (Registration ends at 9 p.m.) <br></p>&#10;                  <p>Players must have a signed waiver and consent form to compete at Pro Tour–San Diego. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on February 19 may be denied entry to the Pro Tour.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a>scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Registration and Player Party</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Join your fellow players for the Pro Tour–San Diego Player Party! Come enjoy the great food and <b>Magic </b> drafting!</p>&#10;                  <p>&#10;                    <b>San Diego Convention Center</b>&#10;                    <br> Exhibit Hall D <br> 111 West Harbor Drive <br> San Diego, CA 92101 <br><a href="http://www.visitsandiego.com/maps/">Map</a><br><b>Time:</b> 6 p.m. - 10 p.m., Thursday, February 18 (Registration ends at 9 p.m.) <br></p>&#10;                  <p>Players must have a signed waiver and consent form to compete at Pro Tour–San Diego. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on February 19 may be denied entry to the Pro Tour.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Tournament Location
 
@@ -125,7 +111,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for Pro Tour–San Diego. Wizards asks that all media requests be submitted by February 12 (one week prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for Pro Tour–San Diego. Wizards asks that all media requests be submitted by February 12 (one week prior to the event).
 
 ### Site Attractions
 

@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-01-19 13:21:58+00'
   template: drupal
   sha256: fb49c427130483ef2ee0b43ce12ca055ac641199172186200312c54917751f9c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/6d/8e/6d8e7e95f06530e051a507e753cdfb3186b9101832a7192e9821cfb5eb6e0e24.jpg)**Information**
 
@@ -264,7 +250,7 @@ You may want to get the VLC Tourist Card at the Tourist Info office at the airpo
 ### Contact Information
 
 Tournament Organizer: Glen White (Gordian Knot Games)  
- Email: Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**
@@ -274,4 +260,4 @@ Tournament Organizer: Glen White (Gordian Knot Games)
  46035 Valencia (Spain)  
 [Click here for map.](http://goo.gl/maps/WM5JJ) 
 
-Top 64 payout information: GPPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="GPPrizes@GordianKnotGames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

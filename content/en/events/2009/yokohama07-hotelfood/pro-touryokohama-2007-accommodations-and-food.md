@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2009-06-03 18:52:31+00'
   template: aspx
   sha256: 3f56ff8766ec9c472f728c4483debc001fcfc02fdc7d364d246a1d63de5f0455
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:front@hotel-cosmo.co.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 ### Pacific Convention Plaza Yokohama
 
@@ -115,7 +108,7 @@ Address: 2-9-1 Kita-Saiwai, Nishi-ku, Yokohama-shi
  Phone: 045-314-3111/Fax: 045-316-1600  
  Single rooms from 9,500 yen  
  2 train stops away from the venue on Minato-Mirai Line (7-min. walk from Yokohama Station);  
- English website: [http://www.hotel-cosmo.co.jp/eng/home.html](https://web.archive.org/web/20090603185231/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.hotel-cosmo.co.jp/eng/home.html) (reservation through email)  
+ English website: [http://www.hotel-cosmo.co.jp/eng/home.html](https://web.archive.org/web/20090603185231/https://www.wizards.com/Site/LeavingWizards.aspx?url=http://www.hotel-cosmo.co.jp/eng/home.html) (reservation through <a href="mailto:" data-archived-email="front@hotel-cosmo.co.jp">email</a>)
 
 **Yokohama Kokusai Hotel**  
 

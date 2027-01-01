@@ -63,13 +63,6 @@ render_recovery:
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 ---
 As this is being written, we are in the middle of preparing to cover the World *Magic* Cup in Rotterdam. It is the last of a string of major events that seem to have come right on the heels of each other. There are still a smattering of Grand Prix between now and the events around Pro Tour *Aether Revolt*, but for the most part it is a welcome respite from a long year of covering *Magic* tournaments. Which means we can sit back and enjoy some of life's finer things.
 
@@ -146,6 +139,6 @@ Looking for a Standard Showdown tournament near you? Use this locator to find yo
 
  
 
-Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at standardshowdown@wizards.com or by filling out the form below.
+Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> or by filling out the form below.
 
 [Content loading...](http://www.snapapp.com/)

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 A concept I love in Commander is scaling. Many cards are simply what they say they are: [Runeclaw Bear](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) is just a 2/2 no matter how many players there are in the game. As a card, it doesn't scale with the game it's in.
 
@@ -284,7 +277,7 @@ As always, in Commander, a little variety goes a long way.
 
 This week's question is a one for the deck builders out there: **What is your favorite deck that's had multiple commanders available?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the deck and commanders
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

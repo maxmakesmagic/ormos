@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2015-12-17 04:19:33+00'
   template: drupal
   sha256: 13667ac6e8645a07ce7dcc614ad37d4a9bcf24eaf26c516b8993f9f9e3dbb6ea
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
+render_recovery: []
 deck_sources:
 - capture_id: 1147758
   url: http://magic.wizards.com/en/articles/archive/reconstructed/dragon-ramp-2015-04-07
@@ -896,7 +889,7 @@ Get your deck building engines ready for Exploit Week!
 
 **Deadline:** Monday, April 13 at 6 p.m. Pacific Time.
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com.
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

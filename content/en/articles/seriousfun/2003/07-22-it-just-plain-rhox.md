@@ -268,13 +268,6 @@ render_recovery:
   labels:
   - Hull Breach
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 ### Thorn Elemental's shorter, stouter cousin
 
@@ -322,4 +315,4 @@ That's all for this week. Thanks to my readers, and Wizards, for allowing for ot
 
 * * *
 
-*You may reach Anthony at seriousfun@wizards.com. Regretfully, Anthony cannot help with decks any more. But he loves hearing from fellow players on just about any other topic. He also checks the message boards regularly for reader ideas and comments.*
+*You may reach Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Regretfully, Anthony cannot help with decks any more. But he loves hearing from fellow players on just about any other topic. He also checks the message boards regularly for reader ideas and comments.*

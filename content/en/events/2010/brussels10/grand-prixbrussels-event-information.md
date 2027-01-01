@@ -67,13 +67,6 @@ render_recovery:
   - Mysteries of the Deep
   - Summit Apes
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/e3/ca/e3ca05e6eb907cc17055e90b8505e5569526ec9efcdea9f1016fa6eaef0a5dd6.jpg) 
 
@@ -318,7 +311,7 @@ Brussels is both the heart of Europe and the European Union. Brussels Expo enjoy
 ### Contact Information
 
 Wizards of the Coast  
- Email: custserv@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
  Telephone: +32.70.233.277 
 
 **Venue Address** 

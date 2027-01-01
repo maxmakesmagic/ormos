@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-03 18:20:03+00'
   template: drupal
   sha256: 628c4a1251d5ef7eb298325901f3bfa6b6953eaa0e069458909e337421841f94
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, *Magic Online* players!
 
@@ -121,7 +114,7 @@ Magic Online *is the heart of digital gaming for* Magic*, and I'm thrilled to ha
 
 Finally, I wanted to take a moment to say thank you to Worth Wollpert, who helped build the foundation that will let us deliver on our 2017 goals. Worth led *Magic Online* from its nadir to its greatest success, all while tirelessly advocating for the players. So, this April when everyone on *Magic Online* is playing *Amonkhet* on release day, take a moment to #BlameWorth one more time.
 
-When you're not blaming Worth, however, you can reach the *Magic Online* team in the regular places: email us at magiconlinefeedback@wizards.com, reach out on Twitter to [@MagicOnline](http://www.twitter.com/MagicOnline), or directly to me ([@ckiritz](http://www.twitter.com/ckiritz)), Lee Sharpe ([@mtg\_lee](http://www.twitter.com/mtg_lee)), or Alli Medwin ([@trulyaliem](https://twitter.com/trulyaliem)).
+When you're not blaming Worth, however, you can reach the *Magic Online* team in the regular places: email us at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>, reach out on Twitter to [@MagicOnline](http://www.twitter.com/MagicOnline), or directly to me ([@ckiritz](http://www.twitter.com/ckiritz)), Lee Sharpe ([@mtg\_lee](http://www.twitter.com/mtg_lee)), or Alli Medwin ([@trulyaliem](https://twitter.com/trulyaliem)).
 
 With that, [*Aether Revolt* is here](/en/articles/magiconline/2017/01-12-aether-revolt-launches-january-25-on-magic-online), so get out there, join the revolt, and play some *Magic*!
 

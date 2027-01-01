@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:51:18+00'
   template: contentful
   sha256: 58b4c01f4d7ceee1c9b04dfa8159d0f794efa5a7b45501c88e272e759e49adb8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 For the last [two](/en/articles/makingmagic/2017/01-17-aether-way-part-1) [weeks](/en/articles/makingmagic/2017/01-24-aether-way-part-2), I've been sharing card-by-card stories from *Aether Revolt*. Today is my third and final column in this series. That said, let's talk about more cards.
 
@@ -203,7 +196,7 @@ This will, of course, now raise the question of when we're hitting artifacts cos
 
 # Third and Goal
 
-That's all the time I have for today. I hope you've enjoyed these last three weeks of card-by-card stories. As always, I'm interested to hear your feedback on both columns as well as *Aether Revolt* (I'm interested to hear about the whole set or any subset of cards). You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+That's all the time I have for today. I hope you've enjoyed these last three weeks of card-by-card stories. As always, I'm interested to hear your feedback on both columns as well as *Aether Revolt* (I'm interested to hear about the whole set or any subset of cards). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I start answering your questions about *Aether Revolt*.
 

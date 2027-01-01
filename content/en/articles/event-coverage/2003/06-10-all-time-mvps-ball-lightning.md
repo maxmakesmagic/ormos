@@ -354,13 +354,6 @@ render_recovery:
   labels:
   - Skizzik
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
 ---
 Last week’s Sligh poll was very close. I received more email from Fireblast supporters than for either Ball Lightning or Jackal Pup. When I think back to the golden age of Sligh, right around *Tempest*, the card I immediately think of is Fireblast. While Jackal Pup softened up my opponents and Ball Lightning put them into Fireblast range, it was Fireblast that so often ended games. But, in the end, Ball Lightning edged out Fireblast for this week’s MVP. This can be attributed to a number of factors. For one, Ball Lightning had a longer window to impress people, being Standard-legal for two core sets, as opposed to Fireblast’s life of a single block. Ball Lightning is much splashier than Fireblast, being a rare creature with a huge effect on the game. It’s more damage at a “lower cost”. Well, we’ll delve more into Ball Lightning in the next few paragraphs. For everyone who wrote in about Fireblast and Jackal Pup, don’t worry – they’ll be back on the ballot before too long.
 
@@ -458,6 +451,6 @@ Over the years, there have been a ton of Ball Lightning remakes and variants, no
 
 Which card do you think should be the next All-Time MVP? Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don’t worry; we’ll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/f0/9f/f09f4d2a172231ed02bcfadb60e0264389ebd0a5d2bbaaf40ad6a927154a8f0e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Crystalline Sliver<br><figure class="card-frame"><a><img alt="Crystalline Sliver" src="https://i.ormos.uk/dd/27/dd2744b77b123b3e2d9f3e258213a2c024d6a05547e63952c412521534db3ffd.jpg"></a></figure><br>Lin Sivvi, Defiant Hero<br><figure class="card-frame"><a><img alt="Lin Sivvi, Defiant Hero" src="https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg"></a></figure><br>Lord of Atlantis<br><figure class="card-frame" data-border="white"><a><img alt="Lord of Atlantis" src="https://i.ormos.uk/9e/26/9e267c0ea7afbdc0115ccc81062cf9d7aa83b8c4994a51a4c81240c673ff7935.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

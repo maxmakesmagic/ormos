@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-28 19:54:27+00'
   template: drupal
   sha256: cc031c24dc4d5ed8051478ca0af7c0698fc37aba676be6f65d3283bddd87a0a4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:bprill.MTG@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bprill.MTG@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@PhoenixGamesInc.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@PhoenixGamesInc.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/ec/dc/ecdcd8264113bea197d4f1cd06d648f3ca251e01596e6b29dd1c433a20583aba.jpg)**Information**
 
@@ -158,7 +144,7 @@ You may ONLY skip the player meeting if you paid for the Sleep-In Special.
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- The Head Judge for this event is Scott Marshall. The official application window has closed to be considered for a judge or admin position. If you wish to volunteer for this event, want to discuss testing, or have other questions, please contact event judge manager Bryan Prillaman at bprill.MTG@gmail.com.
+ The Head Judge for this event is Scott Marshall. The official application window has closed to be considered for a judge or admin position. If you wish to volunteer for this event, want to discuss testing, or have other questions, please contact event judge manager Bryan Prillaman at <a href="mailto:" data-archived-email="bprill.MTG@gmail.com">bprill.MTG@gmail.com</a>.
 
 * * *
 
@@ -249,7 +235,7 @@ When traveling southbound on 75/85 or the GA 400, take exit 249-C (Williams Stre
 ### Contact Information
 
 Tournament Organizer: [Phoenix Games - Jeff Williams](http://www.phoenixgamesinc.com/)  
- Email: info@PhoenixGamesInc.com  
+ Email: <a href="mailto:" data-archived-email="info@PhoenixGamesInc.com">info@PhoenixGamesInc.com</a>\
  Phone: 407-578-4263 for Tournament, Staff or Event Questions
 
 **Venue Address**

@@ -60,14 +60,7 @@ archive_source:
   captured_at: '2022-08-25 12:03:00+00'
   template: drupal
   sha256: 97eb73d7d19acbdfd156fb8558cf5c3a9413b72fd9478d64ff4aaebf7905876c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Over fifteen years ago, I was a young Lee Sharpe in my college apartment. I read on the internet that a beta was opening for an online version of my favorite game, *Magic: The Gathering*. I signed up immediately. And I did so many *Invasion* block drafts. This new way to play was filling a huge need in my life I didn't even know I had beforehand.
 
@@ -257,7 +250,7 @@ We're about halfway through 2017, and it's been a pretty great year so far. Clea
 
 In addition, we've increased support for those non-rotating formats with the expansion of Weekend Challenges, added 1v1 Commander (with regular Commander returning on July 5), added Throwback Gauntlets to our event suite, and continued to run Flashback Drafts and Cubes.
 
-As for new features, we're working on getting prizes displayed in the client (like they should have been from the start) as well as adding some tools to help our game support team support you if you do have a problem while playing *Magic Online*. If you have things you'd like to see us work on, let us know by emailing us at magiconlinefeedback@wizards.com.
+As for new features, we're working on getting prizes displayed in the client (like they should have been from the start) as well as adding some tools to help our game support team support you if you do have a problem while playing *Magic Online*. If you have things you'd like to see us work on, let us know by emailing us at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 It's been humbling and amazing to help deliver *Magic Online* to the best and most passionate fans in the world, and while we've had some ups and downs over the years, I feel very lucky to have been part of this community for so long. Thanks for being a part of fifteen years of *Magic Online* history, none of which would have been possible without your passion and support. Now, when does that *Vintage Cube* start again?
 

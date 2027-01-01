@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-16 08:12:00+00'
   template: drupal
   sha256: b1c61fcc40663d548418e1d94ec85da5d0e0dc8ef89ae436debb7b9b18926553
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings *Magic Online* players,
 
@@ -141,7 +134,7 @@ Finally, we're looking to get as many of those missing *Battlebond* and *Command
 
 Well, there you have it. 2018 has been a busy year, but we've been very pleased with how it's gone so far, and judging from your activity, you have been too. We look forward to bringing even more variety to your *Magic Online* experience, and I can't wait to battle you in the CHAOS DRAFT! League!
 
-If you have feedback for how we're doing, let us know at magiconlinefeedback@wizards.com or hit me up on Twitter [@ckiritz](https://twitter.com/ckiritz).
+If you have feedback for how we're doing, let us know at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a> or hit me up on Twitter [@ckiritz](https://twitter.com/ckiritz).
 
 Thanks for a great first half of the year!
 

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hi, folks! It's time for another edition of From the Lab, and this week I'm doing something special. You see, it's Choose Two Week here at Daily MTG, in honor of the new cycle of Commands in *Dragons of Tarkir*. However, I've been given free reign to pretty much do whatever I want with this theme, which means I'll be taking it in a very different direction. Back in 2013, I wrote an [article](/en/articles/from-the-lab/2013/05-13-spinning-the-wheel) where I used the random button on the Gatherer to select cards, then built a deck around each one. After the article was published I received quite a few requests to do another article with that idea, but I never quite got around to it. Well today, that changes.
 
@@ -253,4 +246,4 @@ With all that mana, [Mystic Speculation](https://web.archive.org/web/20150413000
 
 # Snake Eyes
 
-Well, this chaotic adventure has finally reached its end. However, this is not the end for me, as I'll be back next week with a plan to sacrifice creatures for fun and profit. If you liked this article, hated it, want to see more or never want to see it again, let me know via email at MTGCannon@gmail.com, or contact me on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/). See ya!
+Well, this chaotic adventure has finally reached its end. However, this is not the end for me, as I'll be back next week with a plan to sacrifice creatures for fun and profit. If you liked this article, hated it, want to see more or never want to see it again, let me know via email at <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>, or contact me on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/). See ya!

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-05-09 00:54:40+00'
   template: classic_asp
   sha256: 3850ed3c2d7a289b92969418b90a8a047a01e40cec74f762364b0a348a13c600
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttechsupport@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - techsupport@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -82,7 +75,7 @@ In addition, we want to give a special thanks to our most dedicated testers. We 
 
 Those who qualify will receive an email awarding them a promotional coupon for the ***Magic** Online* Store. This means you can start playing with a theme deck or booster draft for FREE!
 
-To participate in this offer it is critical that we have your accurate email address. If your email address is out of date, please call our Technical Support Team at (425) 687-2156 or email them with the following information at techsupport@wizards.com by 6/18 PDT 6:00 p.m.
+To participate in this offer it is critical that we have your accurate email address. If your email address is out of date, please call our Technical Support Team at (425) 687-2156 or email them with the following information at <a href="mailto:" data-archived-email="techsupport@wizards.com">techsupport@wizards.com</a> by 6/18 PDT 6:00 p.m.
 
 *   Username
 *   Billing Address

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Welcome to the lab, my magical compatriots. It's Time Travel Week here on DailyMTG.com, where we'll be looking at the core concept of *Khans of Tarkir* block and other tangentially related ideas. It also happens to be a special day for me, as this is my 101st article for From the Lab. I've decided to combine the two ideas, and today I'll be looking at some of my favorite articles from my earlier days on the job. Unless you've been reading the column every week for over two years, (in which case, thanks, you are awesome) there will probably be at least one or two you haven't seen before, and I'll be throwing in a deck idea here and there as well.
 
@@ -272,4 +265,4 @@ Fortunately, it was more than worth it. The response to this article was one of 
 
 # Time is Running Out
 
-Well, that's the end of today's journey through time. There have been a lot of ups and downs (mostly ups) to writing this column over the last two years, and I'm excited to see what the next two have in store. I'm also curious to know what you all thought of this little time travel experience, so feel free to share your thoughts with me on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/), or shoot an email to MTGCannon@gmail.com. See ya!
+Well, that's the end of today's journey through time. There have been a lot of ups and downs (mostly ups) to writing this column over the last two years, and I'm excited to see what the next two have in store. I'm also curious to know what you all thought of this little time travel experience, so feel free to share your thoughts with me on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/), or shoot an email to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. See ya!

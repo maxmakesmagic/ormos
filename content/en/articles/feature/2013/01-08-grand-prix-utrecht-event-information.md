@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2021-10-24 07:41:46+00'
   template: drupal
   sha256: 5eccb0c9309bb6af47b0f2dad2dc8aa434db3542df121b041cd9b64f52a67e61
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpwinner@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/84/5d/845dc2585f4f4aeacad267f6c01f3d03750140aaecb4b6190bf982d0ba442a5c.jpg)**Information**
 
@@ -329,7 +308,7 @@ For more information on Utrecht, visit [Wikitravel](http://wikitravel.org/en/Utr
 ### Contact Information
 
 Tournament Organizer: Hasbro SA (Wizards of the Coast), represented by Dazzle Events BVBA  
- Email: wizards@hasbro.co.uk / info@tournamentcenter.eu  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> / <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>
 
 **Venue Address** 
 
@@ -339,4 +318,4 @@ Tournament Organizer: Hasbro SA (Wizards of the Coast), represented by Dazzle Ev
  On site: €135 per team  
 [Click here for map](http://goo.gl/maps/XFQJq) 
 
-Top 64 payout information: gpwinner@tournamentcenter.eu
+Top 64 payout information: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu">gpwinner@tournamentcenter.eu</a>

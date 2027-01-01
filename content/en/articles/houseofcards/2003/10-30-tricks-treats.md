@@ -1114,20 +1114,6 @@ render_recovery:
   labels:
   - Nightmare
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thouseofcardsmail@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcardsmail@yahoo.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -1273,4 +1259,4 @@ Mark
 
 * * *
 
-*Mark may be reached at houseofcardsmail@yahoo.com. Send rules-related **Magic** questions to ask@wizards.com.*
+*Mark may be reached at <a href="mailto:" data-archived-email="houseofcardsmail@yahoo.com">houseofcardsmail@yahoo.com</a>. Send rules-related **Magic** questions to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>.*

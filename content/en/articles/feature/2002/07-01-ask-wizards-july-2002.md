@@ -50,18 +50,11 @@ archive_source:
   captured_at: '2022-05-18 12:53:00+00'
   template: drupal
   sha256: 76f9b735fa303140bb3f219220e724cdb1660909770337140e06a68b38ae368a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.*
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 ### July 31
 

@@ -50,21 +50,7 @@ archive_source:
   captured_at: '2021-10-22 14:05:52+00'
   template: drupal
   sha256: 2de82343c0ba937def75506a717b811ae3e0ce8198d12dcf9fa5af7fd655881f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:helene.bergeot@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - helene.bergeot@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b9/4d/b94d2fecbf3e6330564a57f3c8e1b7b8d7287d7ee4bc375672e8b59084f4e70c.jpg)
 
@@ -127,7 +113,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on May 23 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at +1 (206) 793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at +1 (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 ### Tournament Hall Hours
 
@@ -142,7 +128,7 @@ Pro Tour-Hollywood is a three-day Standard format event with a prize purse of $2
 
 ### Media Requests
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for Pro Tour–Hollywood. Wizards asks that all media requests be submitted by May 16 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for Pro Tour–Hollywood. Wizards asks that all media requests be submitted by May 16 (one week prior to the event).
 
 ### Site Attractions
 

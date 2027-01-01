@@ -491,13 +491,6 @@ render_recovery:
   labels:
   - Reverent Mantra
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -539,4 +532,4 @@ Granted, you won't make many friends with the above deck. But contrary to popula
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

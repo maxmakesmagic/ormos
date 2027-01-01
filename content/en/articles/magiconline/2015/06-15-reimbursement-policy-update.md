@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-14 01:18:59+00'
   template: drupal
   sha256: 12d93d563f5e7f8ecfa282acd08cc5d773e62842e2f6803c108293c0a84cf02e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Last October, we made a few changes to *Magic Online*’s reimbursement process. If you missed it, you can read Robert Schuster's write-up [here](/en/articles/magiconline/2014/10-27-reimbursement-policy-update). Since we made those changes, we have continued to listen and, as a result of your feedback, we are rolling out additional updates on Wednesday, June 17.
 
@@ -109,4 +102,4 @@ Players may also have reimbursement requests denied. Our customer support team's
 
 The latest update aims to increase the quality of the *Magic Online* service by increasing technical support across the board, helping players resolve issues that lead to reimbursement requests, and providing long-term solutions for players instead of temporary fixes through more extensive troubleshooting references and one-on-one support.
 
-We look forward to your feedback as we roll out these changes. Feel free to reach out to us via any of the avenues on our [contact page](https://web.archive.org/web/20150615000000/http://company.wizards.com/contact-us#company), on Twitter [@MagicOnline](https://twitter.com/MagicOnline), or by sending an email to magiconlinefeedback@wizards.com.
+We look forward to your feedback as we roll out these changes. Feel free to reach out to us via any of the avenues on our [contact page](https://web.archive.org/web/20150615000000/http://company.wizards.com/contact-us#company), on Twitter [@MagicOnline](https://twitter.com/MagicOnline), or by sending an email to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.

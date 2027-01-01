@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 16:25:32+00'
   template: drupal
   sha256: f0103c3a052cca3e15a54a4eba7577407e1cb8b8b9dd7e8ac185628a3be9839d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/51/6c/516c234a4a9a79ba1cd51c902c0ffa5c546247730a2273f3a432ac2fb497881d.jpg)**Information**
 
@@ -297,7 +290,7 @@ RATES
 ### Contact Information
 
 Tournament Organizer: [Tournamentcenter.eu](http://www.tournamentcenter.eu/)  
- Email: info@tournamentcenter.eu  
+ Email: <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>\
  Phone Number: +32 53 39 88 83 
 
 **Tournament Location**  

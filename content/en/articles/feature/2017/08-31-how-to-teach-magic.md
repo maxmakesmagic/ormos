@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:48+00'
   template: contentful
   sha256: 1952aecffce2058b9b1270591628e266715dcf1ff0156909ea7585606f7137e5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasics Magic @gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Today's Beyond the Basics is going to be a little different.
 
@@ -237,7 +230,7 @@ One of the most rewarding feelings I get is when I teach somebody new to play *M
 
 Hopefully you're now well equipped with the skills to go out there and teach some of those around you.
 
-Have any questions, thoughts, or comments? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail (in English, please) at BeyondBasics*Magic*@gmail.com.
+Have any questions, thoughts, or comments? I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasics*Magic*@gmail.com</a>.
 
 I'll be back next week with another Beyond the Basics. Talk with you again then!
 

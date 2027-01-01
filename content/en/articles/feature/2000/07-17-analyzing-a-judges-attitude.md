@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-24 23:01:46+00'
   template: drupal
   sha256: 090ad373165ca820b80a66ecd5e53a735b90a77b91949971edca4479ae80b9ef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:friedrich@doctor.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - friedrich@doctor.com
-  occurrences: 1
+render_recovery: []
 ---
 *Friedrich Rademacher*
 
@@ -99,4 +92,4 @@ Well all this is just a thought in times of insomnia.
 
 Just have fun while your judging because if you don't have fun .. what are you doing it for? Please feel free to send me your opinion our any suggestion. : )
 
-Friedrich Rademacher DCI Level 1 Judge friedrich@doctor.com
+Friedrich Rademacher DCI Level 1 Judge <a href="mailto:" data-archived-email="friedrich@doctor.com">friedrich@doctor.com</a>

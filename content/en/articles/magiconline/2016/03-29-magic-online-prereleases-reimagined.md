@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2016-09-10 07:58:35+00'
   template: drupal
   sha256: 94a54ff3a0eb470d1a0ebb4abfde5dc10a2dd35a5df50727454c5379e69670e1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The worst thing about the Prerelease experience is that, when you're done, all you really want to do is Prerelease some more. Prereleases are like Christmas, where you get to unwrap your presents and play with them right then and there.
 
@@ -108,7 +101,7 @@ We're no longer going to have Release events. Monday, April 18, at 10 a.m. PT, t
 
 Additionally, the downtime people dislike the most is the one right after the new set. You just want to play more games, and we want to let you do that. So this downtime is canceled! When analyzing the events in light of this, we decided we're going to go ahead and change Constructed prizes on Monday, April 18, at 10 a.m. PT as well. For a few minutes, we'll have to pause the Leagues and remove/replace the queues, so if you're on right then, pay attention to [@MagicOnline](https://twitter.com/MagicOnline) on Twitter to know when the changes have been implemented.
 
-I hope you're as excited about these event changes as we are to bring them to you. If you have feedback on these events or other *Magic Online* items, you can give it to us through the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or via email at magiconlinefeedback@wizards.com.
+I hope you're as excited about these event changes as we are to bring them to you. If you have feedback on these events or other *Magic Online* items, you can give it to us through the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or via email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe
 

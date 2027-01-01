@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:04+00'
   template: contentful
   sha256: e34fe2e4197ebb8719d0029eda62d6ce5e71b4aba0c0a795670535334cd1be48
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome back! I've been using these weeks to tell the full story of *Ixalan*'s design and development. (You can see Part 1 [here](/en/articles/makingmagic/2017/09-04-just-for-ix-alan-part-1) and Part 2 [here](/en/articles/makingmagic/2017/09-11-just-for-ix-alan-part-2); today's column assumes you've already read the last two columns.) I'm not quite done with the story yet, though. When last we left, Ken Nagle (he and I were the co-design leads of *Ixalan*) had just turned over the design file to development, so that's where I'm going to start today.
 
@@ -186,7 +179,7 @@ There are a lot of smaller pieces to the design, but I'll hit that over the next
 
 # Time to Explore
 
-And that, in just three short weeks, is the story of *Ixalan*'s design and development. It went through a lot of changes, significantly more than the average set, but it ended up in a pretty sweet place. I hope you all enjoyed these columns, and as always, I'm interested in your feedback. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know what you think about both the preview columns and *Ixalan*. In particular, I'm curious what you think about each of the four factions.
+And that, in just three short weeks, is the story of *Ixalan*'s design and development. It went through a lot of changes, significantly more than the average set, but it ended up in a pretty sweet place. I hope you all enjoyed these columns, and as always, I'm interested in your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) and let me know what you think about both the preview columns and *Ixalan*. In particular, I'm curious what you think about each of the four factions.
 
 Join me next week when I begin the *Ixalan* card-by-card design stories.
 

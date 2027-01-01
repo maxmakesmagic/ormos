@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-04-28 19:20:00+00'
   template: aspx
   sha256: f02e72da11bcec8887eca01fee7c23767fa8c0f146250a02dc0794fc551d2f86
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:clifford@playeventsllp.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - clifford@playeventsllp.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/7c/23/7c23b00b27821ea605e79cbe97613957f35098bd56fe9c395180c3ba44101369.jpg) 
 
@@ -251,7 +244,7 @@ Located in the heart of Kowloon Bay, [Kowloonbay International Trade and Exhibit
 ### Contact Information
 
 Tournament Organizer: [Play! Events](https://www.facebook.com/PlayEventsLLP)  
- Email: clifford@playeventsllp.com  
+ Email: <a href="mailto:" data-archived-email="clifford@playeventsllp.com">clifford@playeventsllp.com</a>\
  Phone: +65 9763 9833 
 
 **Venue Address**

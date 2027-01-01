@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:21+00'
   template: contentful
   sha256: c3465e4fd64e4819326c398064867efbc209da1340e97b6662e1c1471924bc18
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Last year, I wrote an article called "[Colorful Replies](/en/articles/makingmagic/2018/07-16-colorful-replies)," which was a mailbag column where I let all of you directly ask questions of the five colors. It was so popular, I promised I'd do it again. Well, it's again. Here's the tweet I posted:
 
@@ -465,7 +458,7 @@ Who picked out these questions?
 
 # In Living Color
 
-That's all the time I have for today. Thanks to everyone who took time to send in a question. Just like last year, this was a lot of fun to do. I hope you all enjoy it. As always, I'm interested in hearing feedback about this column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Thanks to everyone who took time to send in a question. Just like last year, this was a lot of fun to do. I hope you all enjoy it. As always, I'm interested in hearing feedback about this column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for *Commander (2019 Edition)* previews.
 

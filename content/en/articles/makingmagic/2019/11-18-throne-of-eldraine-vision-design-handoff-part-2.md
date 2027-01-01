@@ -69,13 +69,6 @@ archive_source:
   template: contentful
   sha256: 5dc8bb689ec27e6a014c28070db295c4da6a25cafcd2f5d0c69e5c1532a8c148
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -492,7 +485,7 @@ As I explained above, this document was only one means of communicating the visi
 
 * * *
 
-That's it. That's all 7,000-plus words of the *Throne of Eldraine* vision design handoff document. I hope you enjoyed reading it. As I said last week, if this is something you'd like to see me do again (or maybe never do again), please email me or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
+That's it. That's all 7,000-plus words of the *Throne of Eldraine* vision design handoff document. I hope you enjoyed reading it. As I said last week, if this is something you'd like to see me do again (or maybe never do again), please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) and let me know.
 
 Join me next week when I talk about facing the scariest thing in design.
 

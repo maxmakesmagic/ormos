@@ -1002,13 +1002,6 @@ render_recovery:
   labels:
   - Fledgling Dragon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 This past weekend was the first PTQ of the season in Gray Matter’s area. I did not make the trip to Massachusetts last weekend, instead I stayed in NYC to play in a $150 Extended tournament. I played u-g madness to mediocre results, but I was very happy with the deck. I spent some time with teammate Don Lim, working on a more refined list for the PTQ. Don wanted to add more hard counterspells — especially Foil, for its interaction with madness spells. We were able to squeeze two into the deck. The deck absolutely murders red decks, so the narrow Chills in the sideboard became much more flexible Powder Kegs. The “new” deck looked like this:
 
@@ -1653,4 +1646,4 @@ Courtesy of Gray Matter Conventions
 
   
 
-There is not a convenient PTQ next week, so I will be playing in a Grand Prix Trial at Neutral Ground. I can be reached for comment, suggestions and the inevitable criticism at brian@fightlikeapes.com. See you somewhere soon!
+There is not a convenient PTQ next week, so I will be playing in a Grand Prix Trial at Neutral Ground. I can be reached for comment, suggestions and the inevitable criticism at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>. See you somewhere soon!

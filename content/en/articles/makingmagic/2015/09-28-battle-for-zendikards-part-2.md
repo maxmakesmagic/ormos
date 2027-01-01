@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:11:48+00'
   template: contentful
   sha256: f2685a15d2b4cdd4fab17ff1f3588d52b6eb2b0e25489e79d9f94f8f7a2aefdb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I began telling some card-by-card (and cycle-by-cycle) design stories. Today, I continue. As this is Part 2, I'm assuming you read Part 1. (You can read it [here](/en/articles/makingmagic/2015/09-21-battle-for-zendikards-part-one) if you haven't.)
 
@@ -255,7 +248,7 @@ My favorite card from this time period was a colorless enchantment that simply s
 
 **The End Is Near**
 
-That's all the time we have today. I hope you've enjoyed my jaunt this week and last through a number of cards and cycles from *Battle for Zendikar*. As always, I would love to hear any feedback on today's column through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have today. I hope you've enjoyed my jaunt this week and last through a number of cards and cycles from *Battle for Zendikar*. As always, I would love to hear any feedback on today's column through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when **\[REDACTED\]**.
 

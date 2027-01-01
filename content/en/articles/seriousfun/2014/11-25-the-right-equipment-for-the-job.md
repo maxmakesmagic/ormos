@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-09-09 12:17:49+00'
   template: drupal
   sha256: 6a5fbd8b830d6dfb6021420170096ec6d31bd0baba87b22aa22ca4d29eab2433
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 Since stories have been told, we have had a fascination with gear. The idea that humanity would use something to aid them in a trial, quest, or search for some larger prize has been present. Where would David have been without his trusty sling? Just mentioning equipment often conjures up a better image of a story than describing the main character in the story. If I mentioned a bullwhip, a light saber, and a "precious" ring, most of you would be able to immediately picture not just main characters, but entire storylines for these famous pieces of equipment. Equipment is a powerful draw for most of us.
 
@@ -191,8 +184,8 @@ Another option to keep in mind with [Basilisk Collar](https://web.archive.org/we
 
 This card appeals to the Vorthos in everyone, offering up flavor like no other Equipment can. It provides a win condition that screams out to the rest of the players in your game, "Come stop me!" [Elbrus, the Binding Blade](https://web.archive.org/web/20141125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elbrus%2C+the+Binding+Blade) drops the gauntlet and announces to everyone at the table that things are getting crazy.
 
-I'd love to hear about your favourite Equipment. Talk to me on Twitter ([@manaburned](http://www.twitter.com/manaburned/)) or send me an email (mtgseriousfun@gmail.com). I'm always on the lookout for interesting cards and interactions that will up the fun in my games.
+I'd love to hear about your favourite Equipment. Talk to me on Twitter ([@manaburned](http://www.twitter.com/manaburned/)) or send me an email (<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>). I'm always on the lookout for interesting cards and interactions that will up the fun in my games.
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned/)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

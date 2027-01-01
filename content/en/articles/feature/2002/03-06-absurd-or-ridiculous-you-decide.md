@@ -80,13 +80,6 @@ render_recovery:
   - Tolaria
   - Shelkin Brownie
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:editor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 Hi, everyone in ether-land. I’m a **Magic** editor here at Wizards of the Coast, which means my job involves card wordings. Abilities, flavor text, and names; packaging, inserts, and rules updates -- anything with words gets a nice fresh scrubbing by the editing department before being foisted onto the public. Speaking of which, I’d like to enlighten you about the “bands with other” ability... possibly the worst keyworded ability of all time.
 
@@ -134,4 +127,4 @@ Oh, well. If only Shelkin Brownie could remove “bands with other” from the r
 
 * * *
 
-*Comments? Email editor@wizards.com. I reserve the right to not answer any "bands with other" rules questions, however.*
+*Comments? Email <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>. I reserve the right to not answer any "bands with other" rules questions, however.*

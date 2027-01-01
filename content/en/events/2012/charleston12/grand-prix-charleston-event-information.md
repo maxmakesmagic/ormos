@@ -45,13 +45,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:bprill.MTG@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bprill.MTG@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -63,13 +56,6 @@ render_recovery:
   - Hypersonic Dragon
   - Vassal Soul
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: mailto:info@phoenixgamesinc.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@PhoenixGamesInc.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/df/bb/dfbb3933d193993963e8c4d303eecee215727686299f465ceacd0826480d1eb2.jpg) 
 
@@ -145,7 +131,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Staff**  
- The Head Judge for this event is Jeff Morrow. The official staff application window has closed, if you still wish to volunteer for this event, want to discuss testing, or have other questions, please contact judge manager Bryan Prillaman at bprill.MTG@gmail.com.
+ The Head Judge for this event is Jeff Morrow. The official staff application window has closed, if you still wish to volunteer for this event, want to discuss testing, or have other questions, please contact judge manager Bryan Prillaman at <a href="mailto:" data-archived-email="bprill.MTG@gmail.com">bprill.MTG@gmail.com</a>.
 
 **Notes**  
  
@@ -239,7 +225,7 @@ The Convention Center and Hilton Embassy Suites are located just outside the Cha
 
 Tournament Organizer: Phoenix Games – Jeff Williams  
  Web site: [www.PhoenixGamesInc.com](http://www.phoenixgamesinc.com/)  
- Email: info@PhoenixGamesInc.com  
+ Email: <a href="mailto:" data-archived-email="info@phoenixgamesinc.com">info@PhoenixGamesInc.com</a>\
  Phone: 407-578-4263 for tournament, staff or event questions
 
 **Venue Address** 

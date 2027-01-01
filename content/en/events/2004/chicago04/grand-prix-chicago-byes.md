@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2004-12-16 06:23:13+00'
   template: classic_asp
   sha256: f21d8e71794ce02e6feae2eec2bc2ceab12693b19cd13bf73a898ed2509ca2e8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Byes are based on the following criteria:
 
@@ -62,4 +55,4 @@ To find the number of ratings byes your team has for Grand Prix-Chicago, go to t
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-may-june-2003-season">A-O</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2004-january-2005-season">P-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

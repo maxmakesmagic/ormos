@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-04-08 17:15:15+00'
   template: aspx
   sha256: f78564b175bf57a1aba9f605be4c0969f5d53a72e19eb22dceabb655d52e9c1a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:stev@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - stev@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b0/9c/b09c351bdfb2ac06c794c50eaf84e932484fdce7bff9cb96390b7efac60a05d0.jpg) 
 
@@ -248,7 +241,7 @@ For travel information, please visit [legionevents.com](http://legionevents.com/
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://legionevents.com/)  
- Email: stev@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="stev@legionevents.com">stev@legionevents.com</a>\
  Phone: 608-616-0841 
 
 **Venue Address**

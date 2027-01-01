@@ -62,20 +62,6 @@ render_recovery:
   - Grindclock
   - Delver of Secrets
   occurrences: 13
-- code: unsupported_link
-  element: a
-  target: mailto:decklist@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - decklist@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto:gpwinner@tournamentcenter.eu '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/53/c9/53c9f0814ad43ac5fc11780c974b5bf9054ee33ab9d4cd688b7273e26cadaffe.jpg) 
 
@@ -153,7 +139,7 @@ Discover Rimini at [Wikitravel](http://wikitravel.org/en/Rimini).
 *   Saturday, July 27: Tournament begins at 09:30
 *   Sunday, July 28: Day Two begins at 09:00
 
-If you register with sleep-in, you have to send your decklist by e-mail to decklist@tournamentcenter.eu before Wednesday July 24, 20:00. If we don't receive your decklist or if it contains errors, you will be subject to the appropriate penalties (such as a game loss). At the event, you just have to go to the Side Events Stage before the start of your round, to hand in your Media Publicity Form, and to collect your participation foil.
+If you register with sleep-in, you have to send your decklist by e-mail to <a href="mailto:" data-archived-email="decklist@tournamentcenter.eu">decklist@tournamentcenter.eu</a> before Wednesday July 24, 20:00. If we don't receive your decklist or if it contains errors, you will be subject to the appropriate penalties (such as a game loss). At the event, you just have to go to the Side Events Stage before the start of your round, to hand in your Media Publicity Form, and to collect your participation foil.
 
 The main tournament at Grand Prix Rimini is open to **Magic** players of all ages. 
 
@@ -332,4 +318,4 @@ Tournament Organizer: [Dazzle Events](http://www.tournamentcenter.eu/)
  Italy  
 [Click here for map](http://goo.gl/maps/Ud6Og)
 
-Top 64 payout information: gpwinner@tournamentcenter.eu
+Top 64 payout information: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu">gpwinner@tournamentcenter.eu</a>

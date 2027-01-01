@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-02-17 21:11:14+00'
   template: aspx
   sha256: 70465b45f7cd3e29c6674dcbdd9f6d8950a455d7d60745f81c6242d7e1fc4672
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/44/95/449513e5b169f45f3faeea923d9e62746f5a9f09e25a7417caf1465df7e735a9.jpg) 
 
@@ -248,7 +241,7 @@ Randy Gallegos, Mike Bierek, and Seb McKinnon will be in attendance at this even
 
 Tournament Organizer: Jason Ness and Michael MacPhee  
  Website: [www.westcanevents.com](https://www.westcanevents.com/)  
- Email: snoman321@hotmail.com
+ Email: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>
 
 **Venue Address**
 

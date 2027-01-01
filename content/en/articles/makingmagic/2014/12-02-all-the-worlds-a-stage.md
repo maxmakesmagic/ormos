@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-20 18:58:05+00'
   template: contentful
   sha256: 1098d91fd8a4ee3dbc220e7d568f5ad5b133fb8ffced8251369224707a6b5404
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Worlds Week. This week is the 21st *Magic: The Gathering* World Championships, which is being held in Nice, France (you can [watch live here](https://web.archive.org/web/20141202000000/https://magic.wizards.com/node/314801)). Originally, I thought it might be fun to walk you through all the Worlds (as I have had the pleasure of attending all but one) but I realized [I did that back in 2009](/en/articles/makingmagic/2009/11-16-around-the-worlds-in-fifteens-years). Upon further inspection, I realized I have also written an entire article about the first [Worlds in 1994](/en/articles/makingmagic/2005/11-28-a-different-worlds) and the second [Worlds in 1995](/en/articles/makingmagic/2012/08-13-numbers-on-a-white-board). I even once wrote [an article filled with Worlds trivia](/en/articles/makingmagic/2013/07-29-where-in-the-worlds). For today, I thought it would be fun to focus on a different aspect of Worlds.
 
@@ -191,7 +184,7 @@ The US and Germany ended up splitting the two big events, but Germany had clearl
 
 # All Over the Worlds
 
-We're out of time, so future stories of Worlds will have to wait for other Worlds theme weeks. I hope you enjoyed today's tales and am very interested in your feedback. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+We're out of time, so future stories of Worlds will have to wait for other Worlds theme weeks. I hope you enjoyed today's tales and am very interested in your feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I check my mail.
 

@@ -488,13 +488,6 @@ render_recovery:
   labels:
   - Grinning Demon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -595,4 +588,4 @@ Finally, Skinthinner gets my Fine Writing Award™ for card title in this set. (
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

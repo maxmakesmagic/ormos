@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 There are many facets of Commander I find elusive: a deck that "just works" from the start when it's put together; the right mix of mana sources to ensure every spell can be cast when I want it; the perfect creatures to support and answer my beck and call.
 
@@ -543,7 +536,7 @@ Earning a win in Commander often casts a shadow over all of the other fun that h
 
 But in the time between drawing your opening hand and the final play being made, there's a ton of room to accomplish amazing feats. I want to know the best you've performed yourself: **What is the best "Commander achievement" you've unlocked?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to share the moment and decklist
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

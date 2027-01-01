@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:39+00'
   template: contentful
   sha256: 2f134e25f8d65cb6fb33cddf234f36da5362381edc76a974669d449d429c5350
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is a game of change. The cards are constantly changing. The mechanics are constantly changing. The themes are constantly changing. The worlds are constantly changing. The overall structure of how sets are released is constantly changing. Through it all, one thing has stayed the same: the method by which we make the game—what we call design and development. That's been a constant from the day I joined Wizards R&D 22 years ago. Today, I explain how and why that system is finally changing as well.
 
@@ -180,7 +173,7 @@ This means from the start of exploratory design to the end of play design is 20 
 
 # Design Up Ahead
 
-From this point forward, I'm going to start referring to the new teams by their current name, so from now on, for example, when a new set comes out, I'll be introducing the Vision Design team for the set in my column. I'm happy to finally share with all of you a change that happened for us years ago. I'm curious to hear your thoughts on this change. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+From this point forward, I'm going to start referring to the new teams by their current name, so from now on, for example, when a new set comes out, I'll be introducing the Vision Design team for the set in my column. I'm happy to finally share with all of you a change that happened for us years ago. I'm curious to hear your thoughts on this change. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I look at a skill that has helped me design *Magic* for 22 years.
 

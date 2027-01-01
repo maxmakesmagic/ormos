@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-04-21 09:00:53+00'
   template: classic_asp
   sha256: 04c717d2f1542277f917280823d0cf7acdfc5a7f6edef9a11be304f5842c4c91
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Qualify for Worlds on Magic Online!
 
@@ -180,7 +173,7 @@ The booster pack prizes will not pass down.
 
 ### Player Information & Logistics
 
-**In order to remain eligible for the invitation, all qualified players must email molworldsqt@wizards.com before the start of the final tournament with the following information: Full Legal Name, Full Address, Phone, and DCI number with their Username as the subject. (Account passwords will not be requested--never give your password to anyone.) In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their names.**
+**In order to remain eligible for the invitation, all qualified players must email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> before the start of the final tournament with the following information: Full Legal Name, Full Address, Phone, and DCI number with their Username as the subject. (Account passwords will not be requested--never give your password to anyone.) In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their names.**
 
 Failure to provide accurate information may result in significant penalties, including suspension from both online & physical **Magic** tournaments. 
 

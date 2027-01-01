@@ -786,13 +786,6 @@ render_recovery:
   labels:
   - Island
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tuncommonknowledge@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - uncommonknowledge@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -995,4 +988,4 @@ Next Week: The Punisher Mechanic makes good.
 
 * * *
 
-*Ben may be reached at uncommonknowledge@wizards.com.*
+*Ben may be reached at <a href="mailto:" data-archived-email="uncommonknowledge@wizards.com">uncommonknowledge@wizards.com</a>.*

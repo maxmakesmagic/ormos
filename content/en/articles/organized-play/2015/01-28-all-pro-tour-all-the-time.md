@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2016-05-02 23:41:40+00'
   template: drupal
   sha256: 94d3352ee1e96eeed6cc7d066a62cf2730853d191223de10ad24c2f0182c179c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - please let us know immediately
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@capefeargames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@capefeargames.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@cartitan.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cartitan.com
-  occurrences: 1
+render_recovery: []
 ---
 *Editor's Note: Please note the closing time for registration at the Pro Tour has been changed from 8 p.m. to 7 p.m., contrary the information contained in an earlier version of this article.*
 
@@ -100,13 +79,13 @@ Pro Tour *Fate Reforged* takes place at the [Gaylord National Resort & Conventio
 
 Regardless of the airport you are landing at, Super Shuttle is an option that will get you to the venue: [Super Shuttle](http://www.supershuttle.com/) offers transportation from both airports to your destination.
 
-For players, registration for the big event begins on Thursday at 4 p.m. local time and will run until 7 p.m. local time. If you are unable to check in during these times, *please let us know immediately*. Remember to bring a form of identification with you! This can be a driver's license or a passport, and chances are you have one of these if you're coming to the Pro Tour. Don't leave it at the hotel!
+For players, registration for the big event begins on Thursday at 4 p.m. local time and will run until 7 p.m. local time. If you are unable to check in during these times, *<a href="mailto:" data-archived-email="premierplay@wizards.com">please let us know immediately</a>*. Remember to bring a form of identification with you! This can be a driver's license or a passport, and chances are you have one of these if you're coming to the Pro Tour. Don't leave it at the hotel!
 
 If you need cards for your deck, we will have two on-site vendors: Cape Fear Games and Card Titan. While we are working closely with them to make sure we have the wide selection of cards that Modern Constructed oftentimes demands, we can't guarantee they will have everything you want. I highly recommend contacting them via email if you need something specific so that they can prepare accordingly. Their email addresses are:
 
-info@capefeargames.com
+<a href="mailto:" data-archived-email="info@capefeargames.com">info@capefeargames.com</a>
 
-info@cartitan.com
+<a href="mailto:" data-archived-email="info@cartitan.com">info@cartitan.com</a>
 
 The tournament hall opens at 8 a.m. Friday through Sunday, and closes at 9 p.m. on Friday and Saturday. We will be closing the hall on Sunday at 6 p.m.
 

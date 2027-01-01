@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:36:29+00'
   template: contentful
   sha256: cd5e153ff2a9c016bae996d0573c0a357ea6e0008295820bb84777a983538b49
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Next week we'll be talking in more depth about the world of Ravnica as we get ready for *Guilds of Ravnica* previews. It will be our third trip to the plane of Ravnica. Before I start talking about that though, I thought it would be good to have a column looking back at our previous trips to the guild world. I will walk through how both Ravnica blocks got designed and fill you in on some of the behind-the-scenes stories I haven't shared before. Hopefully, that sounds like fun. (If, by the way, you want to read my original columns about their designs, here you go: *Ravnica* – [Part 1](/en/articles/makingmagic/2005/09-05-city-planning-part-i), [Part 2](/en/articles/makingmagic/2005/09-12-city-planning-part-ii), and [Part 3](/en/articles/makingmagic/2005/09-19-city-planning-part-iii), and *Return to Ravnica* – [Part 1](/en/articles/makingmagic/2012/09-03-on-investment-part-1), [Part 2](/en/articles/makingmagic/2012/09-10-return-on-investment-part-2), and [Part 3](/en/articles/makingmagic/2012/09-17-return-on-investment-part-3)).
 
@@ -231,7 +224,7 @@ Interestingly, *Return to Ravnica* leaned very heavily on original *Ravnica*'s d
 
 # Third Time's the Charm
 
-Hopefully, you enjoyed today's slightly different look at the designs of *Ravnica* and *Return to Ravnica* blocks. If you have any comments on this column or either of those blocks, you can share them with me through an email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Hopefully, you enjoyed today's slightly different look at the designs of *Ravnica* and *Return to Ravnica* blocks. If you have any comments on this column or either of those blocks, you can share them with me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I talk about the designs of some famous cards from *Ravnica* and *Return to Ravnica* blocks.
 

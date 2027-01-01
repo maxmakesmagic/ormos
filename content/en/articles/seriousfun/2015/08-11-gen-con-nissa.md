@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to Nissa Week! Of all the planeswalker-themed weeks, I've been looking forward to this one more than a Canadiens vs. Leafs game!\[[1](#_ftn1 "")\] As soon as I was informed this would be Nissa Week, I knew what I was going to write about. The deadline for my articles is one week before they are published, so while Gen Con is long past for you, I was in Indianapolis enjoying "The Best Four Days in Gaming" just yesterday. I knew going in to Gen Con that I wanted to build a couple more decks. Naturally, when I saw Nissa, I knew who my next commander was going to be. In previous weeks, I've talked about a variety of topics relating to each creature and planeswalker, but I have yet to do a play-by-play. What better place to do that than Gen Con?
 
@@ -266,7 +259,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-Mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">Mtgseriousfun@gmail.com</a>
 
 * * *
 

@@ -58,20 +58,13 @@ archive_source:
   captured_at: '2022-01-25 15:04:45+00'
   template: drupal
   sha256: bc139dc909ac33ec2c987c01521ac74093aaf3ab68a2c22f7b631752267eefae
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:follow@loadingreadyrun
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - follow@loadingreadyrun
-  occurrences: 1
+render_recovery: []
 ---
 Kathleen and the LoadingReadyRun crew prepare for the Born of the Gods Prerelease. Will Kathleen’s unique strategy pay off in the end? Will others bend to her suggestion?
 
 <a class="youtube-video" href="https://www.youtube.com/watch?v=uwxwDYsqc10">Friday Nights - The Road</a>
 
-Talk about this series on Twitter with the #FridayNightsMTG hashtag and be sure to follow@loadingreadyrun!
+Talk about this series on Twitter with the #FridayNightsMTG hashtag and be sure to <a href="mailto:" data-archived-email="follow@loadingreadyrun">follow@loadingreadyrun</a>!
 
 Watch all the previous episodes on our Friday Nights YouTube Playlist!
 

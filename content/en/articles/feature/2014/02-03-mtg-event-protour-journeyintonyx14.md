@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2021-10-17 07:19:17+00'
   template: drupal
   sha256: 9bec09ef6e1f0abef078ed39dc63c560f9a9ede23f8080948e37a8b78bbae19c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:singles@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singles@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:courtney.maheras@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - courtney.maheras@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3a/47/3a479711bb834d59d196a7b48c981cbaf45449b91622fe54c3534d1e54b48831.jpg)
 
@@ -156,14 +135,14 @@ Here's a rundown of the scheduled spectator events at the Pro Tour:
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](https://web.archive.org/web/20140203000000/https://magic.wizards.com/en/articles/archive/magicthegatheringcom-author-archive-magicthegatheringcom-staff-2003-02-06): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Journey into Nyx*. Wizards of the Coast asks that all media requests be submitted according to this schedule: 
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Journey into Nyx*. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 *   Video coverage: By April 18 (4 weeks prior to the event)
 *   Non-video coverage: By May 2 (two weeks prior to the event)
 
 Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, May 15 from 4 p.m. - 8 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event. 
+Media check-in will take place Thursday, May 15 from 4 p.m. - 8 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -187,7 +166,7 @@ Thursday: 4 p.m. - 8 p.m.
  Saturday: 8 a.m. - 9 p.m.  
  Sunday: 8 a.m. - 6:30 p.m.
 
-Single-card vendor Legion Games will be at the venue starting Thursday night for player registration. To ensure specific card availability, we encourage players to contact singles@legionevents.com in advance of the Pro Tour. 
+Single-card vendor Legion Games will be at the venue starting Thursday night for player registration. To ensure specific card availability, we encourage players to contact <a href="mailto:" data-archived-email="singles@legionevents.com">singles@legionevents.com</a> in advance of the Pro Tour.
 
 **Format**  
 
@@ -230,7 +209,7 @@ Sheraton Suites Galleria-Atlanta
 
 **Time:** 4-8 p.m., Thursday, May 15 
 
-If you are unable to attend the official player registration Thursday evening, please email courtney.maheras@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration Thursday evening, please email <a href="mailto:" data-archived-email="courtney.maheras@wizards.com">courtney.maheras@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
 **Location:** Cobb Galleria Centre - Hall D  
  Two Galleria Parkway  

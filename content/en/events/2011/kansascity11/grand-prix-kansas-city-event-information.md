@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-07 01:06:36+00'
   template: aspx
   sha256: 5e4db7b01687e8aa1a5deccafac911dea57e5a7d95cce967deb89b639edba02f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/7a/73/7a736780eb2d9dfe4811bfcc7fbf1242fc1fc9af9eba279b2619ca1eeee21dec.jpg) 
 
@@ -146,7 +132,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Staff**  
- Judges interested in volunteering for Grand Prix Kansas City should email Chris Richter at judge@legionevents.com.
+ Judges interested in volunteering for Grand Prix Kansas City should email Chris Richter at <a href="mailto:" data-archived-email="judge@legionevents.com">judge@legionevents.com</a>.
 
 **Notes**  
  
@@ -241,7 +227,7 @@ For more travel information please visit [www.legionevents.com](http://www.legio
 
 Tournament Organizer: Legion Events  
  Web site: [www.legionevents.com](http://www.legionevents.com/)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone: (608) 616-0841
 
 **Venue Address** 

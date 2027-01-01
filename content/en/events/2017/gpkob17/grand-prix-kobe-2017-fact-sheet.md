@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 111e4ca33aedc32eafbbd203e9a93b77cca8e67744aaef9836e53ff097e40af1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gp-info@googlegroups.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp-info@googlegroups.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ render_recovery:
 **[CLICK HERE FOR MAP](https://goo.gl/maps/Kk2uU85EADT2)**
 
 ****Tournament Organizer:** [Hobby Station](http://www.hbst.net/)  
-**Email:** gp-info@googlegroups.com  
+**Email:** <a href="mailto:" data-archived-email="gp-info@googlegroups.com">gp-info@googlegroups.com</a>
   
 **Main Event Registration Fee:**** JP¥10,000  
 ****Maximum Main Event Capacity:**** 3,100 Players  

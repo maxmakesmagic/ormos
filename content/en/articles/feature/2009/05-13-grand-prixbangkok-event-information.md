@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-16 06:21:57+00'
   template: drupal
   sha256: d4b64a6d761a05f049ee16903afbfce50e83628764a1d388c2c1b5bf80b345d8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:david.ong@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/6f/4a/6f4a5b524659ca43451db977cc611e3109722e35be78fcab2912a1630d484317.jpg)**Information**
 
@@ -133,7 +126,7 @@ The main tournament at Grand Prix–Bangkok is open to **Magic** players of all 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix–Bangkok is David Vogin. If you wish to volunteer as a judge at Grand Prix–Bangkok, please contact David Ong at david.ong@wizards.com.
+ The Head Judge for Grand Prix–Bangkok is David Vogin. If you wish to volunteer as a judge at Grand Prix–Bangkok, please contact David Ong at <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>.
 
 **Notes**  
 
@@ -278,7 +271,7 @@ Advance tickets are available at all principal stations or the Bangkok Railway A
 
 Wizards of the Coast  
  Web: [www.wizards.com](https://web.archive.org/web/20090513000000/http://www.wizards.com/)  
- Email: david.ong@wizards.com  
+ Email: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>\
  Telefone: +65-63095279
 
 **Venue Address**

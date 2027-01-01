@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:55:44+00'
   template: contentful
   sha256: 477ac60a9511d24bace4845da5ebee216de7fe2c33aaf37bd846abd6e35273af
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasics Magic @gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 A little while back, I started a series of articles that each cover when you should put a specific number of cards in your deck. I already covered four copies of a card in "[Four of a Kind](/en/articles/feature/2016/12-30-four-of-a-kind)," and three copies of a card in "[Three's Company](/en/articles/feature/2016/08-25-threes-company)."
 
@@ -175,7 +168,7 @@ I encourage you to try out the same. Ideally, you'd never be in situation #5—a
 
 That wraps up my look at two-ofs! With two, three, and four in the books, you can expect one to be not too far in the future.
 
-In the meantime, if you have any thoughts or questions at all, I'd love to hear from you! You can always find me by sending out a tweet to my [Twitter](https://twitter.com/@GavinVerhey), asking me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at BeyondBasics*Magic*@gmail.com.
+In the meantime, if you have any thoughts or questions at all, I'd love to hear from you! You can always find me by sending out a tweet to my [Twitter](https://twitter.com/@GavinVerhey), asking me a question on my [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasics*Magic*@gmail.com</a>.
 
 Have a good time picking out the right numbers for all of the cards in your decks, and talk with you again next week!
 

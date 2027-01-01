@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Nothing is eternal, not even Eternal formats. The constant addition of new sets puts Commander in endless flux. While Vintage and Legacy, as well as Modern, generally hinge on what, if anything, is added to or removed from their banned lists, it's the piles of new cards and legendary creatures that make what once was a favorite deck into next week's pile of things for another.
 
@@ -518,7 +511,7 @@ Just like building decks, taking them apart is a personal process. Whatever your
 
 This week's question, again, looks at how the past looks different from the future: **Which card or cards turned out far better than you expected in your Commander deck?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300 word limit to explain the cards and reasons
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

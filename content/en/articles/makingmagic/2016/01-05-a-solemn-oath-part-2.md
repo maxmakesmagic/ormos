@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 17:13:46+00'
   template: contentful
   sha256: 6600b7fb9fcced1769b67e1ec31a80dfe93495eae8f1bcbf38c6be2655226dbd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 When [last we left our intrepid *Oath of the Gatewatch* design team](/en/articles/makingmagic/2015/12-29-a-solemn-oath-part-1) , we learned that the second set in the *Battle for Zendikar* block had been built around Kozilek, an Eldrazi titan that everyone had assumed had left the plane of Zendikar. Instead, he had burrowed underground and was returning to the aid of his trapped fellow titan, Ulamog. The team came up with the idea of having Kozilek's reality-warping ability reflected by having colorless mana as a cost requirement. This resulted in us coming up with a new symbol for colorless mana as well as creating a new basic land, Wastes.
 
@@ -178,7 +171,7 @@ The one last change made by development was making the Oaths legendary, both to 
 
 ![](http://media.wizards.com/2015/ogw_239nCi30ks3/en_fQLCvzkpuG.png)
 
-That's all I have for today. As always, I'm eager to hear any feedback on either my column or the new set. You can send me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. As always, I'm eager to hear any feedback on either my column or the new set. You can send me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start telling some card-by-card stories about the set.
 

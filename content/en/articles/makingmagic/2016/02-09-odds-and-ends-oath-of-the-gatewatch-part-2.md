@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:02:36+00'
   template: contentful
   sha256: c7308ce09c486956a3cb71344aed0e005bca5c750a8c4c2e7ac195154f63c42d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Last week, [I started a mailbag column](/en/articles/makingmagic/2016/02-02-odds-and-ends-oath-of-the-gatewatch-part-1) for questions about *Oath of the Gatewatch*. I had so many questions I couldn't fit them all in one column, so I decided to make it a two-parter. (I urge you to read last week's column if you haven't, because I'm going to assume you did.) That said, let's get to the questions:
 
@@ -237,7 +230,7 @@ The order of the Eldrazi titans appearing was 100% a story-driven decision.
 
 # Mailbag of Marbles
 
-Once again, I have to draw the column to a close. As always, I had a lot of fun answering questions about the latest set and plan to do an Odds and Ends when *Shadows over Innistrad* comes out. Being that this is going to be a recurring feature, I'm eager to hear your feedback about what you think of it and how I can improve future iterations. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Once again, I have to draw the column to a close. As always, I had a lot of fun answering questions about the latest set and plan to do an Odds and Ends when *Shadows over Innistrad* comes out. Being that this is going to be a recurring feature, I'm eager to hear your feedback about what you think of it and how I can improve future iterations. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I move from Odds and Ends to Nuts and Bolts.
 

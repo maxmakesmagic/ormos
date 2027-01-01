@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-01-27 03:24:01+00'
   template: drupal
   sha256: 3554dfbc2e72bd0f3dfdcee0a729d1dcd3c28a154e6ea63e1dbd668da8fb00f5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:theferrett@theferrett.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - theferrett@theferrett.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -107,7 +100,7 @@ I can come up with topics all the live-long day, but none of that matters unless
 
 In particular, there were two articles where I asked for ideas to extend them into a series—[this one](/en/articles/seriousfun/2007/04-24-the-bug-report-blues) and [this one](/en/articles/seriousfun/2007/08-28-the-power-of-the-dark-side)—and the faint creaky whirr of a dying hard drive consigned those emails into a bottomless abyss. ("I play [Oubliette](https://web.archive.org/web/20071002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oubliette), targeting your PC." "Darn. No response.") 
 
-So I'd like to ask each of you three questions—with the understanding that you may have already answered them, and I just didn't see it—and ask you to email me at theferrett@theferrett.com: 
+So I'd like to ask each of you three questions—with the understanding that you may have already answered them, and I just didn't see it—and ask you to email me at <a href="mailto:" data-archived-email="theferrett@theferrett.com">theferrett@theferrett.com</a>:
 
 > **1) Bug Report Blues**  
 > 

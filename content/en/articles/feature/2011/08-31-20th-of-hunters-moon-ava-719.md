@@ -67,14 +67,7 @@ archive_source:
   captured_at: '2022-05-25 15:48:49+00'
   template: drupal
   sha256: 42433d294b565969d903b6a308f67c47e543224c00bd3089144846222a559a5f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:bengrorot@mail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bengrorot@mail.com
-  occurrences: 1
+render_recovery: []
 ---
 20th of Hunter's Moon, Ava. 719
 
@@ -84,4 +77,4 @@ These pathetic humans are as mewling infants. I grow tired of my arrangement. In
 
 Thatu
 
-**bengrorot@mail.com**
+**<a href="mailto:" data-archived-email="bengrorot@mail.com">bengrorot@mail.com</a>**

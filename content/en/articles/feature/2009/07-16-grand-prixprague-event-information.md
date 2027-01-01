@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-21 01:11:32+00'
   template: drupal
   sha256: 2136287367a46bb66d41d9cfb3a4de3aa5a546badf11a4e9de01d3ad7a6a9781
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gppra09/gp_prague_wide.jpg)**Information**
 
@@ -233,7 +226,7 @@ Travel information can easily be found at the venue website [www.incheba.cz](htt
 
 **Wizards of the Coast**  
 **Web**: [www.wizards.com](https://web.archive.org/web/20090716000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
 **Phone**: +32.70.233.277
 
 **Venue address**  

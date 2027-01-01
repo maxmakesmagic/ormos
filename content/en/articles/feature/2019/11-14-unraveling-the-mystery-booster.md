@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:33:46+00'
   template: contentful
   sha256: 8c62a23bba8f0572256d5ddbe75e5c74c0e85b759be5f042e22997491c751cf7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Note:** This article shares information about the original *Mystery Booster* release in 2019. The updated 2021 *Mystery Booster: Convention Edition* release through WPN stores featured several changes, including the removal of some cards and new artwork for two playtest cards. (Foil cards are not part of the *Convention Edition* version.) [Learn about these changes, and see the new list of reprinted cards here](/en/articles/feature/2021/06-21-mystery-booster-convention-edition-returns-with-in-store-events).
 
@@ -813,7 +806,7 @@ One of the most popular sentences I heard people say all weekend? "Wait. . .THAT
 Have fun, and talk with you soon!
 
 —Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
 Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

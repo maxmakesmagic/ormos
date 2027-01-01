@@ -43,13 +43,6 @@ render_recovery:
   labels:
   - Psychatog
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Dingus[Egg')
@@ -256,7 +249,7 @@ There are very few chances left to pick up pro points before the World Champions
 
 [Top 8 decks (in Spanish)](https://web.archive.org/web/20040203161058/http://www.wizards.com/leaving.asp?url=http://www.metropolisusera.com/nacional2002mazos.htm&origin=sideboard_wir_20020509a)
 
-Please continue to submit the National coverage links to me at ashv80@hotmail.com.
+Please continue to submit the National coverage links to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
 
 ### Magic Trivia
 
@@ -310,4 +303,4 @@ Alexander Witt was battling against Kai Budde in Top 4 of the Masters. Each play
 
 Faceless Butcher is a great card, but it has rarely been better than when cast against Ken Ho. Ho had a Resilient Wanderer enchanted with Shade's Form and another creature in play. Before Butcher even came into play and its target was chosen, Ho activated the Wanderer's ability. He discarded Strength of Lunacy with madness, enchanting the Wanderer with it and giving it protection from black. Once that resolved, both Shade's Form and Strength of Lunacy fell off the Wanderer, and once Butcher came into play, Ho's opponent chose his other creature as a target, now that the Wanderer had protection from black.
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

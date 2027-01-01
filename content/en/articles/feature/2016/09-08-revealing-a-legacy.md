@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:23+00'
   template: contentful
   sha256: 62c097622e22e90d6fed16c8c43d9c1c6142f1f8ff775c0e339e7df47e465ebf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 I remember when I was fourteen years old. *Champions of Kamigawa* came out, and with it came this little card:
 
@@ -169,7 +162,7 @@ Are those the kind of countermeasures you'll need to take? Well, it depends a lo
 
 That wraps up my preview of Lost Legacy—and hopefully you have a better idea of how to properly use it. Cast it wisely!
 
-If you have any thoughts or comments, feel free to reach me by sending a [tweet](http://www.twitter.com/gavinverhey) or a [Tumblr](http://www.gavinverhey.tumblr.com/) message. You can also always reach me via email at BeyondBasicsMagic@gmail.com.
+If you have any thoughts or comments, feel free to reach me by sending a [tweet](http://www.twitter.com/gavinverhey) or a [Tumblr](http://www.gavinverhey.tumblr.com/) message. You can also always reach me via email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week with another *Kaladesh* preview card. Talk with you again then!
 

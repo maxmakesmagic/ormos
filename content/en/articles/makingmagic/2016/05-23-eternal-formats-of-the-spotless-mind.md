@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:01:30+00'
   template: contentful
   sha256: 20efb4a336dd8578aac93b0b440f9b38436d5fe93dc6c4e115d001854d3b03c0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the *Eternal Masters* preview week. This week, I'll be walking you through the history of the Eternal formats Vintage and Legacy, introducing the *Eternal Masters* design team, talking about how *Eternal Masters* was designed, and then showing off a preview card (here's a hint—I designed it! Okay, not the best of hints). If this sounds like fun, read on.
 
@@ -209,7 +202,7 @@ Yes, my preview card is [Sneak Attack](https://web.archive.org/web/2016052300000
 
 # *Eternal* Flame
 
-That's all I have for today. Hopefully you enjoyed my peek into *Eternal Masters* and the history behind Vintage and Legacy, as well as the design of [Sneak Attack](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack). As always, I'm eager to hear your feedback, on either today's article, *Eternal Masters*, any of the Eternal formats, or even [Sneak Attack](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack). You can write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. Hopefully you enjoyed my peek into *Eternal Masters* and the history behind Vintage and Legacy, as well as the design of [Sneak Attack](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack). As always, I'm eager to hear your feedback, on either today's article, *Eternal Masters*, any of the Eternal formats, or even [Sneak Attack](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack). You can write me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I explore what I've learned in the last 20 years.
 

@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:37+00'
   template: contentful
   sha256: e7c93e69bd419aa80caedef7139855b9047f216fe24254acad9e52a8aebf69f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/greatdesignersearch3/2018/02-06-essay-what-you-will), I walked you all through the first *Great Designer Search 3* trial, the essay test. This week it's time to start talking about the second trial, the multiple-choice test. To do that, I want to first give everyone a chance to take the test, so here's how it's going to work. You can reveal the full test by clicking the button below. Take the test, then tally your score using the answer key provided. Then continue reading the rest of this article; I'll explain all the answers. Because this test is so long, the explanations will take multiple weeks. Sound fun?
 
@@ -1371,7 +1364,7 @@ We've been dialing back color hosers, so destroying all the Forests isn't someth
 
 # Halfway There
 
-This trial had a lot of questions, so we're going to have to get to the second half next week. As always, I'm eager to hear your feedback about the test, the answers, or the *Great Designer Search* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+This trial had a lot of questions, so we're going to have to get to the second half next week. As always, I'm eager to hear your feedback about the test, the answers, or the *Great Designer Search* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 If this has piqued your interest in the *Great Designer Search 3*, don't forget to check back in on Friday, March 9, for the first "show."
 

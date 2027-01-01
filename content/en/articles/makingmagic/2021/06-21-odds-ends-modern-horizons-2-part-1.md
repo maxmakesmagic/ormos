@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-06-01 07:51:43+00'
   template: contentful
   sha256: 3ba66dd111dc2daa8b42a14dd43794e81169f6d43646aac415de5dc97d3bb690
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's time for my mailbag column on *Modern Horizons 2*, where I get to answer all your questions about the set. Here's the tweet I posted:
 
@@ -196,7 +189,7 @@ I mentioned earlier that we ended up using the 1996 Dakkon Blackblade comic as a
 
 # *Modern* Times
 
-That's all the time we have for today. I want to thank everyone who sent in questions and Aaron Forsythe for helping today with some of the answers. As always, I'm eager for any feedback, whether it be on a question I or Aaron answered or on *Modern Horizons 2* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I want to thank everyone who sent in questions and Aaron Forsythe for helping today with some of the answers. As always, I'm eager for any feedback, whether it be on a question I or Aaron answered or on *Modern Horizons 2* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week with more mailbag answers from Aaron and myself.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:46:08+00'
   template: contentful
   sha256: c4916e9b45001f8a6ea1eda2884cd1ca45e577a2244971d6bb071d556cbdbfb9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Back in 2004, right before the release of *Unhinged*, I wrote an article [revealing 100 of the jokes from *Unglued*](/en/articles/feature/2004/08-16-get-it) that I thought the audience might not have gotten. You see, I'd crammed a lot of jokes in, and I'd learned over the years that while someone had gotten every joke, most people had missed some of the jokes. I promised to reveal many of *Unhinged*'s harder to catch jokes before a third *Un*\- set came out. Now that *Unstable* is scheduled to be released, I decided it was time to write the next "Get It?" article. (I'm writing it a bit earlier because the rest of the year is pretty tight and I wanted to make sure I got a chance to do it.) Also, *Unhinged* is thirteen years old, so if you haven't gotten any of the jokes by now, I can't feel guilty revealing them.
 
@@ -291,7 +284,7 @@ This card confused a lot of players. For starters, the curse of the fire penguin
 
 # Halftime
 
-We're out of time for today. As always, I'm interested in feedback on today's column, any of the jokes I talked about, *Unglued* or the *Un*\- sets in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+We're out of time for today. As always, I'm interested in feedback on today's column, any of the jokes I talked about, *Unglued* or the *Un*\- sets in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

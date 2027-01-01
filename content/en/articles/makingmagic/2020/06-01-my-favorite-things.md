@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:25:06+00'
   template: contentful
   sha256: 54db1fdfed07d1949dc81145b4ad86ad8ac8b1bd6ddfe5da20f95945c27a6e21
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 One of the responsibilities of a *Magic* designer is to have a good understanding of what different players like. Your job is not only to design for yourself but to make the game something that every player can enjoy. That said, this doesn't mean you never get to design things you like. There are some players similar to you, so one of the fun parts of being a *Magic* designer is that you get to occasionally create cards that excite you as a *Magic* player. I don't talk a lot about what kinds of things I enjoy as a player, so for today's column, I thought it would be fun to explore the things that I enjoy most about *Magic* and look at some of the designs that have been inspired by these interests.
 
@@ -293,7 +286,7 @@ Will it ever return? I hope so, but as I said above, it's one of the most polari
 
 # Playing Favorites
 
-I hope today's column gave you a little peek behind the game designer to see the game player. As always, I'm eager to hear your thoughts on today's article. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope today's column gave you a little peek behind the game designer to see the game player. As always, I'm eager to hear your thoughts on today's article. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I look into the future.
 

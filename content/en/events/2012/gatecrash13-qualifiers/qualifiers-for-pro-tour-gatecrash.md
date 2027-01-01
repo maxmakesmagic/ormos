@@ -42,15 +42,7 @@ archive_source:
   captured_at: '2013-06-30 08:49:27+00'
   template: aspx
   sha256: 2737b729baaf4990181019c7ad4ecabab742e3236cacbd6d2c961cf0a9595293
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'mailto:PTQfeedback@wizards.com?subject=PTQ feedback&amp;body=Where did
-    you play? (City/State/Country)%0AWhat was the date of the event?%0AFeedback:'
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - click here
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/74/7f/747f5c26a47df63e168ee241f7c449334035993c7f42c661d5f0ce9747cb84aa.jpg)
 
@@ -68,7 +60,7 @@ Qualifiers for Pro Tour *Gatecrash* start August 25, 2012 and run until December
 
 **Magic Online** Pro Tour Qualifiers will be run as well, so if you can't make it to an event near you, there's still a chance for you to qualify! Complete information on **Magic Online** qualifiers can be [found here](https://web.archive.org/web/20130625203413/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/tcg/events/ptqmtgo/gatecrash/13). 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Tell us about your PTQ!</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a>click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience. </p>&#10;                  <p>Your feedback is very valuable, thank you in advance for your time! </p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Tell us about your PTQ!</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a href="mailto:" data-archived-email="PTQfeedback@wizards.com?subject=PTQ feedback&amp;amp;body=Where did you play? (City/State/Country)%0AWhat was the date of the event?%0AFeedback:">click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience. </p>&#10;                  <p>Your feedback is very valuable, thank you in advance for your time! </p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   [Pro Tour Qualifier Schedule](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc)
 *   [Pro Tour Players Club - Silver Level Magic Online Pro Tour Qualifier: *Gatecrash* (December 16)](/en/events/2012/gatecrash13-qualifiers/pro-tour-players-club-silver-level-magic-online-pro-tour-qualifiers-gatecrash-in)

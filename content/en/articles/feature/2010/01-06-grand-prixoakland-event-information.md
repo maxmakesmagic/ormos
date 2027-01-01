@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-09-30 01:33:28+00'
   template: drupal
   sha256: 5965af896cea895add150f942a9703c5cfc7eaf8fd3780e180326b3cff2cb253
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgnorcal@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgnorcal@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgnorcal@gmail.com%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgnorcal@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/30/09/3009b130e284b6c21fec19e2693f2d8f45b57b413f20f7945190ca37f18c39bb.jpg)**Information**
 
@@ -133,7 +119,7 @@ The main tournament at Grand Prix–Oakland is open to **Magic** players of all 
 *   Top 8 playoff matches will be best 2 of 3, and have no time limit. (Players are still expected to play at a normal pace and complete playoff matches in a reasonable amount of time.)
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
-**Judges** The Head Judge for Grand Prix–Oakland is John Carter. If you wish to volunteer as a judge at Grand Prix–Oakland, please contact Conan Blackwell at mtgnorcal@gmail.com.
+**Judges** The Head Judge for Grand Prix–Oakland is John Carter. If you wish to volunteer as a judge at Grand Prix–Oakland, please contact Conan Blackwell at <a href="mailto:" data-archived-email="mtgnorcal@gmail.com">mtgnorcal@gmail.com</a>.
 
 **Notes**  
 
@@ -198,7 +184,7 @@ Grand Prix–Oakland is being held at the Oakland Convention Center which is par
 ### Contact Information
 
 Matchplay Events: [www.matchplay.com](http://www.matchplay.com/)  
- Email: mtgnorcal@gmail.com 
+ Email: <a href="mailto:" data-archived-email="mtgnorcal@gmail.com%20">mtgnorcal@gmail.com</a>
 
 **Venue Address**
 

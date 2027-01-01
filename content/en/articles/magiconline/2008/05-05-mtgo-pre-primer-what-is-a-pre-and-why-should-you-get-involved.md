@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2008-05-10 22:29:09+00'
   template: classic_asp
   sha256: 1ca5b3d74a1ef0224b703ea2287948fb0518d50f8ebe28253995e80d38f4f450
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            CommunityArticles@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - CommunityArticles@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
   
   
@@ -147,4 +140,4 @@ You should get involved in the PRE scene because:
 4.  Some PREs don't require you to win any games to be eligible for prizes.
 5.  PREs are FUN – you can meet great people and enjoy the game at the same time.
 
-Are you a community member interested in submitting an article of your own? Send it along to CommunityArticles@wizards.com along with the submission agreement [found here](https://media.ormos.uk/1a/94/1a949a34ad0166577d8b12834443fd666abd72ee87868bf1aebe524969b5a655.zip). Community Articles are posted on the first and third Friday of every month depending on the quality and quantity of submissions received.
+Are you a community member interested in submitting an article of your own? Send it along to <a href="mailto:" data-archived-email="CommunityArticles@wizards.com">CommunityArticles@wizards.com</a> along with the submission agreement [found here](https://media.ormos.uk/1a/94/1a949a34ad0166577d8b12834443fd666abd72ee87868bf1aebe524969b5a655.zip). Community Articles are posted on the first and third Friday of every month depending on the quality and quantity of submissions received.

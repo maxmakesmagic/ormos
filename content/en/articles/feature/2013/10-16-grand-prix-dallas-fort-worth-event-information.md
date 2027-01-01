@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-19 00:28:21+00'
   template: drupal
   sha256: a789bcdeef33fba28dd01d27a71bb72ba543cec6941a72ef18cf1b22d3dd28aa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 **Information**
 
@@ -171,7 +157,7 @@ Players must have a signed waiver and consent form to compete at Grand Prix Dall
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- Judges interested in applying should do so through the [judge center](http://apps.magicjudges.org/). Additional questions may be addressed to judge@legionevents.com. 
+ Judges interested in applying should do so through the [judge center](http://apps.magicjudges.org/). Additional questions may be addressed to <a href="mailto:" data-archived-email="judge@legionevents.com">judge@legionevents.com</a>.
 
 **Notes**  
 
@@ -257,7 +243,7 @@ Sheraton Fort Worth Hotel & Spa
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://legionevents.com/)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone Number: (612)567-0698 
 
 **Venue Address**

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:31+00'
   template: contentful
   sha256: 7c8a290e17c3ad04f4e126c75e3c1ccdb568802f35a8c23be8962a9fc15df7e7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2018/07-30-odds-ends-core-set-2019), I started answering your questions about *Core Set 2019*. You asked a lot of good questions, so let's keep going.
 
@@ -231,7 +224,7 @@ There are a number of reasons. Here are the three most important:
 
 # Tweet and Greet
 
-That's all the time I've got for today, but I have a whole column left of questions to answer, so I'll be back with more answers next week. As always, if you have any comments on today's article or any of my answers, or even just on *Core Set 2019* itself, please feel free to email me or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I've got for today, but I have a whole column left of questions to answer, so I'll be back with more answers next week. As always, if you have any comments on today's article or any of my answers, or even just on *Core Set 2019* itself, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part three.
 

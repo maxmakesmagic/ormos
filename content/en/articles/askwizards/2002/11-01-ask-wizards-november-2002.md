@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 7e12366eca809caf5d8217c7eecedaff83e730fff2168c735762bff436682d52
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Mirari')
@@ -427,7 +420,7 @@ render_recovery:
 
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.*
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>November 29, 2002</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q:</b> &quot;Why don't you put puzzles more frequently in Magic Arcana? I tend to like it and I think it is a good way to think out a way to turn the game in your favor. Is it that hard to find such puzzles? Or do you think people just don't like it enough? Could you otherwise give tips where to find this kind of puzzles?&quot;<br>-- Jochen Maes, Belgium</p>&#10;<p><b>A:</b> From <b>Aaron Forsythe</b>, Content Manager:<br> &quot;People like the puzzles and we like doing them. But they are relatively labor-intensive. After the puzzle's creator comes up with an interesting idea, he has to build the puzzle around that idea so that there is only one answer, yet still make it look like there should be more than one. That's a tricky balance to find. Then our editing department has to take a crack at it and try every single possible combination of plays to make sure the puzzle isn't wrong, and that there is actually only one working answer. Then the puzzle has to be made graphically and checked again (Our last puzzle was originally put up with too many mountains, making it possible to solve in additional ways. I managed to fix it within an hour or so, thanks to the folks on our message boards.)</p>&#10;<p>&quot;So you see, puzzles take quite a bit of effort to produce. That said, we'll try to bring you one new puzzle by Mark Gottlieb a month, plus one old puzzle from Mark Rosewater's 1996 book <i>Magic: The Puzzling.</i></p>&#10;<p>&quot;If you want more puzzles, you can try and find a copy of the book yourself (good luck). But there are other puzzles to be found. The Fat Pack that comes out with each new expansion set contains a Players Guide that usually features a puzzle by Rosewater. I believe the <i>Sideboard </i>print magazine is going to start featuring a puzzle by Gottlieb in upcoming issues. And our own Ben Bleiweiss does a puzzle in each issue of <i>InQuest </i>magazine.&quot;</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

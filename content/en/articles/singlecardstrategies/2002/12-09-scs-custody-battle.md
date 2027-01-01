@@ -538,13 +538,6 @@ render_recovery:
   labels:
   - Tombstone Stairwell
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tsinglecardstrategy@email.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singlecardstrategy@email.com
-  occurrences: 1
 ---
 * * *
 
@@ -630,4 +623,4 @@ Okay, so I actually have one more thing -- a couple people didn't know what I wa
 
 * * *
 
-*Bennie may be reached at singlecardstrategy@email.com.*
+*Bennie may be reached at <a href="mailto:" data-archived-email="singlecardstrategy@email.com">singlecardstrategy@email.com</a>.*

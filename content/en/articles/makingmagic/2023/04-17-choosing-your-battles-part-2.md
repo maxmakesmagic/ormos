@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: a5361fc4633d4790f4074d5c95326f4a908f578a3ec572fea6f38d75965830e6
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -365,7 +358,7 @@ Because we were charging five mana, one of each color, that meant we could have 
 
 ## Battle of the Stars
 
-That's all I have for today. As always, I'm eager to hear your thoughts on today's column, any of the battles or planes I talked about, or just *March of the Machine* as a whole. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all I have for today. As always, I'm eager to hear your thoughts on today's column, any of the battles or planes I talked about, or just *March of the Machine* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Next week, I'll do part three.
 

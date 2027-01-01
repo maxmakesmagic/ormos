@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:51+00'
   template: contentful
   sha256: 034a439d63438821221e7863fdce49d90355c19de76f9e4971ee6d22d58071e1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I spent the last two weeks talking about *Hour of* *Devastation*'s design. That means it's time to start telling some card-by-card design stories. As the "Part 1" gives away, I have a lot of stories to tell, so let's get to it.
 
@@ -207,7 +200,7 @@ We felt that these two cards along with Bolas would give the set just a touch of
 
 # The *Devastation* Limitation
 
-We've hit our word count for today, so that means it's time to wrap this up. As always, I'm eager to hear any feedback on either this column or the new set. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+We've hit our word count for today, so that means it's time to wrap this up. As always, I'm eager to hear any feedback on either this column or the new set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two of the *Hour of Devastation* card-by-card design stories.
 

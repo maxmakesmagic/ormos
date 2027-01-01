@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 A few weeks ago I shared *Magic Origins*'s [Willbreaker](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbreaker) with the world. It was a lovely Johnny-meets-my-birthday surprise that led me to consider a thematic deck built around [Skeleton Ship](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Ship). You know, *[Skeleton Ship](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Ship)*, that wildly popular blue-black commander everyone raves about and is all-too-common on the battlefield?
 
@@ -506,7 +499,7 @@ That's the point here too. While I have plenty of ways to slow down and stretch 
 
 Which leads me to this week's question: **How do you handle being in "the king's throne" when you're leading a game of Commander?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain how you play while ahead in the game
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

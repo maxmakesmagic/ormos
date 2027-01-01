@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-02 17:44:51+00'
   template: aspx
   sha256: daa8687e304c414888d5dfc3e73aa944c40fb7166451f4325bad74a06454e6e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 15th & 16th March 2008
 
@@ -219,4 +212,4 @@ Low-budget accommodations can be found [here](https://media.ormos.uk/40/be/40be2
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

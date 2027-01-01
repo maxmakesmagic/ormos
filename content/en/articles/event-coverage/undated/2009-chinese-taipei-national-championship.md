@@ -34,28 +34,7 @@ archive_source:
   captured_at: '2009-06-03 15:11:00+00'
   template: aspx
   sha256: 45d8d52d41e6d7a36819dce4abf6eaefcdde16235cdbc2987278a67448e61518
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jiaku.yang@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:andersontsai@gpmcorp.com.tw
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:pengyuhsien@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 ### Invitation List
 
@@ -69,7 +48,7 @@ render_recovery:
 
 Regional( 1 invites) and National Qualifier on July 3rd( 2 invites) tournaments take place as follows:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">&#10;        <b>City </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">TO </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">Date </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">Email </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>June 6</td>&#10;    <td>Taipei Teacher association</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taichung</td>&#10;    <td>Anderson Tsai</td>&#10;    <td>June 7</td>&#10;    <td>Palmer Hotel</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tainan</td>&#10;    <td>Peng Yu Hsien</td>&#10;    <td>June 7</td>&#10;    <td>Cartoon Magic Club</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>July 3</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>July 3</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">&#10;        <b>City </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">TO </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">Date </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-chinese-taipei-national-championship">Email </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>June 6</td>&#10;    <td>Taipei Teacher association</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jiaku.yang@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taichung</td>&#10;    <td>Anderson Tsai</td>&#10;    <td>June 7</td>&#10;    <td>Palmer Hotel</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="andersontsai@gpmcorp.com.tw">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tainan</td>&#10;    <td>Peng Yu Hsien</td>&#10;    <td>June 7</td>&#10;    <td>Cartoon Magic Club</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="pengyuhsien@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>July 3</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jiaku.yang@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>July 3</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jiaku.yang@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *   Players with [Pro Players Club level 2](https://web.archive.org/web/20090603190300/http://www.wizards.com/Magic/TCG/Events.aspx?x=protour/standings/proplayersclub09&tablesort=3) or higher.
 *   Top 75, DCI Composite–ranked players. Published June 10, 2009

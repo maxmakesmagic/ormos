@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-07 13:59:28+00'
   template: drupal
   sha256: 7cbb841d2fee0bb4440859f43b32eaa71e31ccf95f4fd612dfd7e6dad05d4a1d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@thomasralph.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@thomasralph.com
-  occurrences: 1
+render_recovery: []
 ---
 *Thomas Ralph*
 
@@ -94,7 +87,7 @@ Don't forget to have fun! At the end of the day, the main reason you are there i
 
 Judging alone can be severely unpleasant for both judges and players, but I hope that when you next happen to be doing so, that you make use of these tips and that your event runs more smoothly from them.
 
-I would like to thank Jasper Overman for his helpful comments and thoughts on this article prior to publication. Any comments on this article should be directed to judge@thomasralph.com.
+I would like to thank Jasper Overman for his helpful comments and thoughts on this article prior to publication. Any comments on this article should be directed to <a href="mailto:" data-archived-email="judge@thomasralph.com">judge@thomasralph.com</a>.
 
 Thomas Ralph  
  DCI Level 2 Judge

@@ -386,13 +386,6 @@ render_recovery:
   labels:
   - Aether Burst
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tdanielcmandel@excite.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - danielcmandel@excite.com
-  occurrences: 1
 ---
 Rob Dougherty and I were tossing around ideas for an *Odyssey* Block deck based around the interaction between Malevolent Awakening and some of the Nightmare creatures from *Torment*. I got very excited and said, "It sounds good - let's build it." To which Rob replied, "That's the problem with this format - everything's good!" While Pro Tour-Osaka ended up only having 2-3 dominant archetypes, at that point in our testing it sure felt like everything beat everything else half the time. 
 
@@ -485,6 +478,6 @@ You might argue that Psychatog is a reactive deck in that it spends a lot of tim
 
 I realize that I've spent an awful lot of time being mean to the b-u-g deck and many of you are like "Ok, ok I don't have the cards to build it anyway. But what SHOULD I play at Regionals?" Well, I could quote Shmi Skywalker and ask, "What does your heart tell you?" But that would probably turn into some cardio- anthropomorphic joke. So instead I'll direct you to the "next time" segment below. 
 
-Please send any questions or comments to danielcmandel@excite.com.
+Please send any questions or comments to <a href="mailto:" data-archived-email="danielcmandel@excite.com">danielcmandel@excite.com</a>.
 
 **Next time:** I'll take a look at some of the archetypes from Osaka and how they may affect the Regionals metagame. And I promise there will be some deck lists in addition to some more specific suggestions of what you should play as opposed to what you should not play.

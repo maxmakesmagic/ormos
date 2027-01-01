@@ -34,70 +34,7 @@ archive_source:
   captured_at: '2009-06-02 08:57:47+00'
   template: aspx
   sha256: c77b4eedf77c585ff5a74c5abb765ef3bc284299a9a738ede6ce358fb85cb14d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:infinity@chariot.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - infinity@chariot.net.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:michael@qldpe.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - michael@qldpe.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:glenn@mindgamesalbury.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - glenn@mindgamesalbury.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dubbo_mtg@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dubbo_mtg@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ralphey@mtgmelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ralphey@mtgmelb.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:scott_paisley@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott_paisley@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:lindsayheming@optusnet.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lindsayheming@optusnet.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:xparea52gw@ellisonhawker.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - xparea52gw@ellisonhawker.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ksammut@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ksammut@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Australian National Championship is an invitation-only event, open to citizens or foreign players resident in Australia from Jan 1st 2009 Australia. Invitations are awarded based on the following criteria:
 
@@ -116,7 +53,7 @@ The **Magic: The Gathering** Australian National Championship is an invitation-o
 
 Regional tournaments take place on May 16 or 17, 2009 as follows:
 
-<table>&#10;  <tbody><tr>&#10;    <td>City</td>&#10;    <td>TO</td>&#10;    <td>Date</td>&#10;    <td>Phone </td>&#10;    <td>Email</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Adelaide</td>&#10;    <td>Lee Copus</td>&#10;    <td>Sunday May 17</td>&#10;    <td>(08) 8410 2404</td>&#10;    <td>&#10;      <a>infinity@chariot.net.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Brisbane</td>&#10;    <td>Mike Puccini</td>&#10;    <td>Sunday May 17</td>&#10;    <td>0424 585 701</td>&#10;    <td>&#10;      <a>michael@qldpe.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Canberra</td>&#10;    <td>Glenn Doyle</td>&#10;    <td>Saturday May 16</td>&#10;    <td>(02) 6248 7722</td>&#10;    <td>&#10;      <a>glenn@mindgamesalbury.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Dubbo</td>&#10;    <td>Angus Foster</td>&#10;    <td>Sunday May 17</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a>dubbo_mtg@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Melbourne</td>&#10;    <td>Russell Alphey</td>&#10;    <td>Saturday May 16</td>&#10;    <td>(03) 96700102</td>&#10;    <td>&#10;      <a>ralphey@mtgmelb.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Perth</td>&#10;    <td>Scott Paisley</td>&#10;    <td>Saturday May 16</td>&#10;    <td>0431 895 475</td>&#10;    <td>&#10;      <a>scott_paisley@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sydney</td>&#10;    <td>Lindsay Heming</td>&#10;    <td>Sunday May 17</td>&#10;    <td>0423 311 178</td>&#10;    <td>&#10;      <a>lindsayheming@optusnet.com.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tasmania</td>&#10;    <td>Heath </td>&#10;    <td>Saturday May 16</td>&#10;    <td>(03) 6234 2465</td>&#10;    <td>&#10;      <a>xparea52gw@ellisonhawker.com.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Townsville</td>&#10;    <td>Kerry Sammut</td>&#10;    <td>Sunday May 17</td>&#10;    <td>(07) 47792408</td>&#10;    <td>&#10;      <a>ksammut@gmail.com</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>City</td>&#10;    <td>TO</td>&#10;    <td>Date</td>&#10;    <td>Phone </td>&#10;    <td>Email</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Adelaide</td>&#10;    <td>Lee Copus</td>&#10;    <td>Sunday May 17</td>&#10;    <td>(08) 8410 2404</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="infinity@chariot.net.au">infinity@chariot.net.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Brisbane</td>&#10;    <td>Mike Puccini</td>&#10;    <td>Sunday May 17</td>&#10;    <td>0424 585 701</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="michael@qldpe.com">michael@qldpe.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Canberra</td>&#10;    <td>Glenn Doyle</td>&#10;    <td>Saturday May 16</td>&#10;    <td>(02) 6248 7722</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="glenn@mindgamesalbury.com">glenn@mindgamesalbury.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Dubbo</td>&#10;    <td>Angus Foster</td>&#10;    <td>Sunday May 17</td>&#10;    <td>0439 847 611</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="dubbo_mtg@hotmail.com">dubbo_mtg@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Melbourne</td>&#10;    <td>Russell Alphey</td>&#10;    <td>Saturday May 16</td>&#10;    <td>(03) 96700102</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ralphey@mtgmelb.com">ralphey@mtgmelb.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Perth</td>&#10;    <td>Scott Paisley</td>&#10;    <td>Saturday May 16</td>&#10;    <td>0431 895 475</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="scott_paisley@hotmail.com">scott_paisley@hotmail.com</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sydney</td>&#10;    <td>Lindsay Heming</td>&#10;    <td>Sunday May 17</td>&#10;    <td>0423 311 178</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="lindsayheming@optusnet.com.au">lindsayheming@optusnet.com.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tasmania</td>&#10;    <td>Heath </td>&#10;    <td>Saturday May 16</td>&#10;    <td>(03) 6234 2465</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="xparea52gw@ellisonhawker.com.au">xparea52gw@ellisonhawker.com.au</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Townsville</td>&#10;    <td>Kerry Sammut</td>&#10;    <td>Sunday May 17</td>&#10;    <td>(07) 47792408</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ksammut@gmail.com">ksammut@gmail.com</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

@@ -67,13 +67,6 @@ archive_source:
   template: classic_asp
   sha256: e26898b95de8fd93a89acdc98c2558ab730160d30f5213a335c0aabbed7d2989
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Upwelling')
@@ -355,7 +348,7 @@ render_recovery:
 
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.*
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>May 30, 2003</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/c7/c1/c7c1fe5cf49f58117fbd931561f1b60bd3183ad6276cf758a8fd3c7d6702fe27.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q:</b> &quot;In light of <a>Upwelling</a>, have you ever considered making a card that directly manipulates the stack, something like 'Reorder all spells and abilities on the stack. You get to choose new targets.' (I figure this would be a fun blue spell, but it will probably cause chaos, especially when combined with something like <a>Word of Command</a>). You can probably refine it to something like 'Reorder all spells and abilities on the stack you control. You get to choose new targets.'&quot;<br> --Jacques Eloff, Stellenbosch, South Africa</p>&#10;<p><b>A:</b> From <b>Paul Barclay</b>, TCG Rules Manager:<br> &quot;Oh, yes, we've thought of that -- it was one of the first cards that was thought up when we created the <i>Sixth Edition</i> rules system. Our version didn't involve changing targets. Here's a version of the card that was talked about at the time:</p>&#10;<blockquote><p><b>Restack</b><br><img alt="1 Mana" src="https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif"><img alt="Blue Mana" src="https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif"><img alt="Blue Mana" src="https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif"><br> Instant<br> Change the order of all spells and abilities on the stack.</p>&#10;</blockquote>&#10;<p>&quot;If you understand how the stack works, this card is pretty simple to play. However, if a player doesn't understand the stack, he or she doesn't have much hope of understanding the card. We really don't like making cards that significant portions of our audience don't understand. But, in a couple of years, it's possible that enough people know how the stack works. Then, we could make cards such as this one, that reference the stack in weird and interesting ways.&quot;</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

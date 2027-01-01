@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:36:40+00'
   template: contentful
   sha256: 4fc533957d31c2913a6c376e2c744dda6f6ed18888810917b79d003bb407ac0f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2018/09-24-stories-from-the-city), I started sharing some card-by-card stories about cards from *Guilds of Ravnica*. I had many more stories to tell, so this week I'm going to just pick up from where I left off last week.
 
@@ -189,7 +182,7 @@ Not every card has to have a lot of knobs, but the more knobs you give a design,
 
 # Closing Time in the City
 
-Once again, it's time to wrap things up. I hope you enjoyed my peek into some *Guilds of Ravnica* cards. As always, if you have any thoughts on this column, any cards I talked about, or just the set of *Guilds of Ravnica* itself, feel free to email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Once again, it's time to wrap things up. I hope you enjoyed my peek into some *Guilds of Ravnica* cards. As always, if you have any thoughts on this column, any cards I talked about, or just the set of *Guilds of Ravnica* itself, feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk about even more cards (my stopping at *f* might have been a clue this was coming).
 

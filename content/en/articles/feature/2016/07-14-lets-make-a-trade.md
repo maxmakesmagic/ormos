@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:49+00'
   template: contentful
   sha256: 8035d56ffe648fd1dc2951622cb21c57654b76c047434d2f524775dc0efdfcd6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Pop quiz! It's your turn three. You're Gaston—do you attack here?
 
@@ -329,7 +322,7 @@ Now I have written more words about [Glory Seeker](https://web.archive.org/web/2
 
 While I mostly focused on more illustrative or Limited gameplay examples here, know that these same skills translate directly into Constructed. One interesting note there is that often you have a much better idea of the shape of your opponent's entire deck within the first couple turns, so you can really take advantage of that! Use that information wisely.
 
-That about does it for me this week! I'll be back next week. If you have any thoughts or feedback, please send me [a tweet](http://www.twitter.com/gavinverhey) or ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or if you're more of the emailing type, you can reach me at BeyondBasicsMagic@Gmail.com.
+That about does it for me this week! I'll be back next week. If you have any thoughts or feedback, please send me [a tweet](http://www.twitter.com/gavinverhey) or ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or if you're more of the emailing type, you can reach me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 May your [Glory Seeker](https://web.archive.org/web/20160714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker)s always find glory,
 

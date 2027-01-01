@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 With this being my last article for the next couple of weeks, I wanted to bring a little holiday spirit to Serious Fun by bringing the joy of the season to your playgroup. Here are a few suggestions to add to the festive spirit in your playgroup!
 
@@ -235,7 +228,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

@@ -874,13 +874,6 @@ render_recovery:
   labels:
   - Wrath of God
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 <figure class="card-frame"><a><img alt="Enlightened Tutor" src="https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg"></a></figure>
 
@@ -1122,4 +1115,4 @@ The second major problem with the Wishes is a similar tempo issue, and that is t
 
 Lastly, the Wishes impose a design constraint upon your sideboard and dilute your ability to use it for games two and three. Whereas non-Wish decks can just sideboard in their more effective cards and sideboard out their weak cards, Wish decks are forced either to rely upon their best cards remaining in the sideboard to be accessed by Wishes in post-sideboarded games or taking the Wishes out entirely in favor of the cards that would otherwise be Tutored for. This distinctly weakens the deck's ability to fully take advantage of the tuning qualities of a good sideboard, and it's entirely possible that because of this Wish decks - while quite potent in game one - lose a certain level of their effectiveness after sideboarding.
 
-While this is by no means a comprehensive review of the Wishes and their potential, hopefully it can serve as a springboard for you to better understand what goes into constructing a deck that utilizes Judgment's most interesting new cycle. If you have any specific questions or comments about this article, feel free to email me at majesk@aol.com - and while you're on your browser anyway, stop by my sponsor at [www.ccghouse.com](https://web.archive.org/web/20020621000000/http://www.wizards.com/leaving.asp?url=http://www.ccghouse.com&origin=sideboard_strategy_20020621b). Good luck, and may all your wishes come true.
+While this is by no means a comprehensive review of the Wishes and their potential, hopefully it can serve as a springboard for you to better understand what goes into constructing a deck that utilizes Judgment's most interesting new cycle. If you have any specific questions or comments about this article, feel free to email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a> - and while you're on your browser anyway, stop by my sponsor at [www.ccghouse.com](https://web.archive.org/web/20020621000000/http://www.wizards.com/leaving.asp?url=http://www.ccghouse.com&origin=sideboard_strategy_20020621b). Good luck, and may all your wishes come true.

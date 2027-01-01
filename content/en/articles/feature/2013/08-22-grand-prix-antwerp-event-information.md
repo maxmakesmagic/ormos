@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-19 06:46:02+00'
   template: drupal
   sha256: 7ce43d9c93f61bb5e274636d1b3824a074a035e7790579eccda66ac369b47047
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/be/bf/bebfe5803135333c062d2c2efe795deb7655eaa4eca731fc0d149849cc63d1e2.jpg)**Information**
 
@@ -295,7 +288,7 @@ Svetlin Velinov works and lives in Bulgaria, and is one of Europe's most talente
 ### Contact Information
 
 Tournament Organizer: [Dazzle Events](http://tournamentcenter.eu/) BVBA  
- Email: info@tournamentcenter.eu 
+ Email: <a href="mailto:" data-archived-email="info@tournamentcenter.eu%20">info@tournamentcenter.eu</a>
 
 **Venue Address**
 

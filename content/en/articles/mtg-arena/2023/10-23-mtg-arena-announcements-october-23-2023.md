@@ -58,13 +58,6 @@ archive_source:
   template: contentful
   sha256: ce1e9f568bb7603706148de6b7c4c74ebcc6d3f010770e103f249be9e7bfe5a4
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGAEarlyAccess@Wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGAEarlyAccess@Wizards.com
-  occurrences: 2
 - code: deck_widget_requires_review
   element: deck-list
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -172,11 +165,11 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 
 *(Please note, not all applicants will receive a response. Thank you for your patience and understanding.)*
 
-*   North America: If you've participated in an Early Access/Streamer Event in the past, you'll automatically receive an invitation to this Streamer Event. If you haven't yet but would like to, email MTGAEarlyAccess@Wizards.com with links to your content to apply.
+*   North America: If you've participated in an Early Access/Streamer Event in the past, you'll automatically receive an invitation to this Streamer Event. If you haven't yet but would like to, email <a href="mailto:" data-archived-email="MTGAEarlyAccess@Wizards.com">MTGAEarlyAccess@Wizards.com</a> with links to your content to apply.
 *   Europe:[@Wizards\_MagicEU](https://twitter.com/Wizards_MagicEU), [@Wizards\_MagicFR](https://twitter.com/wizards_magicfr), [@Wizards\_MagicES](https://twitter.com/wizards_magices), [@Wizards\_MagicIT](https://twitter.com/wizards_magicit), [@Wizards\_MagicGR](https://twitter.com/wizards_magicDE)
 *   Japan: [@MTGArenaJP](https://twitter.com/MTGArenaJP), [@mtgJP](https://twitter.com/mtgjp)
 *   APAC: [MTG Facebook APAC](https://www.facebook.com/MagicTheGathering.apac/?eid=ARCcUzt4CMgWIamxVPXQoEi3UD2GsSFyCtRf7DVvhPHwqruwFjrO8IP60E-nzG2piSYyWTFO45MeD-iu), [MTG Facebook Korea](https://www.facebook.com/MagicTheGathering.kr/?eid=ARC7vDQUXwMxjjMDVxFSA_5vCf6CnXD04mEArAYZMX8ouqgyNqvjcH5zumnf6gACDUinBrfRvSu6YDyR), [KR Game Lounge](https://game.naver.com/lounge/mtgko/home)
-*   LATAM: email MTGAEarlyAccess@Wizards.com with links to your content to apply.
+*   LATAM: email <a href="mailto:" data-archived-email="MTGAEarlyAccess@Wizards.com">MTGAEarlyAccess@Wizards.com</a> with links to your content to apply.
 
 * * *
 

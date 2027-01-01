@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-22 02:53:40+00'
   template: drupal
   sha256: a8b278029809477b39b322858c499bdf35bc74e7a41da453323536ac5a946944
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Wow.
 
@@ -334,7 +327,7 @@ I hope you're as excited for this new and updated world of Brawl as I am! We als
 
 Keeping everything from this article in mind, I will reiterate what I said in my introductory article, as well as what I have said here many times: Brawl is still changing and evolving. We are going to keep watching the format, reading all of your feedback, and making changes.
 
-What do you think? Anything in this article you have questions about? Any changes you like or dislike? Please, let me know! Reach out to me on [Twitter](http://www.twitter.com/gavinverhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an email at BeyondBasicsMagic@gmail.com and I'll be sure to read it.
+What do you think? Anything in this article you have questions about? Any changes you like or dislike? Please, let me know! Reach out to me on [Twitter](http://www.twitter.com/gavinverhey), on [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a> and I'll be sure to read it.
 
 Thank you again for all your incredible feedback and support as we roll this format out! This whole process with your feedback, thoughts, gameplay discussions, and ideas has been a great reminder of how wonderful the *Magic* community is. I can't wait to see where Brawl goes from here.
 

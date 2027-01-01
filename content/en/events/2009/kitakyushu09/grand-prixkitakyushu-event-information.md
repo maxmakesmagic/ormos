@@ -60,13 +60,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -145,7 +138,7 @@ The main tournament at Grand Prix–Kitakyushu is open to **Magic** players of a
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for Grand Prix–Kitakyushu will be Naoaki Umesaki (Level 3, Japan). If you are interested in volunteering for Grand Prix–Kitakyushu as a judge, please contact Ron Foster (ron.foster@wizards.com) by September 25, 2009.
+ The head judge for Grand Prix–Kitakyushu will be Naoaki Umesaki (Level 3, Japan). If you are interested in volunteering for Grand Prix–Kitakyushu as a judge, please contact Ron Foster (<a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>) by September 25, 2009.
 
 **Notes**  
  
@@ -276,7 +269,7 @@ Kitakyushu is located on the southern island of Kyushu, reachable by bullet trai
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com
+For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue address**  
  West Japan Industry and Trade Convention Center  

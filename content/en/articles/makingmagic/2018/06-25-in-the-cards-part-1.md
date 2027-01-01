@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:38:58+00'
   template: contentful
   sha256: cbcb4aa93176428193c4bad4db94b924c6ae47bbd2ae87a7c1a8ecf8bae8d96b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - write me an email
-  occurrences: 1
+render_recovery: []
 ---
 It's time for me to go card by card and talk about a lot of the design decisions that went into making the new cards in *Core Set 2019*. Let's get started!
 
@@ -237,7 +230,7 @@ Just in case players didn't get that this card was made to help deal with Eldraz
 
 # Halfway There
 
-We've run out of time for today, but I have more cards to talk about, so we'll have to continue this next week. As always, I'm eager to hear your feedback on today's column, any of the cards I've talked about today, or *Core Set 2019* in general. You can write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+We've run out of time for today, but I have more cards to talk about, so we'll have to continue this next week. As always, I'm eager to hear your feedback on today's column, any of the cards I've talked about today, or *Core Set 2019* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">write me an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

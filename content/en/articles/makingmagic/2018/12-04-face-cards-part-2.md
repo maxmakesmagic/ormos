@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:33+00'
   template: contentful
   sha256: 8f6aaafe42597dbdaa2e9358f36c48f1eec48eca789982ea48fb34a593a70ee8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Two weeks ago](/en/articles/makingmagic/2018/11-20-face-cards-part-1), I started telling the story of how we designed cards for all the crew members from the *Weatherlight* Saga. I only got through half the crew, so I'm back to tell the rest of the stories.
 
@@ -191,7 +184,7 @@ With all that said, this card is to me, by far, the biggest failure of all the *
 
 # Cast Away
 
-And that ends our journey through the design of the *Weatherlight* crew. As always, I'm interested to hear what you thought of this column and any of the characters or cards I talked about in it. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that ends our journey through the design of the *Weatherlight* crew. As always, I'm interested to hear what you thought of this column and any of the characters or cards I talked about in it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explore where *Magic* set ideas come from.
 

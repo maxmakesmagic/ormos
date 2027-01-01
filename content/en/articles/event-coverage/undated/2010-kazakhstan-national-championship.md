@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2010-08-29 09:13:39+00'
   template: aspx
   sha256: 7fbf4052c70b9e3e52787df05c8afd15f8755ad818f1fec00153c853a1ccf903
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:anuar4ever@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - anuar4ever@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 26 June 2010  
 **Event Location**: 1C Interes, 187 Tole bi str  
@@ -50,7 +43,7 @@ render_recovery:
 
 ### Contact information
 
-**Email**: anuar4ever@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="anuar4ever@gmail.com">anuar4ever@gmail.com</a>\
 **Telephone**: +7 701 788 15 11  
 
 ### Format

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-09-06 20:22:42+00'
   template: drupal
   sha256: 707d8b73d718c5db4c928e5c7d34e50d9b9b2dc7c6884fb0f416ed45a9206c2e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Two weeks ago, Chris Kiritz’s [article](https://web.archive.org/web/20150831000000/http://magic.wizards.com/en/MTGO/articles/archive/magic-online/magic-online-Leagues-update-2015-08-17) described our plan for rolling out constructed Leagues. I’m excited to incorporate them into our event offerings, just as I’m sure many of you are excited to play in them. Since Standard is the most popular constructed format, we’ll be starting there, but we’re certainly planning to build on this as we move forward.
 
@@ -192,7 +185,7 @@ These cards will be marked with a red number in the Collection scene so you know
 
 Yes. The Wizards Play Policy will allow Wizards team members to compete in *Magic Online* Leagues in the same way that they can compete in *Magic Online* queues.
 
-We hope you enjoy all Leagues have to offer and are excited to be bringing them to you! As always, you can leave feedback to the official *Magic Online* [Twitter account](https://twitter.com/MagicOnline), my personal [Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at magiconlinefeedback@wizards.com.
+We hope you enjoy all Leagues have to offer and are excited to be bringing them to you! As always, you can leave feedback to the official *Magic Online* [Twitter account](https://twitter.com/MagicOnline), my personal [Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online* Events

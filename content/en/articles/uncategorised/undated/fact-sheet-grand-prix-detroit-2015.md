@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: dca26eb67a4c7bf6206e61c353b2c93dec784a341d7e0f622d3bd9581457172c
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## GENERAL INFORMATION
@@ -269,5 +262,5 @@ Randy Asplund painted *Magic* cards for *Antiquities*, *Legends*, *The Dark*, *F
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Professional Event Services](http://www.professional-events.com/)  
-**Email:** questions@professional-events.com  
+**Email:** <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
 **Phone:** 1-877-913-8881

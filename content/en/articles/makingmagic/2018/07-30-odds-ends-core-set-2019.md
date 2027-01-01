@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:50+00'
   template: contentful
   sha256: ff26aeb9bd94877349c416f934cb2449d1389f96916f304fbe9a8657d25d7bef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I have a mailbag column where I answer reader questions about the set. Today, and next week, I'm going to be answering your questions about *Core Set 2019*.
 
@@ -182,7 +175,7 @@ It's a conscious decision. Part of adding the core set back into the mix raises 
 
 # Tweeting Expectations
 
-That's all the time I have for today. As I got so many good questions, I'll be back with more answers next week. As always, if you have any comments on today's article or any of my answers or even just on *Core Set 2019* itself, please feel free to email me or contact me through social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. As I got so many good questions, I'll be back with more answers next week. As always, if you have any comments on today's article or any of my answers or even just on *Core Set 2019* itself, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

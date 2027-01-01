@@ -57,28 +57,7 @@ archive_source:
   captured_at: '2013-07-02 06:49:08+00'
   template: aspx
   sha256: ab0ace6a4efd660e95d3e09910ddfa57694e5b7c4369177e1126f5cf4a92c6df
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:michael@qldpe.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - michael@qldpe.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto: teirner@hasbro.com'
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/56/ba/56ba4f016d95f95185852a3626d055cebfa343fdd7d40204b67a0a21e754f18f.jpg) 
 
@@ -157,7 +136,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Staff**  
- The Head Judge for Grand Prix Brisbane is James Mackay. If you wish to volunteer as a judge at Grand Prix Brisbane, please contact Robert Teirney at teirner@hasbro.com.
+ The Head Judge for Grand Prix Brisbane is James Mackay. If you wish to volunteer as a judge at Grand Prix Brisbane, please contact Robert Teirney at <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>.
 
 **Notes**  
  
@@ -207,7 +186,7 @@ Byes will be given to players in the Grand Prix based on the following criteria 
 
 All Public Events at Grand Prix Brisbane will have a Planeswalker Points multiplier of 5x. (The Last Chance Trials on 10/13 will have a multiplier of 3x.)
 
-The public events will be managed by Michael Puccini (michael@qldpe.com). 
+The public events will be managed by Michael Puccini (<a href="mailto:" data-archived-email="michael@qldpe.com">michael@qldpe.com</a>).
 
 ### FEATURED PUBLIC EVENTS
 
@@ -263,7 +242,7 @@ We are pleased to announce that Izzy will be the guest artist at Grand Prix Bris
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: teirner@hasbro.com  
+ Email: <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>\
  Phone: +612 9804 4122
 
 **Venue Address** 

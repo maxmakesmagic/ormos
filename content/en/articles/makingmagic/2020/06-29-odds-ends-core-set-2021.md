@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:19:53+00'
   template: contentful
   sha256: 0a9a072484bb2058427ae997bbf782108d003fee75b2433ec65878dbfe09119d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's time for my *Core Set 2021* mailbag column. As with each set, I reached out on Twitter to answer as many questions as I could.
 
@@ -220,7 +213,7 @@ Because legendary creatures play such a central role in the Commander format, I 
 
 # The Curtain Closes
 
-That's all the time I have for today. I hope you all enjoyed the questions and answers. Thanks to everyone who sent a question in, and I'm sorry if I wasn't able to get to yours. As always, I would appreciate any feedback on my column or *Core Set 2021*. You can reply to me via email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you all enjoyed the questions and answers. Thanks to everyone who sent a question in, and I'm sorry if I wasn't able to get to yours. As always, I would appreciate any feedback on my column or *Core Set 2021*. You can reply to me via <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about the future of *Magic*.
 

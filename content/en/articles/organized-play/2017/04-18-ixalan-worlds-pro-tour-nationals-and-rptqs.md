@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2017-11-24 00:54:10+00'
   template: drupal
   sha256: d565b8c1aa60f48d585a5eaafcf70331ba7228f51decb95d339337d2a6b15bed
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ptqfeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - let us know
-  occurrences: 1
+render_recovery: []
 ---
 We've got a lot to share with you. Here's a quick overview of what we're announcing today:
 
@@ -161,7 +154,7 @@ In these two years, we've received a lot of valuable feedback regarding the prog
 
 Based on discussion with stores, we have made the decision to allow organizers to charge an entry fee for Regional Pro Tour Qualifiers.
 
-We're aware that change may cause some discussion among players. Know that we did not make this change lightly, and we will be monitoring feedback about RPTQs as we always have. If you have a specific experience that you'd like to share once we're in the round of RPTQs tied to Pro Tour *Ixalan*, let us know.
+We're aware that change may cause some discussion among players. Know that we did not make this change lightly, and we will be monitoring feedback about RPTQs as we always have. If you have a specific experience that you'd like to share once we're in the round of RPTQs tied to Pro Tour *Ixalan*, <a href="mailto:" data-archived-email="ptqfeedback@wizards.com">let us know</a>.
 
 **Scaling Invitations**
 

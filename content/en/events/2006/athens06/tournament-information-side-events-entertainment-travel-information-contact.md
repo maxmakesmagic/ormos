@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-02 02:41:46+00'
   template: aspx
   sha256: 92910148abc92672593e1ec6a48a6e283aebbabdcdb3da3d44ba898b12aa013c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 14 & 15 October 2006
 
@@ -190,7 +183,7 @@ Besides the main tournament and plenty of side events, GP Athens has a lot to of
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**
 
   
 [![Worlds 2006](https://i.ormos.uk/ea/86/ea86c8fcb92acbc1000f443bbc4b12c293ddc2ec1df79ed2f6cf96cbbd234c54.jpg)](https://web.archive.org/web/20080704141900/http://www.wizards.com/default.asp?x=events/magic/worlds)

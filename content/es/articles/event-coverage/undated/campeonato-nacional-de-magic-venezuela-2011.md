@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:50:34+00'
   template: aspx
   sha256: 8f0c704a6afb32cc2e1572a2769cc95c6a193c1db5f8fc2a57dd79637318e9f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:torneos@magicvenezuela.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - torneos@magicvenezuela.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 18 de septiembre de 2011  
 **Ubicación**: Las Americas, Av. Casanova, Sábana Grande  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Venezuela de **Magic: The Gathering** está abierto a 
 
 ### Información de Contacto
 
-**Email**: torneos@magicvenezuela.com  
+**Email**: <a href="mailto:" data-archived-email="torneos@magicvenezuela.com">torneos@magicvenezuela.com</a>\
 **Telefono**: +58 251 2541162  
 **Website**: [www.magicvenezuela.com](http://www.magicvenezuela.com/)
 

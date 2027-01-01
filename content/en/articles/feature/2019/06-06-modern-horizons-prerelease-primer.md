@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:30:29+00'
   template: contentful
   sha256: 7431438a13941cce7a4581323890ba334958dbf59f310474a8a28f09377690cb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Modern Horizons* is a wild, wild *Magic* set.
 
@@ -247,7 +240,7 @@ Have an amazing time—and enjoy *Modern Horizons*!
 
 —Gavin
 
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](http://www.instagram.com/GavinVerhey)  
  Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

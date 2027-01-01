@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: a45d56786530ac3fea8cbbd944b9fa832d9523e9d2ac0e3d437bfca10205a6af
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:contato@gpmagicbrasil.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contato@gpmagicbrasil.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/j4r76GVrxnP2)
 
 **Tournament Organizer:** [Bazar de Bagdá](http://www.gpmagicbrasil.com/)  
-**Email:** contato@gpmagicbrasil.com  
+**Email:** <a href="mailto:" data-archived-email="contato@gpmagicbrasil.com">contato@gpmagicbrasil.com</a>
   
 **Main Event Registration Fee:** Basic R$150,00; Premium R210,00  
 **Maximum Main Event Capacity:** 1500 Players  

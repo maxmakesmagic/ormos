@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: c6098d4f50305791b2a707f27c6c35c613417f117712b7f0709ce7c76cda6ba3
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/hUsBTHr18mG2)
 
 **Tournament Organizer:** Cascade Games  
-**Email:** questions@cascadegames.com  
+**Email:** <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
   
 **Main Event Registration Fee:** $70  
 **Maximum Main Event Capacity:** 1,400 Players  

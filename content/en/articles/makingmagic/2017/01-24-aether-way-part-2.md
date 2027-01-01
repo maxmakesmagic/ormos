@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 01:44:26+00'
   template: contentful
   sha256: 6b4ab80978c556df188f1c5457ff75c9060f5a210625df48f5ccfd0a6b80fa1d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Last week I started telling [card-by-card design stories about *Aether Revolt*](/en/articles/makingmagic/2017/01-17-aether-way-part-1). I got up to *D*, which means I'm not done yet. So without further ado, let's continue.
 
@@ -208,7 +201,7 @@ As a designer, I'm always really happy when I can fulfill multiple functions wit
 
 # *Aether* Lore
 
-That's all the time I've got for today. As always, I'm eager for feedback, so you can write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I've got for today. As always, I'm eager for feedback, so you can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 As I'm only up to the letter *I*, join me next week for Part 3.
 

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-05-18 01:21:50+00'
   template: contentful
   sha256: 6766146ea4569a67bbd0fd37ff4bca3b7f9852eaa8958ec8bab383baae45c1fa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:creators@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - creators@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic: The Gathering* Ambassadors (MTG Ambassadors) are creators in the *Magic: The Gathering* community. Their content comes in many different forms and speaks to different parts of the game we all love. MTG Ambassadors work with the Wizards of the Coast Creator team to share excitement over upcoming sets and events. They embody the limitless passion, inspiration, and excitement that our game has to offer.
 
@@ -94,4 +87,4 @@ Ambassadors will be creating *all* kinds of content related to *Magic: The Gathe
 
 **Where do we go from here?**
 
-The MTG Ambassador Program is just getting started. Though this is currently an invite-only program, we expect to have an application page created before we select our 2024 MTG Ambassadors so that more creators have the opportunity to participate. If you have questions, concerns, or feedback, please direct them to creators@wizards.com.
+The MTG Ambassador Program is just getting started. Though this is currently an invite-only program, we expect to have an application page created before we select our 2024 MTG Ambassadors so that more creators have the opportunity to participate. If you have questions, concerns, or feedback, please direct them to <a href="mailto:" data-archived-email="creators@wizards.com">creators@wizards.com</a>.

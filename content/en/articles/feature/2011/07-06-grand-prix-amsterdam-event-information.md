@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2017-03-02 10:56:25+00'
   template: drupal
   sha256: c38efa6c93c782e1269fbb6b56da2e985563a55cb5b38d7a445d2500e4810d5b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a4/e4/a4e4e53d54ef1f8b32edfac12a31000d079418413aaadc223af5814aecfa6f6f.jpg)**Information**
 
@@ -223,7 +216,7 @@ Please note that failure to obey these rules may result in all involved parties 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: wizards@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a>\
  Phone: +32.70.233.277
 
 **Venue Address**

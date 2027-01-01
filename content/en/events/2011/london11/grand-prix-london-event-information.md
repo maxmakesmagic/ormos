@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-06-30 18:55:04+00'
   template: aspx
   sha256: 029c2fe1b5952132bade150ef26a2f49ab071dabfbd349d26338969540a29a9e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c6/66/c66698c6f29c0633bc9ec0324cbfd9a2cf1e048ef2f204edaecfbebfe2f1f6ce.jpg) 
 
@@ -291,7 +284,7 @@ These hotels are not endorsed by or affiliated with Wizards of the Coast. Hotels
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: custserv@hasbro.be  
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
  Phone: +32.70.233.277
 
 **Venue Address** 

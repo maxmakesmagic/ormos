@@ -1111,13 +1111,6 @@ render_recovery:
   labels:
   - Wirewood Pride
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpbs@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pbs@andrew.cmu.edu
-  occurrences: 1
 ---
 ### Paul Walks Through An *Onslaught* Draft
 
@@ -1342,4 +1335,4 @@ So that's a look at how to draft the blue-black combination in practice. Send me
 Paul Sottosanti  
  Yegg on ***Magic** Online*  
  Team CMU  
-pbs@andrew.cmu.edu
+<a href="mailto:" data-archived-email="pbs@andrew.cmu.edu">pbs@andrew.cmu.edu</a>

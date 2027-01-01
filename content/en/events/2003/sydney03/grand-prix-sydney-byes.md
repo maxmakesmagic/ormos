@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2003-10-18 03:06:38+00'
   template: classic_asp
   sha256: 32bbd709549b8da2fd585496ff35ab9627be5c77972f9c931657d463fb7dcc65
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Sydney, go to the appropriate
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-B</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">C-D</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">E-G</a></td>&#10;<td><a href="https://web.archive.org/web/20031004105300/http://www.wizards.com/default.asp?x=grandprix/byes/apla4">H-J</a></td>&#10;<td><a href="https://web.archive.org/web/20030828082948/http://www.wizards.com/default.asp?x=grandprix/byes/apla5">K-L</a></td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20030828083657/http://www.wizards.com/default.asp?x=grandprix/byes/apla6">M-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-6">O-R</a></td>&#10;<td><a href="https://web.archive.org/web/20031004111615/http://www.wizards.com/default.asp?x=grandprix/byes/apla8">S</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season">T-V</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season-2">W-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

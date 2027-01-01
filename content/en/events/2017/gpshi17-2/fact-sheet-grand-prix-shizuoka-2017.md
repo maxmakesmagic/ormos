@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: b5a90735941e7072f7c266f23a9c7eda69930e2b18fa81fc96ff94dbe6b2251e
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@hareruyamtg.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@hareruyamtg.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/nJCxH9aehiE2)
 
 **Tournament Organizer:** [Hareruya Inc.](http://www.hareruyamtg.com/)  
-**Email:** info@hareruyamtg.com  
+**Email:** <a href="mailto:" data-archived-email="info@hareruyamtg.com">info@hareruyamtg.com</a>
   
 **Main Event Registration Fee:** JP¥39,000/team (JP¥13,000/player)  
 **Maximum Main Event Capacity:** 2,400 (800 teams)  

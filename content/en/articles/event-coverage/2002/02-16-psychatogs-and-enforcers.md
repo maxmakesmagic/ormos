@@ -378,13 +378,6 @@ render_recovery:
   labels:
   - Chainer's Edict
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:majesk@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg)
 
@@ -424,4 +417,4 @@ With the Mongrels and Calls removed, however, this still leaves a great deal of 
 
 The biggest problem card to come out of *Torment* for the Enforcer deck is likely to prove to be Chainer's Edict, which provides a cheap, non-targeted form of black removal that can kill even the biggest of Nomad Mystics - or Atogs. Will aggressive black decks be able to overthrow the King and crown prince of Standard by the sheer power of Chainer's word? Only time will tell how the new set will shake up Standard. Will the Enforcer deck be the best deck in the environment? Perhaps, or perhaps not. Whatever impact *Torment* will have on the Standard format, it seems likely that in the big push toward black, it's got to be pretty nice to have a pro-black dragon on your side.
 
-As always, questions and comments are welcome at majesk@aol.com.
+As always, questions and comments are welcome at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>.

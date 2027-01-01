@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-23 05:29:03+00'
   template: drupal
   sha256: cede63ae345c009be1f638978c81c4c6447e9d49538f21892c03abb5f8be013c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:shane.xu@hasbro.com.hk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - shane.xu@hasbro.com.hk
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c3/f3/c3f36cd939bfbe3cdc3d65b10ac5eecdca280b1808675949d30e9c62744e486c.jpg)**Information**
 
@@ -132,7 +125,7 @@ The main tournament at Grand Prix Shanghai is open to **Magic** players of all a
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Staff**  
- The Head Judge for Grand Prix Shanghai is Riccardo Tessitori. Please contact shane.xu@hasbro.com.hk if you are interested in judging at Grand Prix Shanghai as volunteer.
+ The Head Judge for Grand Prix Shanghai is Riccardo Tessitori. Please contact <a href="mailto:" data-archived-email="shane.xu@hasbro.com.hk">shane.xu@hasbro.com.hk</a> if you are interested in judging at Grand Prix Shanghai as volunteer.
 
 **Notes**  
 
@@ -318,7 +311,7 @@ Metro Line 10 may take you to Shanghai Mart. Get off the train at Yi Li Road Sta
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: shane.xu@hasbro.com.hk  
+ Email: <a href="mailto:" data-archived-email="shane.xu@hasbro.com.hk">shane.xu@hasbro.com.hk</a>\
  Phone: +86-21-61711966 / +86-13402010037
 
 **Venue Address**

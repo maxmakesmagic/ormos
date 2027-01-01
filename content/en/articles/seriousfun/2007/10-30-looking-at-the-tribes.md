@@ -91,13 +91,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            contestweasel@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contestweasel@gmail.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Tarmogoyf')
@@ -940,7 +933,7 @@ Why, we're going to hold the usual multiplayer challenge! Let us now ask the que
 1.  Pick a card in *Lorwyn.*
 2.  Write up *your reason* why this is the most powerful multiplayer card in *Lorwyn*. Since someone else will almost certainly choose your card, backing up your choice with a deck that actually shows how to win with this card (or abuse it in properly entertaining ways) would help. Alternatively, you can discuss what sorts of problems this card fixes, or entertain me with the reasons why the second season of "Heroes" is so darned slow.
 3.  The wordier, the better. I like words.
-4.  Send that reason to contestweasel@gmail.com with a title of "Lorwyn POWERFUL!" just so I don't confuse your fantabulous description on the delights of with someone attempting to get me to look at cheesecake pictures of his wife, all for a quite reasonable fee. Make sure you send it before midnight on Friday, November 9, 2007.
+4.  Send that reason to <a href="mailto:" data-archived-email="contestweasel@gmail.com">contestweasel@gmail.com</a> with a title of "Lorwyn POWERFUL!" just so I don't confuse your fantabulous description on the delights of with someone attempting to get me to look at cheesecake pictures of his wife, all for a quite reasonable fee. Make sure you send it before midnight on Friday, November 9, 2007.
 5.  The Ferrett will then pick a winner. That winner will not only get the satisfaction of having everyone who reads **magicthegathering.com** know that he or she has correctly identified the most powerful multiplayer card in all of *Lorwyn*, but will also be sent an autographed copy of *that very card*. (If it's a common, I'll send you a full playset.) If you think the card would be more valuable without my autograph on it, well, heck, I'll leave it off.
 
 A couple of notes here, though: 

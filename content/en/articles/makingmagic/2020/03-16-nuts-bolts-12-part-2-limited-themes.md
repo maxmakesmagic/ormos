@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:25:29+00'
   template: contentful
   sha256: 19ee6b8f0957ba74850bf04039495f233806d6374827853562631df7d92a16cc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/03-09-nuts-bolts-12-part-1-limited-mechanics), I started talking about how your mechanics and their needs in Limited will shape your set. Please read it if you haven't yet before reading today's column. Today, I'm going to be talking about the other half of the puzzle—your themes. How does their role in Limited help define your set structure? Let's talk it out.
 
@@ -171,7 +164,7 @@ And that is how you use your themes to build out your set and help it play well 
 
 Joine me next week for a little human history.
 
-As always, I'm eager to hear your thoughts on today's (and [last week's](/en/articles/makingmagic/2020/03-09-nuts-bolts-12-part-1-limited-mechanics)) column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm eager to hear your thoughts on today's (and [last week's](/en/articles/makingmagic/2020/03-09-nuts-bolts-12-part-1-limited-mechanics)) column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Until then, may your set have interesting and fun themes.
 

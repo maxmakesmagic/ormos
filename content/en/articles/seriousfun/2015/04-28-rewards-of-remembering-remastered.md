@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to *Tempest Remastered* Week! For others, this is a week to feature the joys of *Tempest Remastered* drafts and everything it brings to *Magic Online*. For me, *Tempest Remastered* is a reminder of my first Golden Age of *Magic*. While I started playing *Magic* during *Fourth Edition* and *Ice Age*, I didn't become a part of a weekly casual group until *Tempest* block.
 
@@ -315,7 +308,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

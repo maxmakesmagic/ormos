@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: mailto:mtgcannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcannon@gmail.com
-  occurrences: 1
 ---
 What's up, labbies? You know, week after week here at From the Lab it's just me coming up with new ideas and spitting out new decks. Today, I'm taking a break from all that. After all, I'm not the only Johnny deck builder out there. In fact, there are literally thousands of them reading this. Chances are you're one yourself. Over the last month, I've tapped into that resource, by which I mean your brains, and extracted a number of interesting deck ideas built around the clans of Tarkir. Today, I'll be showing off a few of my favorites.
 
@@ -521,6 +514,6 @@ Most of the villagers made no move, but my cousin Balig and I stepped forward an
 
 # The Battle is Over. The War Has Just Begun.
 
-Now that we've explored all five clans through the eyes of readers like you, it's time for me to get back to work. Who do you think won the battle here today? What was your favorite deck? Let me know on Twitter through [@MTGCannon](https://twitter.com/MTGCannon/), or send an email to mtgcannon@gmail.com. If you have any Johnny-licious decks of your own you'd like to share, send those in as well. Who knows? Maybe you'll see one of them right here in a future article.
+Now that we've explored all five clans through the eyes of readers like you, it's time for me to get back to work. Who do you think won the battle here today? What was your favorite deck? Let me know on Twitter through [@MTGCannon](https://twitter.com/MTGCannon/), or send an email to <a href="mailto:" data-archived-email="mtgcannon@gmail.com">mtgcannon@gmail.com</a>. If you have any Johnny-licious decks of your own you'd like to share, send those in as well. Who knows? Maybe you'll see one of them right here in a future article.
 
 Speaking of future articles, check back next week to see how I try to beat the odds and take down multiple opponents at the same time. Until then, may your clan's banner keep on flying. See ya!

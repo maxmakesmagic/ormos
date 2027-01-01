@@ -49,49 +49,7 @@ archive_source:
   captured_at: '2022-07-04 00:17:14+00'
   template: drupal
   sha256: e3be84fbd5143b30e5dcd45a3c9e862f658fa2f442a53fd9e07211b07e2183b8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:apac@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - apac@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Wizards@hasbro.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards@hasbro.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Wizards@hasbro.de
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards@hasbro.de
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Wizards@hasbro.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards@hasbro.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Wizards@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 **Q. What is *Duels of the Planeswalkers 2013*?**
 
@@ -206,26 +164,26 @@ U.S. and Canada: (800) 324-6496
 or
 
 U.S. and Canada: [archive.wizards.com/customerservice](https://web.archive.org/web/20090603000000/http://archive.wizards.com/customerservice)  
- Australia, Singapore, and New Zealand: apac@wizards.com
+ Australia, Singapore, and New Zealand: <a href="mailto:" data-archived-email="apac@wizards.com">apac@wizards.com</a>
 
 For France:  
  04.79.96.47.61  
-Wizards@hasbro.fr
+<a href="mailto:" data-archived-email="Wizards@hasbro.fr">Wizards@hasbro.fr</a>
 
 For Germany and Austria:  
  +49 6103 3011 333  
-Wizards@hasbro.de
+<a href="mailto:" data-archived-email="Wizards@hasbro.de">Wizards@hasbro.de</a>
 
 For Italy:  
  99 111 543  
-Wizards@hasbro.it
+<a href="mailto:" data-archived-email="Wizards@hasbro.it">Wizards@hasbro.it</a>
 
 For the UK:  
  +800 22 427276  
-Wizards@hasbro.co.uk
+<a href="mailto:" data-archived-email="Wizards@hasbro.co.uk">Wizards@hasbro.co.uk</a>
 
 For the rest of Europe:  
-Wizards@hasbro.be
+<a href="mailto:" data-archived-email="Wizards@hasbro.be">Wizards@hasbro.be</a>
 
 For platform technical questions, including problems with downloading, billing, account issues, or connecting to the platform with *Duels of the Planeswalkers*, please contact the platform's Customer Support.
 

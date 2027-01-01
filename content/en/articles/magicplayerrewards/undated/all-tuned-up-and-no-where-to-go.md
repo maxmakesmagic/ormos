@@ -58,20 +58,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:DCI@Wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCI@Wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:DCIEurope@Hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIEurope@Hasbro.co.uk
-  occurrences: 1
 ---
 * * *
 
@@ -115,7 +101,7 @@ However, more than just the allure of promo cards to distribute to you players, 
 
 **Things to Remember!**
 
-Now that you know a little bit about what Friday Night Magic is, it’s time to get out there and play. To find out where you can play check out the [website](https://web.archive.org/web/20051212112908/http://www.wizards.com/default.asp?x=events/magic/fnm), or email DCI@Wizards.com (in Europe email DCIEurope@Hasbro.co.uk). If there isn’t a store around you that runs FNM, ask the store owner about it the next time you are in there. Maybe once the store sees there is enough interest in these events they will start running them.
+Now that you know a little bit about what Friday Night Magic is, it’s time to get out there and play. To find out where you can play check out the [website](https://web.archive.org/web/20051212112908/http://www.wizards.com/default.asp?x=events/magic/fnm), or email <a href="mailto:" data-archived-email="DCI@Wizards.com">DCI@Wizards.com</a> (in Europe email <a href="mailto:" data-archived-email="DCIEurope@Hasbro.co.uk">DCIEurope@Hasbro.co.uk</a>). If there isn’t a store around you that runs FNM, ask the store owner about it the next time you are in there. Maybe once the store sees there is enough interest in these events they will start running them.
 
 As soon as you know where to play, you can pack up that Standard deck you’ve been testing with your friends and challenge the best players in your area. This is your chance to enter the world of competitive Magic and ensure that you will never be without an opponent on a Friday night again!
 

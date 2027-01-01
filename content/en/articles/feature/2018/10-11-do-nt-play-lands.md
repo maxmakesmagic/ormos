@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 15:33:26+00'
   template: contentful
   sha256: 9afb591940c12f1d1384f41096f6d656238ba3ef4d31c1fa4670f0edebe2bd1f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 One of the very first rules you learn when you start playing *Magic* is that you can play a land every turn. We learn right away the benefits of playing a land each turn as we move from casting [Runeclaw Bears](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) to [Centaur Coursers](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser) to [Baloth Gorgers](https://web.archive.org/web/20181011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baloth+Gorger): the benefits are evident right away.
 
@@ -201,7 +194,7 @@ There is no easy answer to whether you should play your late-game lands. But wit
 
 If you weren't holding lands before, perhaps now you'll try—and if you always held lands before, maybe now you'll play them out more often. The right balance between strategy and bluffing is up to you. Know the decks and study your opponent's plays, and you can come out with the right decisions.
 
-Have any thoughts on this article or anything else around *Magic*? I'm always happy to hear from you! You can always reach me by [sending in a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an email at BeyondBasicsMagic@gmail.com. Let me know what you think!
+Have any thoughts on this article or anything else around *Magic*? I'm always happy to hear from you! You can always reach me by [sending in a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. Let me know what you think!
 
 Have fun with *Guilds of Ravnica* and *Magic: The Gathering Arena*, and I'll talk with you again soon!
 

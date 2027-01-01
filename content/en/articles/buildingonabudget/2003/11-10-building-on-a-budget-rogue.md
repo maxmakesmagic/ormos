@@ -309,13 +309,6 @@ render_recovery:
   labels:
   - head counter
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### It's Not Just A Character Class
 
@@ -361,5 +354,5 @@ Until next time, grow a head counter.
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
 **NateHeiss** on ***Magic** Online*

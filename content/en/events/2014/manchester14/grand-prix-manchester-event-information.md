@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-06-08 09:59:39+00'
   template: aspx
   sha256: cbe61630fb76efa5c18a559cd129f21e802099651202b31c1b540f4051b1627b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/13/df/13df50aae0da023de8dfc3ed68d8bd2e8ebc1b8bb780ff70fc0c036e9f03f32e.jpg) 
 
@@ -280,7 +273,7 @@ Friday: From 12:00 till 18:00
 ### Contact Information
 
 Tournament Organizer: [Gordian Knot Games](http://gordianknotgames.co.uk/)  
- Email:info@gordianknotgames.co.uk  
+ Email:<a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>\
  Phone Number: +441474 770030 
 
 **Tournament Location**  

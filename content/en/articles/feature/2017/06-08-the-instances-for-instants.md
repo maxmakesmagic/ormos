@@ -66,23 +66,9 @@ archive_source:
   captured_at: '2024-05-21 12:52:12+00'
   template: contentful
   sha256: 9e1ef41a3cc336e8630be5112a750cf410af06e81339b0ec1f0e0199f4216d17
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
-Near the end of every article, I list how you can reach me to suggest ideas (as a reminder, it's [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or BeyondBasicsMagic@gmail.com)—and every now and then players out there take to doing just that! Today, I want to cover a great topic that was sent in via email by Jonathan Whitefield. Jonathan writes, in part:
+Near the end of every article, I list how you can reach me to suggest ideas (as a reminder, it's [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>)—and every now and then players out there take to doing just that! Today, I want to cover a great topic that was sent in via email by Jonathan Whitefield. Jonathan writes, in part:
 
 "I tend to play a lot of spells on the end step. However, I've seen players play instants on upkeep. . . . I'd be interested to see your take on when it is right to play on the end step, upkeep, main phase, or anything in between."
 
@@ -276,7 +262,7 @@ But whatever your timing, just think it through. Consider the upsides and downsi
 
 And, if you learned nothing else today, remember this: never give your opponent a chance to use [Stonewood Invocation](https://web.archive.org/web/20170608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118890) on you in *Time Spiral* Block Constructed.
 
-Thanks to Jonathan for submitting such an excellent question. Do you have similar topic suggestions? Send them my way! You can reach me, as always, on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email (in English, please) to BeyondBasicsMagic@Gmail.com.
+Thanks to Jonathan for submitting such an excellent question. Do you have similar topic suggestions? Send them my way! You can reach me, as always, on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an email (in English, please) to <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Talk with you again next week!
 

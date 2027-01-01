@@ -58,51 +58,9 @@ archive_source:
   captured_at: '2021-10-21 12:37:19+00'
   template: drupal
   sha256: ed9635d76e783657a4232acfb080404ec36d3fe826ace1cd8da28a94d89b6a89
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:makingmagic@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Mark Rosewater
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Anthony Alongi
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:brian@fightlikeapes.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Brian David-Marshall
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:houseofcardsmail@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Mark Gottlieb
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:latestdevelopments@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Randy Buehler
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:rune@mtgnorway.no
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Rune Horvik
-  occurrences: 1
+render_recovery: []
 ---
-<table><tbody><tr><td><b>Staff Member</b></td><td><b>Title</b></td></tr><tr><td>Monty Ashley</td><td>Content Web Producer</td></tr><tr><td>Daniel Stahl</td><td>Managing Web Producer</td></tr><tr><td>Doug Beyer</td><td>Web Developer</td></tr><tr><td>Kevin Endo</td><td>Web Developer</td></tr><tr><td><a>Mark Rosewater</a></td><td>Research &amp; Development, Columnist</td></tr><tr><td><a>Anthony Alongi</a></td><td>Columnist</td></tr><tr><td><a>Brian David-Marshall</a></td><td>Columnist</td></tr><tr><td><a>Mark Gottlieb</a></td><td>Columnist</td></tr><tr><td><a>Randy Buehler</a></td><td>Columnist</td></tr><tr><td><a>Rune Horvik</a></td><td>Columnist</td></tr></tbody></table>
+<table><tbody><tr><td><b>Staff Member</b></td><td><b>Title</b></td></tr><tr><td>Monty Ashley</td><td>Content Web Producer</td></tr><tr><td>Daniel Stahl</td><td>Managing Web Producer</td></tr><tr><td>Doug Beyer</td><td>Web Developer</td></tr><tr><td>Kevin Endo</td><td>Web Developer</td></tr><tr><td><a href="mailto:" data-archived-email="makingmagic@wizards.com">Mark Rosewater</a></td><td>Research &amp; Development, Columnist</td></tr><tr><td><a href="mailto:" data-archived-email="seriousfun@wizards.com">Anthony Alongi</a></td><td>Columnist</td></tr><tr><td><a href="mailto:" data-archived-email="brian@fightlikeapes.com">Brian David-Marshall</a></td><td>Columnist</td></tr><tr><td><a href="mailto:" data-archived-email="houseofcardsmail@yahoo.com">Mark Gottlieb</a></td><td>Columnist</td></tr><tr><td><a href="mailto:" data-archived-email="latestdevelopments@wizards.com">Randy Buehler</a></td><td>Columnist</td></tr><tr><td><a href="mailto:" data-archived-email="rune@mtgnorway.no">Rune Horvik</a></td><td>Columnist</td></tr></tbody></table>
 
 **Contributing Feature Writers:**  
 Rei Nakazawa  

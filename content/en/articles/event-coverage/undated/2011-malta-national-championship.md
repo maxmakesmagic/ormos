@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:21:43+00'
   template: aspx
   sha256: 0084414f1ccaab015f99b848a04a7c4e10ed4d6a6e138bf28783e14d0a9c5dff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:icon@maltanet.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - icon@maltanet.net
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 21 August 2011  
 **Location**: Bay Street Conference Hall, Bay Street Complex  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Malta Championship is open to all citizens or perma
 
 ### Contact information
 
-**Email**: icon@maltanet.net  
+**Email**: <a href="mailto:" data-archived-email="icon@maltanet.net">icon@maltanet.net</a>\
 **Telephone**: 21227999  
 **Website**: [www.forbiddenpower.com](http://www.forbiddenpower.com/)
 

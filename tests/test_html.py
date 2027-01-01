@@ -8,6 +8,34 @@ from ormos.html import PUBLIC_ARCHIVE_ORIGIN, render_page
 from ormos.sqlite_search import page_text
 
 
+def test_archived_email_keeps_the_label_and_opens_a_blank_draft(tmp_path: Path) -> None:
+    """Keep recipients and subject lines in the Markdown source only."""
+    markdown = (
+        '<table><tr><td><a href="mailto:" '
+        'data-archived-email="store@example.org?subject=Draft">Email</a></td></tr></table>'
+    )
+    body = render_body(markdown)
+    assert '<td><a href="mailto:">Email</a></td>' in body
+    assert "data-archived-email" not in body and "store@example.org" not in body
+    page = tmp_path / "table.html"
+    page.write_text(f"<main>{body}</main>", encoding="utf-8")
+    assert page_text(page) == "Email"
+
+
+def test_archived_email_handles_visible_addresses_and_automatic_links() -> None:
+    """A printed address stays readable and produces only one link."""
+    body = render_body(
+        'Contact <a href="mailto:" data-archived-email="store@example.org">'
+        "Store: store@example.org</a>, editor@example.org or "
+        "[staff](mailto:other@example.org?subject=Reports). [Events](/events)"
+    )
+    assert body.strip() == (
+        '<p>Contact <a href="mailto:">Store: store@example.org</a>, '
+        '<a href="mailto:">editor@example.org</a> or '
+        '<a href="mailto:">staff</a>. <a href="/events">Events</a></p>'
+    )
+
+
 def test_article_audio_player() -> None:
     """Allow native playback controls without reintroducing the old iframe."""
     document = Document.read(

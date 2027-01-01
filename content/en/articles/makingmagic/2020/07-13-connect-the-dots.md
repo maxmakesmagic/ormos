@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:18:36+00'
   template: contentful
   sha256: 80dfd23925746433748f44d31394dc2dc4c269e0e1309b3e6f0c559f48b50b97
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Hey, everyone. Next week, I'm going to have two articles (I'm introducing something new in my online panel for [Comic-Con@Home](https://www.comic-con.org/cci/2020/athome), and the article about it will follow the panel), so that means this week I don't have a new article. In its place, I thought I would rerun an old favorite of mine from 2007 that a lot of you might never have read. It's my take on creativity.
 
@@ -206,7 +199,7 @@ I plan to take the rest of today's column to walk you through things you can do 
 
 # **The Thoughts that Were Thunk**
 
-I'm sure this wasn't what you were expecting when you got here today, but I hope you've enjoyed it nonetheless. As this column demonstrates on several levels, I tend to zig when people assume I'm going to zag. This is a topic I've been wanting to write about forever, and one of the joys of having a column like "Making *Magic*" is that I have the vehicle to do so. I'm very eager to hear any feedback either on social media or in my email (both positive and negative). Do you like columns like this? (I know I like writing them.) Please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) and let me know!
+I'm sure this wasn't what you were expecting when you got here today, but I hope you've enjoyed it nonetheless. As this column demonstrates on several levels, I tend to zig when people assume I'm going to zag. This is a topic I've been wanting to write about forever, and one of the joys of having a column like "Making *Magic*" is that I have the vehicle to do so. I'm very eager to hear any feedback either on social media or in my email (both positive and negative). Do you like columns like this? (I know I like writing them.) Please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) and let me know!
 
 Until next time, may you embrace your own topic of passion.
 

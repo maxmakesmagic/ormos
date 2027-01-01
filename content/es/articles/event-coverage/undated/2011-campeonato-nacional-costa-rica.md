@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:59:33+00'
   template: aspx
   sha256: b494f694356dfb29c2c39e0acef404cfb5f6486c4202205f6741d24c16e00a4e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:jaimeh@avaloncr.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jaimeh@avaloncr.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 3 de Julio de 2011  
 **Ubicación**: Costa Rica Tennis Club, Sabana sur, costado este de la Contraloría General de la República, Apdo. 4965-1000  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Costa Rica de **Magic: The Gathering** está abierto a
 
 ### Información de Contacto
 
-**Email**: jaimeh@avaloncr.com  
+**Email**: <a href="mailto:" data-archived-email="jaimeh@avaloncr.com">jaimeh@avaloncr.com</a>\
 **Telefono**: (506)22241352  
 **Website**: [www.avaloncr.com](http://www.avaloncr.com/)
 

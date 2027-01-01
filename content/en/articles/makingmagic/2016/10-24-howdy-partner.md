@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:55:52+00'
   template: contentful
   sha256: 4fdfbd56cb4182994cb1ee43c6b33e8055a780e66092200f46e54a4f3359b3de
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Commander (2016 Edition)* Preview Week. This week we'll be talking all about the new series of *Commander* decks coming soon to a game store near you. I'm going to be discussing how the product got its theme and what problems had to be solved to do it. I'll also be revealing two preview cards showing off that theme. But before I do that, I want to start, as I always do, by introducing the *Commander (2016 Edition)* design team.
 
@@ -200,7 +193,7 @@ For more on how this design came together complete with the full vision straight
 
 Four-color commanders were definitely a long time coming, but I think we took our time so when we did them we could do them right—and *Commander (2016 Edition)* is that product. So to all of you who have sent me many requests for four-color commanders over the years, please enjoy!
 
-As always, I am eager to hear feedback from all of you. What do you think of our new four-color commanders? Of the partner mechanic? Of *Commander (2016 Edition)*? Of this preview article? If you have feelings—positive thoughts or constructive criticism—please let me know either through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+As always, I am eager to hear feedback from all of you. What do you think of our new four-color commanders? Of the partner mechanic? Of *Commander (2016 Edition)*? Of this preview article? If you have feelings—positive thoughts or constructive criticism—please let me know either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week for my third and final "Odds & Ends: *Kaladesh*" column, where I'll answer more of your questions all about *Kaladesh*.
 

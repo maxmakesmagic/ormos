@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-10-20 13:51:54+00'
   template: drupal
   sha256: 684119a780280d95da2f7014c619d221400eb566e4fb208afc66b9390c8e1017
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jftavira@yahoo.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jftavira@yahoo.es
-  occurrences: 1
+render_recovery: []
 ---
 Aquí estamos de nuevo, en el segundo día de un Grand Prix y ya tenemos duelos fraticidas. En la mesa 3 se enfrentaban dos conocidos jugadores españoles, el ahora rubio Ricard Tuduri y Paco Llopis. 
 
@@ -84,4 +77,4 @@ Es probable que sea mejor robar que salir, pero Paco Llopis no ha tenido suerte 
 
 Juan F. Tavira  
  Aka Hankcold  
-jftavira@yahoo.es
+<a href="mailto:" data-archived-email="jftavira@yahoo.es">jftavira@yahoo.es</a>

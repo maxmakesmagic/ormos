@@ -49,13 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 10
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 Ah, it's that wonderful time of year again. [*Magic 2015* is fully known](https://web.archive.org/web/20140708000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info) but not quite released, making the next couple weeks a deck builder's paradise, as card slingers worldwide toil with the new cards to see how this set will shake things up.
 
@@ -763,7 +756,7 @@ Here's what you should send me for next week's challenge:
 **Restrictions:** You must use at least one previously not Modern-legal card from *Magic 2015*  
 **Deadline:** July 14, at 6 p.m. Pacific Time.
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com. Please submit decklists using the following template. **(The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)**
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. Please submit decklists using the following template. **(The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)**
 
 Yourname's Deckname  
  Standard  

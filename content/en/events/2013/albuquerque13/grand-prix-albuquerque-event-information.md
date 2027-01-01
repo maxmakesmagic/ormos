@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-12-19 23:01:14+00'
   template: aspx
   sha256: f4f2d20c78d4a824aea5c9db5e0c995ca94b10cc648fc5692eda970d40351fd0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sunmesaevents@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sunmesaevents@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f8/28/f828aec1fc59f3b8fa1794cd280c72b1cd4c238b4ca1f9a6fed92d4caa428466.jpg) 
 
@@ -266,7 +259,7 @@ The Event is at the Albuquerque Convention Center. Here is information about get
 ### Contact Information
 
 Tournament Organizer: [Sunmesa Events](http://www.sunmesaevents.com/)  
- Email: sunmesaevents@aol.com  
+ Email: <a href="mailto:" data-archived-email="sunmesaevents@aol.com">sunmesaevents@aol.com</a>\
  Phone: 505-720-8249 
 
 **Venue Address**

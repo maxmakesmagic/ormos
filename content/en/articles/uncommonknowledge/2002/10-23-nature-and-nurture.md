@@ -198,13 +198,6 @@ render_recovery:
   - Wild Mongrel
   - Balancing Act
   occurrences: 180
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:bleiweiss1@cox.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bleiweiss1@cox.net
-  occurrences: 2
 ---
 <div class="drop-cap">
 
@@ -229,7 +222,7 @@ Today I’ll be taking a look at the top five green expansions of all time. As w
 3.  Reprints (such as Rampant Growth) don’t count as much past their initial appearance. Necessity is the mother of all invention, and we’re talking about Mother Nature after all.
 4.  Gold cards don’t count at all. I did this in the last set ranking, and I’m sticking to my guns here. Wouldn’t be fair to black to change the rules midstream, would it?
 5.  Cards played primarily in constructed, especially those which defined entire deck archetypes, really make up the meat and bones of these rankings. Sorry Anthony, but this isn’t about the multi-players.
-6.  Just remember, this isn’t a game of kick-the-Ouphe. Accordingly, send all comments to bleiweiss1@cox.net.
+6.  Just remember, this isn’t a game of kick-the-Ouphe. Accordingly, send all comments to <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>.
 
 Let’s get down to business, shall we?
 
@@ -400,4 +393,4 @@ Next week: The **winner** of the Create-Your-Own-Column contest.
 
 * * *
 
-*Ben may be reached at bleiweiss1@cox.net.*
+*Ben may be reached at <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>.*

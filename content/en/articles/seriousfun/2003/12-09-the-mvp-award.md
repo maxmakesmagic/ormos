@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2021-10-18 20:40:15+00'
   template: drupal
   sha256: 5d22b4d5c7b03425d254fa58c9e55cdf4805651e52bf42d4ac13473366271f0a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -175,4 +168,4 @@ To close, I'd like to get a sampling of opinion from my readers. I try to keep m
 
 Once I see the results, I imagine I'll have a column on the topic – but readers should *not* take the presence of this question as anything but one person's interest, nor the results as anything but a poll of my readership on an interesting, theoretical topic. To the best of my knowledge, Wizards is NOT considering ANY new sanctioned formats. (If they were, I would have let it slip!) So relax, and just answer the poll. Thanks!
 
-*You may email Anthony at seriousfun@wizards.com. Sadly, he cannot help readers with their decks. Have you thought of asking your teammates what THEY think?*
+*You may email Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Sadly, he cannot help readers with their decks. Have you thought of asking your teammates what THEY think?*

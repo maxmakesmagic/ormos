@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:04:51+00'
   template: contentful
   sha256: 058bc8d7cf7f6a4970e074be9ea974f3f9cfd86cd225edc5d5e1e6fc28e26447
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Zendikari vs. Eldrazi Week! This week we're going to be talking about all the major conflicts of *Battle for Zendikar* block. I've decided my column would be a good place to examine how we design a two-sided conflict. I will, of course, be using *Battle for Zendikar* for my examples.
 
@@ -193,7 +186,7 @@ Note that this final step doesn't prevent the players who want to commit to one 
 
 When we talk about archetypes in *Magic*, we're most often talking about specific styles of decks. Today's column wants to point out that there are also archetypes in design. Different blocks have different functions and thus have different needs when you build them. A two-sided conflict is not something we do all the time, but it's a core archetype of *Magic* sets, as the game is, after all, centrally about conflict. What this means is when you're putting together a design, it's important to understand what kind of set/block you are building and what structure that will dictate.
 
-I hope you enjoyed today's column, and as always I am interested in hearing your feedback. You can write to me through my email or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed today's column, and as always I am interested in hearing your feedback. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for a column devoid of content. I mean, for a column with the content of devoid.
 

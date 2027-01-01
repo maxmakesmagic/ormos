@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: a25ec2a5bc53ee00355de10123322ff38302b4575f4e3d8ca89592b398f28710
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:torneos@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - torneos@necrotower.com
-  occurrences: 3
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -65,7 +58,7 @@ Grand Prix Mexico City takes place **January 29-31, 2016**. The format for the 
 **Maximum Main Event Capacity is 800**
 
 Players in Mexico can pre-register from January 4-17 at participating game stores in the country. For a full list and more information, visit the [Grand Prix Mexico City website](http://www.gpmexico.mx/).  
- Players traveling internationally should send an email to torneos@necrotower.com with their full name, DCI number, and country of origin to ensure their pre-registration.  
+ Players traveling internationally should send an email to <a href="mailto:" data-archived-email="torneos@necrotower.com">torneos@necrotower.com</a> with their full name, DCI number, and country of origin to ensure their pre-registration.\
  Registration on-site will take place Friday, January 29 from 2 p.m. – 8 p.m.  
  There will be no on-site registration on Saturday.
 
@@ -91,7 +84,7 @@ Each Grand Prix also offers additional promotional items. Check the [Grand Prix 
 
 Players in Mexico can pre-register from January 4-17 at participating game stores in the country. For a full list and more information, visit the [Grand Prix Mexico City website](http://www.gpmexico.mx/).
 
-Players traveling internationally should send an email to torneos@necrotower.com with their full name, DCI number, and country of origin to ensure their pre-registration.
+Players traveling internationally should send an email to <a href="mailto:" data-archived-email="torneos@necrotower.com">torneos@necrotower.com</a> with their full name, DCI number, and country of origin to ensure their pre-registration.
 
 On-site Registration on Friday, January 29 from 2 p.m. - 8 p.m. *(Subject to availability)*  
  Saturday, January 30: Grand Prix Mexico City begins at 9 a.m.  
@@ -181,4 +174,4 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Grupo Necrotower](http://www.necrotower.com/)  
-**Email:** torneos@necrotower.com
+**Email:** <a href="mailto:" data-archived-email="torneos@necrotower.com">torneos@necrotower.com</a>

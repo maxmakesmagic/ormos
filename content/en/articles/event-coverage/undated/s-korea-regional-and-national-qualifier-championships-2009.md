@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2009-06-01 21:37:14+00'
   template: aspx
   sha256: 18a4a52a8120f52caab457dc86d0eaef0a80441df0280eb12ba14cf954a9db5f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:zikuin@hanafos.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:sosul@naver.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -88,4 +74,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>May 10</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Busan</td>&#10;    <td>Shoner Sul</td>&#10;    <td>June 6</td>&#10;    <td>GRID</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>July 4</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>May 10</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="zikuin@hanafos.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Busan</td>&#10;    <td>Shoner Sul</td>&#10;    <td>June 6</td>&#10;    <td>GRID</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="sosul@naver.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>July 4</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="zikuin@hanafos.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

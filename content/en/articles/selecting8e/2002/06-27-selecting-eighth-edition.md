@@ -108,13 +108,6 @@ render_recovery:
   labels:
   - Ensnaring Bridge
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -138,4 +131,4 @@ Both cards show up in tournament play as well as casual decks. But only one will
 
 * * *
 
-*I may be reached at editor@wizards.com.*
+*I may be reached at <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

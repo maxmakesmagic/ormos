@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-05 09:49:42+00'
   template: drupal
   sha256: 4e07eb02a667e1bae56d173a210f8260770ee7d0f0020657beeb872878ac568b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 Hello! Last October, we introduced the [*Magic Online* Feedback Program](/en/articles/magiconline/2015/10-05-introducing-the-magic-online-feedback-program) with the goal of giving players an easy way to provide feedback on specific *Magic Online* features.
 
@@ -83,7 +76,7 @@ Only three Leagues were available when we ran the Leagues survey: Standard, Mode
 
 We have expanded our league offerings to additional formats with Sealed Deck Leagues. There are now competitive and friendly Leagues for both Standard and Modern. We've also added a Legacy League.
 
-We're still evaluating other formats to see if they are a good fit for the Leagues structure—since Leagues require a minimum threshold of players to be successful, we may not be able to offer Leagues for every possible play type. Stay tuned to [MTGO.com](https://web.archive.org/web/20160526000000/http://magic.wizards.com/en/content/magic-online-products-game-info) for the latest updates about your favorite formats, and please don't hesitate to get in touch with us either via [Twitter](https://twitter.com/MagicOnline) or by emailing us at MagicOnlineFeedback@wizards.com.
+We're still evaluating other formats to see if they are a good fit for the Leagues structure—since Leagues require a minimum threshold of players to be successful, we may not be able to offer Leagues for every possible play type. Stay tuned to [MTGO.com](https://web.archive.org/web/20160526000000/http://magic.wizards.com/en/content/magic-online-products-game-info) for the latest updates about your favorite formats, and please don't hesitate to get in touch with us either via [Twitter](https://twitter.com/MagicOnline) or by emailing us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 * * *
 
@@ -111,6 +104,6 @@ Many players told us they just skipped Prerelease events because they didn't lik
 
 We're going to keep looking for opportunities to both gather your feedback, though we're going to make sure our cadence allows us to show you how that feedback impacted the changes we've made on *Magic Online*.
 
-On that note, we've got a new survey for you today! If you have 10 to 15 minutes, please [take our latest survey](http://www.surveygizmo.com/s3/2784149/MTGO-com-Survey) to let us know your thoughts about the [MTGO.com](https://web.archive.org/web/20160526000000/http://magic.wizards.com/en/content/magic-online-products-game-info) website and how we can improve it. In the meantime, if you have any comments about the feedback program, the new Prerelease structure, or anything else about *Magic Online*, please drop us a line at MagicOnlineFeedback@wizards.com!
+On that note, we've got a new survey for you today! If you have 10 to 15 minutes, please [take our latest survey](http://www.surveygizmo.com/s3/2784149/MTGO-com-Survey) to let us know your thoughts about the [MTGO.com](https://web.archive.org/web/20160526000000/http://magic.wizards.com/en/content/magic-online-products-game-info) website and how we can improve it. In the meantime, if you have any comments about the feedback program, the new Prerelease structure, or anything else about *Magic Online*, please drop us a line at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>!
 
 —Brandon Kreines

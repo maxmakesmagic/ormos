@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 How many Dragons will you play during your *Dragons of Tarkir* Prerelease?
 
@@ -670,7 +663,7 @@ Who said miracles weren't possible?
 
 Soon you'll be able to make the most of a new wave of cards thanks to *Dragons of Tarkir* and we'll all be digging through our decks to make room for new and exciting additions. In light of that, this week's question is one that some of you have considered before: **How do you decide between adding more power or taking some away from your Commander decks?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300-word limit to explain how and why you change power level
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type (Submissions that don't follow this rule will be ignored.)

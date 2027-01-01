@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-06 06:14:22+00'
   template: drupal
   sha256: da01dcea83a8efd5b663e70a13bdd6c47975da6c074046ec372b76a60f310ae9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:artdrop@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - artdrop@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 PAX Prime is quickly approaching, and *Magic* will be there in force! We're going to completely take over the Annex with epic panels, celebrity guests, exclusive previews, sweet swag giveaways, tons of chances to play *Magic*—oh, and a little thing we call the *Magic* World Championship will be happening at the same time. Mark your calendars: Friday, August 28 through Monday, August 31 is a major moment for the global *Magic* community, and you won't want to miss it!
 
@@ -121,7 +114,7 @@ Friday and Saturday
 
 We will be offering portfolio reviews for prospective artists at PAX Prime. Available times will be Friday and Saturday, 3–5 p.m. If any guest is interested in meeting with Art Directors Mark Winters or Cynthia Sheppard, please come to the welcome desk in the Annex on Friday or Saturday. Meetings are limited!
 
-If anyone would like to submit art or portfolios but cannot attend PAX, artists may still send art to artdrop@wizards.com.
+If anyone would like to submit art or portfolios but cannot attend PAX, artists may still send art to <a href="mailto:" data-archived-email="artdrop@wizards.com">artdrop@wizards.com</a>.
 
 # PLAY *MAGIC* AT PAX
 

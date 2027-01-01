@@ -57,13 +57,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 2
 ---
 I love Abzan and there is little doubt that many others love it too. At my Prerelease[\[1\]](#footnotebottom1), Abzan was the favorite choice by far. Between the color combination, the outlast mechanic, and many cool cards in the clan, it was obvious why so many players wanted to be Abzan. I watched several Abzan players build up on the board, doing their best to lock down opponents, then seeing their incremental advantage simply become too much for their opponents. Abzan didn't win many games quickly, but they did win many games.
 
@@ -228,13 +221,13 @@ Where does the deck sit now?
 
 A nine-card [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) package with the rest of the deck racing to overwhelm your opponents with +1/+1 counters. [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) can get all the +1/+1 counters you will need all on its own, spreading them to all your creatures or just loading up Vish Kal to kill a particularly large opposing creature.
 
-As always, I'm interested to hear your take on the deck. Drop me an email at mtgseriousfun@gmail.com and make some suggestions to improve the deck. Abzan has so many options, allowing it to swing one way or the other, that I have no doubt others will have better ideas to bring this deck to where we want it to go.
+As always, I'm interested to hear your take on the deck. Drop me an email at <a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a> and make some suggestions to improve the deck. Abzan has so many options, allowing it to swing one way or the other, that I have no doubt others will have better ideas to bring this deck to where we want it to go.
 
 Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

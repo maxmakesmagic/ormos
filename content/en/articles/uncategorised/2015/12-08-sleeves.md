@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2017-09-04 10:02:25+00'
   template: drupal
   sha256: 935e1e09cd371115f03a29d5c952ba1628b636098dc0bf87e5ef36d285f78afd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:g.e.hoogendijk@student.utwente.nl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - g.e.hoogendijk@student.utwente.nl
-  occurrences: 1
+render_recovery: []
 ---
 *Gijsbert Hoogendijk*
 
@@ -133,4 +126,4 @@ Players:
 
 The best thing we can hope for is that the quality of the sleeves will improve greatly during the next couple of years. But until that time we will have to be wary about them and the players using them.
 
-If you have any questions or comments please send them to g.e.hoogendijk@student.utwente.nl
+If you have any questions or comments please send them to <a href="mailto:" data-archived-email="g.e.hoogendijk@student.utwente.nl">g.e.hoogendijk@student.utwente.nl</a>

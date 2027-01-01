@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-01-18 23:26:43+00'
   template: drupal
   sha256: f1259b73bd800a124f93e83e48478314935401021562c7c049a309983e143580
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:GPPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GPPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b2/bc/b2bc32d886668dcb9348fc0f5bfde3864c699e63ef5fe9a3a0ace131ee42b5bc.jpg)**Information**
 
@@ -262,7 +241,7 @@ The train schedule is available at:
 ### Contact Information
 
 Tournament Organizer: Hasbro SA, represented by Glen White ([Gordian Knot Games](http://www.gordianknotgames.co.uk/magicgrandprix.html))  
- Email: wizards@hasbro.co.uk | Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603 
 
 **Venue Address**
@@ -272,4 +251,4 @@ Tournament Organizer: Hasbro SA, represented by Glen White ([Gordian Knot Games]
  01-222 Warsaw, Poland  
 [Click here for map](http://goo.gl/maps/GMpKN) 
 
-Top 64 payout information: GPPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="GPPrizes@GordianKnotGames.co.uk">GPPrizes@GordianKnotGames.co.uk</a>

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:39+00'
   template: contentful
   sha256: 61555a01e44abb09b57c6581a83041f6d597af8360ef3f974c7c0fb4f368f2d1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 The past two weeks ([Part 1](/en/articles/makingmagic/2017/07-03-devastation-information-part-1) and [Part 2](/en/articles/makingmagic/2017/07-10-devastation-information-part-2)), I've been sharing card-by-card design stories about *Hour of Devastation*. I had a lot to tell, so that means we get one more week. That said, on with the stories.
 
@@ -283,7 +276,7 @@ I like how this card mechanically points you in the right direction while also s
 
 # Hour of Dusk
 
-And that in three short columns covers all my stories about *Hour of Devastation*. I hope you enjoyed them, and I am happy to hear any feedback on the columns or the cards. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that in three short columns covers all my stories about *Hour of Devastation*. I hope you enjoyed them, and I am happy to hear any feedback on the columns or the cards. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I answer your questions about *Hour of Devastation*.
 

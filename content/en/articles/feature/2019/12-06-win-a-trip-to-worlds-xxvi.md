@@ -58,20 +58,13 @@ archive_source:
   captured_at: '2022-07-03 01:51:16+00'
   template: drupal
   sha256: c27e06fb3d8b4143586894002077cd4f1550816d2ca8ddec3ea7ebfc6d91e566
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicCommunityTeam@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicCommunityTeam@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/25/db/25db5e00e5953f8913f57b4f9bdd2c37165f2b73d0b8664a5a2f75b8ccfed4a6.jpg)
 
 Ready for World Championship XXVI? We here at Wizards can't wait, and we are eager for our fans to experience it themselves! We're so eager in fact, that we're hosting a contest for two full trips for two to the event.
 
-Want to go? All you have to do is design your own *Magic*-themed Hawaiian shirt and submit it to us at MagicCommunityTeam@wizards.com. Please note, **submissions must be a JPG or PNG and cannot contain third party copyrights or violations**.
+Want to go? All you have to do is design your own *Magic*-themed Hawaiian shirt and submit it to us at <a href="mailto:" data-archived-email="MagicCommunityTeam@wizards.com">MagicCommunityTeam@wizards.com</a>. Please note, **submissions must be a JPG or PNG and cannot contain third party copyrights or violations**.
 
 Gee, that sounds great Wizards, but what else do we get if we win? Great question! We will have two grand prize winners, and each grand prize will include:
 
@@ -103,7 +96,7 @@ Void where prohibited by law. YOU ARE NOT REQUIRED TO MAKE A PURCHASE OR PROVIDE
 
 **Submissions**. Design your own *Magic-*themed Hawaiian shirt!
 
-1.  **How to enter**: To enter this Contest, send your shirt design to Wizards via email to MagicCommunityTeam@wizards.com. Include your name, email address, postal address, and daytime and evening telephone numbers. Limit one entry per person. If Wizards receives more than one entry from you, the entry received first is the only entry that will be eligible for consideration.
+1.  **How to enter**: To enter this Contest, send your shirt design to Wizards via email to <a href="mailto:" data-archived-email="MagicCommunityTeam@wizards.com">MagicCommunityTeam@wizards.com</a>. Include your name, email address, postal address, and daytime and evening telephone numbers. Limit one entry per person. If Wizards receives more than one entry from you, the entry received first is the only entry that will be eligible for consideration.
 
 2.  Submit shirt designs as a JPG or PNG file
 

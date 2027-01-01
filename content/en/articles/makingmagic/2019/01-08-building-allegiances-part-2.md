@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:31+00'
   template: contentful
   sha256: bc5309fa27e013edbd2b83515bca2b442aeed4b9ee4f463c836193c74f99fee0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/01-03-building-allegiances-part-1), I began *Ravnica Allegiance* previews and got through Simic and Orzhov. Today, I'll be talking about the other three guilds: Gruul, Rakdos, and Azorius. I'll explain what guild mechanic was handed over from Vision Design and then get into what ended up being used in each guild. As with last week, I'm going in reverse order of how we normally list the guilds. Along the way, I'll also have a preview card for you all to see. That said, let's get to it.
 
@@ -153,7 +146,7 @@ The Set Design team felt that the *Time Spiral* cycle could be expanded into an 
 
 # Guilding Up
 
-And that, in just two columns, is how the five *Ravnica Allegiance* guilds ended up with their guild keywords. As normal, I'm interested in hearing any feedback you have on today's article, any of the guilds, or on *Ravnica Allegiance* as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that, in just two columns, is how the five *Ravnica Allegiance* guilds ended up with their guild keywords. As normal, I'm interested in hearing any feedback you have on today's article, any of the guilds, or on *Ravnica Allegiance* as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I start telling *Ravnica Allegiance* card-by-card stories.
 

@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-06-27 12:32:53+00'
   template: drupal
   sha256: bfbc1725070f25169caa8840166257ead9ecfa871829a7b867194f1b84142c99
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Lindsay@topdeckevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Lindsay@topdeckevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/18/fd/18fdfcf289a6e7aa63b791f2dd7a3441f7aee8c65b08fe3df371e213af67f97d.jpg)  
 
@@ -302,7 +295,7 @@ Travel Information
 Contact Information
 
 Tournament Organizer: Lindsay Heming  
- Email: Lindsay@topdeckevents.com Website: [www.topdeckevents.com](http://www.topdeckevents.com/)
+ Email: <a href="mailto:" data-archived-email="Lindsay@topdeckevents.com">Lindsay@topdeckevents.com</a> Website: [www.topdeckevents.com](http://www.topdeckevents.com/)
 
 **Venue Address**
 

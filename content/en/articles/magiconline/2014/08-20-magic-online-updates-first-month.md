@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-10-07 15:54:06+00'
   template: drupal
   sha256: 84af51e748ef16581c933afce596e0a77b57708280653b72add5daab0a9a2298
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/71/21/71215c6cdd93aba8a5367611064b29f51ee82c3325f603c0d72bd3ddb047cd7a.png)
 
@@ -133,7 +126,7 @@ On the Horizon
 
 *Khans of Tarkir* arrives on *Magic Online* at the beginning of October, with Prerelease events starting October 3 and Release events starting October 6. *Khans of Tarkir* will be followed by the launch of Leagues, and we'll have more on that release as it draws near.
 
-As always, we want to hear from you, as your feedback will continually help us prioritize outstanding work. You can use the [forums](https://web.archive.org/web/20140820000000/http://community.wizards.com/forums/102401), the [feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form), email at MagicOnlineFeedback@wizards.com, or Twitter ([@MagicOnline](https://twitter.com/MagicOnline)) to voice your opinion.
+As always, we want to hear from you, as your feedback will continually help us prioritize outstanding work. You can use the [forums](https://web.archive.org/web/20140820000000/http://community.wizards.com/forums/102401), the [feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form), email at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>, or Twitter ([@MagicOnline](https://twitter.com/MagicOnline)) to voice your opinion.
 
 Happy gaming,  
  Chris Kiritz  

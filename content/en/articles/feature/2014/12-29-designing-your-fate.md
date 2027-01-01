@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:22:14+00'
   template: contentful
   sha256: c4c4a968496420942683f91fc9d381c441821bc9a166a7c03b8f6ae2e02a7354
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:NagleArticleFeedback@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send me an email
-  occurrences: 1
+render_recovery: []
 ---
 Congrats! You have chosen to read my article about *Fate Reforged* design. As the lead designer of *Fate Reforged*, I'll share some insight into the choices we made in deciding what cards were to be printed. I'll share *two* preview cards as well as two cards that didn't make it to print.
 
@@ -173,7 +166,7 @@ I wish I could tell you more, but I must leave the rest for you to discover. The
 
 Thanks again for choosing to read my article, given your other options (like Mark Rosewater's *other* *Fate Reforged* design article [here](/en/articles/makingmagic/2014/12-30-whims-of-fate-reforged-part-1)).
 
-If have anything to express to the game designers of *Fate Reforged*, tweet to me [@NorrYtt](https://twitter.com/@NorrYtt) or send me an email, and I'll let the appropriate people know. I also have a [YouTube](http://youtube.com/norrytt) channel.
+If have anything to express to the game designers of *Fate Reforged*, tweet to me [@NorrYtt](https://twitter.com/@NorrYtt) or <a href="mailto:" data-archived-email="NagleArticleFeedback@gmail.com">send me an email</a>, and I'll let the appropriate people know. I also have a [YouTube](http://youtube.com/norrytt) channel.
 
 # BONUS!
 

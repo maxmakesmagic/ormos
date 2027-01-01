@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-07-02 11:41:48+00'
   template: aspx
   sha256: 17d83add7728062e6d16bedccf85aaa4626709cc0f2662afad10db429abeec4a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'mailto:questions@cascadegames.com '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/40/8e/408e31a2a46d258b9b0f7e6edbaa9a8ca32dcbbc5fc8b7db234307fc0663105f.jpg) 
 
@@ -237,7 +230,7 @@ Check out [www.cascadegames.com](http://www.cascadegames.com/) for updates on th
 ### Contact Information
 
 Tournament Organizer: [Cascade Games](http://www.cascadegames.com/)  
- Email: questions@cascadegames.com  
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>\
  Phone: (608) 616-0841 
 
 **Venue Address** 

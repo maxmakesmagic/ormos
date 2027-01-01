@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-05 09:16:53+00'
   template: drupal
   sha256: 3c97307c0665f87e84393ed1c728a58052b4ae6705e21068056e8e7005d28e13
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:%20adrianlsullivan@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email it to me
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -138,7 +131,7 @@ I like the Reap and Sow idea the most as a launching spot. With that in mind I'm
 
 ### The Challenge
 
-The challenge here is simple. Either fill in the blanks to the Reap and Sow Sundering Titan deck, or make another deck that best makes use of [Sundering Titan](https://web.archive.org/web/20040303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan), and email it to me. Whichever deck is the most exciting, I'll put a spotlight on next week, [Mark Gottlieb](/en/authors/markgottlieb) style. Make sure you put “Sundering Titan Challenge” in your topic line so that I'll get a look at yours more quickly.
+The challenge here is simple. Either fill in the blanks to the Reap and Sow Sundering Titan deck, or make another deck that best makes use of [Sundering Titan](https://web.archive.org/web/20040303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan), and <a href="mailto:" data-archived-email="%20adrianlsullivan@yahoo.com">email it to me</a>. Whichever deck is the most exciting, I'll put a spotlight on next week, [Mark Gottlieb](/en/authors/markgottlieb) style. Make sure you put “Sundering Titan Challenge” in your topic line so that I'll get a look at yours more quickly.
 
 I know that when I first saw the Titan, the first thing that I thought of was how incredible it was going to be when I played [5-color](http://www.5-color.com/) against everyone that has all of their dual lands. Tinkering out a Titan would be the same as saying “You Lose” to most of my opponents just because they all had a great collection of duals to make their mana work. Glancing at what you can do with it a little more is fun stuff. Keep shooting me e-mails and posting in the forums about what you want to see, especially if you have some good ideas or a trick or two I can mention, and I'll be happy to mention your name if I write about that card or combo.
 

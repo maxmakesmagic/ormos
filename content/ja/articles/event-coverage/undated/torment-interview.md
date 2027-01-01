@@ -504,13 +504,6 @@ render_recovery:
   labels:
   - Blurred Mongoose
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkeita-mori@hkg.odn.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - keita-mori@hkg.odn.ne.jp
-  occurrences: 1
 ---
 Torment Prerelease を数日後に控えた段階で、DCI の強豪たちに「新エキスパンション Torment が構築シーンにどのような影響を与えるだろうか」ということについてインタビュー（対談）させていただいた。正直、放談に近いものがあったが、その分彼らの本音が聞けたのではないだろうか？
 
@@ -702,6 +695,6 @@ Torment Prerelease を数日後に控えた段階で、DCI の強豪たちに「
 
 上記 2 点へのご応募と問い合わせ、また、その他ご意見ご要望がございましたら、下記の Mail Address までご一報くださいませ。
 
-keita-mori@hkg.odn.ne.jp
+<a href="mailto:" data-archived-email="keita-mori@hkg.odn.ne.jp">keita-mori@hkg.odn.ne.jp</a>
 
 サイドボードオンライン日本語版編集者　森慶太

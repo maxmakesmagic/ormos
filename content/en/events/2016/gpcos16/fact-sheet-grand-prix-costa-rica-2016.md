@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: d912fcdcdb5f4cd6ed463094d56554563899cec5836ebb5f03d2bed98c682ef3
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@grandprixcostarica.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@grandprixcostarica.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -171,6 +164,6 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Playcon](http://www.playconcr.com/)  
-**Email:**info@grandprixcostarica.com  
+**Email:**<a href="mailto:" data-archived-email="info@grandprixcostarica.com">info@grandprixcostarica.com</a>\
 **Phone:** +50683412732  
   

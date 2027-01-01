@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:32+00'
   template: contentful
   sha256: 01dc1ea4c5a639185b60ac7f5feff72d1dc7829a0ac2ee3e4bdd31b4c13773f6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 As is tradition for each set, I do a mailbag column or two where I answer all of your questions about the new set. Today, I'll be talking about *Throne of Eldraine*.
 
@@ -229,7 +222,7 @@ Interestingly, I think the Gingerbread Man was the character I was most rooting 
 
 # And That's a Wrap
 
-That's all the time I have today to answer questions, but I'll return next week to answer a bunch more. As always, I'm eager to hear your feedback on any of my answers or about *Throne of Eldraine*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumble](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have today to answer questions, but I'll return next week to answer a bunch more. As always, I'm eager to hear your feedback on any of my answers or about *Throne of Eldraine*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumble](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for more answers.
 

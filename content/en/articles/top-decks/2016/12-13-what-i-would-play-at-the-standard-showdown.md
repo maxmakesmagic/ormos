@@ -70,13 +70,6 @@ render_recovery:
   target: https://www.google.com/maps/d/u/0/embed?mid=1TpLSCpEuCAo2aCbeZ07s2_GZOxA
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 ---
 It's easy to take a snapshot of the current Standard metagame and think that Standard is reduced to Red-Green Marvel, White-Blue Flash, Black-Green Delirium, and Red-White or Mardu Vehicles. You wouldn't be wrong either. These are the most prevalent decks in the current meta, and if you're running deep into Day Two at a Grand Prix, you can expect to see a field full of these decks.
 
@@ -196,6 +189,6 @@ Looking for a Standard Showdown tournament near you? Use this locator to find yo
 
  
 
-Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at standardshowdown@wizards.com or by filling out the form below.
+Already been to an event and crushed it? Submit your name, decklist, record, store where you played, and any fun photos you have at <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> or by filling out the form below.
 
 [Content loading...](http://www.snapapp.com/)

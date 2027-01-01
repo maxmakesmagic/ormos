@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2022-05-25 06:30:23+00'
   template: drupal
   sha256: 8351417d4d39ffb768050c1c9fc1b65505f2db7ad632122b3cc91088700b7b41
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:NewMagicWebsite@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - NewMagicWebsite@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 You might have noticed that things look a little different around here. We are very excited to launch a brand-new *Magic* website! The last time we revamped the *Magic* website was in 2009, and it was high time to freshen things up!
 
@@ -71,7 +64,7 @@ Here are a few of the highlights for what you'll find on our new website:
 
 We've updated a lot of the information on the site, and have moved much of DailyMTG's archives to the new site as well — articles that haven't been moved can still be found in our old website's archive until it is all moved to the new site.
 
-You all are a rabid, intelligent, and observant bunch, so we know we can count on you to find missing materials, broken links, etc., as you peruse the site. If you find something on the new site that you think needs our attention, please let us know by emailing (in English) NewMagicWebsite@wizards.com and include as much of the following as you can:
+You all are a rabid, intelligent, and observant bunch, so we know we can count on you to find missing materials, broken links, etc., as you peruse the site. If you find something on the new site that you think needs our attention, please let us know by emailing (in English) <a href="mailto:" data-archived-email="NewMagicWebsite@wizards.com">NewMagicWebsite@wizards.com</a> and include as much of the following as you can:
 
 1.  URL to the page where you encountered the issue
     *ex: [http://magic.wizards.com](https://web.archive.org/web/20140617000000/http://magic.wizards.com/)*

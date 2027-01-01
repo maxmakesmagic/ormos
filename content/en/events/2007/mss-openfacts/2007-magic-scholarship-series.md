@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2009-06-03 23:03:29+00'
   template: aspx
   sha256: 313991507d145367a7e5d8c7608c10b200b7cde65c7789bb5a68487089d34503
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: the Gathering®** Scholarship Series Open will be on July 27th at Magic Weekend in the [Baltimore Convention Center](https://web.archive.org/web/20090603230329/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.bccenter.org/). The 2007 Scholarship Series Championship on July 28-29 is by invitation only, and the Open is your last chance to win an invitation!
 
@@ -105,4 +98,4 @@ The **Magic: the Gathering®** Scholarship Series Open will be on July 27th at M
 <table>&#10;    <tbody><tr>&#10;      <td>8:00 AM</td>&#10;      <td>Registration begins</td>&#10;    </tr>&#10;    <tr>&#10;      <td>9:00 AM</td>&#10;      <td>Registration closes</td>&#10;    </tr>&#10;    <tr>&#10;      <td>9:15 AM</td>&#10;      <td>Seating for player meeting posted</td>&#10;    </tr>&#10;    <tr>&#10;      <td>9:30 AM</td>&#10;      <td>Mandatory Player meeting begins, deck lists are collected</td>&#10;    </tr>&#10;    <tr>&#10;      <td>9:45 AM</td>&#10;      <td>Round 1 begins</td>&#10;    </tr>&#10;    <tr>&#10;      <td> </td>&#10;      <td>Tournament will most likely finish after 5:00 PM</td>&#10;    </tr>&#10;  </tbody></table>
 
 **Questions**  
- If you have any questions about the Scholarship Series Open or this factsheet, please contact Scott Larabee at scott.larabee@wizards.com.
+ If you have any questions about the Scholarship Series Open or this factsheet, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.

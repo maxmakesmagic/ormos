@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-02 05:14:16+00'
   template: aspx
   sha256: c73b4238d6af08e404dcd81083ec4830c92677617f50943a30f82988fb9f1d95
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@legionevents.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c8/23/c823cef25b694dbd6184158b64e1297b9e4997308666b67d7f3a77f4218ea030.jpg) 
 
@@ -134,7 +120,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- Judge application for this event open now! Please visit the judge center or email judge@legionevents.com for questions! 
+ Judge application for this event open now! Please visit the judge center or email <a href="mailto:" data-archived-email="judge@legionevents.com">judge@legionevents.com</a> for questions!
 
 **Notes**  
  
@@ -226,7 +212,7 @@ The Crowne Plaza Denver International Airport Conference Center has free parking
 
 ### Contact Information
 
-Email: Steve@legionevents.com  
+Email: <a href="mailto:" data-archived-email="steve@legionevents.com">Steve@legionevents.com</a>\
  Phone: 608-616-0841 
 
 **Venue Address**

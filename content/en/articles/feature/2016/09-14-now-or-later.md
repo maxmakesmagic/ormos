@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:57:50+00'
   template: contentful
   sha256: 12ae024a9c41b2261e332fbe235dbf4b0dc29ee5d4c98377451e0dd52cf1549b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 In the beginning, there was nothing.
 
@@ -187,7 +180,7 @@ And there you have it: sweeper strategies and a new preview card to boot!
 
 In the new Standard format, you're going to want to be more careful about playing out excess creatures than ever. Not only do you throw them away, but your opponent gains life for them! But when to hold your creatures? That sounds like a topic for another article...
 
-Hopefully you enjoyed this blast of strategy! If you have any thoughts or comments, or just want to talk about how you feel about *Kaladesh* so far, feel free to send them my way! You can always reach me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/), or, if you prefer something more old-fashioned (but not *too* old-fashioned), you can email me in English at beyondbasicsmagic@gmail.com.
+Hopefully you enjoyed this blast of strategy! If you have any thoughts or comments, or just want to talk about how you feel about *Kaladesh* so far, feel free to send them my way! You can always reach me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/), or, if you prefer something more old-fashioned (but not *too* old-fashioned), you can email me in English at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Talk with you again next week!
 

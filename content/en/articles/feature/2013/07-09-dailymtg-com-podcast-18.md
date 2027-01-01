@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 18:30:02+00'
   template: drupal
   sha256: 8e60fd1dff9a4ce94a499769e8a3a46e9f4790f96955b30f845be38ae8315685
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -78,7 +71,7 @@ On this episode, Trick and Gavin talk with R&D's Dave Guskin, lead developer for
 
 The Daily MTG Podcast is on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130709000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 [**DailyMTG.com Podcast #18**](https://media.ormos.uk/28/72/2872fc4dd41c64910b7c58cfdafbf47da2d250c94b93d82506ae6962f5b7a99d.mp3) *by Daily MTG* (14.3MB)  
 [**DailyMTG.com Podcast #17**](https://media.ormos.uk/4b/95/4b956f4a862721d3aa29a89b115e528ce6db9684079230abd831f91e300e701b.mp3) *by Daily MTG* (6MB)  

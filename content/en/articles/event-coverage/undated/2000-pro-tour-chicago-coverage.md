@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2022-01-28 02:04:32+00'
   template: drupal
   sha256: 995eef5da529a51e2eb9ef0d01c2f11706c8c584997f28c9761b561c94df658c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:pamelaw@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pamelaw@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c9/6c/c96c69dfac717ce405d52b47b9cb11c56c6027d087fa01cc07a13effa8fd0699.gif)
 
@@ -209,4 +202,4 @@ If you have not received your player packet by October 30, 2000, please call Pam
 Pamela Wilson  
  If calling in North America: (425) 204-7628  
  If calling from overseas: ++1-425-204-7628  
- Email: pamelaw@wizards.com
+ Email: <a href="mailto:" data-archived-email="pamelaw@wizards.com">pamelaw@wizards.com</a>

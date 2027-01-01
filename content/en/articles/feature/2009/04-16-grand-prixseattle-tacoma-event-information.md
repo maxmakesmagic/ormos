@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-29 05:42:50+00'
   template: drupal
   sha256: 905b7889e4c24ddee76a05890d9d73df2672b46249d2cb87ea1aed8ad77c7cef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:tim@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - tim@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/e5/80/e5804211f8c79dcf9c524030e3a4a75c06f048ad0f887d67909a5d2b89964438.jpg)**Information**
 
@@ -132,7 +125,7 @@ The main tournament at Grand Prix–Seattle/Tacoma is open to **Magic** players 
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The Head Judge for Grand Prix–Seattle/Tacoma is Kevin Desprez. If you wish to volunteer as a judge at Grand Prix–Seattle/Tacoma, please contact Tim Shields at tim@cascadegames.com.
+ The Head Judge for Grand Prix–Seattle/Tacoma is Kevin Desprez. If you wish to volunteer as a judge at Grand Prix–Seattle/Tacoma, please contact Tim Shields at <a href="mailto:" data-archived-email="tim@cascadegames.com">tim@cascadegames.com</a>.
 
 **Notes**  
 

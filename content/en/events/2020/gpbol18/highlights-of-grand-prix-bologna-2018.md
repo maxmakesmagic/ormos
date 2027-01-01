@@ -55,13 +55,6 @@ render_recovery:
   target: https://player.twitch.tv/?autoplay=false&t=09h56m52s&video=v255337531
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Cosplay@GPBologna
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Cosplay@GPBologna
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://clips.twitch.tv/embed?clip=VastDullChimpanzeePicoMause&autoplay=false
@@ -281,7 +274,7 @@ Oh, and as an honourable cosplay mention, Nissa Cosplay did an excellent job wit
 
 > [#Liliana](https://twitter.com/hashtag/Liliana?src=hash&ref_src=twsrc%5Etfw) is on her way to [#GPBologna](https://twitter.com/hashtag/GPBologna?src=hash&ref_src=twsrc%5Etfw) ???? .[@ChannelFireball](https://twitter.com/ChannelFireball?ref_src=twsrc%5Etfw) [#mtg](https://twitter.com/hashtag/mtg?src=hash&ref_src=twsrc%5Etfw) [#MTGDOM](https://twitter.com/hashtag/MTGDOM?src=hash&ref_src=twsrc%5Etfw) [#cosplay](https://twitter.com/hashtag/cosplay?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/G1zQLdaTAJ](https://t.co/G1zQLdaTAJ)
 > 
-> — Nissa Cosplay@GPBologna (@NissaCosplay) [April 29, 2018](https://twitter.com/NissaCosplay/status/990496706314887168?ref_src=twsrc%5Etfw)
+> — Nissa <a href="mailto:" data-archived-email="Cosplay@GPBologna">Cosplay@GPBologna</a> (@NissaCosplay) [April 29, 2018](https://twitter.com/NissaCosplay/status/990496706314887168?ref_src=twsrc%5Etfw)
 
 # Common Knowledge About Dominaria Limited
 

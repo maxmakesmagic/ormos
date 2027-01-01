@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-12 19:18:57+00'
   template: drupal
   sha256: 4c18f482531003972602092f02f38b468284076c61a4fd562614765621f1e96d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:pete.jahn@verizon.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pete.jahn@verizon.net
-  occurrences: 1
+render_recovery: []
 ---
 *This is one of a pair of articles on making sure that judges keep up to date with rules knowledge. To read more about the problem and what's expected of judges, see [today's other article](/en/articles/feature/2010/02-25-role-of-the-rules).*
 
@@ -103,7 +96,7 @@ The preparation took some effort. Ingrid and I wrote approximately 120 questions
 
 Creating the questions actually took some time. We also included the answer and all relevant CR, MIPG, and MTR references to make sure that the judges asking the questions understood the answer. That took a lot more time and effort.
 
-After we had pared the number of questions down to 75, we created bingo cards with the individual questions printed on the back, one or two per card, together with the name of the judge getting each card. Then we distributed them at the event. For details of the logistics, email me at pete.jahn@verizon.net.
+After we had pared the number of questions down to 75, we created bingo cards with the individual questions printed on the back, one or two per card, together with the name of the judge getting each card. Then we distributed them at the event. For details of the logistics, email me at <a href="mailto:" data-archived-email="pete.jahn@verizon.net">pete.jahn@verizon.net</a>.
 
 ### Bad Ideas
 

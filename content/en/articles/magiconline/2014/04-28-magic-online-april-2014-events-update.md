@@ -81,13 +81,6 @@ render_recovery:
   labels:
   - Demigod of Revenge
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
 ---
 **Update 05/28/2014:** [Worth Wollpert has a new article](/en/articles/feature/2014/05-28-magic-online-may-2014-events-update) on the status of PTQs and MOCS play, with additional information on **Magic Online** [MOCS Appreciation Events](https://web.archive.org/web/20140428000000/http://community.wizards.com/content/blog/4094096). 
 
@@ -117,7 +110,7 @@ Before the end of May, we will complete our analysis on the tests and post anoth
 
 I want to thank the **Magic Online** community in advance for helping us test out these new systems, and we greatly appreciate your continued patience as we work to improve our products and processes to deliver you the best **Magic** experiences we can. 
 
-Also a reminder that there is a dedicated email inbox for players to send their feedback on this or any issue—magiconlinefeedback@wizards.com. Rest assured, all communications are reviewed by the MTGO business team, though we cannot respond to all questions personally. Additionally, we have created a thread to [discuss this specific issue](https://web.archive.org/web/20140428000000/http://community.wizards.com/forum/magic-online-general/threads/4080836). As always, specific questions about your **Magic Online** account should be sent to our [Game Support team](http://wizards.custhelp.com/app/answers/list). 
+Also a reminder that there is a dedicated email inbox for players to send their feedback on this or any issue—<a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Rest assured, all communications are reviewed by the MTGO business team, though we cannot respond to all questions personally. Additionally, we have created a thread to [discuss this specific issue](https://web.archive.org/web/20140428000000/http://community.wizards.com/forum/magic-online-general/threads/4080836). As always, specific questions about your **Magic Online** account should be sent to our [Game Support team](http://wizards.custhelp.com/app/answers/list).
 
 **Worth Wollpert  
  Executive Producer – Magic Online  

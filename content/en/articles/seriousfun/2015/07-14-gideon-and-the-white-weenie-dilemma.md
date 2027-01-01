@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Welcome to Gideon Week! I've always liked the idea of a Planeswalker who gets into the trenches with your creatures, and Gideon, in all his forms, certainly does that! I like to picture other Planeswalkers standing beside you, casting their spells, while Gideon just charges right in!
 
@@ -207,4 +200,4 @@ Finding the right deck for Gideon in a multiplayer environment can be challengin
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

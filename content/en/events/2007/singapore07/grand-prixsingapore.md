@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-07-01 06:38:04+00'
   template: aspx
   sha256: 2fd219659b6ee9d00f088d00e8aed87bb281cf949c2468e3373fe39523d94052
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:fatimah.mms@meritus-hotels.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - fatimah.mms@meritus-hotels.com
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -189,7 +182,7 @@ Mark Tedin
 
 ### Hotels
 
-Marina Mandarin Singapore ([www.marina-mandarin.com.sg](https://web.archive.org/web/20130701063804/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.marina-mandarin.com.sg)) is offering room rates from S$160++ (single/double) per night. Please contact Sales Manager Fatimah Abdullah, via Email: fatimah.mms@meritus-hotels.com or Fax: +65-6845-1020, and mention "Magic: The Gathering" to get the preferential rates during this event.
+Marina Mandarin Singapore ([www.marina-mandarin.com.sg](https://web.archive.org/web/20130701063804/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.marina-mandarin.com.sg)) is offering room rates from S$160++ (single/double) per night. Please contact Sales Manager Fatimah Abdullah, via Email: <a href="mailto:" data-archived-email="fatimah.mms@meritus-hotels.com">fatimah.mms@meritus-hotels.com</a> or Fax: +65-6845-1020, and mention "Magic: The Gathering" to get the preferential rates during this event.
 
 Other hotels in the vicinity of the tournament venue can be found in the area maps below.
 

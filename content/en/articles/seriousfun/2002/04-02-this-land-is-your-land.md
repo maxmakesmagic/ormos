@@ -739,13 +739,6 @@ render_recovery:
   labels:
   - Oath of Druids
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 Playing casual **Magic** --which usually, but not always, means multiplayer **Magic** -- is really about storytelling.
 
@@ -821,4 +814,4 @@ Before you know it, the mana denial geek is trying to make Fallow Earth, Radiate
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

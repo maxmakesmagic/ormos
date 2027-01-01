@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:33:59+00'
   template: aspx
   sha256: 7c1f9c80781b2d786ea635fdbd80d180ca01b8bf589029f8c68955f65a820867
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Sinclair.yuen@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Sinclair.yuen@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 23-24, 2011  
 **Event Location**: Cititel Mid Valley Hotel, Matahari III, IV & V – Level 5  
@@ -139,7 +132,7 @@ Registration for Singapore Nationals will be open at the event venue from 3pm-8p
 
 ### Contact information
 
-**Email**: Sinclair.yuen@wizards.com
+**Email**: <a href="mailto:" data-archived-email="Sinclair.yuen@wizards.com">Sinclair.yuen@wizards.com</a>
 
 ### Additional Information
 

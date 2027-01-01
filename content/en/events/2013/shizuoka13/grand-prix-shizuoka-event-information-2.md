@@ -55,13 +55,6 @@ render_recovery:
   - Shadowborn Demon
   - Frontline Medic
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: mailto:gp@bigmagic.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp@bigmagic.net
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/63/45/6345c1a473012542f4e0166c7dd9bce3633bbc75360f2345c625f4fa09a1f31a.jpg) 
 
@@ -285,7 +278,7 @@ The Twin Messe convention center is located approximately a 12-minute walk from 
 ### Contact Information
 
 Tournament Organizer: [BIG MAGIC](http://www.bigmagic.net/)  
- Email: gp@bigmagic.net
+ Email: <a href="mailto:" data-archived-email="gp@bigmagic.net">gp@bigmagic.net</a>
 
 **Venue Information:**
 

@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 *Hey, Johnnie! Yeah…can I talk to you for a minute? How would you like your mind blown? When I showed everyone [Generator Servant](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant), there were a lot of excited people, and the Johnnies all thought it was pretty cool, but it was pretty straightforward. You could see exactly how it worked.*
 
@@ -263,7 +256,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

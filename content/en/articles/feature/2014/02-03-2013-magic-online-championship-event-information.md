@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2021-10-24 00:59:10+00'
   template: drupal
   sha256: 18cf91cb18015336c687d884b08f37a235cf70a0af378f97b0105b7098c1eacd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ## San Francisco
 
@@ -94,9 +87,9 @@ Here is the full list of competitors for the 2013 **Magic Online** Championship:
 The official Twitter hashtag for the **Magic Online** Championship is [#mtgochamp](http://twitter.com/#!/search/realtime/%23mtgochamp).
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for the **Magic Online** Championship. Wizards of the Coast asks that all media requests be submitted by March 14 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for the **Magic Online** Championship. Wizards of the Coast asks that all media requests be submitted by March 14 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, March 27 from 4 p.m. - 7 p.m. If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, March 27 from 4 p.m. - 7 p.m. If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 The **Magic Online** Championship is not open to the public.
 

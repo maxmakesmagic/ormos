@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-23 07:25:39+00'
   template: drupal
   sha256: 3d806a563b4558c6f291c9c6c9e99354a25c9e7fa054f1c14f784954e0d234f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,7 +68,7 @@ This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
 
 The Daily MTG Podcast is now on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130219000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 **[Episode 10 - From Pro Tour *Gatecrash*](https://media.ormos.uk/95/16/95168bf7cb252b498eb916cd34c6b5735f19af83f169dded4c1b3c03b5fb5363.mp3):** Trick reports from the scene of Pro Tour *Gatecrash*. Mike and Tifa aren't there, but Trick talks to commentators Rich Hagon and Tim Willoughby, Head Judge Toby Elliott, Top 8 competitors Ben Stark and Joel Larsson, and Pro Tour *Gatecrash* winner Tom Martell. *(13:02)*  
  (4 MB)

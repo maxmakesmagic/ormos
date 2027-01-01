@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 17:14:54+00'
   template: drupal
   sha256: c348d3593e78b90729ece5999f0cbf08d47e914310e79067093da7f8e50fb1dd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Jason Ness*
 
@@ -176,4 +169,4 @@ Jason Ness
 
 Comments, questions, concerns?
 
-Email: snoman321@hotmail.com
+Email: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>

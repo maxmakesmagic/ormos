@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Welcome, Laboratorians! A few weeks ago, I issued a [challenge](/en/articles/from-the-lab/2015/02-23-temur-plus) to you all: asking you to come up with an interesting Johnny deck that only uses cards with a converted mana cost of 2 or less. This turned out to be one of the most popular challenges in recent memory, and I received many more decklists than I have room to highlight here. Although it was difficult to narrow the field so much, I've chosen just a few of my favorite decks to show off today.
 
@@ -508,6 +501,6 @@ With those three pieces, you have a way to cast [Burning-Tree Emissary](https://
 
 # Stop…Dragon Time
 
-I hope you all enjoyed this little peek into the minds of your fellow readers, even if I wasn't able to show off your deck idea this time. Although this particular challenge may be over, I'm always accepting new deck ideas, at MTGCannon@gmail.com. With any luck, you might even see your idea appear here in this column.
+I hope you all enjoyed this little peek into the minds of your fellow readers, even if I wasn't able to show off your deck idea this time. Although this particular challenge may be over, I'm always accepting new deck ideas, at <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. With any luck, you might even see your idea appear here in this column.
 
 Although this little detour has been a blast, next week it'll be time to get back to *Dragons of Tarkir.* With the Prerelease for the set fast approaching, it's the perfect time to go digging for diamonds in the [card image gallery](/en/articles/card-image-gallery/2015/03-16-dragons-of-tarkir-card-image-gallery). There are bound to be a few Johnny gems that haven't been uncovered yet. Be sure to check back on Monday to see what I've found. See ya!

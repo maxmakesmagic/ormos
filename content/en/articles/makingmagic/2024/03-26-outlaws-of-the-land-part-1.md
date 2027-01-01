@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 5c66a6be3975b62c91ee41e40acd82e888d3e7345403cd3c78e5be9ce0a020cf
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -307,7 +300,7 @@ The Set Design team worked closely with the Creative team to get the best mix of
 
 ## The Plot Thickens
 
-That's all the time I have for today. As always, I'm eager for any feedback on today's column, any of the mechanics I talked about, or on *Outlaws of Thunder Junction* itself. You can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager for any feedback on today's column, any of the mechanics I talked about, or on *Outlaws of Thunder Junction* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two.
 

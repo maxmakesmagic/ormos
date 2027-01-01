@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:08:43+00'
   template: contentful
   sha256: ac59ae7e6f1b6471832dbeab912de72ec3f9173c1dd2d6d7c10f5bd1157e6cce
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 As we're revisiting *Time Spiral* block with *Time Spiral Remastered*, I thought it might be fun to revisit the block's design here in my column. What follows is a lot of interesting behind-the-scenes facts that you may or may not know.
 
@@ -260,7 +253,7 @@ Loyalty – 10
 
 # "And That's *Time*. . .*Spiral*"
 
-I hope you enjoyed my peek behind the scenes of the making of *Time Spiral* block. As always, I'm eager to hear your feedback, whether it be about today's articles, any of the stories I told, *Time Spiral* block, or *Time Spiral Remastered*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed my peek behind the scenes of the making of *Time Spiral* block. As always, I'm eager to hear your feedback, whether it be about today's articles, any of the stories I told, *Time Spiral* block, or *Time Spiral Remastered*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some card-by-card design stories from cards reprinted in *Time Spiral Remastered*.
 

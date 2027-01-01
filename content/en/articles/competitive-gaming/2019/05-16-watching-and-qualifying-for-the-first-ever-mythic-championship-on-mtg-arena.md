@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-05-25 03:51:31+00'
   template: drupal
   sha256: bc46f7014a62a660b0a4a786088bb5e271e0bf3948df57721d27d3fd5d6cd8a2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:esports@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - esports@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Editor's Note: We have updated this article with adjusted prize payouts and new invite information following the announcement of sixteen additional discretionary slots that will be used to invite a broader representation of the* Magic *competitive community. For more on this, read the article from Elaine Chase [here](https://www.mtgesports.com/news/mpl-adds-janne-savjz-mikkonen-and-jessica-estephan). We have also updated details for the Mythic Championship Qualifier Weekend on MTG Arena.*
 
@@ -150,7 +143,7 @@ The Top 128 players at the end of Day 1's event will receive an invitation to co
 
 *   In the event players are still tied, then the tie will be broken through random determination.
 
-All players in the Top 128 will receive an email from esports@wizards.com after the completion of Day 1 with details on how to participate in Day 2, and will be given a deadline of midnight (Sunday, 07:00 UTC) to submit required information to participate in Day 2. The event is currently scheduled to begin at 8 a.m. PT (15:00 UTC).
+All players in the Top 128 will receive an email from <a href="mailto:" data-archived-email="esports@wizards.com">esports@wizards.com</a> after the completion of Day 1 with details on how to participate in Day 2, and will be given a deadline of midnight (Sunday, 07:00 UTC) to submit required information to participate in Day 2. The event is currently scheduled to begin at 8 a.m. PT (15:00 UTC).
 
 ### **Important Dates and Times**
 

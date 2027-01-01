@@ -44,13 +44,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:zantides@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - zantides@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void(null)
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -89,7 +82,7 @@ render_recovery:
 
 **Tournament Preregistration & Player Contact**  
  Preregister by November 1 with Chris Zantides. Preregistration will be accepted only with a credit card payment.  
- Email: zantides@wizards.com  
+ Email: <a href="mailto:" data-archived-email="zantides@wizards.com">zantides@wizards.com</a>\
  Phone: +61 2 9804 5637 
 
 **Head Judge**  

@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Way back when, in the days when the Guildpact was a document rather than a Planeswalker, there was a special group of creatures called [Nephilim](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&name=+%5BNephilim%5D&set=+%5B%22Guildpact%22%5D). Many people loved them because they were four-colored creatures. Now, before you go crazy, my preview card is not a four-colored creature. While the four-color creatures were beloved, it was mostly because of the shtick. Wizards of the Coast had never made a four-colored creature, and all of a sudden we had five of them!
 
@@ -196,4 +189,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

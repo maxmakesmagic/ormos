@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-07-07 13:54:37+00'
   template: aspx
   sha256: 19b3f4d31613614c3d423f4b2fc4530baf9537524524fd01cc21b8d3b72e2686
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:edward@aussiefox.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - edward@aussiefox.com
-  occurrences: 1
+render_recovery: []
 ---
 **Note**: If you are looking for information about Grand Prix Dallas/Fort Worth 2011, [visit http://www.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/dallas11](/en/events/2011/dallas11/grand-prix-dallas-fort-worth-event-information).
 
@@ -117,7 +110,7 @@ $35.00
 The Head Judge for Grand Prix–Dallas will be John Shannon.
 
 If you wish to volunteer as a judge at Grand Prix–Dallas, please contact  
-**Edward Fox email: edward@aussiefox.com PH: 1-620-584-6555**
+**Edward Fox email: <a href="mailto:" data-archived-email="edward@aussiefox.com">edward@aussiefox.com</a> PH: 1-620-584-6555**
 
 ### Notes
 

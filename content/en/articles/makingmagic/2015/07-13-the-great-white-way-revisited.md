@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-16 23:27:19+00'
   template: contentful
   sha256: 1fd47b6577a7577963c7b66ac2135dacc9fb4909d4a78824e995ae45e634a870
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 For those that might be unaware, I love the color pie. It is the foundation of *Magic* both in flavor and mechanics, and gives the game a psychological underpinning that creates a unique identity. Back in 2003, I wrote a series of articles where I examined each of the five colors and delved into its philosophy. Well, in the last twelve years, I have had a lot of time to fine-tune how I think about the colors and their relationship with each other; so I decided it was time to revisit those articles and dig a little deeper. (One quick note: of all the colors, white was the one I think I hit best twelve years ago, but white came first in our theme weeks, so white it is.)
 
@@ -256,7 +249,7 @@ Marge is the moral center of the Simpsons and is the one always looking out for 
 
 # Everything's All White
 
-One of my favorite parts of my job is interacting with the color pie, so it's always fun for me when I get to write about it in my column. As such, I'm eager to know what you thought of today's column. You can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+One of my favorite parts of my job is interacting with the color pie, so it's always fun for me when I get to write about it in my column. As such, I'm eager to know what you thought of today's column. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I do some more revisiting, this time with Vorthos and Mel(vin).
 

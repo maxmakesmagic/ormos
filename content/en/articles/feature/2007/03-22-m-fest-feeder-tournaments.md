@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-03-01 03:34:33+00'
   template: drupal
   sha256: 52ea0d8a44921c8119064f0631363077d7758111ff4b23cab2ab8a551f567e17
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk?subject=Junior%20Series%20Challenge%20(magicthegathering.com)
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 *Updated 2007-05-31*
 
@@ -109,6 +102,6 @@ Every five points a player earns beyond their first fivefrom M-fest Feeder Tourn
 ### Additional Information
 
 *   Contact the Tournament Organiser for location and registration information about any particular Junior Series Challenge.
-*   Players who have general questions about M-fest Feeder Tournaments or the [M-Fest](https://web.archive.org/web/20070322000000/http://magic.wizards.com/en/articles/archive/feature/m-fest-artist-profiles-2007-05-31) should contact Wizards of the Coast customer service at 08457 125 559, or send us email to wizards@hasbro.co.uk.
+*   Players who have general questions about M-fest Feeder Tournaments or the [M-Fest](https://web.archive.org/web/20070322000000/http://magic.wizards.com/en/articles/archive/feature/m-fest-artist-profiles-2007-05-31) should contact Wizards of the Coast customer service at 08457 125 559, or send us email to <a href="mailto:" data-archived-email="wizards@hasbro.co.uk?subject=Junior%20Series%20Challenge%20(magicthegathering.com)">wizards@hasbro.co.uk</a>.
 
 Wizards of the Coast, **Magic: The Gathering**, DCI, **Magic: The Gathering** Pro Tour, and Arena are trademarks of Wizards of the Coast, Inc. 2005 Wizards of the Coast, Inc. All rights reserved.

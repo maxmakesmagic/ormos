@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-19 22:06:44+00'
   template: drupal
   sha256: bce41c452f82932cd01e110ef322afade50af380afa1c778856ebc0919d1f5e6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:outpost1@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - outpost1@starcitygames.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:laurel@dreamwizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - laurel@dreamwizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The Magic: The Gathering Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -113,7 +99,7 @@ Advance registration will be available until 5:00 P.M. on Wednesday, April 14, 2
      The structure for Grand Prix-Washington, D.C. will be modified Swiss-style (50-minute rounds), with the Top 20 teams advancing to the second day of competition for prizes and invitations. If more than 225 teams are entered in the tournament, 30 teams will advance to the second day. The top 4 previously uninvited Teams will receive invitations to Pro Tour-Seattle.
 *   **Judges**
      The Head Judge for Grand Prix-Washington, D.C. will be John Carter, Level 3.
-     If you wish to volunteer as a judge at Grand Prix–Washington, D.C., please contact Pete Hoefling at outpost1@starcitygames.com or Laurel Chiat at laurel@dreamwizards.com.
+     If you wish to volunteer as a judge at Grand Prix–Washington, D.C., please contact Pete Hoefling at <a href="mailto:" data-archived-email="outpost1@starcitygames.com">outpost1@starcitygames.com</a> or Laurel Chiat at <a href="mailto:" data-archived-email="laurel@dreamwizards.com">laurel@dreamwizards.com</a>.
 *   **Tournament Divisions and Prizes**
      Grand Prix–Washington, D.C. will feature the standard “main-tournament” prize schedule as well as a special “Amateur" prize schedule. The Amateur prizes will be paid to the highest-finishing amateur Teams *regardless of their standing in the Grand Prix*. All prizes are in U.S. Dollars.
 

@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-05-19 02:27:54+00'
   template: drupal
   sha256: 0dcbe21be4f990396be1598789c02331e461266ecb061ce0c6baa84da0554897
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PremierPlay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - please let us know
-  occurrences: 1
+render_recovery: []
 ---
 As you're reading this, I'll be on a plane, in the midst of my trip to Honolulu for Pro Tour *Khans of Tarkir*, which begins this Friday. Many of my coverage compatriots, a host of Hall of Fame members, and Pro Tour staff members are already there. Staffers are working hard to set up the grand stage for players to battle on, and Hall of Famers are out in force for the 2014 Hall of Fame induction ceremony.
 
@@ -76,7 +69,7 @@ On Friday, you can read more about the 2014 inductees when their Hall of Fame pr
 
 # If you're going as a player:
 
-*   Be sure to check the [Event Information](https://web.archive.org/web/20141008000000/http://magic.wizards.com/en/content/event-information-pro-tour-khans-tarkir) page for info on the tournament as well as registration and hall hours. Registration for the Pro Tour begins tomorrow (Thursday, October 9) from 4 p.m. Hawaii time and ends at 8 p.m. If you aren't able to make it during those times, please let us know as soon as possible.
+*   Be sure to check the [Event Information](https://web.archive.org/web/20141008000000/http://magic.wizards.com/en/content/event-information-pro-tour-khans-tarkir) page for info on the tournament as well as registration and hall hours. Registration for the Pro Tour begins tomorrow (Thursday, October 9) from 4 p.m. Hawaii time and ends at 8 p.m. If you aren't able to make it during those times, <a href="mailto:" data-archived-email="PremierPlay@wizards.com">please let us know</a> as soon as possible.
 *   The hall opens each day of the Pro Tour at 8 a.m. Hawaii time.
 *   *Shirt and shoes required*. Hawaii is beautiful, and it brings out the beach style in many, but please refrain from bringing that beach style with you to the Pro Tour center stage. We do expect you to wear shoes and a shirt while playing in the Pro Tour, and will enforce this.
 *   You're competing in a Pro Tour, but you're also on a beautiful island, so enjoy it. Honolulu is one of our player-favorite Pro Tour locations for a reason.

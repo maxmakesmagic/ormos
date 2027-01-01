@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-27 12:38:11+00'
   template: drupal
   sha256: b9cd473ff242f624755dda004cb5acc91361ecabbe4aa291b83c51b5ebf638a7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:nick@dcijudge.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nick@dcijudge.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 The manner in which we discuss communication is in terms of information, since effectively we are managing which information players should be required to disclose and which they should not. Past research in this area has shown us that there are three distinct classifications of information:
 
@@ -260,4 +253,4 @@ I believe that any policy we apply to a subject as fluid as communication will a
 If you have any questions or just want to discuss the above with me, then why not communicate with me? I'd be delighted to hear from you.
 
 Nick Sephton  
- (nick@dcijudge.co.uk)
+ (<a href="mailto:" data-archived-email="nick@dcijudge.co.uk">nick@dcijudge.co.uk</a>)

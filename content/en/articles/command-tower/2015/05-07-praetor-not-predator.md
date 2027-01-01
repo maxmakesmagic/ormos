@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Commander has no shortage of powerful cards to choose and use. In fact, it's an exception (to me, at least) when something powerful *isn't* included in a deck when I expect it to be there.
 
@@ -401,7 +394,7 @@ With great power comes great responsibility.
 
 Finding great cards and building Commander decks is exciting with new cards. It's why I've loved digging through *Fate Reforged* and *Dragons of Tarkir* in close succession. While *Modern Masters 2015 Edition* doesn't bring "new" cards to the forefront, it is full of the same types of exciting returns that make the annual release of Commander decks in the fall just as thrilling. This week's question speaks to exactly that: **What's your favorite card in Commander that's been reprinted in recent years?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the card and why you never use it as the commander
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

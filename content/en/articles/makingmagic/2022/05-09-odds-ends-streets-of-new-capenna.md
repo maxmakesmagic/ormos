@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 41de9687925bc01be78ff4360d501063e052237b7404b1d228dfa373b0fdda6a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -222,7 +215,7 @@ As a general rule in premier sets, we tend to focus on a single artifact token t
 
 # "That's Enough Questions"
 
-As I've hit my word count, so it's time to wrap up today's column. I want to thank everyone who took time to send in a question. As always, I'm sorry if I didn't get to answer yours. If you have any feedback on today's column, on any of my answers, or on *Streets of New Capenna* itself, please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As I've hit my word count, so it's time to wrap up today's column. I want to thank everyone who took time to send in a question. As always, I'm sorry if I didn't get to answer yours. If you have any feedback on today's column, on any of my answers, or on *Streets of New Capenna* itself, please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for a special Tuesday column where I kick off previews for *Commander Legends: Battle for Baldur's Gate*.
 

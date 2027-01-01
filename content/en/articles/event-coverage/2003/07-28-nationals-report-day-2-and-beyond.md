@@ -322,13 +322,6 @@ render_recovery:
   labels:
   - Visara
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 I awoke early before Day 2, well rested and ready to game. My nerves were somewhat on edge, seeing as I was in first place in the standings. Being undefeated after Day 1 of an event is a double-edged sword – on one hand, you're in great shape for the following day, needing only a few wins to secure a place in the elimination rounds. On the other hand, however, that simple fact means that if you don't make Top 8, you'll never hear the end of it. Sure, if you're 5-1 and you miss, that's perfectly reasonable – no one recounts the tales of the 5-1's who didn't make it in years past. What we hear about are the extremes, both the falls from grace and the remarkable runs – Kamiel Cornelissen's palindrome 7-0, 0-7 performance in San Diego, Sol Malka and Mike Turian both missing the brass ring from undefeated records in 2001, or Ryan Fuller's 14-0 in Toyko and Mike Long's 1998 undefeated streak before a Cadaverous Bloom found its way into his lap. If my performance was to be remembered, I did not want it to be for a fall.
 
@@ -416,4 +409,4 @@ I don't know if I would have ever really envisioned myself sitting on the patio 
 
 I had a great tournament, despite my 9-0 start ending in a train wreck in the Quarterfinals. I'd joked that I was going to name my report "from 9-0 to the nut low", both as a reference to how frustrating it is to miss the Team after not losing an actual match in the Swiss and to the eventual U.S. Team compared to the potential one. Interestingly enough, Justin Gary has been on both U.S. Teams with ridiculous bottom halves of the Top 8, with Finkel, McCarrel, Nate Clarke, and Mario Robaina being edged out this year by Neil Reeves, Turian myself, and Finkel once again for "best bottom four ever". I would've preferred a different distinction, myself, but at least I'm in good company.
 
-So that's that. Nationals in a nutshell – a ten thousand word nutshell, but a nutshell nonetheless. I hope you enjoyed my little look back at my time in San Diego. Thanks for reading, and thanks especially to all those who offered their congratulations and support. I always enjoy knowing that there are people out there rooting for me – yes, besides my mother. If you have any specific questions, comments, or more particularly suggestions or requests for future articles, since I intend to be writing quite a bit more in the future, feel free to email me at majesk@aol.com. I can't respond to every "what deck is best in Standard?" email that I get, but I do try to read and reply to questions about my articles themselves. Again, thanks for reading, and here's to hoping I'll have another epic tale of victory to bring you sometime soon.
+So that's that. Nationals in a nutshell – a ten thousand word nutshell, but a nutshell nonetheless. I hope you enjoyed my little look back at my time in San Diego. Thanks for reading, and thanks especially to all those who offered their congratulations and support. I always enjoy knowing that there are people out there rooting for me – yes, besides my mother. If you have any specific questions, comments, or more particularly suggestions or requests for future articles, since I intend to be writing quite a bit more in the future, feel free to email me at <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>. I can't respond to every "what deck is best in Standard?" email that I get, but I do try to read and reply to questions about my articles themselves. Again, thanks for reading, and here's to hoping I'll have another epic tale of victory to bring you sometime soon.

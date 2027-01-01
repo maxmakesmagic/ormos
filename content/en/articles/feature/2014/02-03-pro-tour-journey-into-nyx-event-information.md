@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2021-10-24 05:53:59+00'
   template: drupal
   sha256: e70e567cfe3125bc7cfb0c8b17b9e9f114a3effed4b4077a1a26e3b2d161666e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3a/47/3a479711bb834d59d196a7b48c981cbaf45449b91622fe54c3534d1e54b48831.jpg)
 
@@ -107,7 +100,7 @@ amp;D Session: Aaron Forsythe and Tom LaPille answer your questions and talk abo
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](http://www.facebook.com/MagicTheGathering): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Journey into Nyx*. Wizards of the Coast asks that all media requests be submitted according to this schedule: 
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Journey into Nyx*. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 *   Video coverage: By April 18 (4 weeks prior to the event)
 *   Non-video coverage: By May 2 (two weeks prior to the event)

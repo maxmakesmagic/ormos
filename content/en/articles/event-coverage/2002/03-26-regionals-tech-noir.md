@@ -314,13 +314,6 @@ render_recovery:
   labels:
   - Mind Sludge
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/cb/e0/cbe05734a50e1657305887f8b70c4ffafba9405467bfa9aec4e8efc2c762c1a1.jpg)
 
@@ -433,4 +426,4 @@ Here is a quick run down of the cards in this deck, what they do, and why they a
 
 **Red-green** and U-g, Aggressive Matchups - The key here is to replace discard with Worship and more removal. A common strategy is to do this: -2 Verdict, -4 Braids, -1 Ravenous Rats, +3 Worship, +4 Slay
 
-Please e-mail suggestions, comments, and your experiences with the deck to me at ashv80@hotmail.com.
+Please e-mail suggestions, comments, and your experiences with the deck to me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

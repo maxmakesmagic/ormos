@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2014-12-09 22:48:33+00'
   template: drupal
   sha256: c615c124fe666a5de144a75f57ce7d4f24de35934bb4d03aed09616594d3cb4d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'mailto:PTQfeedback@wizards.com?subject=PTQ%20feedback&body=Where%20did%20you%20play?%20(City/State/Country)%0AWhat%20was%20the%20date%20of%20the%20event?%0AFeedback:'
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - click here
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/74/7f/747f5c26a47df63e168ee241f7c449334035993c7f42c661d5f0ce9747cb84aa.jpg)[Click here to see this season's Pro Tour Qualifier winning decks.](/en/articles/ptq-top-8-decklists/2014/06-19-khans-of-tarkir-top-8-modern-decklists)
 
@@ -66,7 +59,7 @@ Pro Tour *Khans of Tarkir* will take place October 10-12, 2014 at the Hawaii C
 
 If you have won a Qualifier for Pro Tour *Khans of Tarkir*, information about your travel award can be found [here](https://web.archive.org/web/20140610000000/http://magic.wizards.com/node/185611).
 
-<table><tbody><tr><td>&#10;			<p><strong>Tell us about your PTQ!</strong></p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a>click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience.</p>&#10;&#10;			<p>Your feedback is very valuable, thank you in advance for your time!</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<p><strong>Tell us about your PTQ!</strong></p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a href="mailto:" data-archived-email="PTQfeedback@wizards.com?subject=PTQ%20feedback&amp;body=Where%20did%20you%20play?%20(City/State/Country)%0AWhat%20was%20the%20date%20of%20the%20event?%0AFeedback:">click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience.</p>&#10;&#10;			<p>Your feedback is very valuable, thank you in advance for your time!</p>&#10;			</td>&#10;		</tr></tbody></table>
 
 General Eligibility
 

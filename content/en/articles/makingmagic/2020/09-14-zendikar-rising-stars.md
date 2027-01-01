@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 00:07:36+00'
   template: contentful
   sha256: 211ae83e7454404cbd72cb131368e9a1f2ef0b6b3a6966c39ca5a9158b2926fb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 The last two weeks, I walked you through the design of *Zendikar Rising* ([Part 1](/en/articles/makingmagic/2020/09-01-zendikar-rising-to-the-challenge-part-1) and [Part 2](/en/articles/makingmagic/2020/09-07-zendikar-rising-to-the-challenge-part-2)). This week, I'm going to start talking about aspects of the set's design through the lens of the design of different cards from the set. Yes, it's time for some *Zendikar Rising* card-by-card design stories.
 
@@ -229,7 +222,7 @@ While we're on the topic of the color pie, here's another card with us testing s
 
 # Feeling *Zen-dikar Rising*
 
-That's all the time I have for today. As always, I want feedback from all of you. Targeted black enchantment removal, white card draw, MDFC dual lands, the party mechanic—let me know what you think of them all, or just *Zendikar Rising* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I want feedback from all of you. Targeted black enchantment removal, white card draw, MDFC dual lands, the party mechanic—let me know what you think of them all, or just *Zendikar Rising* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more card-by-card stories.
 

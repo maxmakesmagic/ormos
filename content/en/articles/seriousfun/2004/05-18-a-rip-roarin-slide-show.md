@@ -229,13 +229,6 @@ render_recovery:
   labels:
   - Darksteel Colossus
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -293,7 +286,7 @@ The symmetry of this card will be challenging for many of you. It will grow in p
 
 If you're still waiting to see the card, go back to the decklist and pay attention. Scott got that slide projector working some time ago. 
 
-*You may contact Anthony at seriousfun@wizards.com. Anthony cannot provide technical assistance to people building decks or using slide projectors.*
+*You may contact Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Anthony cannot provide technical assistance to people building decks or using slide projectors.*
 
   
   

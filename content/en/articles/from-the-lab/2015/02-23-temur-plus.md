@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hello, and welcome to From the Lab! It's Temur Week here on Daily MTG, so I get to take a look at some of the most Johnny-ful cards in this fierce clan. Temur is probably my second favorite clan after Mardu. Although it gets points knocked off for being blue, Temur seems to take a Timmy sensibility and throw in some interesting interactions that really spice things up a bit. Although many Temur cards are big stompy creatures, there are a few that can enable some very interesting decks.
 
@@ -243,7 +236,7 @@ That's a pretty tough restriction, but as Mark Rosewater always says, restrictio
 *   Include a short description of the deck and how any combos work.
 *   Include a succinct name for the deck.
 *   Include a name by which I may refer to you in the article if your deck is chosen.
-*   Send your submissions to MTGCannon@gmail.com
+*   Send your submissions to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>
 *   Submissions will be accepted until March 9.
 
 That's it! You have two weeks until your deck needs to be in, so get cracking, and I'll see you next time.

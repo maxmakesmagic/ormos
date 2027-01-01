@@ -58,17 +58,10 @@ archive_source:
   captured_at: '2021-12-04 08:20:41+00'
   template: drupal
   sha256: 5fbe84ce532cc79d17dd536047abed1f57628269a71a0fd6e4c2b0a3162062c4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wz-jp-support@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wz-jp-support@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 MagicFest Kitakyushu, originally scheduled for May 17–20 in Kitakyushu, Japan, has been cancelled due to a Wizards of the Coast scheduling error. We will be working with CFB Events to try to schedule another MagicFest event in Japan later in 2019 and will have more details as they become available.
 
 Due to the error, the planned venue for MagicFest Kitakyushu is no longer available and a suitable replacement was not found in time. Wizards of the Coast deeply regrets the inconveniences this causes.
 
-Players affected by this cancellation who would like to send any feedback should contact wz-jp-support@wizards.com.
+Players affected by this cancellation who would like to send any feedback should contact <a href="mailto:" data-archived-email="wz-jp-support@wizards.com">wz-jp-support@wizards.com</a>.

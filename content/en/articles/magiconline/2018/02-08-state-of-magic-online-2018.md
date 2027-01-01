@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-08-13 07:34:51+00'
   template: drupal
   sha256: 7a5b5d2e4f8bea8d0a75280f3ade0e633760dc3c6742a1a757766b2e002b8ea4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, *Magic Online* players!
 
@@ -106,7 +99,7 @@ We've also heard players' requests to release fixes faster, so we're updating ou
 
 Whew! That's a lot of words, but the *tl;dr* is that I'm excited for 2018 and I hope you are, too. Our goal is to continue to refine and expand *Magic Online* so players can enjoy the sheer depth and diversity of play that has made *Magic* so engaging for the [last 25 years](https://web.archive.org/web/20180208000000/https://magic.wizards.com/en/content/magics-25th-anniversary-25-year-timeline). All while wearing their jammies.
 
-As always, if you have questions or comments, email us at magiconlinefeedback@wizards.com, or hit us up on Twitter [@MagicOnline](https://twitter.com/MagicOnline) or on the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). You can also find me directly on Twitter [@ckiritz](https://twitter.com/ckiritz).
+As always, if you have questions or comments, email us at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>, or hit us up on Twitter [@MagicOnline](https://twitter.com/MagicOnline) or on the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). You can also find me directly on Twitter [@ckiritz](https://twitter.com/ckiritz).
 
 —Chris Kiritz  
  Senior Product Manager, *Magic Online*

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:18:44+00'
   template: contentful
   sha256: fc1f5e31ff32efb4bc78225a5bf9a3b79237213670a040b25b0010bfce3f6e36
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/07-27-on-the-double), I was telling stories about reprints from *Double Masters*. One of them was about a cycle of lands inspired by a card from the futureshifted sheet of *Future Sight*. That inspired me to dedicate some columns to the futureshifted cards and what's happening with each of them.
 
@@ -277,7 +270,7 @@ I think we were messing with this on the futureshifted cards because it was diff
 
 # Days of *Future* Past
 
-That's all the time I have for today. I hope you're enjoying this look back at the futureshifted cards. As always, I'm eager to hear your feedback on today's column and on what futureshifted cards you'd like to see reprinted. You can write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you're enjoying this look back at the futureshifted cards. As always, I'm eager to hear your feedback on today's column and on what futureshifted cards you'd like to see reprinted. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next time for more futureshifted cards.
 

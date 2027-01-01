@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2009-06-01 21:36:44+00'
   template: aspx
   sha256: 30a948251c04f83c49808c16cb23e01c46f80529f60c0e605d3ed0ca69eaf6d5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:stanley30_magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto:stanley30_magic@hotmail.com '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -88,4 +74,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>Event </td>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Singapore</td>&#10;    <td>Stanley Hooi</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Asia Cards Shop<br>Blk 505 Bishan St. 11 #01-428</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Singapore</td>&#10;    <td>Stanley Hooi</td>&#10;    <td>Sunday June 14</td>&#10;    <td>Asia Cards Shop<br>Blk 505 Bishan St. 11 #01-428</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Singapore</td>&#10;    <td>Stanley Hooi</td>&#10;    <td>Saturday June 21.</td>&#10;    <td>Asia Cards Shop<br>Blk 505 Bishan St. 11 #01-428</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>Event </td>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Singapore</td>&#10;    <td>Stanley Hooi</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Asia Cards Shop<br>Blk 505 Bishan St. 11 #01-428</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="stanley30_magic@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Singapore</td>&#10;    <td>Stanley Hooi</td>&#10;    <td>Sunday June 14</td>&#10;    <td>Asia Cards Shop<br>Blk 505 Bishan St. 11 #01-428</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="stanley30_magic@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Singapore</td>&#10;    <td>Stanley Hooi</td>&#10;    <td>Saturday June 21.</td>&#10;    <td>Asia Cards Shop<br>Blk 505 Bishan St. 11 #01-428</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="stanley30_magic@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:37+00'
   template: contentful
   sha256: 70f58cf4edc919fd46317d7b4879a361f1200aad2c9f4a56eeda6794ce63fb53
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 How often should you be playing with [Carnage Tyrant](https://web.archive.org/web/20171019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant)?
 
@@ -193,7 +186,7 @@ If you take nothing else away from this article, take this: when picking cards f
 
 It's a simple check, but one not to be overlooked.
 
-Have any questions or thoughts? Please, let me know! You can always reach me by [sending a tweet](http://www.twitter.com/gavinverhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending an e-mail (in English, please) to BeyondBasicsMagic@gmail.com.
+Have any questions or thoughts? Please, let me know! You can always reach me by [sending a tweet](http://www.twitter.com/gavinverhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending an e-mail (in English, please) to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have fun with *Ixalan*, and may all the [Carnage Tyrant](https://web.archive.org/web/20171019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant)s in your games be ones your deck was meant to cast.
 

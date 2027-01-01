@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 For me, *Modern Masters* is all about the awesome. I've been playing for a little while now, so the cards in the set are reminders of past awesomeness. Many remind me of decks or a type of deck that made you sit up and take notice.
 
@@ -302,4 +295,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

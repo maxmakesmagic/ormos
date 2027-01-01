@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: fa735edd7a4a2abd8f18d7f4b56697bdf362956955b9c2a7cb72d58961f6be4e
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -244,7 +237,7 @@ Note that I made sure in the handoff document to point out the color issues with
 
 * * *
 
-That's all the time I have for today. As always, I'm eager for your feedback, be it on the document, my comments, or on the set of *Phyrexia: All Will Be One*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager for your feedback, be it on the document, my comments, or on the set of *Phyrexia: All Will Be One*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of the vision design handoff document.
 

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Building decks in Commander is tough. Assembling dozens of unique cards, fiddling with the right lands to cast spells of multiple colors, and massaging exactly how the deck is built is a process that never ends. There's always something to tweak.
 
@@ -1098,7 +1091,7 @@ What you choose is, always, up to you!
 
 This week's question is the last one we'll answer this year, but I think it's a great way to end a year filled with big changes to Commander: **What was your favorite new Commander deck you built in 2014?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain which cards and why
 *   Use full English card title in explanation and decklist
 *   **Sample decklist or list of cards is requested** (does not count against word limit)

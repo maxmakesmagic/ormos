@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-06-25 19:43:25+00'
   template: drupal
   sha256: f285b35e4a63c8ce812cf766aba52d17704ba19b2c1ec4ab9b4ebe767cac4e12
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jftavira@yahoo.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jftavira@yahoo.es
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f0/00/f000fef44d0a314f720cceeb0c271b5c6ed9e3e53a19b01ab18dbc5c5ee799ca.jpg) So here we are, 9:40 in the evening and beginning the quarterfinals of GP Valencia. Ricard Tuduri, who qualified first after the Swiss portion of the tournament, faced Raul Perez. They are both Spanish players and they know each other, so the feeling was like a party, a kind of game between friends that are not playing in a professional tournament. 
 
@@ -76,4 +69,4 @@ Tuduri began playing after begging not to Mulligan (which he didn't) and surpris
 
 Juan F. Tavira  
  AKA Hankcold  
-jftavira@yahoo.es
+<a href="mailto:" data-archived-email="jftavira@yahoo.es">jftavira@yahoo.es</a>

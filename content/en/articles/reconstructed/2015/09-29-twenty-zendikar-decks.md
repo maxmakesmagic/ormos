@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 20
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 You've read [the story](https://web.archive.org/web/20150929000000/http://magic.wizards.com/en/content/battle-zendikar-story). You've seen [the cards](/en/articles/card-image-gallery/2015/09-18-battle-for-zendikar). You've played at the Prerelease.
 
@@ -1333,7 +1326,7 @@ In the meantime though, I'm curious to see how you keep building up these great 
 
 **Deadline:** Monday, October 5, at 6 p.m. Pacific Time.
 
-**Submit all decklists by emailing me at** **reconstructeddecks@gmail.com****.**
+**Submit all decklists by emailing me at** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

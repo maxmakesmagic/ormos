@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2023-09-30 06:23:55+00'
   template: contentful
   sha256: 4936dc307b35887478054b3c05f4dc0a09512bc2657abae7c684456cc7d62717
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Every year, I write an article called "Nuts & Bolts" dedicated to the readers at home who are interested in designing their very own *Magic* sets. It is an inside look at our design process, leaning toward explaining some more practical applications. Even if you aren't making your own *Magic* cards, I hope this series will give you a better insight of how design does what it does. Let's start by quickly recapping the previous six "Nuts & Bolts" article.
 
@@ -279,7 +272,7 @@ And then just like that (okay, after a whole year), design ends and the file is 
 
 I hope today's article gave you a little better sense of the larger scope of design and the different stages it moves through. As I mentioned above, please don't feel beholden to R&D's timetable. We have a lot more resources and experience as well as a very solid deadline to make sure we get things done on time.
 
-As always, I am eager for any feedback, not just on this article but what topics you'd like to see in future "Nuts & Bolts" articles. You can send me an email or respond to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I am eager for any feedback, not just on this article but what topics you'd like to see in future "Nuts & Bolts" articles. You can send me an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or respond to me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next where when there will be dragons.
 

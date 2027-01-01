@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2021-10-19 14:50:43+00'
   template: drupal
   sha256: 2d8dc010c06ad81a1d863baa046e0fd269a746f3d9aa7a4589d8a2795be42d28
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:olivierscorner@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - olivierscorner@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/95/ae/95ae9976083e146053cab388d45cb5421d3f664835c322cea6928ddba9898c11.jpg)
 
@@ -247,7 +240,7 @@ I play Constructed before a PT or Nationals, otherwise I only play Limited.
 
 **A:** I always am both confident and worried. Confident because if I prepared well for an event, I always feel like I'm going to win when I sit at the table. I understood how important confidence is in **Magic**, so now I try to prepare well enough to maximize this confidence when the tournament actually starts.
 
-For instance, before Pro Tour-Prague, I had spent a week at Julien Nuijten's place testing with Pros only a brand new format (*Ravnica-Guildpact-Dissension* Booster Draft). After posting good results there, I was confident in my drafting and in my play. (If, just like me, you feel like the word confident comes back too regularly, send me a synonym at olivierscorner@hotmail.com and make my English vocabulary better!)
+For instance, before Pro Tour-Prague, I had spent a week at Julien Nuijten's place testing with Pros only a brand new format (*Ravnica-Guildpact-Dissension* Booster Draft). After posting good results there, I was confident in my drafting and in my play. (If, just like me, you feel like the word confident comes back too regularly, send me a synonym at <a href="mailto:" data-archived-email="olivierscorner@hotmail.com">olivierscorner@hotmail.com</a> and make my English vocabulary better!)
 
 From then I didn't fear anyone, and even when players like Tomoharu Saito, Katsuhiro Mori or Shuhei Nakamura sat in front of me, I didn't consider losing before I was actually dead.
 

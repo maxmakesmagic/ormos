@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:57:55+00'
   template: contentful
   sha256: fdab07c3f054ae456d0b873f5a72bf10583447e1c827909d2298f90c60d705c3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Kaladesh* previews! I can't tell you how excited I am that this day is finally here. The hardest part of my job is creating something that I'm very proud of that I know you all are going to love and then having to sit on that information for many, many months (sixteen this time around, I believe). Well, the day is here, and I can finally start telling you the story I've been wanting to tell about a set I am immensely proud of.
 
@@ -221,7 +214,7 @@ Before I finish up talking about energy, I have one last thing to do—show you 
 
 Energy was just the first piece in the *Kaladesh* puzzle, but I've run out of time for today. Luckily, this is just part 1, so I have more story coming. Note that part 2 is actually going to be in two weeks, because I have a different article about a different aspect of *Kaladesh* next week. (Something cool, I promise you.)
 
-I'm eager to know what you think of *Kaladesh* so far as well as how you found today's article. You can respond to me either through email or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I'm eager to know what you think of *Kaladesh* so far as well as how you found today's article. You can respond to me either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for, well, something cool.
 

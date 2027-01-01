@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-07 09:23:36+00'
   template: drupal
   sha256: a66003ffa58d44765488a4e1c1c26b7e2a6425668cf9fb8f348c9e62192610f5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 *With the end of the year nearly upon us, we're taking two weeks to revisit the best articles from DailyMTG in 2015. If you didn't catch some of these the first time around, do yourself a favor and read on. Then, join us back on December 28 as* Oath of the Gatewatch *previews get underway in earnest!*
 
@@ -218,7 +211,7 @@ One of the recurring themes between this and the last edition of "[Dear Stybsy](
 
 Context matters for everything, but there's one general approach I consistently come back to: Using great commons for the mundane effects needed in decks—ramping up lands, fixing colors of mana, drawing a few extra cards—is always a good idea in my book, so I want to see what you have to add: **What are the best commons you find yourself using in decks?**
 
-*   Feedback via email in English.
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English.
 *   300-word limit to share the reason and decklist from *Magic Online*.
 *   Sample decklist (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. (Submissions that don't follow this rule will be ignored.)

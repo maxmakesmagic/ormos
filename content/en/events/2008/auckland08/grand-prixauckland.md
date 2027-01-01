@@ -53,25 +53,11 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:teirner@hasbro.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
   - Call of the Herd
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:H3060-re03@accor.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - H3060-re03@accor.com
-  occurrences: 1
 ---
 Magic: The Gathering® Pro Tour™–Kyoto 2008 Qualifier  
  December 6-7, 2008
@@ -124,7 +110,7 @@ The main event is all about competition, but there are also plenty of other reas
 
 The Head Judge for Grand Prix–Auckland **Mark Brown**, Level 4 from Melbourne Australia.
 
-If you wish to volunteer as a judge at Grand Prix–Auckland, please contact Rob Teirney teirner@hasbro.com
+If you wish to volunteer as a judge at Grand Prix–Auckland, please contact Rob Teirney <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>
 
 ### Notes
 
@@ -200,7 +186,7 @@ Besides the main tournament and plenty of side events, GP Auckland has a lot to 
 
 ### ACCOMMODATION
 
-Located a five minute stroll across parklands from the event venue we can recommend [HOTEL IBIS](https://web.archive.org/web/20130723213209/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.ibishotels.co.nz/3059/detail/default.aspx&origin=) as a great pace to base yourself. We have negotiated a special rate for players at this event and you can access this by emailing the Ibis Hotel Directly at H3060-re03@accor.com. For other terrific options check out the Auckland Tourism Auckland [website](https://web.archive.org/web/20130723213209/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.aucklandnz.com/VisitorInformation/Where_To_Stay/&origin=)
+Located a five minute stroll across parklands from the event venue we can recommend [HOTEL IBIS](https://web.archive.org/web/20130723213209/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.ibishotels.co.nz/3059/detail/default.aspx&origin=) as a great pace to base yourself. We have negotiated a special rate for players at this event and you can access this by emailing the Ibis Hotel Directly at <a href="mailto:" data-archived-email="H3060-re03@accor.com">H3060-re03@accor.com</a>. For other terrific options check out the Auckland Tourism Auckland [website](https://web.archive.org/web/20130723213209/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.aucklandnz.com/VisitorInformation/Where_To_Stay/&origin=)
 
 **TRAVEL BY PLANE:** 
 
@@ -218,4 +204,4 @@ Do you have any comments or suggestions? Drop them in the Idea Box that you'll f
  **Rob Teirney**  
  **WotC Organised Play Territory Mgr**  
  **Tel: +61 2 9804 4122**  
- **e-mail: teirner@hasbro.com**
+ **e-mail: <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>**

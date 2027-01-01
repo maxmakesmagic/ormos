@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:40:58+00'
   template: contentful
   sha256: 580a0a11f893b656f22b411a2aad19dd7c4a3b579ac8183cf0c215d48c86f71b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 An important part of *Magic* design is that the set passes through multiple leads. When Vision Design finishes and hands off the set to Set Design, we create a document known as a vision design handoff document that walks the new design team through all the work of the previous design team. In my column, I've shown a number of these:
 
@@ -380,7 +373,7 @@ Dual Land (1) – Tap lands that can come in untapped for 2 life
 
 * * *
 
-I hope you all enjoyed seeing a piece of *Magic* design history. It's a lot of fun for me to look back and share this with all of you. As always, if you have any feedback on this column or on original *Ravnica*, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you all enjoyed seeing a piece of *Magic* design history. It's a lot of fun for me to look back and share this with all of you. As always, if you have any feedback on this column or on original *Ravnica*, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as we begin *Dominaria United* previews.
 

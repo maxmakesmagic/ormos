@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-22 16:46:29+00'
   template: drupal
   sha256: fb0c2a7771c2fef056e0ba208ec62c8807d6eb0bb88202c8e729d84013a7f906
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/bc/eb/bceb3a60e397d989826f10c49a2f4d5c4d7522c47542423aa52055d9d38032ca.jpg)**Information**
 
@@ -172,7 +165,7 @@ Players must have a signed publicity and consent form to be included in Wizards 
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judges for Grand Prix Las Vegas are Toby Elliott and Jason Lemahieu. Level 1 judge certification testing will be available all weekend. Level 2 judge certification testing will be available by appointment. Contact questions@cascadegames.com for more information. 
+ The Head Judges for Grand Prix Las Vegas are Toby Elliott and Jason Lemahieu. Level 1 judge certification testing will be available all weekend. Level 2 judge certification testing will be available by appointment. Contact <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a> for more information.
 
 **Notes**  
 
@@ -266,7 +259,7 @@ The Electric Daisy Carnival is in Las Vegas the same weekend as Grand Prix Las V
 ### Contact Information
 
 [Cascade Games, LLC](http://www.cascadegames.com/events/933)  
- Email: questions@cascadegames.com 
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address**
 

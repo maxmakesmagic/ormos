@@ -41,35 +41,7 @@ archive_source:
   captured_at: '2022-10-05 11:32:03+00'
   template: drupal
   sha256: 5c09409b377c7dbad58ba208abd36abf9358a83778944c7f23c7c32b501ad49c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:UK@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - UK@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wotcit@tin.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wotcit@tin.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv-fr@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@wizards.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.be
-  occurrences: 1
+render_recovery: []
 ---
 ![Grand Prix](https://i.ormos.uk/fa/c5/fac5df1002e7a3436400d30e7f0c6285cf38df85a32025b62a58a2d94bc84a79.gif)
 
@@ -106,17 +78,17 @@ To register, call Wizards of the coast Customer Service from August 7 for Legend
 Portugal : Devir Livraria : 21-831-00-45 
 
 UK : 0345 125599  
-e-mail : UK@wizards.com  
+e-mail : <a href="mailto:" data-archived-email="UK@wizards.com">UK@wizards.com</a>\
 Ireland : +44 1628 780 530 
 
 Italy : 02 38 09 33 56  
-e-mail : wotcit@tin.it 
+e-mail : <a href="mailto:" data-archived-email="wotcit@tin.it">wotcit@tin.it</a>
 
 France : 01 43 96 35 65  
-e-mail : custserv-fr@wizards.com 
+e-mail : <a href="mailto:" data-archived-email="custserv-fr@wizards.com">custserv-fr@wizards.com</a>
 
 All other European countries : +32 70 233 277  
-e-mail : custserv@wizards.be 
+e-mail : <a href="mailto:" data-archived-email="custserv@wizards.be">custserv@wizards.be</a>
 
 USA and all other countries worldwide : +206 624 0933 
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-07 06:58:44+00'
   template: drupal
   sha256: 77e8340a0053345fa2ebe58ae45fe18059f93f1e0094c3730d58aaef23dcf666
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Serious Fun is a beautiful name for this column. So many topics fit under the moniker that every week I can write about something completely different, and it all fits. However, never has the title been more appropriate than it is today. I recently attended Gen Con, and "Serious Fun" describes that event better than anything. I would be remiss not to share with you "the best four days in gaming" in general—and *Magic* specifically—that I have ever experienced.
 
@@ -191,4 +184,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

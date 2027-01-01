@@ -60,26 +60,12 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:Judge@UnityGames.info
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Judge@UnityGames.info
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
   - Glare of Subdual
   - Rakdos the Defiler
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:Help@UnityGames.info
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Help@UnityGames.info
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/17/34/17345da8aa7ed24dbc544893b6d7729622622be54fc631b95739cbcc4d3cfccd.jpg) 
 
@@ -156,7 +142,7 @@ The main tournament at Grand Prix–Tampa is open to **Magic** players of all ag
 **Judges**  
  The Head Judge for Grand Prix–Tampa is Seamus Campbell.
 
-To volunteer as a judge or learn more about judge certification at Grand Prix Tampa, please contact Erik Mock at Judge@UnityGames.info with the subject “Grand Prix Tampa Volunteer”. 
+To volunteer as a judge or learn more about judge certification at Grand Prix Tampa, please contact Erik Mock at <a href="mailto:" data-archived-email="Judge@UnityGames.info">Judge@UnityGames.info</a> with the subject “Grand Prix Tampa Volunteer”.
 
 **Notes**  
  
@@ -260,7 +246,7 @@ There will be multiple scheduled service runs each day from the airports but tra
 
 Tournament Organizer: Jeff Williams  
  Website: [www.UnityEntertainment.info](https://web.archive.org/web/20090901000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.UnityEntertainment.info&origin=)  
- Email: Help@UnityGames.info  
+ Email: <a href="mailto:" data-archived-email="Help@UnityGames.info">Help@UnityGames.info</a>\
  Phone: 352-404-9500
 
 Questions relating to the area can be directed to the Convention & Visitors Bureau:  

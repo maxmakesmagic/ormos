@@ -58,20 +58,13 @@ archive_source:
   captured_at: '2021-10-21 22:26:02+00'
   template: drupal
   sha256: 2edad23d1464042ab31d48cdaa8ef69eb7069ac7352b28940327b1e6c469dd94
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgfriends@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgfriends@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 The following Sweepstakes is intended for play in the U.S. only and shall only be construed and evaluated according to U.S. laws. Do not enter this Sweepstakes if you are not located in the U.S. at the time of entry. 
 
 1\. NO PURCHASE NECESSARY. OPEN TO ANY LEGAL RESIDENT OF THE 50 UNITED STATES AND DISTRICT OF COLUMBIA AND 14 YEARS OF AGE OR OLDER AS OF DATE OF ENTRY. VOID WHERE PROHIBITED OR RESTRICTED BY LAW. Employees of Wizards of the Coast, Inc. ("Sponsor"), its affiliates, subsidiaries, distributors, sale representatives, advertising and promotion agencies and suppliers of promotion materials, and the members of the immediate families and households of each are not eligible. Sweepstakes begins at 12:00 PM Pacific Time ("PT") on November 30th, 2007 and ends at 12:00 PM (PT) on December 21st, 2007. By participating, entrants agree to be bound by these Official Rules. 
 
-2\. HOW TO ENTER: Enter by (1) going to MySpace.com® and sending a request to be added to the Magic: The Gathering friends list to the Magic: the Gathering MySpace account at [http://www.myspace.com/wizards\_mtg](http://www.myspace.com/wizards_mtg), and (2) sending an email to mtgfriends@wizards.com that includes your MySpace account name and physical mailing address. For those who have already been added to the Magic: The Gathering friends list prior to 12:00PM PT on November 30th, 2007, you need only enter this Sweepstakes by sending an email to mtgfriends@wizards.com that includes your MySpace account name and physical mailing address.
+2\. HOW TO ENTER: Enter by (1) going to MySpace.com® and sending a request to be added to the Magic: The Gathering friends list to the Magic: the Gathering MySpace account at [http://www.myspace.com/wizards\_mtg](http://www.myspace.com/wizards_mtg), and (2) sending an email to <a href="mailto:" data-archived-email="mtgfriends@wizards.com">mtgfriends@wizards.com</a> that includes your MySpace account name and physical mailing address. For those who have already been added to the Magic: The Gathering friends list prior to 12:00PM PT on November 30th, 2007, you need only enter this Sweepstakes by sending an email to <a href="mailto:" data-archived-email="mtgfriends@wizards.com">mtgfriends@wizards.com</a> that includes your MySpace account name and physical mailing address.
 
 Sponsor assumes no responsibility for lost, interrupted or unavailable network, server or other connections; miscommunications; failed phone or computer hardware or software or telephone transmissions or technical failures; ISP/network/web site accessibility or availability; garbled or jumbled transmissions; injury or damage to any participant's or to any other person's computer related to or resulting from participating in this Sweepstakes or downloading materials from or use of the website; and/or other errors of any kind, whether human, mechanical or electronic, including, without limitation, the incorrect or inaccurate capture of online entry information. Online entry data that have been tampered with or altered in any way are void. Any use of robotic, automated, programmed, or like online entry methods is prohibited. 
 

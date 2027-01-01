@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 020a3eeac233b2924a5928bf12ac5258d8174e1e414eac2ecb169f2674d1febf
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\task@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Shivan_Dragon')
@@ -331,7 +324,7 @@ render_recovery:
 
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg)
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.*
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>July 31, 2003</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/24/ed/24ed5be5578a04d4bd33e38ab1834ea7e497fbcee8f490f096ac18a1ccfd9f54.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td><p><b>Q: </b>&quot;Have you guys ever considered using photographs as card art? Obviously this isn't an option for cards like <a>Shivan Dragon</a>, but at least the basic lands could be done this way, maybe as a special promo item.&quot;<br> --Ron Bailey, Dover, DE</p>&#10;<p><b>A:</b> From <b>Jeremy Cranford, Magic</b> art director:<br> &quot;We have talked about that, but <b>Magic </b>takes place within fantasy realms and I think part of the fun would be taken away if Dominaria ended up looking just like places here on Earth. In addition, I think the photos would clash with the painted art and take away from it visually. I'd say all photos or all paintings within a game are ok, but don't mix.&quot;</p>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

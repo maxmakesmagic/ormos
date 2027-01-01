@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2021-12-01 22:14:32+00'
   template: drupal
   sha256: 9492376030ddbf5a73ea8ab43125601c699ce4201703d7697e37c6303cafff8d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jftavira@yahoo.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jftavira@yahoo.es
-  occurrences: 1
+render_recovery: []
 ---
 Cierto es que en Barcelona el gran espectáculo empezará mañana 4 de Mayo. El Pro-Tour que reunirá a los mejores de entre los mejores jugadores de Magic (y también jueces si no ¿qué hago aquí? ;-) pero también hay vida antes de un Pro-Tour. En este caso el jueves 3 de Mayo se jugó en el mismo recinto los Master Gateways, la última y definitiva oportunidad para que los jugadores profesionales que no hayan entrado en los Masters (algo así como las carnicerías del nacional pero para entrar a un torneo tan mítico como el campeonato del mundo).
 
@@ -57,4 +50,4 @@ Esperemos que los participantes españoles (y nuestros vecinos portugueses) teng
 
 Suerte y ¡al toro! (también deseadme suerte a mi que mañana voy a por el L3 de juez, uf!)
 
-Juan F. Tavira. jftavira@yahoo.es
+Juan F. Tavira. <a href="mailto:" data-archived-email="jftavira@yahoo.es">jftavira@yahoo.es</a>

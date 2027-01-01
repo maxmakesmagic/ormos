@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:38:26+00'
   template: contentful
   sha256: c98553c94db2bf235abfe062993c03e3c50509afda4f11ff603fdbe0651da76d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2018/06-25-in-the-cards-part-1), I started talking about some of the cards in *Core Set 2019*. I didn't go through everything I wanted to mention, so today I'm back with more cards to talk about.
 
@@ -223,7 +216,7 @@ The other big question is this is sort of a direct-damage anti-creature spell in
 
 # Time to Put the Cards Away
 
-And that is all the time I have for today. I hope you enjoyed my look through *Core Set 2019*. As always, I'm eager to hear your feedback on this article, any of the cards I talked about, or *Core Set 2019* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that is all the time I have for today. I hope you enjoyed my look through *Core Set 2019*. As always, I'm eager to hear your feedback on this article, any of the cards I talked about, or *Core Set 2019* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I explore a new game design concept I've been thinking about.
 

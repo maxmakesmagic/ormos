@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:27:39+00'
   template: contentful
   sha256: fb73e8a518e57d0cc97b3dc2a9afe324267d9ae5ff53a235da17eac3c8453205
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I've spent the last two weeks ([last week](/en/articles/makingmagic/2019/09-30-eldraine-check-part-2) and [the week before that](/en/articles/makingmagic/2019/09-23-eldraine-check-part-1)) sharing card-by-card design stories from *Throne of Eldraine*. I had a lot of stories to tell, but I think one more article should cover it.
 
@@ -235,7 +228,7 @@ The earliest version of this card was a kill card. It was flavored as something 
 
 # And They All Lived Happily Ever After
 
-And that wraps up my card-by-card design stories of *Throne of Eldraine*. As always, I'm eager to hear your thoughts on today's column or *Throne of Eldraine* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+And that wraps up my card-by-card design stories of *Throne of Eldraine*. As always, I'm eager to hear your thoughts on today's column or *Throne of Eldraine* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start answering all your questions about *Throne of Eldraine*.
 

@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-03-22 00:55:11+00'
   template: classic_asp
   sha256: 447d4d04536885b277c7fe03cf7383216dbbfb7fa18a591a0576896527569ed7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tkashiwagi94@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kashiwagi94@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Last Chance Qualifier
 
@@ -63,6 +56,6 @@ Entry fee: 3500 Yen
 
 Location: Nagoya Waterfront Center (2-1-17 Irifune, Minato-ku, Nagoya-shi, 455-0032)
 
-Contact: Yu Kanazawa (kashiwagi94@hotmail.com)
+Contact: Yu Kanazawa (<a href="mailto:" data-archived-email="kashiwagi94@hotmail.com">kashiwagi94@hotmail.com</a>)
 
 Format: CHK Sealed + Top 8 Rochester Draft Top 4 players get invites to the Pro Tour to be held the next day

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:55+00'
   template: contentful
   sha256: f1296954341f97875e49e3786a3ec73a5d86f9657147ad13974b2ab0d60b7852
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second *Amonkhet* Preview Week. [Last week](/en/articles/makingmagic/2017/04-03-amonkhet-down-to-business-part-1) I introduced my design team and started talking about how *Amonkhet* was designed. This week I'm going to continue that story, so you might want to take a peek at last week's column if you haven't yet, as I'm going to assume you've read it. Once again, I'll have a cool preview card for you before I'm done. That's said, on with the story.
 
@@ -195,7 +188,7 @@ Most of the items we stuck up on the white board didn't already have a *Magic* m
 
 # *Amonkhet* Going
 
-And with that we get to the end of the top-down Egypt list. (There were a lot of other smaller things that led to individual card designs, but these were the ones that led to mechanics and larger themes.) I hope you're enjoying the design story so far. As always, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) to tell me what you think of this column or of *Amonket*.
+And with that we get to the end of the top-down Egypt list. (There were a lot of other smaller things that led to individual card designs, but these were the ones that led to mechanics and larger themes.) I hope you're enjoying the design story so far. As always, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)) to tell me what you think of this column or of *Amonket*.
 
 Join me next week when I get to the top-down Bolas list.
 

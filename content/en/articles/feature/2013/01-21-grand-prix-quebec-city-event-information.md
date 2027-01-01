@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-26 14:02:42+00'
   template: drupal
   sha256: fb55afea848f261f486ef177cb3d8597769d35b57e58ea7e9c6c40c8f349c637
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - snoman321@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/44/95/449513e5b169f45f3faeea923d9e62746f5a9f09e25a7417caf1465df7e735a9.jpg)**Information**
 
@@ -240,7 +233,7 @@ Randy Gallegos, Mike Bierek, and Seb McKinnon will be in attendance at this even
 
 Tournament Organizer: Jason Ness and Michael MacPhee  
  Website: [www.westcanevents.com](https://www.westcanevents.com/)  
- Email: snoman321@hotmail.com 
+ Email: <a href="mailto:" data-archived-email="snoman321@hotmail.com">snoman321@hotmail.com</a>
 
 **Venue Address**
 

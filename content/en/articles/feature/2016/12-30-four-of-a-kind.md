@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:52:27+00'
   template: contentful
   sha256: 87fb8880121ec3c68328ab56e5d00bfecf11cc496e200b55fdd56a5d01bfa059
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 How many copies of any given card should you put in your deck?
 
@@ -197,7 +190,7 @@ Pumping up all of your Elves in an Elf deck once is great; doing so twice is bon
 
 Hopefully this gave you a great foundation for when to put four of a card into your deck. And while, as always, there are exceptions to these rules, hopefully they give you a great baseline to start from. What's important is that you have a good starting point, and then playing games will inform you if you should bump your numbers around.
 
-If you have any thoughts or questions at all, I'd love to hear from you! You can always reach me on [Twitter](http://twitter.com/GavinVerhey) or [Tumblr](http://gavinverhey.tumblr.com/), so don't be afraid to tweet or ask me a question. You can also send me an e-mail in English at BeyondBasicsMagic@gmail.com.
+If you have any thoughts or questions at all, I'd love to hear from you! You can always reach me on [Twitter](http://twitter.com/GavinVerhey) or [Tumblr](http://gavinverhey.tumblr.com/), so don't be afraid to tweet or ask me a question. You can also send me an e-mail in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have any specific questions about whether something should be a four-of in your deck or not? Send it my way and perhaps it'll make a great discussion point for a future article!
 

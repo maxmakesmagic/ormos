@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:02:11+00'
   template: contentful
   sha256: a001c1cc6393852c4c06718066fdb7176c18a56288b36e990b7446f2302c2416
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - through an email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, [I began another mailbag column](/en/articles/makingmagic/2016/04-11-odds-ends-shadows-over-innistrad-part-1) answering many of the questions all of you have about the newest set. I had more questions than could fit in a single column, so I decided to make this a two-parter. If you want to learn more about how I gathered questions or why I might not answer yours, check out part one. Now, on with the questions:
 
@@ -279,7 +272,7 @@ Interestingly, when we first designed the set, we were focused on the theme of m
 
 # Over and Out
 
-And with two full columns' worth of answers, it's time to bring this Odds & Ends to a close. I hope I answered a lot of the questions you all had about *Shadows over Innistrad*. As always, I would love to hear your feedback either through an email or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And with two full columns' worth of answers, it's time to bring this Odds & Ends to a close. I hope I answered a lot of the questions you all had about *Shadows over Innistrad*. As always, I would love to hear your feedback either <a href="mailto:" data-archived-email="making.magic@hotmail.com">through an email</a> or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk about how and why we push into unexplored territory when creating a new world.
 

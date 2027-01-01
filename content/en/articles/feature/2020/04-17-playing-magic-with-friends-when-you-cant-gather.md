@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:22:11+00'
   template: contentful
   sha256: 51847227b5b7f141fa5cd32970416ddc1acfc5c2a6b073f0b45fb63be13146bb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 So, you're sitting at home. You have your tricked-out Commander deck. You'd love to play some *Magic* to pass the time, but leaving the house to interact isn't something on the table in today's world.
 
@@ -159,7 +152,7 @@ If you have any thoughts or questions at all, please feel free to reach out! You
 I hope you're all staying safe and doing well, and may this article bring a little extra *Magic* into your life. Perhaps I'll run into you out there somewhere on the other side of a *Magic* webcam. Have fun!
 
 —Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 Tumblr: [GavInsight](http://www.gavinverhey.tumblr.com/)  
 Twitter: [@GavinVerhey](http://www.twitter.com/gavinverhey)

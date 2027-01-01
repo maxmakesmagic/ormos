@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:04:37+00'
   template: contentful
   sha256: a5a1a6b86ba67f9da78f67600c2f5c970d7ef6d1fd9d96d2dfed9cdb92746ec8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Oath of the Gatewatch* previews. This week we'll be talking all about the second and final set in the *Battle for Zendikar* block. I'm going to introduce you to the design team, talk about how the set got its biggest mechanical theme, and show off not one but two new preview cards. If that sounds fun, buckle in and I'll get started.
 
@@ -231,7 +224,7 @@ After a few months of work, the *Oath of the Gatewatch* design team had made a l
 
 Ethan's reply: "I'll have to get back to you."
 
-And I'll have to get back to you next week, as today's column is coming to a close. As always, I'm eager to hear your feedback about either today's column or *Oath of the Gatewatch*. You can email me your thoughts or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And I'll have to get back to you next week, as today's column is coming to a close. As always, I'm eager to hear your feedback about either today's column or *Oath of the Gatewatch*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> your thoughts or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I talk about how a set all about Kozilek also became a set about the founding of the Gatewatch.
 

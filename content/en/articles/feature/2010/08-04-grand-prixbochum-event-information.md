@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-22 00:25:35+00'
   template: drupal
   sha256: a0f11dfc79acbfd74ffa8d7952acb6670fcaa6413cc8f26c9ff2b75523cb1522
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:%20custserv@hasbro.be%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dieter.schoeters@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dieter.schoeters@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/a2/f6/a2f69f452fbf2953789fcd8075db605939ffb5be3076a3d999b35ec36fa976b4.jpg)**Information**
 
@@ -296,7 +282,7 @@ You'll find the second parking facility behind the RuhrCongress and the Renaissa
 
 Tournament Organizer: Wizards of the Coast  
  Phone: +32.70.233.277  
- Email: custserv@hasbro.be 
+ Email: <a href="mailto:" data-archived-email="%20custserv@hasbro.be%20">custserv@hasbro.be</a>
 
 **Venue Address**
 
@@ -306,4 +292,4 @@ RuhrCongress Bochum
  Bochum  
  Germany 
 
-Prize payout information for top 64 finishing players: Contact Dieter Schoeters at dieter.schoeters@hasbro.be.
+Prize payout information for top 64 finishing players: Contact Dieter Schoeters at <a href="mailto:" data-archived-email="dieter.schoeters@hasbro.be">dieter.schoeters@hasbro.be</a>.

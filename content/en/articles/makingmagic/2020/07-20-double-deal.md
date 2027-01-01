@@ -98,14 +98,7 @@ archive_source:
   captured_at: '2024-05-18 02:19:15+00'
   template: contentful
   sha256: 0e8a32998fb26fcb0e7e527c73a17fdad76293d50ceee2a6eab722088c200a12
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Double Masters* previews. I'm going to talk about how the set got designed and show off not one but two preview cards (it is *Double Masters* after all). Let's get to it.
 
@@ -185,7 +178,7 @@ Speaking of the doubling theme, let me touch upon one other aspect of the set be
 
 # *Double* Time
 
-That's all the time I have for today. I hope you enjoyed my peek into *Double Masters*. As always, I'm eager for any feedback about this column or the *Double Masters* set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) and let me know what you think.
+That's all the time I have for today. I hope you enjoyed my peek into *Double Masters*. As always, I'm eager for any feedback about this column or the *Double Masters* set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) and let me know what you think.
 
 Join me next week when I talk more about *Double Masters*.
 

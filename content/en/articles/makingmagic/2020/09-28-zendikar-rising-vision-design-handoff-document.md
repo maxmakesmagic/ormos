@@ -69,13 +69,6 @@ archive_source:
   template: contentful
   sha256: d505753b66ec3ca4b9b4b0c22df5f5aba78eca6f3591d61f7ec76fb4518306de
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -393,7 +386,7 @@ Mark Rosewater
 
 As I mention every time I do one of these, the vision handoff document is just one facet of the communication between Vision Design and Set Design. Usually, I'll come in and talk about the set with the Vision Design team and answer any questions they may have. Also, we always try to have at least one member of the Vision Design team be on the Set Design team to help with continuity of the vision.
 
-And that is the *Zendikar Rising* vision design handoff document. I've been getting very positive feedback on these, so I plan to keep posting them in the future. If you have any thoughts on it or possible suggestions for other things you'd like to have me say about them as I annotate, please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And that is the *Zendikar Rising* vision design handoff document. I've been getting very positive feedback on these, so I plan to keep posting them in the future. If you have any thoughts on it or possible suggestions for other things you'd like to have me say about them as I annotate, please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I answer your questions about *Zendikar Rising*.
 

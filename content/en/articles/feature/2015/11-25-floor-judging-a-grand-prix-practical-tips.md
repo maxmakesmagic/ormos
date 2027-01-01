@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-02 13:19:56+00'
   template: drupal
   sha256: 348ab913ced0fb626ba35b7afea3be57b8ea227423462e67fd5892d546c09254
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jeffv@mtgnews.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jeffv@mtgnews.com
-  occurrences: 1
+render_recovery: []
 ---
 *Jeff Vondruska*
 
@@ -139,4 +132,4 @@ And last but most definitely not least:
 
 I think the heading here says it all. You're there to work and you're there to learn, but take some time to enjoy it. Have some fun. Judging a tournament like this is a wonderful experience, and you will enjoy it thoroughly if you do it right.
 
---Jeff Vondruska, Level 2 Judge, Ohio, jeffv@mtgnews.com
+--Jeff Vondruska, Level 2 Judge, Ohio, <a href="mailto:" data-archived-email="jeffv@mtgnews.com">jeffv@mtgnews.com</a>

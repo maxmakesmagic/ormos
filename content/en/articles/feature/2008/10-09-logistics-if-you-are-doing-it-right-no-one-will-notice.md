@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-27 06:16:08+00'
   template: drupal
   sha256: 8d61d581a20926345e576b13c10df236e33c3b0c921253394e7ba322048043db
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:pete.jahn@verizon.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pete.jahn@verizon.net
-  occurrences: 1
+render_recovery: []
 ---
 Logistics is the art (and science) of getting everything ready for a tournament before anyone realizes that that preparation was necessary. It isn't making sure that the people are prepared – it's making sure everything else is.
 
@@ -165,7 +158,7 @@ The above description covers a sealed PTQ. I used a Sealed PTQ as the example be
 
 In summary, think through your events, anticipate players' needs, and be ready in advance. If you do, your events will run faster and more efficiently. That will make everyone happy, even if they don't notice what you did to make them feel that way.
 
-If you have questions or want to discuss this further, you can contact me at pete.jahn@verizon.net, or talk it over with your local judges and TO.
+If you have questions or want to discuss this further, you can contact me at <a href="mailto:" data-archived-email="pete.jahn@verizon.net">pete.jahn@verizon.net</a>, or talk it over with your local judges and TO.
 
 Good luck.
 

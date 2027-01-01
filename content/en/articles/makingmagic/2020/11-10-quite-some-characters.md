@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:13:01+00'
   template: contentful
   sha256: ffc7f9a48d1175388c640aeb63f6b5e3536450afb0c81480bcaef415216f0517
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 During my first *Commander Legends* [preview column](/en/articles/makingmagic/2020/10-26-your-wish-is-my-commander-legends-part-1), I explained that one of the visions of the product was that there would be a lot of nostalgia-based choices in picking legendary creatures (and planeswalkers). Today's column is going to look at the history of some of those characters.
 
@@ -216,7 +209,7 @@ I hope you'll have fun with this trio from the *Onslaught* story.
 
 # "They Lived Happily Ever After"
 
-That's all the time I have for today. I hope you enjoyed this peek into some of the characters from the past that we made into legendary creatures (and planeswalkers) in *Commander Legends*. As always, I'm eager to hear any feedback you all might have on today's column or any of the cards I talked about, or *Commander Legends* as a product, either through email or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed this peek into some of the characters from the past that we made into legendary creatures (and planeswalkers) in *Commander Legends*. As always, I'm eager to hear any feedback you all might have on today's column or any of the cards I talked about, or *Commander Legends* as a product, either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about designing for casual play.
 

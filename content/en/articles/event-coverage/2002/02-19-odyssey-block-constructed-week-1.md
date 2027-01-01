@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Necropotence
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Nimble_Mongoose')
@@ -514,7 +507,7 @@ You might wonder why I chose to do this. Certainly, as someone with enough free 
 
 Although I feel this series of articles will be beneficial to *Sideboard* readers, I am not by any means being altruistic. In fact, I believe that I stand to gain quite a bit from an established metagame being in place before PT-Osaka. My greatest strength in Constructed **Magic** is to tune decks and to make the right metagame decisions, rather than to build decks from scratch. Thus, I feel that I have a greater chance to "break" or at least fully understand the metagame that is created and do well in Osaka this way, rather than by working in a relative vacuum of private testing. At least several qualified players I've talked to feel similarly, and consider joining me by revealing their decks here in coming weeks. 
 
-If you want to participate, simply drop me an email at ashv80@hotmail.com with your ideas, metagame analysis, deck lists, or even simply testing results with the decks posted here previously. I will be away for a few days, but I will read and try to respond to as many emails as possible on Monday-Tuesday, and incorporate information from them into. Without further ado, here is our starting point:
+If you want to participate, simply drop me an email at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> with your ideas, metagame analysis, deck lists, or even simply testing results with the decks posted here previously. I will be away for a few days, but I will read and try to respond to as many emails as possible on Monday-Tuesday, and incorporate information from them into. Without further ado, here is our starting point:
 
 ### It's a Mad, Mad, Mad, Mad, Mad Deck
 

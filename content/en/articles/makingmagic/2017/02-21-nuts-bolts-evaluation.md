@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-01-02 06:38:04+00'
   template: contentful
   sha256: d2622ceafad0ad1f19d65ffe2d0d2fdbec8ca585bbff3d3f4402d3a8fc1b2009
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to "Nuts & Bolts," my annual series dedicated to players interested in designing their own personal *Magic* sets. It's a little more technical than most of my columns, but a good insight into, well, the nuts and bolts of what it takes to design a *Magic* set.
 
@@ -221,7 +214,7 @@ This final question is trying to make sure that you've reached a good balance. Y
 
 And those, my fellow designers, are the seven questions to ask when you evaluate your nearly complete set. (Only nine years in, we're getting close.) The key with each of these questions is allowing yourself the ability to be brutally honest. Good design requires emotionally bonding to the thing you're creating, so taking the time to step back and critically evaluate your set is a hard thing to do—a *very* hard thing to do—but a critical one. This is the last big gauntlet before your set starts the final process of completion. Take the time and energy to do it right.
 
-That's all the time I have for today. This column has given you a lot to chew on and think about. If you have any general questions about the process I've outlined today (I can't answer specifics especially about new cards or new mechanics), please send them my way through either my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Also, if you have any feedback on the column itself, I'd also love to hear that as well.
+That's all the time I have for today. This column has given you a lot to chew on and think about. If you have any general questions about the process I've outlined today (I can't answer specifics especially about new cards or new mechanics), please send them my way through either <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Also, if you have any feedback on the column itself, I'd also love to hear that as well.
 
 Join me next week for *Modern Masters 2017 Edition* previews.
 

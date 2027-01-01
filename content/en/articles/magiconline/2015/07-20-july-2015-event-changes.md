@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-06 18:13:00+00'
   template: drupal
   sha256: 367ddc1915f2d3eb274cec3d4cd93e3a04e10c4c18c96d6b1241b9b71ad2a93b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic Online* is an awesome place to play *Magic*. We think it could be better with some changes, particularly focused on Constructed events. Recent player feedback supports this as an area where we can improve, especially when alternative Limited events such as the *Tempest Remastered* or Cube Drafting are available. In this spirit, today we are announcing some changes to *Magic Online* events.
 
@@ -212,7 +205,7 @@ No. The only way to get Play Points is through events (although sometimes they a
 
 # Where should I send my feedback?
 
-You can send detailed feedback to magiconlinefeedback@wizards.com. This email goes directly to Worth Wollpert, Mike Turian, Chris Kiritz, and me—the team making the day-to-day business decisions about *Magic Online*. I generally read everything the same day it comes in.
+You can send detailed feedback to <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. This email goes directly to Worth Wollpert, Mike Turian, Chris Kiritz, and me—the team making the day-to-day business decisions about *Magic Online*. I generally read everything the same day it comes in.
 
 We also read *Magic* articles published online and the *Magic* [subreddit](https://www.reddit.com/r/magicTCG/). You can also reach us via Twitter through the official [@MagicOnline](https://twitter.com/MagicOnline) Twitter account or directly at my account, [@mtg\_lee](https://twitter.com/mtg_lee).
 

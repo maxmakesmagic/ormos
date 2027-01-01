@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 8a67d29e27dd49d674eee505ff8a965e7406732409b166d46cad2e34dfcaba05
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sac@nerdz.etc.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sac@nerdz.etc.br
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -180,5 +173,5 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## Contact Information
 
 **Tournament Organizer:** [Nerdz](http://www.gpsaopaulo2016.com/)  
-**Email:** sac@nerdz.etc.br  
+**Email:** <a href="mailto:" data-archived-email="sac@nerdz.etc.br">sac@nerdz.etc.br</a>\
 **Phone:** (51) 3028-1426

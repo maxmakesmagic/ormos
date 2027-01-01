@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2009-06-03 15:11:08+00'
   template: aspx
   sha256: e47e4d0a719f993728688a84f864ec71681695ba1382287fc6f6a5326fd1fb0f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:arthit16@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
+render_recovery: []
 ---
 ### Invitation List
 
@@ -57,7 +50,7 @@ The **Magic: The Gathering** Thailand National Championship is an invitation-onl
 
 Regional( 4 invite) and National Qualifier( 2 invite) tournaments take place as follows:  
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>City </b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>TO </b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>Date </b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>Location</b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>Email </b></a></td></tr><tr><td>Bangkok</td><td>Arthiti Eurkittiroj </td><td>June 6</td><td>Amerin Plaza 4F</td><td><a>Email</a></td></tr><tr><td>Bangkok</td><td>Arthiti Eurkittiroj </td><td>June 26</td><td>Amerin Plaza 4F</td><td><a>Email</a></td></tr><tr><td>Bangkok</td><td> Arthiti Eurkittiroj </td><td>June 26</td><td>Amerin Plaza 4F</td><td><a>Email</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>City </b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>TO </b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>Date </b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>Location</b></a></td><td><a href="/en/articles/event-coverage/undated/2009-thailand-national-championship"><b>Email </b></a></td></tr><tr><td>Bangkok</td><td>Arthiti Eurkittiroj </td><td>June 6</td><td>Amerin Plaza 4F</td><td><a href="mailto:" data-archived-email="arthit16@hotmail.com">Email</a></td></tr><tr><td>Bangkok</td><td>Arthiti Eurkittiroj </td><td>June 26</td><td>Amerin Plaza 4F</td><td><a href="mailto:" data-archived-email="arthit16@hotmail.com">Email</a></td></tr><tr><td>Bangkok</td><td> Arthiti Eurkittiroj </td><td>June 26</td><td>Amerin Plaza 4F</td><td><a href="mailto:" data-archived-email="arthit16@hotmail.com">Email</a></td></tr></tbody></table>
 
   
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:32+00'
   template: contentful
   sha256: 8064ceb786468a92b26d1bd6618ab451083f6b8d98e2b71093c108c1d17b88ec
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send me an email
-  occurrences: 1
+render_recovery: []
 ---
 <a class="youtube-video" href="https://www.youtube.com/watch?v=z-hVm9_O6BI">Amonkhet Trailer</a>
 
@@ -270,7 +263,7 @@ And I'll tell you all about it in part 2 next week.
 
 # Amonkhet Out of Here
 
-Yes, we're sadly out of time for today, but luckily we have two more weeks to tell the tale of *Amonkhet*'s design. As always, I'm eager for feedback, on today's column, on *Amonkhet*, or on whatever topic you're eager to talk to me about. You can send me an email or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Yes, we're sadly out of time for today, but luckily we have two more weeks to tell the tale of *Amonkhet*'s design. As always, I'm eager for feedback, on today's column, on *Amonkhet*, or on whatever topic you're eager to talk to me about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">send me an email</a> or contact me through social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I talk about the creation of embalm and several other cool mechanics.
 

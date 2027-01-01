@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:15:42+00'
   template: contentful
   sha256: b623a342269a4f737208fbb00c6351ecdfc0807778c077cb37ab55d3de48b9da
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Temur Week! This is the fifth and final clan-themed week and we'll be talking all about the green-blue-red wedge. As I've done for the previous four clan theme weeks ([Abzan](/en/articles/makingmagic/2014/09-29-we-will-survive), [Jeskai](/en/articles/makingmagic/2014/11-04-smart-thinking), [Sultai](/en/articles/makingmagic/2015/02-03-whatever-it-takes), and [Mardu](/en/articles/makingmagic/2014/11-18-finishing-first)), I'm going to put the three relevant colors in a room, ask a few questions, and then get out of the way as they talk among themselves. My goal for this entire series is to give you a better sense of how the colors relate and understand the differences and similarities between them through interaction. If you're interested in the topic of color philosophy, please check out [this page](https://web.archive.org/web/20150224000000/http://magic.wizards.com/en/content/color-pie), which collects the many color pie articles (more than 20) I've written over the years.
 
@@ -1001,7 +994,7 @@ The battle is won by the person who wants it more.
 
  
 
-And that's the final wedge interview. I am very interested about what you thought of this series and whether or not you'd like to see more things like it (although not exactly the same) in the future. You can write to me through my email or any of my social media ([Twitter](http://www.twitter.com/maro254/), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+And that's the final wedge interview. I am very interested about what you thought of this series and whether or not you'd like to see more things like it (although not exactly the same) in the future. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](http://www.twitter.com/maro254/), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
  
 

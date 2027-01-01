@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: e362dd62f191857d82d402ba8a8b7b7b89808eb77bb76a4d135f6f163fde0114
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -482,7 +475,7 @@ The final version kept the surviving at 0 life condition but changed the second 
 
 # "Storytime Is Over"
 
-That's all the time I have for today. As always, I'm eager to hear your feedback, about today's article, any of the cards I discussed, or on *Commander Legends: Battle for Baldur's Gate*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm eager to hear your feedback, about today's article, any of the cards I discussed, or on *Commander Legends: Battle for Baldur's Gate*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more card-by-card design stories from *Commander Legends: Battle for Baldur's Gate*.
 

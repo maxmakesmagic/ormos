@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-07 23:25:59+00'
   template: drupal
   sha256: 83f9d7be9430af32677bd402246cc7f4265ec72726fc833e30fca3ed874a7e36
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 I can't believe it's finally here.
 
@@ -399,7 +392,7 @@ There's so much more to talk about! But I'll leave that to next week once you kn
 
 This set is an absolute thrill for me. From the new way and philosophy of releasing *Commander* decks, to the tribes themselves and eminence, to crazy legends from *Magic* lore we get to show off here, the set is packed with incredible stuff. I really, truly hope you enjoy the set as much as I enjoyed making it.
 
-Have any questions, thoughts, or comments? Whether you want to know more about Commander design philosophy, Product Architecture, or just Cat Dragons, please let me know! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), sending me a message on my [Tumblr](http://www.gavinverhey.tumblr.com/), or firing off an email (in English, please) at BeyondBasicsMagic@Gmail.com.
+Have any questions, thoughts, or comments? Whether you want to know more about Commander design philosophy, Product Architecture, or just Cat Dragons, please let me know! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), sending me a message on my [Tumblr](http://www.gavinverhey.tumblr.com/), or firing off an email (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 I'll be back next week, telling you a bit more about design once you know about all four decks. Have fun, and I hope you enjoy the previews!
 

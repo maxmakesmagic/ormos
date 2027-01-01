@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-11-29 06:17:35+00'
   template: drupal
   sha256: bffe2a6b1c89f19990011386acac68a46c86b05aff3b5d4d0cf6a1349ea72531
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/7b/d2/7bd293becf4e040c8d300b395c21923326c95cb00d719e91dbcce2316ace25b3.jpg)**Information**
 
@@ -223,7 +216,7 @@ Pittsburgh is a well-connected city. It’s location in Western Pennsylvania mak
 
 Tournament Organizer: Professional Event Services  
  Web site: [www.professional-events.com](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 877 913-8881
 
 **Venue Address**

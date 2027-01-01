@@ -155,13 +155,6 @@ render_recovery:
   - Consume Spirit
   - Syphon Mind
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:makingmagic@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - makingmagic@wizards.com
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -274,4 +267,4 @@ Mark Rosewater
 
 * * *
 
-*Mark may be reached at makingmagic@wizards.com.*
+*Mark may be reached at <a href="mailto:" data-archived-email="makingmagic@wizards.com">makingmagic@wizards.com</a>.*

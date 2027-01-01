@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-01-26 17:12:01+00'
   template: drupal
   sha256: 6265b18978d18da1328ca0ddc9d8d928a489973db31a077f86096eeaad77211c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:seancatanese@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - via email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:sunmesaevents@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sunmesaevents@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 **Information**
 
@@ -153,7 +139,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- The Head Judge for Grand Prix Anaheim is Toby Elliott. Judge applications have closed for this event. Judge Certification is available at this event and should be arranged beforehand. Please contact Judge Manager Sean Catanese via email with questions and/or to make arrangements for certification.
+ The Head Judge for Grand Prix Anaheim is Toby Elliott. Judge applications have closed for this event. Judge Certification is available at this event and should be arranged beforehand. Please contact Judge Manager Sean Catanese <a href="mailto:" data-archived-email="seancatanese@gmail.com">via email</a> with questions and/or to make arrangements for certification.
 
 * * *
 
@@ -290,7 +276,7 @@ Riverside, CA 40 miles
 ### Contact Information
 
 Tournament Organizer: [Sunmesa Events](http://www.sunmesaevents.com/)  
- Email: sunmesaevents@aol.com 
+ Email: <a href="mailto:" data-archived-email="sunmesaevents@aol.com">sunmesaevents@aol.com</a>
 
 **Venue Address**
 

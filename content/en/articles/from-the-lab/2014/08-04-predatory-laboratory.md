@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hello Laboratorians! It's Predator Week here on DailyMTG, and today I'll be looking at the topic from a few different angles, with a sweet combo deck for each. The inspiration for this particular theme week was [Garruk, Apex Predator](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Apex+Predator). This burly bloke is the face of *Magic 2015*, and this is just the latest in a long line of appearances he's made over the years.
 
@@ -315,4 +308,4 @@ If the free creatures are dying as soon as they enter the battlefield, you can t
 
 Annihilation Station
 
-Next week, we'll be leading up to the release of From the Vault: Annihilation with a rather destructive theme week. I've already received a number of deck submissions, but there's always room for more. Today is the last day to send me a list where you blow up all the things, so get crackin' and send those decks to MTGCannon@gmail.com. You can also send me a link on Twitter through [@MTGCannon](https://twitter.com/@MTGCannon). Whether you sent in a deck or not, be sure to join me next week when I show off a few of my favorite submissions. See ya!
+Next week, we'll be leading up to the release of From the Vault: Annihilation with a rather destructive theme week. I've already received a number of deck submissions, but there's always room for more. Today is the last day to send me a list where you blow up all the things, so get crackin' and send those decks to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. You can also send me a link on Twitter through [@MTGCannon](https://twitter.com/@MTGCannon). Whether you sent in a deck or not, be sure to join me next week when I show off a few of my favorite submissions. See ya!

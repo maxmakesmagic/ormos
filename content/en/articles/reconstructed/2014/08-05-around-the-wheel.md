@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-01 12:44:18+00'
   template: drupal
   sha256: 46544e747fabaf5438674ab52cf64f68d0aeeb769190fc77427d5a57aed08d52
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's a wonderful summer of **Magic**.
 
@@ -187,7 +180,7 @@ With all of that in mind, let's put this thinking into action with a deck-buildi
 **Restrictions:** None!  
 **Deadline:** Monday, August 11, at 6 p.m. Pacific Time
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 
@@ -198,7 +191,7 @@ Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath sh
 
 …and so on. Please don't use anything but a space to separate the card numbers and names—don't write "4x Lightning Bolt," for example. Well-formatted decklists have a much better chance of being read and making it into the column. Poorly formatted decklists are more likely to be ignored. (If I can't read your decklist, I certainly can't talk about it!)
 
-Also, take note that, for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that, for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 Enjoy working on Standard decks for this week! Now that [the Pro Tour](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events) is in the books, let's see it you can draw any inspiration from that. Additionally, if you have any comments on this article, feel free to send them my way! I'd love to see what you think. You can go ahead and send me a [tweet](https://twitter.com/@GavinVerhey) or ask a question on my [Tumblr](http://gavinverhey.tumblr.com/) if you have anything you'd like to let me know.
 

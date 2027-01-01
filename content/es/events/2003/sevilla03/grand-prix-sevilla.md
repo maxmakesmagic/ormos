@@ -43,42 +43,7 @@ archive_source:
   captured_at: '2005-04-18 08:41:55+00'
   template: classic_asp
   sha256: 54fb6be1fd2e6e1f973eb8583aba003441626373368bc0b5d6b3768d5070eb05
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tspain@devir.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - spain@devir.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcustserv-fr@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tuk@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - uk@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\twotcit@tin.it"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wotcit@tin.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcustserv@wizards.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.be
-  occurrences: 1
+render_recovery: []
 ---
 ### Magic: El Encuentro Clasificatorio Pro Tour-Yokohama  
 22 – 23 de Febrero del 2003
@@ -96,21 +61,21 @@ La serie de torneos Grand Prix de Magic: El Encuentro es un circuito internacion
   
 
 España: 93-415.07.09  
-**e-mail:** spain@devir.net
+**e-mail:** <a href="mailto:" data-archived-email="spain@devir.net">spain@devir.net</a>
 
 Francia: 01 43 96 35 65  
-**e-mail:** custserv-fr@wizards.com
+**e-mail:** <a href="mailto:" data-archived-email="custserv-fr@wizards.com">custserv-fr@wizards.com</a>
 
 Reino Unido: 0345 125599  
-**e-mail:** uk@wizards.com
+**e-mail:** <a href="mailto:" data-archived-email="uk@wizards.com">uk@wizards.com</a>
 
 Irlanda: +44 1628 780 530
 
 Italia: 02 38 09 33 56  
-**e-mail:** wotcit@tin.it
+**e-mail:** <a href="mailto:" data-archived-email="wotcit@tin.it">wotcit@tin.it</a>
 
 Resto de países europeos: +32 70 233 277  
-**e-mail:** custserv@wizards.be
+**e-mail:** <a href="mailto:" data-archived-email="custserv@wizards.be">custserv@wizards.be</a>
 
  **FORMATO Y HORARIO DEL TORNEO**  
  El formato del Grand Prix Sevilla será Bloque Limitado de *Embestida* ™, y Booster Draft el segundo día. Todas las reglas del formato limitado DCI™, las Reglas de Salón de, **Magic**® y sus sucesivas actualizaciones serán aplicadas.

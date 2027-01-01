@@ -79,13 +79,6 @@ render_recovery:
   target: https://share.transistor.fm/e/de44481f/dark
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -193,6 +186,6 @@ The lesson of this design is that you can't fight your theme. You must understan
 
 ## Live and Learn
 
-That's all the time we have for today. I hope you enjoyed these insights into the design process. An important part of that process is getting feedback from the players, so if you have any thoughts on today's article or any of my lessons from it, including thoughts on the sets in question, feel free to email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed these insights into the design process. An important part of that process is getting feedback from the players, so if you have any thoughts on today's article or any of my lessons from it, including thoughts on the sets in question, feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when *Wilds of Eldraine* previews begin.

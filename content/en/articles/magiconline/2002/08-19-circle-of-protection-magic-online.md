@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-04-04 04:19:28+00'
   template: classic_asp
   sha256: c99591a2b9a2fde8b13aad95bedfa766663ab3654ee49daa3b0806e2aa157924
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagicconduct@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magicconduct@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Keeping Your Online Account Safe
 
@@ -131,7 +124,7 @@ Your entire collection of online cards is protected by your account name and its
 And guess what? Wizards doesn't want to know!
 
 **Point #5: No one from Wizards of the Coast will *ever* ask you for your account password.**  
- Yep, we've seen this already. There are scammers out there trying to finagle passwords out of players. Whether you receive an email or talk to someone online, never give your password to anyone. And if someone does ask, tell an Adept or report that player to magicconduct@wizards.com. Even better, get a screenshot of the conversation and send it to us. We want your account protected as much as you do, and we don't like having folks like that in the community.
+ Yep, we've seen this already. There are scammers out there trying to finagle passwords out of players. Whether you receive an email or talk to someone online, never give your password to anyone. And if someone does ask, tell an Adept or report that player to <a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a>. Even better, get a screenshot of the conversation and send it to us. We want your account protected as much as you do, and we don't like having folks like that in the community.
 
 Speaking of scam artists, an email was recently sent out by someone pretending to be "from mtgo." It asked for the last four digits of a player's credit card to resolve a store problem. Fortunately, no one seems to have fallen for this so far.
 

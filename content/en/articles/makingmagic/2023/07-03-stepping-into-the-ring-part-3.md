@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: e3bc4228f035f4b8fbdeba87f3f6f47be8fce91eefacd4fcbfd0ca3ca0aa1fd5
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -239,7 +232,7 @@ Glenn Jones, the lead set designer for *The Lord of the Rings: Tales of Middle-e
 
 ## *Ring*-ing For All to Hear
 
-We've come to the end of my three-part series. I hope you enjoyed hearing all the tales from the cards of Middle-earth. As always, I'm eager to hear your feedback on today's column, any of the cards I've talked about, or *The Lord of the Rings: Tales of Middle-earth*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+We've come to the end of my three-part series. I hope you enjoyed hearing all the tales from the cards of Middle-earth. As always, I'm eager to hear your feedback on today's column, any of the cards I've talked about, or *The Lord of the Rings: Tales of Middle-earth*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week on Tuesday as we kick off previews for *Commander Masters*.
 

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:06:49+00'
   template: aspx
   sha256: 27988a06452306a7df842873bcdfcf1ffee88ef59b0f6f8ed38d2afa8b0e52c8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:eventos@hideoutsgt.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - eventos@hideoutsgt.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 23 de Julio de 2011  
 **Ubicación**: The Hideout, 15 Avenida 6-01 Zona 13 Centro Comercial Century Plaza, Local 302 Tercer Nivel.  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Guatemala de **Magic: The Gathering** está abierto a 
 
 ### Información de Contacto
 
-**Email**: eventos@hideoutsgt.com  
+**Email**: <a href="mailto:" data-archived-email="eventos@hideoutsgt.com">eventos@hideoutsgt.com</a>\
 **Telefono**: (502) 2362-3287  
 **Website**: [www.hideoutsgt.com](http://www.hideoutsgt.com/) 
 

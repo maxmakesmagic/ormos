@@ -607,13 +607,6 @@ render_recovery:
   labels:
   - Snag
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbleiweiss1@cox.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bleiweiss1@cox.net
-  occurrences: 1
 ---
 * * *
 
@@ -667,4 +660,4 @@ As a sidenote, I suppose it is possible to call Basking Rootwalla an APC card, s
 
 * * *
 
-*Ben may be reached at bleiweiss1@cox.net.*
+*Ben may be reached at <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>.*

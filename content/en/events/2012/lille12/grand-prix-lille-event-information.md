@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-01 19:58:58+00'
   template: aspx
   sha256: 5cf7366eca6c574d7238685e7ee84bb2f80b1ee7fdab9c0023c2c8e4eff61b4b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/13/d5/13d535808695c7ff72374874caa67cb95fc4922d4159f5e849b49d691fe3d9ec.jpg) 
 
@@ -230,7 +216,7 @@ Please note that failure to obey these rules may result in all involved parties 
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.be | Glen@GordianKnotGames.co.uk  
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>\
  Phone: +44207 193 6603
 
 **Venue Address** 
@@ -239,4 +225,4 @@ Lille Grand Palais
  1, Boulevard des Cités-Unies  
  59777 EURALILLE 
 
-Top 64 payout information: Glen@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>

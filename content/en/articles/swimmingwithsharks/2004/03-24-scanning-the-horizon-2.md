@@ -1548,13 +1548,6 @@ render_recovery:
   labels:
   - Turn to Dust
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 ### The latest PTQ plus upcoming Team Limited
 
@@ -1736,4 +1729,4 @@ Don't forget to check in this weekend for the live event coverage from Columbus 
 
 * * *
 
-Brian may be reached at brian@fightlikeapes.com.
+Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.

@@ -70,18 +70,11 @@ archive_source:
   captured_at: '2022-05-26 09:25:11+00'
   template: drupal
   sha256: 86dda74e9f996959c168230a4ec3a0b32b8e5994a14469f0654dbd1ab7ec0e83
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:saturdayschool@horvik.com?subject=Rules
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saturdayschool@horvik.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
-Send your rules questions to level 4 judge Rune Horvik at saturdayschool@horvik.com. He answers approximately 30 questions every week.
+Send your rules questions to level 4 judge Rune Horvik at <a href="mailto:" data-archived-email="saturdayschool@horvik.com?subject=Rules">saturdayschool@horvik.com</a>. He answers approximately 30 questions every week.
 
 </div>
 

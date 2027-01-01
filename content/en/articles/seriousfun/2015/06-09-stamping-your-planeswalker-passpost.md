@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-07 12:06:36+00'
   template: drupal
   sha256: 659ba0f6ffff17541548ca99039d70fa280ac36a3f017ae41897bc230e803440
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 I fancy myself as something of an experienced world traveler. Some of the wondrous places I've seen in include Moose Jaw, Head-Smashed-In Buffalo Jump, and Butte. In fact, I'm currently writing to you from the wondrous Land of Cleve! But rather than bore you with tales of my exotic travails, I thought we'd look at the worlds and planes of *Magic*. In fact there is a *Magic* variant that lets its players jump from one plane to another, bringing a new level of excitement to your casual multiplayer games: Planechase!
 
@@ -155,7 +148,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

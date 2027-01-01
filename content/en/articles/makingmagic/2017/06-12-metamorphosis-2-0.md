@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:50:06+00'
   template: contentful
   sha256: 63276eeca9a952f8a259536bff5aabcd8cda2ffb413a4f6b54e0fda9dc6f1d91
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - by email
-  occurrences: 1
+render_recovery: []
 ---
 Making *Magic* is an iterative process. We create something, we playtest it, we get feedback on it, and then we use that feedback to either make more new things or to adapt the things we already made. This iterative loop is not only applied to individual sets but also to the game as a whole. Three years ago, I wrote an article titled "[Metamorphosis](/en/articles/makingmagic/2014/08-25-metamorphosis)" where I explained a big change the game was going through. Seeing that this column is entitled "Metamorphosis 2.0," perhaps you have some idea where I'm going with this.
 
@@ -237,7 +230,7 @@ The idea of Play Design is having a core set of people focused on the play envir
 
 *Magic*, at its heart, is a game about change. The card mix is constantly shifting, creating an ebb and flow to the game. That change though is not restricted to just the cards but the game itself. *Magic* today is not the same as it was 20 years ago. Or ten years ago. Or five years ago. Or, as today's article explains, even last year.
 
-After almost 22 years of making *Magic*, it's exciting to constantly find ways to keep improving it. I hope the new changes I announced in today's column excite all of you as much as they excite me and the rest of R&D. There's a lot of cool stuff coming your way (a bunch of which you'll hear about later this week). Regardless of how you feel about the changes, I'd like to hear about it. Do you like the changes? Do you dislike them? Do you have some mixed feelings? Let me know, either by email or by contacting me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). An important part of the iteration loop is feedback, so please help us continue to make *Magic* better.
+After almost 22 years of making *Magic*, it's exciting to constantly find ways to keep improving it. I hope the new changes I announced in today's column excite all of you as much as they excite me and the rest of R&D. There's a lot of cool stuff coming your way (a bunch of which you'll hear about later this week). Regardless of how you feel about the changes, I'd like to hear about it. Do you like the changes? Do you dislike them? Do you have some mixed feelings? Let me know, either <a href="mailto:" data-archived-email="making.magic@hotmail.com">by email</a> or by contacting me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). An important part of the iteration loop is feedback, so please help us continue to make *Magic* better.
 
 Join me next week when the previews of *Devastation* begin.
 

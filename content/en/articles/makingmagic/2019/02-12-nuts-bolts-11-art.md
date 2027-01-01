@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-01-21 15:23:51+00'
   template: contentful
   sha256: c813ea94ec772ae010250ffc9bf3a64ce2b8d36dad9cbbe5ecfb9341d40c0b7b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome this year's installment of "Nuts & Bolts," my annual series dedicated to helping players design their own *Magic* cards and/or sets. This series provides hands-on technical advice, but for those of you uninterested in making your own set, it gives you a behind-the-scenes look at how we make *Magic* sets.
 
@@ -243,7 +236,7 @@ Adding in a visual component is a lot of work, and I understand why many designe
 
 # "I Love It When a Set Comes Together"
 
-That's all the time I have for today. As always, I hope this column helps all of you out there making your own sets. I'm curious to hear your thoughts on today's column as well as areas I've yet to touch on that you'd like to see in future "Nuts & Bolts" columns. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+That's all the time I have for today. As always, I hope this column helps all of you out there making your own sets. I'm curious to hear your thoughts on today's column as well as areas I've yet to touch on that you'd like to see in future "Nuts & Bolts" columns. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week when I try on other people's shoes.
 

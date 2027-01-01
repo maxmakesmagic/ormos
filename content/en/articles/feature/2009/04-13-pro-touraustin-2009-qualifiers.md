@@ -56,13 +56,6 @@ render_recovery:
   target: http://www.youtube.com/p/DA2390C2C2E2C3DD
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.com
-  occurrences: 1
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td>&#10;		</tr><tr><td></td>&#10;		</tr></tbody></table>
 
@@ -130,6 +123,6 @@ Players already holding an invitation to Pro Tour–Austin are prohibited from p
 ### Registration Information
 
 *   Players who want more specific local tournament or registration information should call their local contact phone number.
-*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast LLC, the **Magic: The Gathering** Pro Tour, DCI players’ organization, Qualifier tournaments, the **Magic** World Championships, National Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to custserv@wizards.com.
+*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast LLC, the **Magic: The Gathering** Pro Tour, DCI players’ organization, Qualifier tournaments, the **Magic** World Championships, National Championships, or Regionals should call Wizards of the Coast at (800) 324-6496, or send email to <a href="mailto:" data-archived-email="custserv@wizards.com">custserv@wizards.com</a>.
 
 WIZARDS OF THE COAST, **Magic: The Gathering**, **Magic**, DCI, and **MAGIC: THE GATHERING** PRO TOUR are trademarks of Wizards of the Coast LLC. ©2009 Wizards of the Coast LLC.

@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: 968d7dade991fe110686be72fb8d4d4fbd8c732a48d626f979c58aa0446b5b8b
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/9b91bd63
@@ -199,7 +192,7 @@ For those worried that we wouldn't give enough goodies to the other main creatur
 
 # It's a Full Moon Tonight
 
-That's all the time I have for today. As always, I'm interested in hearing your feedback on today's column, on the new daybound/nightbound mechanic, or on any facet of *Innistrad: Midnight Hunt*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. As always, I'm interested in hearing your feedback on today's column, on the new daybound/nightbound mechanic, or on any facet of *Innistrad: Midnight Hunt*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I talk about all the non-Werewolf stuff in *Innistrad: Midnight Hunt*.
 

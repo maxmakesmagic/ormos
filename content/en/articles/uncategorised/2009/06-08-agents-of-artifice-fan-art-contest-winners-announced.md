@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2012-08-02 05:36:44+00'
   template: aspx
   sha256: 064557e3149e1ad2e8a34a8251ec04f8f14c266e7fdd149193cd840a0b6b4328
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:bookpromos@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bookpromos@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -96,7 +89,7 @@ They say a picture’s worth a thousand words. Give us your story and we could e
 
 Simply create a color work, either digitally or traditionally, depicting your favorite scene from the book [*Agents of Artifice*](https://web.archive.org/web/20120802044013/http://www.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/agentsofartifice) by Ari Marmell. It can be a comic, a drawing, a painting ... use your imagination – and have fun with it! Plus, there are prizes for second and third place, too! 
 
-Here is the [entry form](https://media.ormos.uk/20/3c/203c0d1706851da278ad4a7356951d691a372c15dc55ce1767a5de8564e2710a.doc) (173k Word doc). You can email your entry to us at bookpromos@wizards.com, send it to us on a CD or DVD, or mail the actual piece to us. The deadline for submission is May 6, 2009.
+Here is the [entry form](https://media.ormos.uk/20/3c/203c0d1706851da278ad4a7356951d691a372c15dc55ce1767a5de8564e2710a.doc) (173k Word doc). You can email your entry to us at <a href="mailto:" data-archived-email="bookpromos@wizards.com">bookpromos@wizards.com</a>, send it to us on a CD or DVD, or mail the actual piece to us. The deadline for submission is May 6, 2009.
 
 For complete contest rules and eligibility, [click here](/en/articles/uncategorised/undated/agents-of-artifice-art-contest-official-rules-wizards-of-the-coast).
 

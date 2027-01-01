@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2021-10-22 01:55:34+00'
   template: drupal
   sha256: 4be7dc12a179b7e20b9be85dd4a6daae9c3908f268a7e2eef4e60840e1ece549
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:laurel@dreamwizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - laurel@dreamwizards.com"
-  - laurel@dreamwizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/39/d8/39d8d68295da7b144b29f2f7b22ddc8bc4abcf179e1699b196e4884d5d53fe6f.jpg)**Information**
 
@@ -133,7 +125,7 @@ The main tournament at Grand Prix–Washington D.C. is open to **Magic** players
 
 **Judges**
 
-The Head Judge for Grand Prix–Washington D.C. is Ingrid Lind-Jahn. If you are a judge interested in volunteering, visit [dcifamily.org/events/54](http://dcifamily.org/events/54), or email laurel@dreamwizards.com" with the subject “GP-DC Volunteer”. Judge certification will be available on site.
+The Head Judge for Grand Prix–Washington D.C. is Ingrid Lind-Jahn. If you are a judge interested in volunteering, visit [dcifamily.org/events/54](http://dcifamily.org/events/54), or email <a href="mailto:" data-archived-email="laurel@dreamwizards.com">laurel@dreamwizards.com"</a> with the subject “GP-DC Volunteer”. Judge certification will be available on site.
 
 **Notes**  
 
@@ -302,7 +294,7 @@ Most who travel to Washington D.C. visit the Smithsonian and other museums, the 
 
 Tournament Organizer: Laurel Chiat  
  Web site: [www.dreamwizards.com](http://www.dreamwizards.com/)  
- Email: laurel@dreamwizards.com  
+ Email: <a href="mailto:" data-archived-email="laurel@dreamwizards.com">laurel@dreamwizards.com</a>\
  Phone: 301-881-3530 (Dream Wizards)
 
 **Venue Address**

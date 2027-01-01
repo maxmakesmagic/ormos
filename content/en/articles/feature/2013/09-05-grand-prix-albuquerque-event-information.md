@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-26 18:51:25+00'
   template: drupal
   sha256: 85b22c0bbb22e2b810bfde81b171bbb67f2c77abf3b0cd08b00f08a5ae29a47e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sunmesaevents@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sunmesaevents@aol.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f8/28/f828aec1fc59f3b8fa1794cd280c72b1cd4c238b4ca1f9a6fed92d4caa428466.jpg)**Information**
 
@@ -256,7 +249,7 @@ The Event is at the Albuquerque Convention Center. Here is information about get
 ### Contact Information
 
 Tournament Organizer: [Sunmesa Events](http://www.sunmesaevents.com/)  
- Email: sunmesaevents@aol.com  
+ Email: <a href="mailto:" data-archived-email="sunmesaevents@aol.com">sunmesaevents@aol.com</a>\
  Phone: 505-720-8249 
 
 **Venue Address**

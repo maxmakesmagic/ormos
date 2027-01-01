@@ -143,13 +143,6 @@ render_recovery:
   labels:
   - Telepathy
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 ### A Purpose or a Prayer?
 
@@ -176,4 +169,4 @@ And next week, we'll dust off the FlavOracle and start the flavor text portion!
 
 * * *
 
-*I may be reached at editor@wizards.com.*
+*I may be reached at <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

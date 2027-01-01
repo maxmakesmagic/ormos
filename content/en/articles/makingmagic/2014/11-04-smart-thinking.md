@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:21:46+00'
   template: contentful
   sha256: 03be1529b50556221ee4355726cd211735b782fbab46ed4244b1883829f6f999
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Jeskai Week. This is the second of a series of five wedge theme weeks where we'll be looking at the five-color combinations which involve each color paired with its two enemies. [The first wedge theme week was Abzan.](/en/articles/makingmagic/2014/09-29-we-will-survive) If you enjoy me writing about the color pie, feel free to [visit my color pie page](https://web.archive.org/web/20141104000000/http://archive.wizards.com/Magic/magazine/features.aspx?tag=color%20pie) for more than twenty articles all about the color pie.
 
@@ -573,7 +566,7 @@ Every plan has a counterplan.
 
 **Thank you all for coming to this interview. I think we all learned something.**
 
-As always I would love to hear any feedback on this interview/article through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always I would love to hear any feedback on this interview/article through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we go back and take another look at *Unglued 2*.
 

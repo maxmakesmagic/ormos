@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:59:14+00'
   template: contentful
   sha256: 7be874be6f28839797fd1878dd45173bd3050c04afbf7440f4f071a56e6a99c4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 A couple weeks ago, I kicked off a series of articles on when you should put a certain number of a card in your deck. You can check out the first one in the series, "Four of a Kind," [here](/en/articles/feature/2016/12-30-four-of-a-kind).
 
@@ -169,7 +162,7 @@ That about wraps up some of the most common reasons you'll end up with three cop
 
 And, as always, nothing will tell you as much as playing games! Use this as a starting point, then play games and use that data to modify how many of a card you're playing. Playing your deck is the most useful way to find out information about how your deck plays!
 
-Curious about this article or have any thoughts? Maybe you came up with a question you want to fire off my way? Send it over! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail at BeyondBasicsMagic@Gmail.com.
+Curious about this article or have any thoughts? Maybe you came up with a question you want to fire off my way? Send it over! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Talk with you again next week!
 

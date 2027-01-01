@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:37+00'
   template: contentful
   sha256: bf680874e8371e8a0c9561621862dbcc5e371f1a78971422434cfdb3c13adf54
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 *WARNING: There are numerous story spoilers in this article. If you don't want anything spoiled, please wait to read this column until after you've read* [War of the Spark: Ravnica](http://www.penguinrandomhouse.com/books/595014/war-of-the-spark-ravnica-magic-the-gathering-by-greg-weisman/9781984817457/)*, by Greg Weisman.*
 
@@ -227,7 +220,7 @@ Like Teyo, [The Wanderer](https://web.archive.org/web/20190506000000/https://gat
 
 # *War* to End All Wars
 
-Whew! And that, after three weeks, is all the card-by-card design stories from *War of the Spark*. I hope you enjoyed it. As always, I'm eager to hear any feedback you have—on today's column, on any of the cards I talked about, or on the *War of the Spark* set. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+Whew! And that, after three weeks, is all the card-by-card design stories from *War of the Spark*. I hope you enjoyed it. As always, I'm eager to hear any feedback you have—on today's column, on any of the cards I talked about, or on the *War of the Spark* set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for a mailbag column.
 

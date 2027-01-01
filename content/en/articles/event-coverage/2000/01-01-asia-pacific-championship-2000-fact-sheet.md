@@ -41,28 +41,7 @@ archive_source:
   captured_at: '2022-05-19 06:12:36+00'
   template: drupal
   sha256: 4dcd7b55927fe52e1fbbb77b8e7b0c0db04369d0d30f4bbac7c57ca46dea9b96
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sales@hotelconcourse.com.hk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sales@hotelconcourse.com.hk
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:bitbyte@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bitbyte@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ctoepker@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ctoepker@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **2000 TOURNAMENT OF CHAMPIONS**
 
@@ -99,9 +78,9 @@ Plaza Hollywood is situated directly above Diamond Hill MTR and a public transpo
  Tel: (852) 2397-6683  
  Fax: (852) 2381-3768  
 [www.hotelconcourse.com.hk](http://www.hotelconcourse.com.hk/)  
- email: sales@hotelconcourse.com.hk
+ email: <a href="mailto:" data-archived-email="sales@hotelconcourse.com.hk">sales@hotelconcourse.com.hk</a>
 
-"When making reservations, please identify yourself clearly as "Wizards of the coast" or "APAC Championship" group. To enjoy the special rates listed below you are required to book by email/fax/telephone with the following information provided: Contact Persons : Ms Bonnie Wong - Assistant Sales Manager, Ms Carie Chau - Sales Executive E-mail: :sales@hotelconcourse.com.hk Fax : (852) 2397-7337 Tel : (852) 2397-9670 OR (852) 2397-9622 OR (852) 2397-9668"
+"When making reservations, please identify yourself clearly as "Wizards of the coast" or "APAC Championship" group. To enjoy the special rates listed below you are required to book by email/fax/telephone with the following information provided: Contact Persons : Ms Bonnie Wong - Assistant Sales Manager, Ms Carie Chau - Sales Executive E-mail: :<a href="mailto:" data-archived-email="sales@hotelconcourse.com.hk">sales@hotelconcourse.com.hk</a> Fax : (852) 2397-7337 Tel : (852) 2397-9670 OR (852) 2397-9622 OR (852) 2397-9668"
 
 Hotel Concourse is conveniently located in Mongkok, the city centre of Hong Kong.
 
@@ -146,7 +125,7 @@ There is no entry fee for the Asia Pacific Championship, though there is a late-
 
 **Judge Information:**
 
-Would you like to be a judge at the APAC Championship Tournament? Contact Adrian Teh at bitbyte@wizards.com for more information.
+Would you like to be a judge at the APAC Championship Tournament? Contact Adrian Teh at <a href="mailto:" data-archived-email="bitbyte@wizards.com">bitbyte@wizards.com</a> for more information.
 
 **Thursday, July 6**
 
@@ -231,6 +210,6 @@ Tickets for the Hong Kong Open are HK $96/USD $12 in advance, HK$128/USD $16 on 
 
 **Advance Registration:** 
 
-To register in advance for the Hong Kong Open, please send your name, DCI number and contact information to <ctoepker@wizards.com\>.
+To register in advance for the Hong Kong Open, please send your name, DCI number and contact information to <<a href="mailto:" data-archived-email="ctoepker@wizards.com">ctoepker@wizards.com</a>\>.
 
 All trademarks are property of Wizards of the Coast, Inc. ©2000 Wizards.

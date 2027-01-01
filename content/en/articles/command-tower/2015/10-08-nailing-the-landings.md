@@ -65,11 +65,6 @@ render_recovery:
   labels:
   - Deckliste
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  occurrences: 1
 ---
 Lands are arguably the most important part of any deck. You need to cast the right spells at the right times, but it's impossible without putting the right lands into play first.
 
@@ -402,7 +397,7 @@ How was that for a totally natural transition?
 
 Lands get a lot of attention as colorless cards, but it's artifacts and Eldrazi that get remembered for lacking color. This week's question is all about the splashy side of colorlessness: **What is the most exciting way you've played with colorless cards?**
 
-*   [Feedback](https://web.archive.org/web/20151008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feedback) via email in English.
+*   [Feedback](https://web.archive.org/web/20151008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feedback) via <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">email</a> in English.
 *   300-word limit to share the card(s) and decklist.
 *   Sample decklist (does not count against word limit).
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type. (Submissions that don't follow this rule will be ignored.)

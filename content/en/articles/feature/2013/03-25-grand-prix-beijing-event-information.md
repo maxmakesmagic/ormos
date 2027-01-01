@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-16 20:57:50+00'
   template: drupal
   sha256: 654649c5d2b43ac815f1572169a718b8d1dfbc3dffbad1c92e940c6dd6efed31
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:legendtony@263.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - legendtony@263.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b2/10/b2109f445767398f8b09a165e87ffa9e800b36286078312ca85cf02498524b5f.jpg)**Information**
 
@@ -232,7 +225,7 @@ Information coming soon.
 ### Contact Information
 
 Tournament Organizer: Tony Li  
- Email: legendtony@263.net  
+ Email: <a href="mailto:" data-archived-email="legendtony@263.net">legendtony@263.net</a>\
  Phone: +86 - 13801110286 
 
 **Venue Address**

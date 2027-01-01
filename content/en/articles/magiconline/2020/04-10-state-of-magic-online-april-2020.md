@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-05 16:06:27+00'
   template: drupal
   sha256: 86e599f49d9c1f551860892853e543554224f91bdce242edfb268cb9919869ad
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, *Magic Online* players!
 
@@ -105,7 +98,7 @@ Unfortunately for *Magic Online* and how we build cards, we often need more lead
 
 When the schedules align, we'll participate in *Secret Lair* releases with codes that allow *Secret Lair* purchasers to add the cards to the their MTGO collection. This will be similar to how we participated in the December drops.
 
-Where our schedules don't align, we will bring select *Secret Lair* cards to *Magic Online* after the fact. We'll likely focus on drops that are not tied to a specific timing, so you're more likely to see the *Secret Lair*: Stargazing cards than you are the *Secret Lair*: Year of the Rat cards, but we'll try to be as flexible as possible, and if there is a particular drop you'd like to see, let us know at MagicOnlineFeedback@wizards.com. When we go down this path, we'll explore different ways to deliver the cards, from Treasure Chests to codes to special events, so keep an eye out for future announcements.
+Where our schedules don't align, we will bring select *Secret Lair* cards to *Magic Online* after the fact. We'll likely focus on drops that are not tied to a specific timing, so you're more likely to see the *Secret Lair*: Stargazing cards than you are the *Secret Lair*: Year of the Rat cards, but we'll try to be as flexible as possible, and if there is a particular drop you'd like to see, let us know at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>. When we go down this path, we'll explore different ways to deliver the cards, from Treasure Chests to codes to special events, so keep an eye out for future announcements.
 
 ## MTGO Champions Showcase Series
 

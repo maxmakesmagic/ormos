@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:20:35+00'
   template: contentful
   sha256: 4479a47ee2a415b92c9de1750da2f00b1778344d961e4201b87f5537429cc532
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 The *Khans of Tarkir* block was codenamed "*Huey*", "*Dewey*" and "*Louie*" after Donald Duck's three nephews. It proved to be a poor choice of codenames as having three rhyming codenames that is each spelled differently was very problematic. (Note that we have both "*Tears*" & "*Fears*" and "*Lock*" & "*Stock*" coming up so we haven't quite gotten all the way through this mistake yet.) In addition, while there is an actual order to their names as it's presented in the comics and cartoons, not enough Wizards of the Coast employees knew the order, so people were constantly mixing it up. Once again, the rhyming names didn't help.
 
@@ -215,7 +208,7 @@ Art by [Jason Chan](https://web.archive.org/web/20150511000000/http://gatherer.w
 
 # Duck, Duck, Duck, Goose
 
-And that, my faithful readers, is the story of the set you didn't know about and will never play. "*Phooey*" had a short life, but it was an educational one. As always, I am eager to hear your feedback on today's column. You can write to me through my email or contact me on any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that, my faithful readers, is the story of the set you didn't know about and will never play. "*Phooey*" had a short life, but it was an educational one. As always, I am eager to hear your feedback on today's column. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me on any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Until next week, may you learn to appreciate something by taking it away for a while.
 

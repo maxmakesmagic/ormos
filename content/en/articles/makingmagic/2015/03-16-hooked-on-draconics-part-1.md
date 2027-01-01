@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:15:44+00'
   template: contentful
   sha256: a61e52bacad6c47ef32494cdfd085d54b1b5aee0180d569d02bb720c3ee18475
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *Dragons of Tarkir* [is finally public](/en/articles/card-image-gallery/2015/03-16-dragons-of-tarkir-card-image-gallery), so that means it's time for me to do my normal card-by-card design stories. I have enough to tell that I'm going to use two articles to fit it all in. So let's not waste any more precious word count and get to it.
 
@@ -215,7 +208,7 @@ The card had a little room for something more, so a final piece of the design wa
 
 # "Storytime's Over"
 
-That's all the time I have for today. The fact that I only got through "H" and the column has "Part 1" in its title should hint at the fact that I'm going to continue this next week. But until then, I would be delighted if you gave me feedback on the article or *Dragons of Tarkir*. You can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. The fact that I only got through "H" and the column has "Part 1" in its title should hint at the fact that I'm going to continue this next week. But until then, I would be delighted if you gave me feedback on the article or *Dragons of Tarkir*. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

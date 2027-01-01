@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:54:48+00'
   template: contentful
   sha256: b8b1ec3a5dff834d72b8089a5fac413dbdda2267c29b52923057c1412dd7996f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Three weeks ago, I started my mailbag column for *Kaladesh* where I answer your questions about the latest set. You all gave me so many great questions that I ended up making this a three-parter. (Here are the [first](/en/articles/makingmagic/2016/10-10-odds-and-ends-kaladesh-part-1) and [second](/en/articles/makingmagic/2016/10-17-odds-ends-kaladesh-part-2) parts.) I [took a week off](/en/articles/makingmagic/2016/10-24-howdy-partner) to preview *Commander (2016 Edition)*, but I'm back today to finish answering your questions. That said, let's get to it.
 
@@ -215,7 +208,7 @@ Then why do we repeat mechanics at all? Because as the game evolves, we find dif
 
 # "And That Number Shall Be Three"
 
-And we finally come to the end of "Odds & Ends: *Kaladesh*." I want to thank everyone who took time to send in questions; you asked some great stuff. As always I'm interested in what you thought of this column (as well as parts [one](/en/articles/makingmagic/2016/10-10-odds-and-ends-kaladesh-part-1) and [two](/en/articles/makingmagic/2016/10-17-odds-ends-kaladesh-part-2)). You can email me or write to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+And we finally come to the end of "Odds & Ends: *Kaladesh*." I want to thank everyone who took time to send in questions; you asked some great stuff. As always I'm interested in what you thought of this column (as well as parts [one](/en/articles/makingmagic/2016/10-10-odds-and-ends-kaladesh-part-1) and [two](/en/articles/makingmagic/2016/10-17-odds-ends-kaladesh-part-2)). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or write to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I talk the talk.
 

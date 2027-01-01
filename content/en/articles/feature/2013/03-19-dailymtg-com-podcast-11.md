@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-28 22:11:31+00'
   template: drupal
   sha256: 94878eb9de490f5c4411e8dd238918c17cd6d1a068c46bed165dc7c2706134dc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,7 +68,7 @@ This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
 
 The Daily MTG Podcast is on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130319000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 **[Episode 11 - Back on Track](https://media.ormos.uk/30/99/309943d773acef3b24b79fedf606bfcb65eb092d179c77736101f979e1cedfba.mp3):** Trick, Mike and Tifa are back in the recording booth to talk and chat and answer listener emails! This week they talk about definitions, wacky decks, You Make The Card and more!*(20:53)*  
  (7.5 MB)

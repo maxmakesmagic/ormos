@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2021-11-30 19:13:23+00'
   template: drupal
   sha256: 59facbbff725db50e8622533e4612514a52e5e33bc28ff41f2746f0f797f07a8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:seriousfun@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ***For all the details on the upcoming* Mirrodin *Prerelease events, click [here](https://web.archive.org/web/20030913000000/http://archive.wizards.com/default.asp?x=events/magic/prereleases).*** 
 
@@ -141,4 +134,4 @@ Now that the event is sanctioned, I'm afraid I'll have to give that up. But I'll
 
 \*: Three-man team sealed flights are scheduled to be run at all North American *Mirrodin* prerelease events. The only way to be certain, however, is to check with your local tournament organizer. *[(back)](#back)*
 
-*You may reach Anthony at seriousfun@wizards.com. Unfortunately, he cannot give deck help to readers, even if you and your two friends email him as a team.*
+*You may reach Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Unfortunately, he cannot give deck help to readers, even if you and your two friends email him as a team.*

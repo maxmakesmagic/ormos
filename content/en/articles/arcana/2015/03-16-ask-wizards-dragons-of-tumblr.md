@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2016-05-03 19:55:48+00'
   template: drupal
   sha256: d70f2b9ba55a3aa6f608eef40ba8b7338ec626fe416646aac8e3234e9787bfd3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a monthly feature that gives you a chance to ask us questions and have them answered. If you'd like to submit a question, please email it to AskWizards@wizards.com. We aren't able to answer every question we receive, [but if we can](/en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17), it might show up in the coming months!
+Ask Wizards is a monthly feature that gives you a chance to ask us questions and have them answered. If you'd like to submit a question, please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive, [but if we can](/en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17), it might show up in the coming months!
 
 This month, we have several related questions answered across three Tumblr accounts—those of Head Designer [Mark Rosewater](http://markrosewater.tumblr.com/), Rules Manager [Matt Tabak](http://tabakrules.tumblr.com/), and Creative Designer [Doug Beyer](http://dougbeyermtg.tumblr.com/). You can also find Tumblr accounts for Experience Designer [Gavin Verhey](http://gavinverhey.tumblr.com/) and a general-purpose one for [*Magic: The Gathering*](http://wizardsmagic.tumblr.com/) run by our community managers.
 

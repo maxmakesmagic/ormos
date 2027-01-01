@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:53:38+00'
   template: contentful
   sha256: 46b546c558132efafad32d040fc2e4880204e5216ce543638bc4c6b1e65314f3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email your thoughts
-  occurrences: 1
+render_recovery: []
 ---
 Anyone who reads me regularly knows I love my metaphors. I find them an important tool for explaining things in an approachable way. As someone who constantly writes about *Magic*, that means I make a lot of metaphors about the game—but one metaphor has been used by me more than any other: the idea that *Magic* is like a pendulum.
 
@@ -363,7 +356,7 @@ R&D took quickly to the metaphor, not just for mechanics but for other aspects o
 
 And that, my faithful readers, is how the pendulum metaphor came to be.
 
-This was a different kind of article, so I'm curious what you all thought of it. As always, you can email your thoughts or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+This was a different kind of article, so I'm curious what you all thought of it. As always, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email your thoughts</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when it's time for another Topical Blend.
 

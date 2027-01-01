@@ -73,13 +73,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 14
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 2
 ---
 Here's a riddle for you. What happens when you make a game that combines the talents of Markus "Notch" Persson, the creator of *Minecraft*, and Mike Neumann, the creative director of *Borderlands*?
 
@@ -987,7 +980,7 @@ In just a little over two weeks, the first-ever Pro Tour for a core set will be 
 **Restrictions:** Your decks should be aimed at competitive play. (Submitting sideboards is optional.)  
 **Deadline:** July 21, at 6 p.m. Pacific Time.
 
-Submit all decklists by emailing me at reconstructeddecks@gmail.com. Please submit decklists using the following template. (The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)
+Submit all decklists by emailing me at <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. Please submit decklists using the following template. (The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)
 
 **Yourname's Deckname**  
  Format: Standard  
@@ -1000,7 +993,7 @@ Submit all decklists by emailing me at reconstructeddecks@gmail.com. Please subm
  4 Other Spell  
  4 Planeswalker
 
-Also, take note that for this week, please send your decks to reconstructeddecks@gmail.com. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
+Also, take note that for this week, please send your decks to <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>. There is currently a bug that is causing difficulty with me seeing your decklists sent to my Wizards address.
 
 I'm excited to see what you all send in—*Magic 2015* adds several potentially format-defining cards into Standard. Let's see what happens next!
 

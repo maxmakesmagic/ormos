@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:44:32+00'
   template: contentful
   sha256: 14f6cf3dc9dda9cc8d68e7baffe1927cc1175902cff7d70e71762ba30a0ee10e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 In the first few months of every year, I write a series called "Nuts & Bolts" where I talk about the fine details of designing a *Magic* set. The series was created to help amateur *Magic* designers, but it's also become a great way for any player to have a look behind the scenes of the many details of how we design *Magic* sets.
 
@@ -221,7 +214,7 @@ My goal today is to illustrate that going from idea to set structure is a path, 
 
 Today's column was a little less technical than last year's but is of equal importance when creating your set (in fact, the two parts, design skeleton and ideation, go hand in hand).
 
-As always, I'm eager for any feedback on today's article or any of the lessons in it. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, I'm eager for any feedback on today's article or any of the lessons in it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I test your knowledge of the history of *Magic* design technology.
 

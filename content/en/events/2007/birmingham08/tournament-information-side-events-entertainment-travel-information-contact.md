@@ -51,14 +51,7 @@ archive_source:
   captured_at: '2013-07-07 10:33:41+00'
   template: aspx
   sha256: 47ac4dc5a7f470f8b2a6b41cb45db538595c376b0e74a034d817511c3c4d1f61
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DCIeurope@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DCIeurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 31st May & 1st June
 
@@ -207,4 +200,4 @@ Besides the main tournament and plenty of side events, GP Birmingham has a lot t
   
 **For more information on the GP  
  Tel: +32 70/233.277  
- e-mail: DCIeurope@hasbro.be**
+ e-mail: <a href="mailto:" data-archived-email="DCIeurope@hasbro.be">DCIeurope@hasbro.be</a>**

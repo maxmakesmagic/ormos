@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:36:37+00'
   template: contentful
   sha256: 527ce82c979e2a59cae03777fc9675e5ca8a8e2863c33ce17cb8b4ae9e6f16e9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 These last two weeks ([Part 1](/en/articles/makingmagic/2022/07-11-magic-design-from-a-to-z-part-1) and [Part 2](/en/articles/makingmagic/2022/07-18-magic-design-from-a-to-z-part-2)), I've been telling design stories about 26 cards starting with A and ending with Z. Last week I got up to Q, so this week we start with R.
 
@@ -294,7 +287,7 @@ The solution was to make one in the set and then have the embrace be of that cre
 
 # "Storytime Is Over"
 
-I hope you've enjoyed all my alphabetic tales. It was fun revisiting so many designs of the past. As always, I'm eager to hear your feedback. Any thoughts on today's stories or cards? You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+I hope you've enjoyed all my alphabetic tales. It was fun revisiting so many designs of the past. As always, I'm eager to hear your feedback. Any thoughts on today's stories or cards? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week for this year's State of Design.
 

@@ -584,13 +584,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thouseofcardsmail@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcardsmail@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -654,4 +647,4 @@ The premise is simple: Send me a 60-card deck like the one above whose theme is 
 
 * * *
 
-*Mark may be reached at houseofcardsmail@yahoo.com.*
+*Mark may be reached at <a href="mailto:" data-archived-email="houseofcardsmail@yahoo.com">houseofcardsmail@yahoo.com</a>.*

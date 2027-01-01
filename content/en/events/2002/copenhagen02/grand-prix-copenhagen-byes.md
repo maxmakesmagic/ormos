@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2002-10-21 11:44:59+00'
   template: classic_asp
   sha256: 03cba1711b5e787acbf05e85b9a7b9a2c6084baff02e89cf5ee24afa8bb1719a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Peter_Coenen@wizards.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Peter_Coenen@wizards.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Copenhagen, go to the appropr
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20020621173542/http://www.wizards.com/default.asp?x=grandprix/byes/euna1">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-2">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email Peter Coenen at Peter\_Coenen@wizards.be
+For questions about this page, please email Peter Coenen at <a href="mailto:" data-archived-email="Peter_Coenen@wizards.be">Peter\_Coenen@wizards.be</a>

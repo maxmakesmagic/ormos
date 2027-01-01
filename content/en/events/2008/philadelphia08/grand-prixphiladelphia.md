@@ -53,20 +53,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:glen@graymatterconventions.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - glen@graymatterconventions.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:hayden@graymatterconventions.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - hayden@graymatterconventions.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -118,7 +104,7 @@ Rates: $125 for double occupancy. Please mention Magic Grand Prix or Gray Matter
 
 This hotel is about a 10 minute drive to the PA Convention Center. There is free parking at the hotel. Players can take a shuttle from the hotel to the Philadelphia Airport and take a train directly to the PA Convention Center. Total trip time is around 25 minutes.
 
-Other hotel options may be available. For more information, please email Glen at glen@graymatterconventions.com.
+Other hotel options may be available. For more information, please email Glen at <a href="mailto:" data-archived-email="glen@graymatterconventions.com">glen@graymatterconventions.com</a>.
 
 ### Entry Fee
 
@@ -155,7 +141,7 @@ For advance registration, please visit [www.graymatterconventions.com](https://w
 
 > The Head Judge for Grand Prix–Philadelphia will be John Carter.
 > 
-> If you wish to volunteer as a judge at Grand Prix–Philadelphia, please contact our Judge Coordinator, **Hayden Courtland** at hayden@graymatterconventions.com.
+> If you wish to volunteer as a judge at Grand Prix–Philadelphia, please contact our Judge Coordinator, **Hayden Courtland** at <a href="mailto:" data-archived-email="hayden@graymatterconventions.com">hayden@graymatterconventions.com</a>.
 
 ### Notes
 

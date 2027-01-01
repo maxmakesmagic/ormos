@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Achievements feel great. Breaking through a barrier—whether small or tall—is a positive step. *Magic* is filled with moments to strive for, such as winning Friday Night *Magic* or qualifying for this weekend's Pro Tour *Battle for Zendikar*. Going the distance is a notable notch to make in one's belt.
 
@@ -571,7 +564,7 @@ Impossible is just a word, after all.
 
 This week's question is a throwback to a recent article we all had a ton of fun with. "[Dear Stybsy](/en/articles/command-tower/2015/08-20-dear-stybsy)" was a blast, and there are an infinite number of questions left to be answered. I want yours: **What is one Commander question you have that you'd like to ask for advice on?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   Name and email required (non-personal information to be used in column)
 
 Have a problem that you're not sure how to handle? Have a tough choice to make about a deck and want some advice? Can't decide which commander to build around? I'll take your tough—and easy—queries and respond with the pithiest answers possible.

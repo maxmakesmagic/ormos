@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-20 06:50:06+00'
   template: contentful
   sha256: 90d2e3c4e8017eb336aa8b77b850cbc786df763d223dde5bc7a33ba7ca2f5f41
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 I can't believe *Commander (2017 Edition)* is nearly here!
 
@@ -501,7 +494,7 @@ I told the story about this last week, so I'll link [back to the article](/en/ar
 
 And there you have it: all kinds of fun history on *Commander 2017*. And now that you know so much trivia about the set, you can hopefully impress your friends as you bust out your knowledge while playing with the decks.
 
-It has been a long ride to get here, and the set is almost on store shelves. Once you play with it, I would really love to hear what you think on this set, especially as I continue to work on other sets in the future. Your feedback is crucial! Please feel free to type up [a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an e-mail (In English, please) at BeyondBasicsMagic@gmail.com.
+It has been a long ride to get here, and the set is almost on store shelves. Once you play with it, I would really love to hear what you think on this set, especially as I continue to work on other sets in the future. Your feedback is crucial! Please feel free to type up [a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an e-mail (In English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Beyond the Basics will return to its regular form next week, so you can catch me then as I cover a new aspect of *Magic* strategy.
 

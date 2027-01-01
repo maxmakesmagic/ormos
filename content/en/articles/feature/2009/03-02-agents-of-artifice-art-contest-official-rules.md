@@ -58,20 +58,13 @@ archive_source:
   captured_at: '2022-01-23 09:34:23+00'
   template: drupal
   sha256: 87df8b099cd392f8fd5ef79f0ec86bcc5cf462870bf550debe645f37bd64f26c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:bookpromos@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bookpromos@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 By entering the Wizards of the Coast LLC ("Wizards") *Agents of Artifice* *Fan Art Contest* (the "Contest") you agree to be bound by these Official Rules. 
 
 **1\. Eligibility: No purchase necessary.** The Contest is open to legal residents of the United States and Canada. If you are under the age of 18, a parent or legal guardian must sign the official entry form. VOID WHERE PROHIBITED BY LAW. The Contest begins at 12:01 a.m. PST March 2, 2009 and ends at 12:00 a.m. PST on May 1, 2009. This Contest is sponsored by Wizards. YOU ARE NOT REQUIRED TO MAKE A PURCHASE OR PROVIDE OTHER CONSIDERATION TO ENTER OR WIN. 
 
-**2.** **How to enter:** To enter, create a color work, either digitally or traditionally, depicting your favorite scene from the book *Agents of Artifice by Ari Marmell*. You may: a) email us the entry at bookpromos@wizards.com, b) send it to us on a CD or DVD, or c) mail a physical copy of it to us. In the case of entries by methods (b) or (c), send entries to Wizards of the Coast, ATTN: Agents of Artifice Fan Art Contest, P.O. Box 707, Renton, WA 98057*.* Do not send original works. Entries sent to us electronically by email or on a CD/DVD must be submitted in low res. or high res. format. Wizards reserves the right to modify this, and any other submission requirement at its sole discretion. If selected as a winning entry, Wizards will require a high res. file of the work after the contest has ended. You must fill out the applicable official entry form located at [www.wizards.com/magicnovels](https://web.archive.org/web/20090302000000/http://www.wizards.com/magicnovels)*.* The entry form must be filled out completely and must be signed by each entrant, or a parent or guardian of each entrant if entrant is under the age of 18. Send the signed entry form to Wizards of the Coast, ATTN: Agents of Artifice Fan Art Contest, P.O. Box 707, Renton, WA 98057. 
+**2.** **How to enter:** To enter, create a color work, either digitally or traditionally, depicting your favorite scene from the book *Agents of Artifice by Ari Marmell*. You may: a) email us the entry at <a href="mailto:" data-archived-email="bookpromos@wizards.com">bookpromos@wizards.com</a>, b) send it to us on a CD or DVD, or c) mail a physical copy of it to us. In the case of entries by methods (b) or (c), send entries to Wizards of the Coast, ATTN: Agents of Artifice Fan Art Contest, P.O. Box 707, Renton, WA 98057*.* Do not send original works. Entries sent to us electronically by email or on a CD/DVD must be submitted in low res. or high res. format. Wizards reserves the right to modify this, and any other submission requirement at its sole discretion. If selected as a winning entry, Wizards will require a high res. file of the work after the contest has ended. You must fill out the applicable official entry form located at [www.wizards.com/magicnovels](https://web.archive.org/web/20090302000000/http://www.wizards.com/magicnovels)*.* The entry form must be filled out completely and must be signed by each entrant, or a parent or guardian of each entrant if entrant is under the age of 18. Send the signed entry form to Wizards of the Coast, ATTN: Agents of Artifice Fan Art Contest, P.O. Box 707, Renton, WA 98057.
 
 All completed entries, including the work and entry form must be received by Wizards no later than May 6, 2009. Entries will not be acknowledged or returned. 
 

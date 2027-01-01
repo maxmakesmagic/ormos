@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:19:47+00'
   template: contentful
   sha256: d5abd47866b50b88ae4f3fba91520e692d8f8fd430c6738a851cad783ebff07b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Top 8 Week! From time to time, our editor Blake has a little fun with the theme weeks and this is one of them. It's Top 8 Week and we can follow the theme however we wish. While thinking about what I wanted to do, I remembered a theme week we did a little over ten years ago—[Top Ten Week](/en/articles/makingmagic/2004/10-25-top-ten-of-the-morning).
 
@@ -465,7 +458,7 @@ For much of the early planning, the fall set of 2011 was not a Gothic horror set
 
 # Top 8 Is Enough
 
-I hope you enjoyed my little dip into trivia today. As always, I would love to hear your feedback through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed my little dip into trivia today. As always, I would love to hear your feedback through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when we take a trip around the Worlds.
 

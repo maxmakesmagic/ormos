@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 **[Introduction](/en/articles/feature/2014/10-13-welcome-to-the-multiplayer-hall-of-fame) | [White](/en/articles/uncategorised/2014/10-13-white-baby-white) | [Blue](/en/articles/uncategorised/2014/10-14-azure-az-i-am-the-blue-multiplayer-hall-of-fame) | [Black](/en/articles/uncategorised/2014/10-15-serious-blackthe-necromantic-hall-of-fame) | [Red](/en/articles/command-tower/2014/10-16-seeing-red-again) | [Green](/en/articles/uncategorised/2014/10-17-multiplayer-hall-of-fame-green)  
 [Multicolored](/en/articles/uncategorised/2014/10-14-a-golden-glow) | [Colorless](https://web.archive.org/web/20141016000000/http://magic.wizards.com/node/282756) and [Lands](https://web.archive.org/web/20141016000000/http://magic.wizards.com/node/282771) | [Multiplayer Hall of Fame Home](https://web.archive.org/web/20141016000000/http://magic.wizards.com/en/multiplayer-hall-of-fame)** 
@@ -260,7 +253,7 @@ I hope you enjoyed your walk through the colorless and land wings of the Multipl
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

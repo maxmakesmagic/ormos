@@ -43,28 +43,7 @@ archive_source:
   captured_at: '2004-12-25 11:12:56+00'
   template: classic_asp
   sha256: 9b9263a83ddd3a6b323ae6d08de11684399d91f49555e862ef466d69c27f4162
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tinfo@kcva.or.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@kcva.or.jp
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tandy.heckt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - andy.heckt@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\theckt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **マジック：ザ・ギャザリング**のプロツアー・トーナメント・シリーズは、多額の賞金が獲得できる、国際的で大規模な大会です。プロツアー・神戸は、2004 年 2 月 27 日〜29 日で開催されます。
 
@@ -88,7 +67,7 @@ render_recovery:
  中央区港島中町 6-9-1  
  電話：078-302-5200  
  ファックス： 078-302-6485  
- 電子メール：info@kcva.or.jp  
+ 電子メール：<a href="mailto:" data-archived-email="info@kcva.or.jp">info@kcva.or.jp</a>\
 [www.kcva.or.jp](https://web.archive.org/web/20041225111256/http://www.wizards.com/leaving.asp?url=http://www.kcva.or.jp&origin=protour_kobe04_facts)
 
 ### 参加者登録
@@ -107,7 +86,7 @@ render_recovery:
 
 **なお登録の際、写真入りの身分署名書（運転免許書、パスポート、学生書など）が必要です。**
 
-上記の受付時間内に会場に来れない場合、事前に +1-425-254-2941 または andy.heckt@wizards.com までご連絡ください。
+上記の受付時間内に会場に来れない場合、事前に +1-425-254-2941 または <a href="mailto:" data-archived-email="andy.heckt@wizards.com">andy.heckt@wizards.com</a> までご連絡ください。
 
 ### トーナメントフォーマット
 
@@ -188,4 +167,4 @@ Andy Heckt（アンディ・ヘクト）
  ウィザーズ・オブ・ザ・コースト社  
  電話：+1-425-254-2941  
  ファックス：+1-425-687-8259  
- 電子メール：heckt@wizards.com
+ 電子メール：<a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>

@@ -41,42 +41,7 @@ archive_source:
   captured_at: '2022-06-27 12:03:40+00'
   template: drupal
   sha256: 699e7f83407bbda3f46e6c3ccd8e5a0ead2a4c8637227dbd45f9b3bfaa116262
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dci@sargona.ru
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@sargona.ru
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv-fr@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv-fr@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:UK@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - UK@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:wotcit@tin.it
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wotcit@tin.it
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@wizards.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@wizards.be
-  occurrences: 1
+render_recovery: []
 ---
 ![Grand Prix](https://i.ormos.uk/fa/c5/fac5df1002e7a3436400d30e7f0c6285cf38df85a32025b62a58a2d94bc84a79.gif)
 
@@ -118,21 +83,21 @@ Payment on site : 425 RUB or 15 USD
 To register, call Wizards of the Coast Customer Service from January 8 for Legend Members, and January 12 for Mana Members, between 10 am and 12 pm local time. Competitors may register via e-mail.
 
 Russia & former Sovjet Republic States : +7-095-755.78.76  
- e-mail : dci@sargona.ru
+ e-mail : <a href="mailto:" data-archived-email="dci@sargona.ru">dci@sargona.ru</a>
 
 France : 01 43 96 35 65  
- e-mail : custserv-fr@wizards.com
+ e-mail : <a href="mailto:" data-archived-email="custserv-fr@wizards.com">custserv-fr@wizards.com</a>
 
 UK : 0345 125599  
- e-mail : UK@wizards.com
+ e-mail : <a href="mailto:" data-archived-email="UK@wizards.com">UK@wizards.com</a>
 
 Ireland : +44 1628 780 530
 
 Italy : 02 38 09 33 56  
- e-mail : wotcit@tin.it 
+ e-mail : <a href="mailto:" data-archived-email="wotcit@tin.it">wotcit@tin.it</a>
 
 All other European countries : +32 70 233 277  
- e-mail : custserv@wizards.be
+ e-mail : <a href="mailto:" data-archived-email="custserv@wizards.be">custserv@wizards.be</a>
 
 USA and all other countries worldwide : +206 624 0933
 

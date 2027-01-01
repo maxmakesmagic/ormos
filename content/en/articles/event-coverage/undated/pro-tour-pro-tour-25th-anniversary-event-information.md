@@ -43,34 +43,6 @@ archive_source:
   template: drupal
   sha256: 62035ac1f0a9324a73d08e2682cfeed56522104d95dd70fa1eba51a276ec67da
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@wizards.com
-  occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:info@dreamersvault.com?subject=Cards%20for%20PT25
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@dreamersvault.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:PowerNine.com@gmail.com?subject=Cards%20for%20PT25
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PowerNine.com@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -116,9 +88,9 @@ Players who qualify to compete in Pro Tour 25th Anniversary must compete as a te
 *   As a team: players who qualify this way are committed to playing with a team of three, and are already displayed on the Team Invitation list\*
 *   As an individual: players who qualify for this Pro Tour and are not committed to playing with a specific team of three, and may form a team of three with anyone on the Individuals Invitation List
 
-\*Players who qualified as a team but are part of a Team Series roster and choose to play with other members of their team roster instead of the the team they qualified with for this Pro Tour. If a player chooses to do this, they must notify premierplay@wizards.com by Friday, June 8, 2018 with the Team Series team members they intend to form a team of three with. Should a player who qualified as a team do this, the other players that they qualified as a team with will be moved to the Individuals Invitation List. 
+\*Players who qualified as a team but are part of a Team Series roster and choose to play with other members of their team roster instead of the the team they qualified with for this Pro Tour. If a player chooses to do this, they must notify <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> by Friday, June 8, 2018 with the Team Series team members they intend to form a team of three with. Should a player who qualified as a team do this, the other players that they qualified as a team with will be moved to the Individuals Invitation List. 
 
-Players who did not qualify as a team must submit to premierplay@wizards.com their team of three players that they will be forming a team with no later than **July 5, 2018** (no exceptions). Players on a submitted team must be included on the email and must confirm via email that they agree to play as a team.
+Players who did not qualify as a team must submit to <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> their team of three players that they will be forming a team with no later than **July 5, 2018** (no exceptions). Players on a submitted team must be included on the email and must confirm via email that they agree to play as a team.
 
 Means of qualifying as a team and as an individual are detailed in the Team Invitation List and Individual Invitation list, as well as in the [*Magic* Premier Event Invitation Policy](https://web.archive.org/web/20220121033231/https://wpn.wizards.com/en/document/magic-premier-event-invitation-policy). 
 
@@ -133,9 +105,9 @@ Means of qualifying as a team and as an individual are detailed in the Team Invi
 
 Registration takes place on Thursday, August 2 from 3 p.m. - 6 p.m. at the Pro Tour venue. While all players on a team of three must check in on-site, all team members do not need to check in at the same time. 
 
-If you are unable to attend the official player registration that day, please email premierplay@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration that day, please email <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
-Players must have a signed waiver and consent form to compete at Pro Tour 25th Anniversary. Forms are available onsite or can be obtained by contacting premierplay@wizards.com.
+Players must have a signed waiver and consent form to compete at Pro Tour 25th Anniversary. Forms are available onsite or can be obtained by contacting <a href="mailto:" data-archived-email="premierplay@wizards.com">premierplay@wizards.com</a>.
 
 Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
@@ -151,9 +123,9 @@ To register, all participants must present one of the following forms of identif
 
 The on-site vendors for this event are [Dreamers Vault](http://www.dreamersvault.com/) and [Power Nine](http://www.powernine.com/). If you have specific needs for this event, please contact one of these two vendors to secure your order at the Pro Tour venue. 
 
-For Dreamers Vault: Please email info@dreamersvault.com with the subject line "Cards for PT25" by Wednesday, August 1 to guarantee your order can be delivered to the Pro Tour venue on Thursday. 
+For Dreamers Vault: Please email <a href="mailto:" data-archived-email="info@dreamersvault.com?subject=Cards%20for%20PT25">info@dreamersvault.com</a> with the subject line "Cards for PT25" by Wednesday, August 1 to guarantee your order can be delivered to the Pro Tour venue on Thursday. 
 
-For Power Nine: Please email PowerNine.com@gmail.com with the subject line "Cards for PT25" by Tuesday, July 31 to guarantee your order can be delivered to the Pro Tour venue on Thursday. 
+For Power Nine: Please email <a href="mailto:" data-archived-email="PowerNine.com@gmail.com?subject=Cards%20for%20PT25">PowerNine.com@gmail.com</a> with the subject line "Cards for PT25" by Tuesday, July 31 to guarantee your order can be delivered to the Pro Tour venue on Thursday. 
 
 ## Tournament Information
 
@@ -233,7 +205,7 @@ In addition to that, the on-site vendor is offering some cool exclusives at this
 
 ## Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for this Pro Tour. Wizards of the Coast asks that all media requests be submitted per this schedule:
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for this Pro Tour. Wizards of the Coast asks that all media requests be submitted per this schedule:
 
 Video coverage: By July 6
 

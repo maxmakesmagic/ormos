@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: eebaabdf824222af1020ef2112648f91263a3b2b77cfe432c0de6ee1e095248a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -319,7 +312,7 @@ The final card got moved back to uncommon and changed from 3U to 2UU. My best gu
 
 # Sometimes Crime Does Pay
 
-That's all my stories for today. I hope you're having fun seeing how various cards came to be. As always, I'm eager for any feedback, be it on today's column, on any of the card stories I told, or on the set *Streets of New Capenna* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all my stories for today. I hope you're having fun seeing how various cards came to be. As always, I'm eager for any feedback, be it on today's column, on any of the card stories I told, or on the set *Streets of New Capenna* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for even more card-by-card design stories.
 

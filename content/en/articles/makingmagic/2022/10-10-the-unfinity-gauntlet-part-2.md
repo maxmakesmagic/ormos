@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:31:27+00'
   template: contentful
   sha256: d8cda635f66052e971fadd62eabab95707bf5c7145ea74dfd7756a2cd23d2905
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2022/10-03-the-unfinity-gauntlet-part-1), I started telling card-by-card design stories about *Unfinity*. Today, I continue with more stories.
 
@@ -264,7 +257,7 @@ The red-white archetype changed from "Clowns matter" to "Robots matter" late in 
 
 # "Storytime Is Over"
 
-That's all the time I have for today. I hope you enjoyed hearing all the *Unfinity* card design stories. As always, I'm eager (and even more eager than normal) for any feedback on today's column, any of the cards I talked about, or about *Unfinity* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+That's all the time I have for today. I hope you enjoyed hearing all the *Unfinity* card design stories. As always, I'm eager (and even more eager than normal) for any feedback on today's column, any of the cards I talked about, or about *Unfinity* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week for even more *Unfinity* card-by-card design stories.
 

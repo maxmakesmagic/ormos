@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Dissolve
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/bf/59/bf599688413ab967b762d1c5546ae8ee9c21d5bf084892fd962d8a142868d909.jpg) 
 
@@ -281,7 +274,7 @@ A star-studded roster of five famous **Magic** artists will be at Grand Prix Sac
 ### Contact Information
 
 Tournament Organizer: [ChannelFireball](http://www.channelfireball.com/) (Jon Saso)  
- Email: events@channelfireball.com  
+ Email: <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>\
  Phone Number: 408-727-7827 
 
 **Venue Information**

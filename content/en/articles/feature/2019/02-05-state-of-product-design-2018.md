@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-13 11:25:46+00'
   template: drupal
   sha256: 9f172ce4a847c6105f58c0be987674e8e48aa4cb1fc99e215d9dc383f0d7804c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Wow—2018 was a busy year for *Magic*.
 
@@ -327,7 +320,7 @@ With this many products, now maybe you see the need for product architects! We m
 
 This is more of a shallow dive on each product than a deep dive on them, but hopefully it gives you a good overview of how 2018 went, where our team is thinking on each product, and a few hints of what to come. Have follow up questions or are curious about anything? Please reach out to me!
 
-How? Well, social media is where I spend (too much of) my time—feel free to [send me a tweet](https://twitter.com/gavinverhey), ask me a question on [my Tumblr](http://gavinverhey.tumblr.com/), and in a new twist, I've also started using Instagram messages as a way to talk to players, so feel free to follow and reach me on there! If this article ends up with a Reddit thread, I'll certainly be in there. Or, if you're more of an email person, you can always hit me up at beyondbasicsmagic@gmail.com.
+How? Well, social media is where I spend (too much of) my time—feel free to [send me a tweet](https://twitter.com/gavinverhey), ask me a question on [my Tumblr](http://gavinverhey.tumblr.com/), and in a new twist, I've also started using Instagram messages as a way to talk to players, so feel free to follow and reach me on there! If this article ends up with a Reddit thread, I'll certainly be in there. Or, if you're more of an email person, you can always hit me up at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Looking forward to hearing from you, and I hope you enjoyed the read. Here's to what we have coming up in 2019—and beyond!
 

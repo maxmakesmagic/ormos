@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:13:08+00'
   template: aspx
   sha256: 25236d60e968ea671309f9e141b06b4d50c2a4264d5fd30c45a7d6e1b4113be9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:gaston.zuniga@devir.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gaston.zuniga@devir.com
-  occurrences: 2
+render_recovery: []
 ---
 **Fecha**: 30 y 31 de Julio de 2011  
 **Ubicación Nombre**: Hotel Galeria  
@@ -70,7 +63,7 @@ Los jugadores no inscriptos a las 8:30 AM del sábado no podrán participar en e
 
 Inscripción: 16.000 PCL
 
-Las inscripciones deben realizarse via depósito bancario en el BBVA Bank, cuenta número 0021-0100465595 a nombre de **Sociedad Devir Chile Ltda**. RUT: 76.632.420-7. Es obligatorio para confirmar la inscripción al evento enviar un email a gaston.zuniga@devir.com antes de las 5:00 PM del jueves 28 de julio.
+Las inscripciones deben realizarse via depósito bancario en el BBVA Bank, cuenta número 0021-0100465595 a nombre de **Sociedad Devir Chile Ltda**. RUT: 76.632.420-7. Es obligatorio para confirmar la inscripción al evento enviar un email a <a href="mailto:" data-archived-email="gaston.zuniga@devir.com">gaston.zuniga@devir.com</a> antes de las 5:00 PM del jueves 28 de julio.
 
 Sólo habrá una excepción en la inscripción el día del evento media hora antes de comenzar para los jugadores de otras regiones, así que por favor preste especial atención al cronograma de inscripción.
 
@@ -133,7 +126,7 @@ Los mejores jugadores recibirán además premios en producto de acuerdo a la asi
 
 ### Información de Contacto
 
-**Email**: gaston.zuniga@devir.com  
+**Email**: <a href="mailto:" data-archived-email="gaston.zuniga@devir.com">gaston.zuniga@devir.com</a>\
 **Telefono**: 56 2 7178089  
 **Website**: [www.devir.com](http://www.devir.com/)
 

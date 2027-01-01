@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-05-23 14:39:35+00'
   template: drupal
   sha256: fd1b48c57d96f5860f61a958c58db8215ead6e6333ee1b1f09c6d3c8d97ddf1f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings, *Magic Online* players!
 
@@ -281,7 +274,7 @@ And for you visual folks, here is a chart for how a season works:
 
 The new Premier Play Program isn't the only big change we have in store for 2020, but I'm going to save that information for an update early next year, as this article is already too long.
 
-Let us know what you think of the changes on Twitter [@MagicOnline](https://twitter.com/MagicOnline) or via email at magiconlinefeedback@wizards.com. Don't forget to queue up for some *Vintage Masters* Encore drafts (now playing) or *Vintage Cube* drafts starting next week on December 11.
+Let us know what you think of the changes on Twitter [@MagicOnline](https://twitter.com/MagicOnline) or via email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. Don't forget to queue up for some *Vintage Masters* Encore drafts (now playing) or *Vintage Cube* drafts starting next week on December 11.
 
 Have a great holiday season and may all your *Magic* wishes come true.
 

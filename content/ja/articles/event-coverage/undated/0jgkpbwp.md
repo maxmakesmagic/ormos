@@ -40,14 +40,7 @@ archive_source:
   captured_at: '2005-01-14 07:24:58+00'
   template: classic_asp
   sha256: ad5acc29868f7336508d6415a90c2d73f8392589041e5c1fa38f6e252512e925
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tsbjapan@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sbjapan@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 from magicthegathering.com
 
@@ -87,4 +80,4 @@ by カイル・マーレイ
 
 マジック・ザ・ギャザリング、マーケティング・ディレクター
 
-<table><tbody><tr><td><p>サイドボードオンライン編集部より</p>&#10;<p>多くの皆さんから非公式な情報ソースに関するお問い合わせを頂戴することがございます。ことに、Magic Online から流出されたとされるエキスパンション Judgement に関する質問は大変な数でした。</p>&#10;<p>そんな折ですので、 Wizards 社のスタンスを日本のマジックプレイヤーのみなさんにお伝えするために Magicthegathering.com よりこの記事を翻訳いたしました。</p>&#10;<p>カード情報のみに関わらず、Wizards of the Coast 社は公式発表以外のいかなる情報に関しても否定も肯定もいたしません。</p>&#10;<p>森慶太<br><a>sbjapan@wizards.com</a></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><p>サイドボードオンライン編集部より</p>&#10;<p>多くの皆さんから非公式な情報ソースに関するお問い合わせを頂戴することがございます。ことに、Magic Online から流出されたとされるエキスパンション Judgement に関する質問は大変な数でした。</p>&#10;<p>そんな折ですので、 Wizards 社のスタンスを日本のマジックプレイヤーのみなさんにお伝えするために Magicthegathering.com よりこの記事を翻訳いたしました。</p>&#10;<p>カード情報のみに関わらず、Wizards of the Coast 社は公式発表以外のいかなる情報に関しても否定も肯定もいたしません。</p>&#10;<p>森慶太<br><a href="mailto:" data-archived-email="sbjapan@wizards.com">sbjapan@wizards.com</a></p>&#10;</td>&#10;</tr>&#10;</tbody></table>

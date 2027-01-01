@@ -57,18 +57,11 @@ archive_source:
   captured_at: '2016-04-16 18:49:59+00'
   template: drupal
   sha256: 5e2d551e67769ff7315fc79d361cfb8288fd2d1bfbfda0654ac4a1e25048f78f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:candres@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - candres@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 My favorite part of being a Vorthos is talking with other *Magic* players who love this game's flavor as much as I do. Don't get me wrong—reading the latest [Uncharted Realms](/en/articles/columns/undated/magic-story-archive) as soon as it goes up is a must, and I love pawing through a fresh booster pack in search of some neat flavor text or a spectacular interaction. But none of that matters if I can't geek out with other people who also want to know what a blue-aligned Phyrexian faction can do with a green-aligned character on their side (see [Ezuri, Claw of Progress](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Claw+of+Progress)) or if Lavinia is doing a good job holding down the fort on Ravnica while Jace hangs out on Zendikar.
 
-When I started writing My Favorite Flavor, I knew that I wanted reader interaction to be a big part of the column. Today, I'm here to give you my flavor-based deck building advice. Have a question you'd like answered in a future article or a deck you'd like me to take a look at? Email me anytime at candres@gmail.com.
+When I started writing My Favorite Flavor, I knew that I wanted reader interaction to be a big part of the column. Today, I'm here to give you my flavor-based deck building advice. Have a question you'd like answered in a future article or a deck you'd like me to take a look at? Email me anytime at <a href="mailto:" data-archived-email="candres@gmail.com">candres@gmail.com</a>.
 
 * * *
 

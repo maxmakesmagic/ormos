@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2021-10-24 18:34:24+00'
   template: drupal
   sha256: e5422ff808c6bd99ab86e8cbf61cf8666ec2d746172b5110ec462e3c61d82f8a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Most Ravnica sets come with a host of new keywords to play around with. Each one takes a bit of time to master.
 
@@ -170,7 +163,7 @@ Of course, Gruul isn't alone in that respect: each of the [five new mechanics of
 
 And when you go to [your Prerelease](https://web.archive.org/web/20190103000000/https://magic.wizards.com/en/event-types/prerelease) and make riot decisions, hopefully you reflect back on this article and make the right one for the situation.
 
-I hope you enjoyed reading about some of the strategy behind riot. Have more thoughts, questions, or comments? Please reach out to me! You can always find me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an email at BeyondBasicsMagic@gmail.com.
+I hope you enjoyed reading about some of the strategy behind riot. Have more thoughts, questions, or comments? Please reach out to me! You can always find me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have a great time with *Ravnica Allegiance* previews, start planning for your Prerelease, and I'll talk with you soon. Have fun!
 

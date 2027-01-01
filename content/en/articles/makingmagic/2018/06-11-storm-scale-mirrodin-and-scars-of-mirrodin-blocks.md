@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:38:31+00'
   template: contentful
   sha256: 2dd35d83bd896ff421effa5051a888b888ed9d9251df4c7f651c4962b1eb4ac2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Many years ago on my blog ([Blogatog](http://markrosewater.tumblr.com/) on Tumblr), I came up with a system to gauge how likely a particular item, usually a mechanic, was to return in a Standard-legal set. I called this scale the Storm Scale after the fact that the mechanic storm was unlikely to return in a normal expansion. In late 2016, I wrote my first Storm Scale article talking about the [mechanics of *Khans of Tarkir* block](/en/articles/makingmagic/2016/12-20-storm-scale-khans-of-tarkir-block). Four months later, I did a second Storm Scale article on the [mechanics from *Ravnica* and *Return to Ravnica* blocks](/en/articles/makingmagic/2016/05-02-storm-scale-ravnica-and-return-to-ravnica). Six months after that, I wrote a third Storm Scale article on [mechanics from *Zendikar* and *Battle for Zendikar* blocks](/en/articles/makingmagic/2016/11-22-storm-scale-zendikar-and-battle-for-zendikar). Then four months later, I wrote a fourth Storm Scale article on the [mechanics of *Innistrad* and *Shadows over Innistrad* blocks](/en/articles/makingmagic/2017/03-27-storm-scale-innistrad-and-shadows-over-innistrad).
 
@@ -745,7 +738,7 @@ The mechanic is very popular and also tied to one of *Magic*'s major villains, b
 
 # The Storm Scale Is Over
 
-That's all I got for today. I hope everyone who's been begging for a new Storm Scale article is happy. As always, I'm eager to hear your feedback both on the article and on my ratings. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I got for today. I hope everyone who's been begging for a new Storm Scale article is happy. As always, I'm eager to hear your feedback both on the article and on my ratings. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when *Core Set 2019* previews begin.
 

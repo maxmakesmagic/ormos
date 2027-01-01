@@ -55,16 +55,9 @@ archive_source:
   captured_at: '2013-05-17 23:57:32+00'
   template: aspx
   sha256: 70511d27b8bd984bea22bd936a2929cf4da7f3f873d8d4e5a162e649cce7d64f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:askwizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks! 
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="askwizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
 * * *
 

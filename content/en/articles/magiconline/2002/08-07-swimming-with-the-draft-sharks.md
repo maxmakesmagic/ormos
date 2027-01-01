@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2005-04-04 04:27:46+00'
   template: classic_asp
   sha256: 765b716070d25245aac53bcec7bd248d36a55513770dc1c4a33c67f32394907f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpoulidor@wanadoo.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - poulidor@wanadoo.fr
-  occurrences: 1
+render_recovery: []
 ---
 ### *Magic Online* Drafting Tips & Tricks
 
@@ -175,4 +168,4 @@ It's also a good idea to sell or trade the Constructed-worthy material you draft
 
 Now you've learned the basics. Go practice! Your ability to play **Magic** is what wins games and I just gave you tips to complement that ability. However, they're just techniques. The real catch is to be good at **Magic**, and playing a few games is worth twenty articles.
 
-I hope this article helps. Don't hesitate to write me at poulidor@wanadoo.fr with questions or comments or talk to me on ***Magic** Online* (I'm "manuelbevand" there). In the meantime, happy drafting!
+I hope this article helps. Don't hesitate to write me at <a href="mailto:" data-archived-email="poulidor@wanadoo.fr">poulidor@wanadoo.fr</a> with questions or comments or talk to me on ***Magic** Online* (I'm "manuelbevand" there). In the meantime, happy drafting!

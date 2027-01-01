@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Lista de deck
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 We build decks and play games of *Magic* to, well, win. It doesn't matter the format we play or players we face. We sit down to battle with a game plan, and make decisions along the way that we think will propel us to victory.
 
@@ -454,7 +447,7 @@ Whatever you find that needs fixed in your Commander deck, I assure you there's 
 
 This week's question is a repeat, but it's been so long since we've looked at it that I'll bet some of our answers have changed: **What are your favorite lands to use in Commander decks, and why?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   300 word limit to share the lands and decklist
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

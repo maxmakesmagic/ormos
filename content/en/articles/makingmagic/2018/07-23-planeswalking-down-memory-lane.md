@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:32+00'
   template: contentful
   sha256: e72e80241bde9f7c0dfb608b2c7b9cb65064fe3a6f1d3dc70628f7204b41dc1c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Commander (2018 Edition)* Week. This week, we're showing off one deck per day, and today, we start with the blue-red artifact-themed deck. While I will be showing off preview cards from that deck, I decided to take my *Commander 2018* article in a slightly different direction. Tomorrow, Gavin Verhey will be writing about *Commander 2018*'s design and introduce the design team, so instead of doing that, I'm going to talk a bit about planeswalkers and how they've changed over time. (For those unaware, each of the *Commander 2018* decks have a planeswalker that can be played as a commander—and yes, you'll see the commander for the blue-red deck before this column is over.)
 
@@ -242,7 +235,7 @@ This artifact allows you to keep upgrading your artifact creatures, including th
 
 I hope you had fun looking through the history of planeswalker innovations. A lot of neat stuff has happened, but a lot of cool stuff is still waiting in the wings. Speaking of new stuff, stick around all week as we show off a new deck each day—including the planeswalker that commands it.
 
-As always, I'm interested in any feedback. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Let me know what you thought of today's column and what you like most about planeswalkers.
+As always, I'm interested in any feedback. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Let me know what you thought of today's column and what you like most about planeswalkers.
 
 Join me next week for my mailbag column on *Core Set 2019*.
 

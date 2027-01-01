@@ -746,13 +746,6 @@ render_recovery:
   labels:
   - Innocent Blood
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Cabal_Coffers')
@@ -1518,7 +1511,7 @@ Doug - 2 Matt - 1
 
 Next week there is not a PTQ within reasonable distance that won't disrupt the entire Labor Day weekend - I think Pittsburgh is about 8 hours from here. Instead I will be taking a sidestreet on my stroll to Houston. There is a GP Trial for Grand Prix-Philadelphia at King's Games, Alex Shvartsman's shop in Brooklyn. The store is only three or four blocks from where I grew up and I haven't been back there in years and I am looking forward to taking a nostalgic stroll though both my neighborhood and the Odyssey Block Limited format. Onslaught will be out in only a few more weeks and this may be the last significant tournament I get to play in unless I find a team for the Last Chance Qualifier at Pro Tour-Boston. 
 
-Please feel free to contact me with any suggestions, comments, corrections or the inevitable criticism at brian@fightlikeapes.com. 
+Please feel free to contact me with any suggestions, comments, corrections or the inevitable criticism at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.
 
 *Special thanks to Dorian Anders for her photography.*
 

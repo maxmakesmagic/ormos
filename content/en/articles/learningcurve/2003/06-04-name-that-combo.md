@@ -357,13 +357,6 @@ render_recovery:
   labels:
   - Impulse
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 * * *
 
@@ -409,4 +402,4 @@ Hopefully you will tinker around with the deck yourself—if you haven't already
 
 * * *
 
-*Brian may be reached at brian@fightlikeapes.com.*
+*Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.*

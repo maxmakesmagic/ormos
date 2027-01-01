@@ -402,13 +402,6 @@ render_recovery:
   labels:
   - Beast Attack
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tqueensknight@attbi.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - queensknight@attbi.com
-  occurrences: 1
 ---
 Danny Mandel's article ["Is Black-Blue-Green worth it?"](/en/articles/event-coverage/2002/03-27-is-black-blue-green-worth-it) offered some great advice for a diverse field: build proactively. In a well-established and narrow metagame, you can sometimes come up with a hand-grenade that beats rock, paper and scissors. The more diverse the field, the less likely it is that this approach will work, both because there are too many strategies to be countered by a single answer and because you are likely to face strategies you didn't consider, and get crushed.
 
@@ -478,4 +471,4 @@ Finally we have Flametongue Kavu. This, like Braids and Chainer's Edict, is more
 
 There are several good Standard decks out there to choose from, or you may have built your own rogue creation. Whichever you go with, as you're tuning your main deck and choosing your sideboard, a careful look at common themes in the metagame can help you find the best cards for the field.
 
-Feel free to email me with questions and comments at queensknight@attbi.com.
+Feel free to email me with questions and comments at <a href="mailto:" data-archived-email="queensknight@attbi.com">queensknight@attbi.com</a>.

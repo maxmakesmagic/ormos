@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 3de195ba71802e304ed48b9890d103860da79c3f81da5dd30390e75dbdc0e601
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:contato@gpmagicbrasil.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contato@gpmagicbrasil.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -208,4 +201,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Nerdz](http://gpmagicbrasil.com/)  
-**Email:** contato@gpmagicbrasil.com
+**Email:** <a href="mailto:" data-archived-email="contato@gpmagicbrasil.com">contato@gpmagicbrasil.com</a>

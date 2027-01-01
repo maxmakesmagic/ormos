@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:58:42+00'
   template: contentful
   sha256: 86433c2b0cdb9b10101cb1c3001b7d2c72bae6ec2e9654d0e72d3cf795c326df
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/07-05-d-d-esign-part-1), I started talking about the design of *Dungeons & Dragons: Adventures in the Forgotten Realms*. Today, I continue that story, talking about how all the various components got created and introducing you to the Set Design team. I have a lot to talk about, so let's get to it.
 
@@ -255,7 +248,7 @@ By adding flavor words to modal effects, they could create cards that capture a 
 
 # You Have Come to the End of Your Adventure
 
-That's the design story of *Dungeon & Dragons: Adventures in the* *Forgotten Realms*. I hope you are all as excited to play with it as we were to make it. As always, I'm eager to hear your feedback either on today's article or on the set itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's the design story of *Dungeon & Dragons: Adventures in the* *Forgotten Realms*. I hope you are all as excited to play with it as we were to make it. As always, I'm eager to hear your feedback either on today's article or on the set itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I share some card-by-card design stories from the set.
 

@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-05-17 05:29:19+00'
   template: drupal
   sha256: 6137750c35c04ed1d91293022279c68d0ce4c4d192159a194c9fe25fafd4ceb4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:edwin.t.zhang@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - edwin.t.zhang@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:skyfoxgames@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - skyfoxgames@aol.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:zzecono@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - zzecono@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/63/b6/63b661bf14d86c2b7d8ef6ff2357367b5e5f0185620b076667b25b1affcfa56c.jpg)**Information**
 
@@ -151,7 +130,7 @@ The main tournament at Grand Prix–Toronto is open to **Magic** players of all 
 
 **Judges**
 
-The Head Judge for Grand Prix–Toronto is TBA. If you are a judge interested in volunteering, visit [www.dcifamily.org/events/118](http://www.dcifamily.org/events/118) or email edwin.t.zhang@gmail.com with the subject “GP-Toronto Volunteer”. Judge certification will be available on site.
+The Head Judge for Grand Prix–Toronto is TBA. If you are a judge interested in volunteering, visit [www.dcifamily.org/events/118](http://www.dcifamily.org/events/118) or email <a href="mailto:" data-archived-email="edwin.t.zhang@gmail.com">edwin.t.zhang@gmail.com</a> with the subject “GP-Toronto Volunteer”. Judge certification will be available on site.
 
 **Notes**  
 
@@ -202,7 +181,7 @@ Prizes:
  5th-8th: 4 dual lands for each player  
  9th-16th 2 boosters of Italian *Legends* for each player
 
-All events you enter at the Grand Prix gets you a Power Ticket. Power Tickets can also be received by entering **Magic** events at local stores promoting Grand Prix–Toronto. If you are a retail brick-and-mortar store and would like to participate, please e-mail skyfoxgames@aol.com.
+All events you enter at the Grand Prix gets you a Power Ticket. Power Tickets can also be received by entering **Magic** events at local stores promoting Grand Prix–Toronto. If you are a retail brick-and-mortar store and would like to participate, please e-mail <a href="mailto:" data-archived-email="skyfoxgames@aol.com">skyfoxgames@aol.com</a>.
 
 The more events you play, the better chance you have to win!
 
@@ -372,7 +351,7 @@ Many taxi and limosine services are on stand-by at each terminal.
 
 ### Hotel Information
 
-The Comfort Inn has a room block reserved at $83.00 for a double. The room block is under "Skyfox Games" or "GP Toronto". You can also e-mail Ziva at: zzecono@hotmail.com and she will book it directly.
+The Comfort Inn has a room block reserved at $83.00 for a double. The room block is under "Skyfox Games" or "GP Toronto". You can also e-mail Ziva at: <a href="mailto:" data-archived-email="zzecono@hotmail.com">zzecono@hotmail.com</a> and she will book it directly.
 
 <table><tbody><tr><td>COMFORT INN</td><td>HILTON TORONTO AIRPORT</td>&#10;					</tr><tr><td>6355 Airport Road</td><td>5875 Airport Road</td>&#10;					</tr><tr><td>Missisauga, ON L4V 1E4</td><td>Mississauga, Ontario, L4V 1N1</td>&#10;					</tr><tr><td>Phone: 905-677-7331 </td><td>Phone: 905-677-9900</td>&#10;					</tr><tr><td>Fax: 905-677-1752</td><td>Fax: 905-677-5073</td>&#10;					</tr><tr><td><a href="http://www.choicehotels.ca/cn568">Website</a>&#10;						</td><td><a href="http://www.toronto-apt.hilton.com/">Website</a>&#10;						</td>&#10;					</tr><tr><td> </td><td> </td>&#10;					</tr><tr><td>CROWNE PLAZA TORONTO AIRPORT</td><td>QUALITY SUITES TORONTO AIRPORT</td>&#10;					</tr><tr><td>33 Carlson Court</td><td>262 Carlington Drive,</td>&#10;					</tr><tr><td>Toronto, Ontario, M9W 6H5</td><td>Toronto, Ontario M9W 5G1</td>&#10;					</tr><tr><td>Phone: 416-675-1234 Ext 1371</td><td>Phone: 416-64-7523</td>&#10;					</tr><tr><td>Toll Free: 1-877-660-8550</td><td>Toll Free: 1-877-755-4900</td>&#10;					</tr><tr><td>Fax: 416-675-2869</td><td>Fax: 416-674-8270</td>&#10;					</tr><tr><td><a href="http://www.cptayyz.com/">Website</a>&#10;						</td><td><a href="http://www.choicehotels.ca/">Website</a>&#10;						</td>&#10;					</tr><tr><td> </td><td> </td>&#10;					</tr><tr><td>FAIRFIELD INN &amp; SUITES MARRIOTT</td><td>TRAVELODGE HOTEL TORONTO AIRPORT</td>&#10;					</tr><tr><td>3299 Caroga Drive</td><td>925 Dixon Road,</td>&#10;					</tr><tr><td>Mississauga, Ontario, L4V 1A3</td><td>Etobicoke, Ontario, M9W 1J8</td>&#10;					</tr><tr><td>Phone: 905-673-9800</td><td>Phone: 416-675-1234 Ext 1371</td>&#10;					</tr><tr><td>Toll Free: 1-800-603-7307</td><td>Toll Free: 1-888-483-6887</td>&#10;					</tr><tr><td>Fax: 905-673-8886</td><td>Fax: 416-674-8717</td>&#10;					</tr><tr><td><a href="http://www.marriottfairfieldtoronto.com/">Website</a>&#10;						</td><td><a href="http://www.travelodgedixon.com/">Website</a>&#10;						</td>&#10;					</tr><tr><td> </td><td> </td>&#10;					</tr><tr><td>FOUR POINTS BY SHERATON TORONTO AIRPORT</td><td> </td>&#10;					</tr><tr><td>6257 Airport Road</td><td> </td>&#10;					</tr><tr><td>Mississauga, Ontario, L4V 1E4</td><td> </td>&#10;					</tr><tr><td>Phone: 905-678-1400</td><td> </td>&#10;					</tr><tr><td>Fax: 905-678-9130</td><td> </td>&#10;					</tr><tr><td><a href="http://www.fourpoints.com/torontoairport">Website</a>&#10;						</td>&#10;					</tr></tbody></table>
 
@@ -400,7 +379,7 @@ Here are some of the sites to visit when in Toronto:
 
 Tournament Organizer: Marvin Paguirigan  
  Web site: [www.skyfoxgames.com](http://www.skyfoxgames.com/)  
- Email: skyfoxgames@aol.com  
+ Email: <a href="mailto:" data-archived-email="skyfoxgames@aol.com">skyfoxgames@aol.com</a>\
  Phone: 905-720-3377 (Skyfox Games)
 
 **Venue Address**

@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:14:43+00'
   template: contentful
   sha256: ef3401e6870dbded658c986801ab0931570cc020b9edece9fb74a248adb277cd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first preview week of *Commander Legends*. Today, I'm going to begin telling you the story of how this set came to be. I'll also be showing off a few preview cards. Let's get started!
 
@@ -241,7 +234,7 @@ This mechanic was a triggered mechanic (like landfall or constellation) that tri
 
 # At Vision's End
 
-At this point in our story, Gavin and his Vision Design team handed off the file to Jules Robins and his Set Design team, which is where we end for today. Next week, I'll pick up the story as Set Design gets their hands on the set. As always, I'm eager for any feedback about today's column or *Commander Legends* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+At this point in our story, Gavin and his Vision Design team handed off the file to Jules Robins and his Set Design team, which is where we end for today. Next week, I'll pick up the story as Set Design gets their hands on the set. As always, I'm eager for any feedback about today's column or *Commander Legends* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for Part 2 of our story.
 

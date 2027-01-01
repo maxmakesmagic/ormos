@@ -42,56 +42,21 @@ archive_source:
   captured_at: '2009-06-04 03:33:13+00'
   template: classic_asp
   sha256: 189a433b965a516bd5f710a11de8ca50a72b329b858328c7afc39149149a02b4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:thomas.pannell@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Thomas Pannell
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:thx@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Kevin Endo
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:makizo@tkg.att.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Koichiro Maki
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:matthew.stevens@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Matthew Stevens
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jeff.donais@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Jeff Donais
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
 ![](https://i.ormos.uk/9a/7f/9a7f10b099cbcf071b3d548f979f58daefdf2f9871091292412deccc9ad4e4de.jpg)  
 
-**Editor in Chief:** Thomas Pannell
+**Editor in Chief:** <a href="mailto:" data-archived-email="thomas.pannell@wizards.com">Thomas Pannell</a>
 
-**Web Developer:** Kevin Endo
+**Web Developer:** <a href="mailto:" data-archived-email="thx@wizards.com">Kevin Endo</a>
 
-**Japanese Editor:** Koichiro Maki
+**Japanese Editor:** <a href="mailto:" data-archived-email="makizo@tkg.att.ne.jp">Koichiro Maki</a>
 
-**Art Director:** Matthew Stevens
+**Art Director:** <a href="mailto:" data-archived-email="matthew.stevens@wizards.com">Matthew Stevens</a>
 
-**Publisher:** Jeff Donais
+**Publisher:** <a href="mailto:" data-archived-email="jeff.donais@wizards.com">Jeff Donais</a>
 
 ![](https://i.ormos.uk/58/e1/58e1c6894e8bbc6371f5e88ff70d75f34d510e8674d0456ae0ae07b070a7f85f.jpg)
 

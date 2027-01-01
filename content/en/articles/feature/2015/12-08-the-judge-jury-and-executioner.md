@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-05 20:02:51+00'
   template: drupal
   sha256: 1334ab081b259dc5ae06f26e750c25a1a22657c8a68c9560089b23bfde418a4a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:g.e.hoogendijk@student.utwente.nl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - g.e.hoogendijk@student.utwente.nl
-  occurrences: 1
+render_recovery: []
 ---
 *Gijsbert Hoogendijk*
 
@@ -102,4 +95,4 @@ I hope I will have to do less of those investigations in the future. We'll just 
 Gijsbert "Gis" Hoogendijk  
  Level 3, The Netherlands
 
-If you have any comments please send them to g.e.hoogendijk@student.utwente.nl
+If you have any comments please send them to <a href="mailto:" data-archived-email="g.e.hoogendijk@student.utwente.nl">g.e.hoogendijk@student.utwente.nl</a>

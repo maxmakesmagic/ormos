@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:49:44+00'
   template: contentful
   sha256: 708bf3cafacc8e6a5e7c8902746e10967e087d57252474cd1ecd2176a98265d7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 In 2005, I wrote an article called "[A Few Words with R&D](/en/articles/makingmagic/2005/01-24-a-few-words-from-r-d)" where I talked about many of the slang and vocabulary words R&D uses. In 2016, I wrote a follow-up called "[A Few More Words with R&D](/en/articles/makingmagic/2016/11-08-a-few-more-words-from-r-d)." Today's article is my third in this installment.
 
@@ -298,7 +291,7 @@ With that out of the way, let's get to a bunch of new vocabulary. I should note 
 
 # Slang Loose
 
-That's all the R&D vocabulary words I have for today. I hope you enjoyed hearing them all. Feel free to use them with your *Magic* friends. As always, I'm interested in your thoughts on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the R&D vocabulary words I have for today. I hope you enjoyed hearing them all. Feel free to use them with your *Magic* friends. As always, I'm interested in your thoughts on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when we take a look at the bigger picture.
 

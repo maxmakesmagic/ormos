@@ -617,13 +617,6 @@ render_recovery:
   labels:
   - Saproling Burst
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 ### Take control until the 1/1's arrive
 
@@ -805,4 +798,4 @@ As always, give the deck a whirl and let me know what you think. Thanks to every
 
 * * *
 
-*Brian may be reached at brian@fightlikeapes.com.*
+*Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.*

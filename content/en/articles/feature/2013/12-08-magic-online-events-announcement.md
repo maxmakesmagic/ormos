@@ -49,20 +49,13 @@ archive_source:
   captured_at: '2021-12-05 03:14:55+00'
   template: drupal
   sha256: e7dbfc23e259fced6d06d6648da45ebd7ed8ee9315227e365217953e90cd12ba
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgofeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGOfeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hi,
 
 Today's article will be discussing events on **Magic Online** as they will exist after tomorrow's downtime concludes.
 
-If you haven't already, read Worth Wollpert's announcement ["Changes to **Magic Online** Events"](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/273&date=11/13/2013) for his statement about the changes to **Magic Online** events. If you would like to share feedback with the **Magic Online** team, please send an email to MTGOfeedback@wizards.com.
+If you haven't already, read Worth Wollpert's announcement ["Changes to **Magic Online** Events"](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/273&date=11/13/2013) for his statement about the changes to **Magic Online** events. If you would like to share feedback with the **Magic Online** team, please send an email to <a href="mailto:" data-archived-email="mtgofeedback@wizards.com">MTGOfeedback@wizards.com</a>.
 
 In this article you will find:
 

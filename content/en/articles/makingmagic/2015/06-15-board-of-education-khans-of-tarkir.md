@@ -66,21 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:24:58+00'
   template: contentful
   sha256: e561f8dd8cbeee7a42b862a41a064807097d9f31cb66eb43ab70faace7e121eb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:seattle@creativegroup.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seattle@creativegroup.com
-  occurrences: 1
+render_recovery: []
 ---
 I'm often asked what it's like inside a design meeting. Obviously, I've told stories about things we've done in design, but it tends to focus on key moments where "things" happened. While there are moments like that in design, it is not representative of what actually goes on the majority of the time. Meetings are a key part of design, and in those meetings we cover large swaths of areas all over the design. I've always wanted to find a way to give you snapshots of what a design meeting is like. I recently realized that I literally have snapshots.
 
@@ -436,7 +422,7 @@ This cycle might sound cool in a vacuum, but in playtesting what we found was th
 
 That's all the boards I have for today. I hope getting a peek into our design process proved entertaining.
 
-This column was me trying out something new so if you liked it or didn't like it, let me know. Whether I do another "Board of Education" article will be based on the feedback I get to this column. As always, you can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+This column was me trying out something new so if you liked it or didn't like it, let me know. Whether I do another "Board of Education" article will be based on the feedback I get to this column. As always, you can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when the previews of *Magic Origins* begin.
 
@@ -490,6 +476,6 @@ Proficiency in Microsoft Suite required.
 
 **Contact:**
 
-Send your resume and a link to your portfolio to: seattle@creativegroup.com.
+Send your resume and a link to your portfolio to: <a href="mailto:" data-archived-email="seattle@creativegroup.com">seattle@creativegroup.com</a>.
 
 The title of your email should be: “Magic Daily Articles | Digital Visual Designer”

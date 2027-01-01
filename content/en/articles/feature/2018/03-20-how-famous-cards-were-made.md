@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-04 11:20:31+00'
   template: drupal
   sha256: 1a4f7252c912cfcdfe858a25c3c2a29ac138975d7d85b21cfe7543d86b202fff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Masters 25* is a journey through *Magic*'s history. Full of cards that bring back memories of times long past, the set has been a blast to play with.
 
@@ -645,7 +638,7 @@ Lots of knobs on this card! Optional, nonland, and, perhaps, most interesting to
 
 Well, that was quite the stroll down memory lane.
 
-Thoughts? Questions? Cards you wish you knew more about? Hit me up! You can reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at BeyondBasicsMagic@gmail.com.
+Thoughts? Questions? Cards you wish you knew more about? Hit me up! You can reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Would you like more articles like this? Also let me know that! If you enjoy them, perhaps we can dig back into the vaults every now and then like this.
 

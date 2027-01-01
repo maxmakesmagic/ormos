@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: f4aeb92eda49c2431f6b16b9d4e07afcc64466b8c57be56d365293ea9944d8d1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/e062d0d1
@@ -263,7 +256,7 @@ I would share the art description with you, but it sadly wasn't in our database.
 
 # *Double* Play
 
-That's all the time I have for today. I hope you enjoyed hearing the stories of how some of *Double Masters 2022* cards came to originally be. As always, I'm eager to hear your feedback, whether it's on the article, any of the cards I talked about, or on *Double Masters 2022* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed hearing the stories of how some of *Double Masters 2022* cards came to originally be. As always, I'm eager to hear your feedback, whether it's on the article, any of the cards I talked about, or on *Double Masters 2022* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for more stories.
 

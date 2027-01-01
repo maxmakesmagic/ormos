@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-05-20 11:09:15+00'
   template: aspx
   sha256: 9def3d8d3749441146d5bdd13523112858896b9c87009dd3dbc4813632c4bf8e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/e2/b1/e2b16fbb433f756e10c5b34800ab7061ddb20c0855ae7af85d361b21f161e5b5.jpg) 
 
@@ -217,7 +210,7 @@ Public Transportation is also available. You can plan your trip at the [San Anto
 
 Tournament Organizer: Legion Events - Steve Port  
  Web site: [legionevents.com](http://www.legionevents.com/)  
- Email: Steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">Steve@legionevents.com</a>\
  Phone: 608-616-0841
 
 **Venue Address** 

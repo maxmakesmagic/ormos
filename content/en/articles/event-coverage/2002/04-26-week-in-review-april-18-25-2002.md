@@ -42,13 +42,6 @@ archive_source:
   template: classic_asp
   sha256: 5fce1b9d7302c143ad703fd8d9592d15fbfc0df93c2e9f7268543ddef1bcd7f9
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 2
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Goblin_Trenches')
@@ -140,7 +133,7 @@ render_recovery:
 ---
 ### National Championships
 
-As promised last week, I am going to open this column with results and links to Nationals coverage around the world. If your country's Nationals are this weekend, please be sure to drop me a note at ashv80@hotmail.com so I can include it in next week's article.
+As promised last week, I am going to open this column with results and links to Nationals coverage around the world. If your country's Nationals are this weekend, please be sure to drop me a note at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> so I can include it in next week's article.
 
 *Australia*  
 ![](http://www.wizards.com/worlds/images/flag_aus.jpg)The country that is soon to be hosting the World Championships was probably the one where players fought the hardest to qualify - as is usually the case. Justin West won the tournament with a Noir variant, defeating Dante Rosati who played a Trenches deck, the same deck played by last year's champion Rob Nadebaum, who finished in fourth place. Daniel Clifton took third with Zevatog. 
@@ -224,4 +217,4 @@ Courtesy of Brett Allen:
 
 "This happened to a friend of mine at the sealed Qualifier tournament during PT-Osaka. First, his opponent cast Innocent Blood when my friend had a Chamber of Manipulation, so my friend stole his opponent's best creature and sacrificed it. Sure, it's a little oversight that could happen to anyone. However, his opponent later repeated the error by casting Chainer's Edict, resulting in another creature being stolen and sacrificed. But the clincher that makes this the Bad Play of the Week is that, some turns later, his opponent FLASHED BACK the Edict, losing yet another of his own creatures to the Chamber!"
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please email me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

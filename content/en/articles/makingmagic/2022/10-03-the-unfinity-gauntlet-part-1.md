@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:37:52+00'
   template: contentful
   sha256: 4fc511fdc22f032787a15f2eb8b236c695c7a9baaa2a34e7e3c71618ec5ec5a5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 This week, next week, and the week following, I'll be telling a lot of card-by-card design stories from *Unfinity*. The cool thing about these articles is that *Unfinity* is the first set in a long time that I was involved in from the first day of design until the last, so I know all the stories from beginning to end. For my first article, I'm going to tell stories about many of the legendary cards in the set, all of which have a Booster Fun version done in a midcentury modern style.
 
@@ -250,7 +243,7 @@ The [More or Less](https://web.archive.org/web/20221003000000/https://gatherer.w
 
 # Snap!
 
-That's all the time I have for today. I hope you enjoyed the stories. As always, if you have any feedback on the article, the cards I talked about, or on *Unfinity* itself, you can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+That's all the time I have for today. I hope you enjoyed the stories. As always, if you have any feedback on the article, the cards I talked about, or on *Unfinity* itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week for more *Unfinity* card-by-card design stories.
 

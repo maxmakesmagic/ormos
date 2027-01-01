@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:57+00'
   template: contentful
   sha256: e612b45ae7e4f5cfa953e91718b0c813fc3be055a81267a14ee56bb64a975004
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 The first *Unstable* preview week is next week, but I have so many stories to tell that I've decided to begin a week early. Note that means I'm not giving away any mechanical stuff today, but there's so much to the story that I won't even get to the part where we start making the stuff that ended up in the set until next week anyway (well, at least not in the form that ended up in print). With that caveat out of the way, it's finally time to begin telling the story of *Unstable*'s design.
 
@@ -175,7 +168,7 @@ This left green-white. We liked the idea that their science was more about biolo
 
 # Many Challenges Ahead
 
-So, we had our world and we had our factions. All we had to do now was figure out contraptions, find another mechanic, and make a lot of quirky cards. Good thing we had a few years to go. I normally love feedback, but as *Unstable* is a passion project of mine, I'm even more eager to hear what you all think. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+So, we had our world and we had our factions. All we had to do now was figure out contraptions, find another mechanic, and make a lot of quirky cards. Good thing we had a few years to go. I normally love feedback, but as *Unstable* is a passion project of mine, I'm even more eager to hear what you all think. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explain how contraptions were designed and how they actually work.
 

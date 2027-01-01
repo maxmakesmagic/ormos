@@ -450,13 +450,6 @@ render_recovery:
   labels:
   - Land Grant
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tsinglecardstrategy@email.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singlecardstrategy@email.com
-  occurrences: 1
 ---
 * * *
 
@@ -512,4 +505,4 @@ What's Wirewood Symbiote, you ask? Well, you'll have to wait for the *Scourge* [
 
 * * *
 
-*Bennie may be reached at singlecardstrategy@email.com.*
+*Bennie may be reached at <a href="mailto:" data-archived-email="singlecardstrategy@email.com">singlecardstrategy@email.com</a>.*

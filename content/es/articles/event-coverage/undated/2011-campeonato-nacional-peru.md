@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:14:58+00'
   template: aspx
   sha256: 6f9ed8815ace50e693c882344005634d31aced6cf362cee6b65c618ce2aff7dd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:caenrato@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - caenrato@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 28 de agosto de 2011  
 **Ubicación**:Game Zone, La Alameda Hacienda Club, Av. Jose Pardo 399 Miraflores  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Peru de **Magic: The Gathering** está abierto a todos
 
 ### Información de Contacto
 
-**Email**: caenrato@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="caenrato@gmail.com">caenrato@gmail.com</a>\
 **Telefono**: 511 2554585  
 **Website**: [www.gamezone.com.pe](https://web.archive.org/web/20130615211458/http://www.wizards.com/magic/tcg/www.gamezone.com.pe)
 

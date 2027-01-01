@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2014-02-17 22:34:53+00'
   template: aspx
   sha256: 7981e4bb14bd0d365fd82ec301f0788bfb5594ba8ab5b7e3e734a6b7b64db738
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:questions@cascadegames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@cascadegames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/06/15/0615412ea06a47d387a3fdfe7d10736c5d71f7cc967aae2fcbf9690583a5617a.jpg) 
 
@@ -279,7 +272,7 @@ The Hilton San Jose is attached to the San Jose Convention Center.
 ### Contact Information
 
 Tournament Organizer: Cascade Games, LLC  
- Email: questions@cascadegames.com 
+ Email: <a href="mailto:" data-archived-email="questions@cascadegames.com">questions@cascadegames.com</a>
 
 **Venue Address** 
 

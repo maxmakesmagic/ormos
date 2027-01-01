@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 5bb668b4a795fba9246932dc94b8ee4c67da774677270262bfdf40fa9ad4d9ff
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -168,5 +161,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## Contact Information
 
 **Tournament Organizer:** [Pastimes](http://www.pastimes.net/)  
-**Email:** info@pastimes.net  
+**Email:** <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>\
 **Phone:** 872-BEMAGIC (872-896-8448)

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 99063df0e0d89cc5776043c4ab8138c871a239a62b51fa1809a82d39ca37abd7
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/82cd876c
@@ -223,7 +216,7 @@ As with any set, you need to figure out your main draft archetypes—in this set
 
 ## Oh *Brother*
 
-That's all the time I have for today. I hope you enjoyed hearing the story of *The Brothers' War* set design. As always, I'm eager to hear your feedback on today's article and on *The Brothers' War* itself. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed hearing the story of *The Brothers' War* set design. As always, I'm eager to hear your feedback on today's article and on *The Brothers' War* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I start telling some card-by-card design stories from *The Brothers' War*.
 

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-02-26 02:52:23+00'
   template: aspx
   sha256: 4fd8cada72c4a57d27087831ee5d90ebc1890b664a1645c095cce48f083f2695
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:wizards@hasbro.co.uk"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c4/c4/c4c4ee58d1605adc90c79e9a4654380be27b019a10e9a9a954200a9adb05ebbc.jpg) ![](https://i.ormos.uk/bb/14/bb14a69794d984a19d44e8e9339c17ee43cff9c60159420826e782caf5e01afa.jpg)
   
@@ -93,7 +86,7 @@ The DCI is giving players in a growing number of countries and stores the opport
 *   For rules enforcement, the emphasis is on teaching players the correct ways to play
 *   Share your tournament experience on Twitter by using the hashtag [#mtgfnm](http://twitter.com/#!/search/%23mtgfnm)
 
-Stores around the world are running Friday Night **Magic** nearly every week. Use the Event Locator at the top of this page to find a location near you. If you have questions about Friday Night **Magic** in Europe, send us an e-mail at wizards@hasbro.co.uk. In the rest of the world, please email us through the [Customer Service Help Center](https://web.archive.org/web/20130226025223/http://www.wizards.com/customerservice). 
+Stores around the world are running Friday Night **Magic** nearly every week. Use the Event Locator at the top of this page to find a location near you. If you have questions about Friday Night **Magic** in Europe, send us an e-mail at <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a>. In the rest of the world, please email us through the [Customer Service Help Center](https://web.archive.org/web/20130226025223/http://www.wizards.com/customerservice).
 
 ### Friday Night Magic Rules
 

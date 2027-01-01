@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-28 12:23:13+00'
   template: drupal
   sha256: 9734236432b7ecb5f63d9bf15041a8e72c7793c72c0c29e6a8ab32c8f851fcee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:askwizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 When asked if I would like to do another etymological Arcana I didn't hesitate to say yes. Writing about words *and* board wipes in one article? Yes please! So far, I've done one on the words [*Æther*](/en/articles/arcana/2014/03-21-in-ther-words) and [*Soul*](/en/articles/arcana/2014/08-06-ensoul-arcana). Today, I'm going to be looking at several words from the names of cards in [*From the Vault: Annihilation*](https://web.archive.org/web/20140820000000/http://magic.wizards.com/en/products/from-the-vault-annihilation).
 
@@ -95,6 +88,6 @@ And in case you wonder about my sources, I go always to at least three:
 2.  [Oxford Dictionaries Online](http://www.oxforddictionaries.com/)
 3.  [Online Etymology Dictionary](http://www.etymonline.com/index.php)
 
-I'm always on the lookout for more sources, though, so if you know of any let me know via email or on [Twitter](https://twitter.com/MKMEdits)!
+I'm always on the lookout for more sources, though, so if you know of any let me know via <a href="mailto:" data-archived-email="askwizards@wizards.com">email</a> or on [Twitter](https://twitter.com/MKMEdits)!
 
 Thanks for reading!

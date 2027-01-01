@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2014-02-17 21:11:09+00'
   template: aspx
   sha256: 3884db8ca124ade59a3641f5e3ace17b9d9f6cf0b1d041191d7f2bd1ddec9609
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rodetryp@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rodetryp@gmail.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/94/df/94dfcf6e07ca03fabdfee437a8818159958a09313a345b226d28609142be160d.jpg) 
 
@@ -143,7 +129,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Staff**  
- The Head Judge of this event is Scott Marshall. If you are a judge interested in volunteering, please submit an application through Judge Apps [here](http://apps.magicjudges.org/events/145). If you have any questions regarding judging, please contact John Alderfer at rodetryp@gmail.com. We are accepting applicants until December 7, 2012. Send your applications early! Judge certification will be available on site. Please contact rodetryp@gmail.com for details and to arrange your certification. 
+ The Head Judge of this event is Scott Marshall. If you are a judge interested in volunteering, please submit an application through Judge Apps [here](http://apps.magicjudges.org/events/145). If you have any questions regarding judging, please contact John Alderfer at <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a>. We are accepting applicants until December 7, 2012. Send your applications early! Judge certification will be available on site. Please contact <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a> for details and to arrange your certification.
 
 **Notes**  
  
@@ -198,7 +184,7 @@ For complete information about Grand Prix byes and their corresponding competiti
 
 ### Sleep-In Special
 
-Got some byes? Want to get an extra couple hours of sleep instead of showing up at the venue early for the player meeting? Have we got a deal for you! If you have byes and register Friday night, you will be allowed to verify your byes during registration. Once confirmed, you will be eligible for the “Sleep-In Special" for an additional charge of $10. Also, your decklist MUST be given to our registration staff before the end of the player meeting on Saturday morning. You may give this to our staff when you register or at any time on Friday, you may send it with a friend, or you may email your list to us at questions@professional-events.com. **If we do not have a list, you will receive the appropriate penalties.**
+Got some byes? Want to get an extra couple hours of sleep instead of showing up at the venue early for the player meeting? Have we got a deal for you! If you have byes and register Friday night, you will be allowed to verify your byes during registration. Once confirmed, you will be eligible for the “Sleep-In Special" for an additional charge of $10. Also, your decklist MUST be given to our registration staff before the end of the player meeting on Saturday morning. You may give this to our staff when you register or at any time on Friday, you may send it with a friend, or you may email your list to us at <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>. **If we do not have a list, you will receive the appropriate penalties.**
 
 You may ONLY skip the player meeting if you paid for the Sleep-In Special.
 
@@ -246,7 +232,7 @@ Visit the [Atlantic City Convention & Visitors Authority website](http://www.atl
 
 Tournament Organizer: Professional Event Services  
  Web site: [www.professional-events.com](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 
 
 **Venue Address** 

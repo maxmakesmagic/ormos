@@ -467,13 +467,6 @@ render_recovery:
   labels:
   - Reckless Charge
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -609,4 +602,4 @@ Oh, here’s my deck. Most of the sideboard got mixed in with other cards, and I
 
 Discuss this article on the [message boards](https://web.archive.org/web/20020129000000/http://boards.wizards.com/tcg-bin/ultimatebb.cgi?ubb=get_topic&f=28&t=007585&p=).
 
-*I may be reached at editor@wizards.com.*
+*I may be reached at <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

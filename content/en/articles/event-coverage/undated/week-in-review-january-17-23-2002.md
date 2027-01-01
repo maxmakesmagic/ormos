@@ -163,13 +163,6 @@ render_recovery:
   labels:
   - Lightning Angel
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            ashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 * * *
 
@@ -236,7 +229,7 @@ Courtesy of Tim Willoughby
 
 *"It was game 3 of a local Standard tournament and it's myself vs. Ryan Cheng. I'm playing u-r-w Aggro, he's playing Zombie-Go. I have only a Meddling Mage on the table, locking down Zombie Infestation. He's swinging and the clock is ticking. Ryan gets to 9 lands with some help from Fact or Fiction. He Upheavals and says go. I lay down a land and pitch down to a 4 land, 2 Prophetic Bolt, Meddling Mage hand. He draws, lays a second land, and drops a Zombie Infestation. I compliment him on his top-decking skills. He then says he's had the Infestation in his hand the entire time. I ask him why he didn't play it after the Upheaval then. He comments on the Meddling Mage which everyone around reminds him doesn't affect the board once it goes back to my hand. He cringes as I draw and push a Lightning Angel through 2 turns later to win."*
 
-Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, quote, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.
 
 * * *
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-27 16:10:41+00'
   template: drupal
   sha256: 0889e17793f0c42513885b673f1b47131c4cee815ac6dde3da966f002993f342
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dave@twctournaments.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dave@twctournaments.com
-  occurrences: 1
+render_recovery: []
 ---
 *Dave Taylor*
 
@@ -146,6 +139,6 @@ I'm sure everyone has heard of the famous Neutral Ground / Your Move Games Grudg
 
 The next idea is your own local Invitational. This can be modeled after the yearly DCI Invitational, and, while not offering the right to design your own card, you can offer prizes for top finishers and a plaque for the winner. This January will mark my second time running a local Invitational, and it is shaping up to be a lot of fun. Players really enjoyed the first Invitational, and this year's formats are similar to those used at the 2000 DCI Invitational. The right to attend is dictated by a few qualifier events as well as a points system used at most of my events this past year.
 
-I would welcome any feedback or suggestions, so please feel free to email me at dave@twctournaments.com. I wish everyone the best of luck in their judging and running their local tournaments. Also, Happy Holidays everyone!
+I would welcome any feedback or suggestions, so please feel free to email me at <a href="mailto:" data-archived-email="dave@twctournaments.com">dave@twctournaments.com</a>. I wish everyone the best of luck in their judging and running their local tournaments. Also, Happy Holidays everyone!
 
    

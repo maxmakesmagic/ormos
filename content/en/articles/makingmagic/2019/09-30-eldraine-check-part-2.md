@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:18+00'
   template: contentful
   sha256: 8a8db4d2d50a81ac19254b88b42d5fef55bf91812e6a6ad49d72278774138338
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/09-23-eldraine-check-part-1), I started telling card-by-card design stories from *Throne of Eldraine*. I only made it to E, so I have a lot of stories left to tell. Let's get to it.
 
@@ -243,7 +236,7 @@ The idea behind this design was that the Black Knight wouldn't die in normal co
 
 # Story Time's Up
 
-I've run out of time for today, but I hope you've been having fun hearing about how *Throne of Eldraine* got made. As always, I'm eager to hear your thoughts on today's column or *Throne of Eldraine* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+I've run out of time for today, but I hope you've been having fun hearing about how *Throne of Eldraine* got made. As always, I'm eager to hear your thoughts on today's column or *Throne of Eldraine* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for even more card-by-card design stories.
 

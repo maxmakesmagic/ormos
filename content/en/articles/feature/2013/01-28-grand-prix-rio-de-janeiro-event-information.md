@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-16 12:01:23+00'
   template: drupal
   sha256: 88aad2be4248bd278975778bc1722d625088ef4bda87dcb563639ce708552f63
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gprio2013@letscollect.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gprio2013@letscollect.com.br
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/de/b8/deb80c78da62c2d57b23c0b62ccb96b1196d954505c94dc1afaf80a502e3141f.jpg)**Information**
 
@@ -247,7 +240,7 @@ Information coming soon.
 
 Tournament Organizer: Let's Collect Brasil  
  Website: [www.letscollect.com.br](http://www.letscollect.com.br/)  
- Email: gprio2013@letscollect.com.br 
+ Email: <a href="mailto:" data-archived-email="gprio2013@letscollect.com.br">gprio2013@letscollect.com.br</a>
 
 **Venue Address**
 

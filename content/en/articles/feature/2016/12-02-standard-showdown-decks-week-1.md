@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-24 01:11:31+00'
   template: drupal
   sha256: a3ae39b7320797f18e35a9aacebe8e31147347db3716a7c189bacf26543a4048
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
+render_recovery: []
 deck_sources:
 - capture_id: 682172
   url: http://magic.wizards.com/en/articles/archive/feature/standard-showdown-decks-week-1-2016-12-02
@@ -79,7 +72,7 @@ The second round of Standard Showdown events is this weekend, but if you need in
 
 [Attune with Aether](https://web.archive.org/web/20161202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) | Art by [Wesley Burt](https://web.archive.org/web/20161202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
-I received a lot of cool decks (you can email standardshowdown@wizards.com to see your deck here next week), but I also received a lot of cool notes from players and stores just saying how much fun the event was. Here are just a few things people wrote while sending in their decklists:
+I received a lot of cool decks (you can email <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a> to see your deck here next week), but I also received a lot of cool notes from players and stores just saying how much fun the event was. Here are just a few things people wrote while sending in their decklists:
 
 "I finished with a 2-1 record, losing to the very fast Black-Red Madness deck. This promotion is really fun, and I can't wait to play again next week!"
 

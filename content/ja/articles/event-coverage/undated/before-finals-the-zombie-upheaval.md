@@ -154,13 +154,6 @@ render_recovery:
   labels:
   - Duress
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcuatt803@occn.zaq.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cuatt803@occn.zaq.ne.jp
-  occurrences: 1
 ---
 オデッセイがスタンダード入りしてはや１月が過ぎました。最強デッキというものが存在せず、スタンダードが非常に面白い時期だと思います。しかし、それでもある程度強いデッキというものは存在するわけで、今回はそのうちのひとつ、青黒をご紹介したいと思います。
 
@@ -230,4 +223,4 @@ Zombie Infestation に代わるフィニッシャーです。 1 マナ重くな�
 ≪ Duress / 強迫 ≫  
  これも序盤の脅威を取り除く手段として用いられます。相手がカウンターデッキの場合には、 Upheaval を打つ直前にこの呪文からしかけるのも良い方法です。汎用性の高い妨害スペルだと思います。
 
-私の記事に関するご意見、ご質問などはこちらへどうぞ　cuatt803@occn.zaq.ne.jp
+私の記事に関するご意見、ご質問などはこちらへどうぞ　<a href="mailto:" data-archived-email="cuatt803@occn.zaq.ne.jp">cuatt803@occn.zaq.ne.jp</a>

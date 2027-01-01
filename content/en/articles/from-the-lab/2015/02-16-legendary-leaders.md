@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hello, my fellow mad scientists! It's time for another edition of From the Lab, and since today is Presidents Day, I'll be building a few decks based on some of *Magic*'s legendary leaders. There have been hundreds of legendary creatures throughout the game's history, so I decided to restrict myself a bit further. Each of today's decks is built around a legend who is the ruler of a nation, or whatever that plane's version of a nation is.
 
@@ -240,4 +233,4 @@ Of course, I couldn't make a [Reaper King](https://web.archive.org/web/201502160
 
 # Time to Step Down
 
-That's all I've got for you today, but be sure to check back next week, when I'll be sharing the results of last week's [poll](/en/articles/from-the-lab/2015/02-09-free-bears) and issuing a challenge for all you creative deck builders out there. Until then, make sure to send any feedback, deck ideas, or any other comments you have to MTGCannon@gmail.com. See ya!
+That's all I've got for you today, but be sure to check back next week, when I'll be sharing the results of last week's [poll](/en/articles/from-the-lab/2015/02-09-free-bears) and issuing a challenge for all you creative deck builders out there. Until then, make sure to send any feedback, deck ideas, or any other comments you have to <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. See ya!

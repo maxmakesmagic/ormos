@@ -842,13 +842,6 @@ render_recovery:
   labels:
   - Aboshan, Cephalid Emperor
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 In my last article series for the Sideboard, I attempted to bring you a chronicle of my efforts to qualify for Pro Tour-Houston. Although I did not qualify, my journey brought me to Houston anyway (let's not even talk about Chicago), where I provided coverage for the Sideboard during the Pro Tour weekend (I will be doing the same in Chicago). I had the opportunity to see the best players in the world as they attempted to Break Open the brand new Extended format. I was excited about trying to qualify for Venice and reviving the series for the current round of Constructed qualifiers. 
 
@@ -1528,4 +1521,4 @@ Courtesy of [Neutral Ground](https://web.archive.org/web/20021211000000/http://w
 
   
 
-See you next week after the PTQ, hopefully with better results — maybe even a better deck. I can be reached for comment, suggestions and the inevitable criticism at brian@fightlikeapes.com. See you somewhere soon!
+See you next week after the PTQ, hopefully with better results — maybe even a better deck. I can be reached for comment, suggestions and the inevitable criticism at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>. See you somewhere soon!

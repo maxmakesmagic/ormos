@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-01-18 17:59:15+00'
   template: drupal
   sha256: b57fb6db32d4dff3e87aaca5c968a7a375ae5dac994f551ca2f0a3e363222517
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@gordianknotgames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gpprizes@gordianknotgames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpprizes@gordianknotgames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/0b/db/0bdb6b65d6ec3f2c44a659393809e1b71f4f549fcebbbdffc9dd5824f5d2d43a.jpg)**Information**
 
@@ -297,9 +283,9 @@ The underground line serving this area is U2 and the closest station is Krieau.
 ### Contact Information
 
 Tournament Organizer: [Gordian Knot Games Ltd](http://www.gordianknotgames.co.uk/magicgrandprix.html)  
- Email: info@gordianknotgames.co.uk  
+ Email: <a href="mailto:" data-archived-email="info@gordianknotgames.co.uk">info@gordianknotgames.co.uk</a>\
  Phone: +441474 770030  
- To supply prize payout information: gpprizes@gordianknotgames.co.uk 
+ To supply prize payout information: <a href="mailto:" data-archived-email="gpprizes@gordianknotgames.co.uk">gpprizes@gordianknotgames.co.uk</a>
 
 **Tournament Location**  
 

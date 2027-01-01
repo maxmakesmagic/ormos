@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:18:38+00'
   template: contentful
   sha256: 65d5460869f421ad264e11ebac2489467c2e0513ed1800e24628872cc12ef7cc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I have many responsibilities as Head Designer, but one of my most important ones is looking to the future. *Magic* is going to keep evolving, so I have to stay on top of where the game can evolve. I thought it might be fun today to talk about what areas show the most promise for the future. Note that I'm not going to give away anything we might be doing, but rather I want to talk in bigger terms about the most robust areas of future design.
 
@@ -207,7 +200,7 @@ This final category consists of designs where you take your theme and push it to
 
 What I've talked about today are not the only areas for potential growth, just the ones we've spent the most time thinking about. I always like to think back to when I started working on *Magic* and ask myself what I would have thought of many of the advancements we've made. So much of what we've done would have seemed completely crazy to me, which means that as *Magic* grows and adapts, so too must its designers. As I always say, I think *Magic* is going to outlive me, and I don't expect for it ever to stop adapting and growing, so today's column is just a tiny peek into the many places the game could go.
 
-I hope you enjoyed this glance into the future and, as always, I'm eager to hear your thoughts on it. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed this glance into the future and, as always, I'm eager to hear your thoughts on it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for a repeat article to which I felt compelled to return.
 

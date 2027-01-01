@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:12:04+00'
   template: contentful
   sha256: 0d8284d6164c6b8147c9dcf0ec30e98b140f23be27f1574a7ba1306e0ac4419d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 There's a convention held once a year called the Game Developers Conference, which is the largest convention in the world on the creation of games. True, it tends to focus on video games, but analog games get a little representation. In fact, this year I was one of those representatives. I gave a speech about the many lessons I've learned during the 20 years I've spent designing the same game. If you would like to see my speech in actual speech form, you can click on the video below and watch it (it's about an hour long), but if you're the kind of person who prefers reading over listening (or you just don't have an hour to spare), I'm going to turn my speech into a three-part column. I hope you enjoy it.
 
@@ -221,7 +214,7 @@ That means no matter how good a scene is, if it's not serving the movie, it has 
 
 # Six Down, Fourteen to Go
 
-That's all the time I have for today. I'm very proud of this talk, so if you have any feedback about it or how it's being adapted in this article, I'd love to hear from you. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I'm very proud of this talk, so if you have any feedback about it or how it's being adapted in this article, I'd love to hear from you. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

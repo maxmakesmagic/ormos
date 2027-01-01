@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:41:46+00'
   template: contentful
   sha256: 0b2f93e6652d2c43c94a8b7fe7470f0325d54ef76e6b24f71d68dbe35a402a86
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Today I'm going to talk about the impact of rarity on design. There are four main rarities (common, uncommon, rare, and mythic rare) and each one has different needs when it comes to design. I'm going to walk through each of the four rarities and explain what makes a card fit in that rarity.
 
@@ -358,7 +351,7 @@ Here are effects that don't tend to start until mythic rare:
 
 # Uncommonly Fun
 
-I'm hoping today's column gives a little better insight into what we look for in each rarity. As always, I'm interested in hearing any feedback you have on today's column or on how R&D looks at rarity. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I'm hoping today's column gives a little better insight into what we look for in each rarity. As always, I'm interested in hearing any feedback you have on today's column or on how R&D looks at rarity. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll talk about what I learned from grading 94 design tests for the *Great Designer Search 3*.
 

@@ -90,13 +90,6 @@ render_recovery:
   labels:
   - Planar Portal
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            editor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -142,4 +135,4 @@ Le domande che si pongono gli abitanti di Mirrodin sono le stesse che quasi tutt
 
 * * *
 
-*Invia domande e commenti a editor@wizards.com.*
+*Invia domande e commenti a <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

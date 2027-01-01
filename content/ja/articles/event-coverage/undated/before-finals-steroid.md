@@ -175,13 +175,6 @@ render_recovery:
   labels:
   - Barbarian Ring
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcuatt803@occn.zaq.ne.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cuatt803@occn.zaq.ne.jp
-  occurrences: 1
 ---
 今回ご紹介するのは大本命のステロイド。序盤のマナ加速から始まって、次々とクリーチャーを出し、相手を圧殺するデッキです。ファイナル予選にこのデッキで参加される方も多いでしょう。
 
@@ -277,4 +270,4 @@ Kavu Titan は大抵の場合、ただの 2 / 2 ですが、同型デッキと�
 以上が代表的なステロイドの構成です。  
  次回はもう一つの勢力、対立デッキをご紹介したいと思います。
 
-私の記事に関するご意見、ご質問などはこちらへどうぞ　cuatt803@occn.zaq.ne.jp.
+私の記事に関するご意見、ご質問などはこちらへどうぞ　<a href="mailto:" data-archived-email="cuatt803@occn.zaq.ne.jp">cuatt803@occn.zaq.ne.jp</a>.

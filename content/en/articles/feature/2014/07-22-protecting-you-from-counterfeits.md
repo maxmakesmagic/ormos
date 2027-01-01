@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-09-04 18:46:24+00'
   template: drupal
   sha256: db11f9baec7c42987c7a436d6f827259d52f06c354e950d6a76517724fc5abef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:investigations@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - investigations@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Late last year, players started reporting pockets of counterfeit *Magic: The Gathering* cards entering circulation. Safeguarding the integrity of the game is something Wizards of the Coast takes extremely seriously, so we immediately launched a series of comprehensive, globe-spanning investigations. We recognize this is an issue the player community also deeply cares about, but we were unable to comment while certain aspects of the investigation were pending. Today, we are happy to finally be able to share some of our recent accomplishments with you.
 
@@ -87,4 +80,4 @@ Recognizing the possibility that unscrupulous individuals may try to take unfair
 
 We want to remind players to be diligent in protecting themselves and their collections. Trade with people you trust, closely examine highly sought-after cards, and remember the time-tested rule that if a deal is too good to be true, it probably isn't legitimate.
 
-Finally, our sincere thanks to all of the players and retailers who assisted with the investigations noted above. We encourage anyone with information about counterfeit *Magic* cards to alert local law enforcement officials or contact us at any time at investigations@wizards.com.
+Finally, our sincere thanks to all of the players and retailers who assisted with the investigations noted above. We encourage anyone with information about counterfeit *Magic* cards to alert local law enforcement officials or contact us at any time at <a href="mailto:" data-archived-email="investigations@wizards.com">investigations@wizards.com</a>.

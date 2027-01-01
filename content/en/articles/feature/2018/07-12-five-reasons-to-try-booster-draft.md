@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:45+00'
   template: contentful
   sha256: 678559a00c65c037b61d338d906bc961f35f0cbe090c978d6b1323add2aa0a30
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Seventeen years ago, I was eleven years old and on the hunt for some booster packs. My mom called around one Friday afternoon trying to find a game shop near the small town where I lived. Somewhere that had the *Magic* cards I so needed.
 
@@ -170,7 +163,7 @@ Three quick tips if you're trying it for your first time:
 
 Looking for additional tips on Booster Draft? I strongly recommend [this article](/en/articles/feature/2015/08-03-the-basics-of-booster-draft) by *Magic* pro player Reid Duke, which covers a lot of the basics to drafting.
 
-Have any additional questions? Feel free to message me and ask! You can reach me on [Twitter](https://twitter.com/gavinverhey), [Tumblr](http://gavinverhey.tumblr.com/), or via email at Beyondbasicsmagic@gmail.com.
+Have any additional questions? Feel free to message me and ask! You can reach me on [Twitter](https://twitter.com/gavinverhey), [Tumblr](http://gavinverhey.tumblr.com/), or via email at <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">Beyondbasicsmagic@gmail.com</a>.
 
 Have fun drafting—and may you, too, reflect fondly on your first draft after many years.
 

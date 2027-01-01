@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:45+00'
   template: contentful
   sha256: 8aedf094950db14532356adacbc3abd998f246f26975f094006626ac97db44f8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - via email
-  occurrences: 1
+render_recovery: []
 ---
 Before *Unhinged* came out, I wrote an article called "[Get It?](/en/articles/feature/2004/08-16-get-it)" talking about many of the jokes in *Unglued* that people might have missed. As *Unstable* is on its way, I decided it was time to write a "Get It?" article for *Unhinged*. There were a lot of jokes to talk about, so last week was [Part 1](/en/articles/makingmagic/2017/08-14-get-it-unhinged-edition-part-1) and this week is Part 2. That said, on with the jokes.
 
@@ -374,7 +367,7 @@ This card was inspired by the *Arabian Nights* card [City in a Bottle](https://w
 
 # Reaching the Punchline
 
-That's all the time I had for today. I hope you enjoyed the jaunt through *Unhinged* last week and today. If you can't tell, I'm excited for you all to see all the jokes of *Unstable*, but we're still going to have to wait a few months. If you have any feedback on today's column or *Unhinged* or the *Un*\- sets in general, you can write to me via email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I had for today. I hope you enjoyed the jaunt through *Unhinged* last week and today. If you can't tell, I'm excited for you all to see all the jokes of *Unstable*, but we're still going to have to wait a few months. If you have any feedback on today's column or *Unhinged* or the *Un*\- sets in general, you can write to me <a href="mailto:" data-archived-email="making.magic@hotmail.com">via email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the State of Design 2017.
 

@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-08-31 08:14:55+00'
   template: aspx
   sha256: aceb0cfe427697c44ba66f9149b99d0db39d282feee1cee4eb5e41e3be98a167
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ti@cardshop-fireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ti@cardshop-fireball.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpkit13/gp_Kitakyushu_wide.jpg) 
 
@@ -272,7 +265,7 @@ Kitakyūshū is located on the southern island of Kyūshū, reachable by Shinkan
 ### Contact Information
 
 Tournament Organizer: Tsuyoshi Ikeda  
- Email: ti@cardshop-fireball.com
+ Email: <a href="mailto:" data-archived-email="ti@cardshop-fireball.com">ti@cardshop-fireball.com</a>
 
 **Venue Address**
 

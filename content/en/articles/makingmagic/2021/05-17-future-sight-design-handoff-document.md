@@ -85,13 +85,6 @@ archive_source:
   template: contentful
   sha256: 1776feae24cadc60ab0a3660c575e1d703ef549e07911e2ca4b169eb5768f224
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -622,7 +615,7 @@ As you can see, we had some idea where the future was heading and made a lot of 
 
 * * *
 
-I hope you enjoyed looking back at *Future Sight*. As always, I'm eager to hear your feedback on any of the things I talked about today. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed looking back at *Future Sight*. As always, I'm eager to hear your feedback on any of the things I talked about today. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as *Modern Horizons 2* previews begin (with preview cards that I'm very excited to share with you).
 

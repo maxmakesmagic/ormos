@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2004-09-19 18:15:43+00'
   template: classic_asp
   sha256: c2c324c0c2f5063fb881d3b466f15fbad20a3e2b751dcceab92bddafbdd1cc87
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ロン・フォスター
-  occurrences: 1
+render_recovery: []
 ---
 バイ（不戦勝）は次の条件に基づいて計算されます：
 
@@ -62,4 +55,4 @@ render_recovery:
 
 <table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-3">A-B</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-june-september-2004-season-3">C-D</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-april-2003-season">E-G</a></td>&#10;<td><a href="https://web.archive.org/web/20040919105615/http://www.wizards.com/default.asp?x=grandprix/byes/apla4">H-J</a></td>&#10;<td><a href="https://web.archive.org/web/20040919110214/http://www.wizards.com/default.asp?x=grandprix/byes/apla5">K-L</a></td>&#10;</tr>&#10;<tr><td><a href="https://web.archive.org/web/20040919105534/http://www.wizards.com/default.asp?x=grandprix/byes/apla6">M-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-6">O-R</a></td>&#10;<td><a href="https://web.archive.org/web/20040604115556/http://www.wizards.com/default.asp?x=grandprix/byes/apla8">S</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season">T-V</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season-2">W-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-バイについてのご質問は、ロン・フォスター（日本組織化プレイマネージャー）までご連絡ください。
+バイについてのご質問は、<a href="mailto:" data-archived-email="ron.foster@wizards.com">ロン・フォスター</a>（日本組織化プレイマネージャー）までご連絡ください。

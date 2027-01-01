@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:37+00'
   template: contentful
   sha256: 90bc3db696f9f8cfee88bb2c25a888dd34c59b383db1f1e5265a84b8865b5fb7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 It's the start of *Ravnica Allegiance* previews. So, I'm going to walk you through the set's design and show off some cards (including the completion of a number of cycles you're already aware of). The one thing I'm going to do a little differently from past preview articles is go a little more in depth on some of the mechanics that we didn't end up using. In the past, I've always been a bit shy in talking about mechanics we didn't use out of a concern that they might seem less exciting if we ever do them later, but through a bunch of interactions on my blog, I've come around to the idea that you'll still be excited by a mechanic even if you've heard about it before. The futureshifted cards from *Future Sight*, for example, were us telegraphing future mechanics, and that only made all of you want to see them in print even more. By being a bit more open, I'll be able to let you have a better glimpse into our behind-the-scenes processes. That said, on with the article.
 
@@ -175,7 +168,7 @@ Finally, afterlife played nicely with the guilds overlapping it. Rakdos liked ha
 
 # Guild to Order
 
-That's all the time I have for today. I'll get to the other three guilds (Gruul, Rakdos, and Azorius) next week. (Hopefully, the title gave you a clue this was going to happen.) As always, I'm eager to hear your feedback either on today's column or any of the guilds or mechanics I discussed. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I'll get to the other three guilds (Gruul, Rakdos, and Azorius) next week. (Hopefully, the title gave you a clue this was going to happen.) As always, I'm eager to hear your feedback either on today's column or any of the guilds or mechanics I discussed. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part two.
 

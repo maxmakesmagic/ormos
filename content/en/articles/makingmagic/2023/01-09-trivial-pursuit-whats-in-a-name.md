@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: ce71eb99fc4e094be71309bdd05f638e71f0db757191178253479d183709ae68
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -520,7 +513,7 @@ Now it's time to add up your correct answers and see how you did:
 *   **18–19 Correct**: You have mad *Magic* trivia skills.
 *   **20 Correct**: I bow down to you.
 
-I hope you enjoyed today's trivia questions. As always, I'm eager to hear your thoughts on today's column or *Magic* trivia in general. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed today's trivia questions. As always, I'm eager to hear your thoughts on today's column or *Magic* trivia in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when previews begin for *Phyrexia: All Will Be One*.
 

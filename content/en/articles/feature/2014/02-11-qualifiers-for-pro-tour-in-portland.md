@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2022-07-04 20:35:51+00'
   template: drupal
   sha256: 0b61c09c8abfab1a15302b45427a4ec37ebeb822b30341be289353593bec797d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: 'mailto:PTQfeedback@wizards.com?subject=PTQ%20feedback&body=Where%20did%20you%20play?%20(City/State/Country)%0AWhat%20was%20the%20date%20of%20the%20event?%0AFeedback:'
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - click here
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/74/7f/747f5c26a47df63e168ee241f7c449334035993c7f42c661d5f0ce9747cb84aa.jpg)
 
@@ -75,7 +68,7 @@ If you have won a Qualifier for Pro Tour ***Magic** 2015*, information about you
 
 **Tell us about your PTQ!**
 
-Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please click here and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
+Your input is critical to help us improve the quality of our events! We therefore want to give you the opportunity to let us know about your Pro Tour Qualifier experience. Please <a href="mailto:" data-archived-email="PTQfeedback@wizards.com?subject=PTQ%20feedback&amp;body=Where%20did%20you%20play?%20(City/State/Country)%0AWhat%20was%20the%20date%20of%20the%20event?%0AFeedback:">click here</a> and provide us with the date and location of the event(s) you participated in and a brief description of your experience.
 
 Your feedback is very valuable, thank you in advance for your time!
 

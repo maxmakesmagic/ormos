@@ -48,14 +48,7 @@ archive_source:
   captured_at: '2015-08-18 09:52:09+00'
   template: drupal
   sha256: dea27085218578700e21fdc580a413799ba12184a9492e2660ede22b7ef815ef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Are you good enough to defeat some of the best players in Magic and be crowned the 2013 Magic Online Champion? The 2013 Magic Online Championship Series is full of fun, prizes, and of course, the ultimate goal to claim one of the sixteen invitations to the 2013 Magic Online Championship where you will battle for your share of a prize pool of $116,000 USD.
 
@@ -199,7 +192,7 @@ Please Note: Limited format events (booster draft and sealed deck) will use Phan
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2013 Magic Online Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2013 Magic Online Championship and verify your personal information.
 
 MAGIC ONLINE CHAMPIONSHIP SERIES PLAYER OF THE YEAR CHAMPIONSHIP DETAILS    
 *START TIME:* Saturday, December 14, 2013, at 11:00 AM PST (19:00 UTC).  

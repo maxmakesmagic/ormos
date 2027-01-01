@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-05 19:44:47+00'
   template: drupal
   sha256: b73ad6c801021620fa382b5d6d464fab043be9aadca0f7cf93f93620b3b45124
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:investigations@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - investigations@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 We are incredibly proud of the *Magic* community and the tremendous good it does in people's lives. *Magic* is a game meant to bring people together—it's right there in the name "The Gathering." Our community is filled with stories of lifelong friendships and bonds forged through tapping lands, casting spells, and swinging in with everything for the win.
 
@@ -93,7 +86,7 @@ We all have a hand in maintaining our community, and it's going to take a concer
 
 *   If you witness harassment or bullying at a *Magic* tournament, report that behavior to the tournament organizer. If you're uncomfortable reporting it to a tournament organizer, you can always contact Wizards.
 *   If you witness harassment or bullying on *Magic Online*, or otherwise observe a violation of the *Magic Online* Code of Conduct, you can right-click on the player's username and select Block. Doing so will prevent that player from talking to you, but will also prompt you to leave a report within the *Magic Online* client for our conduct team to review. If you forget or want to leave a report after the fact, you can do so by contacting [Customer Support](http://wizards.custhelp.com/).
-*   And of course, you can always email investigations@wizards.com or contact [Customer Support](https://wizards.custhelp.com/) directly to report any violations of our Code of Conduct.
+*   And of course, you can always email <a href="mailto:" data-archived-email="investigations@wizards.com">investigations@wizards.com</a> or contact [Customer Support](https://wizards.custhelp.com/) directly to report any violations of our Code of Conduct.
 
 **Sometimes, insults and abusive speech can escalate into more serious forms of harassment and bullying. If you receive threats or feel unsafe in any situation, report it to your local enforcement agency.**
 

@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-01-25 22:43:50+00'
   template: drupal
   sha256: f9b169e7db645ce11d118ee5f5c315aeae72319269964d1a9ae3d01d418f0e50
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jftavira@yahoo.es
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jftavira@yahoo.es
-  occurrences: 1
+render_recovery: []
 ---
 Con cien cañones por banda, viento en popa, a toda vela, así van los jugadores españoles en el Pro-Tour Barcelona.
 
@@ -88,4 +81,4 @@ Por cierto si os preguntáis que ha sido de mi examen de Level 3 la respuesta es
 Hasta la final (seguro que entre dos españoles ;-)
 
 Juan F. Tavira  
-jftavira@yahoo.es
+<a href="mailto:" data-archived-email="jftavira@yahoo.es">jftavira@yahoo.es</a>

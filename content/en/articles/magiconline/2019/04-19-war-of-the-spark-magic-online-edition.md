@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-22 21:07:31+00'
   template: drupal
   sha256: 74e0aa050a4336dfdb24d6ccd526bd217b01c6574fe795acb05cd5129f7f06e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 A war is raging across Ravnica, and Bolas has reached his endgame. For those of us not on Ravnica, this war is one of the most anticipated sets of all time, and it's coming to *Magic Online* next Thursday, April 25. If you haven't checked out the set yet, you can do that at the [Card Image Gallery](https://web.archive.org/web/20190419000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/war-spark).
 
@@ -121,7 +114,7 @@ Here's the dialog to create an Open Play match. You'll note that we've moved ver
 
 Note that the navigation bar at the top of the window still has the old Play Lobby button present, but that's only while we work on it. Once this Play Lobby is done, it'll be removed in favor of just the Constructed and Limited buttons.
 
-We're excited to be close to a point where you can all kick the tires and try it out yourselves. We plan on starting a public Beta of the new Play Lobby in a few weeks, so if you're part of the Beta, you'll be able to log in, check it out, and give us feedback. And if you're *not* already part of the Beta, but want to help us test the new Play Lobby, you can always [apply to join](https://web.archive.org/web/20190419000000/https://mtgo-support.wizards.com/hc/en-us/articles/360000941903-Magic-Online-Closed-Beta-Requirements) before the Play Lobby testing begins and be one of the first to get to use the new UX. We'd love to hear what you all think on the beta forums or at MagicOnlineFeedback@wizards.com!
+We're excited to be close to a point where you can all kick the tires and try it out yourselves. We plan on starting a public Beta of the new Play Lobby in a few weeks, so if you're part of the Beta, you'll be able to log in, check it out, and give us feedback. And if you're *not* already part of the Beta, but want to help us test the new Play Lobby, you can always [apply to join](https://web.archive.org/web/20190419000000/https://mtgo-support.wizards.com/hc/en-us/articles/360000941903-Magic-Online-Closed-Beta-Requirements) before the Play Lobby testing begins and be one of the first to get to use the new UX. We'd love to hear what you all think on the beta forums or at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>!
 
 # League Details
 

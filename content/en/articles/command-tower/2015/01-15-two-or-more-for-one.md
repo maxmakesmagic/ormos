@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Are you ready for your *Fate Reforged* Prerelease? I plan to have a blast catching up with a friend driving in from an hour away just to play some *Magic*, although to keep it fair it's a 45-minute drive for me.
 
@@ -674,7 +667,7 @@ One of the longstanding "rules" of Commander is that cards are available to use 
 
 This week's question is going after just that: **Which card(s), other than a legendary creature, do you want to open for Commander in** [***Fate Reforged***](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%22Fate%20Reforged%22%5D&type=+!%5Blegendary%5D)**?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300 word limit to explain card(s) and deck it's for
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

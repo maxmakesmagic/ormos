@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2004-11-13 19:05:59+00'
   template: classic_asp
   sha256: 523daf794a4c4cf18c31b96a88a1c9956f5c9e2fd1634a1ec85c6cd0d0064fa4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -107,4 +100,4 @@ Reported by Javier I. EspaÃƒÂ±a, Rosario, Argentina:
 
 "Guido Paesani was playing against Rory Delgado. Rory had just attacked Guido with his Iridescent Angel and a bunch of other creatures, Guido had only a Springing Tiger and he decided not to block any of them leaving him at 2 life. Rory was all tapped out and Guido had 0 cards in his hand, 10 lands and a Springing Tiger. He drew a Time Stretch, cast it and attacked leaving Rory at 17 (yes, he was at 20 life!). Then in his first extra turn he drew an Anarchist! He cast it and got back the Time Stretch, then attaked another time with his Tiger leaving Rory at 14. On his second extra turn he cast Time Stretch again to get another 2 turns and attacked for 5, leaving Rory at 9 and killing him in his fourth extra turn!"
 
-Got an interesting news story, comment, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

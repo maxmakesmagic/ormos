@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 5759a601eb56366ef0cdf196a3089091908150af0f2006f11ee631d82294d033
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -168,4 +161,4 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Chain Links Events](http://kualalumpur.clevents.com/)  
-**Email:** info@cl-consultations.com
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>

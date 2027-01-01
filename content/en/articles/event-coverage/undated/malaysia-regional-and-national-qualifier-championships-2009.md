@@ -34,42 +34,7 @@ archive_source:
   captured_at: '2009-06-01 21:37:05+00'
   template: aspx
   sha256: 15aa3a89525c4455801d7b53a6b9e743521f2276d30d2b013e0ea0bfa835c482
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ccgorganizer@myjaring.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:terence_lee13@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:emagiccorner@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jimmyhws@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ntneko@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -109,4 +74,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>Event </td>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Malaysia </td>&#10;    <td>Michael Toh</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Manawerz Trading<br>1-008, Millenium Square, Dataran Millenium PJ, 98</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Malaysia </td>&#10;    <td>Terence Lee</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Twenty Twenty Book Centre<br>488B-4-44 Fourth Floor,One Stop Point</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Malaysia </td>&#10;    <td>Hock Tai Yong</td>&#10;    <td>Sunday May 17</td>&#10;    <td>E-Magic Corner Sibu<br>2nd Flr, No.13, Pusat Tanahwang</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Malaysia </td>&#10;    <td>Michael Toh</td>&#10;    <td>Sunday June 14</td>&#10;    <td>Manawerz Trading<br>1-008, Millenium Square, Dataran Millenium PJ, 98</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Malaysia </td>&#10;    <td>JIMMY Houng Wei Siong</td>&#10;    <td>Sunday June 14</td>&#10;    <td>J-Connect<br>lot 1815,blk E, jalan jee foh 6, krokop, miri, sarawak</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Malaysia </td>&#10;    <td>Wearn Ee Chong</td>&#10;    <td>Sunday June 21</td>&#10;    <td>Game Vault<br>Jalan Medan Ipoh 6 Bandar Baru Medan Ipoh</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>Event </td>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Malaysia </td>&#10;    <td>Michael Toh</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Manawerz Trading<br>1-008, Millenium Square, Dataran Millenium PJ, 98</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ccgorganizer@myjaring.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Malaysia </td>&#10;    <td>Terence Lee</td>&#10;    <td>Sunday May 17</td>&#10;    <td>Twenty Twenty Book Centre<br>488B-4-44 Fourth Floor,One Stop Point</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="terence_lee13@yahoo.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Regional</td>&#10;    <td>Malaysia </td>&#10;    <td>Hock Tai Yong</td>&#10;    <td>Sunday May 17</td>&#10;    <td>E-Magic Corner Sibu<br>2nd Flr, No.13, Pusat Tanahwang</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="emagiccorner@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Malaysia </td>&#10;    <td>Michael Toh</td>&#10;    <td>Sunday June 14</td>&#10;    <td>Manawerz Trading<br>1-008, Millenium Square, Dataran Millenium PJ, 98</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ccgorganizer@myjaring.net">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Malaysia </td>&#10;    <td>JIMMY Houng Wei Siong</td>&#10;    <td>Sunday June 14</td>&#10;    <td>J-Connect<br>lot 1815,blk E, jalan jee foh 6, krokop, miri, sarawak</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jimmyhws@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>National Qualifier</td>&#10;    <td>Malaysia </td>&#10;    <td>Wearn Ee Chong</td>&#10;    <td>Sunday June 21</td>&#10;    <td>Game Vault<br>Jalan Medan Ipoh 6 Bandar Baru Medan Ipoh</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="ntneko@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

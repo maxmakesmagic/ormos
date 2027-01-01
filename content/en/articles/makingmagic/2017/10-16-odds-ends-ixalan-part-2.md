@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:32+00'
   template: contentful
   sha256: 67c45ca185bb40159ea429480a1219bcfa18c111e74b985406017b4bb546d2b5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - send me an email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2017/10-09-odds-ends-ixalan-part-1) I started my mailbag column about *Ixalan*. There were so many great questions that today I'm answering more in Part 2.
 
@@ -267,7 +260,7 @@ Four, double-faced cards present some logistical issues to players. Yes, we're w
 
 # Time's Up
 
-That's all the time I have for today. I want to thank everyone who sent in a question. You all sent in so many (and good ones too), I couldn't get to them all. As always though, I'm eager to hear your feedback on my answers. So, if you have anything to say about what I said, you can send me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I want to thank everyone who sent in a question. You all sent in so many (and good ones too), I couldn't get to them all. As always though, I'm eager to hear your feedback on my answers. So, if you have anything to say about what I said, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">send me an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll finally share the big changes that have gone on behind the scenes in R&D.
 

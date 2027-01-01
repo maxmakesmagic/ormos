@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-10-19 20:52:57+00'
   template: drupal
   sha256: 96d5db1c62c1073a45901f583df7722dd354954fabced8b06d4655258ea39714
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 On Saturday at SDCC, [Mark Rosewater went into a ton of changes rolling out with *Throne of Eldraine*](/en/articles/makingmagic/2019/07-21-project-booster-fun). Collector Boosters! Showcase Frames! A brand-new Plane! Oh, my!
 
@@ -209,7 +202,7 @@ Oh, and speaking of Commander, who's ready for *Commander (2019 Edition)* previe
 Talk with you all soon!
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com  
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
  Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
  Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
  Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)

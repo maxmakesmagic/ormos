@@ -58,58 +58,9 @@ archive_source:
   captured_at: '2021-10-28 18:38:55+00'
   template: drupal
   sha256: 34ae7d4939a38080bed056c7599509b58285b418072018e5642c434d2119ab84
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@magicmon.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Njsephton@blueyonder.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:kbrophy@iol.ie
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:gary.campbell1@btconnect.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@theplaceforgames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ravnica@thegameslcub.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ioanllwyd@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
-<table id="generic_table"><tbody><tr><td>Date</td><td>Location</td><td>Organier</td><td>3rd Round Byes</td><td>Contact Tel</td><td>Email</td><td>Website</td></tr><tr><td>25/02/2006</td><td>Belfast</td><td>Magicmon</td><td>One</td><td>-----</td><td><a>Email</a></td><td><a href="http://www.magicmon.co.uk/">Website</a></td></tr><tr><td>18/02/2006</td><td>Bradford</td><td>Nick Sephton</td><td>One</td><td>07974 310551</td><td><a>Email</a></td><td><a href="http://www.bradfordmagic.co.uk/">Website</a></td></tr><tr><td>05/03/2006</td><td>Cardiff</td><td>Cardiff Games </td><td>One</td><td>02920 343818</td><td>-----</td><td><a href="https://web.archive.org/web/20060215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.cardiffgames.co.uk%20">Website</a></td></tr><tr><td>25/02/2005</td><td>Dublin</td><td>Jim Brophy</td><td>One</td><td>00 353 86 262 3952</td><td><a>Email</a></td><td>-----</td></tr><tr><td>11/03/2006</td><td>Dundee</td><td>Highlander Games</td><td>One</td><td>01382 666 315</td><td><a>Email</a></td><td>-----</td></tr><tr><td>12/02/2006</td><td>High Wycombe</td><td>The Place for Games Ltd</td><td>One</td><td>01844 355730</td><td><a>Email</a></td><td><a href="http://www.theplaceforgames.com/">Website</a></td></tr><tr><td>18/02/2006</td><td>London</td><td>The Games Club</td><td>One</td><td>07958 224 084</td><td><a>Email</a></td><td><a href="http://www.thegamesclub.org/">Website</a></td></tr><tr><td>25/02/2006</td><td>Swansea</td><td>Ioan Lwyd</td><td>One</td><td>07779 968 168</td><td><a>Email</a></td><td>-----</td></tr></tbody></table>
+<table id="generic_table"><tbody><tr><td>Date</td><td>Location</td><td>Organier</td><td>3rd Round Byes</td><td>Contact Tel</td><td>Email</td><td>Website</td></tr><tr><td>25/02/2006</td><td>Belfast</td><td>Magicmon</td><td>One</td><td>-----</td><td><a href="mailto:" data-archived-email="events@magicmon.co.uk">Email</a></td><td><a href="http://www.magicmon.co.uk/">Website</a></td></tr><tr><td>18/02/2006</td><td>Bradford</td><td>Nick Sephton</td><td>One</td><td>07974 310551</td><td><a href="mailto:" data-archived-email="Njsephton@blueyonder.co.uk">Email</a></td><td><a href="http://www.bradfordmagic.co.uk/">Website</a></td></tr><tr><td>05/03/2006</td><td>Cardiff</td><td>Cardiff Games </td><td>One</td><td>02920 343818</td><td>-----</td><td><a href="https://web.archive.org/web/20060215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=www.cardiffgames.co.uk%20">Website</a></td></tr><tr><td>25/02/2005</td><td>Dublin</td><td>Jim Brophy</td><td>One</td><td>00 353 86 262 3952</td><td><a href="mailto:" data-archived-email="kbrophy@iol.ie">Email</a></td><td>-----</td></tr><tr><td>11/03/2006</td><td>Dundee</td><td>Highlander Games</td><td>One</td><td>01382 666 315</td><td><a href="mailto:" data-archived-email="gary.campbell1@btconnect.com">Email</a></td><td>-----</td></tr><tr><td>12/02/2006</td><td>High Wycombe</td><td>The Place for Games Ltd</td><td>One</td><td>01844 355730</td><td><a href="mailto:" data-archived-email="info@theplaceforgames.com">Email</a></td><td><a href="http://www.theplaceforgames.com/">Website</a></td></tr><tr><td>18/02/2006</td><td>London</td><td>The Games Club</td><td>One</td><td>07958 224 084</td><td><a href="mailto:" data-archived-email="ravnica@thegameslcub.org">Email</a></td><td><a href="http://www.thegamesclub.org/">Website</a></td></tr><tr><td>25/02/2006</td><td>Swansea</td><td>Ioan Lwyd</td><td>One</td><td>07779 968 168</td><td><a href="mailto:" data-archived-email="ioanllwyd@hotmail.com">Email</a></td><td>-----</td></tr></tbody></table>
 
   
 

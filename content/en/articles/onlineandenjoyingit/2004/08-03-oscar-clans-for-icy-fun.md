@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-01-24 12:21:10+00'
   template: drupal
   sha256: 8662645a1b647c6fd61c555c7e4dad7397075a335c054a401821f6da1c92e3a2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:name@onlyhell.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - name@onlyhell.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -181,7 +174,7 @@ By contrast, *The Legendary Dragons Realm* is a bit more my age and laid back. T
 
 What impressed me the most about the people I talked with is how much their clans mean to them. Darklord01111111 proudly proclaimed his clan, *The Unholy Warriors*, to be the best, “because we're all koo down to earth guys and we kick. :-) These guys are like my brothers.”
 
-*OHWFYV* not only has their own MTGO chat room and website with message boards and email addresses (name@onlyhell.com), they also use “Teamspeak” software to communicate by voice. Several members have driven hours to meet in “real life” and there is talk of a clan vacation in the works.
+*OHWFYV* not only has their own MTGO chat room and website with message boards and email addresses (<a href="mailto:" data-archived-email="name@onlyhell.com">name@onlyhell.com</a>), they also use “Teamspeak” software to communicate by voice. Several members have driven hours to meet in “real life” and there is talk of a clan vacation in the works.
 
 Sax says his clan involvement has gone down somewhat as he spends more time in the /join bbs room. “The BBS functions as a 100 person clan that is not-exclusive of other clans. It provides a larger community base.” Nevertheless, Sax says his clan is an important part of his online identity. “As part of Survivor **Magic** I had the option of joining Vulshok Tribe clan, but declined. My clan membership isn't something I'd give up easily... even temporarily.”
 

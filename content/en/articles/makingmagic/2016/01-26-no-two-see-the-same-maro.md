@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:02:42+00'
   template: contentful
   sha256: 2bf15bee25f68d4eb17f15dc9b0ab9f5e1e254fda0fd05e6a083cb13efdf2a7f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 My main role is as Head Designer for *Magic*, but I do have a secondary job. I produce a lot of content about *Magic* and game design. A *lot* of content. In fact, I currently produce a million words per year. (It still shocks me when I say that aloud.) So I thought for today's column I would walk through the many different things I do. I'll explain the history of how each started, and then talk a bit about what that aspect has to offer a *Magic* fan.
 
@@ -290,7 +283,7 @@ There was a lot of information in today's column, so here's the abridged version
 
 In just under five thousand words, those are all the different things I'm up to. If you enjoy this column and would like to see some of the other stuff I do, please check out any of the above that you think you might enjoy.
 
-That's all I have for today. As always, I'd love feedback through email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). If you have any suggestions for how I can improve any of the things I listed today, please let me know. A lot of what I do now was based on suggestions from fans like you—or possibly you yourself!
+That's all I have for today. As always, I'd love feedback through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). If you have any suggestions for how I can improve any of the things I listed today, please let me know. A lot of what I do now was based on suggestions from fans like you—or possibly you yourself!
 
 Join me next week when I do a mailbag column all about *Oath of the Gatewatch*.
 

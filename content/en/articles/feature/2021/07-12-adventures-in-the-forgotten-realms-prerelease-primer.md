@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:58:45+00'
   template: contentful
   sha256: 0e5425f9e0a5a99bef07adef7d485d747dc522bfa87d266306621b71d64bcc4f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It's time for a combination years in the making: *Magic*. *Dungeons & Dragons*. One epic experience.
 
@@ -245,12 +238,12 @@ Dungeons? Dice rolling? What's going on here?! Learn how the mechanics of the se
 
 In my entire time playing *Magic*, a crossover like this has been one of our most requested sets—and it's finally happening. Our love of *Magic* and D&D together have really created something special here, and I hope you have a blast with it.
 
-If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to BeyondBasicsMagic@gmail.com. I'd be happy to hear from you!
+If you have any questions at all, feel free to hit me up on Twitter, Tumblr, Instagram, TikTok, YouTube, or even by sending an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>. I'd be happy to hear from you!
 
 I hope you've enjoyed *Adventures in the Forgotten Realms* previews, and whenever and however you play with the set: have fun! It's a set really like none other.
 
 Gavin  
-Email: BeyondBasicsMagic@gmail.com  
+Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>\
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  

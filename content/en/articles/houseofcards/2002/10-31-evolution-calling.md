@@ -827,13 +827,6 @@ render_recovery:
   labels:
   - Deep Analysis
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thouseofcards@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcards@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -967,4 +960,4 @@ Have fun, and . . . Evolve!
 
 * * *
 
-*Jay may be reached at houseofcards@wizards.com.*
+*Jay may be reached at <a href="mailto:" data-archived-email="houseofcards@wizards.com">houseofcards@wizards.com</a>.*

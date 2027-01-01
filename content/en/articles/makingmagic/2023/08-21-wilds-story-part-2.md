@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: b2a7f528d788c0eda9a7b538e413f1a62e7027b91e6f729a69ef0d537204df15
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -259,7 +252,7 @@ And that is the story of *Wilds of* *Eldraine*'s set design. Before I go, I have
 
 In our version of Cinderella, it turns out the prince has a surprise of his own.
 
-Thanks for joining me today. As always, if you have any feedback on today's column, any of the mechanics I talked about, or *Wilds of Eldraine*, please feel free to message me by email or through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+Thanks for joining me today. As always, if you have any feedback on today's column, any of the mechanics I talked about, or *Wilds of Eldraine*, please feel free to message me by <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next time when I show off the *Wilds of Eldraine* vision design handoff document.
 

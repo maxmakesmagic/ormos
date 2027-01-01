@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-19 19:46:39+00'
   template: drupal
   sha256: 7047fc1bb655aed46e2b6639e118f19d7e60be6c4c34b4272f64555fa7ef1dca
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jry@bergsalaenigma.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jry@bergsalaenigma.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: August 6-7, 2011  
 **Event Location**: Godset  
@@ -134,5 +127,5 @@ Top 4 receives flight compensation to this year’s World Championship.
 
 **Jens Rysgaard**  
  Telephone: +4532973070  
- Email: jry@bergsalaenigma.com  
+ Email: <a href="mailto:" data-archived-email="jry@bergsalaenigma.com">jry@bergsalaenigma.com</a>\
  Website: [http://magic.faraos.dk/magic/index.phtml?page=10&sub=3&news=584](http://magic.faraos.dk/magic/index.phtml?page=10&sub=3&news=584)

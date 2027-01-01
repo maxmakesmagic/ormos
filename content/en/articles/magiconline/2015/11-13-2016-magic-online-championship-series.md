@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2016-09-16 10:58:29+00'
   template: drupal
   sha256: 04150601dda56f49442099fd64befdc9439c5d71f9f8d490638be810a0f127eb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello, I'm Lee Sharpe, the Digital Product Manager for *Magic Online* events! Today I want to talk to you about upcoming plans for the *Magic Online* Championship Series.
 
@@ -192,7 +185,7 @@ Yes! Our [Digital Event Coordinators](/en/articles/magiconline/2014/06-04-digita
 
 For complete information, please see [the schedule and full rules page](https://web.archive.org/web/20151113000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series).
 
-As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at MagicOnlineFeedback@wizards.com.
+As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), my [personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>.
 
 Lee Sharpe
 

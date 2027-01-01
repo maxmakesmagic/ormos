@@ -124,13 +124,6 @@ render_recovery:
   labels:
   - Camouflage
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\teditor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -242,4 +235,4 @@ Der +3/+3 Bonus wirkt auch noch auf die aufgedeckte Kreatur. Wäre die aufgedeck
 
 * * *
 
-*Send questions and comments to editor@wizards.com.*
+*Send questions and comments to <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

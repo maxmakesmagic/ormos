@@ -78,14 +78,7 @@ archive_source:
   captured_at: '2022-01-23 19:43:50+00'
   template: drupal
   sha256: b24db8cb485770fb48d10f39af8ea7613ec275a75d90925c6517b1a2c528d76d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dci@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Tuesday and Wednesday at the Gama Trade Show in Las Vegas, NV, Wizards Organized Play representatives will be discussing initial details of the Wizards Play Network – the new global organized play initiative devoted to enhancing grass roots play. Wizards of the Coast has created this initiative to support a wider variety of play formats and broader reaching local events that go beyond current Organized Play programs such as Friday Night **Magic** and the Pro Tour. 
 
@@ -109,7 +102,7 @@ Wizards representatives will be presenting a seminar at GTS on Tuesday and Wedne
  There are three main points to highlight in regards to the introduction of this initiative:  
 
 1. We are doing this in response to feedback we have collected from retailers and players. They've been asking for something like this for some time, and we are now at a point in which we can successfully provide them with what they've been requesting. We will continue to look for feedback from everyone involved.  
- 2. The changes we're making will make WotC staff more accessible. The primary vehicle for this is dci@wizards.com. This will be a single point of contact, making communication with Wizards' organized play department streamlined and efficient. We will roll out more tools as the year progresses.  
+ 2. The changes we're making will make WotC staff more accessible. The primary vehicle for this is <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>. This will be a single point of contact, making communication with Wizards' organized play department streamlined and efficient. We will roll out more tools as the year progresses.
  3. We will deploy significant new online resources, all geared towards supporting this initiative. These resources include: new store and game locator as well as easy-to-use reporting tools for local organizers.
 
 **Can you give more detail about the online resources that will support the network?**  

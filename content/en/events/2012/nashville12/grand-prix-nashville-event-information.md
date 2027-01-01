@@ -57,21 +57,7 @@ archive_source:
   captured_at: '2013-07-02 18:26:25+00'
   template: aspx
   sha256: bb42ab53f260aff088a7c97d12bdf8a280004b058e5ea854951cff345452e861
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:doctor_why@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - James Elliott
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Donnie_noland@tnlg.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Donnie_noland@tnlg.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/02/2a/022a6da227edc721b1ee30fe2974b58b3fd630377c45a7a125aae8f902c30cbe.jpg) 
 
@@ -148,7 +134,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- For information on how to volunteer as a judge, contact James Elliott.
+ For information on how to volunteer as a judge, contact <a href="mailto:" data-archived-email="doctor_why@hotmail.com">James Elliott</a>.
 
 **Notes**  
  
@@ -241,7 +227,7 @@ If you are driving in from out of town you can take any of the interstates that 
 ### Contact Information
 
 Tournament Organizer: [The Next Level Games](http://www.tnlg.net/)  
- Email: Donnie\_noland@tnlg.net
+ Email: <a href="mailto:" data-archived-email="Donnie_noland@tnlg.net">Donnie\_noland@tnlg.net</a>
 
 **Venue Address** 
 

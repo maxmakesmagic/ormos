@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:05:31+00'
   template: aspx
   sha256: d703064a64987b267f53e10df7813390065a573ea6c4e917463d3db43e23700e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:juego_organizado@games-ec.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - juego_organizado@games-ec.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 17 de septiembre de 2011  
 **Ubicación**: Tropiburguer Plaza Deportiva Seguros Constitucion, Av. Amazonas y Juan Jose Villalengua Esq.  
@@ -52,7 +45,7 @@ El Campeonato Nacional de Ecuador de **Magic: The Gathering** está abierto a to
 
 ### Información de Contacto
 
-**Email**: juego\_organizado@games-ec.com  
+**Email**: <a href="mailto:" data-archived-email="juego_organizado@games-ec.com">juego\_organizado@games-ec.com</a>\
 **Telefono**: 084291104  
 **Website**: [www.gamesygames.foros.st](http://www.gamesygames.foros.st/)
 

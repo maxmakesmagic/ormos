@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-22 14:48:30+00'
   template: drupal
   sha256: 497615bb78c245823dba0eb1508ccf082f72fe99bb9e09cf74971fc21c14246f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! I’m Lee Sharpe and I recently joined the digital product management team for *Magic Online*. The focus of my role is managing the *Magic Online* events. I played *Magic* in its early days and later rekindled my interest in college. From here I started going to event and became very active in the judge program (a L3 at one point), and also served on the *Magic* rules team.
 
@@ -73,7 +66,7 @@ I’ve played *Magic Online* since the original beta and subsequent launch in 20
 
 The addition of me to the team will allow other members of the *Magic Online* team to focus on other parts of *Magic Online*, and in this way we will collectively be better equipped to improve the experiences of *Magic Online* players.
 
-You can expect me to manage events in a data-driven way. I like to try things and measure what happens, keeping what works and removing or fixing what doesn’t. If you have thoughts on *Magic Online* events, I encourage you to reach out to the official *Magic Online* Twitter account (@MagicOnline), me on twitter ([@mtg\_lee](https://twitter.com/mtg_lee)), or email magiconlinefeedback@wizards.com. While we can't reply directly to all contacts, we do read everything.
+You can expect me to manage events in a data-driven way. I like to try things and measure what happens, keeping what works and removing or fixing what doesn’t. If you have thoughts on *Magic Online* events, I encourage you to reach out to the official *Magic Online* Twitter account (@MagicOnline), me on twitter ([@mtg\_lee](https://twitter.com/mtg_lee)), or email <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. While we can't reply directly to all contacts, we do read everything.
 
 **New Rotating Daily Event Schedule**
 

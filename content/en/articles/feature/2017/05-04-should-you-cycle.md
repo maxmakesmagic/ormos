@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:43+00'
   template: contentful
   sha256: 3cd10d3f6eedcd439eddceb44d52116829ee19c33ea455def88fb9b5dcc16dd1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Ever since cycling first debuted nearly 20 years ago, one question has rung through the minds of people holding cards with this mechanic. One eternal, pestering question that could make or break the entire game.
 
@@ -209,7 +202,7 @@ Conversely, you may want to save your cycling cards to charge up a [Flameblade A
 
 However, in most cases, these four rules will help point you in the right direction. Go forth and cycle away!
 
-Do you have any questions, or are curious about something written here today? I'd love to hear from you and talk with you about it! You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please) at BeyondBasicsMagic@gmail.com.
+Do you have any questions, or are curious about something written here today? I'd love to hear from you and talk with you about it! You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have fun with cycling, enjoy the fresh new Standard format, and I'll talk with you again next week!
 

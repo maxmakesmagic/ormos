@@ -61,20 +61,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:henrique@devir.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - henrique@devir.com.br
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:h3531-re@accor.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - h3531-re@accor.com.br
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: http://www.telstarhostels.com.br%20
   reason: The archived link could not be resolved as a web address. The preview kept
     its text.
@@ -154,7 +140,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Grand Prix São Paulo Head Judge will be Damian Hiller from Argentina. The DCI Certified Judges interested to judge at GP São Paulo can send an application to henrique@devir.com.br. Send your name, DCI, country, DCI level and any other relevant information. Volunteers willing to help with the GP or interested to gain experience as judge and organizer can send the same info above to henrique@devir.com.br.
+ The Grand Prix São Paulo Head Judge will be Damian Hiller from Argentina. The DCI Certified Judges interested to judge at GP São Paulo can send an application to <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>. Send your name, DCI, country, DCI level and any other relevant information. Volunteers willing to help with the GP or interested to gain experience as judge and organizer can send the same info above to <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>.
 
 **Notes**  
 
@@ -221,7 +207,7 @@ Here is a list of nearby hotels.
 
 [Formule 1 - Paraíso](http://www.formule1.com.br/)  
  Rua Vergueiro, 1571 - Paraíso  
-h3531-re@accor.com.br  
+<a href="mailto:" data-archived-email="h3531-re@accor.com.br">h3531-re@accor.com.br</a>\
  55+ (11) 5085-5699
 
 [Hotel Residencial Pantanal](http://www.residencialpantanal.com.br/)  
@@ -249,7 +235,7 @@ Hotel Banri
 ### Contact Information
 
 Tournament Organizer: Devir Livraria  
- Email: henrique@devir.com.br  
+ Email: <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>\
  Web: [www.devir.com.br/magic](/en/articles/event-coverage/undated/pro-tour-amsterdam)  
  Telefone: +55 11 2127-8787
 

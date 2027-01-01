@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Planeswalkers are a central part of the *Magic* experience now. It's been eight years since [Chandra Nalaar](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), [Jace Beleren](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), [Liliana Vess](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), [Ajani Goldmane](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane), and [Garruk Wildspeaker](https://web.archive.org/web/20150806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) first appeared. Now, each of them have multiple versions reflecting story and character development.
 
@@ -394,7 +387,7 @@ Perhaps the most preferred ways to handle planeswalkers lie in black. [Hero's Do
 
 This week's question is an idea I got from an email, and it's one I hope we get to have some fun with: **What is a question or concern you have about your experience with Commander that you would like an answer to?**
 
-*   Feedback via email in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a> in English
 *   100 word limit to ask a question, plus 200 to share a decklist if you'd wish
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line and just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type. Submissions that don't follow this rule will be ignored.

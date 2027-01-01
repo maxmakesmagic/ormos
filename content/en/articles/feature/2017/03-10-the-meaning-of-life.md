@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:56:22+00'
   template: contentful
   sha256: 9961d07d2003c4e811a28d0cbff81b1e1098262cbb14b6ba8855fdfcde398c1d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You start with 20 life in a game of *Magic*. Your opponent's slew of spells and cavalcade of creatures will attempt to reduce your life total to rubble, knocking you closer and closer to 0, ticking down slowly from 20.
 
@@ -219,7 +212,7 @@ Like many aspects of *Magic*, life gain can be right or wrong for your strategy 
 
 Oh, life loss? Well, that's a topic for a future article.
 
-And until then, that brings this discussion on gaining life to a close. If you have any thoughts or feedback, I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an e-mail in English to BeyondBasicsMagic@gmail.com.
+And until then, that brings this discussion on gaining life to a close. If you have any thoughts or feedback, I'd love to hear from you! You can always reach me on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending an e-mail in English to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Hopefully your *Magic* life—and your life total—feels a bit more enriched now. Apply this to your strategy, tweak your decks, and have fun!
 

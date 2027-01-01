@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-05-03 18:25:41+00'
   template: drupal
   sha256: de7be73972e7376d15a2890badf6ec6980a22a3bcc38078b72ff985d96fd6a9f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3b/3d/3b3d79ab0bb19ead723d960775fa9a8093d032a1d122bfa3c0d8b2d8fd35eb8f.jpg)
 
@@ -117,7 +110,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30 a.m. on April 20 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 ### Tournament Format and Schedule
 

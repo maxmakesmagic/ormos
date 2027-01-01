@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-09-25 13:25:32+00'
   template: aspx
   sha256: 56468c80f643d1262dd20854baa9561199aa386d6fbee46ed8886210e5d5c179
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:cstags10@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cstags10@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](http://www.wizards.com/mtg/images/daily/events/gpdet13/gp_Detroit_wide.jpg) 
 
@@ -147,7 +133,7 @@ Players must have a signed publicity and consent form to be included in Wizards 
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The Head Judge for Grand Prix Detroit is Jared Sylva. Applications for stage staff are closed. We are accepting judge applicants until August 1, 2013. You can apply [here](http://apps.magicjudges.org/events/496/). Judge certification will be available on site. Please contact Chris Stagno at cstags10@gmail.com for details and to arrange your certification. 
+ The Head Judge for Grand Prix Detroit is Jared Sylva. Applications for stage staff are closed. We are accepting judge applicants until August 1, 2013. You can apply [here](http://apps.magicjudges.org/events/496/). Judge certification will be available on site. Please contact Chris Stagno at <a href="mailto:" data-archived-email="cstags10@gmail.com">cstags10@gmail.com</a> for details and to arrange your certification.
 
 **Notes**  
  
@@ -275,7 +261,7 @@ Detroit is a very diverse city, featuring great sports, entertainment and pop cu
 ### Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881 
 
 **Venue Address**

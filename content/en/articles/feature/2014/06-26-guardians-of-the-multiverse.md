@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - commandtowerstybs@gmail.com
-  occurrences: 1
 ---
 There are dozens upon dozens of creature types in *Magic*, but there are a few that stand above the rest.
 
@@ -725,7 +718,7 @@ Waking the World
 
 One of the newest Planeswalkers to be revealed is Nissa, Worldwaker (one of my favorite cards on the [*Magic 2015* Card Image Gallery](https://web.archive.org/web/20140626000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info) ), and her abilities are after my own heart. I rather enjoy untapping lands and searching them out of my deck, so I'd like to consider the Commander implications she provides: **What are the best cards and decks to pair up with Nissa, Worldwaker in Commander?** 
 
-*   Feedback via email \[email link to: commandtowerstybs@gmail.com\]
+*   Feedback via email \[email link to: <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">commandtowerstybs@gmail.com</a>\]
 *   300-word limit to explain which cards, and why
 *   **Sample decklist is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (submissions that don't follow this rule will be ignored)

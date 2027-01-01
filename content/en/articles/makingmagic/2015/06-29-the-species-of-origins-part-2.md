@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:11:06+00'
   template: contentful
   sha256: 5ec8a84d9b9c412a7b8c381dbe6ab8b58570d4c37c777183859527a426ce89d8
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - through email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to *Magic Origins* Preview Week 2. Last week I began telling you the story of the design of *Magic Origins*. I left things in a bit of a cliffhanger, so I figure I'll pick up where I left off and finish the story. (If you haven't read [last week's column](/en/articles/makingmagic/2015/06-22-the-species-of-origins-part-1) , I strongly urge you do so as I'm assuming you have.) I also have another cool preview card to show you. Hopefully that entices you to jump to the next paragraph.
 
@@ -359,7 +352,7 @@ And that, in two chock-full articles, is the story of the design of *Magic Origi
 
 Art by [Chase Stone](https://web.archive.org/web/20150629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase%20Stone%22%5d)
 
-As always, I'm eager for any feedback either through email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm eager for any feedback either <a href="mailto:" data-archived-email="making.magic@hotmail.com">through email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I'll review and grade the last one hundred weeks of my column.
 

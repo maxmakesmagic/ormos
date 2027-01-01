@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:57:37+00'
   template: aspx
   sha256: e7056ba866eb0f094de05b8d35277688c07edc89d5ae25e30e59da888efdc343
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:orr@mindgames.co.il"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - orr@mindgames.co.il
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 28 August 2011  
 **Location**: Dizzingof Center  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Israel Championship is open to all citizens or perm
 
 ### Contact information
 
-**Email**: orr@mindgames.co.il  
+**Email**: <a href="mailto:" data-archived-email="orr@mindgames.co.il">orr@mindgames.co.il</a>\
 **Telephone**: 972-54-4310182  
 **Website**: [www.mindgames.co.il](http://www.mindgames.co.il/)
 

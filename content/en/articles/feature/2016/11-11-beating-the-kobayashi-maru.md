@@ -66,15 +66,7 @@ archive_source:
   captured_at: '2024-05-21 16:50:14+00'
   template: contentful
   sha256: 358c4a4034e5fdfb6d93ae1947df24211ecc27e45fbcc9efd5ca92e4045ab9b5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - emailing me
-  - beyondbasicsmagic@gmail.com
-  occurrences: 2
+render_recovery: []
 ---
 It has been a super close, back and forth game—and it all comes down to this.
 
@@ -232,7 +224,7 @@ Every year, I write a Topical Blend column. [Inspired by Mark Rosewater](/en/art
 
 As usual, *you*, the reader, get to vote on the topics for this article. So, here are your options. (Many as suggested by my [Twitter](http://www.twitter.com/GavinVerhey) and [Tumblr](http://www.gavinverhey.tumblr.com/) followers.) 
 
-Vote either by [tweeting your vote to me](http://www.twitter.com/GavinVerhey) or by emailing me with your votes in the subject line.
+Vote either by [tweeting your vote to me](http://www.twitter.com/GavinVerhey) or by <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">emailing me</a> with your votes in the subject line.
 
 ***MAGIC*** **TOPIC**
 
@@ -262,7 +254,7 @@ Vote either by [tweeting your vote to me](http://www.twitter.com/GavinVerhey) or
 
 Vote now, and then expect the results in an article toward the end of the year. I can't wait to see what I'm writing about this time!
 
-That about wraps up this week! If you have any thoughts or questions, please feel free to [send me a tweet](http://www.twitter.com/GavinVerhey) or ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/). You can also always e-mail me in English at beyondbasicsmagic@gmail.com.
+That about wraps up this week! If you have any thoughts or questions, please feel free to [send me a tweet](http://www.twitter.com/GavinVerhey) or ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/). You can also always e-mail me in English at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Talk with you again next week!
 

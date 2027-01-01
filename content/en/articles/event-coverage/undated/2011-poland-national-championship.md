@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:26:10+00'
   template: aspx
   sha256: b87be7abdd9fcafe18d97a206d4fbfad83b99324a0ab245e98c96158a33bf175
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:dci.isa@isa.pl"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci.isa@isa.pl
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 2-3 July 2011  
 **Event Location**: Gromada Centrum  
@@ -155,5 +148,5 @@ Friday July 1st: 18:00 – 20:00
 
 ### Contact information
 
-**Email:** dci.isa@isa.pl  
+**Email:** <a href="mailto:" data-archived-email="dci.isa@isa.pl">dci.isa@isa.pl</a>\
 **Website:** [www.isa.pl/magic/mp2011.php](http://www.isa.pl/magic/mp2011.php)

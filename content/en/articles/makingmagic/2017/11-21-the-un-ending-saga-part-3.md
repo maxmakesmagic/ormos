@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:33+00'
   template: contentful
   sha256: cd51bcead2a5ed168d1577bac81a49ac80b0c40d3b39a5d4153b8a197338f258
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 [Two weeks ago](/en/articles/makingmagic/2017/11-07-the-un-ending-saga-part-1), I explained the circuitous route *Unstable* took to becoming a set. [Last week](/en/articles/makingmagic/2017/11-14-the-un-ending-saga-part-2), I explained how Contraptions went from being a joke to a full-fledged mechanic. Today, I talk about all the other major elements in the set, including showing off a few cool preview cards. Hope that sounds fun. Let's get started.
 
@@ -213,7 +206,7 @@ Keep an eye out for the *Unstable* Release Notes (which will be released later t
 
 # Here Comes the *Un*
 
-And that wraps up my three-column story on the design of *Unstable*. As usual, I want to hear your feedback, but as *Unstable* is a set near and dear to my heart, I'm even more interested than normal to hear what you have to say. So please, if you have any thoughts on the *Unstable* articles or the set itself, write to me through my email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that wraps up my three-column story on the design of *Unstable*. As usual, I want to hear your feedback, but as *Unstable* is a set near and dear to my heart, I'm even more interested than normal to hear what you have to say. So please, if you have any thoughts on the *Unstable* articles or the set itself, write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start telling my card-by-card stories about *Unstable*.
 

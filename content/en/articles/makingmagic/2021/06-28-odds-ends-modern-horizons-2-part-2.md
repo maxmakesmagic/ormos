@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-21 13:47:52+00'
   template: contentful
   sha256: b89c05a0ed9187b52f364022d3659338d48a3444b38594a228951adeda184e7b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/06-21-odds-ends-modern-horizons-2-part-1), Aaron Forsythe and I started answering your questions about *Modern Horizons 2*. There were so many questions, we decided to spend a second week answering them. I've noted Aaron's answers so it's clear who's answering.
 
@@ -195,7 +188,7 @@ The set caters to a huge swath of players and experiences. Cutthroat Modern will
 
 # "And. . .done."
 
-That's all the time we have for today. I'd like to thank everyone who sent in questions and Aaron for helping me answer them. As always, if you have any feedback about either my or Aaron's answers, you can email me with feedback or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). If you enjoy having me answer your questions, please feel free to visit my [Tumblr](http://markrosewater.tumblr.com/), as I answer questions there every day.
+That's all the time we have for today. I'd like to thank everyone who sent in questions and Aaron for helping me answer them. As always, if you have any feedback about either my or Aaron's answers, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me with feedback or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)). If you enjoy having me answer your questions, please feel free to visit my [Tumblr](http://markrosewater.tumblr.com/), as I answer questions there every day.
 
 Join me next week when *Dungeons & Dragons: Adventures in the Forgotten Realms* previews begin.
 

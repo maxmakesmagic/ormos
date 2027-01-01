@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 4327edfe67915ba55fb7be72ff36ca04cd3d2b9ddf26afc87443b698d920e060
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/02823539
@@ -283,7 +276,7 @@ The goal of all the boosters is to have a novel theme with fun cards that mix we
 
 * * *
 
-Well, that's all I have for today. I hope you enjoyed my rundown of Shapeshifters throughout *Magic*'s history and my look at the Shapeshifter Jumpstart Booster. As always, I'd love to hear feedback, either on today's column, on Shapeshifters in general, or on *Jumpstart 2022*. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+Well, that's all I have for today. I hope you enjoyed my rundown of Shapeshifters throughout *Magic*'s history and my look at the Shapeshifter Jumpstart Booster. As always, I'd love to hear feedback, either on today's column, on Shapeshifters in general, or on *Jumpstart 2022*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I tell the design story of Urza's melded card.
 

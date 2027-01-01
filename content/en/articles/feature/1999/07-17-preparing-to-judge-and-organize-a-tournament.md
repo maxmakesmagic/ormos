@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-06 09:43:42+00'
   template: drupal
   sha256: 62b57552dff743c7cda9849b456931f2f2f44bfd6e3f83e0d488afb546b54414
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jaap@usermail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jaap@usermail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Jaap Brouwer*
 
@@ -93,7 +86,7 @@ The day of the tournament is advancing and you wonder what can you do to prepare
 *   During the tournament the players need to find their seat. Make sure you have table numbers to put on the tables. I myself always use those handy little yellow stick-it notes. Easy to put on, relatively cheap and easy to remove again.
 *   Have all the appropriate judging materials available like a recent copy of the Oracle, the comprehensive rules, the DCI Penalty Guidelines, and the Standard Floor Rules.
 
-As mentioned before, this is probable not a complete list of points. Every organizer / judge has other situations to think of and to anticipate on. If you have any suggestions to add to this list, let me know at jaap@usermail.com.
+As mentioned before, this is probable not a complete list of points. Every organizer / judge has other situations to think of and to anticipate on. If you have any suggestions to add to this list, let me know at <a href="mailto:" data-archived-email="jaap@usermail.com">jaap@usermail.com</a>.
 
 ### Summary
 

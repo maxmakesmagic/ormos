@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: afa29bf300b13de22bac539d381d54e2bd0fbd7959493f782d814fdb38d98f18
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -239,7 +232,7 @@ Before I wrap up for the day, I have a preview card to show you.
 
 Yes, it's the very first Omnath, from our original trip to Zendikar (in *Worldwake*). This card was designed by Ken Nagle and was so popular that it inspired us to make four more, each one with an additional color. Have fun playing with the original Omnath.
 
-That's all the time we have for today. I hope you enjoyed learning about the design of *Commander Masters*. If you have any questions or comments about this column or the set itself, you can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed learning about the design of *Commander Masters*. If you have any questions or comments about this column or the set itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some card-by-card design stories from *Commander Masters*.
 

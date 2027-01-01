@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:45:51+00'
   template: aspx
   sha256: 0aef95ba42d3387d51b33cf326069f06fabc393eff20ec14a8737739122041a6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:mugination@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mugination@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 7 August 2011  
 **Location**: Golden City Mall, Jl Abdul Wahab Siamin 2-8  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Indonesia National Championship is open to all citi
 
 ### Contact information
 
-**Email**: mugination@yahoo.com  
+**Email**: <a href="mailto:" data-archived-email="mugination@yahoo.com">mugination@yahoo.com</a>\
 **Telephone**: +628567077079
 
 ### Format

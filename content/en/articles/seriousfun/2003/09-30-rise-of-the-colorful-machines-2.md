@@ -359,13 +359,6 @@ render_recovery:
   labels:
   - Altar's Light
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Argivian[Blacksmith')
@@ -445,4 +438,4 @@ The rest is up to you. The Multiplayer Card Hall of Fame continues next week!
 
 * * *
 
-*You may reach Anthony at seriousfun@wizards.com. He cannot give deck help, and he has nothing to do with the cards Wizards makes or reprints - not even when it comes to silly decisions about Thran Forge. He would, however, reprint Argivian Blacksmith and Basalt Golem. And Soldevi Adnate…well, no, maybe not Soldevi Adnate…*
+*You may reach Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. He cannot give deck help, and he has nothing to do with the cards Wizards makes or reprints - not even when it comes to silly decisions about Thran Forge. He would, however, reprint Argivian Blacksmith and Basalt Golem. And Soldevi Adnate…well, no, maybe not Soldevi Adnate…*

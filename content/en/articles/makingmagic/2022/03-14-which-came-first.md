@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:53:33+00'
   template: contentful
   sha256: df76b96d610666d54280fc6b905977e15f43e2c0c41bc994016bb04ca9349606
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 In today's column, we're going to play a little game. I'm going to name two things *Magic* does (or has done), and you can try to identify which element came first. For each question, I'll list the two things, and once you think you know the answer, you can click the answer box to reveal it. I'll also provide a little background as to how it came to be.
 
@@ -425,7 +418,7 @@ The first card with a mana value 10 or higher was [Aladdin's Lamp](https://web.a
 
 # First Impressions
 
-That's all the time we have for today. I hope you enjoyed the game. As always, I would love to hear your feedback on today's article. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed the game. As always, I would love to hear your feedback on today's article. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next time when I walk through many jokes from *Unstable*.
 

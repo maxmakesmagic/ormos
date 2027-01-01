@@ -49,13 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: mailto:GFriedman1@aol.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - GFriedman1@aol.com
-  occurrences: 1
 ---
 Thanks to tournament organizer Glen Friedman for the decklists. Each decklist shows the Sealed Deck the player built for the Swiss rounds. Finish information includes Top 8 performance.
 
@@ -305,7 +298,7 @@ Thanks to tournament organizer Glen Friedman for the decklists. Each decklist sh
 </div>
 </section>
 
-Glen Friedmna (GFriedman1@aol.com)
+Glen Friedmna (<a href="mailto:" data-archived-email="GFriedman1@aol.com">GFriedman1@aol.com</a>)
 
 <section class="archive-deck" data-deck id="kevin_thanakin">
 <h2>Kevin Thanakin</h2>

@@ -70,25 +70,11 @@ archive_source:
   captured_at: '2022-01-20 00:13:00+00'
   template: drupal
   sha256: ff9ea09b1f52101c47c93042b34a9c90e96cfd2a9cb313550a06d15d2e8d5daa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com?subject=Rules
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dci@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
-Send your rules questions to level 4 judge Rune Horvik at ask@wizards.com. He answers approximately 30 questions every week.
+Send your rules questions to level 4 judge Rune Horvik at <a href="mailto:" data-archived-email="ask@wizards.com?subject=Rules">ask@wizards.com</a>. He answers approximately 30 questions every week.
 
 </div>
 
@@ -103,7 +89,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 As a certified judge, you will be eligible for judge rewards based on how much you judge, and it will usually be easier to be "hired" by local organizers to judge their events than if you weren't certified. You still choose your own level of involvement, there is no mandatory service, you can choose how much and how often you want to judge. You're still allowed to play tournaments even if you become a judge, just not the tournaments you work at.
 
-If there isn't a Level 3 judge near you, note that judge certification is offered at all Grand Prix and Pro Tour events, and at most Nationals. We're always looking for more judges to help out at tournaments. For more information see the Judge website at [www.wizards.com/judge](https://web.archive.org/web/20030906000000/https://magic.wizards.com/en/node/471801) or contact dci@wizards.com. 
+If there isn't a Level 3 judge near you, note that judge certification is offered at all Grand Prix and Pro Tour events, and at most Nationals. We're always looking for more judges to help out at tournaments. For more information see the Judge website at [www.wizards.com/judge](https://web.archive.org/web/20030906000000/https://magic.wizards.com/en/node/471801) or contact <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>.
 
 ### Beginner Questions
 

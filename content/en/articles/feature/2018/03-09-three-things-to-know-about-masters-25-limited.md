@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:41:51+00'
   template: contentful
   sha256: a7fb22bbe7b235e3c5b7dbcc3f5f4f2ec6030eeccaf3e051226a9b04a380ce0f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Masters 25* is just around the corner!
 
@@ -215,7 +208,7 @@ Hopefully you enjoyed this look at what to expect in *Masters 25*! I can't wait 
 
 This set is full of memories. Hopefully you find plenty of great memories while playing—and create some new ones in the process!
 
-Have any thoughts or feedback? I'd love to hear from you! Please feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me at BeyondBasicsMagic@gmail.com.
+Have any thoughts or feedback? I'd love to hear from you! Please feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have fun playing next week, and enjoy all your preparation in the meantime. I'll talk with you again soon!
 

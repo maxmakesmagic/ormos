@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-26 04:45:39+00'
   template: drupal
   sha256: cf3adb4d16eef5016b9159a0c90731d2fda278d19cad7311b9e62c75d4f47c42
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/9a/6e/9a6eddea19453b2c61bdaece687ff342e98a4646b985621e207ab58bd2331c6d.jpg)**Information**
 
@@ -132,7 +125,7 @@ The main tournament at Grand Prix–Sendai is open to **Magic** players of all a
 *   Where necessary, the standings after the Swiss rounds will still be used to determine final order in the standings.
 
 **Judges**  
- The head judge for Grand Prix–Sendai will be announced at a later date. If you are interested in volunteering for Grand Prix–Sendai as a judge, please contact Ron Foster (ron.foster@wizards.com) by April 24, 2010.
+ The head judge for Grand Prix–Sendai will be announced at a later date. If you are interested in volunteering for Grand Prix–Sendai as a judge, please contact Ron Foster (<a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>) by April 24, 2010.
 
 **Notes**  
 
@@ -256,7 +249,7 @@ Sendai is located approximately 120 minutes northeast of Tokyo by Shinkansen (bu
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at ron.foster@wizards.com
+For additional information about the event, please contact Ron Foster, Japan Organized Play Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue address**  
  Yume Messe Miyagi  

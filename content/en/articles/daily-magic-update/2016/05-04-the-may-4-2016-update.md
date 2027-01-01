@@ -58,13 +58,6 @@ archive_source:
   template: drupal
   sha256: 987edecf4c9ec4a49b6186f529c057ad5c8b4e6c6ebb446b38f62f84a91ff982
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@hasbro.be
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -146,7 +139,7 @@ Avenida Principal, 14
 
 The main event maximum capacity for Grand Prix Madrid will be 2,000, with additional seating set aside for side events during that weekend.
 
-In the event any players have been impacted by this change, they may contact premierplay@hasbro.be with inquiries.
+In the event any players have been impacted by this change, they may contact <a href="mailto:" data-archived-email="premierplay@hasbro.be">premierplay@hasbro.be</a> with inquiries.
 
 Grand Prix Madrid's main event is hosted by Mind Sports International. The format for the main event is Standard Constructed. More info on Grand Prix Madrid will be available as we get closer to the event.
 

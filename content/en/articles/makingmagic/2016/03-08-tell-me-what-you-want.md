@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-20 07:15:46+00'
   template: contentful
   sha256: f47e9ef80a89d1f376fe69e303c66c978d29af903867ec272217d684fef52bc7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Last month, I wrote [an article](/en/articles/makingmagic/2016/01-26-no-two-see-the-same-maro) talking about all the different mediums and social media accounts I use. Today, I'm going to talk about an offshoot of that. You see, one of the reasons I spend so much time on social media is I want to communicate with all of you. If I'm supposed to make you all happy, I have to know what you want. Thus, an important part of my job is collecting information. Whenever I mention this, I always get the same follow-up question. So what *do* the players want? That's the topic of today's column: What are the most frequent requests?
 
@@ -250,7 +243,7 @@ If a character gets mentioned in a *Magic* story or in flavor text, there are pl
 
 That's all the time I have for today. I'll leave you with one small thought. A lot of the stuff mentioned above is definitely part of our current seven-year plan, so please discuss amongst yourselves.
 
-I hope my peek at what all of you ask me has proven informative and entertaining. As always, I'd love to hear your feedback (especially interesting today—feedback on your feedback) through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Did you enjoy today's column, and would you like to see more like it in the future?
+I hope my peek at what all of you ask me has proven informative and entertaining. As always, I'd love to hear your feedback (especially interesting today—feedback on your feedback) through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Did you enjoy today's column, and would you like to see more like it in the future?
 
 Join me next week when *Shadows over Innistrad* previews begin.
 

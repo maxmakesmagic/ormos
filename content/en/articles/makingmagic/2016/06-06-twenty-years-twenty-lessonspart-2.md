@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:31+00'
   template: contentful
   sha256: b5699750035624923df0a64c81c335ae8cb76ced8d2eb6ef2f682b2d8f1c755c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 This year I spoke at the Game Developers Conference about my 20 years designing *Magic* and the many lessons the game has taught me. [Last week](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), this week, and next, this column is covering my talk and all its lessons. Last week I got through the first six lessons. Time to start with number seven.
 
@@ -223,7 +216,7 @@ It's your job as a game designer to make sure that what it takes to succeed at y
 
 # Thirteen Down, Seven to Go
 
-We're two-thirds of the way there. As always, I'm eager for any feedback on this column or thoughts on game design in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+We're two-thirds of the way there. As always, I'm eager for any feedback on this column or thoughts on game design in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for my third and final "Twenty Years, Twenty Lessons" column.
 

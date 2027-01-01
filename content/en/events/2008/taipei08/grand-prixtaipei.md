@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Call of the Herd
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:grand@grand-hotel.org"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - grand@grand-hotel.org
-  occurrences: 1
 ---
 Magic: The Gathering® Pro Tour™–Kyoto 2008 Qualifier  
  November 29-30, 2008
@@ -186,4 +179,4 @@ The Grand Hotel Taipei
  Tel: +886 2 2886 8888  
  Fax: +886 2 2885 2885  
 [http://www.grand-hotel.org](https://web.archive.org/web/20130701153337/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.grand-hotel.org&origin=)  
- E-mail: grand@grand-hotel.org
+ E-mail: <a href="mailto:" data-archived-email="grand@grand-hotel.org">grand@grand-hotel.org</a>

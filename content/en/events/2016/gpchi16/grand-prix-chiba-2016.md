@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 9828d6c07cb7dfdbfbc0303f290c8bd3560a63cf7684efcb7ec402eff69fe8d4
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@hareruyamtg.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@hareruyamtg.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -167,4 +160,4 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Hareruya Inc.](http://www.hareruyamtg.com/)   
- **Email:** info@hareruyamtg.com
+ **Email:** <a href="mailto:" data-archived-email="info@hareruyamtg.com">info@hareruyamtg.com</a>

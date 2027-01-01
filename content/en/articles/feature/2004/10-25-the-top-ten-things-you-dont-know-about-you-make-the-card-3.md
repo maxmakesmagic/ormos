@@ -76,14 +76,7 @@ archive_source:
   captured_at: '2022-08-17 19:14:50+00'
   template: drupal
   sha256: 8984c976dcbf3a383567fd7d166f1b7a4134304afcc62a1a056a50022a19882e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ymtc3@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - this email address (click here)
-  occurrences: 1
+render_recovery: []
 ---
 ### Number 10 – It starts today
 
@@ -127,7 +120,7 @@ Before you send in your submission, you need to read the [legal text (click here
 
 ### Number 3 – Almost done, I promise
 
-Once you have your piece of art (and the info from Number 5), you need to send it using this email address (click here).
+Once you have your piece of art (and the info from Number 5), you need to send it using <a href="mailto:" data-archived-email="ymtc3@wizards.com">this email address (click here)</a>.
 
 ### Number 2 – Here’s the deadline
 

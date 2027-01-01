@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-05-27 18:11:00+00'
   template: aspx
   sha256: e32d8dbb609e4a2f3e65cf2d02102bbc3d36737267877782d456646d9f128553
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/75/08/7508913a00fcc5de329ac0e9d0f275ed4234021489e56013447bc6a0978bdd3c.jpg) 
 
@@ -274,7 +267,7 @@ The following artists are scheduled to attend Grand Prix Phoenix:
 ### Contact Information
 
 Tournament Organizer: [ChannelFireball (Jon Saso)](http://www.channelfireball.com/)  
- Email:events@channelfireball.com  
+ Email:<a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>\
  Phone Number: 408-727-7827 
 
 **Tournament Location**  

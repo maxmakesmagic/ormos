@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Welcome back to From the Lab! Now that the excitement of the holiday season is winding down, it's time for a different kind of excitement. Preview season! Today I get to give you a little sneak peek at *Fate Reforged*, and show off a card that encourages some unusual deck building. Say hello to Soulflayer. 
 
@@ -258,4 +251,4 @@ When combined with [Concerted Effort](https://web.archive.org/web/20141229000000
 
 # Fate Reforging Ahead
 
-Soulflayer certainly presents an interesting deck-building challenge, and I wouldn't be surprised to see it show up in tournament decks as well as at the casual table. Getting a 4/4 for two mana isn't bad by itself, but if you can find a few different creature keywords to add into the deck, Soulflayer can become so much more than that. Let me know what you think on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/), or email me at MTGCannon@gmail.com. What kind of deck will you use Soulflayer in? Is there an awesome combination of creatures that I missed? In the meantime, I'll be getting ready to show off another cool *Fate Reforged* card next week, so check back then to see what else I have in store for you. See ya!
+Soulflayer certainly presents an interesting deck-building challenge, and I wouldn't be surprised to see it show up in tournament decks as well as at the casual table. Getting a 4/4 for two mana isn't bad by itself, but if you can find a few different creature keywords to add into the deck, Soulflayer can become so much more than that. Let me know what you think on Twitter through [@MTGCannon](http://www.twitter.com/MTGCannon/), or email me at <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. What kind of deck will you use Soulflayer in? Is there an awesome combination of creatures that I missed? In the meantime, I'll be getting ready to show off another cool *Fate Reforged* card next week, so check back then to see what else I have in store for you. See ya!

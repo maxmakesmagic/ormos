@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-09-12 11:46:29+00'
   template: drupal
   sha256: 0dc71facf5fa0c4c2986dc61311df1ab9e50985fcab5b43f2b3a25d57c1fb0f6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 History would remember it as a great battle between four titans, but Fblthp would know the truth.
 
@@ -153,4 +146,4 @@ I considered myself lucky to still be alive when the game ended. My [Dragon Broo
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned/)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

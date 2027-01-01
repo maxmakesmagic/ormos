@@ -74,13 +74,6 @@ render_recovery:
   labels:
   - Nimble Mongoose
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tJeffWCunningham@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - JeffWCunningham@yahoo.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/68/e7/68e708fc029724a10214701540b2157df075e03926c98ed353ae8eee8864db02.jpg)
 
@@ -167,4 +160,4 @@ Though we don't plan on giving out our top decks, obviously, I thought that it w
 
 There are several variations of the deck - Fried Eggs relies on a heavy burn component, Goose Eggs wins with Nimble Mongoose, and Eggs Benedikt was designed by Pro Tour Top 8 competitor Benedikt Klauser, and is tuned to his play style.
 
-One final note: if there's anything you would like to see addressed in a future article, either about the Colony or **Magic** strategy in general, email us at JeffWCunningham@yahoo.com. We have plenty of time to test all sorts of ideas out around here, so if there's something you've been wondering about, we can probably figure it out between the eight of us. Also, any questions regarding the Colony itself, or its members should be directed to this address. We're happy to answer questions, and if necessary, they may be tackled in a future article. Everything is just getting started here, and as soon as the dust settles, you'll should see multiple articles each week on a wide variety of topics from all residents of the Colony house. Expect a more in depth update as the week progresses, a sealed deck strategy article from Peter Szigeti, Constructed suggestions from Brett Shears and The Colonial News from Jeff Fung.
+One final note: if there's anything you would like to see addressed in a future article, either about the Colony or **Magic** strategy in general, email us at <a href="mailto:" data-archived-email="JeffWCunningham@yahoo.com">JeffWCunningham@yahoo.com</a>. We have plenty of time to test all sorts of ideas out around here, so if there's something you've been wondering about, we can probably figure it out between the eight of us. Also, any questions regarding the Colony itself, or its members should be directed to this address. We're happy to answer questions, and if necessary, they may be tackled in a future article. Everything is just getting started here, and as soon as the dust settles, you'll should see multiple articles each week on a wide variety of topics from all residents of the Colony house. Expect a more in depth update as the week progresses, a sealed deck strategy article from Peter Szigeti, Constructed suggestions from Brett Shears and The Colonial News from Jeff Fung.

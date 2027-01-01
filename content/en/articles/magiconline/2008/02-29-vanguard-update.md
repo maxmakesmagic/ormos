@@ -139,13 +139,6 @@ render_recovery:
   labels:
   - Ashling the Pilgrim
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            kenneth.nagle@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kenneth.nagle@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -240,6 +233,6 @@ Creature-centric avatars normally enjoy a +1 card bonus simply because they prom
 
 Special thanks to Paul Sottosanti, Erik Lauer, Mike Turian, Matt Place, Aaron Forsythe, Brady Dommermuth, Del Laugel, Mark Gottlieb, Mike Mikaelian, Lee Sharpe, Jason Radabaugh, Ryan Dhuse, quetzilla, Emoticon, sikonawt, and caliban17 for their contributions toward Vanguard avatars, both small and large.
 
-If you would like to directly voice your concerns about Vanguard avatars, you can email me directly at kenneth.nagle@wizards.com. And just to quell half the angry emails—don't write to me complaining that there's currently no avatar to satisfy your insatiable urge to be a glow-eyed Kithkin.
+If you would like to directly voice your concerns about Vanguard avatars, you can email me directly at <a href="mailto:" data-archived-email="kenneth.nagle@wizards.com">kenneth.nagle@wizards.com</a>. And just to quell half the angry emails—don't write to me complaining that there's currently no avatar to satisfy your insatiable urge to be a glow-eyed Kithkin.
 
 To see the complete list of avatars and their abilities, enter the **Magic Online** client, go to the Deck Editor, turn off "My cards," and filter for the Vanguard set.

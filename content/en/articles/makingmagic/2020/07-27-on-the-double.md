@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:18:30+00'
   template: contentful
   sha256: a75137b392cd02ce4fa8cd74f87eab4ac36471c5ef8c360a89bd9edb5530196e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to my second *Double Masters* preview week. Last week, I talked about the design of the set. This week I decided to share some stories about how cards in the set were originally designed. (I did a similar article for *Core Set 2021* that got a very positive response, so I thought I'd do it again.) Also, before my article is done, I'll share two new preview cards for *Double Masters*. That said, on with the stories.
 
@@ -271,7 +264,7 @@ If you think you know what the card is, or just want to see the card now, click 
 
 # Double Down
 
-That's all the time we have for today. I hope you enjoyed hearing my stories and seeing the previews. As always, I'm eager for your feedback, both on today's column and on the set in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed hearing my stories and seeing the previews. As always, I'm eager for your feedback, both on today's column and on the set in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Until next time, may you have twice the fun when playing *Double Masters*.
 

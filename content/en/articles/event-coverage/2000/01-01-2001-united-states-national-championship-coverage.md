@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-10-27 22:21:07+00'
   template: drupal
   sha256: d3f5dd42f29940a0b537920f91324b062c4d5ba200d51343d251c42d9b9f5f21
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ## Magic: The Gathering US Nationals
 
@@ -145,11 +138,11 @@ In order for events to begin on time, please arrive fifteen minutes before the s
 
 #### Questions:
 
-You should receive your player packet by **April 30, 2001**. If you have not received it by this date please contact Andy Heckt by phone at **(425) 254-2941**, or by email at **heckt@wizards.com**.
+You should receive your player packet by **April 30, 2001**. If you have not received it by this date please contact Andy Heckt by phone at **(425) 254-2941**, or by email at **<a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>**.
 
 #### Player Contact:
 
 Andy Heckt  
  If calling in North America: 1-425-254-2941  
- Email: heckt@wizards.com  
+ Email: <a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>\
  FAX: 425-687-8259

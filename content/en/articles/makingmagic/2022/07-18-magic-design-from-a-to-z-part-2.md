@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:36:35+00'
   template: contentful
   sha256: b5b0b0dba3de2a7444c8b7bf0f9f361cfc1ffdb5c96b88fd50cfaee4368db5bb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started a three-part series telling behind-the-scenes design stories of 26 different cards, starting with each letter of the alphabet. [Last week](/en/articles/makingmagic/2022/07-11-magic-design-from-a-to-z-part-1), I got up to I, so this week, my stories pick up with J.
 
@@ -257,7 +250,7 @@ I knew a tap would be a little too good, so I was looking for a different cost. 
 
 # Man of Letters
 
-That's all my stories for today. As always, I'm eager to hear your feedback. Any thoughts on today's stories or cards? You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
+That's all my stories for today. As always, I'm eager to hear your feedback. Any thoughts on today's stories or cards? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)) with feedback.
 
 Join me next week for the stories R through Z.
 

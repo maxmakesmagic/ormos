@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-06 19:54:45+00'
   template: drupal
   sha256: 2df374be003c7bf82899891f90d4570539ad03886270c9b60f6683e66d486985
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mike@arizonagamer.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mike@arizonagamer.com
-  occurrences: 1
+render_recovery: []
 ---
 *Mike Bahr*
 
@@ -104,4 +97,4 @@ Mike from Tempe, over and out!
 
 --  
  - Arizona Gamer Staff - arizonagamer.com - Tempe,AZ -  
- - Mike Bahr - DCI Level 3 Judge - mike@arizonagamer.com -
+ - Mike Bahr - DCI Level 3 Judge - <a href="mailto:" data-archived-email="mike@arizonagamer.com">mike@arizonagamer.com</a> -

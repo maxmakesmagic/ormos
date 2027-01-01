@@ -49,13 +49,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Check out this little fellow from *Fallen Empires*. 
 
@@ -171,7 +164,7 @@ The deck looks to win in a rush, using Generator Servants and Treasonous Ogres t
 
 The deck is obviously rough around the edges, but it gives a glimpse at some of the possibilities available with Generator Servant.
 
-Finally, with the new layout for the website, there is a new way to reach me! I look forward to deck ideas, article ideas, your unique formats and great stories, all sent to me at mtgseriousfun@gmail.com.
+Finally, with the new layout for the website, there is a new way to reach me! I look forward to deck ideas, article ideas, your unique formats and great stories, all sent to me at <a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>.
 
 Bruce Richard
 

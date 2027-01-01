@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2014-12-09 23:11:03+00'
   template: drupal
   sha256: b4aebd9fe482e99da06f8e75f9c1d6fed10e9e43ec07ffd0d1be97f5e4f1f240
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/5c/68/5c68fde8518aaeb27d8981b036371f29565dd08500e0e9a09bf8cda6588ae338.jpg)
 
@@ -124,7 +117,7 @@ Before I wrap up, I want to encourage everyone to check out DailyMTG.com every d
 
 Bruce Richard  
 [@manaburned](https://twitter.com/manaburned)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

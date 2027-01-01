@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2006-08-28 13:14:30+00'
   template: classic_asp
   sha256: 231db888d7254cf3b2b481fb5be799f486299a15c6d17b297e6f6c47b7d4db27
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tandy.heckt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - andy.heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -67,7 +60,7 @@ Players can view their Pro Club level [here](/en/articles/event-coverage/undated
 
 **Example**: Player A has a Pro Players Club level of 4, Player B has a Pro Players Club level of 2, Player C has a Pro Players Club level of 1. The total of these levels is 7. This team is invited to Pro Tour-Charleston.
 
-If you believe there is an error with your Pro Points or Pro Club Level, please contact Andy Heckt at andy.heckt@wizards.com
+If you believe there is an error with your Pro Points or Pro Club Level, please contact Andy Heckt at <a href="mailto:" data-archived-email="andy.heckt@wizards.com">andy.heckt@wizards.com</a>
 
 ### Constructed Rating
 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-08-19 01:01:19+00'
   template: drupal
   sha256: fa48ed7189d3a2fdfb51407a25955db79a2b5756bcecd9ccb61cb0905331d2d9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello *Magic Online* players.
 
@@ -115,7 +108,7 @@ We're also continuing to look at the way players play and develop offerings that
 
 Once you're playing, we want to make sure you feel rewarded for the experience. We want to build off the success of Play Points and make sure that players of all types get prizes that match their expectations. This ranges from basic prize adjustments to exploring ways to better celebrate in-game success—like going undefeated in a League—to rewarding our most competitive players in the *Magic Online* Championship Series. These types of changes are tailor-made for involving the Player Advisory Board, and we are excited to include them in this process.
 
-That said, even this list is just scratching the surface of the kinds of changes we'd like to make. We're committed to improving your *Magic Online* experience every chance we get, but your feedback is crucial to this process and making sure we're focusing on the right changes. If you have changes you'd like to see, make sure you contact us, either by emailing us at MagicOnlineFeedback@wizards.com; reaching out on Twitter [@MagicOnline](http://www.twitter.com/MagicOnline) or [@ckiritz](http://www.twitter.com/ckiritz); or asking a question on our [Tumblr](http://wizardsmtgo.tumblr.com/). Tell us what you like or what you think could be improved. We're always listening.
+That said, even this list is just scratching the surface of the kinds of changes we'd like to make. We're committed to improving your *Magic Online* experience every chance we get, but your feedback is crucial to this process and making sure we're focusing on the right changes. If you have changes you'd like to see, make sure you contact us, either by emailing us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>; reaching out on Twitter [@MagicOnline](http://www.twitter.com/MagicOnline) or [@ckiritz](http://www.twitter.com/ckiritz); or asking a question on our [Tumblr](http://wizardsmtgo.tumblr.com/). Tell us what you like or what you think could be improved. We're always listening.
 
 Thanks for being the best fans around, now get back to your League match.
 

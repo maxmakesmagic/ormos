@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 # Expectations versus Reality
 
@@ -474,6 +467,6 @@ I don't think [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160223000
 
 Undoubtedly these are not the only multiplayer all-stars from *Oath of the Gatewatch*. I have a deck with [Brago, King Eternal](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brago%2C+King+Eternal) that includes [Eldrazi Displacer](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), [Deepfathom Skulker](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepfathom+Skulker), and [Linvala, the Preserver](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+the+Preserver), but I haven't had a chance to get a game in with it yet, so none of them made this list. I suspect [Nissa, Voice of Zendikar](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) and [Zendikar Resurgent](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) will both be all-stars, but I haven't picked them up yet to try them. Finally, [Endbringer](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endbringer) pretends like [Prophet of Kruphix](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix) never left the Commander format, and I can't wait to run it in just the right decks.
 
-If you've had the chance to run these or other *Oath of the Gatewatch* cards that you feel are all-stars, let me know on Twitter ([@manaburned](http://www.twitter.com/manaburned)) or email (mtgseriousfun@gmail.com). I'd love to hear your stories!
+If you've had the chance to run these or other *Oath of the Gatewatch* cards that you feel are all-stars, let me know on Twitter ([@manaburned](http://www.twitter.com/manaburned)) or email (<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>). I'd love to hear your stories!
 
 Bruce Richard

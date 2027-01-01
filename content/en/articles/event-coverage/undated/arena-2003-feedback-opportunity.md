@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2004-11-16 22:02:22+00'
   template: classic_asp
   sha256: 2fec4f868f7e137d504f99a83930ae485a29023817d02668aa7123b3f6fd7c0f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tdci@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ### 
 
@@ -51,7 +44,7 @@ The **Magic** Arena League program is being redesigned and upgraded for 2003 in 
 
 The goal of Arena League is to help retailers get people playing in their stores and to get players used to playing competitive **Magic** before they take the next important step into sanctioned tournaments.
 
-We're giving the public a chance to share their ideas of what they would like to see. Please email your suggestions to dci@wizards.com with the subject line "Arena 2003 Suggestions". 
+We're giving the public a chance to share their ideas of what they would like to see. Please email your suggestions to <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a> with the subject line "Arena 2003 Suggestions".
 
 Here are the constraints:
 
@@ -73,7 +66,7 @@ Some additional questions that you can answer in your email are:
 
 5\. What should we do to make sure people don't just order Arena kits and sell the prizes on Ebay or through some other dishonest means?
 
-I will personally read every suggestion that is sent. Please remember to send your suggestions to dci@wizards.com. Suggestions must be sent before August 23, 2002. 
+I will personally read every suggestion that is sent. Please remember to send your suggestions to <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>. Suggestions must be sent before August 23, 2002.
 
 Take Care,
 

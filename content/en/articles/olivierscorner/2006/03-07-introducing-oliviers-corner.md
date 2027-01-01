@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2007-10-09 16:02:24+00'
   template: classic_asp
   sha256: ea17f7a3adba24f109c9be439ad4849cea140183464857062812b6699ab97318
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            magiceurope@hasbro.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiceurope@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -83,7 +76,7 @@ You’ll hear about known and also less known players – how they prepare for a
 
 As a start, we’ll guide you onto the road to Pro Tour Prague, to follow several players who will attend the event, with or without a qualification in their pocket. Look forward to similar pages for GPs (Torino as an example) or Worlds in Paris!
 
-Interested in a certain topic? Want to read about a player? Comments, reactions or suggestions? Just send us an email at magiceurope@hasbro.be
+Interested in a certain topic? Want to read about a player? Comments, reactions or suggestions? Just send us an email at <a href="mailto:" data-archived-email="magiceurope@hasbro.be">magiceurope@hasbro.be</a>
 
 More to come soon!
 

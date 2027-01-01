@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:35:18+00'
   template: aspx
   sha256: e13c0bbde0053ad9346b45261006f0904748c64b4c1f1b813200175655c7dad7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:david.ong@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: September 17-18, 2011  
 **Event Location**: Aperture25  
@@ -134,4 +127,4 @@ Players not registered by 9:00 AM on September 17, 2011 may be denied entry to C
 
 ### Contact information
 
-**Email**: david.ong@wizards.com
+**Email**: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>

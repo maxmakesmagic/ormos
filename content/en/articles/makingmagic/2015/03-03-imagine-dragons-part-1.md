@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:14:26+00'
   template: contentful
   sha256: ad6e847960d2cb40a13d0a8598515e8b06d7a008b116078dcfa9aaa652c3cc56
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first week of *Dragons of Tarkir* previews. Sarkhan went back into the past and changed the history of Tarkir. Let's examine what exactly he did and how design crafted a set to reflect it. As always I'll show off a fun preview card along the way.
 
@@ -193,7 +186,7 @@ To demonstrate, let me show off my preview card for today. World, I'd like you t
 
 # Dragon On
 
-There is a lot more to the design story of *Dragons of Tarkir*, but I've unfortunately run out of time for today. Luckily, this is a Part 1, so I'll get to continue this story next week. As always I am interested in your feedback. You can write to me through email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+There is a lot more to the design story of *Dragons of Tarkir*, but I've unfortunately run out of time for today. Luckily, this is a Part 1, so I'll get to continue this story next week. As always I am interested in your feedback. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I start talking about the other new mechanics in the set as well as the overall structure that was key to make the block work.
 

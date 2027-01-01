@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2009-06-02 08:58:01+00'
   template: aspx
   sha256: 9452d260c991afada49173dcd52c0e7a725a34be42f4240cdf07650e7694ac65
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:genis@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - genis@paradise.net.nz
-  occurrences: 1
+render_recovery: []
 ---
 **In addition to the main Nationals event, NZ Nationals will host a great Public events program with something for everyone. So even if you are not qualified – come along and join in the fun** 
 
@@ -98,4 +91,4 @@ render_recovery:
  Standard $10, Extended $10, SCA Booster Draft $25  
  Prizes, boosters and other MtG giveaways
 
-For more information contact Wellington Premier T/O Gene Brumby genis@paradise.net.nz
+For more information contact Wellington Premier T/O Gene Brumby <a href="mailto:" data-archived-email="genis@paradise.net.nz">genis@paradise.net.nz</a>

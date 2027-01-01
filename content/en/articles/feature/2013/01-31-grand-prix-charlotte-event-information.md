@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-27 20:33:34+00'
   template: drupal
   sha256: ba9c39b0d731310dc19bd86bf04546ec1d5a40fa12d363d013dad60edf723329
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@starcitygames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/d0/fc/d0fc6c3ffc3373e76ebb3dc84261630c68a857300ece6ee9e49540c866453016.jpg)**Information**
 
@@ -243,7 +236,7 @@ Airport, hotel, and other travel information can be found at [gpcharlotte.com](h
 ### Contact Information
 
 Tournament Organizer: [StarCityGames.com](http://www.starcitygames.com/)  
- Email: events@starcitygames.com  
+ Email: <a href="mailto:" data-archived-email="events@starcitygames.com">events@starcitygames.com</a>\
  Phone: 540-767-4263 x280 
 
 **Venue Address**

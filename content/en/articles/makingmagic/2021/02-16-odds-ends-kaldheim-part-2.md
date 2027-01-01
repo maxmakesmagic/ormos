@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:16:06+00'
   template: contentful
   sha256: 4f6953653c3ce605653c0e2dff9c0d44bed3e69a01f6c5d81663b242a1bbdd42
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/02-09-odds-ends-kaldheim-part-1), I started answering your questions about *Kaldheim*. This week, I continue.
 
@@ -187,7 +180,7 @@ So, are we going to make more supertypes? I believe we will. Devoid (from *Battl
 
 # I'm a Little *Norse*
 
-That's all the time we have for today. I want to thank everyone who took the time to send in a question. My apologies that I couldn't get to them all. As always, I would love to hear any feedback on today's column, any of my answers, or *Kaldheim* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I want to thank everyone who took the time to send in a question. My apologies that I couldn't get to them all. As always, I would love to hear any feedback on today's column, any of my answers, or *Kaldheim* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for "One Thousand and Counting."
 

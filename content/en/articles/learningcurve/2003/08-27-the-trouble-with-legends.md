@@ -604,13 +604,6 @@ render_recovery:
   labels:
   - Shambling Swarm
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 * * *
 
@@ -822,6 +815,6 @@ Next week is when things start to heat up around here. *Mirrodin* previews are o
 
 * * *
 
-*Brian may be reached at brian@fightlikeapes.com.*
+*Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.*
 
 ![Mirrodin: September 1](https://i.ormos.uk/0c/85/0c85d148316b021c0e1f78c37a557470bffcc6efb7c4bf458aa877d791eab420.jpg)

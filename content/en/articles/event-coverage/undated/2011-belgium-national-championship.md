@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:34:56+00'
   template: aspx
   sha256: e9aaca6cc25034e77fad615c6cfcd4af5ae3122b66c46c3d485d3936b7312416
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:werner@outpost.be"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - werner@outpost.be
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 29-31, 2011  
 **Event Location**: Outpost Antwerpen  
@@ -117,4 +110,4 @@ Players not registered by 9:00 AM on Friday, July 29th, 2011 may be denied entry
 
 ### Contact information
 
-Email: werner@outpost.be
+Email: <a href="mailto:" data-archived-email="werner@outpost.be">werner@outpost.be</a>

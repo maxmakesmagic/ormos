@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 2b27b7edea47d972c29738bc26ba2e5be97160e0df035dd5afc40a7f76344c34
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:president@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - president@starcitygames.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -171,5 +164,5 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [StarCityGames](http://www.starcitygames.com/)  
-**Email:** president@starcitygames.com  
+**Email:** <a href="mailto:" data-archived-email="president@starcitygames.com">president@starcitygames.com</a>\
 **Telephone:** 1-540-767-4263

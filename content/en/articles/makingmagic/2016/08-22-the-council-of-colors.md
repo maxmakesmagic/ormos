@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:51+00'
   template: contentful
   sha256: 1af6a69e2a9779de51bc55c35f24767b891b17306b8a5013cb31ad4bcd9199b4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Today I'm going to introduce you to the Council of Colors. All of you should now be saying to yourself, "The Council of Colors? I've never heard of that." And you haven't because until right now I've never publicly talked about it. In fact, no one has ever publicly talked about it. This is something the design team created over a year ago, yet it is a completely unknown entity to the public. Well, I plan for that to change today because this group is doing good work and I want the world to know about it.
 
@@ -235,7 +228,7 @@ Usually the Council of Colors will have a recommendation, and we try to seek con
 
 # Introductions Complete
 
-And that, my faithful readers, shows what the Color of Councils is and what it does. I hope today has given you some insight into an important process that we haven't previously shined a spotlight on. As always, I'm eager for your feedback both on today's column and on the Council of Colors. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that, my faithful readers, shows what the Color of Councils is and what it does. I hope today has given you some insight into an important process that we haven't previously shined a spotlight on. As always, I'm eager for your feedback both on today's column and on the Council of Colors. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for this year's "State of Design."
 

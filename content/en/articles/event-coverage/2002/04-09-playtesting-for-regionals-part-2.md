@@ -818,13 +818,6 @@ render_recovery:
   labels:
   - Persecute
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 Part one of this article focused on the viable beatdown decks to play or prepare for in the upcoming Regional Championships. This, the second (and final - I promise) installment of my Standard metagame overview will examine the promising control and combo decks in the format, starting with the once - and perhaps future - king, that pinnacle of dental hygiene himself - Psychatog.
 
@@ -1083,4 +1076,4 @@ So if you're willing to brave the field of black hate and want to draw a bunch o
 
 This concludes my wrap up of the major control and combo decks to expect at Regionals, and thus my Standard format overview. This is not, admittedly, a complete and comprehensive examination of the format - Standard is too wide open for such an analysis to be possible without committing far more space than two articles would allow. There are a number of other powerful decks that are likely to pop up at regionals, but those covered in this series are the ones that are the most important in defining the metagame, as they have received the most attention on internet strategy sites and are thus the best defined. Many other decks, like u-r Madness/Burn, g-r-u Madness Beatdown, and w-u-r CounterTrenches all seem to have the tools to perform well in Regionals, but are not sufficiently well defined to consider as cornerstones of the metagame. While I would expect the majority of decks that show up at Regionals to be at least based upon the strategies discussed in this article series, simply due to consistency and strength in numbers, I would not be at all surprised to see more rogue strategies take home National invitations. 
 
-As I said in my last article, I will do my best to answer all emails I get prior to this weekend's Regional championships, so feel free to send any specific questions to majesk@aol.com. I can't promise that I'll get back to you in time, so keep up your playtesting in the meantime, and good luck.
+As I said in my last article, I will do my best to answer all emails I get prior to this weekend's Regional championships, so feel free to send any specific questions to <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>. I can't promise that I'll get back to you in time, so keep up your playtesting in the meantime, and good luck.

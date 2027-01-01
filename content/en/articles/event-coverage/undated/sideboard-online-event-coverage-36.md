@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2021-12-08 06:47:16+00'
   template: drupal
   sha256: 38b51cee881e14ad187a7ad440f95ec32b46e4c0a365797eb0976841e23fe53c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:liaison@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - liaison@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ## **1998 World Championships  
 Feedback and Comments**
@@ -55,7 +48,7 @@ Yes. We're hoping to post the top 8 for both the Standard and Rath Cycle constru
 **Q:** \[OK, this isn't a question. We did get some good information on Randy Buehler's Rath Cycle deck from someone who should be in the know:\]
 
 From: Randy Buehler  
- To: liaison@wizards.com  
+ To: <a href="mailto:" data-archived-email="liaison@wizards.com">liaison@wizards.com</a>
 
 \*\*This is Randy Buehler's wife using his account.\*\* 
 

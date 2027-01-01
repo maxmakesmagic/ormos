@@ -74,13 +74,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 With each new set, I like to take a look at the cards to see how they function in multiplayer games. I'm looking for that card that gets an extra benefit due to multiple players. These cards aren't necessarily the best cards in *Magic 2015* for your multiplayer decks. [Nissa, Worldwaker](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) is a great card and will likely see play at your kitchen table. The problem is that Nissa isn't any better with multiple opponents, so you won't see her here. Given the choice between her and [Endless Obedience](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Obedience), I'll take [Nissa, Worldwaker](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker). However, for this list, [Endless Obedience](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Obedience) makes the list while Nissa sits on the sidelines.
 
@@ -192,4 +185,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned) 
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

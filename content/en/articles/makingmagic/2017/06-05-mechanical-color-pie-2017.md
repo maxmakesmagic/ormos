@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:49:48+00'
   template: contentful
   sha256: 1f81d8fe69f80aced8219c3067f8747a9f7fce362148367bf5c115653806d156
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Today, I'm going to do something that players have been asking me to do for years. I'm going to lay out the color pie as it connects to all (okay most—I'm sure I'll forget a few things) of the mechanics. The reason I've been hesitant to do this is because the color pie, like the game, is always in flux and I was concerned that once I write it down, it would confuse people when they looked it up years later. So, here's what I've decided to do. I'm going to make this a feature I do every few years so that I can update it and show the flux.
 
@@ -2243,7 +2236,7 @@ This started with [Lich](https://web.archive.org/web/20170605000000/https://gath
 
 # Whew!
 
-I'll be honest, I didn't have any idea how big a project this was going to be when I started. I hope you all enjoy this rather exhaustive look at the mechanical color pie. As I assume players will use this column as a resource, if you see something missing or you think is incorrect, please let me know so I can fix it (or explain why it's correct). You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I'll be honest, I didn't have any idea how big a project this was going to be when I started. I hope you all enjoy this rather exhaustive look at the mechanical color pie. As I assume players will use this column as a resource, if you see something missing or you think is incorrect, please let me know so I can fix it (or explain why it's correct). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for the kind of article that's sure to get you all talking.
 

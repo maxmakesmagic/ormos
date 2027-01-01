@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2004-11-13 07:01:43+00'
   template: classic_asp
   sha256: c7ec00aaf595e7f5d3bcc3b10ecf93b2ddae0c6471b13fd1de9c50cd5228fc04
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jeff.donais@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjeff.donais@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jeff.donais@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -82,8 +68,8 @@ We're in the middle of the process of writing next year's DCI rules and regulati
 
 One of the topics that we discussed for a long time was whether a player was responsible for telling their opponent what the current power and toughness of their creatures is. Should a player have to calculate the power and toughness of their creatures whenever the opponent asks? We also talked about whether a player could tell their opponent that they were holding a Counterspell, even if they were not. Top-level judges vehemently disagree on this issue and have different opinions on the subject.
 
-I hope you found this interesting. Feel free to email me if you have any comments. I won't be able to respond to each email, but I will certainly read them all. 
+I hope you found this interesting. Feel free to <a href="mailto:" data-archived-email="jeff.donais@wizards.com">email me</a> if you have any comments. I won't be able to respond to each email, but I will certainly read them all.
 
 Jeff Donais  
  DCI Manager  
-jeff.donais@wizards.com
+<a href="mailto:" data-archived-email="jeff.donais@wizards.com">jeff.donais@wizards.com</a>

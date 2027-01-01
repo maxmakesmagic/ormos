@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:31+00'
   template: contentful
   sha256: c22d9dd5fbb8b9e1abff5eb5e0675883a12b54a6d99a6286e5b5af28498b043b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/04-01-waging-war-of-the-spark-part-1) was part one of my *War of the Spark* design story. In it, I talked all about how we came up with and executed on the Planeswalker theme of the set. Today, I'm going to talk about one of the two mechanics in the set, the returning one. This is no simple story though because that returning mechanic is proliferate, and its return journey to Standard *Magic* is a long and winding one. I'm going to tell that story today and then preview a brand-new legendary creature with proliferate that I'm sure many of you will enjoy. I hope that sounds fun.
 
@@ -201,7 +194,7 @@ As you can see with the double-proliferating death trigger, we're playing around
 
 # Proliferate Expectations
 
-That's all the time I have for today. I hope you enjoyed the tale of proliferate's return to the game. As always, I'm eager to hear any feedback you have on today's column or *War of the Spark*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I hope you enjoyed the tale of proliferate's return to the game. As always, I'm eager to hear any feedback you have on today's column or *War of the Spark*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I talk about a wild side trip the design took as well as the story behind the amass mechanic.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:11:43+00'
   template: contentful
   sha256: ee935407ef3b742aa42b5219e0dbfdcf9e9caf3880f9c0e6e911ab1b9e1865a2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Five years ago, I started a mega-series I call "Question Mark Mailbags." For each one, I ask my Twitter followers for questions starting with a particular question word. I started with the word *How* ("Know How, [Parts 1](/en/articles/makingmagic/2009/07-27-decisions-decisions-part-i) and [2](/en/articles/makingmagic/2009/08-10-decisions-decisions-part-ii)").
 
@@ -333,7 +326,7 @@ That's a tricky question to answer, as it depends what aspect you're looking at.
 
 **"What You Talkin' 'Bout, Willis?"**
 
-That's all the time I have for today. Thank you to everyone who sent in questions. I'm sorry I couldn't get to them all. As always, I'm interested to hear your feedback. You can drop me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Thank you to everyone who sent in questions. I'm sorry I couldn't get to them all. As always, I'm interested to hear your feedback. You can drop me <a href="mailto:" data-archived-email="making.magic@Hotmail.com">an email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I write an article inspired by a podcast (I usually tend to do things the other way around).
 

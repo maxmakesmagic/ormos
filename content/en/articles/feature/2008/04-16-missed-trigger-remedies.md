@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-21 18:40:07+00'
   template: drupal
   sha256: b9420f63c7c590ef21eacbadcd814e19b8525cdb60fe02f1b731e965156059e5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:%20srittau@jroger.in-berlin.de
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - srittau@jroger.in-berlin.de
-  occurrences: 1
+render_recovery: []
 ---
 **Note:** This article is based on the [March 2008 Penalty Guide](https://media.ormos.uk/99/be/99bef41e4fb8e0e7d58288acbc60849c848b4622d81eb4abd9a2f0b23f8a4e5c.doc).
 
@@ -163,6 +156,6 @@ If the error is caught within a turn cycle, the ability is put on the stack. Whe
 
 These are only a few examples for a rather complex topic. Missed triggers promise to remain exciting in the future and will provide much fun and entertainment to both players and judges. While the current rules for handling missed triggers are quite complex, they provide a much more fair and consistent way for judges to handle these cases compared to how they used to be handled.
 
-I would like to thank Scott Marshall, Toby Elliott, and Kersten RÃ¼ckert for proofreading, commenting, and pointing out flaws in my reasoning or explanation. If you have any questions or comments regarding this article you can reach me at srittau@jroger.in-berlin.de or in EFnet's #mtgjudge channel, where I'm known as jroger. If you want to print the flowchart, let me know so I can send you a better quality version (higher resolution or Postscript) of it.
+I would like to thank Scott Marshall, Toby Elliott, and Kersten RÃ¼ckert for proofreading, commenting, and pointing out flaws in my reasoning or explanation. If you have any questions or comments regarding this article you can reach me at <a href="mailto:" data-archived-email="%20srittau@jroger.in-berlin.de">srittau@jroger.in-berlin.de</a> or in EFnet's #mtgjudge channel, where I'm known as jroger. If you want to print the flowchart, let me know so I can send you a better quality version (higher resolution or Postscript) of it.
 
 Sebastian Rittau

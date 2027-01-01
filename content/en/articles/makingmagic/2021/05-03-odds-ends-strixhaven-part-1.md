@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-06-19 02:32:30+00'
   template: contentful
   sha256: 8a7db290ce0ee0b9387fbc8bf70500de5ff47d6dad019759e208ff1a627b1550
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 I like to do a mailbag column or two for each set to answer some of your questions about it. Today, I answer your questions about *Strixhaven: School of Mages*. Here's the tweet I posted:
 
@@ -205,7 +198,7 @@ As the data implies Commander is currently the most played format (discounting "
 
 # Class Dismissed
 
-That's all the time I have for questions today. Thanks to everyone who took the time to ask a question. If you enjoy asking me questions, I do this sort of thing every day on my blog, [Blogatog](https://markrosewater.tumblr.com/). As always, I'm eager for any feedback on any of my answers or on *Strixhaven* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for questions today. Thanks to everyone who took the time to ask a question. If you enjoy asking me questions, I do this sort of thing every day on my blog, [Blogatog](https://markrosewater.tumblr.com/). As always, I'm eager for any feedback on any of my answers or on *Strixhaven* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I answer more of your *Strixhaven* questions.
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:40+00'
   template: contentful
   sha256: 4bf0391572d0098a7ed80006bbe6906aacc83803db667ae76eef7920cc9e1401
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to another installment of "Nuts & Bolts," my series dedicated to players interested in designing their own *Magic* cards and/or sets. Once a year, I write another column for this series. For those interested in making your own cards, this series provides hands-on technical advice. For those not interested in making your own cards, it gives an inside look behind the scenes to see how we put *Magic* sets together.
 
@@ -251,7 +244,7 @@ Before we wrap up today, there's one last thing I want to stress. Your mechanics
 
 # Have Fun Storming the Castle!
 
-That's all I have for today. I hope this helps get your homemade set one step closer to completion. As always, I'm eager to hear your thoughts on both today's article and the "Nuts & Bolts" series as a whole. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. I hope this helps get your homemade set one step closer to completion. As always, I'm eager to hear your thoughts on both today's article and the "Nuts & Bolts" series as a whole. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when *Dominaria* previews begin.
 

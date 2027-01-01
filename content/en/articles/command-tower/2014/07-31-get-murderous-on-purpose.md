@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Commander is a titular format. Choosing your commander defines the rules of your deck and often provides the impetus and focus for everything else that follows. We choose a legendary creature for innumerable reasons, and it's the most distinctive and public element. We remember other players' decks by the commanders they chose and how they used them.
 
@@ -574,7 +567,7 @@ Finding yourself on the opposite site of "I love this commander!" isn't somethin
 
 This week's question isn't about that: When you want to destroy things in Commander, what are your go-to ways to do it?
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain how you destroy things
 *   Sample decklist is requested (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

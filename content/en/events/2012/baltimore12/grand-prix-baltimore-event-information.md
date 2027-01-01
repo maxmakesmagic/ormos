@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-03 00:22:24+00'
   template: aspx
   sha256: b1eca665e5c5abf92f1e97f141c063718733c26d062ba6cf279e2625300543fe
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ryan@bluewizard.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Ryan Stapleton
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:laurel@dreamwizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - laurel@dreamwizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cd/09/cd09d972ab0a7cfb30c1ef69ee97d0c80fa4fb9e86e930e718177069eb91a551.jpg) 
 
@@ -134,7 +120,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- The Head Judge for Grand Prix Baltimore is Crisitiana Dionisio. Judges interested in working at this event should submit an application through [dcifamily.org](http://www.dcifamily.org/event/370/). Judge Certification is available at this event and should be arranged beforehand. Please contact Grand Prix Baltimore Judge Manager Ryan Stapleton with questions and/or to make arrangements for certification. 
+ The Head Judge for Grand Prix Baltimore is Crisitiana Dionisio. Judges interested in working at this event should submit an application through [dcifamily.org](http://www.dcifamily.org/event/370/). Judge Certification is available at this event and should be arranged beforehand. Please contact Grand Prix Baltimore Judge Manager <a href="mailto:" data-archived-email="ryan@bluewizard.net">Ryan Stapleton</a> with questions and/or to make arrangements for certification.
 
 * * *
 
@@ -245,7 +231,7 @@ Miles to venue from surrounding cities:
 ### Contact Information
 
 Tournament Organizer: [Laurel Chiat](http://www.dreamwizards.com/)  
- Email: laurel@dreamwizards.com  
+ Email: <a href="mailto:" data-archived-email="laurel@dreamwizards.com">laurel@dreamwizards.com</a>\
  Phone: 301-881-3530 (Dream Wizards retail store)
 
 **Venue Address** 

@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-23 08:33:17+00'
   template: drupal
   sha256: 18aa628e6682439073f7ef51d1bc91c0d1050392cb5349bc88f440d730319245
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:DailyMTGCast@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - DailyMTGCast@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -75,7 +68,7 @@ This is the biweekly audio podcast for DailyMTG.com.
 
 The Daily MTG Podcast is on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20130423000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-**Send us your feedback, questions or ideas!** Email DailyMTGCast@wizards.com
+**Send us your feedback, questions or ideas!** Email <a href="mailto:" data-archived-email="DailyMTGCast@wizards.com">DailyMTGCast@wizards.com</a>
 
 **[Episode 14 - Alexis and *Dragon's Maze*](https://media.ormos.uk/78/65/786538a7de0a25a1045d0160e03a103f1da416b12e546ed84a26ce3570864f28.mp3)** - The crew talks to Alexis Janson about being lead designer on the new set and her journey from Great Designer Search 1 to *Dragon's Maze*. *(33:22)*  
  (11.4 MB)

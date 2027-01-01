@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:02:50+00'
   template: aspx
   sha256: eca6498b9b1739524a41e5633c7c51c41a02d95df56241c1a004f305effe3126
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Magic@ps-games.nl"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Magic@ps-games.nl
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 20-21 August 2011  
 **Event Location**: NDC Den Hommel  
@@ -129,7 +122,7 @@ In addition, The top 4 will receive compensation for the travel costs to the 201
 
 ### Contact information
 
-E-mail: Magic@ps-games.nl  
+E-mail: <a href="mailto:" data-archived-email="Magic@ps-games.nl">Magic@ps-games.nl</a>\
  Website: [www.ps-games.nl](http://www.ps-games.nl/)
 
 ### Public Events

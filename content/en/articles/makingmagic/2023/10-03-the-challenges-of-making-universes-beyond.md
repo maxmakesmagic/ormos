@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: ec28b7eed89a5e1b0d6bbb10270768851ea770b97a6b0b7f953583a51df6f25c
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -293,7 +286,7 @@ Finally, you might think you've seen all the Doctors, but I have one more. Click
 
 **The War Doctor (Surge Foil Showcase)**
 
-And with that final preview, my article ends here. I hope you enjoyed my look at what goes into making a *Universes Beyond* product. As always, I'm eager for your feedback on today's article, any of the cards I showed you, on elements I talked about, or on *Magic: The Gathering® – Doctor Who™* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And with that final preview, my article ends here. I hope you enjoyed my look at what goes into making a *Universes Beyond* product. As always, I'm eager for your feedback on today's article, any of the cards I showed you, on elements I talked about, or on *Magic: The Gathering® – Doctor Who™* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for another article in my "Lessons Learned" series.
 

@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: a27c9874b297fef9c6a61b8a35cbce41dc9d729d54015384f2b5d1ebb6e2c916
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -156,7 +149,7 @@ An interesting thing about *Magic* design or, one could argue, all creative ende
 
 ## City Tour
 
-That's all the time I have for today. I hope you enjoyed this look at the original *Ravnica* block and all the influences it's had on future *Magic* design. If you have any thoughts on this article, last week's article, or the *Ravnica* block itself, you can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed this look at the original *Ravnica* block and all the influences it's had on future *Magic* design. If you have any thoughts on this article, last week's article, or the *Ravnica* block itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 I'll be off for the holidays over the next two weeks, but I'll be back in three weeks with an article talking about why *Magic* design sets so many restrictions (only cast this as a sorcery, only play this on your turn, only play this once per turn, etc.).
 

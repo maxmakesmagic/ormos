@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 *Khans of Tarkir* is almost upon us, with Prerelease events all this weekend for you to whet your appetite on clan warfare. It's been an exciting few weeks of previews, and the opportunity to share one of the set's biggest cards wasn't lost on me.
 
@@ -384,7 +377,7 @@ So it's not a [Clever Impersonator](https://web.archive.org/web/20140918000000/h
 
 While we'll talk a little more about everything *else* in *Khans of Tarkir* next week (after we've all had a chance to [attend a Prerelease](https://web.archive.org/web/20140918000000/http://locator.wizards.com/) this weekend) I wanted to get your thoughts on the next question of the week: **What are your favorite ways to draw cards that *don't* require blue mana?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain which cards and why
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

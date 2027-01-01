@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 23:09:01+00'
   template: aspx
   sha256: 540d0a6fac7eea1dc5580ab5cd2ce58c95644db5e56e6bf9797e32d66a101f15
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:lexxicon85@mail.ru"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lexxicon85@mail.ru
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 24-26 June 2011  
 **Event Location**: CDK MAI  
@@ -128,7 +121,7 @@ National team 2011 (including alternate) will receive tickets to Worlds, San Fra
 ### Contact information
 
 **Telephone**: +79267355275 (Eugene Bazhenov)  
-**Email**: lexxicon85@mail.ru  
+**Email**: <a href="mailto:" data-archived-email="lexxicon85@mail.ru">lexxicon85@mail.ru</a>\
 **Website**: [http://www.mymagic.ru/nationals](http://www.mymagic.ru/nationals)
 
 ### Additional information

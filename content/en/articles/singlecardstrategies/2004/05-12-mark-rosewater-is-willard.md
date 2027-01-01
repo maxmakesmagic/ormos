@@ -328,13 +328,6 @@ render_recovery:
   labels:
   - Vampiric Tutor
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tadrianlsullivan@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - adrianlsullivan@yahoo.com
-  occurrences: 1
 ---
 * * *
 
@@ -419,4 +412,4 @@ I hope that you find the Rats as exciting a concept as I did. I'm not sure if th
 See you next week!
 
 \- Adrian Sullivan  
-adrianlsullivan@yahoo.com
+<a href="mailto:" data-archived-email="adrianlsullivan@yahoo.com">adrianlsullivan@yahoo.com</a>

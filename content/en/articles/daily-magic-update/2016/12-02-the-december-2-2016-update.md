@@ -58,13 +58,6 @@ archive_source:
   template: drupal
   sha256: f8516308ad8299c4462b4eb3054ff1d03bcbc59076600dfdf0ca4e1eaec91ef4
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:standardshowdown@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - standardshowdown@wizards.com
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -73,7 +66,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-The Daily *Magic* Update is a roundup of everything *Magic* you should know on December 2, 2016. Today's Update is brought to you by standardshowdown@wizards.com. That's the email to send in your Standard Showdown decklist after you crush it this weekend. Don't forget to include your record!
+The Daily *Magic* Update is a roundup of everything *Magic* you should know on December 2, 2016. Today's Update is brought to you by <a href="mailto:" data-archived-email="standardshowdown@wizards.com">standardshowdown@wizards.com</a>. That's the email to send in your Standard Showdown decklist after you crush it this weekend. Don't forget to include your record!
 
 # What to Watch This Weekend
 

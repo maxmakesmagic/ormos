@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-06 04:40:19+00'
   template: drupal
   sha256: 7f5f0ef0c241127ee29e4550965b9f4a3861016d500adc9b14215e45e6f61a5c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *DailyMTG is catching you up on some of the best articles from the past year while our whole crew enjoys the holidays. We’re replaying some of our authors' most popular works and some of your favorites December 15–26, but don’t be surprised if we have a special present or two for you somewhere during the holidays…*
 
@@ -159,4 +152,4 @@ I considered myself lucky to still be alive when the game ended. My [Dragon Broo
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned/)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Beginnings are usually the best part about discovering things. While it's possible to [turn that idea on its head](/en/articles/command-tower/2015/06-04-my-magic-endings), generally a fresh start is exciting, fun, and something we can all share.
 
@@ -660,7 +653,7 @@ Sharing is caring, after all.
 
 This week's question is for everyone that's had something to share with others: **How did you introduce someone else to Commander?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the moment and what made it special
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:40:51+00'
   template: aspx
   sha256: 09d3d3bc7c0e0237c1427b425db424053cbb0da64719ed8419e280bbb54a86c6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:mtgcyprus@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgcyprus@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:michalis@mpviolins.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - michalis@mpviolins.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 25 June 2011  
 **Location**: MTG Cyprus, 181 Stoa Georgiou Papadopoulou 1011  
@@ -59,7 +45,7 @@ The **Magic: the Gathering** Cyprus National National Championship is open to al
 
 ### Contact information
 
-**Email**: mtgcyprus@gmail.com, michalis@mpviolins.com  
+**Email**: <a href="mailto:" data-archived-email="mtgcyprus@gmail.com">mtgcyprus@gmail.com</a>, <a href="mailto:" data-archived-email="michalis@mpviolins.com">michalis@mpviolins.com</a>\
 **Telephone**: 00357-99352605, 00357-99122775  
 **Website**: [http://www.facebook.com/group.php?gid=109287369106242](http://www.facebook.com/group.php?gid=109287369106242)
 

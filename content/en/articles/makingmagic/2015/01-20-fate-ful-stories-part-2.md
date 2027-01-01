@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:18:40+00'
   template: contentful
   sha256: 3f05b99161d9706bbaba46a9989c322733d1ff584e11798521d4916fefac1bb5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last week, I started telling [card-by-card design stories](https://web.archive.org/web/20150120000000/https://magic.wizards.com/node/315605) about *Fate Reforged*. I got to J. That means today is the rest of the alphabet (although I'm skipping ahead to L).
 
@@ -233,7 +226,7 @@ As temporarily stealing is the weaker of the two abilities, the overlap of the a
 
 # Laying the Cards on the Table
 
-And that finishes up my jaunt through the card-by-card design stories from *Fate Reforged*. I hope you enjoyed the different behind-the-scene peeks. As always, I'm interested in any feedback you may have. You can contact me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that finishes up my jaunt through the card-by-card design stories from *Fate Reforged*. I hope you enjoyed the different behind-the-scene peeks. As always, I'm interested in any feedback you may have. You can contact me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we'll see if I can find the time.
 

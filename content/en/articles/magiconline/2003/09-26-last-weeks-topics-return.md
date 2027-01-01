@@ -59,13 +59,6 @@ archive_source:
   template: classic_asp
   sha256: 3ec0f0a2c3431a606bb2c8397c5c091a567c33486d673be934e7f0c37c71bfdc
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagicconduct@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magicconduct@wizards.com
-  occurrences: 1
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Goblin[War[Wagon')
@@ -154,7 +147,7 @@ However, I can already see the attempted scam: "just give us your username and p
 
 ***No one who works on* Magic Online *will ever ask you for your password.***
 
-If you get an email or someone contacts you asking for your password, report it to magicconduct@wizards.com.
+If you get an email or someone contacts you asking for your password, report it to <a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a>.
 
 I know some of you have seen me repeat this *ad nauseum.* Why do I keep saying it? Because people keep falling for it and losing their cards. Giving away your password is like leaving your binder sitting on the table while you walk out of the tournament room.
 

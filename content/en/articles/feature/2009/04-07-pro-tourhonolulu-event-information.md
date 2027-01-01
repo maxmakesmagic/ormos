@@ -50,21 +50,7 @@ archive_source:
   captured_at: '2016-12-25 06:38:57+00'
   template: drupal
   sha256: ef90ea679ecd1b1c4dc1cd89d74737641b9ddce5f89da9c39b7f38435d0cbf02
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:helene.bergeot@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - helene.bergeot@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/01/df/01df75f45403ce18bdbc194a40c70ec36a733705972a3c863f71b75a9cbbece8.jpg)
 
@@ -122,7 +108,7 @@ We encourage players to attend mandatory registration on Thursday. However we un
 
 Players not registered by 8:30AM on June 5 may be denied entry to the Pro Tour.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at at +1-206-793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 ### Tournament Hall Hours
 
@@ -146,7 +132,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set up a press credential for Pro Tour–Honolulu. Wizards asks that all media requests be submitted by May 29 (one week prior to the event).
+Please contact Hélène Bergeot at <a href="mailto:" data-archived-email="helene.bergeot@wizards.com">helene.bergeot@wizards.com</a> if you wish to set up a press credential for Pro Tour–Honolulu. Wizards asks that all media requests be submitted by May 29 (one week prior to the event).
 
 ### Site Attractions
 

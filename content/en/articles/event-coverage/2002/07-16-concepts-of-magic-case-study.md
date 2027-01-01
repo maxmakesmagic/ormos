@@ -306,13 +306,6 @@ render_recovery:
   labels:
   - Skeletal Scrying
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjohnson3@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - johnson3@andrew.cmu.edu
-  occurrences: 1
 ---
 I would like to take a brief intermission from the main series to explore a match of **Magic** hands on and to discuss the merits and the flaws of the mulligan noted in the previous article. This sample match will illustrate how one can overcome even the worst luck. In the following match, I suffered some "unlucky" breaks. Had I played a bit better, I would have likely won regardless. We will look at the principles behind the play in the game as well as the principles involved in deciding when to mulligan. 
 
@@ -449,6 +442,6 @@ In the given scenario, you are tempted to keep because you have a good hand and 
 
 Please see the tempo chapter coming next for solutions to quiz questions.
 
-You can also email me any comments/criticism to johnson3@andrew.cmu.edu. From now on, I will be answering forum questions in the forum. 
+You can also email me any comments/criticism to <a href="mailto:" data-archived-email="johnson3@andrew.cmu.edu">johnson3@andrew.cmu.edu</a>. From now on, I will be answering forum questions in the forum.
 
 It is a further goal of mine to try and analyze specific drafts and games in my writings. If you have a well-annotated game or draft you want to send in for discussion, I may be able to discuss it in a future column. All games and drafts should come with as much detail as possible, since the more detail, the easier it is for me to use and the more likely I am to use it.

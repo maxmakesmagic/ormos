@@ -41,28 +41,7 @@ archive_source:
   captured_at: '2022-05-18 20:15:42+00'
   template: drupal
   sha256: 5775e12dc75c0eb8d0f49f1f9a27adcbd9ec138441a26d82d7c716b60cf9133d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Tupahue@ctcinternet.cl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Tupahue@ctcinternet.cl
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:reid@wizards.com%20
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reid@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ctoepker@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reid@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Tournament Dates:** June 23–25, 2000
 
@@ -80,7 +59,7 @@ Hotel Tupahue
  San Antonio 477  
  Tel: (56-2) 638 3810 - 639 4977  
  Fax: (56-2) 639 5240 - Casilla 50500  
- E-mail: Tupahue@ctcinternet.cl  
+ E-mail: <a href="mailto:" data-archived-email="Tupahue@ctcinternet.cl">Tupahue@ctcinternet.cl</a>\
  Santiago - Chile
 
 [www.tupahue.cl](http://www.tupahue.cl/)
@@ -200,10 +179,10 @@ Tickets for the Chile Open are USD $6.00 or Peso $3,000.
 
 **Judge Information:**
 
-Would you like to judge at the Latin America Championship? Contact Reid Schmadeka at reid@wizards.com for more information.
+Would you like to judge at the Latin America Championship? Contact Reid Schmadeka at <a href="mailto:" data-archived-email="reid@wizards.com%20">reid@wizards.com</a> for more information.
 
 **Artists & Side Events:**
 
 Magic artists Donato Giancola and D. Alexander Gregory will be available for signing your **Magic** cards on Friday, June 22, Saturday, June 23, and Sunday, June 24, from 11:00 a.m.6:00 p.m.
 
-For more information, contact Reid Schmadeka at <reid@wizards.com**\>.**
+For more information, contact Reid Schmadeka at <<a href="mailto:" data-archived-email="ctoepker@wizards.com">reid@wizards.com</a>**\>.**

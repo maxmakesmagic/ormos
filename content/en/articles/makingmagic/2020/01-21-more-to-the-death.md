@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:26:38+00'
   template: contentful
   sha256: cf6649c6212ad4f00268074b118d808376555d5ceaf7c7a60f18b47110444856
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2020/01-14-to-the-death), I began telling card-by-card design stories from *Theros Beyond Death*. I have more stories to tell though.
 
@@ -225,7 +218,7 @@ It definitely raised a few eyebrows as this was us letting black explore new col
 
 # *Death* Takes a Holiday
 
-That's all the stories I have for this week. If you have any feedback on any of the cards, this column, or *Theros Beyond Death*, please feel free to email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the stories I have for this week. If you have any feedback on any of the cards, this column, or *Theros Beyond Death*, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I answer your questions about *Theros Beyond Death*.
 

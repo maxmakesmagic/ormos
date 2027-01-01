@@ -493,13 +493,6 @@ render_recovery:
   labels:
   - Vitalize
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -569,4 +562,4 @@ In short, Heartseeker was built for this color. Cupid, whoever he or she is, is 
 
 * * *
 
-You may email Anthony at seriousfun@wizards.com. He cannot give deck help.
+You may email Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. He cannot give deck help.

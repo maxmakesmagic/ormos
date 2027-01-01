@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 The dust from *Magic Origins* Prerelease is settling just in time for its release Friday. While droves of you will be piling into *Friday Night Magic* at your local game stores, I'll be prepping to host a party most amazing.
 
@@ -589,7 +582,7 @@ There were many more submissions on how *Magic Origins* will impact Commander de
 
 This week's question turns to another set of origins, and it's a tough question I struggle with in Commander: **How do you play with, or against, Planeswalkers in Commander?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the Planeswalker and plans
 *   **Sample decklist** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

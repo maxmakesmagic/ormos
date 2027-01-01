@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:candres@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - candres@gmail.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/07/5d/075dddcb71c3a987af1046d686ca1d7a1b106b1d2270fabb913813fac0ae0f20.jpg)
 
@@ -345,4 +338,4 @@ If Urza feels guilty about the tragic end of the war, Mishra's deck gets to bene
 </div>
 </section>
 
-I hope you enjoyed this look into *Magic*'s distant past. If you put these decks together and try them out, email me your best gameplay stories at candres@gmail.com. Otherwise, I'd love to hear what custom duel deck you'd like to make. I might even take on your suggestion in a future article!
+I hope you enjoyed this look into *Magic*'s distant past. If you put these decks together and try them out, email me your best gameplay stories at <a href="mailto:" data-archived-email="candres@gmail.com">candres@gmail.com</a>. Otherwise, I'd love to hear what custom duel deck you'd like to make. I might even take on your suggestion in a future article!

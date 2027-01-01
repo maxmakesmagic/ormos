@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-09-30 05:33:17+00'
   template: drupal
   sha256: 10300922a8f7dbcc286ea1d5922ca001dc23dbc5b1f9f9dfeeda4f6a2de951dc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Tom.Ko@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Tom.Ko@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in San Diego. This information will help you to prepare now to attend in May. Pro Tour-San Diego will be held May 14-May 16, 2004 at the San Diego Convention Center.
 
@@ -117,12 +103,12 @@ Players may choose their hotels by going to [sitesofsandiego.com](http://sitesof
  Andy Heckt  
  Tel.: (425) 254-2941  
  Fax: (425) 687-8259  
- Email: heckt@wizards.com
+ Email: <a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>
 
 **Prizes and Awards Contact**  
  Tom Ko  
  Tel: (425) 254-2266  
- Email: Tom.Ko@wizards.com
+ Email: <a href="mailto:" data-archived-email="Tom.Ko@wizards.com">Tom.Ko@wizards.com</a>
 
 **Magic Rules Questions**  
  Tel: (800) 324-6496  

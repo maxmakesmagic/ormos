@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-01-20 11:11:21+00'
   template: drupal
   sha256: 4d421bab4afdc597ec677aef06c46bd4d92b34686a49ca1ce71d79913b46ad47
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:youmakethecomic@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - here
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -105,7 +98,7 @@ Get creative, have fun, and check the thread on Tuesday in the special ["You Mak
 
 ### Submission Rules
 
-All submission must be emailed here.  
+All submission must be emailed <a href="mailto:" data-archived-email="youmakethecomic@wizards.com">here</a>.\
  Submissions will be open from the Friday the comic art is posted until the following Monday afternoon at 3:00 pm PDT / 2200 UTC.
 
 The top ten submissions will be chosen by staff from the entries submitted.  
@@ -135,7 +128,7 @@ All comics must be within the guidelines of the [forums code of conduct](http://
 
 *How do I submit a comic?*
 
-All submissions must be emailed here. Make sure to include where you're from and either your first name or your forum name so we can credit you if you do well enough to make the vote or be the winner.
+All submissions must be emailed <a href="mailto:" data-archived-email="youmakethecomic@wizards.com">here</a>. Make sure to include where you're from and either your first name or your forum name so we can credit you if you do well enough to make the vote or be the winner.
 
 *How do I create a comic?*
 

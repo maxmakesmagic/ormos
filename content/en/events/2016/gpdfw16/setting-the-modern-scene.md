@@ -50,13 +50,6 @@ archive_source:
   template: drupal
   sha256: adc158dfc2a31889dda2fbb302e7c57bbfa2afdd7be2bd2b9c663aa06e920ec0
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:http://magic.wizards.com/en/events/coverage/gpgua16/day-2-metagame-breakdown-featuring-mklthd-2016-08-27
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Guangzhou
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -65,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-Showing up to a Modern Grand Prix certainly requires some guts. There are always enumerable decks to account for, and so many players invested in the format. If you don't believe me, just check out just the Day 2 metagame breakdowns from the last Modern Grand Prix weekend, in [Lille](/en/events/2016/gplil16/day-1-top-100-metagame-breakdown), Guangzhou, and [Indianapolis](/en/events/2016/gpind16/day-1-top-100-metagame-breakdown).
+Showing up to a Modern Grand Prix certainly requires some guts. There are always enumerable decks to account for, and so many players invested in the format. If you don't believe me, just check out just the Day 2 metagame breakdowns from the last Modern Grand Prix weekend, in [Lille](/en/events/2016/gplil16/day-1-top-100-metagame-breakdown), [Guangzhou](/en/events/2016/gpgua16/day-2-metagame-breakdown-featuring-mklthd), and [Indianapolis](/en/events/2016/gpind16/day-1-top-100-metagame-breakdown).
 
 But each time another Modern Grand Prix comes around, more and more players sleeve up cards from the last decade-plus of *Magic* and get to battling because the format is just so fun to play. Whatever you want, you can do. Whatever combo-deck, aggro-deck, hate-deck, prison-deck desire you have, you can explore it in Modern.
 

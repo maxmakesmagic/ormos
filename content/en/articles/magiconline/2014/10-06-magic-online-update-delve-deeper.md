@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2015-08-01 12:31:18+00'
   template: drupal
   sha256: ff37dbd06894d02f9164c07cecd7b9addbb8472924ae0eccc84edf31276a958e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MagicOnlineFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Greetings *Magic Online* players!
 
@@ -159,7 +152,7 @@ In the short term, we're continuing to focus on making the client perform better
 
 Beyond performance, we'll continue updating previously released features, such as the event details screen; we'll be taking steps to improve the Collection, Play Lobby, and Home screens to better meet player needs; and we'll refresh the multiplayer version of the Duel Scene to incorporate many of the changes that we've made with the standard Duel Scene.
 
-As always, let us know what you think of the changes by hopping on the [forums](https://web.archive.org/web/20141006000000/http://community.wizards.com/go/forum/view/75846/135046/Magic_Online_General), emailing us at MagicOnlineFeedback@wizards.com, following us on Twitter [@MagicOnline](https://twitter.com/MagicOnline), or filling in our [feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form). Also keep on the lookout for our *Magic Online* Satisfaction survey at the end of the month.
+As always, let us know what you think of the changes by hopping on the [forums](https://web.archive.org/web/20141006000000/http://community.wizards.com/go/forum/view/75846/135046/Magic_Online_General), emailing us at <a href="mailto:" data-archived-email="MagicOnlineFeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>, following us on Twitter [@MagicOnline](https://twitter.com/MagicOnline), or filling in our [feedback form](http://www.surveygizmo.com/s3/1028055/Magic-Online-Wide-Beta-Feedback-Form). Also keep on the lookout for our *Magic Online* Satisfaction survey at the end of the month.
 
 Happy gaming and have fun raising your banner in the [*Khans of Tarkir* events](/en/articles/magiconline/2014/09-15-khans-of-tarkir-prerelease-and-release-events#release)!
 

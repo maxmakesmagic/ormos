@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 19a316e745bb0ec1d1bf7383419dd134ab42114a0bc61ceee7de7751f0d64a34
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -181,4 +174,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## Contact Information
 
 **Tournament Organizer:** [Chain Links Events](http://sydney.cleventsgp.com/)  
-**Email:** info@cl-consultations.com
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>

@@ -45,13 +45,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:d_h_thomas@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - d_h_thomas@Hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -148,7 +141,7 @@ $35
 > 
 > Lloyd Dodson  
 >  Judge Manager Grand Prix Kansas City  
-> d\_h\_thomas@Hotmail.com  
+> <a href="mailto:" data-archived-email="d_h_thomas@Hotmail.com">d\_h\_thomas@Hotmail.com</a>\
 > [www.FeralEvents.com](https://web.archive.org/web/20131019201123/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.FeralEvents.com&origin=)
 
 ### Notes

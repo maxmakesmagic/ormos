@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-05-17 13:57:15+00'
   template: aspx
   sha256: c639af3feb72aee6938696df764196f11dfc4db9224991d1ad226ff9fc73b123
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:steve@legionevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - steve@legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/e3/cc/e3cce674f639c44455c7c0566720ad247be6dea5d58c1be8167218d5366a75c6.jpg) 
 
@@ -268,7 +261,7 @@ Once inside the Convention center, Exhibit Hall A is located on the lowest floor
 ### Contact Information
 
 Tournament Organizer: [Legion Events](http://www.legionevents.com/)  
- Email: steve@legionevents.com  
+ Email: <a href="mailto:" data-archived-email="steve@legionevents.com">steve@legionevents.com</a>\
  Phone Number: (612) 567-0698 
 
 **Tournament Location**  

@@ -49,14 +49,7 @@ archive_source:
   captured_at: '2022-01-22 18:31:57+00'
   template: drupal
   sha256: 9c51133158c8b831439ff34d51a230b74404f2f23f2c563a7f625b7b46b736dd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:l3.testing.manager@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Testing Manager
-  occurrences: 2
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -136,9 +129,9 @@ Recommendation Requirements:
 *   You may not begin requesting recommendations until at least one year after your L2 certification date.
 *   You may not begin requesting recommendations until your self-review is written and approved by the Verification Committee.**
 
-While you are encouraged to keep track of your progress on the Candidacy Prerequisites as early as you deem fit, the recommendation stage of the L3 advancement process is reserved for those candidates who have been L2 for at least a year, and who have taken an active role not only in the community, but in improving their craft and investing into their own development. *Before requesting recommendations, you must send a copy of your self-review to both your Regional Coordinator and the Testing Manager. Once you receive notification that your self-review has been approved by the Verification Committee, you may ask for recommendations from any L3+ judge. Any request for a recommendation must include a copy of your self-review and must be cc-ed to your Regional Coordinator.* 
+While you are encouraged to keep track of your progress on the Candidacy Prerequisites as early as you deem fit, the recommendation stage of the L3 advancement process is reserved for those candidates who have been L2 for at least a year, and who have taken an active role not only in the community, but in improving their craft and investing into their own development. *Before requesting recommendations, you must send a copy of your self-review to both your Regional Coordinator and the <a href="mailto:" data-archived-email="l3.testing.manager@gmail.com">Testing Manager</a>. Once you receive notification that your self-review has been approved by the Verification Committee, you may ask for recommendations from any L3+ judge. Any request for a recommendation must include a copy of your self-review and must be cc-ed to your Regional Coordinator.*
 
-If you believe that you have met all of the Candidacy Prerequisites, send your application to **both** your Regional Coordinator and the Testing Manager. This application must be detailed and specific; make sure that it contains explanations of the ways in which you have met each of the requirements. Your application must include: 
+If you believe that you have met all of the Candidacy Prerequisites, send your application to **both** your Regional Coordinator and the <a href="mailto:" data-archived-email="l3.testing.manager@gmail.com">Testing Manager</a>. This application must be detailed and specific; make sure that it contains explanations of the ways in which you have met each of the requirements. Your application must include:
 
 *   Review IDs for advancement reviews (even if you were not the certifying judge), self-review, recommendation reviews, and other relevant reviews
 *   Exam ID for your L3 assessment exam

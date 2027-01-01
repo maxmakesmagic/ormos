@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 19012f88e1f3e891d98f97de22da050bdb2c7e22113d5cb2562edab1bdb7ad10
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -255,7 +248,7 @@ The team focused initially on what tools we had available to make puzzles. We co
 
 ## "The Mystery Begins"
 
-That's all I have for today. I'm excited by the set we put together, as well as all the puzzles, and am eager for all of you to both play it and solve it. As always, I'd love any feedback on today's column, *Murders at Karlov Manor*, or any of the puzzles. Please reach me via email or any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all I have for today. I'm excited by the set we put together, as well as all the puzzles, and am eager for all of you to both play it and solve it. As always, I'd love any feedback on today's column, *Murders at Karlov Manor*, or any of the puzzles. Please reach me via <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week as I share card-by-card design stories from *Murders at Karlov Manor*.
 

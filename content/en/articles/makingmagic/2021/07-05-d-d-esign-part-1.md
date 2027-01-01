@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:59:57+00'
   template: contentful
   sha256: 01f6a0011e7dfd0d3f3461c71480e2dd1eca245e591fff554ed94bbd565048d5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Hello, and welcome to the first preview week of *Dungeons & Dragons: Adventures in the Forgotten Realms*. I'm going to start walking you through the set's design, introduce you to the Vision Design team, and show off some cool preview cards. You know, the usual.
 
@@ -223,7 +216,7 @@ Planeswalkers are a fundamental part of modern *Magic*, so we decided we wanted 
 
 # You Rest for the Night
 
-That's all the time we have for today. I hope you enjoyed the beginning of our design tale. As always, if you have any feedback, either on the article or on *Adventures in the Forgotten Realms* itself, you can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you enjoyed the beginning of our design tale. As always, if you have any feedback, either on the article or on *Adventures in the Forgotten Realms* itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I started talking about the mechanics and themes of the set.
 

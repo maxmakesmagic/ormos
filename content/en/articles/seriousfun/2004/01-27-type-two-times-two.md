@@ -123,13 +123,6 @@ render_recovery:
   labels:
   - Lobotomy
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -255,4 +248,4 @@ If absolutely nothing happens, we casual players will still have these wonderful
 
 * * *
 
-*You may email Anthony at seriousfun@wizards.com. But please try to post opinions on this topic to the message boards, where actual Wizards staff can read them as well!*
+*You may email Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. But please try to post opinions on this topic to the message boards, where actual Wizards staff can read them as well!*

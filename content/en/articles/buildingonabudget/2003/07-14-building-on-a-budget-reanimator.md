@@ -336,13 +336,6 @@ render_recovery:
   labels:
   - may your creatures gain +X/+Y
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tnateheiss@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - nateheiss@yahoo.com
-  occurrences: 1
 ---
 ### What Falls Down, Must Come Up
 
@@ -406,5 +399,5 @@ Until next time, may your creatures gain +X/+Y.
 
 Nate Heiss  
  Team CMU  
-nateheiss@yahoo.com  
+<a href="mailto:" data-archived-email="nateheiss@yahoo.com">nateheiss@yahoo.com</a>\
  Nateheiss on ***Magic** Online*

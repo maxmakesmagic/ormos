@@ -35,27 +35,6 @@ archive_source:
   template: drupal
   sha256: 7d1a498d601247dc8d9a77789fedc1e7784d953116243f0758e415e7f0b15d20
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PremierPlay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PremierPlay@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PremierPlay@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -103,9 +82,9 @@ Follow live streaming video coverage of Pro Tour *Shadows Over Innistrad* on Dai
 
 Registration takes place on April 21 from 4 p.m. - 7 p.m. at the Pro Tour venue.
 
-If you are unable to attend the official player registration that day, please email PremierPlay@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration that day, please email <a href="mailto:" data-archived-email="PremierPlay@wizards.com">PremierPlay@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
-Players must have a signed waiver and consent form to compete at Pro Tour *Shadows over Innistrad*. Forms are available onsite or can be obtained by contacting PremierPlay@wizards.com.
+Players must have a signed waiver and consent form to compete at Pro Tour *Shadows over Innistrad*. Forms are available onsite or can be obtained by contacting <a href="mailto:" data-archived-email="premierplay@wizards.com">PremierPlay@wizards.com</a>.
 
 Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
@@ -221,7 +200,7 @@ In addition to that, the on-site vendor is offering some cool exclusives at this
 
 ## Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Shadows over Innistrad*. Wizards of the Coast asks that all media requests be submitted according to this schedule:
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Shadows over Innistrad*. Wizards of the Coast asks that all media requests be submitted according to this schedule:
 
 Video coverage: By March 21 (4 weeks prior to the event)
 

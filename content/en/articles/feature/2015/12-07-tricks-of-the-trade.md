@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-03 00:44:23+00'
   template: drupal
   sha256: c807d6d1dc71483e33d82c7dd6cfa417bc1ab0592dd632b959f557f055cb701b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:SleipOdin@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - SleipOdin@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 *B Tucker*
 
@@ -128,4 +121,4 @@ I hope that one or more of things has helped/will help you as much as it's helpe
 
 B Tucker  
  AIM - SleipOdin  
-SleipOdin@yahoo.com
+<a href="mailto:" data-archived-email="SleipOdin@yahoo.com">SleipOdin@yahoo.com</a>

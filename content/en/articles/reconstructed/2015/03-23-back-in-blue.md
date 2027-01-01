@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 9
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 New cards can bring all kinds of excitement to the table. New decks, fresh strategies, and all kinds of innovation are all things to be expected when a new set hits Standard.
 
@@ -687,7 +680,7 @@ A new set is about to come out, and you know what that means: it's nearly time f
 
 **Deadline:** Monday, March 30 at 6 p.m. Pacific Time.
 
-**Submit all decklists by emailing me at** **reconstructeddecks@gmail.com****.**
+**Submit all decklists by emailing me at** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

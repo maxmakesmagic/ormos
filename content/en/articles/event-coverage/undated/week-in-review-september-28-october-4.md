@@ -154,13 +154,6 @@ render_recovery:
   labels:
   - Rakavolver
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### 
 
@@ -235,4 +228,4 @@ Davis, like most Domain players, relied on Evasive Action as the only counterspe
 
 To be fair to Wescoe, game 3 should have never happened at all. Davis lost game one to blatantly miscounting the amount of damage his opponent could deal over the next two turns, and casting Sabertooth Nishoba instead of a Rakavolver with kicker. Alas, Davis eventually won the battle of blunders, by not committing a game-breaking mistake in game 2.
 
-Got an interesting news story, comment, play of the week, or **Magic** trivia to report? Please e-mail me at ashv80@hotmail.com.
+Got an interesting news story, comment, play of the week, or **Magic** trivia to report? Please e-mail me at <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a>.

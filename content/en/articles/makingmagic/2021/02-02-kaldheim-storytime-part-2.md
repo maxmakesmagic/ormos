@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:10:38+00'
   template: contentful
   sha256: 576346274866f4760b5e45b629298cc8c28d09b6f38cdba9dfdad3ffd5b2577f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/01-26-kaldheim-storytime-part-1), I started telling card-by-card design stories from *Kaldheim*. I have more stories to tell, so that means we get a part two. That said, on with the stories.
 
@@ -277,7 +270,7 @@ We have and will continue to print legendary lands from time to time when the ca
 
 # "And They All Lived Happily Ever After"
 
-That's all my stories for today. I hope you enjoyed hearing how the cards came to be. As always, I'm eager for any feedback, whether it be about this article, cards I talked about, or *Kaldheim* in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all my stories for today. I hope you enjoyed hearing how the cards came to be. As always, I'm eager for any feedback, whether it be about this article, cards I talked about, or *Kaldheim* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I answer your questions about *Kaldheim*.
 

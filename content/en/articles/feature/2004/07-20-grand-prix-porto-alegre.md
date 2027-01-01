@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-11 23:37:47+00'
   template: drupal
   sha256: eb38ffa8ac311ef78f933e5b3c8ec097bb16e4a3776cc9d1563ac0331ab004fa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:henrique@devir.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - henrique@devir.com.br
-  occurrences: 1
+render_recovery: []
 ---
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 
@@ -116,7 +109,7 @@ Attendance at Grand Prix - Porto Alegre is limited to the first 500 players, so 
      The structure for Grand Prix–Porto Alegre will be modified Swiss-style (50-minute rounds). If the event has 799 participants or less, the Top 64 players advance to the second day of competition for prizes and invitations. If the event has 800 or more participants, the top 128 will advance to day 2. The top 8 previously uninvited Players will receive invitations to Pro Tour-January 05.
 *   **Judges**
      The Head Judge for Grand Prix–Porto Alegre will be Juan Del Compare of Argentina.
-     If you wish to volunteer as a judge at Grand Prix–Porto Alegre, please contact Henrique Santa Rosa at henrique@devir.com.br.
+     If you wish to volunteer as a judge at Grand Prix–Porto Alegre, please contact Henrique Santa Rosa at <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>.
 *   **Tournament Divisions and Prizes**
      Grand Prix–Porto Alegre will feature the standard “main-tournament” prize schedule as well as a special “Amateur" prize schedule. The Amateur prizes will be paid to the highest-finishing amateur players *regardless of their standing in the Grand Prix*. All prizes are in U.S. Dollars.
 

@@ -58,79 +58,9 @@ archive_source:
   captured_at: '2021-10-22 14:16:21+00'
   template: drupal
   sha256: 7e50c9e549536ea5538e8a16371992d2651eb3bfd71a1851750baaffe05b2415
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ralphey@mtgmelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ralphey@mtgmelb.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:infinity@chariot.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - infinity@chariot.net.au
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:foggin@idx.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - foggin@idx.com.au
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:glenn@logicalchoice.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - glenn@logicalchoice.com.au
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott_paisley@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott_paisley@hotmail.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:dubbo_mtg@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dubbo_mtg@hotmail.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:ccmtas@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ccmtas@hotmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:genis@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - genis@paradise.net.nz
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:dragonlord147@paradise.net.nz
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dragonlord147@paradise.net.nz
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:williamd@anz.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - williamd@anz.com
-  occurrences: 2
+render_recovery: []
 ---
-<table><tbody><tr><td><b>TO</b></td><td><b>Date</b></td><td><b>Venue</b></td><td><b>Address 1</b></td><td><b>Address 2</b></td><td><b>Phone</b>&#10;					</td><td><b>Email</b></td></tr><tr><td>Russell Alphey</td><td>1/20/2007</td><td>RMIT</td><td>Student Cafeteria</td><td>Melbourne</td><td>0401 994 352</td><td><a>ralphey@mtgmelb.com</a></td></tr><tr><td>Russell Alphey</td><td>1/21/2007</td><td>RMIT</td><td>Student Cafeteria</td><td>Melbourne</td><td>0401 994 352</td><td><a>ralphey@mtgmelb.com</a></td></tr><tr><td>Lee Copus</td><td>1/20/2007</td><td>The Irish Club</td><td>11 Carrington Street, Adelaide</td><td>Adelaide</td><td>0412 909 582</td><td><a>infinity@chariot.net.au</a></td></tr><tr><td>Lee Copus</td><td>1/21/2007</td><td>The Irish Club</td><td>11 Carrington Street, Adelaide</td><td>Adelaide</td><td>0412 909 582</td><td><a>infinity@chariot.net.au</a></td></tr><tr><td>Chris Foggin</td><td>1/20/2007</td><td>Bowlers Club of NSW </td><td>95 York Street, Sydney</td><td>Sydney</td><td>0402 231 366</td><td><a>foggin@idx.com.au</a></td></tr><tr><td>Chris Foggin</td><td>1/21/2007</td><td>Dooleys Lidcombe Catholic and Community Club</td><td>24 John St, Lidcombe</td><td>Lidcombe</td><td>0402 231 366</td><td><a>foggin@idx.com.au</a></td></tr><tr><td>Chris Foggin</td><td>1/21/2007</td><td>Imperial Center</td><td>Mann Street, Gosford</td><td>Gosford</td><td>0402 231 366</td><td><a>foggin@idx.com.au</a></td></tr><tr><td>Glenn Doyle</td><td>1/20/2007</td><td>ANU Rooms G030 and G031 Copeland Building</td><td>Kingsley Street, Acton</td><td>Acton</td><td>02 6248 7722</td><td><a>glenn@logicalchoice.com.au</a></td></tr><tr><td>Glenn Doyle</td><td>1/21/2007</td><td>ANU Rooms G030 and G031 Copeland Building</td><td>Kingsley Street, Acton</td><td>Acton</td><td>02 6248 7722</td><td><a>glenn@logicalchoice.com.au</a></td></tr><tr><td>Scott Paisley</td><td>1/20/2007</td><td>Stadium Sports Bar Function Room</td><td>1120 Albany Hwy, Bentley</td><td>Perth</td><td>0431 895 475</td><td><a>scott_paisley@hotmail.com</a></td></tr><tr><td>Scott Paisley</td><td>1/21/2007</td><td>Stadium Sports Bar Function Room</td><td>1120 Albany Hwy, Bentley</td><td>Perth</td><td>0431 895 475</td><td><a>scott_paisley@hotmail.com</a></td></tr><tr><td>Mike Puccini</td><td>1/20/2007</td><td>Townsville Plaza Hotel</td><td>Tom Thumb Room</td><td>Townsville</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Mike Puccini</td><td>1/21/2007</td><td>Townsville Plaza Hotel</td><td>Tom Thumb Room</td><td>Townsville</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Mike Puccini</td><td>1/20/2007</td><td>Enoggera Memorial Hall</td><td>349 Wardell Street, ENOGGERA</td><td>Brisbane</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Mike Puccini</td><td>1/21/2007</td><td>Wooloongabba Bridge Club</td><td>67 Ipswich Road, WOOLOONGABBA</td><td>Brisbane</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Angus Foster</td><td>1/20/2007</td><td>UNE Armidale</td><td>UNE Bistro</td><td>Armidale</td><td>0439 847 611</td><td><a>dubbo_mtg@hotmail.com</a></td></tr><tr><td>Angus Foster</td><td>1/21/2007</td><td>Dubbo RSL</td><td>cnr Brisbane &amp; Wingewarra Sts Dubbo</td><td>Dubbo</td><td>0439 847 611</td><td><a>dubbo_mtg@hotmail.com</a></td></tr><tr><td>Matthew Joseph</td><td>1/20/2007</td><td>Phillip Smith Centre</td><td>2 Edward St</td><td>Glebe</td><td>0409 809 438</td><td><a>ccmtas@hotmail.com</a></td></tr><tr><td>Gene Brumby</td><td>1/20/2007</td><td>Wellington Bridge Club</td><td>Tinakori Road, Wellington</td><td>Wellington</td><td>64 21 259 4849</td><td><a>genis@paradise.net.nz</a></td></tr><tr><td>Gene Brumby</td><td>1/21/2007</td><td>Wellington Bridge Club</td><td>Tinakori Road, Wellington</td><td>Wellington</td><td>64 21 259 4849</td><td><a>genis@paradise.net.nz</a></td></tr><tr><td>James White</td><td>1/20/2007</td><td>Parnell Conference Centre</td><td>545 Parnell Rd, Parnell</td><td>Parnell</td><td>64 2 142 6366</td><td><a href="http://www.gameplayer.co.nz/">www.gameplayer.co.nz</a> </td></tr><tr><td>James White</td><td>1/21/2007</td><td>Parnell Conference Centre</td><td>545 Parnell Rd, Parnell</td><td>Parnell</td><td>64 2 142 6366</td><td><a href="http://www.gameplayer.co.nz/">www.gameplayer.co.nz</a> </td></tr><tr><td>Chris Williams</td><td>1/20/2007</td><td>Christchurch Bridge Club</td><td>Nova Place, Christchurch</td><td>Christchurch</td><td>64 21 164 4561</td><td><a>dragonlord147@paradise.net.nz</a></td></tr><tr><td>Chris Williams</td><td>1/21/2007</td><td>Christchurch Bridge Club</td><td>Nova Place, Christchurch</td><td>Christchurch</td><td>64 21 164 4561</td><td><a>dragonlord147@paradise.net.nz</a></td></tr><tr><td>David Williams</td><td>1/20/2007</td><td>Hamilton Bridge Club</td><td>Richmond Street, Hamilton</td><td>Hamilton</td><td>64 7 850 8285</td><td><a>williamd@anz.com</a></td></tr><tr><td>David Williams</td><td>1/21/2007</td><td>Hamilton Bridge Club</td><td>Richmond Street, Hamilton</td><td>Hamilton</td><td>64 7 850 8285</td><td><a>williamd@anz.com</a></td></tr></tbody></table>
+<table><tbody><tr><td><b>TO</b></td><td><b>Date</b></td><td><b>Venue</b></td><td><b>Address 1</b></td><td><b>Address 2</b></td><td><b>Phone</b>&#10;					</td><td><b>Email</b></td></tr><tr><td>Russell Alphey</td><td>1/20/2007</td><td>RMIT</td><td>Student Cafeteria</td><td>Melbourne</td><td>0401 994 352</td><td><a href="mailto:" data-archived-email="ralphey@mtgmelb.com">ralphey@mtgmelb.com</a></td></tr><tr><td>Russell Alphey</td><td>1/21/2007</td><td>RMIT</td><td>Student Cafeteria</td><td>Melbourne</td><td>0401 994 352</td><td><a href="mailto:" data-archived-email="ralphey@mtgmelb.com">ralphey@mtgmelb.com</a></td></tr><tr><td>Lee Copus</td><td>1/20/2007</td><td>The Irish Club</td><td>11 Carrington Street, Adelaide</td><td>Adelaide</td><td>0412 909 582</td><td><a href="mailto:" data-archived-email="infinity@chariot.net.au">infinity@chariot.net.au</a></td></tr><tr><td>Lee Copus</td><td>1/21/2007</td><td>The Irish Club</td><td>11 Carrington Street, Adelaide</td><td>Adelaide</td><td>0412 909 582</td><td><a href="mailto:" data-archived-email="infinity@chariot.net.au">infinity@chariot.net.au</a></td></tr><tr><td>Chris Foggin</td><td>1/20/2007</td><td>Bowlers Club of NSW </td><td>95 York Street, Sydney</td><td>Sydney</td><td>0402 231 366</td><td><a href="mailto:" data-archived-email="foggin@idx.com.au">foggin@idx.com.au</a></td></tr><tr><td>Chris Foggin</td><td>1/21/2007</td><td>Dooleys Lidcombe Catholic and Community Club</td><td>24 John St, Lidcombe</td><td>Lidcombe</td><td>0402 231 366</td><td><a href="mailto:" data-archived-email="foggin@idx.com.au">foggin@idx.com.au</a></td></tr><tr><td>Chris Foggin</td><td>1/21/2007</td><td>Imperial Center</td><td>Mann Street, Gosford</td><td>Gosford</td><td>0402 231 366</td><td><a href="mailto:" data-archived-email="foggin@idx.com.au">foggin@idx.com.au</a></td></tr><tr><td>Glenn Doyle</td><td>1/20/2007</td><td>ANU Rooms G030 and G031 Copeland Building</td><td>Kingsley Street, Acton</td><td>Acton</td><td>02 6248 7722</td><td><a href="mailto:" data-archived-email="glenn@logicalchoice.com.au">glenn@logicalchoice.com.au</a></td></tr><tr><td>Glenn Doyle</td><td>1/21/2007</td><td>ANU Rooms G030 and G031 Copeland Building</td><td>Kingsley Street, Acton</td><td>Acton</td><td>02 6248 7722</td><td><a href="mailto:" data-archived-email="glenn@logicalchoice.com.au">glenn@logicalchoice.com.au</a></td></tr><tr><td>Scott Paisley</td><td>1/20/2007</td><td>Stadium Sports Bar Function Room</td><td>1120 Albany Hwy, Bentley</td><td>Perth</td><td>0431 895 475</td><td><a href="mailto:" data-archived-email="scott_paisley@hotmail.com">scott_paisley@hotmail.com</a></td></tr><tr><td>Scott Paisley</td><td>1/21/2007</td><td>Stadium Sports Bar Function Room</td><td>1120 Albany Hwy, Bentley</td><td>Perth</td><td>0431 895 475</td><td><a href="mailto:" data-archived-email="scott_paisley@hotmail.com">scott_paisley@hotmail.com</a></td></tr><tr><td>Mike Puccini</td><td>1/20/2007</td><td>Townsville Plaza Hotel</td><td>Tom Thumb Room</td><td>Townsville</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Mike Puccini</td><td>1/21/2007</td><td>Townsville Plaza Hotel</td><td>Tom Thumb Room</td><td>Townsville</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Mike Puccini</td><td>1/20/2007</td><td>Enoggera Memorial Hall</td><td>349 Wardell Street, ENOGGERA</td><td>Brisbane</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Mike Puccini</td><td>1/21/2007</td><td>Wooloongabba Bridge Club</td><td>67 Ipswich Road, WOOLOONGABBA</td><td>Brisbane</td><td>07 3366 9166</td><td><a href="http://www.onlinegamecentre.com.au/">www.onlinegamecentre.com.au</a></td></tr><tr><td>Angus Foster</td><td>1/20/2007</td><td>UNE Armidale</td><td>UNE Bistro</td><td>Armidale</td><td>0439 847 611</td><td><a href="mailto:" data-archived-email="dubbo_mtg@hotmail.com">dubbo_mtg@hotmail.com</a></td></tr><tr><td>Angus Foster</td><td>1/21/2007</td><td>Dubbo RSL</td><td>cnr Brisbane &amp; Wingewarra Sts Dubbo</td><td>Dubbo</td><td>0439 847 611</td><td><a href="mailto:" data-archived-email="dubbo_mtg@hotmail.com">dubbo_mtg@hotmail.com</a></td></tr><tr><td>Matthew Joseph</td><td>1/20/2007</td><td>Phillip Smith Centre</td><td>2 Edward St</td><td>Glebe</td><td>0409 809 438</td><td><a href="mailto:" data-archived-email="ccmtas@hotmail.com">ccmtas@hotmail.com</a></td></tr><tr><td>Gene Brumby</td><td>1/20/2007</td><td>Wellington Bridge Club</td><td>Tinakori Road, Wellington</td><td>Wellington</td><td>64 21 259 4849</td><td><a href="mailto:" data-archived-email="genis@paradise.net.nz">genis@paradise.net.nz</a></td></tr><tr><td>Gene Brumby</td><td>1/21/2007</td><td>Wellington Bridge Club</td><td>Tinakori Road, Wellington</td><td>Wellington</td><td>64 21 259 4849</td><td><a href="mailto:" data-archived-email="genis@paradise.net.nz">genis@paradise.net.nz</a></td></tr><tr><td>James White</td><td>1/20/2007</td><td>Parnell Conference Centre</td><td>545 Parnell Rd, Parnell</td><td>Parnell</td><td>64 2 142 6366</td><td><a href="http://www.gameplayer.co.nz/">www.gameplayer.co.nz</a> </td></tr><tr><td>James White</td><td>1/21/2007</td><td>Parnell Conference Centre</td><td>545 Parnell Rd, Parnell</td><td>Parnell</td><td>64 2 142 6366</td><td><a href="http://www.gameplayer.co.nz/">www.gameplayer.co.nz</a> </td></tr><tr><td>Chris Williams</td><td>1/20/2007</td><td>Christchurch Bridge Club</td><td>Nova Place, Christchurch</td><td>Christchurch</td><td>64 21 164 4561</td><td><a href="mailto:" data-archived-email="dragonlord147@paradise.net.nz">dragonlord147@paradise.net.nz</a></td></tr><tr><td>Chris Williams</td><td>1/21/2007</td><td>Christchurch Bridge Club</td><td>Nova Place, Christchurch</td><td>Christchurch</td><td>64 21 164 4561</td><td><a href="mailto:" data-archived-email="dragonlord147@paradise.net.nz">dragonlord147@paradise.net.nz</a></td></tr><tr><td>David Williams</td><td>1/20/2007</td><td>Hamilton Bridge Club</td><td>Richmond Street, Hamilton</td><td>Hamilton</td><td>64 7 850 8285</td><td><a href="mailto:" data-archived-email="williamd@anz.com">williamd@anz.com</a></td></tr><tr><td>David Williams</td><td>1/21/2007</td><td>Hamilton Bridge Club</td><td>Richmond Street, Hamilton</td><td>Hamilton</td><td>64 7 850 8285</td><td><a href="mailto:" data-archived-email="williamd@anz.com">williamd@anz.com</a></td></tr></tbody></table>
 
 ### Sneak Peek
 

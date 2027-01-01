@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2013-07-01 00:17:21+00'
   template: aspx
   sha256: 81a531f8820c08e589de36e7e5071fd25bd7962033ea3c19bfeeaa2c6ea85936
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/9c/82/9c82f63a6a39930cc72d505657e5f2d516a0011ac97a2297ce94cb3f46fadd16.jpg) 
 
@@ -325,7 +318,7 @@ A popular domestic and international tourist destination, Hiroshima is full of h
 ### Contact Information
 
 Tournament Organizer: Ron Foster, Japan Premier Event Manager  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 **Venue Address** 
 

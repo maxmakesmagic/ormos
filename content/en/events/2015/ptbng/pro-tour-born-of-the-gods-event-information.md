@@ -49,21 +49,7 @@ archive_source:
   captured_at: '2022-07-06 11:24:26+00'
   template: drupal
   sha256: f7b439986edb00cedb4b26d6bf8b59e54d485fe7ae3999847b4717dd0dd3ffc5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:courtney.maheras@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - courtney.maheras@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/65/4c/654c14b1ddb56e18ef93f870f76a2a1c63d6f457d804573f80ca44e8cf19a6d0.jpg)
 
@@ -146,9 +132,9 @@ Sunday features a full slate of festivities that begin at 9 a.m. Key activities 
  We know you’re a fan of **Magic: The Gathering**; now you can make it official! Check out [Magic on Facebook](http://www.facebook.com/MagicTheGathering): become a fan, find out about new updates to **Magic** and the Pro Tour, view exclusive photos, share your story with the community, and more!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Born of the Gods*. Wizards of the Coast asks that all media requests be submitted by February 7 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Born of the Gods*. Wizards of the Coast asks that all media requests be submitted by February 7 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, February 20 from 4 p.m. - 8:30 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, February 20 from 4 p.m. - 8:30 p.m. at player registration (see below for information). If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -227,7 +213,7 @@ Rates: Single: 62€ (10% VAT included); Double: 64€ (10% VAT included).
 
 **Time:** 4-8:30 p.m., Thursday, February 20
 
-If you are unable to attend the official player registration Thursday evening, please email courtney.maheras@wizards.com as soon as possible so that we know that you will be attending and can plan accordingly.
+If you are unable to attend the official player registration Thursday evening, please email <a href="mailto:" data-archived-email="courtney.maheras@wizards.com">courtney.maheras@wizards.com</a> as soon as possible so that we know that you will be attending and can plan accordingly.
 
 **Location:** Ciudad de las Artes y las Ciencias  
  Museo de las Ciencias Príncipe Felipe  

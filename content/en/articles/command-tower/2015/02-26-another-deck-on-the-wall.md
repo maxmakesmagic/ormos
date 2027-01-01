@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Part of what makes Commander so amazing is how diverse decks are. Not "can be" or "have the potential for," but truly how wild and varied the cards and combinations we use turn out. Seeing something new in a game is a regular occurrence, particularly for me as I travel and play Commander with as many different players as I can.
 
@@ -537,7 +530,7 @@ There are many more ways opponents affect our decks and games than just these, b
 
 This week's question is a *non sequitur*: **Which creature tribe is best suited for a Commander deck, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300-word limit to explain the tribe and deck
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

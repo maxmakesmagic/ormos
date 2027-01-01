@@ -641,13 +641,6 @@ render_recovery:
   labels:
   - Ambush Commander
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tNOSPAMjcrosbymagic@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - NOSPAMjcrosbymagic@hotmail.com
-  occurrences: 1
 ---
 Our last edition's *Scourge* pack was again loaded with great cards. An aggressive red-black deck must choose between quality removal in the form of both creatures and spells. Tempo, versatility, and power must all be considered, and knowledge of both the archetype and the deck contents is required. Click [here](/en/articles/event-coverage/2003/07-03-limited-information-7) to view last week's edition.
 
@@ -721,4 +714,4 @@ Which card do you draft?
 
   
 
-Starting this week, you will have the opportunity to submit your own draft situations. Just email me all the cards in the deck up to the *Scourge* pack (or at least all the playable ones) as well as the *Scourge* pack itself, and your situation might be used in next week's Limited Information! I welcome all feedback as well, but depending on the volume I might be slow to respond. You can reach me at NOSPAMjcrosbymagic@hotmail.com. Just remove the NOSPAM of course.
+Starting this week, you will have the opportunity to submit your own draft situations. Just email me all the cards in the deck up to the *Scourge* pack (or at least all the playable ones) as well as the *Scourge* pack itself, and your situation might be used in next week's Limited Information! I welcome all feedback as well, but depending on the volume I might be slow to respond. You can reach me at <a href="mailto:" data-archived-email="NOSPAMjcrosbymagic@hotmail.com">NOSPAMjcrosbymagic@hotmail.com</a>. Just remove the NOSPAM of course.

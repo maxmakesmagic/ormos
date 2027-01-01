@@ -589,13 +589,6 @@ render_recovery:
   labels:
   - Humility
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tsinglecardstrategy@email.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - singlecardstrategy@email.com
-  occurrences: 1
 ---
 * * *
 
@@ -668,4 +661,4 @@ Here's an *Onslaught*-block legal Cleric deck that makes pretty good use of Unsp
 
 * * *
 
-*Bennie may be reached at singlecardstrategy@email.com.*
+*Bennie may be reached at <a href="mailto:" data-archived-email="singlecardstrategy@email.com">singlecardstrategy@email.com</a>.*

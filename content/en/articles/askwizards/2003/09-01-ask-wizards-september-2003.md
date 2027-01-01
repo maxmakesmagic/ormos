@@ -73,13 +73,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -111,7 +104,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>September 30, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/24/ed/24ed5be5578a04d4bd33e38ab1834ea7e497fbcee8f490f096ac18a1ccfd9f54.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;I have always heard of the occasional 'misprint' that sometimes occurs during the production of <b>Magic</b> cards. This may be a discoloration, misalignment or something else. However, I recently purchased an <i>Invasion</i> Tournament Pack and discovered that two of the Forests were 'misglued'. That is, the backing to the card and the front of the card were not physically attached, leaving me with two forests without a card back, and two card backs without fronts. I was wondering just how common this was, and is it worth keeping?&quot;<br> --Ivan</p>&#10;                  <p>&#10;                    <b>A:</b> From <b>Robert Gutschera</b>, Research &amp; Development:<br> &quot;It's not that common, and I'd certainly keep it as a curiosity. Whether it's worth money on the secondary market is hard to say. Most oddities (unless they are especially famous, like the blue Hurricane) don't have commonly accepted 'fair' values the way a normal rare from the set would have. Instead, they are worth whatever a particular buyer is willing to pay. Most people won't be that interested, but if you run into someone who collects misprints and mistakes, you might be able to get something good for it. Personally, I think it sounds kind of cool so I'd be inclined to keep it.&quot;</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

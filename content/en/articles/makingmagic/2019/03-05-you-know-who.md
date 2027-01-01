@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-22 09:09:36+00'
   template: contentful
   sha256: 8601425e23a7f5981d5c84ce2d6e3199d540c4f7dc85f4f1cff137aac0300c44
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Ten years ago, I started a mailbag series where I planned to ask each of the six question words (Who, What, Where, Why, When, and How). Here's what I've written already:
 
@@ -240,7 +233,7 @@ The first Planeswalker card-wise is a five-way tie. *Lorwyn* introduced the plan
 
 # Says Who?
 
-That's all the time I have for today. I hope you enjoyed my "who" mailbag. As always, I'm interested to hear your thoughts on today's column. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+That's all the time I have for today. I hope you enjoyed my "who" mailbag. As always, I'm interested to hear your thoughts on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week when it will be time to "where" you all out.
 

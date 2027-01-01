@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-10-07 16:41:51+00'
   template: drupal
   sha256: 35e0b5d7a712f3d32c8d7ab36196ca5c92091bc0aacb7535ac77b2a749b5a6e4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:MTGOFeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGOFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Today, I am excited to announce that Pro Tour Qualifiers (PTQ) and the *Magic Online* Championship Series (MOCS) events are both returning to *Magic Online* starting this August! We know that our players have been eagerly awaiting the return of these events as premier play is one of the key reasons that so many people play *Magic Online*. Premier play is a huge part of delivering awesome *Magic* experiences within *Magic Online*, so we are excited that *Magic Online* will again offer a path to the Pro Tour.
 
@@ -152,7 +145,7 @@ See the complete schedule and event rules [here](/en/articles/magiconline/undate
 
 See You Online!
 
-We are excited to bring premier play back to *Magic Online*. If you have any comments, concerns or feedback on this update, please direct them to MTGOFeedback@wizards.com. On Twitter, you can also follow *Magic Online* ([@MagicOnline](http://twitter.com/MagicOnline)) or use the [#MTGO](http://twitter.com/hashtag/mtgo) tag for discussion.
+We are excited to bring premier play back to *Magic Online*. If you have any comments, concerns or feedback on this update, please direct them to <a href="mailto:" data-archived-email="MTGOFeedback@wizards.com">MTGOFeedback@wizards.com</a>. On Twitter, you can also follow *Magic Online* ([@MagicOnline](http://twitter.com/MagicOnline)) or use the [#MTGO](http://twitter.com/hashtag/mtgo) tag for discussion.
 
 Thanks,  
  Mike Turian  

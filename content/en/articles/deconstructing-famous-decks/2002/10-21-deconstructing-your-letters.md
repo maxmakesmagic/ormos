@@ -530,13 +530,6 @@ render_recovery:
   labels:
   - March of Souls
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 * * *
 
@@ -720,7 +713,7 @@ They are 1/1 Spirit tokens from the [DCI Player Rewards program](https://web.arc
 
 Thanks to everyone who has written me. I do try to answer every email, although I know I have fallen short of that goal at times. In my next column I hope to take a stab at our esteemed editor's very own Nationals deck from a couple of years back -- "Angry Hermit". If Aaron is too modest to oblige, there have been a number of suggestions from readers, and I will try to look at one of those.
 
-As always, I can be reached at brian@fightlikeapes.com with your suggestions, comments, and criticisms.
+As always, I can be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a> with your suggestions, comments, and criticisms.
 
 * * *
 

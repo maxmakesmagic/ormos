@@ -82,14 +82,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:33+00'
   template: contentful
   sha256: 0025224c95ae6a9ba23cbd2446f4f8ea5d30e9d713063243032fd8f43ba4fe47
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 This last March, I went to the Game Developer's Conference in San Francisco and gave a design talk. These last two weeks and today, I've turned this speech into a series of articles (read [Part 1](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1) and [Part 2](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2) here). This is the third and final article. Obviously, if you haven't read the first two, I'd do that first, as this article assumes you have. That said, on with the lessons:
 
@@ -243,7 +236,7 @@ And that was the final lesson: that everything I've learned all clicks together.
 
 # 20 Years in the Making
 
-I hope you've enjoyed this column-version of my talk. As I said in the first part, my talk is [freely available on YouTube](https://www.youtube.com/watch?v=QHHg99hwQGY), so give that a look if you're interested. Response to the talk has been phenomenal, but I'm still interested in your feedback. What did you think of it? You can let me know through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you've enjoyed this column-version of my talk. As I said in the first part, my talk is [freely available on YouTube](https://www.youtube.com/watch?v=QHHg99hwQGY), so give that a look if you're interested. Response to the talk has been phenomenal, but I'm still interested in your feedback. What did you think of it? You can let me know through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when *Eldritch Moon* previews begin.
 

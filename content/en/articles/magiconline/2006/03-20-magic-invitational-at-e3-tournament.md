@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2008-04-24 09:30:20+00'
   template: classic_asp
   sha256: e6f55f9f6f590468f9d7dd007cc7ceff03af991c985b503301b1cfbdfbb9dd69
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            molworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
@@ -108,7 +101,7 @@ Prize: The winner of the Win a trip to Magic Invitational at E3 event receives e
 
 **Information for players who are qualified for the Win a trip to Magic Invitational at E3:**
 
-In order to remain eligible for Prizes, all *players qualified for the Win a trip to Magic Invitational at E3 event* must email molworldsqt@wizards.com by Thursday, March 30, 2006 at 12:00 PM PST with the following information: Full Legal Name, Full Address, Telephone number, and Birth date (including year). Player must put their MTG:O Username as the subject of the email. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championship.* In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff (marked with the Wizards logo beside their online name).
+In order to remain eligible for Prizes, all *players qualified for the Win a trip to Magic Invitational at E3 event* must email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> by Thursday, March 30, 2006 at 12:00 PM PST with the following information: Full Legal Name, Full Address, Telephone number, and Birth date (including year). Player must put their MTG:O Username as the subject of the email. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championship.* In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff (marked with the Wizards logo beside their online name).
 
 Failure to provide accurate information may result in significant penalties, including suspension from online **Magic** tournaments.
 

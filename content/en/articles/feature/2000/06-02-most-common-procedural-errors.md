@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-08-21 18:41:20+00'
   template: drupal
   sha256: 93905187485ddb1729d38cf788f28bf68717200ba9d8d8bccf95fd505edd4d19
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ceti@gildia.pl
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ceti@gildia.pl
-  occurrences: 1
+render_recovery: []
 ---
 *Adam Cetnerowski*
 
@@ -88,4 +81,4 @@ As a judge I have witnessed many procedural errors committed by players. Some of
 These according to my experience are the most often committed procedural errors. Some may not agree with me, but that's fine. Finishing up, I'd just like to remind everyone, about the suggestion that appeared on dcijudge-l some time ago: Take a minute at the begging of each round to remind players of a rule from the rulebook or the floor rules. I usually mention one of the above errors.
 
 Adam Cetnerowski  
-ceti@gildia.pl
+<a href="mailto:" data-archived-email="ceti@gildia.pl">ceti@gildia.pl</a>

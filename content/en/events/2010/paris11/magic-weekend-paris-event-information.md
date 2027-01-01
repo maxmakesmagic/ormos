@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2014-02-19 08:20:01+00'
   template: aspx
   sha256: 1d4fcf4e218cea2680f444780682e2dd3b0a0613a54c0255617f02be3e724f0d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/ac/ed/aced33803428270f5a58a38c79e9634ccd0943827b477614ba13f89a1cd56d45.jpg) 
 
@@ -127,7 +120,7 @@ We know you’re a fan of the **Magic: The Gathering** Pro Tour; now you can mak
 
 ### Media Requests
 
-Please send an email to press@wizards.com if you wish to set up a press credential for **Magic** Weekend Paris. Wizards asks that all media requests be submitted by January 27 (two weeks prior to the event).
+Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a press credential for **Magic** Weekend Paris. Wizards asks that all media requests be submitted by January 27 (two weeks prior to the event).
 
  
 

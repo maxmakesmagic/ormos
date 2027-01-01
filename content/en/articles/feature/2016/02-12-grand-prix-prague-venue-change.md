@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-04-21 00:06:38+00'
   template: drupal
   sha256: 46db50358142f47aef94a5af468ae102a5822e055158b839e3682c088379f2c0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - premierplay@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 *Editor's Note: The main event maximum capacity for the new venue has been added.* 
 
@@ -82,6 +75,6 @@ The new venue is easily accessible via Prague's metro system. The metro stop is 
 
 A hotel room block has been set up for players at Hotel Duo, which is located two metro stops away from the new venue. More information on this deal can be found at [tournamentcenter.eu](http://www.tournamentcenter.eu/).
 
-Any player who has had their travel plans affected by this change may contact premierplay@hasbro.be for assistance.
+Any player who has had their travel plans affected by this change may contact <a href="mailto:" data-archived-email="premierplay@hasbro.be">premierplay@hasbro.be</a> for assistance.
 
 Grand Prix Prague takes place June 10–12, 2016. The format for the main event is Legacy Constructed.

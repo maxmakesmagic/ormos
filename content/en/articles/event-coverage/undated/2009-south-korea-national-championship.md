@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2009-06-03 15:11:22+00'
   template: aspx
   sha256: 4f21ad5e896639ac0dd2608dfae1a975af286410966f2bd366f3223a87eee660
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:zikuin@hanafos.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:sosul@naver.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 ### Invitation List
 
@@ -71,7 +57,7 @@ The **Magic: The Gathering** S. Korea National Championship is an invitation-onl
 
 Regional( May 10 & June 6) and National Qualifier( July 4th) tournaments take place as follows:
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">&#10;        <b>City </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">TO </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">Date </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">Email </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>May 10</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Busan</td>&#10;    <td>Shoner Sul</td>&#10;    <td>June 6</td>&#10;    <td>GRID</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>July 4</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">&#10;        <b>City </b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">TO </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">Date </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">Location</a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/event-coverage/undated/2009-south-korea-national-championship">Email </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>May 10</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="zikuin@hanafos.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Busan</td>&#10;    <td>Shoner Sul</td>&#10;    <td>June 6</td>&#10;    <td>GRID</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="sosul@naver.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Seoul</td>&#10;    <td>Eum Sang Dae</td>&#10;    <td>July 4</td>&#10;    <td>Dobong Public Hall</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="zikuin@hanafos.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

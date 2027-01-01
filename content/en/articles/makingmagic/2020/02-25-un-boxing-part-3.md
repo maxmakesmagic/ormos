@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:25:39+00'
   template: contentful
   sha256: 4990792a6b48855a8156ed39782c1954c2eb0e206b24cbc8d12ddd18fb68ce7f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 For the last two weeks ([Part 1](/en/articles/makingmagic/2020/02-11-un-boxing-part-1) and [Part 2](/en/articles/makingmagic/2020/02-18-un-boxing-part-2)), I've been examining the design of *Unsanctioned* and the sixteen new cards within it. Today is my third and final installment.
 
@@ -199,7 +192,7 @@ Creatively, we decided to make it represent the boxing ring you see on the cover
 
 And that, in just three short weeks, is all there is to say about the design of *Unsanctioned* (well, at least the design of all the new cards). If you're an *Un-* fan, you're in for a treat. Besides all sixteen new cards I've talked about (you get one of each except five of Underdome), the set includes 70 reprints from *Unglued*, *Unhinged*, and *Unstable*, most of which have never been reprinted before, ten full-art lands (two cycles worth—one foil and one non-foil), and 60 standard-frame basic lands with all-new art (twelve of each basic land type). If you've never experienced *Un-* cards, this may be a great way to sample an *Un-* product in a very replayable way.
 
-As always, I'm eager to hear your thoughts on today's column, *Unsanctioned*, any of the cards I've talked about, or just *Un-* cards in general. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm eager to hear your thoughts on today's column, *Unsanctioned*, any of the cards I've talked about, or just *Un-* cards in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I *finally* get to part two of my variance column.
 

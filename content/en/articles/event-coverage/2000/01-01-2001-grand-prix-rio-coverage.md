@@ -44,20 +44,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:dcibrasil@uol.com.br
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dcibrasil@uol.com.br
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:reid@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reid@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void(null)
   reason: The archived link runs JavaScript. The preview kept its text.
   labels:
@@ -104,14 +90,14 @@ The **Magic: The Gathering**® Grand Prix tournament series is an international 
 
 **Contact for Brazilian Players**  
  Eduardo Terranova  
-dcibrasil@uol.com.br  
+<a href="mailto:" data-archived-email="dcibrasil@uol.com.br">dcibrasil@uol.com.br</a>\
  Phone: +55-11-3272-8524
 
 **Contact for Non-Brazilian Players**  
  Reid Schmadeka  
  Territory Manager, Latin America  
  Phone: (425) 204-7636  
- Email: reid@wizards.com
+ Email: <a href="mailto:" data-archived-email="reid@wizards.com">reid@wizards.com</a>
 
 **TOURNAMENT**
 

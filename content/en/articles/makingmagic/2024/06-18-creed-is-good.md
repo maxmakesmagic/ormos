@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 96b342ef6eb1fec06d4d53daf98fbdb2e14ea63918165108c6c5b68c4f539619
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -191,6 +184,6 @@ Senu is a female Bonelli's eagle from ancient Egypt. She appears in the game *As
 
 ## Freerun Along
 
-That's all the time I have for today. I hope you enjoyed my peek into the design of *Magic: The Gathering® – Assassin's Creed®*. If you have any feedback on today's article or on the set itself, you can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time I have for today. I hope you enjoyed my peek into the design of *Magic: The Gathering® – Assassin's Creed®*. If you have any feedback on today's article or on the set itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [*Blogatog*](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Until next time, may you have fun experiencing the settings and characters of *Assassin's Creed*.

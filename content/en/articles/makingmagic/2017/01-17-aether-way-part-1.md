@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:51:29+00'
   template: contentful
   sha256: 4e9ae8c8456590e9c7cb4c4117bce013151b437551dc64f0b65d0d15249ff459
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 *Aether Revolt* previews are over, which means it's time to start telling some card-by-card design stories. There are a lot of stories to tell, so let's dive in.
 
@@ -223,7 +216,7 @@ I bring this up because we decided to once again to have a little fun and refere
 
 # More to Come
 
-That's all the time we have for today, but fear not. As the name gave away, there's more than one part to this topic. As always, I'm eager to hear your feedback on today's stories and cards. You can email me or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+That's all the time we have for today, but fear not. As the name gave away, there's more than one part to this topic. As always, I'm eager to hear your feedback on today's stories and cards. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week for Part 2.
 

@@ -61,14 +61,7 @@ archive_source:
   captured_at: '2008-04-28 04:16:45+00'
   template: classic_asp
   sha256: 5acdaea6ef00e7716f2789136bebb8dc85e37432e88e3532c4b9d9209f197b03
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            magicconduct@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magicconduct@wizards.com
-  occurrences: 3
+render_recovery: []
 ---
 * * *
 
@@ -76,7 +69,7 @@ Wizards of the Coast tries to make ***Magic** Online* a safe, friendly, and fun 
 
 ### Don't Give Out Your Password
 
-Protecting your password is essential to keeping your account safe. The only times you're ever asked for you password in the ***Magic** Online* environment (game, store, message boards, etc.) is when you're logging onto our systems. No employee of Wizards of the Coast will *ever* ask you for your password. If anyone posing as a Wizards of the Coast employee asks you for your password, don't give it out and report the incident to magicconduct@wizards.com immediately.
+Protecting your password is essential to keeping your account safe. The only times you're ever asked for you password in the ***Magic** Online* environment (game, store, message boards, etc.) is when you're logging onto our systems. No employee of Wizards of the Coast will *ever* ask you for your password. If anyone posing as a Wizards of the Coast employee asks you for your password, don't give it out and report the incident to <a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a> immediately.
 
 ### You're Not Required To Make Your Personal Information Public
 
@@ -92,7 +85,7 @@ There are no sanctioned cheats, hacks, mods, or any other kind of attachments fo
 
 If you receive an email that is supposedly from Wizards of the Coast, take the time to check who sent it. Does it come from an "@wizards.com" address? If not, then it's definitely not an offical email.
 
-And even if it looks official, if it asks for your password, offers you free cards, or otherwise says something suspicious, don't fall for it. Report any such emails to magicconduct@wizards.com immediately.
+And even if it looks official, if it asks for your password, offers you free cards, or otherwise says something suspicious, don't fall for it. Report any such emails to <a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a> immediately.
 
 ### Anything Done Outside The Game Is Unenforceable
 
@@ -112,4 +105,4 @@ If someone steals your password or pulls a fast one on you during a trade and yo
 
 While we try to maintain a pleasant and fun environment, in any online community there will always be troublemakers. If you are being harassed by another player, you can simply block them by right-clicking their name, and selecting **Block user**. This will prevent further harassment by that player.
 
-If you have screenshots of harassing behavior, either towards you or other players, send them to magicconduct@wizards.com. If a player is disrupting a room or game, report it to the Adepts and they will try to handle the issue. You can always find an Adept in the **Moderators & Support Staff** room.
+If you have screenshots of harassing behavior, either towards you or other players, send them to <a href="mailto:" data-archived-email="magicconduct@wizards.com">magicconduct@wizards.com</a>. If a player is disrupting a room or game, report it to the Adepts and they will try to handle the issue. You can always find an Adept in the **Moderators & Support Staff** room.

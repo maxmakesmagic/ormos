@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:04:31+00'
   template: contentful
   sha256: d31b7aa0d5ef3345eb48a39fa284ad85ffa3c6070e638cbd8820ed2162c14ac1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *At the end of each year, we let the website staff and writers have a break and run two weeks of best-of content. Each author gets to choose what they would like to run as their best-of articles. Each year I choose my favorite design-oriented column and my favorite overall article. This year, I'm going to start with my favorite design column. Here were my runners-up:*
 
@@ -129,4 +122,4 @@ Art by [Jason Chan](https://web.archive.org/web/20151215000000/http://gatherer.w
 
 # Duck, Duck, Duck, Goose
 
-And that, my faithful readers, is the story of the set you didn't know about and will never play. "*Phooey*" had a short life, but it was an educational one. As always, I am eager to hear your feedback on today's column. You can write to me through my email or contact me on any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Until next week, may you learn to appreciate something by taking it away for a while.
+And that, my faithful readers, is the story of the set you didn't know about and will never play. "*Phooey*" had a short life, but it was an educational one. As always, I am eager to hear your feedback on today's column. You can write to me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me on any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)). Until next week, may you learn to appreciate something by taking it away for a while.

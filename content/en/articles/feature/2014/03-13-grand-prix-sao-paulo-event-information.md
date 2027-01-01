@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-12-04 13:49:42+00'
   template: drupal
   sha256: a7e89485187df9c20d1f1f8d3ae6049f49b4efcbdf64cba4685aaf232775e033
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:andredembitzky@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - andredembitzky@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/61/62/61621c9a684ff0c90d839544a9a30a472fb6f3b098f4f590a0e141ff4ccf09d5.jpg)**Information**
 
@@ -271,7 +264,7 @@ Free transportation will be provided to the venue from Ibis Budget Paraíso.
 ### Contact Information
 
 Tournament Organizer: Let’s Collect, André Dembitzky  
-Email: andredembitzky@gmail.com  
+Email: <a href="mailto:" data-archived-email="andredembitzky@gmail.com">andredembitzky@gmail.com</a>\
 Phone Number: +55 11 96964 9136 
 
 **Venue Information**

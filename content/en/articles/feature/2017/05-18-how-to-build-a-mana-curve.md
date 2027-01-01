@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:55+00'
   template: contentful
   sha256: 4d72146c83049afb0dde538c018b71936b92cde91e88a2ed16c55730383c247a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 In *Magic*, your cards have mana costs, and you can only play one land each turn to help cast them. (Now *there's* some mysterious, expert-level advice for you!)
 
@@ -248,7 +241,7 @@ Mastering your mana curve is a tricky skill—and one for which I hope this arti
 
 And with [Pro Tour *Amonkhet*](/en/articles/event-coverage/undated/pro-tour-amonkhet) in the books last week, I know I'm excited to get out and draft *Amonkhet* some more. You'll be able to find me exerting creatures and cycling cards at some Draft table in Seattle. Maybe I'll see you there.
 
-Have any thoughts or comments? Would you like to see an article like this one, but for Constructed decks at some point? Please let me know! You can always reach me on [Twitter](https://twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail in English at BeyondBasicsMagic@gmail.com.
+Have any thoughts or comments? Would you like to see an article like this one, but for Constructed decks at some point? Please let me know! You can always reach me on [Twitter](https://twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or by sending me an e-mail in English at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Talk with you again next week, and have fun!
 

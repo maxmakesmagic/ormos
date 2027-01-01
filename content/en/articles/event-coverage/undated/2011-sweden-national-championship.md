@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:34:47+00'
   template: aspx
   sha256: 87944da952f820c857d8f6559fa183c21db02cded406487f6e427d8e04ef3d0a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:jry@bergsalaenigma.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jry@bergsalaenigma.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 18-19 June 2011  
 **Event Location**: Studenternas Hus  
@@ -112,5 +105,5 @@ Additional prizes will be determined by attendance.
 Jens Rysgaard
 
 **Telephone**: +4532973070  
-**Email**: jry@bergsalaenigma.com  
+**Email**: <a href="mailto:" data-archived-email="jry@bergsalaenigma.com">jry@bergsalaenigma.com</a>\
 **Website**: [http://www.svenskamagic.com/artiklar/index.php?ID=1106](http://www.svenskamagic.com/artiklar/index.php?ID=1106)

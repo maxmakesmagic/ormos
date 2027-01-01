@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2005-12-20 06:54:00+00'
   template: classic_asp
   sha256: 69b2b7f660bb90c9619b85d4f3061b0495cb5c6f0a3a8aa9aadcf25a86903b92
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Magic: The Gathering Pro Tour-London Qualifier  
 May 14-15, 2005
@@ -91,7 +84,7 @@ The main tournament at Grand Prix—Matsuyama is open to **Magic** players of al
 **Contact for Non-Japanese Players**  
  Ron Foster, Japan Organized Play Manager  
  Phone: +81-3-5326-3102  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 ### Tournament Details
 

@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Tribal decks are some of the most loved decks in *Magic*. Casual players love packing all of the Goblins they own into a deck and running it out. Most of us have at least one or two decks that feature our favorite tribe. I run a curious Goblin deck that features [Wort, Boggart Auntie](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+Boggart+Auntie) and many exploding Goblins. I had, until recently, a Kithkin deck that focused on [Kinsbaile Borderguard](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Borderguard) and [Order of Whiteclay](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+Whiteclay). Everyone loves a good tribal deck.
 
@@ -373,7 +366,7 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

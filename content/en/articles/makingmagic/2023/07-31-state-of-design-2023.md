@@ -67,13 +67,6 @@ archive_source:
   template: contentful
   sha256: 36cda8021ece7112de0e9f890574b04acaa39fcf95208c123587c24875f82f21
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -323,6 +316,6 @@ Planeswalkers have always been the special characters of *Magic*. Many players d
 
 We've come to the end of our *Magic* year. I hope my insights reflect a lot of your feelings about this year's sets. I think it's important to look back critically and understand what we did right and wrong to help guide future *Magic* sets, and I want to thank everyone who took the time to give me your feedback about any of the sets I talked about.
 
-As always, I'm curious for your feedback on today's column and my thoughts on the last year of set releases. Email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As always, I'm curious for your feedback on today's column and my thoughts on the last year of set releases. <a href="mailto:" data-archived-email="making.magic@hotmail.com">Email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Until next time, may you enjoy the fruits of the last year's releases.

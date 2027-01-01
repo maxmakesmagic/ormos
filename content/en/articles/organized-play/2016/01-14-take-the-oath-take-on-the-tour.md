@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-05-05 10:18:40+00'
   template: drupal
   sha256: 3fea2ee83f949c9d31f157e9c5622714c5d9f21bc2052b263c256f70934f3ef2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:premierplay@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email us soon
-  occurrences: 1
+render_recovery: []
 ---
 Regular readers may have noticed that Organized Play is a day early. Thursdays will be the new day for Organized Play, so check back on Thursdays for the latest updates and highlights from in-store programs as well as our premier offerings!
 
@@ -102,6 +95,6 @@ The Top 16 players at each event in this upcoming round of Regional Pro Tour Qua
 
 ![](https://i.ormos.uk/12/22/1222ef2e38add007d963ba56e9c88737ec33f2c65f96bda96dc8a046dea407d7.png)
 
-Not able to make it to a Regional Pro Tour Qualifier in person? There's still an option for you! *Magic Online* will be featuring two Regional Pro Tour Qualifiers on February 20 (at 3 p.m. PT) and February 27 (at 5 a.m. PT). If you're qualified to play in an RPTQ and would like to use your qualification to compete in one of these online offerings instead, email us soon! Contact information and full details about this round's Regional Pro Tour Qualifiers can be found on our [event information page](https://web.archive.org/web/20160114000000/http://magic.wizards.com/en/protour/rptq2nd16).
+Not able to make it to a Regional Pro Tour Qualifier in person? There's still an option for you! *Magic Online* will be featuring two Regional Pro Tour Qualifiers on February 20 (at 3 p.m. PT) and February 27 (at 5 a.m. PT). If you're qualified to play in an RPTQ and would like to use your qualification to compete in one of these online offerings instead, <a href="mailto:" data-archived-email="premierplay@wizards.com">email us soon</a>! Contact information and full details about this round's Regional Pro Tour Qualifiers can be found on our [event information page](https://web.archive.org/web/20160114000000/http://magic.wizards.com/en/protour/rptq2nd16).
 
 Between this, the upcoming Grand Prix, and [Pro Tour *Oath of the Gatewatch*](https://web.archive.org/web/20160114000000/http://magic.wizards.com/en/protour/ogw), it's a great time to grab some allies and dive into the brand-new cards. For those of you attending your local Prerelease, may your pools be robust and your *Expeditions* be frequent. For those of you competing in any of our events as you take your first step toward the Pro Tour, best of luck. We hope to see you on the big stage someday!

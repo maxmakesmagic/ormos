@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:36:34+00'
   template: contentful
   sha256: 9f2b1ef9e904c1b22183200f5ccc9495ffef6346b58f2b19aefc3242e5fb610f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 In a traditional game of *Magic*, you're playing one-on-one. You've got your library, you draw your cards from it, and those are the resources you have. There's no guarantee you're going to find anything in particular; no assuredness you'll have access to the card you need. A lot of deckbuilding is crafted with this in mind. You learn to play and build with these constraints.
 
@@ -169,7 +162,7 @@ Those are three primary ways that having a commander will influence your deckbui
 
 I hope you enjoyed this foray into building with a commander! If you're interested in trying to build your first Brawl or Commander deck, you're now armed with a bit of extra information of what to look for once you've chosen your legendary.
 
-Have any thoughts or feedback? Please, let me know! You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey) on Twitter, asking me a question on [Tumblr](http://gavinverhey.tumblr.com/), or by sending in an email to beyondbasicsmagic@gmail.com.
+Have any thoughts or feedback? Please, let me know! You can always reach me by [sending me a tweet](http://www.twitter.com/gavinverhey) on Twitter, asking me a question on [Tumblr](http://gavinverhey.tumblr.com/), or by sending in an email to <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Have fun with Brawl and Commander, and I'll talk to you again soon!
 

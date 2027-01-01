@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2003-08-13 08:19:25+00'
   template: classic_asp
   sha256: 466bf7e043f987e29ee34e10a8e690223f5a1058ecdaf1cc272b99a7edb3f27a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tron.foster@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tcardgame@hobbyjapan.co.jp"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - cardgame@hobbyjapan.co.jp
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -101,7 +87,7 @@ Hobby Japan Magic: The Gathering Tournament Center
 **Contact for Non-Japanese Players**  
  Ron Foster, Territory Manager, Japan  
  Phone: (425) 917-6182  
- Email: ron.foster@wizards.com
+ Email: <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>
 
 ### TOURNAMENT
 
@@ -169,7 +155,7 @@ Hobby Japan Magic: The Gathering Tournament Center
 *   Sealed Deck: ¥ 2,000
 
 **MAGIC: THE GATHERING TRADING SPACE**  
- Dealer space is available through pre-registration for consecutive use on August 23-25. To register for a booth, please write your name, your phone number and the requested number of booths and apply to cardgame@hobbyjapan.co.jp with the subject "GP-Sapporo Card Dealer" no later than August 9. (Note: Dealers are requested to refrain from selling items other than single Magic cards.)
+ Dealer space is available through pre-registration for consecutive use on August 23-25. To register for a booth, please write your name, your phone number and the requested number of booths and apply to <a href="mailto:" data-archived-email="cardgame@hobbyjapan.co.jp">cardgame@hobbyjapan.co.jp</a> with the subject "GP-Sapporo Card Dealer" no later than August 9. (Note: Dealers are requested to refrain from selling items other than single Magic cards.)
 
 **MAGIC ARTIST SPECIAL GUEST**  
 [rk post](https://web.archive.org/web/20030813081925/http://www.wizards.com/leaving.asp?url=/grandprix/Artist_rkpost.asp&origin=grandprix_sapporo02_facts)

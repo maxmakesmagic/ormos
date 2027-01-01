@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-07-01 18:29:56+00'
   template: aspx
   sha256: 35631e74cedd7b2a93f960c9ea377cea442a87d18fe464363e4c11dba6dd2b10
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mikemacphee@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - 'Mike: mikemacphee@gmail.com'
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:snoman321@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - 'Jason: snoman321@hotmail.com'
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@vancouverconventioncentre.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@vancouverconventioncentre.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3d/1a/3d1a2aefd742192a1a98e9ded28dcd545e674852d0a495076dfa3ca3a2f2475e.jpg) 
 
@@ -247,7 +226,7 @@ From the east:
 ### Contact Information
 
 Grand Prix Vancouver is brought to you by the dynamic duo of Mike & Jason of Mike & Jason Events.  
- Email: Mike: mikemacphee@gmail.com | Jason: snoman321@hotmail.com  
+ Email: <a href="mailto:" data-archived-email="mikemacphee@gmail.com">Mike: mikemacphee@gmail.com</a> | <a href="mailto:" data-archived-email="snoman321@hotmail.com">Jason: snoman321@hotmail.com</a>\
  Phone: 403.554.4388 
 
 **Venue Address** 
@@ -257,4 +236,4 @@ Vancouver Convention Center
  Vancouver, Canada  
  V6C 0C3 
 
-For information about the venue, contact the Vancouver Convention Center at 1.866.785.8232 (toll free) or info@vancouverconventioncentre.com.
+For information about the venue, contact the Vancouver Convention Center at 1.866.785.8232 (toll free) or <a href="mailto:" data-archived-email="info@vancouverconventioncentre.com">info@vancouverconventioncentre.com</a>.

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:20:01+00'
   template: contentful
   sha256: 9b95a5df734ff610c914c3415da2f9f4bec5dadb6fce42b6eb470374e312fb11
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 After previews, I like to do my card-by-card design stories. I didn't work on *Core Set 2021*, but that doesn't mean I don't have stories to share, as a lot of the cards in the set are reprints from sets that I did work on. So, today, I'm going to share stories about cards I (and others) made long ago that are coming back in *Core Set 2021*.
 
@@ -210,7 +203,7 @@ That's the impetus for [Skeleton Archer](https://web.archive.org/web/20200622000
 
 # Formerly Known as Reprints
 
-Thanks for reading everyone. I hope you enjoyed these stories from the past. As always, I'm eager for any feedback either on today's column or on *Core Set 2021*. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+Thanks for reading everyone. I hope you enjoyed these stories from the past. As always, I'm eager for any feedback either on today's column or on *Core Set 2021*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for my *Core Set 2021* mailbag column.
 

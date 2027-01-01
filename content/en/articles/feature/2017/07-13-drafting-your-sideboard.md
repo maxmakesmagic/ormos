@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:43+00'
   template: contentful
   sha256: 60df11e8e0d9b30278289af1387973669ff881cb883a6be204799abba5d3ced1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 When you hear "sideboard," you probably think of 60-card decks. Of the twilight hours spent, carefully tuning those hallowed fifteen cards you get to swap between games. Of the many blowouts they can cause—or prevent.
 
@@ -183,7 +176,7 @@ With *Hour of Devastation* fresh and new this weekend, it's a great time to go o
 
 And definitely keep an eye out for those Defeats! Bolas's orders.
 
-Have any additional thoughts, questions, comments, or just want to let me know how you totally outmaneuvered your opponent by sideboarding? Feel free to hit me up on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via email (in English, please) at BeyondBasicsMagic@gmail.com.
+Have any additional thoughts, questions, comments, or just want to let me know how you totally outmaneuvered your opponent by sideboarding? Feel free to hit me up on [Twitter](http://www.twitter.com/gavinverhey), [Tumblr](http://www.gavinverhey.tumblr.com/), or via email (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week. Talk with you again then, and have fun drafting!
 

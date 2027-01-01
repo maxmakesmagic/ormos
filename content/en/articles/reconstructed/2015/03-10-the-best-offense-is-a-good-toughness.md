@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 What if I told you that you could attack for 12 on turn three? That you could play an army of one-mana 4/4s and two-mana 6/6s and outclass your opponent's creatures at every turn? That what was once a ragtag collection of middling draft commons stacked up in the corner of your room could become your opponent's worst nightmare? Would you believe me? Would you want to?
 
@@ -282,7 +275,7 @@ What's brewing in your head? Let me know and perhaps you'll end up featured in t
 
 **Deadline:** Monday, March 16 at 6 p.m. Pacific Time.
 
-**Submit all decklists by emailing me at** **reconstructeddecks@gmail.com****.**
+**Submit all decklists by emailing me at** **<a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

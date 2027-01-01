@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-06-22 18:37:53+00'
   template: contentful
   sha256: fbabdeb929a088be2fc3a1cecbfbdb8941ef9884ff5234320b911735e48b67bd
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 In 2017, I wrote an article called [Mechanical Color Pie 2017](/en/articles/makingmagic/2017/06-05-mechanical-color-pie-2017) where I listed in detail what effects were in each color. I promised that from time to time I would update this article. Today, I'm doing just that. You can see the [list of changes with explanations](/en/articles/makingmagic/2021/10-18-mechanical-color-pie-2021-changes) in the companion article.
 
@@ -2439,7 +2432,7 @@ This started with Lich in *Limited Edition (Alpha)* and has continued to be used
 
 When I first made my original mechanical color pie article, I had no idea how big of a project it would become. I assumed updating it would be much simpler. That turned out not to be true. A big thanks to everyone on the Council of Colors for helping me with this Herculean task. I've gotten a lot of positive feedback about the mechanical color pie article as a player resource, so I'm happy I was able to update it.
 
-As I said last time, if you see something missing or you think is incorrect, please let me know so I can fix it (or explain why it's correct). You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+As I said last time, if you see something missing or you think is incorrect, please let me know so I can fix it (or explain why it's correct). You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Make sure to check out [today's associated article](/en/articles/makingmagic/2021/10-18-mechanical-color-pie-2021-changes) where I go over the changes here in more detail.
 

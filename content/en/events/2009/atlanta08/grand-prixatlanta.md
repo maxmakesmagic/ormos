@@ -45,13 +45,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:UnityErik@earthlink.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - UnityErik@earthlink.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -136,7 +129,7 @@ If you wish to volunteer as a judge at Grand Prix– Atlanta, please contact:
 
 Erik Mock  
  Event Manager  
-UnityErik@earthlink.net  
+<a href="mailto:" data-archived-email="UnityErik@earthlink.net">UnityErik@earthlink.net</a>\
 [www.UnityEntertainment.net](https://web.archive.org/web/20131019201621/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.UnityEntertainment.net&origin=)  
  352-404-9500
 

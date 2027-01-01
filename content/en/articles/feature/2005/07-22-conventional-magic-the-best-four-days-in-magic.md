@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:john.klauk@wotcdelegates.org
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - john.klauk@wotcdelegates.org
-  occurrences: 1
 ---
 As I mentioned in my last [Conventional Magic article](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en/articles/archive/conventional-magic-2005-06-10), I am a HUGE fan of ***Magic: The Gathering®** Online*. With the [announcement](/en/articles/intotheaether/2005/06-30-really-really-big-news-no-bigger-than-that) of *Mirage* coming out for ***Magic** Online*, I am more excited than the most excited thing you can imagine that is currently filled with excitement! Phasing….flanking……it’s all coming back to me now……
 
@@ -411,7 +404,7 @@ All silliness aside though, go to Gen Con. Play lots of Magic games. Have fun an
 Catch Ya’ll Later,  
  John H. Klauk  
  Klaukwork Wizard on Magic Online  
- Email: john.klauk@wotcdelegates.org
+ Email: <a href="mailto:" data-archived-email="john.klauk@wotcdelegates.org">john.klauk@wotcdelegates.org</a>
 
 \* If you have never read this man’s articles, you are missing out on what the Magic game is REALLY all about. Mark, your articles were always a joy to read. Those are going to be some hard shoes to fill. My best wishes to whoever takes a stab at it.
 

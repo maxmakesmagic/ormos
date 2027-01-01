@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 915e758434fb3d466a2815a75866c5a2a2c78c381e0f5be8ce8e1c461c8f26e7
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gp@gamekeeper.ca
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp@gamekeeper.ca
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/Axikp5PWh5M2)
 
 **Tournament Organizer:** [GameKeeperOnline.com](http://gamekeeperonline.com/)  
-**Email:** gp@gamekeeper.ca  
+**Email:** <a href="mailto:" data-archived-email="gp@gamekeeper.ca">gp@gamekeeper.ca</a>
   
 **Main Event Registration Fee:** CA$100/US$75  
 **Maximum Main Event Capacity:** 2,500 Players  

@@ -34,28 +34,7 @@ archive_source:
   captured_at: '2009-06-01 21:36:48+00'
   template: aspx
   sha256: 48e5bf80dcb5e6037c5e25d629f548ca3a852b8250416fc2002f8444e3eaecd0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jiaku.yang@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 3
-- code: unsupported_link
-  element: a
-  target: mailto:andersontsai@gpmcorp.com.tw
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:pengyuhsien@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Email
-  occurrences: 1
+render_recovery: []
 ---
 *All Universal Tournament Rules and Magic: the Gathering Floor Rules are in effect for this event unless specifically overruled by information in this Format Document* 
 
@@ -95,4 +74,4 @@ render_recovery:
  Players are responsible for knowing all DCI rules  
  Players must bring pen, paper, card sleeves and appropriate counters 
 
-<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>6-Jun</td>&#10;    <td>Taipei Teacher association</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taichung</td>&#10;    <td>Anderson Tsai</td>&#10;    <td>7-Jun</td>&#10;    <td>Palmer Hotel</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tainan</td>&#10;    <td>Peng Yu Hsien</td>&#10;    <td>7-Jun</td>&#10;    <td>Cartoon Magic Club</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>3-Jul</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>3-Jul</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a>Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>City </td>&#10;    <td>TO </td>&#10;    <td>Date </td>&#10;    <td>Location</td>&#10;    <td>Email </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>6-Jun</td>&#10;    <td>Taipei Teacher association</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jiaku.yang@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taichung</td>&#10;    <td>Anderson Tsai</td>&#10;    <td>7-Jun</td>&#10;    <td>Palmer Hotel</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="andersontsai@gpmcorp.com.tw">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tainan</td>&#10;    <td>Peng Yu Hsien</td>&#10;    <td>7-Jun</td>&#10;    <td>Cartoon Magic Club</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="pengyuhsien@hotmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>3-Jul</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jiaku.yang@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Taipei</td>&#10;    <td>Jacky Yang</td>&#10;    <td>3-Jul</td>&#10;    <td>Cairo Conference</td>&#10;    <td>&#10;      <a href="mailto:" data-archived-email="jiaku.yang@gmail.com">Email</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

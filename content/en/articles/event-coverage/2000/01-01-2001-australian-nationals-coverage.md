@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2021-11-27 21:37:46+00'
   template: drupal
   sha256: 918f0b4d50c2e40c48baa1c243ee342e882a67b617bb3061c96cba6d49003fd4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/worlds/images/flag_aus.jpg"></td>&#10;			<td>&#10;			<h1>MAGIC: THE GATHERING<br>&#10;			Australian Nationals 2000-2001</h1>&#10;&#10;			<h4>April 27-29, 2001</h4>&#10;			</td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/worlds/images/flag_aus.jpg"></td>&#10;		</tr></tbody></table>
 
@@ -177,4 +170,4 @@ Finals Format
  Information about judging will be posted at a later date.
 
 **If I have further questions, whom do I contact?**  
- You can email Scott Larabee at scott@wizards.com.
+ You can email Scott Larabee at <a href="mailto:" data-archived-email="scott@wizards.com">scott@wizards.com</a>.

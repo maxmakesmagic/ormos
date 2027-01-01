@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2004-12-18 04:18:32+00'
   template: classic_asp
   sha256: 23cac30fa1d957b6f1274b8ee25b113698955f80574ba73bfac9dcf0de538be2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ロン・フォスター
-  occurrences: 1
+render_recovery: []
 ---
 [Grand Prix Yokohama Byes](/en/events/2004/yokohama04/grand-prix-yokohama-byes)
 
@@ -64,4 +57,4 @@ render_recovery:
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20041214002211/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-G</a></td>&#10;<td><a href="https://web.archive.org/web/20041026223848/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-march-may-2005-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-バイについてのご質問は、ロン・フォスター（日本組織化プレイマネージャー）までご連絡ください。
+バイについてのご質問は、<a href="mailto:" data-archived-email="ron.foster@wizards.com">ロン・フォスター</a>（日本組織化プレイマネージャー）までご連絡ください。

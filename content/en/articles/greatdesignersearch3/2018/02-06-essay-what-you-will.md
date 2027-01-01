@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:43:01+00'
   template: contentful
   sha256: a6cb75b4e4e34bb169a064930e1d43d90ac8598cdd72322a3545bb46946a5c96
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Hello, everyone. Next month the *Great Designer Search 3* (GDS3) will be starting up, but before that can happen we have to find our eight finalists. To do that, we're putting entrants through three trials and then doing a lengthy and thorough cut to a Top 8. As that's going to take about a month to do, I've decided to use the next month of my column to walk you through each of the challenges. (Today will focus on the first trial, the next two columns will cover the second trial, then we have a preview week, before coming back the following week to talk about the third and final trial.) For each trial, I will walk you through what we asked of the applicants, talk about what we were looking for, and then give my answer.
 
@@ -180,7 +173,7 @@ My change might not be popular in the short run, but I believe it would be good 
 
 # Pencils Down
 
-And with that, we end trial 1. I'm curious to hear how all of you would answer the questions above. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And with that, we end trial 1. I'm curious to hear how all of you would answer the questions above. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 The applicants who qualified from the first trial were invited to take the second trial, a multiple-choice test. Next week, all of you will be able to take the test yourself. Once you've seen how you would have fared, I'll run through all the answers. (It's going to take two weeks, as there are a lot of questions.)
 

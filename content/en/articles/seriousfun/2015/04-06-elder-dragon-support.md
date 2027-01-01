@@ -66,14 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  - mtgseriousfun@gmail.com
-  occurrences: 2
 ---
 As our dragons age, they start to need more support. Sometimes it is just another dragon to raze that one piece of countryside those old eyes missed, other times they just lounge on a throne and need others to do everything for them. Elder dragons can need some support. In fact, it isn't just the elderly dragons that can use a helping hand. Every dragon can sometimes find themselves down on their luck. We can help.
 
@@ -269,13 +261,13 @@ The deck runs [Jungle Troll](https://web.archive.org/web/20150406000000/http://g
 
 * * *
 
-What other Dragon support cards do you run? Drop me an email or a [tweet](http://www.twitter.com/manaburned/) with ways to up the Dragon quotient of the deck!
+What other Dragon support cards do you run? Drop me <a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">an email</a> or a [tweet](http://www.twitter.com/manaburned/) with ways to up the Dragon quotient of the deck!
 
 Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

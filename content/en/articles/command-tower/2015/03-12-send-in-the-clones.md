@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 [Clone](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)s and I have a history in articles.  
   
@@ -709,7 +702,7 @@ Fashionable doesn't mean functional, but Mandy makes the most of the compromises
 
 With *Dragons of Tarkir* almost here it's all eyes back on two-color combinations—at least the allied pairs—and the new Dragons taking to the air. This week's question is a fun one, at least if you like the latest tribal focus: **Which new Dragon in *Dragons of Tarkir* are you most excited for Commander, and why?**
 
-*   Feedback via email, in English
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>, in English
 *   300 word limit to explain the card and deck
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:28:33+00'
   template: aspx
   sha256: dae44a28b77e9843baabfd2aca4685beec38c138ffb286b916678eb5301bf375
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:kaupo@procard.ee"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kaupo@procard.ee
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 18 June 2011  
 **Location**: Hotel Europa City Vilnius Conference Center, J.Jasinskio str. 14  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Lithuania National Championship is National Champio
 
 ### Contact information
 
-**Email**: kaupo@procard.ee  
+**Email**: <a href="mailto:" data-archived-email="kaupo@procard.ee">kaupo@procard.ee</a>\
 **Telephone**: +37256702568  
 **Website**: [www.zaisk.lt](http://www.zaisk.lt/)
 

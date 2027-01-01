@@ -87,13 +87,6 @@ render_recovery:
   labels:
   - Faceless Butcher
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tashv80@hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ashv80@hotmail.com
-  occurrences: 1
 ---
 ### Coming Up: プロツアー大阪
 
@@ -166,4 +159,4 @@ Team Outland: Nicolai Herzog, Bjørn Jocumsen, Eivind Nitter
 
 ![](https://i.ormos.uk/ad/bc/adbce6d393dc52149c42dbc6f2325e181eb8a6f7241dd4760d591ee21195c996.jpg)Tony Tsai が先週末に参加した PTQ の序盤でやらかした話。 対戦相手の場には 《狂気を操る者チェイナー/Chainer, Dementia Master(TO)》 が居座っていたので、Tony は少々ヤバかった。 が、《顔なしの解体者/Faceless Butcher(TO)》 をドローした瞬間、大喜びの Tony。 さっそく 《顔なしの解体者》 をプレイし、《狂気を操る者チェイナー》 を嬉々として取り除く Tony。 そう。Tony は 《顔なしの解体者》 がナイトメアだってことをすっかり忘れていたのだ！ 《狂気を操る者チェイナー》 が場から離れたときに、他のすべてのナイトメア――《顔なしの解体者》 をゲームから取り除く効果が誘発し、《顔なしの解体者》 がゲームから取り除かれる。 こうして 《狂気を操る者チェイナー》 は場に舞い戻り、結局 Tsai はわざわざ 4 マナ使って自分のゴッドクリーチャーを失っただけだった。  
  こんなヘマをやったにもかかわらず、Tsai はマッチに勝っただけでなく、プロツアー参加権をゲットすることができた。 おめでとう！  
- みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは ashv80@hotmail.com へメールにて連絡を。
+ みんなに知らせたいニュース記事や批評、今週のコトバ、今週のプレイ、マジック小噺に出会えたときは <a href="mailto:" data-archived-email="ashv80@hotmail.com">ashv80@hotmail.com</a> へメールにて連絡を。

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:29+00'
   template: contentful
   sha256: 99e50624a9e8272aaecb7994e96cc38a7659cd8e969d3f4e76e670f4fd07e62e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Many years ago, on my blog ([Blogatog](http://markrosewater.tumblr.com/) on Tumblr), I created a scale, dubbed the Storm Scale, to indicate how likely I thought a mechanic was to return to a Standard-legal set, from 1 being very likely to 10 being very unlikely. It was called the Storm Scale because the mechanic storm was a 10. The scale existed so I could answer questions about how likely I thought a mechanic was to return.
 
@@ -426,7 +419,7 @@ There was no Planeswalker story when *Lorwyn* was out, even though planeswalker 
 
 # Seeing the Worlds
 
-That's all the time I have for today. I'll have to get to the rest of the planes next week. As always, I hope you enjoyed this column and I'm eager to hear your feedback, not just about the article but about the scale and any of my rankings. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+That's all the time I have for today. I'll have to get to the rest of the planes next week. As always, I hope you enjoyed this column and I'm eager to hear your feedback, not just about the article but about the scale and any of my rankings. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me in two weeks when I grade the rest of the major planes.
 

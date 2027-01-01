@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-28 20:43:56+00'
   template: drupal
   sha256: 26a66f6cad264aca8c437d2b7650394d25931b490dc43533177add524cf2f798
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dorian@1playerplace.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dorian@1playerplace.com
-  occurrences: 1
+render_recovery: []
 ---
 I have had the good fortune over the past many years to be involved in a number of different aspects of organized play. When the DCI started sanctioning Magic tournaments, the events that I had been running at my local community center were among the first to be sanctioned. I have been a Level 3 judge for longer than I care to admit. Recently I was accepted into the Wizards of the Coast Delegate program and am now serving as Regional Coordinator for the Pennsylvania – New Jersey – Delaware Region. The Delegate program was started over a year ago to improve the relationship between Wizards of the Coast and the local retailers by creating a cadre of local volunteers. The initial information about the Delegate program (along with how to apply) was sent to many of the DCI certified judges. The result is that there are quite a number of the delegates that are also DCI judges. The job of a delegate is to visit stores throughout their local area: listening to questions and providing assistance. It has been this position, as a delegate, that has highlighted to me the important service that certified judges offer to the organized play community
 
@@ -123,6 +116,6 @@ I hope that this appeal has stirred within you the desire to find at least one l
 
 Whenever I meet a new judge, the first thing I ask him or her is “What store do you judge for?” Should we ever meet, I hope that you will have an answer to this question.
 
-Your comments, questions, and requests for assistance are welcome. You may contact me at dorian@1playerplace.com
+Your comments, questions, and requests for assistance are welcome. You may contact me at <a href="mailto:" data-archived-email="dorian@1playerplace.com">dorian@1playerplace.com</a>
 
 Dorian Redburn, Level 3

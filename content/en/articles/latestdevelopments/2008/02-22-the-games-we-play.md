@@ -207,13 +207,6 @@ render_recovery:
   labels:
   - Tarmogoyf
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            Michael.Turian@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Michael.Turian@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -365,5 +358,5 @@ So that's the deal. Teach someone to play **Magic**, and then send me an e-mail.
 
 Thanks to everyone for their feedback. An interesting thing that Monty Ashley noticed: "+1/+1 counters has an average of 4.4 and the most common vote was 5; Prowl, with a lower average (4.3) has 7 as its most common vote." 
 
-My e-mail address is Michael.Turian@wizards.com. I look forward to hearing from you.  
+My e-mail address is <a href="mailto:" data-archived-email="Michael.Turian@wizards.com">Michael.Turian@wizards.com</a>. I look forward to hearing from you.\
  Mike

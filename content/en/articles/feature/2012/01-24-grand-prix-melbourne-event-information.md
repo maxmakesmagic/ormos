@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2022-05-24 23:00:45+00'
   template: drupal
   sha256: c31dd72bb0f1b311a3d44b1cdf0cc211a70f0694f081146a8564279cdbd74fd4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.teirney@ap.hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.teirney@ap.hasbro.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Ralphey@MtGMelb.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Ralphey@MtGMelb.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/12/da/12da5bc7f457dc22bb5b94dfd61f839da5dcd0b446641436723d7ab18cc28ca9.jpg)**Information**
 
@@ -219,9 +205,9 @@ We are delighted to announce that Daarken will be attending Grand Prix Melbourne
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast  
- Email: robert.teirney@ap.hasbro.com  
+ Email: <a href="mailto:" data-archived-email="robert.teirney@ap.hasbro.com">robert.teirney@ap.hasbro.com</a>\
  Phone: +612 9804 4122  
- Public events manager: Russell Alphey | Ralphey@MtGMelb.com  
+ Public events manager: Russell Alphey | <a href="mailto:" data-archived-email="Ralphey@MtGMelb.com">Ralphey@MtGMelb.com</a>\
  For up to the minute information on this event, ‘friend’ us on our [local Facebook page](http://www.facebook.com/pages/Wizards-Organised-Play-Australia-and-New-Zealand/141524005926167). 
 
 **Venue Address**

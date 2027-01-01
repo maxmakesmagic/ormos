@@ -41,21 +41,7 @@ archive_source:
   captured_at: '2022-06-28 18:03:12+00'
   template: drupal
   sha256: 16095f137f5799d1c9cb6c3dcd7f188b98b0ee978468f4508cc698fcfe0e31de
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magicg@knt-tokyo.gr.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magicg@knt-tokyo.gr.jp
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:pamelaw@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pamelaw@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ## Magic: The Gathering Pro Tour - Tokyo 2001
 
@@ -100,7 +86,7 @@ We advise that you make your reservations as early as possible to get the hotel 
  c/o KINKI NIPPON TOURIST CO. LTD. (KNT) Events & Conventions, Tokyo  
  Kyodo Building, 6th floor, 2-2 Kanda-Jimbocho, Chiyoda-ku Tokyo 101-0051 Japan  
  Tel.: +81-3-3263-5581 **Fax: +81-3-3263-5961**  
- Email: magicg@knt-tokyo.gr.jp
+ Email: <a href="mailto:" data-archived-email="magicg@knt-tokyo.gr.jp">magicg@knt-tokyo.gr.jp</a>
 
 ### Hotel List
 
@@ -151,4 +137,4 @@ The winning team from the Gateway will also be invited.
 Pamela Wilson  
  If calling in the US: 1-425-204-7628  
  Overseas: ++1-425-204-7628  
- Email: pamelaw@wizards.com
+ Email: <a href="mailto:" data-archived-email="pamelaw@wizards.com">pamelaw@wizards.com</a>

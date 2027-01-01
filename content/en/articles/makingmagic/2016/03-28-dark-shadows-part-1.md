@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-21 06:28:44+00'
   template: contentful
   sha256: 8c9740284fdf91bb730846bc35360a661ac7568f23649b03079da48393052282
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 *Shadows over Innistrad* preview weeks are done, which means it's time for card-by-card design stories. I have a bunch for this set, so I'm making this a two-parter. But enough introduction. Let's move on to the stories.
 
@@ -239,7 +232,7 @@ We then realized that the reason the Vampire would turn into the Mist was twofol
 
 # As *Shadows* Fall
 
-That's all the time I have for today. Obviously, I only made it up to E, so that means that I'll have to finish next week. As always, I'm eager to hear any feedback on both the column and the set. You can email me or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://www.markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://www.instagram.com/mtgmaro)).
+That's all the time I have for today. Obviously, I only made it up to E, so that means that I'll have to finish next week. As always, I'm eager to hear any feedback on both the column and the set. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://www.markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://www.instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

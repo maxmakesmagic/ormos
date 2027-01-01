@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: fe1ca736704e4181de1f298b0bf927dc79343d8b7b45fdce67e262cbb3c46143
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/j7cmuyABMdo)
 
 **Tournament Organizer:** [Chain Links Events](https://cleventsgp.com/)  
-**Email:** info@cl-consultations.com  
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>
   
 **Main Event Registration Fee:** PHP3,300  
 **Maximum Main Event Capacity:** 1,200 Players  

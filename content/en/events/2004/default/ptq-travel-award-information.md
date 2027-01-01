@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2014-03-15 00:17:33+00'
   template: aspx
   sha256: 471dfece88f12da512991fc2148931f296e09a3f3083c43273cb80ef80db3e26
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Courtney.Maheras@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Courtney.Maheras@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **This information does NOT apply to players who have won Pro Tour Qualifiers on Magic Online.** If you won a qualifier on **Magic Online**, please consult the [Magic Online Pro Tour Qualifier information sheet](https://web.archive.org/web/20140309100208/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg_daily_other_02172014_ptqmagic2015) for more information. 
 
@@ -81,7 +74,7 @@ Please read the following instructions carefully. You must complete the followin
 
 2.  **Send all three completed documents by one of the following methods:**
     *   Fax to +1-425-254-2924, or
-    *   Scan & email to Courtney.Maheras@wizards.com, or
+    *   Scan & email to <a href="mailto:" data-archived-email="Courtney.Maheras@wizards.com">Courtney.Maheras@wizards.com</a>, or
     *   Mail to:
          Wizards of the Coast
          Events Logistics, PTQ

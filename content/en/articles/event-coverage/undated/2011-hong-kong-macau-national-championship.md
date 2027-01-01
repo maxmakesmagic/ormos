@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:42:03+00'
   template: aspx
   sha256: 28fcf6d81ff63c85f97673eab670e9f1d005e535843fd4f2afce9d482a9d2a5c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:david.ong@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - david.ong@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: July 16-17, 2011  
 **Event Location**: July 16-Shop 1001, 10/F, Windsor House  
@@ -135,4 +128,4 @@ Players not registered by 9:45 AM on July 16, 2011 may be denied entry to Hong K
 
 ### Contact information
 
-**Email**: david.ong@wizards.com
+**Email**: <a href="mailto:" data-archived-email="david.ong@wizards.com">david.ong@wizards.com</a>

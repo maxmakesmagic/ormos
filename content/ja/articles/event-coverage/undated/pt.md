@@ -189,13 +189,6 @@ render_recovery:
   labels:
   - 《ゴブリンの群衆追い/Goblin Piledriver》
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:batsumaru@pop06.odn.ne.jp
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - もし、いいアイデアがあればぜひおしらせください。
-  occurrences: 1
 ---
 　こんにちは、池田　剛です。GP広島でエクステンデットのシーズンも幕を閉じ、いよいよ限定構築のシーズンです。とはいっても、よく考えたら PT ベニスに行かない人達はこの環境に触れるときはかなり先のPTQ か GP。そのときには三番めのセットも含まれていることでしょうし、環境も変わっていることでしょう。完全に読者のニーズを無視しているような感じもしますが、PT ベニスに向けての調整をご紹介していきますのでよろしくお付き合いください。
 
@@ -336,4 +329,4 @@ render_recovery:
 
 [日々の調整過程が気になる方はどうぞ](http://fireball.fc2web.com/)
 
-もし、いいアイデアがあればぜひおしらせください。
+<a href="mailto:" data-archived-email="batsumaru@pop06.odn.ne.jp">もし、いいアイデアがあればぜひおしらせください。</a>

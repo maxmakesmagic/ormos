@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Big ideas in *Magic* are hard to find. There are things like [New World Order](/en/articles/makingmagic/2011/12-01-new-world-order), the design and development philosophy meant to reduce complexity while maintaining strategic variety and depth. Then there's [Timmy, Johnny, and Spike](/en/articles/makingmagic/2013/12-03-timmy-johnny-and-spike): the "psychographic profiles" of *Magic* players. Ideas like these are pillars that shape the way we understand the game, as well as work on it for those few that do.
 
@@ -770,7 +763,7 @@ What I'll eventually do with [Mogis, God of Slaughter](https://web.archive.org/w
 
 This week's question is our way to putting a bow on *Magic 2015* and its effect on our decks: **Which cards from *Magic 2015* have had the biggest effect on your Commander games, and why?** 
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the *Magic 2015* card(s)
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

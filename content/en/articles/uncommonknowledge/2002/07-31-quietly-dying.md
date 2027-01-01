@@ -934,13 +934,6 @@ render_recovery:
   labels:
   - Guiltfeeder
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbleiweiss1@cox.net"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bleiweiss1@cox.net
-  occurrences: 1
 ---
 ### Zero-power creatures that kill
 
@@ -1127,4 +1120,4 @@ Stay tuned next week when I shift focus to the first expansion set ever printed 
 
 * * *
 
-*Ben may be reached at bleiweiss1@cox.net.*
+*Ben may be reached at <a href="mailto:" data-archived-email="bleiweiss1@cox.net">bleiweiss1@cox.net</a>.*

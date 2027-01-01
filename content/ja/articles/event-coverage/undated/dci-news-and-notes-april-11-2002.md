@@ -39,14 +39,7 @@ archive_source:
   captured_at: '2005-01-22 09:18:30+00'
   template: classic_asp
   sha256: 64d5091b4ba7650e1c9f24c7ba67c4ff521b9359b5ffda5fa0c3941c2985f63d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjeff.donais@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jeff.donais@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 <table><tbody><tr><td><i>-サイドボードオンラインの新連載へようこそ。これは DCI マネージャー（最高責任者）である Jeff Donais 自身によって DCI 関連のニュースをお届けするコラムです。</i></td>&#10;</tr>&#10;</tbody></table>
 
@@ -88,7 +81,7 @@ Regionals 関連情報は[こちら](https://web.archive.org/web/20050122091830/
 
 Jeff Donais  
 DCI Manager  
-jeff.donais@wizards.com (英語のみ)
+<a href="mailto:" data-archived-email="jeff.donais@wizards.com">jeff.donais@wizards.com</a> (英語のみ)
 
   
 

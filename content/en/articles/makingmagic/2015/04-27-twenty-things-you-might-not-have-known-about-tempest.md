@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:13:26+00'
   template: contentful
   sha256: 0501f4327fff1809014c34cd1a235c80c0430405e5cf29add56d69a89835fd78
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's *Tempest Remastered* Week! Which means we're going to be talking all about *Tempest* this week. As *Tempest* was my very first design lead and a set quite near and dear to my heart, I thought I'd share a whole bunch of little factoids you may or may not know. For more of me talking about *Tempest*, you can read "[In a Teapot](/en/articles/makingmagic/2002/12-16-in-a-teapot)"—my article from the first *Tempest* theme week—and "[Before the Storm](/en/articles/feature/2008/11-24-before-the-storm)," the article I wrote for *The Duelist* about the design when the set first came out back in 1997. Some of today's factoids can be found in those two articles, but I promise to expand on them here.
 
@@ -277,7 +270,7 @@ This is the card Watchdog. Now while I'm happy with its design, I want to talk a
 
 # The Calm After the Storm
 
-I hope you leave today knowing a little bit more about *Tempest* than you knew coming in. As always, I am eager to hear any feedback on today's column. You can respond via my email or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you leave today knowing a little bit more about *Tempest* than you knew coming in. As always, I am eager to hear any feedback on today's column. You can respond via my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as we begin *Modern Master 2015* previews.
 

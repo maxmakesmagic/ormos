@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 20:29:49+00'
   template: aspx
   sha256: e29dabb5a876d32c03942ea71d3455ac33716a5eeed9ea19e5924fee7269e818
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:e.bulyshkin@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - e.bulyshkin@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 19 June 2011  
 **Location**: Another World, Partizansky prospect, 146  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Belarus National Championship is open to all citize
 
 ### Contact information
 
-**Email**: e.bulyshkin@gmail.com
+**Email**: <a href="mailto:" data-archived-email="e.bulyshkin@gmail.com">e.bulyshkin@gmail.com</a>
 
 ### Format
 

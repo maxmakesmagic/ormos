@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: b9db16eaa76b6252f2b5699282a0f7c4ccf362956216f69f22269b14669e2cb5
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -177,5 +170,5 @@ Some of the hottest and most famous artists in Magic will be joining us at Grand
 ## Contact Information
 
 **Tournament Organizer:** [ChannelFireball](http://www.channelfireball.com/)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>\
 **Phone:** 1-408-727-7827

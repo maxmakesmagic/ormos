@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-18 17:21:23+00'
   template: drupal
   sha256: a70eb32afe83df5e15db87879314cf118e7124f7b5347fc1e43f6c93cbf3923b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:saul@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saul@necrotower.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/cf/f1/cff10fa2a8a25ddcc3a9bf6a54b28ec895cc9213408592aae3326c685261281f.jpg)**Information**
 
@@ -245,7 +238,7 @@ You can check a [map of the area](https://plus.google.com/106273674873973785681/
 ### Contact Information
 
 Tournament Organizer: [Grupo Necrotower / Saul Arreola](http://www.necrotower.com/)  
- Email: saul@necrotower.com  
+ Email: <a href="mailto:" data-archived-email="saul@necrotower.com">saul@necrotower.com</a>\
  Phone Number: +52 (55) 53.35.18.88 
 
 **Venue Information**

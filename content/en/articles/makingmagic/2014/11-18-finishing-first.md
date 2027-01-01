@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:20:03+00'
   template: contentful
   sha256: 64a526982dec74f72a091e438761418901bceffaef804e12cffa8a6bfffb512c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Mardu Week! This week we'll be talking about the red-white-black wedge. For each wedge theme week, I've decided to take a look at how the three colors in that wedge get along. To do this, I put the three colors in a room, ask a few questions, and then let them talk it out. I've previously interviewed the colors of [Abzan](https://web.archive.org/web/20141118000000/http://magic.wizards.com/node/264676) and [Jeskai](/en/articles/makingmagic/2014/11-04-smart-thinking). If you want to read more about the color philosophies in general, you can go to my [color pie page](https://web.archive.org/web/20141118000000/http://archive.wizards.com/Magic/magazine/features.aspx?tag=color%20pie), where I discuss all things color philosophy at length.
 
@@ -607,7 +600,7 @@ Victory is about depriving your opponent of resources, of which time is an impor
 
 **Thank you for all joining me today for another intriguing interview.**
 
-Hopefully, this interview was as insightful as the last two. As always, I would love to hear your feedback either through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Hopefully, this interview was as insightful as the last two. As always, I would love to hear your feedback either through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when eight will be enough.
 

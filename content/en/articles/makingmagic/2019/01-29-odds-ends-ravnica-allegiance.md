@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:26+00'
   template: contentful
   sha256: 17bb0cc9fb2c765938790424a62c431b23cffe5ee1e6ed40b3676a5814fe104e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 With each new set, I do a mailbag column or two to answer all your questions about the latest set. It's now *Ravnica Allegiance*'s turn.
 
@@ -239,7 +232,7 @@ Ravnica sets always make us have to choose between creating ten-card cycles and 
 
 # So Many Questions
 
-That's all the time I have for answering questions today. I got enough good ones that I'll be back next week to answer more. As always, I'm eager to get your feedback on today's column, including your thoughts on any of the answers I gave. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+That's all the time I have for answering questions today. I got enough good ones that I'll be back next week to answer more. As always, I'm eager to get your feedback on today's column, including your thoughts on any of the answers I gave. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week as I answer more questions.
 

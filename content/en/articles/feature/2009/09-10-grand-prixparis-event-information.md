@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-09-29 09:22:09+00'
   template: drupal
   sha256: 11119e21e850380f1ee7aafd41c307af0db067760d98e6e220af917071262892
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:troll2jeux@wanadoo.fr
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - troll2jeux@wanadoo.fr
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:contact@magiccorporation.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact@magiccorporation.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/52/9e52d7265c2790ed48d63c5cfa217ac3871f5b9c4be61e1d91ee897b18834bac.jpg)**Information**
 
@@ -196,7 +175,7 @@ Byes will be given to players in the Grand Prix based on the following criteria 
  22 rue Hector Malot  
  75012 Paris  
  Téléphone : 01.43.40.90.46  
- E-mail : troll2jeux@wanadoo.fr 
+ E-mail : <a href="mailto:" data-archived-email="troll2jeux@wanadoo.fr">troll2jeux@wanadoo.fr</a>
 
 Registration : 14h  
  Fee : 23€  
@@ -210,7 +189,7 @@ The store will do registration for GP Paris until the evening of Friday, Novembe
  13 rue Amelot  
  75011 Paris  
  Téléphone : 01.48.05.02.06  
- E-mail : contact@magiccorporation.com
+ E-mail : <a href="mailto:" data-archived-email="contact@magiccorporation.com">contact@magiccorporation.com</a>
 
 Registration : 14h  
  Fee : 21€  
@@ -307,7 +286,7 @@ Should you need any information on your reservations, the Disneyland Paris Busin
 
 **Wizards of the Coast**  
 **Web**: [www.wizards.com](https://web.archive.org/web/20090910000000/http://www.wizards.com/)  
-**email**: custserv@hasbro.be  
+**email**: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>\
 **Phone**: +32.70.233.277
 
 **Venue address**  

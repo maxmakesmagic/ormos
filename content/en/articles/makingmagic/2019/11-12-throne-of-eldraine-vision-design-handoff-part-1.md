@@ -67,13 +67,6 @@ archive_source:
   template: contentful
   sha256: 1cbc77cd42e0e4e651148b59e5663dbbe279680b868286bbc117180597f013a8
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -579,7 +572,7 @@ This isn't something we list in most vision design documents, usually only with 
 
 * * *
 
-Whew! As I explained above, there was too much to fit into one column, so I'll be back next week with the fairy-tale portion of the document. As always, I'm eager to hear your feedback about today's column. Did you like seeing this document and is it something you'd like me to do more of in the future? You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+Whew! As I explained above, there was too much to fit into one column, so I'll be back next week with the fairy-tale portion of the document. As always, I'm eager to hear your feedback about today's column. Did you like seeing this document and is it something you'd like me to do more of in the future? You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for part 2.
 

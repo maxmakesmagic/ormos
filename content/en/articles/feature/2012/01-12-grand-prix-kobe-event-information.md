@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-05-22 17:30:28+00'
   template: drupal
   sha256: 2ea9db9d222b727a7463974bee958c6a25049f33dd74f28c86e842cfe5aa7c27
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ron.foster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/0e/f6/0ef6239bb55c7965573e7fa3f7b0a62c08a84384408e1b71e6cd059dcc7b11ce.jpg)**Information**
 
@@ -314,4 +307,4 @@ The Portopia Hotel is conveniently located a short walk from the Kobe Internatio
 
 ### Contact Information
 
-For additional information about the event, please contact Ron Foster, Japan Organized Play Premier Event Manager, at ron.foster@wizards.com.
+For additional information about the event, please contact Ron Foster, Japan Organized Play Premier Event Manager, at <a href="mailto:" data-archived-email="ron.foster@wizards.com">ron.foster@wizards.com</a>.

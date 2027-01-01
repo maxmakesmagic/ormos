@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:41:11+00'
   template: aspx
   sha256: 01455de741a27fa3e2203b1925b8da2c9703392237438bd3f5e7b7d676ea4edc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:kaupo@procard.ee"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - kaupo@procard.ee
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 19 June 2011  
 **Location**: Megagame, Perses 14  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Latvia National Championship is National Championsh
 
 ### Contact information
 
-**Email**: kaupo@procard.ee  
+**Email**: <a href="mailto:" data-archived-email="kaupo@procard.ee">kaupo@procard.ee</a>\
 **Telephone**: +37256702568 
 
 ### Format

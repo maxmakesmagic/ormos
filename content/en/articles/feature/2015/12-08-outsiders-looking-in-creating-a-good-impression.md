@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-28 06:05:06+00'
   template: drupal
   sha256: 92f1d961b9de66a535eca3682ef3fb6321d267ecd3b170bfd7c09921c8af8e1c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sagency@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sagency@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 *John Carter*
 
@@ -124,6 +117,6 @@ In any case, *Magic* gets these people together to play and have fun. In the mea
 
 Every great game has a history to it. And every great game draws people to it for different reasons. While handling events is the foremost duty for judges, one of their best privileges is being an ambassador to curious onlookers at a well-run event. Learning the different ways *Magic* appeals to people, and learning how to express those aspects to them will go a long way into making curious onlookers into impressed observers or perhaps new tournament players.
 
-Questions and comments can be directed to John Carter, sagency@yahoo.com.
+Questions and comments can be directed to John Carter, <a href="mailto:" data-archived-email="sagency@yahoo.com">sagency@yahoo.com</a>.
 
    

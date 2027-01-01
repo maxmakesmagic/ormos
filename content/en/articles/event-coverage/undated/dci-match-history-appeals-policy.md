@@ -34,21 +34,7 @@ archive_source:
   captured_at: '2009-06-03 13:07:45+00'
   template: aspx
   sha256: ea25fca607b57517d431f3c672ed2236e28ea9bf5a958f6d9f2e2198b3188739
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:andy.heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Andy.Heckt@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:john.grant@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - john.grant@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 This document will define a Match History Appeal and the aspects of a player's match history that may be appealed. Please read this document in its entirety if you are considering filing an appeal.
 
@@ -144,7 +130,7 @@ An appeal may be referred for either or both of the following reasons:
 *   Errors in non-sanctioned events may not be appealed.
 *   Errors in formats and games that are no longer sanctioned by the DCI (for example, **BattleTech**® and **ARC System**TM games) may not be appealed.
 *   A player may not appeal an event in which results have not been received or were received with errors and returned to the tournament organizer. (See *[Section D](#sectiond): Resource and Contact Information for Tournament-Related Issues* to find out how to file a missing tournament inquiry.)
-*   Rulings made by tournament judges may be appealed to the head judge during an event. The head judge's decisions are final and may not be appealed to the DCI. Serious concerns regarding judge rulings that may warrant investigation should be directed to the DCI judge manager at Andy.Heckt@wizards.com. These concerns, however, will not result in the alteration of tournament results.
+*   Rulings made by tournament judges may be appealed to the head judge during an event. The head judge's decisions are final and may not be appealed to the DCI. Serious concerns regarding judge rulings that may warrant investigation should be directed to the DCI judge manager at <a href="mailto:" data-archived-email="andy.heckt@wizards.com">Andy.Heckt@wizards.com</a>. These concerns, however, will not result in the alteration of tournament results.
 
 Appeals that lack sufficient information to begin preliminary fact finding will not be considered received until that information is provided. This is important for bye- and invitation-related appeals, as they must be received within the time frame specified by the DCI Tournament Policy.
 
@@ -175,7 +161,7 @@ If you have questions about the status of event results that are delinquent, it 
 
 **Submitting a Missing Tournament Inquiry** 
 
-Send an email with the following information to john.grant@wizards.com with "Missing Tournament Inquiry" in the subject line of the email:
+Send an email with the following information to <a href="mailto:" data-archived-email="john.grant@wizards.com">john.grant@wizards.com</a> with "Missing Tournament Inquiry" in the subject line of the email:
 
 *   Player's *complete* name and address and DCI number
 *   The date of the event
@@ -183,7 +169,7 @@ Send an email with the following information to john.grant@wizards.com with "Mis
 
 **As it often takes two to three weeks to process event results, please do not file a Missing Tournament Inquiry sooner than six weeks after an event has occurred.** Missing Tournament Inquiries that are not submitted according to these instructions may not receive a response. 
 
-If this policy does not address a question or concern you may have that is related to your match histories, or if you have questions or suggestions regarding this policy, please send an email to john.grant@wizards.com with "Match History Appeals Inquiry" in the subject line. Be sure to include your *complete* name and address and DCI number (if you have one) with any correspondence.
+If this policy does not address a question or concern you may have that is related to your match histories, or if you have questions or suggestions regarding this policy, please send an email to <a href="mailto:" data-archived-email="john.grant@wizards.com">john.grant@wizards.com</a> with "Match History Appeals Inquiry" in the subject line. Be sure to include your *complete* name and address and DCI number (if you have one) with any correspondence.
 
 **If You Have Difficulty Viewing Your Online Match History** 
 

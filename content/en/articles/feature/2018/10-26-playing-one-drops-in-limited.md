@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:35:29+00'
   template: contentful
   sha256: d5a9587ba7ccd6a5b065931af700518533c56c4f9b2764f1c05e647fb9815602
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Creatures that cost one mana are as old as *Magic* itself. [Savannah Lions](https://web.archive.org/web/20181026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). [Llanowar Elves](https://web.archive.org/web/20181026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves). [Mons's Goblin Raiders](https://web.archive.org/web/20181026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mons%27s+Goblin+Raiders).
 
@@ -199,7 +192,7 @@ The next time you go crack open a Sealed pool and are staring at one-drops, you 
 
 There's a lot that goes into choosing which cards to include in your Limited deck—and when it comes to one-drops, hopefully you feel even better informed.
 
-Have thoughts you'd like to share on this? Any questions? You can always find me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at Beyondbasicsmagic@gmail.com.
+Have thoughts you'd like to share on this? Any questions? You can always find me by [sending me a tweet](http://www.twitter.com/gavinverhey), asking me a question on [Tumblr](http://www.gavinverhey.tumblr.com/), or emailing me at <a href="mailto:" data-archived-email="Beyondbasicsmagic@gmail.com">Beyondbasicsmagic@gmail.com</a>.
 
 Have fun playing with *Guilds of Ravnica*—and may your one-drops always show up in your opening hand. Talk with you again soon!
 

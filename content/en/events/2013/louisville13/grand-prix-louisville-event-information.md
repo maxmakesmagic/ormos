@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-12-09 19:49:03+00'
   template: aspx
   sha256: 1214613877269236e969e618c413215985f2a2805283c7328103d95d90a6630e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:judge@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - judge@pastimes.net
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c6/e3/c6e3af09266974e3e4420a482464a2f0515b094a0b8c1745b95d9fe825d66544.jpg) 
 
@@ -143,7 +129,7 @@ Players must have a signed publicity and consent form to be included in Wizards 
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- If you are interested in being involved on staff, please contact judge@pastimes.net. 
+ If you are interested in being involved on staff, please contact <a href="mailto:" data-archived-email="judge@pastimes.net">judge@pastimes.net</a>.
 
 **Notes**  
  
@@ -249,7 +235,7 @@ Information coming soon.
 
 Tournament Organizer: Alan Hochman  
 [www.pastimes.net](http://www.pastimes.net/)  
- Email: info@pastimes.net  
+ Email: <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>\
  Phone: 847-470-9636 
 
 **Venue Address**

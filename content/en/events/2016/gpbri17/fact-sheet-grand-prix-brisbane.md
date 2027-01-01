@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 59ff26268f0b91a7ccf6791c018bec280db68623db68df8a97a710f49a2d54e1
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -204,4 +197,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [Chain Links](http://brisbane.clevents.gp.com/)  
-**Email:** info@cl-consultations.com
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>

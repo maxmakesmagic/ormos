@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:55:13+00'
   template: contentful
   sha256: c819bbcddf145afcf267da67415d1448ccf338dd3c47d26aeb5bd0fe3a4c3c5f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 One minute things are going great, the next an unruly planeswalker has come down and is threatening incremental advantage over the game. Your teeth begin to grit as you realize you have to deal with this big threat.
 
@@ -191,7 +184,7 @@ I hope you enjoyed today's look at the ways to fight off planeswalkers! May you 
 
 With the Prerelease next weekend, your chance to check out *Hour of Devastation*—and Hour of Devastation—is just around the corner. Soon after, we'll have a whole new Standard to look at. Start your deck-building engines now!
 
-Have any thoughts or questions on today's article? I'd love to hear from you! You're welcome to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or e-mail me (in English, please) at BeyondBasicsMagic@Gmail.com.
+Have any thoughts or questions on today's article? I'd love to hear from you! You're welcome to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or e-mail me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 I'll talk with you again next week. Enjoy the final reveals for *Hour of Devastation*!
 

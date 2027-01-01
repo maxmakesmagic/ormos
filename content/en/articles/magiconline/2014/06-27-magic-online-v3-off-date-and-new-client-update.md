@@ -89,14 +89,7 @@ archive_source:
   captured_at: '2022-01-25 09:26:13+00'
   template: drupal
   sha256: 13a467ed26370e664c9d3953838c4e65486ac7a939311919e35eaa95ed507d20
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MagicOnlineFeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hi all,
 
@@ -143,5 +136,5 @@ Thank you all again for all your continued patience and valuable feedback. I am 
 Worth Wollpert  
  Executive Producer  
 *Magic Online*  
- Send feedback to: MagicOnlineFeedback@wizards.com  
+ Send feedback to: <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">MagicOnlineFeedback@wizards.com</a>\
 [@MagicOnline](http://www.twitter.com/magiconline)

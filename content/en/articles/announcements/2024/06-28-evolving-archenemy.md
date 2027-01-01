@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2024-07-14 22:56:22+00'
   template: contentful
   sha256: 14389913fe4432ce41839615fd142e9e79b82304f22a011f2d0a9dc1980a6509
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 Three unlikely heroes. One nefarious archenemy. Are you up for the challenge?
 
@@ -181,7 +174,7 @@ What do you think about the return of Archenemy? Have any questions? Hit me up o
 Enjoy this little teaser at what's to come in *Duskmourn: House of Horror*—and see you this fall as we dig deeper into those Commander decks! 
 
 Gavin  
- Email: BeyondBasicsMagic@gmail.com   
+ Email: <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a> \
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)   
 TikTok: [@GavinVerhey](https://www.tiktok.com/@gavinverhey)   
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)   

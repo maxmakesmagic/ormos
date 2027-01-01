@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 5e34707dbcf3df2d5b1642d5243d6f5d0723bfd30cea0778c2e4d288303ebb0a
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -312,7 +305,7 @@ We don't take making a new card type lightly and spent a lot of time trying to m
 
 ## "Which Brings Us to Today"
 
-I hope you enjoyed my jaunt through time. It's interesting to look back and see all the innovations to design that have happened over the years. As always, I'm eager for your feedback on today's column or any of the innovations I talked about, either by email or through any of my social media accounts ([X](https://twitter.com/maro254) , [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you enjoyed my jaunt through time. It's interesting to look back and see all the innovations to design that have happened over the years. As always, I'm eager for your feedback on today's column or any of the innovations I talked about, either by <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or through any of my social media accounts ([X](https://twitter.com/maro254) , [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when *Outlaws of Thunder Junction* previews begin.
 

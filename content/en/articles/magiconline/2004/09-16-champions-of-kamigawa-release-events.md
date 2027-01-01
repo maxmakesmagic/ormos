@@ -67,13 +67,6 @@ render_recovery:
   labels:
   - Seshiro the Anointed
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmolworldsqt@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -160,7 +153,7 @@ PRIZE SUPPORT: 6x, Manual pay to Top 32:
 
 The winner of the Championship will also receive the framed, original artwork\* for the *Champions of Kamigawa* card *Time Stop* by artist Scott Fischer.
 
-In order to remain eligible for the prize, all qualified players must email molworldsqt@wizards.com by Wedensday, November 3, 2005 at 12:00 PM PST with the following information: Full Legal Name, Full Address, Phone, and DCI number with their Username as the subject. (Account passwords will not be requested--never give your password to anyone.) In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff member (marked with the Wizards logo beside their online name).
+In order to remain eligible for the prize, all qualified players must email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> by Wedensday, November 3, 2005 at 12:00 PM PST with the following information: Full Legal Name, Full Address, Phone, and DCI number with their Username as the subject. (Account passwords will not be requested--never give your password to anyone.) In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff member (marked with the Wizards logo beside their online name).
 
 Failure to provide accurate information may result in significant penalties, including suspension from both online & physical **Magic** tournaments.
 

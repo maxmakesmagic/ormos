@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:44:38+00'
   template: contentful
   sha256: 7f32f903300a69deaa1f1453b7adeb1c6983fb4b73b4d69f2cc5567d46aec275
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *"He who knows when he can fight, and when he cannot, will be victorious."*
 
@@ -251,7 +244,7 @@ For example, against a combo deck, perhaps you want to imagine being in a disrup
 
 Thinking about the game in terms of areas of battle, rather than just one game you are trying to win or lose all at once, has helped me out a lot. While they're all interconnected and eventually produce a winner and loser, knowing the building blocks can be crucial to knowing what kind of play to make when.
 
-I hope you find this as helpful as I have! Curious about anything or have any questions? Please reach out to me! You can reach me by [sending off a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an e-mail (in English, please) at BeyondBasicsMagic@gmail.com.
+I hope you find this as helpful as I have! Curious about anything or have any questions? Please reach out to me! You can reach me by [sending off a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or sending me an e-mail (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 I'll be back next week with more Beyond the Basics. Talk with you again then!
 

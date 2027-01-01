@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:01:51+00'
   template: contentful
   sha256: 04f68a97908d41766fa671fff1d021629f64ced5770cebb827bcc5393dd2f7bb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2021/06-07-on-the-horizons-part-1), I started telling some card-by-card design stories from *Modern Horizons 2*. I had more stories than could fit into a single article, so today, we get part two.
 
@@ -325,7 +318,7 @@ The third ability represented Urza's inventions. The first stab had you search y
 
 # That's All for Now
 
-And with that, I finish up my *Modern Horizons 2* stories. As always, I hope you enjoyed hearing the stories and look forward to any feedback you might have, be it on this article, any of the cards I talked about, or on *Modern Horizons 2* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+And with that, I finish up my *Modern Horizons 2* stories. As always, I hope you enjoyed hearing the stories and look forward to any feedback you might have, be it on this article, any of the cards I talked about, or on *Modern Horizons 2* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for a mailbag column where I answer your questions about *Modern Horizons 2*.
 

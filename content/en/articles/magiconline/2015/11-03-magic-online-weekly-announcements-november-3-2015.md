@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-01 07:48:10+00'
   template: drupal
   sha256: f99de7860e4f0af291b691a22dc240f54505756ab13493a5bf0e30f150971c1d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com?Subject=Newsletter%20Feedback
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - we're always looking for ways to improve
-  occurrences: 1
+render_recovery: []
 ---
 **What Is the *Magic Online* Weekly Announcements Blog?**
 
@@ -170,7 +163,7 @@ In each issue you'll find personalized stats, such as:
 
 ![](https://i.ormos.uk/84/e8/84e81b5043badc47d5be274bf60d0ace5f16c3ffedf99374919857844091c5fb.png)
 
-And we're always looking for ways to improve this resource! Get directions on enrolling [here](/en/articles/feature/2013/10-14-magic-onlines-news-and-help-resources-2).
+And <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com?Subject=Newsletter%20Feedback">we're always looking for ways to improve</a> this resource! Get directions on enrolling [here](/en/articles/feature/2013/10-14-magic-onlines-news-and-help-resources-2).
 
 [Top](#top)
 

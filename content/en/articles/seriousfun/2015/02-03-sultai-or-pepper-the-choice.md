@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 The Sultai are known as the ruthless clan. They take any and every advantage and exploit it to its utmost. Whether it is reviving the dead, quietly poisoning an adversary, or dealing with an unworthy opponent swiftly, the Sultai epitomize ruthlessness. The Sultai are the inverse of the tacky movie villain. The movie villain devises some long, slow, torturous method for killing the hero, providing so many opportunities for escape that it is laughable. Almost every James Bond movie includes this moment. The villain slowly lowers the hero into a pit of sharks.
 
@@ -223,7 +216,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2013-05-11 07:24:18+00'
   template: aspx
   sha256: 9fd56e24bad770299a148da54a6554aca6e4803ac82647de2c47dfe48bfcb2f7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@pastimes.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@pastimes.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/f6/06/f60654325d0a3f92a60b938ee30bf9fb823834fdfd3ce9ecf820b09d1037052c.jpg) 
 
@@ -263,7 +256,7 @@ If you would like to sign up for the VIP Program, head straight to the VIP line 
 
 Tournament Organizer: Pastimes  
  Web site: [www.pastimes.net](http://www.pastimes.net/)  
- Email: info@pastimes.net
+ Email: <a href="mailto:" data-archived-email="info@pastimes.net">info@pastimes.net</a>
 
 **Venue Address** 
 

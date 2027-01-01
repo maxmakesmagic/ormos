@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: c7e2867dd79f02a28f0c4fc2b14560afa711a4a53ac922e59f19c741d30fcdb0
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -233,7 +226,7 @@ Part of figuring out if we want to include a mechanic is figuring out how best t
 
 ## Until Next Time …
 
-We've run out of time for today. As always, I'm eager for feedback on the document, my comments, or on *Wilds of Eldraine* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+We've run out of time for today. As always, I'm eager for feedback on the document, my comments, or on *Wilds of Eldraine* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two of the *Wilds of Eldraine* vision design handoff.
 

@@ -1621,13 +1621,6 @@ render_recovery:
   labels:
   - Steel Wall
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tbrian@fightlikeapes.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - brian@fightlikeapes.com
-  occurrences: 1
 ---
 ### Highlighting the new set's Blue commons
 
@@ -2031,4 +2024,4 @@ Good luck to everyone playing in the San Diego PTQs this weekend. Next week I wi
 
 * * *
 
-*Brian may be reached at brian@fightlikeapes.com.*
+*Brian may be reached at <a href="mailto:" data-archived-email="brian@fightlikeapes.com">brian@fightlikeapes.com</a>.*

@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2021-10-15 22:02:13+00'
   template: drupal
   sha256: bba78066183260fb4a0e5d8deb1ce9b69efa0bedfd9c9eb5f86ab509e5bfa092
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rodetryp@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rodetryp@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:%20questions@professional-events.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - questions@professional-events.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/13/e0/13e0fc24615a1ce4adf890f53f9fb5d7a2d0749e84628e6a5f3ee85caa7059df.jpg)**Information**
 
@@ -158,7 +144,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   Players must bring pen, paper, card sleeves and appropriate counters.
 
 **Judges and Admin Staff**  
- The Head Judge for Grand Prix Lincoln is Scott Marshall. If you are a judge interested in volunteering, please submit an application through [DCI Family here](http://www.dcifamily.org/events/378). If you have any questions regarding judging, please contact John Alderfer at rodetryp@gmail.com. We are accepting applicants until January 06, 2012. Send your applications early; we will consider all applications as they are received. Judge certification will be available on site.
+ The Head Judge for Grand Prix Lincoln is Scott Marshall. If you are a judge interested in volunteering, please submit an application through [DCI Family here](http://www.dcifamily.org/events/378). If you have any questions regarding judging, please contact John Alderfer at <a href="mailto:" data-archived-email="rodetryp@gmail.com">rodetryp@gmail.com</a>. We are accepting applicants until January 06, 2012. Send your applications early; we will consider all applications as they are received. Judge certification will be available on site.
 
 * * *
 
@@ -223,7 +209,7 @@ Parking is FREE at the venue and is very plentiful!
 ### Contact Information
 
 Tournament Organizer: [Professional Event Services](http://www.professional-events.com/)  
- Email: questions@professional-events.com  
+ Email: <a href="mailto:" data-archived-email="%20questions@professional-events.com">questions@professional-events.com</a>\
  Phone: 1-877-913-8881
 
 **Venue Address**

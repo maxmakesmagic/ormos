@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 79194a7cea563d93b951dd4bac68d4651e3cdc9a5619fbfc0ab1d82f8445cce6
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -234,7 +227,7 @@ Four is familiarity. The more we do something, the more accustomed players get t
 
 ## "Class Dismissed"
 
-That's all my time for today. I hope it's shed some light on why we're using more blunt restrictions. As always, I'm eager to hear your feedback on today's column. You can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all my time for today. I hope it's shed some light on why we're using more blunt restrictions. As always, I'm eager to hear your feedback on today's column. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I start my *Murders at Karlov Manor* card previews.
 

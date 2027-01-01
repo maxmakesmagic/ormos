@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-25 10:46:16+00'
   template: drupal
   sha256: 85ec5ef9414c13fdea6364e834bdc8bfd91dd1bf21998688cdf2cb5c51b05e91
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
+render_recovery: []
 ---
 ![](https://i.ormos.uk/1d/d1/1dd124c669271922d9366eff8f6a54c56186f1d989ad6d09ac78ed15066dfae6.jpg)
 
@@ -103,9 +96,9 @@ The official Twitter hashtag for Pro Tour Dark Ascension is [#ptdka](http://twit
 Pro Tour *Dark Ascension* also marks the debut of the [**Fantasy Pro Tour on Facebook**](https://apps.facebook.com/magicfantasyprotour/). Pick your roster of cards by type and earn points based on how many times those cards show up in the top-performing decks. Compete against your friends to see who can best predict the Standard metagame!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Dark Ascension*. Wizards of the Coast asks that all media requests be submitted by January 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Dark Ascension*. Wizards of the Coast asks that all media requests be submitted by January 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, February 9 from 3 p.m. - 8 p.m. at the Hawaii Convention Center, Ballroom A&B. If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, February 9 from 3 p.m. - 8 p.m. at the Hawaii Convention Center, Ballroom A&B. If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 

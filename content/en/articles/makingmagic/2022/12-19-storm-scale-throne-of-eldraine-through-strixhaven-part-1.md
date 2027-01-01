@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 1d4b8ce493c26ac28b9e7dfa15b8780fbe181c5c44ad45f65116234a307b11cf
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -424,7 +417,7 @@ Landfall has also been upgraded to deciduous status, but I decided to keep decid
 
 ## "There's a Storm Scale a-Brewin'"
 
-I was halfway through this article when I realized I was far from done, so I've decided to make it a two-parter. Note that Part 2 will publish in the new year on Tuesday, January 3, 2023. As always, I'm eager to hear your feedback about today's column and any of my ratings. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I was halfway through this article when I realized I was far from done, so I've decided to make it a two-parter. Note that Part 2 will publish in the new year on Tuesday, January 3, 2023. As always, I'm eager to hear your feedback about today's column and any of my ratings. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me in two weeks for Part 2 of this article.
 

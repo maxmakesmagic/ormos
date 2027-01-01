@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:23:07+00'
   template: contentful
   sha256: 2b1fe3a8369992d0f8817085a367f33bb732b1d057d1d9134fcdd3cb4b0105ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 It's Kings, Presidents, and Khans Week, where we'll exploring leaders of different types. I thought it might be fun to look back at some of the leaders of *Magic*'s past and explore aspects of how their cards got made (and one that didn't).
 
@@ -245,7 +238,7 @@ And that is the story I think of whenever I see [Sol'kanar the Swamp King](https
 
 # President and Accounted For
 
-That's all the stories I have for today. I hope you enjoyed the little jaunt through the history of some of the great leaders of the game. As always, I would love to hear any feedback. You can write me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the stories I have for today. I hope you enjoyed the little jaunt through the history of some of the great leaders of the game. As always, I would love to hear any feedback. You can write me through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when we finally finish off our Tarkir clan theme weeks with Temur.
 

@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: a99ec3a118d01c61b9cd045fd13c97719d2efe2cfe6ad196ed1f7ffea6c4c9ac
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sideboard@wizards.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - contact us.
-  occurrences: 1
 - code: broad_content_selector
 ---
 On June 17-18 2000, 383 players from around the World descended on Copenhagen for the last European Grand Prix over the current Pro Tour season.
@@ -50,7 +43,7 @@ Day 1 consisted of 7 rounds of Sealed deck using 1 starter deck of *Mercadian Ma
 
 The Top 8 at the end of Day 2 played a single-elimination play-off using the Rochester format (1 booster pack of *Mercadian Masques*, 1 booster pack of *Nemesis* and 1 booster pack of *Prophecy*.
 
-Have a look at the entire coverage or surf immediataly to the [final standings](https://web.archive.org/web/20201025185744/https://magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-2000-final-standings-2015-12-16). If you have comments, suggestions or feedback, don't hesitate to contact us.
+Have a look at the entire coverage or surf immediataly to the [final standings](https://web.archive.org/web/20201025185744/https://magic.wizards.com/en/articles/archive/feature/grand-prix-copenhagen-2000-final-standings-2015-12-16). If you have comments, suggestions or feedback, don't hesitate to <a href="mailto:" data-archived-email="sideboard@wizards.be">contact us.</a>
 
 **Congratulations to Niels Jensen from Denmark for winning Grand Prix Copenhagen!!**
 

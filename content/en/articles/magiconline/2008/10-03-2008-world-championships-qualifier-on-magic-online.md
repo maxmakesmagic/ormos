@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2021-10-24 12:50:09+00'
   template: drupal
   sha256: c1fb6ff4db8c01e84b0dbc7223dda5ff55c20a0bdaec50f22b2e127858ac4172
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:molworldsqt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - molworldsqt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 The 2008 Magic: The Gathering World Championships will take place December 11 – 14, 2008 in Memphis, TN, USA. The World Championships is the highest-level competition that Magic™ has to offer.
 
@@ -143,7 +136,7 @@ If a player wins that is ineligible to play in DCI™-sanctioned tournaments (i.
 
 In either of the above cases, the booster pack prizes will not pass down.
 
-In order to remain eligible for Prizes, all qualified players **must** email molworldsqt@wizards.com by Friday, October 17, 2008 at 10:00 AM PDT with the following information: Full Legal Name, Full Address, Telephone number, and DCI Number. **Players must put their MTGO Username as the subject of the email**. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championships.* Do not send an email for another player or account, and do not have another person send the email for you.
+In order to remain eligible for Prizes, all qualified players **must** email <a href="mailto:" data-archived-email="molworldsqt@wizards.com">molworldsqt@wizards.com</a> by Friday, October 17, 2008 at 10:00 AM PDT with the following information: Full Legal Name, Full Address, Telephone number, and DCI Number. **Players must put their MTGO Username as the subject of the email**. (Account passwords will not be requested--never give your password to anyone.) *Please do not email unless you have already qualified for the Championships.* Do not send an email for another player or account, and do not have another person send the email for you.
 
 In addition, during the tournament, Wizards of the Coast staff (marked with the Wizards logo beside their online name) may ask players for their name and/or contact information. Do not give out your information to anyone who is not a Wizards of the Coast Staff (marked with the Wizards logo beside their online name).
 

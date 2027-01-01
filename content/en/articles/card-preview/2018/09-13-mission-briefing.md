@@ -65,14 +65,7 @@ archive_source:
   captured_at: '2024-05-18 02:37:12+00'
   template: contentful
   sha256: d0e2259362f2bcf46b4f8d410758c4d97d59c196af27cc583c5d3402a3eb8c55
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is a game full of options.
 
@@ -174,7 +167,7 @@ Ah, aren't options great?
 
 I hope you're enjoying *Guilds of Ravnica* previews so far! The set was a delight to work on, and bringing Ravnica to life once more means so much to me. The first Ravnica set was when I really started taking *Magic* more seriously, and *Return to Ravnica* was the first set I worked on at Wizards, so to have another one come out and work on it with all the design experience I have now—well, it really brings things full circle.
 
-Have any thoughts or feedback? Let me know! You can get in touch with me by sending over [a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or firing off an email to BeyondBasicsMagic@gmail.com.
+Have any thoughts or feedback? Let me know! You can get in touch with me by sending over [a tweet](http://www.twitter.com/gavinverhey), asking me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or firing off an email to <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Have fun exploring the city of Ravnica, and I'll talk with you again soon!
 

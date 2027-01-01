@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 5f8972ce246a5475d1ebea4bf3f0061683f6d83ae58f12495a1f9445e1a3df26
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist?color=FFFFFF&background=30343C
@@ -310,7 +303,7 @@ Here's his art description:
 
 ## *Thunder* Past
 
-That wraps up my card-by-card design stories from *Outlaws of Thunder Junction*. As always, I'm eager to hear any feedback you have on any of the cards I talked about today or *Outlaws of Thunder Junction* in general. You can email me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That wraps up my card-by-card design stories from *Outlaws of Thunder Junction*. As always, I'm eager to hear any feedback you have on any of the cards I talked about today or *Outlaws of Thunder Junction* in general. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for a *Making Magic* tribute to my father who very recently passed.
 

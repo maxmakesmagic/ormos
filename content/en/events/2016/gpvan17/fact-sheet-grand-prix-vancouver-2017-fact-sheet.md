@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: 8b5f1e746654d671b623dfac5f9df6bd06eea3a1c4d02c6e79f8e224b97e30de
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:gp@gamekeeper.ca
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gp@gamekeeper.ca
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -199,4 +192,4 @@ Some of the hottest and most famous artists in *Magic* will be joining us at Gra
 ## CONTACT INFORMATION
 
 **Tournament Organizer:** [GameKeeperOnline.com](http://www.gpvancouver.com/)  
-**Email:** gp@gamekeeper.ca
+**Email:** <a href="mailto:" data-archived-email="gp@gamekeeper.ca">gp@gamekeeper.ca</a>

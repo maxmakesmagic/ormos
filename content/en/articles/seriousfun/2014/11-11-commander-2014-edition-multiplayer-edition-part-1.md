@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 21:04:01+00'
   template: drupal
   sha256: 45c0e6060085e41b587d6b1194430271b889d37d976e2cbea5ac09fda026cbc1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 I like to take each set of cards and look through them for the multiplayer goodies. There are cards that are good in multiplayer and duels, but I want to focus on the cards that really shine in multiplayer games. The cards that are better when you add more players.
 
@@ -173,7 +166,7 @@ And that wraps up Part 1. Hardly a complete list, but we hit on the interesting 
 
 Bruce Richard  
 [@manaburned](http://www.twitter.com/manaburned/)  
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
 * * *
 

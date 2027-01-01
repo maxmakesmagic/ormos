@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-26 11:26:58+00'
   template: drupal
   sha256: 37a980f72b70e93d75afc7fcd999cfa4792aa0cd33d5cef89fbe8a7897cf882d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@nekoyan.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@nekoyan.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpkyo13/gp_kyoto_wide.jpg)**Information**
 
@@ -255,4 +248,4 @@ Pre-registration for Grand Prix Kyōto is managed through Nankai Travel Internat
 ### Contact Information
 
 Tournament Organizer: Dandelion Inc.  
- Email: events@nekoyan.net
+ Email: <a href="mailto:" data-archived-email="events@nekoyan.net">events@nekoyan.net</a>

@@ -109,13 +109,6 @@ render_recovery:
   - Yawgmoth's Bargain
   - Yawgmoth's Will
   occurrences: 60
-- code: unsupported_link
-  element: a
-  target: mailto:tom@tjcollect.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Tom@tjcollect.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/47/9b/479bddb88bea680561355a8ab75b4361bef86858a2e5253f1e36ce59b0461709.jpg) 
 
@@ -352,7 +345,7 @@ Air & Space Museum [website](http://www.nasm.si.edu/museum/udvarhazy/)
 ### Contact Information
 
 Tournament Organizer: [TJ Collectibles](http://tjcollect.com/)  
- Email: Tom@tjcollect.com  
+ Email: <a href="mailto:" data-archived-email="tom@tjcollect.com">Tom@tjcollect.com</a>\
  Phone: 508-404-8245 
 
 **Venue Address**

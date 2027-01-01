@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2016-05-14 07:43:23+00'
   template: drupal
   sha256: 8f44f4331b4130e089bf4e53958dc24d44ba912047992d7caa7be57065bf2812
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hello! I'm Lee Sharpe, the Digital Product Manager for *Magic Online* events here to give you information on upcoming events! Today I'm talking about the Year of Modern Flashbacks.
 
@@ -118,7 +111,7 @@ Here are the full event details:
 
 We're excited to try out this new approach to flashback events, and hope you fun exploring or reliving Modern *Magic* history!
 
-As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at magiconlinefeedback@wizards.com.
+As always, you can direct feedback to the official [*Magic Online* Twitter account](https://twitter.com/MagicOnline), [my personal Twitter account](https://twitter.com/mtg_lee), the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), or through email at <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>.
 
 Lee Sharpe  
  Digital Product Manager—*Magic Online* Events

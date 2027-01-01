@@ -173,13 +173,6 @@ render_recovery:
   reason: The archived link uses the old Wizards card popup. The preview kept the
     card text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:theferrett@theferrett.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - theferrett@theferrett.com
-  occurrences: 1
 ---
 *This one got a lot of reader feedback, partially because it's on a topic that's near and dear to all of our hearts: Namely, how do you have FUN in this game? **Magic**'s an awesome game because it appeals to so many people, but the varied kinds of enjoyment you can squeeze out of the game lead to pile-ups when Timmy meets Spike. There's no strategy here, just an attempt to make you think a little about the game as a whole. I hope it does that.* 
 
@@ -383,7 +376,7 @@ Thus endeth the X musings for the day.
 
 ### A Brief Note
 
-Alas, The Compendium closed less than a month after we moved stakes there. Now we're looking for a new place in the Cleveland area. In the meantime, if you think you'll be in the area on a given Wednesday, feel free to email me at theferrett@theferrett.com—or if you have a good place to suggest for us to play late into the evening, shoot it at me!
+Alas, The Compendium closed less than a month after we moved stakes there. Now we're looking for a new place in the Cleveland area. In the meantime, if you think you'll be in the area on a given Wednesday, feel free to email me at <a href="mailto:" data-archived-email="theferrett@theferrett.com">theferrett@theferrett.com</a>—or if you have a good place to suggest for us to play late into the evening, shoot it at me!
 
 Poll results from two weeks ago were this: 
 

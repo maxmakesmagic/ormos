@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:47:45+00'
   template: contentful
   sha256: a3a0fdd3f9658dfd539132f85f7c1c2e82493d0bbee3663e2ed48a35941d3ca3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2017/09-25-dinosaurs-and-vampires-and-pirates-and-merfolk-oh-my-part-1) I started telling *Ixalan* card-by-card design stories. I got up through *J*, so there are more stories to be told.
 
@@ -290,7 +283,7 @@ Flash forward a decade or so. One of my concerns in early *Ixalan* design was th
 
 # Putting the Cards Away
 
-And that's all the stories I have for today. I hope you enjoyed them. As always, I'm eager to hear your feedback both on today's column and on the cards I talked about. You can email me your feedback or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that's all the stories I have for today. I hope you enjoyed them. As always, I'm eager to hear your feedback both on today's column and on the cards I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> your feedback or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I answer your questions about *Ixalan*.
 

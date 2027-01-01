@@ -35,13 +35,6 @@ archive_source:
   template: drupal
   sha256: 172f989e342c6d82e13d6780b3fc95d43e2afc63b7cbd6302eb21614cb9ebddb
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -100,7 +93,7 @@ See the Mythic Championship as it unravels on the competitive *Magic* Twitter fe
 
 ## Media Requests
 
-If you wish to set up a media credential for this event, contact press@wizards.com. Wizards of the Coast asks that all media requests be submitted at least two weeks prior to the event. Requests made after that date, including requests made on-site, may be denied.
+If you wish to set up a media credential for this event, contact <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a>. Wizards of the Coast asks that all media requests be submitted at least two weeks prior to the event. Requests made after that date, including requests made on-site, may be denied.
 
 ## Prize Structure
 

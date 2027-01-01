@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-06-30 14:49:58+00'
   template: drupal
   sha256: fff026525abb115d3937b6be460b0d2c06ad4f6f940b2f206e7779835d245b68
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:sagency@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sagency@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 ### A Beginner's Guide to Starting and Running Local Events
 
@@ -104,5 +97,5 @@ I hope that some of the things I've learned here will prove useful to you as wel
 John Carter  
  Level 3 Judge  
  T.O., Webmaster, Travel Agent, Diplomat  
- Comments and recommendations can be e-mailed to sagency@yahoo.com.  
+ Comments and recommendations can be e-mailed to <a href="mailto:" data-archived-email="sagency@yahoo.com">sagency@yahoo.com</a>.\
  members.xoom.com/Sagent

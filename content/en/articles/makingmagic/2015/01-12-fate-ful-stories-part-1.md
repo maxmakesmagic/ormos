@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-23 01:09:13+00'
   template: drupal
   sha256: 8ee370145b04b4b91dddb65621fe71494231f2eb754d840ce551471aab847cb1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 The *Fate Reforged* preview weeks are over, which means it's time for me to start telling some card-by-card stories. There are so many stories to tell, in fact, that I've decided to make it a two-parter. Enjoy!
 
@@ -167,7 +160,7 @@ Hybrid was one tool to make three-color cards that weren't three-color cards. Th
 
 # Folding the Cards
 
-That's all the time we have for today. I hope you've enjoyed Part 1 of my jaunt through the cards of *Fate Reforged*. As always, I would love feedback on this article. Feel free to write to me through email or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time we have for today. I hope you've enjoyed Part 1 of my jaunt through the cards of *Fate Reforged*. As always, I would love feedback on this article. Feel free to write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or contact me through any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2, as the design stories continue.
 

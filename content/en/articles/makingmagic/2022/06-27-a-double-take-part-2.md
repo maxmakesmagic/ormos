@@ -75,13 +75,6 @@ archive_source:
   template: contentful
   sha256: b5140c32af941a707cb44671f7c6593fb6e15cfe706ee7423aeaa670abb8a2af
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/bf397a11
@@ -264,7 +257,7 @@ I believe the Lieges are the only full ten-card cycle to be included in *Double 
 
 # *Double* Vision
 
-I've hit my word count for today. I hope you enjoyed hearing the design stories behind some of *Double Masters 2022*'s cards. As always, I'm eager to hear your feedback, whether it's on the article, any of the cards I talked about, or on *Double Masters 2022* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I've hit my word count for today. I hope you enjoyed hearing the design stories behind some of *Double Masters 2022*'s cards. As always, I'm eager to hear your feedback, whether it's on the article, any of the cards I talked about, or on *Double Masters 2022* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for some life lessons I've learned over the years.
 

@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2021-10-28 00:19:41+00'
   template: drupal
   sha256: 3fe25fe63efb51e85d87f6859071ad05bde2a438a245dc224dd690e67d6645cc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c9/04/c9047ba51310fab58d9c4d760e0bd6576f03ce069b4bc58e52d4503b3336bd0a.jpg)
 
@@ -86,7 +79,7 @@ San Diego Convention Center Hall E
  If you are driving to the Pro Tour, check this link for maps and parking information:  
 [http://www.visitsandiego.com/maps/](http://www.visitsandiego.com/maps/)
 
-<table><tbody><tr><td>&#10;			<h3>Pro Tour Registration and Party</h3>&#10;&#10;			<p><b>Date:</b> June 28, 2007<br><b>Time:</b> 5 p.m. - 8 p.m.<br><b>Location: </b> San Diego Convention Center Hall E<br>&#10;			111 West Harbor Drive<br>&#10;			San Diego, CA 92101<br><a href="http://www.sdccc.org/">www.sdccc.org</a></p>&#10;&#10;			<p>Players must have a signed waiver and consent form to compete at Pro Tour-San Diego. Forms can be downloaded at <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</p>&#10;&#10;			<p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;&#10;			<p>To register, all participants must present one of the following forms of identification:</p>&#10;&#10;			<ul><li>a driver’s license, or</li>&#10;				<li>a passport, or</li>&#10;				<li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;			</ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;&#10;			<p>Players not registered by 8:30 a.m. on June 29 may be denied entry to the Pro Tour.</p>&#10;&#10;			<p>If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or <a>scott.larabee@wizards.com</a>.</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<h3>Pro Tour Registration and Party</h3>&#10;&#10;			<p><b>Date:</b> June 28, 2007<br><b>Time:</b> 5 p.m. - 8 p.m.<br><b>Location: </b> San Diego Convention Center Hall E<br>&#10;			111 West Harbor Drive<br>&#10;			San Diego, CA 92101<br><a href="http://www.sdccc.org/">www.sdccc.org</a></p>&#10;&#10;			<p>Players must have a signed waiver and consent form to compete at Pro Tour-San Diego. Forms can be downloaded at <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> and will be available onsite. Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</p>&#10;&#10;			<p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;&#10;			<p>To register, all participants must present one of the following forms of identification:</p>&#10;&#10;			<ul><li>a driver’s license, or</li>&#10;				<li>a passport, or</li>&#10;				<li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;			</ul><p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;&#10;			<p>Players not registered by 8:30 a.m. on June 29 may be denied entry to the Pro Tour.</p>&#10;&#10;			<p>If you anticipate any difficulty registering during the official registration hours, please contact please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Tournament Format and Schedule
 

@@ -70,14 +70,7 @@ archive_source:
   captured_at: '2022-05-27 00:58:17+00'
   template: drupal
   sha256: ce50b42fe4d779620a2a7c70f4abbfbb8fdcdc791db3e48fca0208eba7406f38
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:NOSPAMashv@kingsgames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - NOSPAMashv@kingsgames.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Welcome to Week In Review
 
@@ -168,4 +161,4 @@ Another California native and also among the higher-profile players in the top 8
 
 A very popular feature of Week In Review has been Good and Bad Plays of the Week. This is where you, the reader, send us your best or funniest war stories. Once I’ve got them I’ll pick the best entries and post them as part of the weekly column. Now that WIR has been re-launched, please send me your plays so this feature can be reinvigorated!
 
-While you’re at it, you can also e-mail me any **Magic** news, stories, tournament results, or anything else you think should appear in this column. You can contact me by sending an e-mail to NOSPAMashv@kingsgames.com. (Remove NOSPAM from the address before sending the e-mail.)
+While you’re at it, you can also e-mail me any **Magic** news, stories, tournament results, or anything else you think should appear in this column. You can contact me by sending an e-mail to <a href="mailto:" data-archived-email="NOSPAMashv@kingsgames.com">NOSPAMashv@kingsgames.com</a>. (Remove NOSPAM from the address before sending the e-mail.)

@@ -658,13 +658,6 @@ render_recovery:
   labels:
   - Chainer's Edict
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tAllTimeMVPs@Hotmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AllTimeMVPs@Hotmail.com
-  occurrences: 1
 ---
 <table><tbody><tr><td><b>Morphling</b></td>&#10;<td>5333</td>&#10;<td>65%</td>&#10;</tr>&#10;<tr><td><b>Masticore</b></td>&#10;<td>2925</td>&#10;<td>35%</td>&#10;</tr>&#10;<tr><td colspan="3"><hr>&#10;</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td>8258</td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
@@ -849,6 +842,6 @@ There's a reason that new players gawk the first time they see a Morphling. Ther
 
 Which card do you think should be the next All-Time MVP? Please vote for which card you would like to be the next All-Time MVP. There are many cards that deserve to be included, but only three slots on the poll. Don't worry; we'll get to the rest of them soon! 
 
-The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at AllTimeMVPs@Hotmail.com and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column. 
+The poll will close Friday at 8 PM Eastern (5 PM Pacific). After you vote, drop me an email at <a href="mailto:" data-archived-email="AllTimeMVPs@Hotmail.com">AllTimeMVPs@Hotmail.com</a> and tell me why the card you voted for deserves to be the next All-Time MVP. Give me a good enough reason and you may just see it featured right here in this column.
 
 <table><tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td> <b>Which card should be the next All-Time MVP?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/24/ed/24ed5be5578a04d4bd33e38ab1834ea7e497fbcee8f490f096ac18a1ccfd9f54.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>Deranged Hermit<br><figure class="card-frame"><a><img alt="Deranged Hermit" src="https://i.ormos.uk/3c/19/3c19c555ce381d5b08d8ca6785b8938ee13cefc08a37f305ef26c2c8efe3cc1e.jpg"></a></figure><br>Masticore<br><figure class="card-frame"><a><img alt="Masticore" src="https://i.ormos.uk/7f/77/7f77abf05ce387be61540f1b13eb3afaaf4a9bff1d6b5bf2ae1dcef10e30f805.jpg"></a></figure><br>Phyrexian Negator<br><figure class="card-frame"><a><img alt="Phyrexian Negator" src="https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg"></a></figure><br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>

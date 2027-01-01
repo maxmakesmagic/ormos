@@ -435,13 +435,6 @@ render_recovery:
   labels:
   - Invigorating Boon
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpbs@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pbs@andrew.cmu.edu
-  occurrences: 1
 ---
 ### Green-White, Red-White, And Cycling
 
@@ -538,6 +531,6 @@ A side benefit of the cycle lands is their incredible interaction with Astral Sl
 
 Next time: how to draft blue, which, while admittedly the worst *Onslaught* color, is not nearly as bad as people think.
 
-Paul Sottosanti (pbs@andrew.cmu.edu)  
+Paul Sottosanti (<a href="mailto:" data-archived-email="pbs@andrew.cmu.edu">pbs@andrew.cmu.edu</a>)\
  Team CMU  
  Yegg on ***Magic** Online*

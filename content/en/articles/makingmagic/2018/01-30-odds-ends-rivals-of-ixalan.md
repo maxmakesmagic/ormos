@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:33+00'
   template: contentful
   sha256: b4ed0724fc6959a8dab40b03764ca178d57c79535aeb80cc579fc5d125399e89
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Every set, I do a mailbag column or two where I answer all your questions about the new set. As I'm writing this, the full [*Rivals of Ixalan* Card Image Gallery](/en/articles/card-image-gallery/2018/01-06-rivals-of-ixalan) just went up, so it's time to answer a whole bunch of your questions.
 
@@ -212,7 +205,7 @@ Here's the problem: This is a no-win situation for us. If we make the cycles fou
 
 # That's All the Questions for Today
 
-I've hit my word count, so that's all the answers for today. As always, I'm eager for any feedback on today's column, including any of the answers I gave or just about *Rivals of Ixalan* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I've hit my word count, so that's all the answers for today. As always, I'm eager for any feedback on today's column, including any of the answers I gave or just about *Rivals of Ixalan* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I explain the essay questions from the *Great Designer Search 3*.
 

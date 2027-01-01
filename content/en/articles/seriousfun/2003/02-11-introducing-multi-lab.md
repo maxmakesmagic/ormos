@@ -67,13 +67,6 @@ archive_source:
   template: classic_asp
   sha256: 6de2ba5fdcc7d89bcab49483afda4efbeeac3647a40ff8dabe66a5c793ccbba8
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 3
 - code: legacy_card_link
   element: a
   target: javascript:autoCardWindow('Wirewood_Herald')
@@ -613,7 +606,7 @@ In that eternal spirit, let me introduce you to your newest group **Magic** reso
 We'll shoot right to Q&A...
 
 ***Q:** What is Multi-Lab?*  
-**A:** It's a free, easy service to this column's readers. In short, you write to me at seriousfun@wizards.com with a group-oriented deck, and I make suggestions privately. Every month or so, I'll pull together a few of the most interesting cases and put them (along with my responses) in a Serious Fun column.
+**A:** It's a free, easy service to this column's readers. In short, you write to me at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a> with a group-oriented deck, and I make suggestions privately. Every month or so, I'll pull together a few of the most interesting cases and put them (along with my responses) in a Serious Fun column.
 
 ***Q:** Why are you doing this?*  
 **A:** Like I said, it's my undying devotion to the masses. That, and I get tons of these requests already, so I figured I ought to do something productive rather than just keep them to myself.
@@ -625,7 +618,7 @@ We'll shoot right to Q&A...
 **A:** Slow down, tiny dancer. I'm not exactly sure how much e-traffic I'm about to bring down upon my head. So let's set out some guidelines:
 
 1.  I will still respond to every honest email. By "honest" I mean non-spam, non-virus. Everything else gets a reply. This is what I've always done. People who've contacted me in the past know that it takes me anywhere from two minutes to two months to answer. This, I cannot help.
-2.  Emails that want "Multi-Lab treatment" should say so. An easy way is putting "multilab" in the subject header, but don't let me stifle your creativity. (When being creative, please recall that my wife also uses the account that seriousfun@wizards.com points to, and she can delete your email in a heartbeat. She does not suffer fools gladly, yours truly excepted.)
+2.  Emails that want "Multi-Lab treatment" should say so. An easy way is putting "multilab" in the subject header, but don't let me stifle your creativity. (When being creative, please recall that my wife also uses the account that <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a> points to, and she can delete your email in a heartbeat. She does not suffer fools gladly, yours truly excepted.)
 3.  I don't build decks for people. If you ask, I'll still respond—but the response will be no. I don't have the time to build everybody's decks.
 4.  To be as helpful to you as I possibly can, I need information. As briefly as your personal style allows, I need to hear from you:
     *   a decklist
@@ -705,4 +698,4 @@ The laboratory is open! Submit your science experiments, anytime.
 
 * * *
 
-*Anthony may be reached at seriousfun@wizards.com.*
+*Anthony may be reached at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

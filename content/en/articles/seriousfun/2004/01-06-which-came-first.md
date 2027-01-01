@@ -595,13 +595,6 @@ render_recovery:
   labels:
   - Regrowth
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -704,4 +697,4 @@ Bear in mind these polls are never scientific. This column's readership skews he
 
 * * *
 
-*You may email Anthony at seriousfun@wizards.com. He cannot offer deck help.*
+*You may email Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. He cannot offer deck help.*

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:36:29+00'
   template: contentful
   sha256: b4d6fd5b7b9adec56df0683abd286be1c7e8765344007fcf05add3e62a74453f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Almost every year since I became head designer, I have written a yearly article based on the US president's State of the Union speech where I look back at the last year of *Magic* and analyze how I felt the design went. This is my fourteenth "State of Design" column. (I started in 2005 because I didn't evaluate the design until the part I oversaw had started coming out.) Here are the links to the first thirteen columns:
 
@@ -275,7 +268,7 @@ I think this year will be looked back on as a transitional year. The old ways ma
 
 I feel the year averaged out to a slightly better than good year, with all the successes of the later part of the year overshadowing the failures of the early part.
 
-As always with my State of Design, I'm eager to hear what you think about both this last year of design as well as your thoughts on my take of it. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+As always with my State of Design, I'm eager to hear what you think about both this last year of design as well as your thoughts on my take of it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I take a journey back to original *Ravnica* design.
 

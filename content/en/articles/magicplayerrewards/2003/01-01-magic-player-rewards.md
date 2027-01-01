@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2004-12-29 15:49:32+00'
   template: classic_asp
   sha256: 1cb1fd3fbc0f18da9043b49b0475f32dbf293f9cf1b471a0f1283e0591e31e96
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tdci@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 3
+render_recovery: []
 ---
 ### Frequently Asked Questions
 
@@ -221,7 +214,7 @@ Below is a brief description of the status codes you'll see or the events listed
 *   **Processed (PRO):** Matches from this event have been processed and included in the ratings.
 *   **Not received (NOT):** Matches have not yet been received from this event, but it isn't late yet.
 *   **Delinquent (DLQ):** Matches have not yet been received from this event, and they are late.
-*   **Cancelled (CNC):** The organizer has cancelled the sanctioning for this event. (If you played in an event, but is listed as cancelled, please email dci@wizards.com.)
+*   **Cancelled (CNC):** The organizer has cancelled the sanctioning for this event. (If you played in an event, but is listed as cancelled, please email <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>.)
 *   **Invalidated (INV):** The match results for this tournament have been invalidated because results were corrupted and irretrievable, did not meet DCI requirements, or violated DCI policy. For example, Magic events received with fewer than 8 players are invalidated. Additionally, organizers participating in events outside the parameters of the 3-judge system (8-16 players) are invalidated.
 
 QuickSanctioned tournaments (those taking place as side events at Premier events such as Pro Tour Qualifiers or prereleases) and some international events are not listed in our database until we receive the results, so they will not show up on this search. To check on the tournament status for these events, be sure to gather the following information from the event organizer so you can verify its status later, if necessary:
@@ -237,7 +230,7 @@ QuickSanctioned tournaments (those taking place as side events at Premier events
 
 If you have questions about the status of event results that are delinquent, it is usually better to check with the tournament organizer for event information -- including results submission-before contacting the DCI. If you have not received a satisfactory response from a tournament organizer regarding an event results submission, *and its status is DLQ*, you may submit an **missing tournament inquiry** with the DCI.
 
-To submit a missing tournament inquiry, send an email with the following information to dci@wizards.com with "**Missing Tournament Inquiry**" in the subject line of the email:
+To submit a missing tournament inquiry, send an email with the following information to <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a> with "**Missing Tournament Inquiry**" in the subject line of the email:
 
 *   Player's *complete* name and address and DCI number
 *   The date of the event
@@ -253,4 +246,4 @@ Yes, Friday Night Magic tournaments are sanctioned, so they do count toward Magi
 
 No, Arena league matches are unsanctioned, and do not count toward receiving Magic Player Reward benefits. For more information on Magic: the Gathering Arena League, go to the [Arena home page](https://web.archive.org/web/20030101000000/http://www.wizards.com/Arena/).
 
-If you have any questions not answered by this FAQ, please let us know at dci@wizards.com. As with any correspondence with us, please include your complete name and address, your DCI number (if you have one) and date of birth.
+If you have any questions not answered by this FAQ, please let us know at <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>. As with any correspondence with us, please include your complete name and address, your DCI number (if you have one) and date of birth.

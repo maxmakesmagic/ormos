@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2022-07-01 10:33:53+00'
   template: drupal
   sha256: 5be028591ba902f061bf4a55dd258dfd191da9576f3b0b4fc7cf62e1238cd166
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:maro@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 *Last week I repeated my favorite *design* column of the year. Now is my favorite* overall *column of the year. My runner-up column was "[The Power of Passion](/en/articles/makingmagic/2010/11-01-the-power-of-passion)." It was Poison Week and since I had already spent so many weeks talking about poison, I decided to use the column to talk about the importance of passion.* 
 
@@ -316,7 +309,7 @@ What I love about this is two things. First, in the end it was memory that crack
 
 "An Inception Is Possible"
 
-For those of you wondering why I spent that entire Monday tweeting *Inception* quotes, now you know. Also, note that my teaser from the week before was "Join me next week when I plant an idea."—a direct reference from *Inception* about implanting a false memory. Anyway, I had a lot of fun with "Playing for Memories." I hope all you did as well. Drop me a line (in email, Twitter—@[maro254](http://www.twitter.com/maro254)—or the thread) and let me know what you thought. Were you fooled or did you figure it out?
+For those of you wondering why I spent that entire Monday tweeting *Inception* quotes, now you know. Also, note that my teaser from the week before was "Join me next week when I plant an idea."—a direct reference from *Inception* about implanting a false memory. Anyway, I had a lot of fun with "Playing for Memories." I hope all you did as well. Drop me a line (in <a href="mailto:" data-archived-email="maro@wizards.com">email</a>, Twitter—@[maro254](http://www.twitter.com/maro254)—or the thread) and let me know what you thought. Were you fooled or did you figure it out?
 
 Join me next week when I rinse and repeat (plus I have some exciting news you are not going to want to miss)
 

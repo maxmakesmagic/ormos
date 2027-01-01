@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-08 04:52:37+00'
   template: drupal
   sha256: 91ecf80e0fa8b438f9ec537532c27b503c5cc1c95e07918157a51ddae3f9b175
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 *Masters 25* previews kick off next week! Featuring a card from every black-bordered set in *Magic*'s history, it's both something old and something new. It's a powerful tool to be able to get this rush of nostalgia inside a brand-new experience; this celebration of our 25th anniversary delivers in spades.
 
@@ -205,7 +198,7 @@ If I had to pick a *Magic* set that best showcased our 25-year history to put in
 
 I can't wait for you all to see what's in the set and then get your hands on some cards over the next few weeks.
 
-Have any thoughts or questions? I would love to hear from you! I love taking in feedback, and it really does help to craft *Magic*'s future. Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email (in English, please) at BeyondBasicsMagic@gmail.com.
+Have any thoughts or questions? I would love to hear from you! I love taking in feedback, and it really does help to craft *Magic*'s future. Feel free to [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or send me an email (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Enjoy *Masters 25* previews next week, and I'll talk with you again very soon!
 

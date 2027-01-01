@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:32+00'
   template: contentful
   sha256: 42873e53c535f65378438e6c7ea8300eb527cda5581bccd78e805e5c3fb737a1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - emailing me
-  occurrences: 1
+render_recovery: []
 ---
 Planeswalkers. Planeswalkers, *everywhere*!
 
@@ -248,7 +241,7 @@ This set is a really unique and fun experience. Whether you're new to Prerelease
 
 So gather up your friends, take another look through the [Card Image Gallery](https://web.archive.org/web/20190423000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/war-spark), make sure you're preregistered at your [local store](https://web.archive.org/web/20190423000000/http://locator.wizards.com/), and get ready to come out to the Prerelease and have fun!
 
-Have any thoughts or questions? Wondering what to expect? I'm happy to hear from you! Feel free to send them my way. You can always get in contact with me by [sending me a tweet](http://www.twitter.com/gavinverhey), messaging me on [Instagram](https://www.instagram.com/gavinverhey/), emailing me, or asking a question on my [Tumblr](http://www.gavinverhey.tumblr.com/). I read everything!
+Have any thoughts or questions? Wondering what to expect? I'm happy to hear from you! Feel free to send them my way. You can always get in contact with me by [sending me a tweet](http://www.twitter.com/gavinverhey), messaging me on [Instagram](https://www.instagram.com/gavinverhey/), <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">emailing me</a>, or asking a question on my [Tumblr](http://www.gavinverhey.tumblr.com/). I read everything!
 
 This set is a culmination of a lot of storylines, a lot of hard work . . . and a lot of planeswalkers! Have a blast!
 

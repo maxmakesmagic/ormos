@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-10-16 05:49:11+00'
   template: drupal
   sha256: 9a7179bd72631eaf5baee7fc1a6dc160ca380e11dc1450b82846ac20e6ba5fc6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.co.uk
-  occurrences: 2
+render_recovery: []
 ---
 *Updated 2007-09-06*
 
@@ -121,4 +114,4 @@ FREE. Invitation only.
 ### Additional Information
 
 *   Please note that the invitation lists contains only those Store Champions and points awarded, from reported 8+ player tournaments only. If your name does not appear on the lists then please contact the tournament organiser to arrange for the tournament to be uploaded.
-*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast, Inc., the **Magic: The Gathering** Pro Tour, Arena-The League for **Magic: The Gathering**, DCI players' organization, Qualifier tournaments, the **Magic** World Championships, National Championships, State/Provincial Championships, or Regionals should call Wizards of the Coast at 08457 12 55 99, or send an email to us at wizards@hasbro.co.ukwizards@hasbro.co.uk
+*   Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast, Inc., the **Magic: The Gathering** Pro Tour, Arena-The League for **Magic: The Gathering**, DCI players' organization, Qualifier tournaments, the **Magic** World Championships, National Championships, State/Provincial Championships, or Regionals should call Wizards of the Coast at 08457 12 55 99, or send an email to us at <a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a><a href="mailto:" data-archived-email="wizards@hasbro.co.uk">wizards@hasbro.co.uk</a>

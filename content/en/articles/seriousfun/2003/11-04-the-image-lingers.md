@@ -355,13 +355,6 @@ render_recovery:
   labels:
   - Swamp
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -419,4 +412,4 @@ This offer does *not* guarantee that I will follow every lead. I am a fickle sou
 
 * * *
 
-*Again, please do not email Anthony regarding your guesses to the decks! Nor can he give you deck help, even if you've stuffed 3,000 Nafs Asps into your creation. On other topics, you can reach him at seriousfun@wizards.com.*
+*Again, please do not email Anthony regarding your guesses to the decks! Nor can he give you deck help, even if you've stuffed 3,000 Nafs Asps into your creation. On other topics, you can reach him at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>.*

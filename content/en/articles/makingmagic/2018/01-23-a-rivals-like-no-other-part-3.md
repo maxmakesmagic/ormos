@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:42:58+00'
   template: contentful
   sha256: 610a41cf3eee6787539c7e84e4bcbf1b1c52bd5b20025816d7d7c61dbde8ca13
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I've spent the last two weeks sharing stories about cards from *Rivals of Ixalan*. I didn't finish, so I've got some more stories for you. I see the end of the alphabet getting closer, so today should be the final installment.
 
@@ -220,7 +213,7 @@ R&D saw five potential abilities, which felt like enough, so that's what they pu
 
 # "We Will Always Be Rivals"
 
-I've made it to *Z*, so it looks like it's time to wrap it up for today. I hope you enjoyed the stories. As always, I'm eager for any feedback, be it on the article, the cards, or *Rivals of Ixalan* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I've made it to *Z*, so it looks like it's time to wrap it up for today. I hope you enjoyed the stories. As always, I'm eager for any feedback, be it on the article, the cards, or *Rivals of Ixalan* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I'll answer your questions about the set.
 

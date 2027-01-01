@@ -48,14 +48,7 @@ archive_source:
   captured_at: '2014-12-02 06:47:34+00'
   template: drupal
   sha256: 0c841dac6f473afc2b29dc11d4bb7d702e269985f75daea30a8461404d6093c5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
+render_recovery: []
 ---
 I love using creatures in Commander. Give me [Reclamation Sage](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage) or [Acidic Slime](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) over [Naturalize](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) or [Rain of Thorns](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Thorns). I'd rather bring out [Bogardan Hellkite](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) than [Rolling Earthquake](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Earthquake). [Sepulchral Primordial](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sepulchral+Primordial) is more exciting to me than [Living Death](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death).
 
@@ -147,7 +140,7 @@ It's all upside, all the time here.
 
 Dealing with shroud and hexproof is a pretty narrow problem in the grand scheme of Commander issues. As a follow up to last week's "best tip ever" question, I want to know about the thing you struggle with the most: **What do you find most difficult about Commander?**
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain the frustration and why
 *   **Sample decklist or list of cards is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)

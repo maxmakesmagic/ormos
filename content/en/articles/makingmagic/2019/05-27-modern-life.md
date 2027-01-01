@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:32:37+00'
   template: contentful
   sha256: aa438ee758bca62257f1b2ec4cdd216732dcaef47a2d8522259d7071509d5656
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/05-20-modern-sensibilities), I talked about how Ethan and I turned our idea for making a more complex, nostalgia-rich supplemental product aimed at enfranchised players into a week-long Hackathon project and ultimately the 2019 innovative product. I discussed how we put together our team and explained that we started by putting the mechanic changeling in the set as our glue. This week, I'm going to discuss all the various themes we put into the set. Also, I have a pretty exciting preview card, one that should make long-time players smile. That said, let's talk *Modern Horizons* vision design.
 
@@ -177,7 +170,7 @@ Yawgmoth is a character who dates almost back to the very beginning of *Magic* (
 
 # *Modern* Family
 
-That's all the time I have for today. I hope you enjoyed my walk through the many themes of the set. I can't stress enough that *Modern Horizons* is a set that needs to be played to be properly understood. It's not normal Limited *Magic*, but it's quite fun. I'm eager for you all to get a chance to play and tell me what you think. You can email me or contact me through any of my social media outlets ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) to let me know what you think about any of the things I talked about today or even just to give me your thoughts on *Modern Horizons* overall. I hope it's clear how proud I am of the set, and I can't wait for you all to experience it.
+That's all the time I have for today. I hope you enjoyed my walk through the many themes of the set. I can't stress enough that *Modern Horizons* is a set that needs to be played to be properly understood. It's not normal Limited *Magic*, but it's quite fun. I'm eager for you all to get a chance to play and tell me what you think. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media outlets ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)) to let me know what you think about any of the things I talked about today or even just to give me your thoughts on *Modern Horizons* overall. I hope it's clear how proud I am of the set, and I can't wait for you all to experience it.
 
 Join me next week for "Nine Hundred and Counting."
 

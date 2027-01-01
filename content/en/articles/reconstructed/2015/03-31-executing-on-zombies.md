@@ -65,13 +65,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 13
-- code: unsupported_link
-  element: a
-  target: mailto:reconstructeddecks@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reconstructeddecks@gmail.com
-  occurrences: 1
 ---
 It's a dragon-eat-everything world out there on Tarkir right now. And although there are certainly plenty of dragons running around, plenty of other tasty morsels are out and about on Tarkir.
 
@@ -898,7 +891,7 @@ What new Modern decks have you been thinking about? Well, how about you show the
 
 **Deadline:** Monday, April 6 at 6 p.m. Pacific Time.
 
-**Submit all decklists by emailing me at** reconstructeddecks@gmail.com**.**
+**Submit all decklists by emailing me at** <a href="mailto:" data-archived-email="reconstructeddecks@gmail.com">reconstructeddecks@gmail.com</a>**.**
 
 Decklists should be submitted with YOURNAME's DECKNAME at the top. Underneath should be one card per line, with just a leading number. For example:
 

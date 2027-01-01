@@ -291,13 +291,6 @@ render_recovery:
   labels:
   - Stitch Together
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tseriousfun@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - seriousfun@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -387,4 +380,4 @@ MG: Absolutely. Hey, let's play a game. We'll call it, Can You Make It to the Do
 
 * * *
 
-*Assuming he made it to the door, you may reach Anthony at seriousfun@wizards.com. Regretfully, Anthony cannot help with readers' decks. But he loves hearing from fellow players on just about any other topic. He also checks the message boards regularly for reader ideas and comments, and the skies for hungry quasi-vegan spirits.*
+*Assuming he made it to the door, you may reach Anthony at <a href="mailto:" data-archived-email="seriousfun@wizards.com">seriousfun@wizards.com</a>. Regretfully, Anthony cannot help with readers' decks. But he loves hearing from fellow players on just about any other topic. He also checks the message boards regularly for reader ideas and comments, and the skies for hungry quasi-vegan spirits.*

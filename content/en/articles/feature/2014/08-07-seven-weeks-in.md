@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-01-19 05:48:51+00'
   template: drupal
   sha256: 6c23a8ef9c8bc4db15a6535ee43b36fbc02d2a0cc0ce8e27a61653dfea03e85f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:newmagicwebsite@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - newmagicwebsite@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Thank you!
 
@@ -77,6 +70,6 @@ We've been working diligently behind the scenes to improve the site and make it 
 
 We recognize the website still needs work and we are dedicated to make this website what you all expect us to deliver. Development on a site of this size and complexity is a work in progress, but with future updates, I'll be providing release notes so users can see what we are fixing and working on with the website.
 
-Thank you all for your patience and for continuing to report issues on the site to newmagicwebsite@wizards.com.
+Thank you all for your patience and for continuing to report issues on the site to <a href="mailto:" data-archived-email="newmagicwebsite@wizards.com">newmagicwebsite@wizards.com</a>.
 
 //Trick

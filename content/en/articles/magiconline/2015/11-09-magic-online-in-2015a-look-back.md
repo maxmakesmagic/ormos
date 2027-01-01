@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-04 23:39:01+00'
   template: drupal
   sha256: b24da999f78e997dca5e6d05cac4b29ff6e1cb6fe55b2416a42f20a505241e8b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Hi folks! I thought for 2015's end-of-year wrap-up article, I would split it into two parts: this article looking back at both the progress and the challenges we faced throughout the year, and another article a few months from now that looks forward to what the future holds for *Magic Online*.
 
@@ -79,7 +72,7 @@ Coming into 2015, we knew we still had a good amount of performance work to do o
 
 In 2015 we significantly ramped up the speed with which we can fix card issues that do slip through. For example, [Brainstorm](https://web.archive.org/web/20151109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Gifts Ungiven](https://web.archive.org/web/20151109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), each hugely impactful to multiple core formats, were fixed in less than two days when bugs arose with those cards. This process still isn't as streamlined as we'd like, and it's a bit rough on other items in the development pipeline to do fixes like this, but it's important to be able to pull that lever when it is needed. Critically, the initial card set deliverables this year have had the highest quality ever seen in the history of *Magic Online*, which is obviously a key goal of ours.
 
-We've continued to up our development transparency through the process of maintaining the [Bug Blog](https://web.archive.org/web/20151109000000/http://magic.wizards.com/en/MTGOKnownIssues) and updating [MTGO.com](http://www.mtgo.com/) with weekly articles, as well as staying reachable through social media. It's easier than ever to provide feedback to us through [Reddit](https://www.reddit.com/r/mtgo), [Twitter](https://twitter.com/MagicOnline), email, and the new [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). For those of you who've submitted feedback through any of these channels, we appreciate it and want you to know it all gets read, even if we can't personally reply to all of it!
+We've continued to up our development transparency through the process of maintaining the [Bug Blog](https://web.archive.org/web/20151109000000/http://magic.wizards.com/en/MTGOKnownIssues) and updating [MTGO.com](http://www.mtgo.com/) with weekly articles, as well as staying reachable through social media. It's easier than ever to provide feedback to us through [Reddit](https://www.reddit.com/r/mtgo), [Twitter](https://twitter.com/MagicOnline), <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">email</a>, and the new [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). For those of you who've submitted feedback through any of these channels, we appreciate it and want you to know it all gets read, even if we can't personally reply to all of it!
 
 ![](https://i.ormos.uk/04/51/0451ae592cc004860fb3a96b9ca9dfa111cf03ec97fff74e675a190b6e822d39.jpg)\
 [Thopter Engineer](https://web.archive.org/web/20151109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Engineer) | Art by [Steve Prescott](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Prescott%22%5d)

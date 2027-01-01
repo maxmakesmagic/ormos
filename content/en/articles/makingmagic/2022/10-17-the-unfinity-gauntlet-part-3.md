@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:47:19+00'
   template: contentful
   sha256: 6741d74a2d9bea08c5b70c2e6fd8897532ea1f21817161cee7c0b8fd68ff65ef
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2022/10-10-the-unfinity-gauntlet-part-2) and [the week before that](/en/articles/makingmagic/2022/10-03-the-unfinity-gauntlet-part-1), I told card-by-card design stories about *Unfinity*. Today will be my third and final installment.
 
@@ -297,7 +290,7 @@ I set out to make a new [Elvish Impersonators](https://web.archive.org/web/20221
 
 # "And They All Lived Happily Ever After"
 
-I must wrap things up. I hope you enjoyed hearing all the *Unfinity* card design stories these last three weeks. As always, I'd love for any feedback on today's column, any of the cards I talked about, or about *Unfinity* itself. This product is near and dear to me, so I really want to hear your thoughts on it. You can email me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I must wrap things up. I hope you enjoyed hearing all the *Unfinity* card design stories these last three weeks. As always, I'd love for any feedback on today's column, any of the cards I talked about, or about *Unfinity* itself. This product is near and dear to me, so I really want to hear your thoughts on it. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Until next time, may you create your own *Unfinity* stories to tell.
 

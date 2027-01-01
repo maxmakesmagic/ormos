@@ -69,13 +69,6 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: "\n\t\t\t\t\t\tmailto:ask@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
@@ -125,7 +118,7 @@ render_recovery:
 ---
 ![Ask Wizards](https://i.ormos.uk/d6/f4/d6f424a993034678586e3d97ea5f5146cac810e84a7a21f1c8a8cebf1ded2c7e.jpg "Ask Wizards") 
 
-*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to ask@wizards.com. We'll post a new question and answer each day.* 
+*Do you have a question about **Magic: The Gathering** or Wizards of the Coast? Send it, along with your full name and location, to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>. We'll post a new question and answer each day.*
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>April 30, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Q:</b> &quot;I was wondering why some artifact creatures have an additional type? <a>Patagia Golem</a> for example is 'Artifact Creature - Golem,' but other artifact creatures do not have any other type or subtype. The other artifact creatures could be classified by a type... <a>Phyrexian Hulk</a> could be a Hulk or a Giant.&quot;<br> --Wayne Bodnar, Toronto, Canada</p>&#10;                  <b>A: </b>From <b>Brady Dommermuth, Magic</b> creative director:<br> &quot;Thanks for your question, Wayne. Way back in the day, no artifact creatures had creature types. But here and there Wizards would create an artifact creature that 'counts as a Wall,' for example. Then, when we were working on <i>Sixth Edition</i>, we started taking a closer look at creature types across the board, and we finally had enough artifact creatures that it was an issue. 'How come we have all these Golems, but you can't really build a Golem deck, because none of them has a creature type?' That line of thinking led us to where we are today: If an artifact creature lends itself to a type, it gets one (such as Golem or Dragon). This approach was reinforced by the <i>Onslaught </i>block's 'tribal' theme, which encouraged every creature to have a type if possible. I'll admit, though, that your question has gotten a few of us in R&amp;D talking… Why don't we give every artifact creature a type? Only time will tell where this new discussion leads.&quot; </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

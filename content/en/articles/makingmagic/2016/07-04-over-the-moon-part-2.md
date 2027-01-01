@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:31+00'
   template: contentful
   sha256: 9b9c52d8bb047a8525098ec8a9cf8e7d8724c81e5f84bf193646368efccb35d5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the second *Eldritch Moon* Preview Week. [Last week](/en/articles/makingmagic/2016/06-27-over-the-moon-part-1), I talked about the new meld cards (the double-faced cards that transform into a card made up of two different cards—go check out last week's article if you don't know what I'm talking about). There was a lot of history behind the creation of the meld cards, so I used all of my column (other than the part where I introduced the design team) to talk about how meld came to be. *Eldritch Moon* has a lot of other things going on in it, though, so today I'm going to talk about the many other cool things in the set. I even have a new preview card, something that certain players have been wanting for a long time. (No, not the legendary Werewolf, [we previewed that last week](https://twitter.com/wizards_magic/status/744984664117485568).) Since I have a lot to talk about, let's get to it.
 
@@ -192,7 +185,7 @@ Yes, we've finally made a legendary Spider. I'm surprised it took us this long. 
 
 # The Setting *Moon*
 
-That, in two columns, is the story behind the design of *Eldritch Moon*. There was a lot to cover and I'm proud of the work the design and development teams did. Hopefully, you all will have a chance to play with it soon. As always, I'm eager to hear about your thoughts on the set and/or today's column. You can drop me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That, in two columns, is the story behind the design of *Eldritch Moon*. There was a lot to cover and I'm proud of the work the design and development teams did. Hopefully, you all will have a chance to play with it soon. As always, I'm eager to hear about your thoughts on the set and/or today's column. You can drop me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for some card-by-card design stories from *Eldritch Moon*.
 

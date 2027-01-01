@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: b473b12320a298c877b9dcad3b55d4479148470065f3b6c1eb881c67a2d8bd56
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:events@channelfireball.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - events@channelfireball.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/5skRrDGXHzB2)
 
 **Tournament Organizer:** [ChannelFireball](http://www.channelfireball.com/)  
-**Email:** events@channelfireball.com  
+**Email:** <a href="mailto:" data-archived-email="events@channelfireball.com">events@channelfireball.com</a>\
 **Phone:** 1-408-727-7827  
   
 **Main Event Registration Fee:** £60 Main Event registration only, £80 Main Event Package  

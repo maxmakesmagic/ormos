@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2022-11-04 04:07:06+00'
   template: drupal
   sha256: d7b94a105fc735d2b060a615eb024ae0b0c2a64b6c71997dba4e1761ab8630d2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:magiconlinefeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinefeedback@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Hi everyone!
 
@@ -92,7 +85,7 @@ Additionally, *Magic Online* versions of the *Kaladesh* *Inventions* and cards a
 
 We are excited about these changes to *Magic Online* and our hope is that they allow more *Magic* players to take part online. Between these changes and the new bright and exciting world of *Kaladesh*, it feels like a good time to be a *Magic Online* player!
 
-Many of the changes in *Magic Online* in the past couple years have been a direct result of player feedback and behavior. If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](http://www.twitter.com/MagicOnline) or [@mtg\_lee](http://www.twitter.com/mtg_lee) on Twitter, or email magiconlinefeedback@wizards.com. For general *Magic Online* feedback, I can be found on Twitter [@mtgworth](http://www.twitter.com/mtgworth). We read and appreciate all the ideas, excitement, passion, and feedback our players send us...truly!
+Many of the changes in *Magic Online* in the past couple years have been a direct result of player feedback and behavior. If you have any feedback on these changes or other issues related to *Magic Online* events, please do not hesitate to reach out to [@MagicOnline](http://www.twitter.com/MagicOnline) or [@mtg\_lee](http://www.twitter.com/mtg_lee) on Twitter, or email <a href="mailto:" data-archived-email="magiconlinefeedback@wizards.com">magiconlinefeedback@wizards.com</a>. For general *Magic Online* feedback, I can be found on Twitter [@mtgworth](http://www.twitter.com/mtgworth). We read and appreciate all the ideas, excitement, passion, and feedback our players send us...truly!
 
 Thanks for helping us make our game and community great.
 

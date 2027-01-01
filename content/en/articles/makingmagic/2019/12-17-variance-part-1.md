@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 02:28:00+00'
   template: contentful
   sha256: a2fd1069e5642a3aa29b162ef334fc2828d9e93adc1dadf4e4345c7f1e6360ee
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Today (and after *Theros Beyond Death* previews), I'm going to talk about an important element of game design, one I haven't delved into too deeply in the past, something known as variance. I'll explain what variance is, how it impacts game design, and why understanding it is so important to designing *Magic* (or any game, really).
 
@@ -241,7 +234,7 @@ This is the quadrant that beginners like most. It's the least complicated to und
 
 Now that I've explained what variance is and how it shows up in the game, it's time to start talking about the relevance of variance to game design. Unfortunately, I've used up my 3,000-plus words doing the former, meaning I'm going to have to push off the latter to next week.
 
-As always, I'm eager. When I dig down deep into a meaty design topic, I always want to hear what you all think of what I've written. If you have any thoughts on today's column or the subject of variance, please email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+As always, I'm eager. When I dig down deep into a meaty design topic, I always want to hear what you all think of what I've written. If you have any thoughts on today's column or the subject of variance, please <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next time for part two after *Theros Beyond Death* previews.
 

@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-01-25 14:25:06+00'
   template: drupal
   sha256: 688225105b492c3712552d4e17555195ec507a38f42d0ea122ee9f7093fcfacf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:Glen@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Glen@GordianKnotGames.co.uk
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:PPrizes@GordianKnotGames.co.uk
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - PPrizes@GordianKnotGames.co.uk
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/88/2f/882f8e63a84319b84e34baf0d84d4ea063f5df1501d2518baab42ef87ca4a94d.jpg)**Information**
 
@@ -235,7 +214,7 @@ Eric Deschamps and Slawomir Maniak will be in attendance at Grand Prix Bochum.
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and Glen White (Gordian Knot Games)  
- Email: wizards@hasbro.be | Glen@GordianKnotGames.co.uk 
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="Glen@GordianKnotGames.co.uk">Glen@GordianKnotGames.co.uk</a>
 
 **Venue Address**
 
@@ -243,4 +222,4 @@ RuhrCongress
  Stadionring 20  
  44791 Bochum, Germany 
 
-Top 64 payout information: PPrizes@GordianKnotGames.co.uk
+Top 64 payout information: <a href="mailto:" data-archived-email="PPrizes@GordianKnotGames.co.uk">PPrizes@GordianKnotGames.co.uk</a>

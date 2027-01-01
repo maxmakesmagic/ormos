@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2016-05-03 18:08:17+00'
   template: drupal
   sha256: 57c37cd94849654e96effb5f6f3947a8974b2cca48686f57405ae9bbc3993213
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:PTQfeedback@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - please let us know
-  occurrences: 1
+render_recovery: []
 ---
 After observing the first round of [Preliminary Pro Tour Qualifiers](https://web.archive.org/web/20150406000000/http://magic.wizards.com/en/protour/preliminaryqualifiers) (PPTQs), and after receiving feedback from stores and players, we will be implementing a change in the formats that stores can select from when sanctioning their PPTQs.
 
@@ -75,4 +68,4 @@ Sanctioning for the Preliminary Pro Tour Qualifiers taking place June 6 to Augus
 
 If you'd like to have a Preliminary Pro Tour Qualifier take place close to you, then talk to your local store and let them know you'd like to play in one.
 
-Also, we are always  reading and listening to feedback about your Preliminary Pro Tour Qualifier experiences. If you'd like to share your feedback regarding your PPTQ experience, please let us know. 
+Also, we are always  reading and listening to feedback about your Preliminary Pro Tour Qualifier experiences. If you'd like to share your feedback regarding your PPTQ experience, <a href="mailto:" data-archived-email="PTQfeedback@wizards.com">please let us know</a>. 

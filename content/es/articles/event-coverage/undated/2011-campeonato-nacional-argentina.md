@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:04:25+00'
   template: aspx
   sha256: 30ea8c9a0dcc58bf09fc61dd79ce3c746dd3794eec046e545dcd9b6f2cb079ff
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:torneosbasaldua@gmail.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - torneosbasaldua@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 **Fecha**: 20 y 21 de Agosto 2011  
 **Ubicación Nombre**: Salon Basaldúa  
@@ -125,7 +118,7 @@ Los mejores jugadores recibirán además premios en producto de acuerdo a la asi
 
 ### Información de Contacto
 
-**Email**: torneosbasaldua@gmail.com  
+**Email**: <a href="mailto:" data-archived-email="torneosbasaldua@gmail.com">torneosbasaldua@gmail.com</a>\
 **Website**: [www.domo-sur.com](https://web.archive.org/web/20130615210425/http://www.wizards.com/magic/tcg/www.domo-sur.com)
 
 ### Más información

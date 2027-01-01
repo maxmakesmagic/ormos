@@ -208,13 +208,6 @@ render_recovery:
   labels:
   - Submerge
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmajesk@aol.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - majesk@aol.com
-  occurrences: 1
 ---
 *Author’s Note: This article was written largely prior to Grand Prix-New Orleans. However, due to the possible apparent conflict of interests in publishing an article discussing a deck against which my deck for the GP was extremely strong, I held off on submitting this article until after the tournament. I apologize for the lateness of this information, but feel that maintaining my journalistic integrity was of utmost importance.* 
 
@@ -321,4 +314,4 @@ The rest of his sideboard mirrors this concern. Submerge is a perfect example, p
 
 U-g is an extremely powerful deck, it seems, in whatever format it decides to rear its ugly head. The power of Wild Mongrel in combination with madness cards is a force to reckon with whether you’re playing Standard, OBC or even Extended. Between efficient – even undercosted – threats and cheap countermagic, u-g is the ultimate in aggro-control. If you’re looking to beat down at your local PTQ and red just isn’t for you – or if you just want to pull out a deck you know well from the last Constructed PTQ season – give Jeff Cunningham’s deck a try. U-g madness in Extended – Cool!
 
-As always, send questions and comments to majesk@aol.com.
+As always, send questions and comments to <a href="mailto:" data-archived-email="majesk@aol.com">majesk@aol.com</a>.

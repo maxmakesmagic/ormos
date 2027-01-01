@@ -123,13 +123,6 @@ render_recovery:
   labels:
   - Shambling Shell
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            olivierscorner@hotmail.fr"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - olivierscorner@hotmail.fr
-  occurrences: 1
 ---
 * * *
 
@@ -205,6 +198,6 @@ Siege Wurm, Conclave Equenaut and all the Convoke spells are just way less good 
 
 A few more practice drafts to go and the PT will start. Follow the online coverage and see you next week for my PT report.
 
-As always, feel free to mail your feedback at olivierscorner@hotmail.fr or to give directly your impressions on the message boards. I’ll do my best to answer to most of the mails.
+As always, feel free to mail your feedback at <a href="mailto:" data-archived-email="olivierscorner@hotmail.fr">olivierscorner@hotmail.fr</a> or to give directly your impressions on the message boards. I’ll do my best to answer to most of the mails.
 
 *I wrote this column listening to Massive Attack/MEZZANINE.*

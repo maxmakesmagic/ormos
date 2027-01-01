@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:12:17+00'
   template: contentful
   sha256: b901d74d151f3469fa3ccba80c3d50ca86dff5afc96dee07a4abc7faf917c91e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You're drafting Black-Red Vampires. You're firmly in the deck with a pile of black and red cards so far.
 
@@ -217,7 +210,7 @@ To know when to switch and truly abandon ship, you ideally want to have everythi
 
 If you have any thoughts about switching during a draft, or any examples where you're wondering if you should switch or not, I'd love to hear from you. I may even use your situation in a future article!
 
-Feel free to contact me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/), and you can also reach me through e-mail at beyondbasicsmagic@gmail.com.
+Feel free to contact me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/), and you can also reach me through e-mail at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 Until next time, may you abandon ship at all the right times.
 

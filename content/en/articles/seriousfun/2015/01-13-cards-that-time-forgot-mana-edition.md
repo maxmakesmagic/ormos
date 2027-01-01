@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 I was recently sorting some cards into my collection and happened to notice a few cards that I haven't seen played in a while, though they seemed like they would still be pretty good. I started to put a few together to share with you, but decided I shouldn't be so greedy. I'm sure all of you have cards you run in your decks that you think deserve a moment in the sun. Cards that have been forgotten among all the new, awesome cards. I love *Fate Reforged* as much as the next player (probably more!), but sometimes the old-school cards need a little shout-out.
 
@@ -204,7 +197,7 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>
 
  
 

@@ -86,14 +86,7 @@ archive_source:
   captured_at: '2024-04-15 16:01:29+00'
   template: contentful
   sha256: c6dc609ec8ae19814622d8e600ab3ba1eeb248ec002486850b49369ba257043d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:Bleiweiss1@cox.net
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Bleiweiss1@cox.net
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -105,7 +98,7 @@ But seriously, you couldn't have the game of **Magic** without the lands, could 
 
 For this top fifty list, we're going to do things a little differently. So listen up, as I lay out the golden rules of Ben's Top 50 Nonbasic Lands of All Time!
 
-1.  This is my list. Even though I considered polling a gaggle of geese about their favorite Magical cards, I thought the better of it and went with my own uncommon knowledge of the game. Not that I don't value feedback (directed to either the message boards here, or to Bleiweiss1@cox.net)
+1.  This is my list. Even though I considered polling a gaggle of geese about their favorite Magical cards, I thought the better of it and went with my own uncommon knowledge of the game. Not that I don't value feedback (directed to either the message boards here, or to <a href="mailto:" data-archived-email="Bleiweiss1@cox.net">Bleiweiss1@cox.net</a>)
 2.  Cards are ranked based on their importance and power in tournaments. However, most of the cards on this list basically apply to all formats — nonbasic lands are the building blocks of decks in general, aside from basic lands.
 3.  Rule number three used to concern something, but I have no clue what that is at this point. So we'll use rule number three to point out that this is nonbasic land week — so Forest, Island, Mountain, Plains and Swamp are not to be included.
 4.  Everyone who has read my column here knows how much I love [talking about cycles of cards](https://web.archive.org/web/20030404000000/https://magic.wizards.com/en/articles/archive/sets-five-2002-12-25). There are many nonbasic lands that are parts of cycles. When these cards all have identical effects (such as with the *Odyssey* filter lands), they were grouped together. When they have disparate effects (such as with the *Odyssey* threshold lands), they were separated. Who wants to have to include [Nomad Stadium](https://web.archive.org/web/20030404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Stadium) on a best-of list?

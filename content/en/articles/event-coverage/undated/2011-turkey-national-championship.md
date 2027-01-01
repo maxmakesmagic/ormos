@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 22:32:36+00'
   template: aspx
   sha256: 4d6f815522886d3f0427c97372ab5c4ef3b80038d6bc3aa1cff5c61e3cfa91b2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:Mavercik_2004@yahoo.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Mavercik_2004@yahoo.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 18 September 2011  
 **Location**: Pegasus Oyuncak, Ihlamurdere Caddesi Mısırlıbahce Sokak No:3/A Besiktas  
@@ -52,7 +45,7 @@ The **Magic: the Gathering** Turkey Championship is open to all citizens or perm
 
 ### Contact information
 
-**Email**: Mavercik\_2004@yahoo.com  
+**Email**: <a href="mailto:" data-archived-email="Mavercik_2004@yahoo.com">Mavercik\_2004@yahoo.com</a>\
 **Telephone**: (212) 327 2464  
 **Website**: [www.pegasusoyuncak.com](http://www.pegasusoyuncak.com/)
 

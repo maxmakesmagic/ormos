@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:00:02+00'
   template: contentful
   sha256: ffad7872c272ceab09e66adc3d1d5f00559dc0df9d830270b2325d896d1cd6ab
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2016/09-26-do-you-feel-lucky-aetherpunk-part-1), I started my card-by-card design stories for *Kaladesh*. I have a lot of stories, so I'll continue today.
 
@@ -219,7 +212,7 @@ Somewhere [The Hive](https://web.archive.org/web/20161003000000/https://gatherer
 
 # So Many Stories
 
-I hope you had as much fun this week and last listening to the *Kaladesh* stories as I had telling them. As always, I want feedback about the column and the set. What are you enjoying most about *Kaladesh*? What are you enjoying least? Please let me know. You can write me an email or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
+I hope you had as much fun this week and last listening to the *Kaladesh* stories as I had telling them. As always, I want feedback about the column and the set. What are you enjoying most about *Kaladesh*? What are you enjoying least? Please let me know. You can write me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> or talk to me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), and [Instagram](https://www.instagram.com/mtgmaro/)).
 
 Join me next week when I answer your questions about *Kaladesh* design.
 

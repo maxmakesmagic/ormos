@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 01:54:43+00'
   template: contentful
   sha256: 0e9ac9b6ae290486b46f8e027e315e677a1d1426bf99ea8b10647b576fa05c09
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Today's article is another trivia column. In honor of *Innistrad: Crimson Vow* previews starting later this week, I'm focusing my questions on the Vampires of *Magic*. There are 30 questions total. Record your answers as you take the quiz and check below to see how you did.
 
@@ -651,7 +644,7 @@ Now, it's time to add up your correct answers and see how you did:
 
 # In the Know
 
-I hope you had fun with the trivia. As always, if you have any thoughts on the column, any of the questions, or ideas for future trivia columns, send me an email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I hope you had fun with the trivia. As always, if you have any thoughts on the column, any of the questions, or ideas for future trivia columns, send me an <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week when I begin telling the design story of *Innsitrad: Crimson Vow*.
 

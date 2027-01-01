@@ -81,13 +81,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:beyondbasicsmagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - beyondbasicsmagic@gmail.com
-  occurrences: 2
 ---
 Grab your favorite creature type—it's time to talk about tribal decks!
 
@@ -294,7 +287,7 @@ Get out there and start playing to discover for yourself!
 
 No matter what your take on tribal, I'd love to hear from you. If you have any thoughts, questions, gameplay situations, future column topic suggestions, or otherwise, please fire them off my way!
 
-Where to? Well, you can always reach me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/). That's the best way to get to me right away, but if email is better for you, you can also write to me at beyondbasicsmagic@gmail.com.
+Where to? Well, you can always reach me on [Twitter](https://twitter.com/gavinverhey) or [Tumblr](http://gavinverhey.tumblr.com/). That's the best way to get to me right away, but if email is better for you, you can also write to me at <a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>.
 
 I'll be back again next week. Until then, enjoy *Eldritch Moon*—and may your tribal decks come together well.
 
@@ -304,4 +297,4 @@ Gavin
 
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [GavInsight](http://gavinverhey.tumblr.com/)  
-beyondbasicsmagic@gmail.com
+<a href="mailto:" data-archived-email="beyondbasicsmagic@gmail.com">beyondbasicsmagic@gmail.com</a>

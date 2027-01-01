@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:04:29+00'
   template: contentful
   sha256: 492a05aec8f2932828348825de3810bfc83991841353b71fc83edb47e388baac
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@Hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - through email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to Devoid/Colorless Week, where we're going to talk all about colorlessness and the devoid mechanic. There are a lot of topics I could touch on today, but I've decided to address an issue that's been brought up a number of times on my social media. Why did *Battle for Zendikar* have to use devoid? It doesn't do anything. Aren't there better ways to do it than wasting a keyword on it?
 
@@ -195,7 +188,7 @@ And that is how an idea that started off as one concept ended up being executed 
 
 Today's column isn't just about devoid. It's about how game design (any design really) has to face certain truths. It's wonderful to have a cool idea, but if that idea can't be practically applied, it's of no use. The key is taking your good idea and figuring out what you need to do with it so that someone else can actually use it. It's not always pretty, and sometimes you end up far away from where you started, but it's a painful truth of creation. Concepts are great, but a concept without an execution is nothing more than a dream. If you want to work in a field where you produce tangible results and a finished product, you have to face the reality of making compromises to make your thing work. Devoid is just the latest *Magic* example of this principle in action.
 
-That's all I have for today. I hope the story of devoid was illuminating. As always, I'm eager to hear your feedback. You can write to me through email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+That's all I have for today. I hope the story of devoid was illuminating. As always, I'm eager to hear your feedback. You can write to me <a href="mailto:" data-archived-email="making.magic@Hotmail.com">through email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week, when I'll be beside myself.
 

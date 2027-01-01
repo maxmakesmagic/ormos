@@ -1047,13 +1047,6 @@ render_recovery:
   labels:
   - Gravedigger
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tpbs@andrew.cmu.edu"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pbs@andrew.cmu.edu
-  occurrences: 1
 ---
 * * *
 
@@ -1157,4 +1150,4 @@ Good luck if you decide to try the format out, as it can be a lot of fun. And ta
 
 * * *
 
-*Direct questions and comments to pbs@andrew.cmu.edu.*
+*Direct questions and comments to <a href="mailto:" data-archived-email="pbs@andrew.cmu.edu">pbs@andrew.cmu.edu</a>.*

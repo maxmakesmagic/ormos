@@ -58,28 +58,7 @@ archive_source:
   captured_at: '2022-10-07 05:44:55+00'
   template: drupal
   sha256: e8910f961c5139624f571f8700087b7ad234161c5aa05e8af1ae1347c9644dc2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:rhermant@skynet.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - rhermant@skynet.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:bernardo@outpost.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bernardo@outpost.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:pavlos@outpost.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - pavlos@outpost.be
-  occurrences: 1
+render_recovery: []
 ---
 ### 3rd & 4th May
 
@@ -186,14 +165,14 @@ There will be Last Chance Trials in the region of the tournament venue
 **La Table Food and Games**  
  354 Chaussée de Wavre  
  1040 Brussels  
- Email: rhermant@skynet.be  
+ Email: <a href="mailto:" data-archived-email="rhermant@skynet.be">rhermant@skynet.be</a>\
  Tel: +32 (0) 473 99 25 74  
  Product: Lorwyn + Morningtide  
  2nd May  
 **Outpost Brussels**  
  Rue de la tribune 6  
  1000 Brussels  
- Email: bernardo@outpost.be / pavlos@outpost.be  
+ Email: <a href="mailto:" data-archived-email="bernardo@outpost.be">bernardo@outpost.be</a> / <a href="mailto:" data-archived-email="pavlos@outpost.be">pavlos@outpost.be</a>\
  Tel: +32 (0)2 218 04 00  
  Product: Shadowmoor
 

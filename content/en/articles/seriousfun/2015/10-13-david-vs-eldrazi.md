@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 Zendikari vs. Eldrazi inspires images of David and Goliath battles. The overmatched player. The underdog. The million-to-one shot. The 1980 US Olympic hockey team. The Zendikari are fighting a nigh-unbeatable foe. The Eldrazi are world-eaters who are practically unstoppable.
 
@@ -205,4 +198,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/@manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

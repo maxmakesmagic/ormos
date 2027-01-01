@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 I was listening to an episode of the podcast [The Mana Pool](http://themanapool.com/category/podcast/) when *Worldwake* cards were being previewed. The Mana Pool regularly looks at many of the cards as they are released and gives their opinion of the cards. One of the cards in the set was [Eye of Ugin](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), a legendary Land that made your Eldrazi spells cost two less to cast. As they looked at other cards in the set, someone would invariably ask "but how good would it be if it cost two less?" The gag was funny at first, then less so, then funny again as it became an absurdity. I would start to crack up, just knowing it was coming. Even today, the guys still use that line when looking at recent cards.
 
@@ -340,4 +333,4 @@ Bruce Richard
 
 [@manaburned](https://twitter.com/manaburned/)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

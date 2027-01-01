@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2014-05-21 23:33:38+00'
   template: aspx
   sha256: ff65964d38990d2aab9a1ce10e372866c147265c0344fc1c3aff4dfa8a38f4f9
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:op@starcitygames.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - op@starcitygames.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/df/1e/df1ee67e1d9e041da41db896d3d71395741bdb510449507222ed711d53f16758.jpg) 
 
@@ -278,7 +271,7 @@ Matt Stewart, Noah Bradley, Cynthia Sheppard and Kristen Plescow will be at Gran
 ### Contact Information
 
 Tournament Organizer: [StarCityGames.com](http://www.gprichmond.com/)  
- Email: op@starcitygames.com  
+ Email: <a href="mailto:" data-archived-email="op@starcitygames.com">op@starcitygames.com</a>\
  Phone Number: (540) 767-4263 x283 
 
 **Tournament Location**  

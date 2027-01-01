@@ -60,74 +60,11 @@ archive_source:
 render_recovery:
 - code: unsupported_link
   element: a
-  target: mailto:teirner@hasbro.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
   target: javascript:void()
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   labels:
   - Celestial Colonnade
   - Vampire Hexmage
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:info@crownhotel.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@crownhotel.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:bookings@meriton.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - bookings@meriton.net.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:reservations@hugendenhotel.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - reservations@hugendenhotel.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:sydney@sullivans.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - sydney@sullivans.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:addisonsonanzac@ozemail.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - addisonsonanzac@ozemail.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@coogeesands.com.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@coogeesands.com.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:thedive@bigpond.net.au
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - thedive@bigpond.net.au
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto: teirner@hasbro.com'
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - teirner@hasbro.com
   occurrences: 2
 ---
 ![](https://i.ormos.uk/ac/80/ac80e821909e2784b004cf66fa414d7d01ab2d5f420fcbe1d8305adf8c246ff8.jpg) 
@@ -211,7 +148,7 @@ The main tournament at Grand Prix–Sydney is open to **Magic** players of all a
 
 **Judges** 
 
-The Head Judge for Grand Prix–Sydney is Level 4 Mark Brown. If you wish to volunteer as a judge at Grand Prix-Sydney, please contact Robert Teirney at teirner@hasbro.com.
+The Head Judge for Grand Prix–Sydney is Level 4 Mark Brown. If you wish to volunteer as a judge at Grand Prix-Sydney, please contact Robert Teirney at <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>.
 
 **Notes**  
  
@@ -370,7 +307,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Ph: (02) 9699 3460  
  Fax: (02) 9318 1299  
 [Website](http://www.crownhotel.com.au/)  
- Email: info@crownhotel.com.au
+ Email: <a href="mailto:" data-archived-email="info@crownhotel.com.au">info@crownhotel.com.au</a>
 
 **Meriton Moore Park/Waterloo**  
  (Serviced Apartments)  
@@ -380,7 +317,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  (Cnr of Potter Street & Gadigal Avenue)  
  Ph: (02) 9287 2890 or 1800 214 822  
 [Website](http://www.meritonapartments.com.au/)  
- Email: bookings@meriton.net.au
+ Email: <a href="mailto:" data-archived-email="bookings@meriton.net.au">bookings@meriton.net.au</a>
 
 **The Hughenden**  
  Unique, Boutique Hotel & Heritage Accommodation in the Heart of Paddington, Sydney  
@@ -389,7 +326,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Ph: (02) 9363 4863  
  Fax: (02) 9362 0398  
 [Website](http://www.hughendenhotel.com.au/)  
- Email: reservations@hugendenhotel.com.au
+ Email: <a href="mailto:" data-archived-email="reservations@hugendenhotel.com.au">reservations@hugendenhotel.com.au</a>
 
 **Sullivans Hotel**  
  Sullivans Hotel is located on Oxford Street Paddington & is within walking distance to the SCG, Aussie Stadium and The EQ.  
@@ -398,7 +335,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Ph: (02) 9361 0211  
  Fax: (02) 9360 3735  
 [Website](http://www.sullivans.com.au/)  
- Email: sydney@sullivans.com.au
+ Email: <a href="mailto:" data-archived-email="sydney@sullivans.com.au">sydney@sullivans.com.au</a>
 
 **Addison's on Anzac**  
  Serviced Apartments  
@@ -408,7 +345,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Ph: (1800) 33-6336  
  Fax: (02) 9313-6216  
 [Website](http://www.addisonsonanzac.com.au/)  
- Email: addisonsonanzac@ozemail.com.au
+ Email: <a href="mailto:" data-archived-email="addisonsonanzac@ozemail.com.au">addisonsonanzac@ozemail.com.au</a>
 
 **Coogee Sands Hotel & Apartments**  
  Enjoy spectacular ocean views from many of our Deluxe Studios or choose one of our 1Bedroom Apartments that offer the best of city style accommodation together with a superb beachfront location.  
@@ -417,7 +354,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Ph: (02) 9665 8588  
  Fax: (02) 9664 1406  
 [Website](http://www.coogeesands.com.au/)  
- Email: info@coogeesands.com.au
+ Email: <a href="mailto:" data-archived-email="info@coogeesands.com.au">info@coogeesands.com.au</a>
 
 **Dive Hotel**  
  A small family run hotel on the Coogee Beachfront.  
@@ -426,7 +363,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Ph: (02) 9665 5538  
  Fax: (02) 9665 4347  
 [Website](http://www.divehotel.com.au/)  
- Email: thedive@bigpond.net.au
+ Email: <a href="mailto:" data-archived-email="thedive@bigpond.net.au">thedive@bigpond.net.au</a>
 
 * * *
 
@@ -436,7 +373,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
 
 Tournament Organizer: Wizards of the Coast  
  Web site: [www.wizards.com](http://www.skyfoxgames.com/)  
- Email: teirner@hasbro.com  
+ Email: <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>\
  Phone: +612 9804 4122
 
 **Venue Address**
@@ -447,4 +384,4 @@ Byron Kennedy Hall
  Sydney 2021  
  +61 2 8117 6700 
 
-For more information on Grand Prix–Sydney please contact Robert Teirney, Organised Play Manager, Australia and New Zealand, at teirner@hasbro.com.
+For more information on Grand Prix–Sydney please contact Robert Teirney, Organised Play Manager, Australia and New Zealand, at <a href="mailto:" data-archived-email="teirner@hasbro.com">teirner@hasbro.com</a>.

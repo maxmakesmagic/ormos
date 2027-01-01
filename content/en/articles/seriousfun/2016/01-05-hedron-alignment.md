@@ -66,13 +66,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:mtgseriousfun@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - mtgseriousfun@gmail.com
-  occurrences: 1
 ---
 When I first looked at my preview card, I couldn't really wrap my brain around it. The card does so much that I wasn't really understanding its value. Kind of a "forest for the trees" thing. It wasn't until I broke it down that I saw the beauty of the card. There is something for Spike and something for the Jenny/Johnny in each of us.
 
@@ -234,4 +227,4 @@ Bruce Richard
 
 [@manaburned](http://www.twitter.com/manaburned)
 
-mtgseriousfun@gmail.com
+<a href="mailto:" data-archived-email="mtgseriousfun@gmail.com">mtgseriousfun@gmail.com</a>

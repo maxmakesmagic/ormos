@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:02+00'
   template: contentful
   sha256: de39f064994ef112eec50a36ea4cfa1b03af04da87246109bcb4f1468be71c75
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - write me an email
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the first preview week of *Hour of Devastation*. I'll quickly introduce the design team, and then I'll tell you how the set design came together, and along the way I have a sweet preview card to show you. Sound good? Then let's get started.
 
@@ -218,7 +211,7 @@ We chose to make Bolas expensive but powerful. He's not easy to get onto the bat
 
 # The *Hour* Is Up
 
-That's all the time I have for today. My story isn't story isn't finished yet, but luckily, this is only Part 1. As always, I'm eager to hear your feedback both on today's column as well as *Hour of Devastation*. You can write me an email or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. My story isn't story isn't finished yet, but luckily, this is only Part 1. As always, I'm eager to hear your feedback both on today's column as well as *Hour of Devastation*. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">write me an email</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for Part 2.
 

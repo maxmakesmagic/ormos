@@ -34,14 +34,7 @@ archive_source:
   captured_at: '2013-06-15 21:29:13+00'
   template: aspx
   sha256: 677e29f99dc750acd40135a4308e4f232e290517d8b4ecf5dfb414bef2336183
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\t\t\t\tmailto:miltos_kyrkos@kaissagames.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - miltos_kyrkos@kaissagames.com
-  occurrences: 1
+render_recovery: []
 ---
 **Date**: 18-19 June 2011  
 **Event Location**: Hotel Stratos Vassilikos  
@@ -111,5 +104,5 @@ Start - 9.00
 Jens Rysgaard
 
 **Telephone:** +4532973070  
-**Email:** miltos\_kyrkos@kaissagames.com  
+**Email:** <a href="mailto:" data-archived-email="miltos_kyrkos@kaissagames.com">miltos\_kyrkos@kaissagames.com</a>\
 **Website:** [http://www.kaissagames.com](http://www.kaissagames.com/)

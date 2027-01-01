@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:35+00'
   template: contentful
   sha256: bb460bc29f123ec8f9df5bd84f15849d471ded88de09ee55801a6e47f3fb3338
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2019/01-15-city-talk), I started sharing some card-by-card stories from *Ravnica Allegiance*. I didn't finish, so I'm continuing today.
 
@@ -257,7 +250,7 @@ The latest version of Teysa went a bit of a different direction, but one designe
 
 # Leaving the City
 
-That's all the time I have for today. I hope you enjoyed the card-by-card look at *Ravnica Allegiance*. If you have any thoughts on this column, any of my stories, or on the set of *Ravnica Allegiance* itself, please feel free to email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
+That's all the time I have for today. I hope you enjoyed the card-by-card look at *Ravnica Allegiance*. If you have any thoughts on this column, any of my stories, or on the set of *Ravnica Allegiance* itself, please feel free to <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [Google+](https://plus.google.com/107824009487778543249/posts)).
 
 Join me next week when I answer all of your questions about *Ravnica Allegiance*.
 

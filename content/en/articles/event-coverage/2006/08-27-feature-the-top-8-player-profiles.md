@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-08-18 17:48:59+00'
   template: drupal
   sha256: 689480f9c078da01d0656fba343cf4f12c658758fab07739a8b260690cd6c354
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:katayamaA@Ace
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - katayamaA@Ace
-  occurrences: 1
+render_recovery: []
 ---
 ### Takahiro Suzuki
 
@@ -161,7 +154,7 @@ render_recovery:
  I didn't lose a game in Standard, going 3-0 and then 3-0-1. I split the *Ravnica* draft 2-2 with a white-black deck that splashed red. In *Coldsnap*, I picked a red-green deck that went 2-1.
 
 **What deck did you play in Standard, and who designed it?**  
- I'm playing a Rakdos burn deck, designed by katayamaA@Ace Brand.
+ I'm playing a Rakdos burn deck, designed by <a href="mailto:" data-archived-email="katayamaA@Ace">katayamaA@Ace</a> Brand.
 
 **How did you prepare for this event?**  
  I played with Taniguchi, Tashiro, Okamura, and other friends of mine from the Mikuni-ga-oka Pal shop where we regularly play.

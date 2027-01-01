@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:58:02+00'
   template: contentful
   sha256: 54444fd0cfc773be6eef394d17d13c87d777d966e6dafab058d8e11fc7ad689b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 In the many weeks of playing *Kaladesh* to come, there's one question you can expect to face over and over again. You'll confront it with most Limited decks you build, and you'll probably even encounter it in Constructed. You'll stare at your card, look at your board, stare back at the card, and agonize a bit.
 
@@ -179,7 +172,7 @@ Fabricate encourages you to think ahead and plan out your future turns wisely. C
 
 How to fabricate is a choice you're going to be making a lot over the next many months, and hopefully this article laid a useful foundation for you to build from.
 
-If you're curious to learn more on this topic, or just have some general questions, I'd be more than happy to hear from you! You can reach out to me on my [Twitter](https://twitter.com/gavinverhey) on [Tumblr](http://gavinverhey.tumblr.com/), or email me at BeyondBasicsMagic@gmail.com.
+If you're curious to learn more on this topic, or just have some general questions, I'd be more than happy to hear from you! You can reach out to me on my [Twitter](https://twitter.com/gavinverhey) on [Tumblr](http://gavinverhey.tumblr.com/), or email me at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 Additionally, if any great situations come up as you begin to play with *Kaladesh*, definitely send them my way. I might even use them in a future article!
 

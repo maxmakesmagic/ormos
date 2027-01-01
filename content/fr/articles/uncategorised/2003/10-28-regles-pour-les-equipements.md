@@ -122,13 +122,6 @@ render_recovery:
   labels:
   - Karn's Touch
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: "\n            mailto:\n            editor@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
 ---
 * * *
 
@@ -214,4 +207,4 @@ De nombreuses autres règles ont été adaptées pour être compatibles avec les
 
 * * *
 
-*Envoyez vos questions et vos remarques à : editor@wizards.com.*
+*Envoyez vos questions et vos remarques à : <a href="mailto:" data-archived-email="editor@wizards.com">editor@wizards.com</a>.*

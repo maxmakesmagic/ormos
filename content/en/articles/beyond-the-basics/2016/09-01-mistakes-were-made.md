@@ -57,14 +57,7 @@ archive_source:
   captured_at: '2016-12-05 02:14:46+00'
   template: drupal
   sha256: 2eeb46a3fe56bcdb5832460e9606f6658d66a45d2c56e8701f0e9ccd9391c085
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@Gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@Gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You look over the board. The coast seems clear—time to get in for 2 easy points of damage.
 
@@ -160,7 +153,7 @@ Don't let tilt get the best of you. And by evaluating each situation in the new 
 
 And from there? Go on and win.
 
-I hope you enjoyed this week's look at mistakes in *Magic*! If you have any thoughts or feedback, you're always welcome to send them my way. You can reach me on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/), as well as email at BeyondBasicsMagic@Gmail.com.
+I hope you enjoyed this week's look at mistakes in *Magic*! If you have any thoughts or feedback, you're always welcome to send them my way. You can reach me on [Twitter](http://www.twitter.com/gavinverhey) and [Tumblr](http://www.gavinverhey.tumblr.com/), as well as email at <a href="mailto:" data-archived-email="BeyondBasicsMagic@Gmail.com">BeyondBasicsMagic@Gmail.com</a>.
 
 Talk with you again next week. Have fun—and may you find ways to adjust for any mistakes you make.
 

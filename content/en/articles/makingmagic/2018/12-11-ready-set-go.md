@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:34:39+00'
   template: contentful
   sha256: c8383a7dd5ae1020476ec10fea7d48fc77844a90105ff75bd35ed6d552596371
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Today's column is based on a podcast I did earlier this year. One of the most common questions I get is "How do you come up with your ideas?" The short answer is there's no one consistent way. Part of what makes *Magic* challenging (and fun—one of the reasons I've been doing this for over 23 years) is that it requires you to keep approaching the creative process from a different vantage point. To make this point, I'm going to talk about every set that I lead (or co-led) the design or vision design for (25 sets in all) and talk about where the basic idea for the set came from. As you'll see, each set started with a goal (which sometimes changed but, more often than not, was the guiding principle for the design).
 
@@ -243,7 +236,7 @@ The goal of *Dominaria* was a daunting one—"find a way to take the best of wha
 
 # Goal!
 
-I hope today's column has shown you how varied the goals of design can be. There's no one single way we creatively approach our design. In fact, I think part of the secret to our success is that we purposefully approach every design differently. As always, I'm eager to hear your thoughts on today's column or any of the sets I talked about. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope today's column has shown you how varied the goals of design can be. There's no one single way we creatively approach our design. In fact, I think part of the secret to our success is that we purposefully approach every design differently. As always, I'm eager to hear your thoughts on today's column or any of the sets I talked about. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me in three weeks (we'll be on a holiday break until then) when I'll begin the previews for *Ravnica Allegiance*.
 

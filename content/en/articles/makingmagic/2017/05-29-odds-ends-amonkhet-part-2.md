@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-06-14 04:02:59+00'
   template: contentful
   sha256: 03e644fe76873aed0ee81d967bd7adb1a5a047082b3ae92d10da8b7e9b9bd3cf
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 [Last week](/en/articles/makingmagic/2017/05-22-odds-ends-amonkhet-part-1), I started a mailbag column answering your questions about *Amonkhet*. You guys gave me so many good questions, I had to turn it into a two-parter. That said, let's get to the questions.
 
@@ -288,7 +281,7 @@ Aftermath designs are much more limited than split card designs because the two 
 
 # *Amonkhet* Out of Here
 
-Sadly, I have to call it a day and wrap up this session of Odds & Ends. Once again, I want to thank everyone who sent me a question. These mailbag columns are some of my favorites because you guys ask such great questions. As always, I want feedback on today's column, any of the subjects I brought up, or even just about *Amonkhet* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+Sadly, I have to call it a day and wrap up this session of Odds & Ends. Once again, I want to thank everyone who sent me a question. These mailbag columns are some of my favorites because you guys ask such great questions. As always, I want feedback on today's column, any of the subjects I brought up, or even just about *Amonkhet* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week for a big serving of pie: color pie, of course.
 

@@ -58,21 +58,7 @@ archive_source:
   captured_at: '2005-04-15 07:44:38+00'
   template: classic_asp
   sha256: b383f59c7347c7353556e2d0398cc31fcf82f3443527ed99a413846fc0bef088
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\ttechsupport@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - techsupport@wizards.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tmagiconlinestore@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - magiconlinestore@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Day 1: Accounts and Cards
 
@@ -127,7 +113,7 @@ The first thing you need to do is load the software onto your PC.
 *   Click **Install** when the installation screen appears.
 *   ***Magic** Online* will automatically start and download the latest update.
 
-If you have any problems with downloading or installing the software, email the Technical Support Group at techsupport@wizards.com.
+If you have any problems with downloading or installing the software, email the Technical Support Group at <a href="mailto:" data-archived-email="techsupport@wizards.com">techsupport@wizards.com</a>.
 
 After you've installed the software, you'll see the **Sign In** screen. As I said above, if you want to try the game first, click the **Free Trial** tab and connect to the free server. If you're ready to really dig in, you'll need to buy an account.
 
@@ -150,7 +136,7 @@ As I mentioned above, a new account costs $9.99, which, conveniently enough, is 
 
 Once the account is created, you'll get an email with your username, password, and a coupon code worth $9.99 at the ***Magic** Online* Store. So, when you purchase your account, you get $9.99 to spend on cards.
 
-If you have any problems creating your account, send an email to magiconlinestore@wizards.com for help.
+If you have any problems creating your account, send an email to <a href="mailto:" data-archived-email="magiconlinestore@wizards.com">magiconlinestore@wizards.com</a> for help.
 
 ### Where Do We Go From Here?
 

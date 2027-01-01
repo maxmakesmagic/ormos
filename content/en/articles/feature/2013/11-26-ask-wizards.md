@@ -58,16 +58,9 @@ archive_source:
   captured_at: '2022-01-26 06:34:20+00'
   template: drupal
   sha256: 7adc5044d9ea160fb0a19992584aabdf7684d14a0e4efbb6a129180f694ea635
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:AskWizards@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - AskWizards@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
-Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
+Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to <a href="mailto:" data-archived-email="AskWizards@wizards.com">AskWizards@wizards.com</a>. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
  **Q: I've attended many FMNs. Many other people in my region, Bankstown, also enjoy playing Magic. The problem is, there are no card shops and trading card centers. I would like to request that Wizards of The Coast should open a store near Bankstown. I know that many people play Magic and favor it. Thank you.—Henry** 
 

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-07-16 23:27:23+00'
   template: contentful
   sha256: 01883c0c6adc05c9744d9891f8bfa726e2f0093e016a25f06fed3b6c4b59f770
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 For the last five weeks, I've been revisiting a series of articles on color philosophy that I wrote thirteen years ago. I started with white ("[The Great White Way Revisited](/en/articles/makingmagic/2015/07-13-the-great-white-way-revisited)"), then blue ("[True Blue Revisited](/en/articles/makingmagic/2015/07-20-true-blue-revisited)"), then black ("[In the Black Revisited](/en/articles/makingmagic/2015/07-27-in-the-black-revisited)"), followed by red ("[Seeing Red Revisited](/en/articles/makingmagic/2015/08-03-seeing-red-revisited)"), and finally today I'm getting to green.
 
@@ -245,7 +238,7 @@ Besides being a baby, and thus the most instinctual of the family, Maggie is the
 
 **A Green Thumb**
 
-And that is the philosophy of green. As I am every week, I am eager to hear your thoughts on what I talked about today. You can contact me through my email or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+And that is the philosophy of green. As I am every week, I am eager to hear your thoughts on what I talked about today. You can contact me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I finally get to some card-by-card design stories for *Magic Origins*.
 

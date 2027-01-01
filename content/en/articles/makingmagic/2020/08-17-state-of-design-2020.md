@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-21 17:16:56+00'
   template: contentful
   sha256: de2545eb03c2304558c619be8f01fdab34fd88f94c37b46c7091f706b56ca330
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Every year in the United States, the president gives what is known as the State of the Union speech, where they talk about the state of the country. When I became Head Designer back in 2003, I decided I wanted to do something similar for *Magic*, so each August, I write a column that analyzes how the last year of design went. This is my sixteenth "State of Design" column (I started writing the articles in 2005, as that was the year that the first set I oversaw was released.)
 
@@ -299,7 +292,7 @@ Because of pandemic issues, the first print run of the set was smaller than expe
 
 That wraps up my look at this year. From my vantage point, I'm glad we pushed some boundaries and designed a whole of bunch of cool stuff, but I also learned that design has to be careful about when and how it does so.
 
-I'm eager to hear feedback on any column, but especially so from my "State of Design" columns. Do you agree with my take? Do you disagree? If so, about what? I want to know. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
+I'm eager to hear feedback on any column, but especially so from my "State of Design" columns. Do you agree with my take? Do you disagree? If so, about what? I want to know. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Instagram](http://instagram.com/mtgmaro), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next time for yet *more* futureshifted cards.
 

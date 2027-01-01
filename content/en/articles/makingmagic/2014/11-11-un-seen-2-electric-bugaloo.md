@@ -74,14 +74,7 @@ archive_source:
   captured_at: '2024-05-18 03:20:09+00'
   template: contentful
   sha256: a4d18e5f22c4abec6368459d032a75958d6dc707816369cdc0bc366dc201036a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Last year, I wrote [an article](/en/articles/makingmagic/2013/08-12-un-seen) where I gave you all a glimpse of a *Magic* set that never made it to print, *Unglued 2*. Note this is not to be confused with *Unhinged*. *Unglued 2* was a silver-bordered parody set that was scheduled to come out two years after *Unglued*, but it got put on hiatus, never to return. The set did get far enough along, though, that we had a complete card file and had commissioned art.
 
@@ -531,7 +524,7 @@ This is another design that sounded cool in concept but had a few flaws. First, 
 
 # *Un*-Til Next Time
 
-I hope you enjoyed this second peek at *Unglued 2*. There were a lot of fun things in it that I was sad never saw the light of day, so I'm happy to share them all with you now. As always, I would love to hear your feedback either through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
+I hope you enjoyed this second peek at *Unglued 2*. There were a lot of fun things in it that I was sad never saw the light of day, so I'm happy to share them all with you now. As always, I would love to hear your feedback either through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), [Instagram](http://instagram.com/mtgmaro)).
 
  
 

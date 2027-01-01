@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-05-24 09:48:07+00'
   template: drupal
   sha256: 37917a972610c4782b696e7e5074db0b4ef6476c9a93c98f291632522b1a216f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:lindsay@topdeckevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - lindsay@topdeckevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/c1/a2/c1a2dc15e148a1b381ebbfca0a703fa48afbc5c1dde834a0189452d394471cff.jpg)**Information**
 
@@ -264,7 +257,7 @@ The Convention Centre is located in the middle of Darling Harbour. It is a 10-mi
 ### Contact Information
 
 Tournament Organizer: Top Deck Events  
- Email: lindsay@topdeckevents.com  
+ Email: <a href="mailto:" data-archived-email="lindsay@topdeckevents.com">lindsay@topdeckevents.com</a>\
  Phone: +61 423 311 178 
 
 **Venue Address**

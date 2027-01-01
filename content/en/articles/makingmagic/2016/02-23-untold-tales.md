@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:02:54+00'
   template: contentful
   sha256: f496d222cf32307e5a94edd0fcb7d8582d2b284ed6196fbef74d3d35150ce9f1
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - an email
-  occurrences: 1
+render_recovery: []
 ---
 Last month, [I talked about how I do a significant amount of social media](/en/articles/makingmagic/2016/01-26-no-two-see-the-same-maro). That means that over 20 years, I've told a lot of stories. A *lot* of stories. In fact, I've retold a lot of stories. It's a running joke that I tell the same stories again and again. So, my goal with today's column was to try and tell a number of stories that I've never told before—stories from *Magic*'s past that I've somehow never shared in my columns or my podcast or my blog. This is a lot harder than it sounds, so bear with me. That said, let's get started.
 
@@ -185,7 +178,7 @@ William was convinced that the only answer to the threat of this deck was to rem
 
 # Unspoken Like a True Gentleman
 
-That's all the time I have for you today. I hope my untold tales were fun. If you enjoyed today's column and want to see me do more like it in the future (or hated today's column and want me to never repeat it) please drop me an email and let me know or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for you today. I hope my untold tales were fun. If you enjoyed today's column and want to see me do more like it in the future (or hated today's column and want me to never repeat it) please drop me <a href="mailto:" data-archived-email="making.magic@hotmail.com">an email</a> and let me know or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week as I say goodbye to *Khans of Tarkir*.
 

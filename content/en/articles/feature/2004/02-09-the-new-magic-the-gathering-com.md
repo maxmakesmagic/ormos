@@ -75,14 +75,7 @@ archive_source:
   captured_at: '2021-10-25 06:32:14+00'
   template: drupal
   sha256: e077a70b79cb3c7948aef17409e429cfc3d4cc012e2fca3e0baff84aa8fdf437
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Ask Wizards
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -208,4 +201,4 @@ Let's not stop there, shall we? It's not just that things are easier to find. To
 
 We're excited to see what you think of the new design, and we're proud of it so far. But keep in mind that we're not resting on our laurels. We have big plans for **Magic: The Gathering** on the web this year - and that's good news for you. New promotions to be part of, new tools to use, new ways to interact with other players, new ways to learn the rules and, most of all, new ways for you to influence the game itself.
 
-But for now, go explore [what's up for today](https://web.archive.org/web/20040209000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists). Read some [articles](/en/articles/feature/2004/01-13-magicthegathering-com-archives). Send in your burning question to Ask Wizards. Play with the [pros](https://web.archive.org/web/20040209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/tournamentcenter). Enjoy the new **magicthegathering.com**!
+But for now, go explore [what's up for today](https://web.archive.org/web/20040209000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists). Read some [articles](/en/articles/feature/2004/01-13-magicthegathering-com-archives). Send in your burning question to <a href="mailto:" data-archived-email="ask@wizards.com">Ask Wizards</a>. Play with the [pros](https://web.archive.org/web/20040209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/tournamentcenter). Enjoy the new **magicthegathering.com**!

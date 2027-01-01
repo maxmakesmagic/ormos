@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-10-04 16:37:28+00'
   template: drupal
   sha256: 4c9f312c722dac0a00437abb525e33844590926a399eb6f75374a98b2a7512ac
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:newmagicwebsite@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - newmagicwebsite@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 Welcome to the new DailyMTG! It probably looks a little bit different than you're used to.
 
@@ -115,6 +108,6 @@ And so on, and so forth.
 
 # Come on In, the Water's Fine
 
-The best thing is that the page is flexible and I'll be taking in constant feedback. You can always email us at newmagicwebsite@wizards.com, or message me on Twitter [@blakepr](https://twitter.com/blakepr). Reader feedback helped shape this new venture, and it will continue to help shape and hone it moving forward.
+The best thing is that the page is flexible and I'll be taking in constant feedback. You can always email us at <a href="mailto:" data-archived-email="newmagicwebsite@wizards.com">newmagicwebsite@wizards.com</a>, or message me on Twitter [@blakepr](https://twitter.com/blakepr). Reader feedback helped shape this new venture, and it will continue to help shape and hone it moving forward.
 
 So we invite you to come check us out, look around, and then make your way out into the wider world of *Magic*'s content creators. Trust us—they're cool.

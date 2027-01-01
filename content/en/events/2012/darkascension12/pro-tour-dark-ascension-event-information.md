@@ -42,21 +42,7 @@ archive_source:
   captured_at: '2013-07-02 01:46:40+00'
   template: aspx
   sha256: a01072e2dc605c5596d23cbbd24734b6933c9858efd981fb42ff9b02b2a827dc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:press@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - press@wizards.com
-  occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/1d/d1/1dd124c669271922d9366eff8f6a54c56186f1d989ad6d09ac78ed15066dfae6.jpg) 
 
@@ -96,9 +82,9 @@ The official Twitter hashtag for Pro Tour Dark Ascension is [#ptdka](http://twit
 Pro Tour *Dark Ascension* also marks the debut of the [**Fantasy Pro Tour on Facebook**](https://apps.facebook.com/magicfantasyprotour/). Pick your roster of cards by type and earn points based on how many times those cards show up in the top-performing decks. Compete against your friends to see who can best predict the Standard metagame!
 
 **Media Requests**  
- Please send an email to press@wizards.com if you wish to set up a media credential for Pro Tour *Dark Ascension*. Wizards of the Coast asks that all media requests be submitted by January 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
+ Please send an email to <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> if you wish to set up a media credential for Pro Tour *Dark Ascension*. Wizards of the Coast asks that all media requests be submitted by January 27 (two weeks prior to the event). Requests made after that date, including requests made on-site, may be denied.
 
-Media check-in will take place Thursday, February 9 from 3 p.m. - 8 p.m. at the Hawaii Convention Center, Ballroom A&B. If you cannot attend the check-in period, please make arrangements via the press@wizards.com email address prior to the event.
+Media check-in will take place Thursday, February 9 from 3 p.m. - 8 p.m. at the Hawaii Convention Center, Ballroom A&B. If you cannot attend the check-in period, please make arrangements via the <a href="mailto:" data-archived-email="press@wizards.com">press@wizards.com</a> email address prior to the event.
 
 * * *
 
@@ -137,7 +123,7 @@ Single-card vendors will be on-site starting Thursday.
 *   Deck lists are required
 *   Check [**Magic** Tournament Rules](https://web.archive.org/web/20130702014640/http://www.wizards.com/WPN/Document.aspx?x=Magic_The_Gathering_Tournament_Rules) for Standard and Booster Draft format rules.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Time:</b> 3 p.m. - 8 p.m., Thursday, February 9</p>&#10;                  <p>&#10;                    <b>Location:</b> Hawaii Convention Center <br> Ballroom A&amp;B <br> 1801 Kalakaua Avenue <br> Honolulu, Hawai’i 96815 </p>&#10;                  <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Dark Ascension</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on February 10, 2012 may be denied entry to the Pro Tour.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a>scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>Pro Tour Registration</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Time:</b> 3 p.m. - 8 p.m., Thursday, February 9</p>&#10;                  <p>&#10;                    <b>Location:</b> Hawaii Convention Center <br> Ballroom A&amp;B <br> 1801 Kalakaua Avenue <br> Honolulu, Hawai’i 96815 </p>&#10;                  <p>Players must have a signed waiver and consent form to compete at Pro Tour <i>Dark Ascension</i>. Forms can be downloaded at <a href="/en/articles/event-coverage/undated/pro-tour">www.wizards.com/protour</a> and will be available onsite. </p>&#10;                  <p>&#10;                    <b>Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!</b>&#10;                  </p>&#10;                  <p>Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.</p>&#10;                  <p>To register, all participants must present one of the following forms of identification:</p>&#10;                  <ul>&#10;                    <li>a driver’s license, or</li>&#10;                    <li>a passport, or</li>&#10;                    <li>a copy of a birth certificate and photo IDs (school IDs are acceptable).</li>&#10;                  </ul>&#10;                  <p>We encourage players to attend mandatory registration on Thursday. However we understand that delays might cause players to miss this and we have a registration on Friday morning between 7:30 a.m. and 8:30 a.m. Players at late registration do not always receive the same gifts as those at mandatory registration.</p>&#10;                  <p>Players not registered by 8:30 a.m. on February 10, 2012 may be denied entry to the Pro Tour.</p>&#10;                  <p>If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Tournament Length**  
  

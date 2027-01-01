@@ -50,14 +50,7 @@ archive_source:
   captured_at: '2013-07-06 02:41:16+00'
   template: aspx
   sha256: d7731dcf2da7c230c099ffe1bdfb40499c50e219adee3b23d0cbe6eb7e481386
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:em@emeraldhotel.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - em@emeraldhotel.com
-  occurrences: 1
+render_recovery: []
 ---
 The Magic: The Gathering Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro TourTM events.
 
@@ -192,7 +185,7 @@ The Emerald Hotel
  99/1 Rachadapisek Road Din Daeng Bangkok 10400  
  Tel: +66(0)22764567  
  Fax: +66(0)22764555  
- Email: em@emeraldhotel.com  
+ Email: <a href="mailto:" data-archived-email="em@emeraldhotel.com">em@emeraldhotel.com</a>\
  Website: [www.emeraldhotel.com](https://web.archive.org/web/20130706024116/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.emeraldhotel.com)
 
 ### Area Map and Other Hotel

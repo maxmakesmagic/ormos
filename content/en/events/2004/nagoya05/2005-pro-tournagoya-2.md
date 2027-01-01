@@ -42,18 +42,11 @@ archive_source:
   captured_at: '2004-10-10 11:58:06+00'
   template: classic_asp
   sha256: 70587583ba9fb7e603ad2bbc476fbc1996db97dcdab1e406f320bdd9e05f5ae5
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tdci@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dci@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### Invitation List
 
-This list reflects information as received from match results reported to the DCI. If you suspect this information is in error please contact dci@wizards.com.
+This list reflects information as received from match results reported to the DCI. If you suspect this information is in error please contact <a href="mailto:" data-archived-email="dci@wizards.com">dci@wizards.com</a>.
 
 This information is subject to change due to appeals, match corrections, newly reported tournaments, etc.... It reflects the 2005 **Magic** Premier Event Invitation Policy, for a full text see [http://www.wizards.com/default.asp?x=dci/utr/intro](https://web.archive.org/web/20041011203807/http://www.wizards.com/default.asp?x=dci/utr/intro)
 

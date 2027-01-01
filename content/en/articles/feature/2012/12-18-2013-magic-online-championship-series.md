@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2022-05-20 21:11:16+00'
   template: drupal
   sha256: 32dee8135082b6fed9cffd9a0d813080abafe20003952cc294c8f6494b88dfbb
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:robert.schuster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - robert.schuster@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 **Update 1/14/2014:** For the latest information on MOCS events, [visit the January 14 **Magic Online** Announcements](https://web.archive.org/web/20121218000000/http://community.wizards.com/content/blog/4023421).
 
@@ -200,7 +193,7 @@ Please Note: Limited format events (booster draft and sealed deck) will use Phan
 
 The winner of each Season Finals will be contacted by email within one (1) week in order to verify their personal information.
 
-If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email robert.schuster@wizards.com so that we can send you details about the 2013 **Magic Online** Championship and verify your personal information.
+If you win a Season Finals and have not heard from Wizards of the Coast after one week has passed, please email <a href="mailto:" data-archived-email="robert.schuster@wizards.com">robert.schuster@wizards.com</a> so that we can send you details about the 2013 **Magic Online** Championship and verify your personal information.
 
 **MAGIC ONLINE CHAMPIONSHIP SERIES PLAYER OF THE YEAR CHAMPIONSHIP DETAILS**  
 *START TIME:* Saturday, December 14, 2013, at 11:00 AM PST (19:00 UTC).  

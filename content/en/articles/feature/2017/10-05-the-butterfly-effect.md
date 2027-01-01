@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:48:01+00'
   template: contentful
   sha256: db81e8c5af4a01d2b72d6407984174ea77830abd3460dde14b02effd14e50c62
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:BeyondBasicsMagic@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - BeyondBasicsMagic@gmail.com
-  occurrences: 1
+render_recovery: []
 ---
 You head out your front door to take a walk around the block. Do you start by turning left or right?
 
@@ -225,7 +218,7 @@ As you're drafting, your first pick will sometimes be roughly equal. So you take
 
 Sometimes that decision may even be abandoning what you did in the past—but as long as you're making these choices intentionally, that's what counts.
 
-I hope you enjoyed this look at drafting! If you have any thoughts or questions, I'd love to hear from you. To reach me, you can always [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me (in English, please) at BeyondBasicsMagic@gmail.com.
+I hope you enjoyed this look at drafting! If you have any thoughts or questions, I'd love to hear from you. To reach me, you can always [send me a tweet](http://www.twitter.com/gavinverhey), ask me a question on [my Tumblr](http://www.gavinverhey.tumblr.com/), or email me (in English, please) at <a href="mailto:" data-archived-email="BeyondBasicsMagic@gmail.com">BeyondBasicsMagic@gmail.com</a>.
 
 May your forays into *Ixalan* go well! Have fun drafting!
 

@@ -50,13 +50,6 @@ render_recovery:
   labels:
   - Fated Conflagration
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:lindsay@topdeckevents.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Lindsay@topdeckevents.com
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/18/fd/18fdfcf289a6e7aa63b791f2dd7a3441f7aee8c65b08fe3df371e213af67f97d.jpg) 
 
@@ -284,7 +277,7 @@ Grand Prix Melbourne will also have its own player café set up out front of the
 ### Contact Information
 
 Tournament Organizer: Lindsay Heming  
- Email: Lindsay@topdeckevents.com Website: [www.topdeckevents.com](http://www.topdeckevents.com/)
+ Email: <a href="mailto:" data-archived-email="lindsay@topdeckevents.com">Lindsay@topdeckevents.com</a> Website: [www.topdeckevents.com](http://www.topdeckevents.com/)
 
 **Venue Address**
 

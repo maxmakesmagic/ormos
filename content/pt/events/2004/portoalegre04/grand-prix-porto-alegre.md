@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2005-02-05 05:21:42+00'
   template: classic_asp
   sha256: 4580dd245a4e60cfd63ae254da3657d88ad7a65ac34c2201905222e235e48374
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\thenrique@devir.com.br"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - henrique@devir.com.br
-  occurrences: 1
+render_recovery: []
 ---
 ### Classificatório para o Pro Tour –Nagoya 2005 de Magic: The Gathering®  
 20 e 21 de novembro de 2004
@@ -96,7 +89,7 @@ Estes valores estão sujeitos a alterações.
 **INSCRIÇÃO DO EVENTO**  
  R$60,00
 
-A participação no Gran Prix - Porto Alegre é limitada para os primeiros 500 jogadores, então por favor esteja certo de fazer a reserva de sua vaga contactando Henrique Amigo em henrique@devir.com.br.
+A participação no Gran Prix - Porto Alegre é limitada para os primeiros 500 jogadores, então por favor esteja certo de fazer a reserva de sua vaga contactando Henrique Amigo em <a href="mailto:" data-archived-email="henrique@devir.com.br">henrique@devir.com.br</a>.
 
 **TORNEIO**  
  O torneio principal no Grand Prix – Porto Alegre é aberto a jogadores de **Magic** de qualquer idade.

@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:45:05+00'
   template: contentful
   sha256: 6e983f78ba08b4b529310f16a0508707eeada4a293325cd720a9c454d9481819
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 Each set, I dedicate a column or two to my mailbag to see what you all want to know about the new set. As I write this column, the full [Card Image Gallery](/en/articles/card-image-gallery/2017/09-15-ixalan) was just released, so it's time to collect a whole bunch of questions and answer them.
 
@@ -254,7 +247,7 @@ Probably the biggest impact is a perceptual one. Normally, when we make factions
 
 # "No More Questions"
 
-That's all the time I have for today. I have a lot of questions left, so we'll have to get to them next week. As always, I'm eager for your feedback on any of my answers. You can email me your feedback or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. I have a lot of questions left, so we'll have to get to them next week. As always, I'm eager for your feedback on any of my answers. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> your feedback or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when I answer more questions.
 

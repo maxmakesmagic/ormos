@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:20:22+00'
   template: contentful
   sha256: 1cce21f4d7bc98ca4f33065ccc8fd99db9f0643eea73ec7b5800b633d1691366
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
+render_recovery: []
 ---
 Back in 2010, I started a mega-series I call the "Question Mark Mailbags." For each one, I ask my Twitter followers for questions starting with a particular word. First, it was "how" ("Know How," [Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) & [Part 2](/en/articles/makingmagic/2010/07-26-know-how-part-2)). Next, it was "why" ("[Why? Because We Like You](/en/articles/makingmagic/2011/08-15-why-because-we-like-you)"). Today is the third in the series and the word is "when."
 
@@ -319,7 +312,7 @@ The more the game component is about the story, the more flexible we get to lean
 
 # "When."
 
-I hope you all enjoyed today's mailbag article. I plan to continue with this mega-series on a slightly more frequent basis. I always enjoy answering questions from all of you. If you enjoyed today's article, be aware that I answer questions every day on my blog on Tumblr called [Blogatog](http://markrosewater.tumblr.com/). As always, I am interested to hear your feedback, either through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+I hope you all enjoyed today's mailbag article. I plan to continue with this mega-series on a slightly more frequent basis. I always enjoy answering questions from all of you. If you enjoyed today's article, be aware that I answer questions every day on my blog on Tumblr called [Blogatog](http://markrosewater.tumblr.com/). As always, I am interested to hear your feedback, either through my <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 The next two weeks are going to be "Best Of" weeks to allow the people who make the website to have some time off for the holidays. Each columnist will be selecting his top two columns of the year. Then, in three weeks, previews for *Fate Reforged* begins.
 

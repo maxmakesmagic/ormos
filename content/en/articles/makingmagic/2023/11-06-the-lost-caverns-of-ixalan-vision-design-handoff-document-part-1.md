@@ -59,13 +59,6 @@ archive_source:
   template: contentful
   sha256: 1b7398d11564791d56aad4e50c715592432fb41a5fb21ac3e2a93aaff185f8ec
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email
-  occurrences: 1
 - code: unsupported_embedded_media
   element: iframe
   target: https://share.transistor.fm/e/magic-the-gathering-drive-to-work-podcast/playlist/dark
@@ -233,7 +226,7 @@ Color changing, like alternate-color creature tokens is another tool to make our
 
 ## Deeper We Go
 
-That's all the time we have for today. I hope you've enjoyed this peek at *The Lost Caverns of Ixalan* vision design handoff document. As always, if you have any comments on the document, my articles, or *The Lost Caverns of Ixalan* itself, you can email me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
+That's all the time we have for today. I hope you've enjoyed this peek at *The Lost Caverns of Ixalan* vision design handoff document. As always, if you have any comments on the document, my articles, or *The Lost Caverns of Ixalan* itself, you can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email</a> me or contact me through any of my social media accounts ([X \[formerly Twitter\]](https://twitter.com/maro254), [Tumblr](https://markrosewater.tumblr.com/), [Instagram](https://www.instagram.com/mtgmaro/), and [TikTok](https://www.tiktok.com/@markrosewater)).
 
 Join me next week for part two.
 

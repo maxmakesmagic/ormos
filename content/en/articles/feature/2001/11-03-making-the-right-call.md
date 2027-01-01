@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2022-07-04 00:42:59+00'
   template: drupal
   sha256: 32f81add51560e20c33d62650da1136b47c5de993f7b5f3d5cebde471b9ff743
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:jbness@msn.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jbness@msn.com
-  occurrences: 1
+render_recovery: []
 ---
 *Jason Ness*
 
@@ -75,7 +68,7 @@ In my own judging career, as I began to gain experience, I quickly found that th
 
 This article is intended to give new judges some frame of reference from which they can base decisions that don't seem to have an obvious solution. Hopefully it will also allow some of you who have been at this for a while to consider closely the principles on which you base judgement calls. By no means is this article intended to be looked at as the gospel for making tough calls. If there's anything that my limited judging experience has taught me it is that I don't have all the answers. In fact sometimes the answers I do come up with are so far out to lunch that you wonder what could have possibly going through my head when I made them. Hopefully this article will help some of you solidify the foundations on which you base tough rulings. It will also probably make you feel a bit better about some of the errors in judgement you may have made in the past (and may make in the future) once you hear some of the dunderheaded moves I've made. If nothing else, maybe it'll just be good for a laugh or two.
 
-I'll begin by discussing some of the principles on which I base many of my decisions, followed by some practical examples of situations that have come up in my own experience. I'll describe how I handled the situation and discuss what did or did not work in the ruling -- why it was effective, fair, or logical or perhaps why it was complete and utter trash. I invite anyone with their own ideas or interpretations to email me at jbness@msn.com if you'd like to discuss them further.
+I'll begin by discussing some of the principles on which I base many of my decisions, followed by some practical examples of situations that have come up in my own experience. I'll describe how I handled the situation and discuss what did or did not work in the ruling -- why it was effective, fair, or logical or perhaps why it was complete and utter trash. I invite anyone with their own ideas or interpretations to email me at <a href="mailto:" data-archived-email="jbness@msn.com">jbness@msn.com</a> if you'd like to discuss them further.
 
 ![](https://i.ormos.uk/16/d2/16d2307a50a7f0aa7aac8e216d324b13f9e155e8a095cd8e725a3619c61603e2.jpg)  
 *Jason Ness shares his insights in this very helpful article*

@@ -43,14 +43,7 @@ archive_source:
   captured_at: '2005-03-17 20:50:39+00'
   template: classic_asp
   sha256: 7fde597a0515b70b28b3672a29addd81f6d821b71fec76a2e16bf07a90d0d695
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:ron.foster@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ロン・フォスター
-  occurrences: 1
+render_recovery: []
 ---
 バイ（不戦勝）は次の条件に基づいて計算されます：
 
@@ -62,4 +55,4 @@ render_recovery:
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050308073745/http://www.wizards.com/default.asp?x=grandprix/byes/apla1a">A-B</a></td>&#10;<td><a href="https://web.archive.org/web/20050308074211/http://www.wizards.com/default.asp?x=grandprix/byes/apla2a">C-D</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-march-may-2005-season">E-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-august-september-2003-season">H-J</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2002-january-2003-season">K-L</a></td>&#10;</tr>&#10;<tr><td><a href="/en/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season-4">M-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season-5">O-R</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season-2-2">S</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season-2">T-V</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2002-january-2003-season-2">W-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-バイについてのご質問は、ロン・フォスター（日本組織化プレイマネージャー）までご連絡ください。
+バイについてのご質問は、<a href="mailto:" data-archived-email="ron.foster@wizards.com">ロン・フォスター</a>（日本組織化プレイマネージャー）までご連絡ください。

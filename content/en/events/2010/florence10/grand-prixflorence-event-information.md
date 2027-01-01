@@ -85,20 +85,6 @@ render_recovery:
   - Mindslaver
   - Mox Opal
   occurrences: 21
-- code: unsupported_link
-  element: a
-  target: mailto:custserv@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - custserv@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:dieter.schoeters@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dieter.schoeters@hasbro.be
-  occurrences: 1
 ---
 ![](https://i.ormos.uk/01/ab/01ab016c2288c17a67e39a0311f858f380b5d29b0098dbecf6d8164cd399e1c0.jpg) 
 
@@ -373,7 +359,7 @@ Now also by train "Memorario" service to the lines: Firenze-Pisa-Livorno/Tirreni
 
 Tournament Organizer: Wizards of the Coast  
  Phone: +32.70.233.277  
- Email: custserv@hasbro.be
+ Email: <a href="mailto:" data-archived-email="custserv@hasbro.be">custserv@hasbro.be</a>
 
 **Venue Address** 
 
@@ -382,4 +368,4 @@ Fortezza da Basso - Spadolini Pavilion
  50123 Florence  
  Italy
 
-Prize payout information for top 64 finishing players: Contact Dieter Schoeters at dieter.schoeters@hasbro.be.
+Prize payout information for top 64 finishing players: Contact Dieter Schoeters at <a href="mailto:" data-archived-email="dieter.schoeters@hasbro.be">dieter.schoeters@hasbro.be</a>.

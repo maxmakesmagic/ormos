@@ -41,14 +41,7 @@ archive_source:
   captured_at: '2022-01-29 04:13:57+00'
   template: drupal
   sha256: d164632fb215304f9d38c4d0809838adf6fd045ff04dbf0953e5f67e7ce4c21f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:heckt@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - heckt@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 [What/Where](#whatwhere)  
 [Accommodations](#accommodations)  
@@ -116,4 +109,4 @@ La Farga is situated in the north-western part of Barcelona. The site is easy ac
  Andy Heckt  
  If calling in the US: 1-425-254-2941  
  Overseas: ++1-425-254-2941  
- Email: heckt@wizards.com
+ Email: <a href="mailto:" data-archived-email="heckt@wizards.com">heckt@wizards.com</a>

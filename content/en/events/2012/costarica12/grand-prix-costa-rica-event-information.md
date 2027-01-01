@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-05-20 09:46:26+00'
   template: aspx
   sha256: c9e63cc5752df4b0ff12ee51c6944b8f4ded4bdebd7bfce973335c6a0cefa056
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:dhiller@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - dhiller@gmail.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:saul@necrotower.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - saul@necrotower.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:jaimeh@avaloncr.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jaimeh@avaloncr.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/b3/31/b331bae4e5c5680eb69cf13253f15a1d370edf7ce5c9a7679fcae494a3262017.jpg) 
 
@@ -136,7 +115,7 @@ Players must have a signed publicity release form to be included in Wizards of t
 *   For the first game of each match in the Top 8, the player that finished higher in the Swiss rounds chooses either to play first or to play second. For subsequent games in each Top 8 match, the usual Play/Draw rule applies (loser of the previous game decides whether to play first in the next game).
 
 **Judges**  
- The head judge for Grand Prix Costa Rica is Carlos Ho, Level 4. If you want to volunteer as a judge, please contact Damián Hiller at dhiller@gmail.com. 
+ The head judge for Grand Prix Costa Rica is Carlos Ho, Level 4. If you want to volunteer as a judge, please contact Damián Hiller at <a href="mailto:" data-archived-email="dhiller@gmail.com">dhiller@gmail.com</a>.
 
 **Notes**  
  
@@ -227,7 +206,7 @@ Visit [www.grandprixcostarica.com](http://www.grandprixcostarica.com/) for trave
 ### Contact Information
 
 Tournament Organizer: Avalon Game Arena  
- Contact: Saul Arreola: saul@necrotower.com | Jaime Herrera: jaimeh@avaloncr.com
+ Contact: Saul Arreola: <a href="mailto:" data-archived-email="saul@necrotower.com">saul@necrotower.com</a> | Jaime Herrera: <a href="mailto:" data-archived-email="jaimeh@avaloncr.com">jaimeh@avaloncr.com</a>
 
 **Venue Address**
 

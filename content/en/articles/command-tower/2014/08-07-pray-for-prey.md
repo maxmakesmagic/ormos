@@ -56,13 +56,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
-- code: unsupported_link
-  element: a
-  target: mailto:commandtowerstybs@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - Feedback via email
-  occurrences: 1
 ---
 Predictability is a double-edged sword. 
 
@@ -725,7 +718,7 @@ As much as I've enjoyed some moments with my Mogis deck, I've also felt it falte
 
 I have my suspicions on what to change but I turn the suggestion engine over to the (always insightful) hive mind of readers: **What would you change about Stybs's [Mogis, God of Slaughter](https://web.archive.org/web/20140807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%2C+God+of+Slaughter) Commander deck?** 
 
-*   Feedback via email
+*   <a href="mailto:" data-archived-email="commandtowerstybs@gmail.com">Feedback via email</a>
 *   300-word limit to explain what you would change
 *   **Sample decklist or list of card changes is requested** (does not count against word limit)
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, without subtotals by card type (Submissions that don't follow this rule will be ignored.)

@@ -42,28 +42,7 @@ archive_source:
   captured_at: '2013-05-20 09:07:45+00'
   template: aspx
   sha256: bbcf0a67b1a9404b2b8a2ad12fd6ff0db61dbbae98b010c9cb2d268c271dfe3f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:wizards@hasbro.be
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - wizards@hasbro.be
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:info@tournamentcenter.eu
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@tournamentcenter.eu
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: 'mailto:gpwinner@tournamentcenter.eu '
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - gpwinner@tournamentcenter.eu
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/74/e8/74e8ab9495a6cc969dd2d63eedd1becaf8df2dd820d0cdae2961d502d27a87ca.jpg) 
 
@@ -246,7 +225,7 @@ Come and meet **Martina Pilcerova** & **Slawomir Maniak**!
 ### Contact Information
 
 Tournament Organizer: Wizards of the Coast and and Dazzle Events (Wouter Maenhaut)  
- Email: wizards@hasbro.be | info@tournamentcenter.eu 
+ Email: <a href="mailto:" data-archived-email="wizards@hasbro.be">wizards@hasbro.be</a> | <a href="mailto:" data-archived-email="info@tournamentcenter.eu">info@tournamentcenter.eu</a>
 
 **Venue Address** 
 
@@ -256,4 +235,4 @@ Tournament Organizer: Wizards of the Coast and and Dazzle Events (Wouter Maenhau
  69006 Lyon  
  France 
 
-**Top 64 payout information**: gpwinner@tournamentcenter.eu
+**Top 64 payout information**: <a href="mailto:" data-archived-email="gpwinner@tournamentcenter.eu">gpwinner@tournamentcenter.eu</a>

@@ -867,20 +867,6 @@ render_recovery:
   labels:
   - Transcendence
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:houseofcardsmail@yahoo.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - houseofcardsmail@yahoo.com
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: mailto:ask@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - ask@wizards.com
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img alt="Musician by Drew Tucker" src="https://i.ormos.uk/b5/bb/b5bb4fac10caf19ac7b5594d2a9cb3efe9bddaba2bc7f3f9ed3cc7e5138e2416.jpg">&#10;        <br>&#10;        <i>What do you mean, &quot;What are they?&quot; They're musicians! Hey, I didn't paint it...</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -1208,4 +1194,4 @@ Mark
 
 * * *
 
-*Mark may be reached at houseofcardsmail@yahoo.com. Send rules-related **Magic** questions to ask@wizards.com.*
+*Mark may be reached at <a href="mailto:" data-archived-email="houseofcardsmail@yahoo.com">houseofcardsmail@yahoo.com</a>. Send rules-related **Magic** questions to <a href="mailto:" data-archived-email="ask@wizards.com">ask@wizards.com</a>.*

@@ -73,13 +73,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 2
-- code: unsupported_link
-  element: a
-  target: mailto:MTGCannon@gmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - MTGCannon@gmail.com
-  occurrences: 1
 ---
 Hello laboratorians! We're right in the [middle of *Magic 2015* previews](https://web.archive.org/web/20140702000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info) this week, and I've got a pretty amazing one to show off. It's a new take on one of my favorite cards of all time, and it also happens to be in the best color in *Magic*.
 
@@ -258,4 +251,4 @@ You can also do some other tricks to increase your options even further. Using a
 
 Kurkesh You Later
 
-Well, I'll leave the rest of Kurkesh's potential for you to explore for now. Feel free to send me any deck ideas you come up with at MTGCannon@gmail.com. In fact, I'd love to see the decks you can come up with for any M15 card. The full set [will be revealed soon](https://web.archive.org/web/20140702000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info), and this is the best time to start brewing up new deck ideas. Get those Johnny minds humming, because I might very well be featuring some of your decks in the next few weeks. See ya!
+Well, I'll leave the rest of Kurkesh's potential for you to explore for now. Feel free to send me any deck ideas you come up with at <a href="mailto:" data-archived-email="MTGCannon@gmail.com">MTGCannon@gmail.com</a>. In fact, I'd love to see the decks you can come up with for any M15 card. The full set [will be revealed soon](https://web.archive.org/web/20140702000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info), and this is the best time to start brewing up new deck ideas. Get those Johnny minds humming, because I might very well be featuring some of your decks in the next few weeks. See ya!

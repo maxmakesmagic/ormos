@@ -58,14 +58,7 @@ archive_source:
   captured_at: '2021-07-26 19:29:58+00'
   template: drupal
   sha256: 33b420302135eb55544a0549d570913a817538d8cae771b6827cc96f5a1c6fb4
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:scott.larabee@wizards.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - scott.larabee@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/06/22/06224bdaa031146e4b06265d0dab8ef65c58bf57d1f51e8e99b2b77a0051a452.jpg)
 *   [Complete Coverage of the 2006 **Magic** World Championships](https://web.archive.org/web/20070320000000/https://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions)
@@ -119,7 +112,7 @@ We encourage players to attend mandatory registration on Tuesday. However we und
 
 Players not registered by 8:30 a.m. on November 29 may be denied entry to the World Championships.
 
-If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at (206) 793-3534 or scott.larabee@wizards.com.
+If you anticipate any difficulty registering during the official registration hours, please contact Scott Larabee at (206) 793-3534 or <a href="mailto:" data-archived-email="scott.larabee@wizards.com">scott.larabee@wizards.com</a>.
 
 ### Travel Information
 

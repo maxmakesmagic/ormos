@@ -43,13 +43,6 @@ archive_source:
   template: drupal
   sha256: f9bf09f838dc4e622887e9cf7e16586fde7ede8d5eace2f8156a7e443d5bc151
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:info@cl-consultations.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - info@cl-consultations.com
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## OVERVIEW
@@ -72,7 +65,7 @@ The Grand Prix will be held at:
 [CLICK HERE FOR MAP](https://goo.gl/maps/WxWgXXbTiMA2)
 
 **Tournament Organizer:** [Chain Links Events](https://cleventsgp.com/)  
-**Email:** info@cl-consultations.com  
+**Email:** <a href="mailto:" data-archived-email="info@cl-consultations.com">info@cl-consultations.com</a>\
 **Phone:** +603-7931-2448  
   
 **Main Event Registration Fee:** AU$360/team online, AU$450/team on-site  

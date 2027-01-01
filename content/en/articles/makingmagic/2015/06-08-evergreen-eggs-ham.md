@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 03:11:00+00'
   template: contentful
   sha256: 350a27f9febd4c3c9b2c0ec74f6bef9c3c6f1a556c1f182c40161a2362fd62a3
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - my email
-  occurrences: 1
+render_recovery: []
 ---
 *Magic* is a game of flux, but there are some things that stay constant. One of these things is our evergreen keywords abilities and keyword actions which we use (almost) every set. But as you will see, even the evergreen items themselves can change over time. Today's article is a history lesson starting with the very first core set, *Limited Edition* (aka *Alpha* & *Beta*), and working its way to the last, *Magic Origins*. I will explain where each and every keyword started and, in some cases, stopped. Make sure you read to the end because the last core set has a few changes in store.
 
@@ -1149,7 +1142,7 @@ None
 
 # Forever and Evergreen
 
-And that's my little trip down evergreen lane. As you can see, *Magic* has gone through a lot of changes over the years, and *Magic Origins* is no different. I'm always eager to hear feedback on my columns, but I'm especially interested when I'm talking about changes we're making to the game. You can write to me through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
+And that's my little trip down evergreen lane. As you can see, *Magic* has gone through a lot of changes over the years, and *Magic Origins* is no different. I'm always eager to hear feedback on my columns, but I'm especially interested when I'm talking about changes we're making to the game. You can write to me through <a href="mailto:" data-archived-email="making.magic@hotmail.com">my email</a> or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when you'll all get board.
 

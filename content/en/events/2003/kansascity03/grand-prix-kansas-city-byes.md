@@ -42,14 +42,7 @@ archive_source:
   captured_at: '2003-10-18 02:54:51+00'
   template: classic_asp
   sha256: e8c33b241221e113213b0b6c36bfd817236b37c99f8d3eda13a74a7ad763c7aa
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: "\n\t\t\tmailto:\n\t\t\tjgrant@wizards.com"
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - jgrant@wizards.com
-  occurrences: 1
+render_recovery: []
 ---
 ### 
 
@@ -64,4 +57,4 @@ To find the number of byes you have for Grand Prix-Kansas City, go to the approp
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20031127190444/http://www.wizards.com/default.asp?x=grandprix/byes/euna1">A-G</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-february-march-2004-season-2">H-N</a></td>&#10;<td><a href="/en/articles/event-coverage/undated/grand-prix-october-november-2003-season">O-Z</a></td>&#10;</tr>&#10;</tbody></table>
 
-For questions about this page, please email John Grant at jgrant@wizards.com
+For questions about this page, please email John Grant at <a href="mailto:" data-archived-email="jgrant@wizards.com">jgrant@wizards.com</a>

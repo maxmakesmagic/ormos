@@ -66,14 +66,7 @@ archive_source:
   captured_at: '2024-05-18 02:31:56+00'
   template: contentful
   sha256: 3f71b9fc0d1e9fdb05d6cdcdc76da9b969a4da4689678916fab36121e10c32f0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: mailto:making.magic@hotmail.com
-  reason: The archived link opens an email client. The preview kept its text.
-  labels:
-  - email me
-  occurrences: 1
+render_recovery: []
 ---
 I always do a mailbag column when each new set comes out. It's time for me to answer some questions from all of you about *War of the Spark*.
 
@@ -270,7 +263,7 @@ Next up is *Modern Horizons*, which is a different kind of set than *War of the 
 
 # War Correspondence
 
-That's all the time I have for today. Thanks to everyone who sent me a question. As always, I'm eager to hear your feedback on today's column, any of my answers, or *War of the Spark* itself. You can email me or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
+That's all the time I have for today. Thanks to everyone who sent me a question. As always, I'm eager to hear your feedback on today's column, any of my answers, or *War of the Spark* itself. You can <a href="mailto:" data-archived-email="making.magic@hotmail.com">email me</a> or contact me through any of my social media accounts ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Instagram](http://instagram.com/mtgmaro)).
 
 Join me next week when *Modern Horizons* previews begin.
 
