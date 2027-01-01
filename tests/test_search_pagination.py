@@ -249,6 +249,44 @@ assert.equal(fields.q.value, q);
     )
 
 
+def test_alternatives_keep_form_filters_on_both_branches() -> None:
+    """Adding a year must constrain both alternatives, even after a second edit."""
+    _run_search(
+        r"""
+const q = 'column:feature OR column:magiconline';
+await searchFor(q, response());
+controls["#edit-search"].listeners.click();
+assert.equal(fields.q.value, q);
+assert.equal(column.value, "");
+year.value = "2002";
+advanced.listeners.input({target: year});
+assert.equal(input.value, 'year:2002 (' + q + ')');
+let next;
+browser.location.assign = url => { next = url; };
+submit();
+browser.location = next;
+browser.location.assign = url => { next = url; };
+await search();
+controls["#edit-search"].listeners.click();
+assert.equal(year.value, "2002");
+assert.equal(fields.q.value, '(' + q + ')');
+submit();
+assert.equal(next.searchParams.get("q"), 'year:2002 (' + q + ')');
+for (const text of ['year>=2001 year<2010', 'body:/Black (or White)/i', '"One OR Two"', '(A OR B)']) {
+  fields.q.value = text;
+  submit();
+  assert.equal(next.searchParams.get("q"), 'year:2002 ' + text);
+}
+fields.q.value = '(A or B)or(C or D)';
+submit();
+assert.equal(next.searchParams.get("q"), 'year:2002 ((A or B)or(C or D))');
+browser.location.search = "?column=magiconline&q=Vanguard+or+Online";
+await search();
+assert.equal(input.value, 'column:"magiconline" (Vanguard or Online)');
+"""
+    )
+
+
 def test_advanced_search_format_and_language() -> None:
     """Only include the terms that apply to the selected format."""
     _run_search(

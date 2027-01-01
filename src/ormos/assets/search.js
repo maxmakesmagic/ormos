@@ -79,6 +79,25 @@ function filterOption(field, value) {
   ) || options.find((option) => option.value.toLowerCase() === value.toLowerCase());
 }
 
+// Only an OR outside quotes, regexes and groups can separate a filter from a branch.
+function hasTopLevelOr(text) {
+  let depth = 0;
+  const syntax = /"(?:[^"\\]|\\.)*"|\/(?:[^/\\]|\\.)*\/i?|[()]|(?<=^|[\s)])or(?=$|[\s(])/gi;
+  for (const [token] of text.matchAll(syntax)) {
+    if (token === "(") depth++;
+    else if (token === ")") depth--;
+    else if (depth === 0 && token.toLowerCase() === "or") return true;
+  }
+  return false;
+}
+
+function withKeywords(terms, keywords) {
+  if (keywords.trim()) {
+    terms.push(terms.length && hasTopLevelOr(keywords) ? "(" + keywords + ")" : keywords);
+  }
+  return terms.join(" ");
+}
+
 // The advanced form writes the same query that a reader can type into the header.
 function buildQuery() {
   const terms = [];
@@ -90,13 +109,16 @@ function buildQuery() {
     terms.push(field.name + ":" + (field.name === "year" ? value : JSON.stringify(value)));
   }
   if (language.value !== "en") terms.push("lang:" + language.value);
-  if (fields.q.value.trim()) terms.push(fields.q.value.trim());
-  return terms.join(" ");
+  return withKeywords(terms, fields.q.value.trim());
 }
 
 function fillForm(q) {
   advanced.reset();
   showFields();
+  if (hasTopLevelOr(q)) {
+    fields.q.value = q;
+    return;
+  }
   // Read just the literal fields the form writes. Keep regular expressions,
   // repeated fields and other hand-written syntax intact in Keywords.
   const prefix = /^(kind|title|body|author|column|year|event|lang):(?:"((?:[^"\\]|\\.)+)"|([a-z0-9-]+))(?=\s|$)/;
@@ -198,8 +220,7 @@ function search() {
       ((item.dataset.key || item.value) === key || item.dataset.aliases?.split(" ").includes(key)));
     if (option) terms.push(field.name + ":" + JSON.stringify(option.dataset.key || option.value));
   }
-  if (query.get("q")?.trim()) terms.push(query.get("q"));
-  input.value = terms.join(" ");
+  input.value = withKeywords(terms, query.get("q") || "");
   const request = { q: input.value, lang: locale, scope, sort: sort.value };
   current = { request, page: 0 };
   results.replaceChildren();

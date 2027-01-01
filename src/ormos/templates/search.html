@@ -107,6 +107,9 @@
   <p>Put a phrase in quotes, as in <a href="?q=%22Black+Lotus%22">"Black Lotus"</a>. Add a field to narrow your search.</p>
   <ul>
     <li><a href="?q=author%3A%22Mark+Rosewater%22+year%3A2002">author:"Mark Rosewater" year:2002</a> finds Mark’s articles from 2002.</li>
+    <li><a href="?q=year%3E%3D2005+year%3C2010">year&gt;=2005 year&lt;2010</a> covers 2005 through 2009. Use <a href="?q=date%3E%3D2002-09-23">date&gt;=2002-09-23</a> to start on a particular day.</li>
+    <li><a href="?q=Vanguard+%28column%3Aintotheaether+OR+column%3Aonlinetech%29">Vanguard (column:intotheaether OR column:onlinetech)</a> finds mentions of Vanguard in either Into the Aether or Online Tech.</li>
+    <li><a href="?q=Vanguard+-column%3Atreasure-chests">Vanguard -column:treasure-chests</a> leaves out the Treasure Chests column.</li>
     <li><a href="?q=title%3A%2F%5ETribal%2Fi">title:/^Tribal/i</a> finds titles that start with “Tribal”. The <code>i</code> ignores case.</li>
     <li><a href="?q=body%3A%22vanguard%22">body:"vanguard"</a> finds the word “vanguard”. The regular expression <a href="?q=body%3A%2Fvanguard%2Fi">body:/vanguard/i</a> also finds “vanguards” and “Vanguard16”.</li>
   </ul>
