@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2017-10-31 03:34:34+00'
   template: drupal
   sha256: 5e6fc19c1071a19cb4a4492a59fd7a6440ed79ba70d210bda3c563c834091b57
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://%20www.hotel11.se
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - http://www.hotel11.se
-  occurrences: 1
+render_recovery: []
 ---
 The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour™ events.
 
@@ -95,7 +87,7 @@ All other European countries: +32 70 233 277
  Maskingatan 11  
  417 64 Göteborg  
  Sweden  
-http://www.hotel11.se
+[http://www.hotel11.se](https://web.archive.org/web/20020604110757/http://hotel11.se/)
 
 **COST**  
  Including all product for Sealed Deck and drafts: 25 € / 220 SEK.  

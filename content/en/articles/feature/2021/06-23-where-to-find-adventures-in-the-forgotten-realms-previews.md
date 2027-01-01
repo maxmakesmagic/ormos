@@ -76,15 +76,7 @@ archive_source:
   captured_at: '2022-01-19 05:58:24+00'
   template: drupal
   sha256: 796e12060a83c8f2205a7c7a13d3636f4d8317a8798fa693d2a8af15cba05de7
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://www.facebook.com/InnTale/photos/a.401231884011368/968521967282354/
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - InnTale
-  occurrences: 1
+render_recovery: []
 ---
 It's time for *Adventures in the Forgotten Realms* previews! To help our readers and preview seekers, we've created this handy guide to preview season—and have a few highlights to share upfront!
 
@@ -184,7 +176,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Good Morning *Magic*](https://www.youtube.com/watch?v=iIUKOyC5rSo)
 *   [IGN](https://www.ign.com/articles/magic-gathering-dungeons-dragons-card-spoilers-find-the-path-hunters-mark)
 *   [IGN Italia](https://it.ign.com/magic-the-gathering-arena/183952/news/magic-the-gathering-vi-sveliamo-in-anteprima-una-delle-carte-del-nuovo-set-avventure-nei-forgotten-r)
-*   InnTale
+*   [InnTale](https://www.facebook.com/InnTale/photos/a.401231884011368/968521967282354/)
 *   [JafferMTG](https://twitter.com/JafferMTG/status/1410380469976416263)
 *   [LevDev](https://www.youtube.com/watch?v=ZqKJnRwPTQo)
 *   [*Magic* APAC Facebook](https://www.facebook.com/MagicTheGathering.apac/photos/a.684754104926787/4110246462377517/)

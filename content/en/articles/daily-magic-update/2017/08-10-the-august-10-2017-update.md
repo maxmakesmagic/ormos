@@ -58,14 +58,6 @@ archive_source:
   template: drupal
   sha256: 699fb3d6e04d22c5258f33785304b0b4d2953d2f65b8f98d387d362e7e59b491
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/rosenbm/Documents/The%20Beleran%20Files/DAILYMTG/2017%20OP/op_20170810/twitch.tv/magic
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/magic
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -130,7 +122,7 @@ Oh, and Alex Kessler ([@Kesswylie](https://twitter.com/Kesswylie)) has a preview
 
 # What to Watch This Weekend
 
-1.  [Grand Prix Birmingham](/en/events/2017/gpbir17/fact-sheet-grand-prix-birmingham) | twitch.tv/magic | Saturday and Sunday, 2 a.m. PT/5 a.m. ET/9 a.m. UTC
+1.  [Grand Prix Birmingham](/en/events/2017/gpbir17/fact-sheet-grand-prix-birmingham) | [twitch.tv/magic](https://www.twitch.tv/magic) | Saturday and Sunday, 2 a.m. PT/5 a.m. ET/9 a.m. UTC
 
 Doing this a touch early, because time zones. Rich Hagon, Steven Leeming, Neil Rigby, Riley Knight, Simon Görtzen, Marijn Lybaert, and Tobi Henke lead the coverage charge as we return to Modern this weekend. So don't forget to set your alarms for some early morning coverage in the US or some evening coverage in the Asia-Pacific region. Maybe. Does anyone really understand time zones?
 

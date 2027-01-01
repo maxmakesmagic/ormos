@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2015-05-30 03:56:08+00'
   template: drupal
   sha256: 2dc9ca08875da14db836bf649bc283b59aa4d8d6781bac3deb7ffac35bd541e6
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 With just two weeks to go in the VSL regular season, the division into “haves” and “have-nots” has become even more dramatic. At this point the only way for one of the current top 4 (Eric, Luis, Randy, and Chris) to miss the playoffs would be if Randy or Chris goes 0-2 and Steve or Rich goes 2-0. And even if that happens, there would still be a tiebreaker game. There’s still plenty to play for at the top of the standings, however, as all four players are within a game of first and the regular season champion gets a bye all the way into the championship match, with second place receiving a bye into the semis as well.
 
@@ -74,7 +66,7 @@ With just two weeks to go in the VSL regular season, the division into “haves�
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150325190043/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-vintage-super-league-season-2-decklists).
 

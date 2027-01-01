@@ -76,15 +76,7 @@ archive_source:
   captured_at: '2024-05-18 01:56:27+00'
   template: contentful
   sha256: 8b4807092981565527227ae92815eef5009e7ec19c1a922ddb62915feeb70266
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://mtg.bigweb.co.jp/article/preview/MID
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Bigweb
-  occurrences: 1
+render_recovery: []
 ---
 It's time for *Innistrad: Midnight Hunt* previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
@@ -235,7 +227,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 
 *   [Amazonian](https://twitter.com/coL_Amazonian/status/1435660439682179079)
 *   [Bajo](https://twitter.com/bajo/status/1435414956241940486)
-*   Bigweb
+*   [Bigweb](https://web.archive.org/web/20210908093055/https://mtg.bigweb.co.jp/article/preview/MID)
 *   [CEDH Brasil](https://twitter.com/cEDH_Brasil/status/1435636636780531717)
 *   [Cedric Phillips](https://twitter.com/CedricAPhillips/status/1435641580627677190)
 *   [DailyMTG](/en/articles/card-preview/2021/09-08-teferi-who-slows-the-sunset)

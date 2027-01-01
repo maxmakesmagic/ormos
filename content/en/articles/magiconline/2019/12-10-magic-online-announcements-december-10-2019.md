@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2021-11-27 21:40:13+00'
   template: drupal
   sha256: 7ddc31adc8ef8b2093b754de12a8c6724cc9682eace6ecb03d63febd43dc6f1a
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/pepplek/Documents/2019/Week%2050/MTGO/twitch.tv/itsJulian
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/itsJulian
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, December 10, 2019**
 
@@ -204,7 +196,7 @@ Format Championship Dates:
 
 ## Legacy Premier League
 
-[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on twitch.tv/itsJulian. Don't miss LPL on Wednesday at 6 p.m. ET (3 p.m. PT). Head over to the [Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/) page to check out previous results, past videos, decklists, and more.
+[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on [twitch.tv/itsJulian](https://www.twitch.tv/itsJulian). Don't miss LPL on Wednesday at 6 p.m. ET (3 p.m. PT). Head over to the [Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/) page to check out previous results, past videos, decklists, and more.
 
 * * *
 

@@ -235,14 +235,6 @@ render_recovery:
   target: javascript:togglepage('multimedia')
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
-- code: unsupported_link
-  element: a
-  target: htttp://www.wizards.com/sideboard/event.asp?event=worlds2001
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Worlds 2001
-  occurrences: 1
 ---
 <table>&#10;    <tbody><tr>&#10;      <td rowspan="7">&#10;        <img src="https://i.ormos.uk/00/cc/00cc7917efc9c7b5ab807a67a738692c8456df725307dc967d3985b04dabea1a.jpg">&#10;      </td>&#10;      <td>&#10;        <b>Antoine Ruel</b>&#10;      </td>&#10;      <td rowspan="7">Antoine and his brother Olivier are the first siblings to be in the Hall of Fame ... No. 6 in lifetime Pro Points ... Along with Olivier, made first impression on Pro Tour as part of Black Ops ... Four Pro Tour Top 8s including win at Los Angeles 2005 ... 18 Grand Prix Top 8s, including two wins ... Won 2006 <b>Magic</b> Invitational, crafting <a>Ranger of Eos</a> as his prize.</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Class of: <b>2009</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Hometown: <b>Aubervilliers, France</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Debut: <b>Pro Tour–Washington D.C. 1999</b></td>&#10;    </tr>&#10;    <tr>&#10;      <td>Lifetime Pro Points: <b>367</b></td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -265,7 +257,7 @@ It was a special event for the ESPN cameras at [Pro Tour–New York 1999–2000]
 
 "I was expecting to win this one more than the PT. In the semifinals, it was really tough," said Ruel of the televised event. "We were playing against \[Alan\] Comer / \[Brian\] Selden / \[Kurt\] Burgner. Comer did a very bad thing to us, and that added pressure for me. We eventually beat them and then \[Jon\] Finkel / \[Steve\] OMS / \[Dan\] OMS in the finals, thanks to Florent Jeudon, my old teammate, one of the players with the most skills that I have ever met. Without him, Oli and I would probably not be Hall of Famers." 
 
-Antoine would finish in sixth at the [2001 team Pro Tour in New York](https://web.archive.org/web/20140504144931/http://www.wizards.com/sideboard/event.asp?event=ptny01), but his first individual success would also be his first Pro Tour Top 8. At Worlds 2001 Antoine piloted a three-color Nether-Go deck list to a third-place finish at that event and the first of four Pro Tour Top 8s in his career.
+Antoine would finish in sixth at the [2001 team Pro Tour in New York](https://web.archive.org/web/20140504144931/http://www.wizards.com/sideboard/event.asp?event=ptny01), but his first individual success would also be his first Pro Tour Top 8. At [Worlds 2001](/en/articles/event-coverage/undated/2001-world-championships-coverage) Antoine piloted a three-color Nether-Go deck list to a third-place finish at that event and the first of four Pro Tour Top 8s in his career.
 
 Antoine took down a second-place finish at [Pro Tour–San Diego 2004](/en/events/2004/ptsd04/live-coverage-of-2004-pro-tour-san-diego) before finally securing a win at [Pro Tour–Los Angeles](/en/events/2005/ptla05/a-starring-role-for-antoine-ruel) in 2005. He defeated Billy Moreno in the finals of that event, playing a Psychatog list. He had to navigate a shark-infested bracket to get there, defeating future Hall of Famer Tsuyoshi Fujita in the quarters and 2005 Player of the Year Kenji Tsumura in the semifinals. His play against Kenji is widely regarded as some of the finest ever seen on the Sunday stage.
 

@@ -43,14 +43,6 @@ archive_source:
   template: drupal
   sha256: 4351e3121f1cb68d90aeb059515069ebaac87e1ef5227b618cf0938a16e57965
 render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/Downloads/twitch.tv/magic
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/magic
-  occurrences: 1
 - code: broad_content_selector
 ---
 ## Overview
@@ -82,7 +74,7 @@ There is no airport directly within Kyoto. The closest airport to this Pro Tour
 
 ![](https://i.ormos.uk/a3/1b/a31b276dc9a0d35a8f6c857eb7a422b55ba405635e8302f97c5cba582ec8b5af.png)
 
-Follow live streaming video coverage of Pro Tour *Hour of Devastation* on twitch.tv/magic! Coverage begins all three days at 9.a.m. local time. Because of the time zone in which this event takes place, that’s Thursday through Saturday at 5 p.m. PT/8 p.m. ET/12 a.m. UTC. 
+Follow live streaming video coverage of Pro Tour *Hour of Devastation* on [twitch.tv/magic](https://www.twitch.tv/magic)! Coverage begins all three days at 9.a.m. local time. Because of the time zone in which this event takes place, that’s Thursday through Saturday at 5 p.m. PT/8 p.m. ET/12 a.m. UTC. 
 
 ## Player Information
 

@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2024-05-18 01:20:45+00'
   template: contentful
   sha256: a1665c3a6cd3939f6825ec9611a97369ec6147388bf43c5a4f528d2095daf205
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://twitter.com/coL_AliasV/status/1641430586266124288
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Eilidh Lonie
-  occurrences: 1
+render_recovery: []
 ---
 It's time for [*March of the Machine*](https://web.archive.org/web/20230324000000/https://magic.wizards.com/products/march-of-the-machine) previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
@@ -123,7 +115,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Commander Rules Committee](https://mtgcommander.net/index.php/2023/03/31/rc-march-of-the-machine-preview-card/)
 *   [CovertGoBlue](https://www.youtube.com/watch?v=f2XfXgACcHo)
 *   [Dominaria Library](https://www.facebook.com/photo?fbid=590672883113620&set=pcb.590672919780283)
-*   Eilidh Lonie
+*   [Eilidh Lonie](https://twitter.com/coL_AliasV/status/1641430586266124288)
 *   [Eurogamer](https://www.eurogamer.de/magic-the-gathering-diese-2-karten-findet-ihr-in-der-nachsten-erweiterung-exklusiv)
 *   [Gamers Global](https://www.gamersglobal.de/news/250067/magic-the-gathering-marsch-der-maschine-exklusive-karten-preview)
 *   [GamesHub](https://www.gameshub.com/news/news/march-of-the-machine-mtg-magic-the-gathering-card-preview-2611426/)

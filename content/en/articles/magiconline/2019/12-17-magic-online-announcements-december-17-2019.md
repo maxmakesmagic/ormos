@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2021-12-03 18:37:27+00'
   template: drupal
   sha256: e240c55e84b064adb16f05bba6affeb2f7816dc19cf52c3e64964c21834b35fc
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/pepplek/Documents/2019/Week%2051/MTGO/twitch.tv/itsJulian
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/itsJulian
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, December 17, 2019**
 
@@ -189,7 +181,7 @@ For more information about Pioneer, check out [Blake's announcement article](/en
 
 ## Legacy Premier League
 
-[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on twitch.tv/itsJulian. Don't miss the Grand Finals for Season 4 between site host Julian Knab and reigning *Magic* World Champion Javier Dominguez on Wednesday at 6 p.m. ET (3 p.m. PT). Head over to the [Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/) page to check out previous results, past videos, decklists, and more.
+[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on [twitch.tv/itsJulian](https://www.twitch.tv/itsJulian). Don't miss the Grand Finals for Season 4 between site host Julian Knab and reigning *Magic* World Champion Javier Dominguez on Wednesday at 6 p.m. ET (3 p.m. PT). Head over to the [Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/) page to check out previous results, past videos, decklists, and more.
 
 * * *
 

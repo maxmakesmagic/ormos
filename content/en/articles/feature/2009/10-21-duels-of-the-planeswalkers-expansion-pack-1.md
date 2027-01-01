@@ -66,15 +66,7 @@ archive_source:
   captured_at: '2022-05-21 20:00:54+00'
   template: drupal
   sha256: 91f93a2dd7536d9cb4148f6e93c0e51eeb9f2b5a5c50eb2b00ae27f69823c0d0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://%20www.duelsoftheplaneswalkers.com
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - www.duelsoftheplaneswalkers.com
-  occurrences: 1
+render_recovery: []
 ---
 <div class="drop-cap">
 
@@ -134,4 +126,4 @@ Lastly ....
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/feature61a_garruk.jpg)  
 
-The Garruk promotion is still active! Visit **www.duelsoftheplaneswalkers.com** for promotion details, as well as more information about **Duels of the Planeswalkers**.
+The Garruk promotion is still active! Visit [**www.duelsoftheplaneswalkers.com**](https://web.archive.org/web/20091001034709/http://www.wizards.com/magic/digital/DuelsOfThePlaneswalkers.aspx) for promotion details, as well as more information about **Duels of the Planeswalkers**.

@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2022-07-03 17:11:45+00'
   template: drupal
   sha256: a88d5bfc70b1079e8e49f726493d9a67390978cd977ac0791b6fc92ed8be1873
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/pepplek/Documents/2019/Week%2042/MTGO/twitch.tv/itsJulian
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/itsJulian
-  occurrences: 1
+render_recovery: []
 ---
 ***Magic Online*** **Announcements, October 15, 2019**
 
@@ -162,7 +154,7 @@ Redemptions for *War of the Spark* end next week on Monday, October 21. For more
 
 ## Legacy Premier League
 
-[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on twitch.tv/itsJulian. Don't miss Group C's show on Wednesday at 6 p.m. ET (3 p.m. PT).
+[Legacy Premier League](https://itsjulian.com/tag/legacy-premier-league/), Legacy's popular community league, makes its return on [twitch.tv/itsJulian](https://www.twitch.tv/itsJulian). Don't miss Group C's show on Wednesday at 6 p.m. ET (3 p.m. PT).
 
 * * *
 

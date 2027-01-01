@@ -49,15 +49,7 @@ archive_source:
   captured_at: '2022-07-05 16:39:40+00'
   template: drupal
   sha256: 40af357676b3aecb8cebfd333a575fa59e862d896c4804cd7611be47c9a3869f
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: httphttp://gym.ustb.edu.cn/index.php
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - University Science and Technology Beijing Gymnasium
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/3e/f3/3ef37f59bda8902c18e95bb2e3b4c01f9cb436624619c95d5987317088794808.jpg)  
 
@@ -326,7 +318,7 @@ Tournament Organizer: [Play! Events China](http://www.playeventschina.com/)
 
 **Tournament Location**  
 
-University Science and Technology Beijing Gymnasium  
+[University Science and Technology Beijing Gymnasium](https://web.archive.org/web/20140628221510/http://gym.ustb.edu.cn/index.php)\
 30 Xueyuan Rd.  
  Haidian District 100083  
  Beijing, China  

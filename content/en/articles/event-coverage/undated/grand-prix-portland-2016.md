@@ -51,14 +51,6 @@ render_recovery:
   - See more
   - show more articles
   occurrences: 3
-- code: unsupported_link
-  element: a
-  target: file:///C:/Users/toleb/AppData/Local/Microsoft/Windows/Temporary%20Internet%20Files/Content.Outlook/71ZFFH4T/twitch.tv/magic
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - twitch.tv/magic
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -234,7 +226,7 @@ Though over at Grand Prix Rimini, it seems that Blue-Red Fevered Burn was the ta
 
 Will these four forge through and convert to Top 8 finishes? We’ll have to wait and see.
 
-Tomorrow starts bright and early at 9am PDT at twitch.tv/magic. See you then!
+Tomorrow starts bright and early at 9am PDT at [twitch.tv/magic](https://www.twitch.tv/magic). See you then!
 
 [Article](/en/events/2016/gppor16/closing-the-first-day-the-undefeated-players)
 

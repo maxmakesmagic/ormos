@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2022-08-11 07:51:16+00'
   template: drupal
   sha256: 8d5d9718863e4a55297f24e78259fcedc03d614a76a592174387ad8a14093b19
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://www.crownhotel.com.au%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - Website
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/ac/80/ac80e821909e2784b004cf66fa414d7d01ab2d5f420fcbe1d8305adf8c246ff8.jpg)**Information**
 
@@ -282,7 +274,7 @@ Fox Studios is located a mere 15-minute drive from the heart of Sydney so the ac
  Surry Hills NSW 2010  
  Ph: (02) 9699 3460  
  Fax: (02) 9318 1299  
-Website  
+[Website](https://web.archive.org/web/20100215082252/http://www.crownhotel.com.au/)\
  Email: <a href="mailto:" data-archived-email="info@crownhotel.com.au">info@crownhotel.com.au</a>
 
 **Meriton Moore Park/Waterloo**  

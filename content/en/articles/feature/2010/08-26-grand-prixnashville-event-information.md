@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2022-01-17 10:31:19+00'
   template: drupal
   sha256: 8c25039030099d3ae8bd7c5192f08b6beadfbb66a8d4c9f57281da0aec0aa131
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://www.tnlg.net%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - www.tnlg.net
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/16/68/16680ca514219c50d5a811a9adf5c99e4e13d1b1ef9b6d198a4a89b315ec5790.jpg)**Information**
 
@@ -316,7 +308,7 @@ Grand Prix–Nashville is being held at the Gaylord Hotel and Convention Center.
 ### Contact Information
 
 Tournament Organizer: The Next Level Games  
- Web site: www.tnlg.net  
+ Web site: [www.tnlg.net](https://web.archive.org/web/20111005154620/http://www.tnlg.net/)\
  Email: <a href="mailto:" data-archived-email="%20sales@thenextlevelgames.com%20">sales@thenextlevelgames.com</a>
 
 **Venue Address**

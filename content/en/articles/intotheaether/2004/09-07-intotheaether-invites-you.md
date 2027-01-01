@@ -68,14 +68,6 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 6
-- code: unsupported_link
-  element: a
-  target: C:%5CProgram%20Files%5CWizards%20of%20the%20Coast%5CMagic%20Online%5Cwebhelp%5Cleague_prizes.htm
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - here
-  occurrences: 1
 ---
 <div class="drop-cap">
 
@@ -151,7 +143,7 @@ Also as a reminder, here was my eventual decklist from last week:
 
 Some folks have written to tell me that, based on my cardpool, red/blue is a better idea than red/white. That may be so, but I tried it out for two games and didn't like it. Color me stubborn, I guess.
 
-In any case, it's comforting to know that as long as I play my five matches for the week I'm pretty much guaranteed a prize from this League experience. The prize structure for Sealed Leagues ranges from nine booster packs of each set (*Mirrodin*, *Darksteel*, *Fifth Dawn*) for first, all the way down to one Fifth Dawn booster for places sixty-five through one-hundred-twenty-eight. If you've got ***Magic** Online* installed, go here to see the full prize breakdown. The fact that prizes dive so deep into the standings is one of the things I like about League play. Even if I've had a pretty mediocre win-loss percentage, it's nice to get a pat on the back for a month of dedicated games.
+In any case, it's comforting to know that as long as I play my five matches for the week I'm pretty much guaranteed a prize from this League experience. The prize structure for Sealed Leagues ranges from nine booster packs of each set (*Mirrodin*, *Darksteel*, *Fifth Dawn*) for first, all the way down to one Fifth Dawn booster for places sixty-five through one-hundred-twenty-eight. If you've got ***Magic** Online* installed, go [here](#mtgo-league-prizes) to see the full prize breakdown. The fact that prizes dive so deep into the standings is one of the things I like about League play. Even if I've had a pretty mediocre win-loss percentage, it's nice to get a pat on the back for a month of dedicated games.
 
 In the final week of the League, as you've probably guessed from my first two articles, everyone opens a Fifth Dawn booster to add to their now-impressive cardpool. Once again, I'm hanging my hopes on good red, white, equipment, and artifact creature cards. At the very least, I'm hoping for a pack more like the second week than the third. Dang you, *Darksteel*!
 
@@ -607,3 +599,40 @@ For those people who've written to ask if I'll be running Deck Challenges as I d
 Here's hoping for a fun week,
 
 -j
+
+<div class="archive-note">
+
+The original link opened `league_prizes.htm` on the reader’s computer. We recovered the text from the [2005 Magic Online disc](https://archive.org/details/Magic_The_Gathering_Core_Game_Magic_the_Gathering_Online_Wizards_of_the_Coast_20).
+
+<details>
+<summary>Read the help file</summary>
+<div id="mtgo-league-prizes">
+<h3>League Prizes</h3>
+<p>Players receive a number of booster packs as prizes at the conclusion of most leagues.</p>
+<p>The tables below show how many boosters are awarded to players. For leagues that include cards from two sets, the numbers given are in the format: Set 1/Set 2. For leagues that include cards from three sets, the numbers given are in the format: Set 1/Set 2/Set 3.</p>
+<table>
+<thead>
+<tr><th scope="col" rowspan="2"><small>Final Standing</small></th><th scope="colgroup" colspan="3">8-256 Players</th></tr>
+<tr><th scope="col"><small>Single Set</small></th><th scope="col"><small>Two Sets</small></th><th scope="col"><small>Three Sets</small></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">1st</th><td>27</td><td>18/9</td><td>9/9/9</td></tr>
+<tr><th scope="row">2nd</th><td>21</td><td>14/7</td><td>7/7/7</td></tr>
+<tr><th scope="row">3rd</th><td>15</td><td>10/5</td><td>5/5/5</td></tr>
+<tr><th scope="row">4th</th><td>15</td><td>10/5</td><td>5/5/5</td></tr>
+<tr><th scope="row">5th</th><td>9</td><td>6/3</td><td>3/3/3</td></tr>
+<tr><th scope="row">6th</th><td>9</td><td>6/3</td><td>3/3/3</td></tr>
+<tr><th scope="row">7th</th><td>9</td><td>6/3</td><td>3/3/3</td></tr>
+<tr><th scope="row">8th</th><td>9</td><td>6/3</td><td>3/3/3</td></tr>
+<tr><th scope="row">9th-16th</th><td>6</td><td>4/2</td><td>2/2/2</td></tr>
+<tr><th scope="row">17th-32nd</th><td>3</td><td>2/1</td><td>1/1/1</td></tr>
+<tr><th scope="row">33rd-64th</th><td>2</td><td>1/1</td><td>0/1/1</td></tr>
+<tr><th scope="row">65th-128th</th><td>1</td><td>0/1</td><td>0/0/1</td></tr>
+<tr><th scope="row">129th-256th</th><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<p>™ &amp; © 2002 Wizards of the Coast, Inc.</p>
+</div>
+</details>
+
+</div>

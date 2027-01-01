@@ -49,15 +49,7 @@ archive_source:
   captured_at: '2022-01-28 20:51:05+00'
   template: drupal
   sha256: cccb6b2c4718b1f4f032a0ad3e9555ba3661b5204beea016b8d0ed75b6b0fd26
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://www.legionevents.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - www.legionevents.com
-  occurrences: 1
+render_recovery: []
 ---
 ![](https://i.ormos.uk/e3/cc/e3cce674f639c44455c7c0566720ad247be6dea5d58c1be8167218d5366a75c6.jpg)  
 
@@ -223,7 +215,7 @@ Byes earned through Planeswalker Points are calculated using the Planeswalker Po
 
 Side Events
 
-Along with the main event, there are additional side-event tournaments to play in at a Grand Prix. Listed below are the side events offered at all Grand Prix on Friday, Saturday, and Sunday. Additional events and a full schedule can be found on the www.legionevents.com website. All side events (except casual events) will have a Planeswalker Points multiplier of 3x. 
+Along with the main event, there are additional side-event tournaments to play in at a Grand Prix. Listed below are the side events offered at all Grand Prix on Friday, Saturday, and Sunday. Additional events and a full schedule can be found on the [www.legionevents.com](https://web.archive.org/web/20140102131746/http://legionevents.com/) website. All side events (except casual events) will have a Planeswalker Points multiplier of 3x.
 
 **Friday**  
 **Last-Chance Trials**  

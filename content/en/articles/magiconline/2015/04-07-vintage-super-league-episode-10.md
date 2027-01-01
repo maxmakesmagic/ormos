@@ -58,15 +58,7 @@ archive_source:
   captured_at: '2016-03-26 06:22:56+00'
   template: drupal
   sha256: 42dfd3ceb6662857c4bcb30b7c80fcf4bfc2ef2d9e2606cac6a14645e0b58a21
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://vintagesuperleague.com%20
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - here
-  occurrences: 1
+render_recovery: []
 ---
 The regular season ended last week and once all the dust finally settled there was a clean cut for last place, a clean cut for first place, and just one tie that needs to be resolved: Eric Froehlich and Luis Scott-Vargas tied for 2nd at 6-3. But only one of them can get the bye into the semi-finals.
 
@@ -74,7 +66,7 @@ The regular season ended last week and once all the dust finally settled there w
 
 Watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/wizardsmtg/playlists).
 
-Read more about Vintage Super League here.
+Read more about Vintage Super League [here](https://web.archive.org/web/20150404035814/http://vintagesuperleague.com/).
 
 View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-vintage-super-league-season-2-decklists).
 

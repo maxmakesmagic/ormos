@@ -76,15 +76,7 @@ archive_source:
   captured_at: '2022-07-01 17:48:43+00'
   template: drupal
   sha256: c9f5314c7085ec59fc5fa0cf227c8b64a4a115711a85ae6595509b1a99bc2685
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://www.youtube.com/shorts/DsjFPSaRQvE
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - Jake and Joel are Magic
-  occurrences: 1
+render_recovery: []
 ---
 [*Double Masters 2022*](https://web.archive.org/web/20220613000000/https://magic.wizards.com/en/products/double-masters-2022) is coming! For our readers and preview seekers, we've created this handy guide to preview season.
 
@@ -177,7 +169,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Estação Magic](https://www.youtube.com/watch?v=iSUOhXBY9cM)
 *   [Good Games Australia](https://www.goodgames.com.au/articles/magic-the-gathering/double-masters-2022-spoiler/)
 *   [Good Morning *Magic*](https://www.youtube.com/watch?v=CCcRlLJ_tTc)
-*   Jake and Joel are Magic
+*   [Jake and Joel are Magic](https://www.youtube.com/shorts/DsjFPSaRQvE)
 *   [Il Masella](https://www.twitch.tv/videos/1508848809?t=00h52m00s)
 *   [*Magic: The Gathering* Japanese Facebook](https://www.facebook.com/MagicTheGathering.jp/photos/a.444490222235319/7891320704218863/)
 *   [Mani Davoudi](https://twitter.com/Zapgaze/status/1538760476477100033)

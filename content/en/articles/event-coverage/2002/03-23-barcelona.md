@@ -41,17 +41,9 @@ archive_source:
   captured_at: '2022-08-08 14:23:20+00'
   template: drupal
   sha256: dfc144da99441a75d69af9f3ec7f102bc4088faa2e0816856556ee37424dce3e
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: http://%20travel.roughguides.com
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - travel.roughguides.com
-  occurrences: 1
+render_recovery: []
 ---
-*From travel.roughguides.com*
+*From [travel.roughguides.com](https://web.archive.org/web/20020326175314/http://travel.roughguides.com/)*
 
 ![](https://i.ormos.uk/64/e8/64e8bfaaaf828885f6bec9667a36a4319023203cc43a4ac23ac0c3c935b01566.jpg)
 

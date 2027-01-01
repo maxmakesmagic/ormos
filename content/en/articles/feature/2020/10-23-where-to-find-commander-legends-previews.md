@@ -66,23 +66,7 @@ archive_source:
   captured_at: '2022-05-21 13:34:27+00'
   template: drupal
   sha256: 5968465625ee32067d81e34de3bdfad01976a9a6ddc5b68e26289c876e03010d
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: https://Commander%20Legends%20Preview%20Card:%20Krark,%20the%20Thumbless!%20Let's%20Talk%20Partner%20%7C%20Good%20Morning%20Magic
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - Good Morning Magic
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: https://Commander%20Legends%20Free%20Preview%20Cards!
-  reason: The archived link could not be resolved as a web address. The preview kept
-    its text.
-  labels:
-  - MTG Muddstah
-  occurrences: 1
+render_recovery: []
 ---
 *Commander Legends* previews are almost upon us!
 
@@ -108,7 +92,7 @@ So bookmark this page and check back regularly for all the latest previews from 
 *   [DailyMTG](/en/articles/feature/2020/10-26-commander-legends-mechanics)
 *   [Diário Planinauta](https://www.youtube.com/watch?v=EbsqHi0FmB0)
 *   [Forbes](https://www.forbes.com/sites/joeparlock/2020/10/26/exclusive-take-a-look-at-six-cards-from-the-new-magic-the-gathering-set-commander-legends/#78396d48606d)
-*   Good Morning*Magic*
+*   [Good Morning*Magic*](https://www.youtube.com/watch?v=7nh4QgPuZ5Q)
 *   [Making*Magic*](/en/articles/makingmagic/2020/10-26-your-wish-is-my-commander-legends-part-1)
 *   [Santos Vella](https://www.twitch.tv/videos/782347940)
 *   [StarCityGames](https://articles.starcitygames.com/?post_type=news&p=70545&_ga=2.260888525.1356248140.1603726962-1697417567.1591208660)
@@ -176,7 +160,7 @@ So bookmark this page and check back regularly for all the latest previews from 
 *   [InfiniTokens](https://twitter.com/infinitokens/status/1322176438666170368)
 *   [Jessie James](https://www.youtube.com/watch?v=EMh4d4ytTEk)
 *   [MTG Brazil YouTube Channel](https://www.youtube.com/watch?v=l9RFpcCWMmU)
-*   MTG Muddstah
+*   [MTG Muddstah](https://www.youtube.com/watch?v=yUCSCUWFHCA)
 *   [Romuald Fons](https://twitter.com/RomualdFons/status/1322128692643045376)
 
 **October 31**

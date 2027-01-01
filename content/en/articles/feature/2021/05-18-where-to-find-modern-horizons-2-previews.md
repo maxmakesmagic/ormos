@@ -84,15 +84,7 @@ archive_source:
   captured_at: '2022-08-15 19:40:07+00'
   template: drupal
   sha256: d33a1d5facd8fb8191bdcc1859eb2d773637eb1f9c63cbf1bca852b30d2bd3a2
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: hhttps://twitter.com/Bestmarmotte/status/1399275202916323332
-  reason: The archived link uses a URL scheme outside HTTP and HTTPS. The preview
-    kept its text.
-  labels:
-  - BestMarmotte
-  occurrences: 1
+render_recovery: []
 ---
 It's time for *Modern Horizons 2* previews! To help our readers and preview seekers, we've created this handy guide to preview season.
 
@@ -277,7 +269,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *Live Previews*
 
 *   [APAC English Facebook](https://www.facebook.com/MagicTheGathering.apac/photos/a.684754104926787/4027425350659629/)
-*   BestMarmotte, plus [here](https://twitter.com/Bestmarmotte/status/1399274699473969153) and [here](https://twitter.com/Bestmarmotte/status/1399274454065324035)
+*   [BestMarmotte](https://twitter.com/Bestmarmotte/status/1399275202916323332), plus [here](https://twitter.com/Bestmarmotte/status/1399274699473969153) and [here](https://twitter.com/Bestmarmotte/status/1399274454065324035)
 *   [Corey Baumeister](https://twitter.com/CoreyBaumeister/status/1399464599854923776)
 *   [Cultic Cube](https://www.youtube.com/watch?v=eQcHucynozw)
 *   [Fizzy Games & Hobby Store](https://www.fizzyhobbystore.com/article/read/212#English%20Article)
