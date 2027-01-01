@@ -74,14 +74,6 @@ archive_source:
   captured_at: '2022-06-26 00:15:17+00'
   template: drupal
   sha256: a696451707df339987f10e0da87a3009ada8af89fa22e57c2e8831d54068e470
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Maraxus_of_Keld
-  - Benalish_Missionary
-  occurrences: 2
 ---
 ![](https://i.ormos.uk/0b/8a/0b8ac339bab6b5879ba9fb24ddd686f9732a8bbf4718c7a164c1d771b5ee318e.jpg)
 
@@ -157,7 +149,7 @@ With a cry of surprise, Starke sat up suddenly in his bunk, groping blindly in t
 
 "Your life," the figure in the dark rumbled.
 
-[](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maraxus%2Bof%2BKeld)
+[<img class="archive-float-right" src="https://i.ormos.uk/d5/ce/d5ce43b74ee2cab402c05128dd3225b6857bc27f040e97f725ecc4cba63c8953.jpg" width="300" height="242" alt="Maraxus of Keld">](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maraxus%2Bof%2BKeld)
 
 "Maraxus?" Starke twisted in his sheets, working his feet free from the restrictive coverings. His fear, creeping across his skin like a fever, paused for a heartbeat. "How did you get here?"
 
@@ -199,7 +191,7 @@ Gerrard could hear the Talruum roar even from the far end of the docks.
 
 "Uh oh," Gerrard murmured, and broke into a run.
 
-[](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Benalish%2BMissionary)
+[<img class="archive-float-right" src="https://i.ormos.uk/99/45/99452cda3c2af88e70d630113fee806eb2ed8dde90b487abe089156231775533.jpg" width="300" height="242" alt="Benalish Missionary">](https://web.archive.org/web/20071203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Benalish%2BMissionary)
 
 A crowd had already gathered around the raging minotaur and the balding middle-aged missionary of the Church of Angelfire before him. The missionary faced the minotaur bravely, even as the Talruum swelled to his full height. Gerrard brushed through the crowd to the minotaur's side.
 
@@ -312,3 +304,9 @@ Sisay swung once with her blade as the hands clawed around her, and then she was
 Starke shivered as he put Volrath's abduction note on the table with Sisay's ring. This would draw Gerrard, he was sure, but he could not afford to stay and find out. He already knew that Volrath and Maraxus would not give him back his daughter, not even as a reward for this treachery. Shivering again, he turned and fled the room. Once on deck, he slipped easily over the side and down the rope ladder to the ground below. Without another look over his shoulder, he disappeared into the night, away from Maraxus and away from the *Weatherlight*.
 
 The following morning, the *Weatherlight*, without Sisay aboard, set sail for Benalia.
+
+<div class="archive-note">
+
+We couldn’t find the original image files for [Maraxus of Keld](https://scryfall.com/card/wth/111/maraxus-of-keld) and [Benalish Missionary](https://scryfall.com/card/wth/10/benalish-missionary). The illustrations here come from Scryfall’s card scans.
+
+</div>

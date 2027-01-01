@@ -82,17 +82,10 @@ archive_source:
   captured_at: '2022-01-17 11:19:19+00'
   template: drupal
   sha256: 128db3ca5b431f9d910541ff108abf0529623e6479da577a1d7d8f42e67efc72
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Merchant_Scroll
-  occurrences: 1
 ---
 <div class="drop-cap">
 
-[](https://web.archive.org/web/20071211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merchant%2BScroll)This is my fortieth article writing for **magicthegathering.com**. It also follows on the footsteps of [Worlds](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2) and the beginning of a new season. I feel like this article should be something epic. In honour of the now demised Online Tech column and its mastermind, Frank Karsten, I will endeavour to bring you "the list". Well, technically not *the* list, although if I have time I will add that at the bottom of the article. I will bring you a list of picks for each of the five tribes I've had the most success with and a brief summation of what to look out for with each one. I focus on these tribes because they alter the pick order of cards enough to justify their own list. Elementals drive the entire list screwy as it is completely dependant on which crazy cards you pick up to splash. For today, I will look at Merfolk and Elves. 
+[<img class="archive-float-right" src="https://i.ormos.uk/b4/1c/b41cb3cbb8d677c49647842fcc9a472f092d4e019f5817bfd3b6cf23d9201fa9.jpg" width="300" height="220" alt="Merchant Scroll">](https://web.archive.org/web/20071211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merchant%2BScroll)This is my fortieth article writing for **magicthegathering.com**. It also follows on the footsteps of [Worlds](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2) and the beginning of a new season. I feel like this article should be something epic. In honour of the now demised Online Tech column and its mastermind, Frank Karsten, I will endeavour to bring you "the list". Well, technically not *the* list, although if I have time I will add that at the bottom of the article. I will bring you a list of picks for each of the five tribes I've had the most success with and a brief summation of what to look out for with each one. I focus on these tribes because they alter the pick order of cards enough to justify their own list. Elementals drive the entire list screwy as it is completely dependant on which crazy cards you pick up to splash. For today, I will look at Merfolk and Elves.
 
 </div>
 
@@ -297,3 +290,9 @@ These lists will hopefully answer several questions as to complicated picks and 
 Hope this all helps,
 
 Q
+
+<div class="archive-note">
+
+We couldn’t find the original image file for [Merchant Scroll](https://scryfall.com/card/8ed/91/merchant-scroll). The illustration here comes from Scryfall’s card scan.
+
+</div>

@@ -57,14 +57,6 @@ archive_source:
   captured_at: '2024-05-18 04:13:35+00'
   template: contentful
   sha256: 990812fb6108f0490c55a5eb7fdebb63cec981f6fe7b51c826c0bc0ef628f127
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Abduction
-  - Desperate_Gambit
-  occurrences: 2
 ---
 ![Torrent](https://i.ormos.uk/e2/ee/e2eea73bc92909e40f0e4223cf08eaf2bb8d1d61ed143a87c6276cba693b8cf2.jpg)
 
@@ -94,7 +86,7 @@ In two days, everything had gone wrong. Sisay had not been the savior he had hop
 
 </div>
 
-[](https://web.archive.org/web/20070212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abduction)
+[<img class="archive-float-right" src="https://i.ormos.uk/67/3b/673bff26ef15801ab670d27ae929763ebe89aeaf2965fc1eed402c95660e3941.jpg" width="300" height="242" alt="Abduction">](https://scryfall.com/card/wth/30/abduction)
 
 And then came Maraxus, Volrath's mercenary and the deal that Starke had been forced to make to save his own skin. They had taken Sisay—and Starke had helped them. By taking Sisay prisoner, Starke argued to his would-be executioners, they might lure their real enemy, Gerrard, out into the open. And surely, Starke had thought, such a plot would merit his daughter's freedom.
 
@@ -212,7 +204,7 @@ Maraxus watched the minotaur and the nobleman as they pulled themselves to the s
 
 "I've heard that before." Gerrard raised his sword's point until it was aimed directly at Maraxus's broad chest. "Starke told me all about your secret—that you draw your strength from whatever's around you, whoever's near. Look around. You're alone."
 
-[](https://web.archive.org/web/20070212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Desperate%2BGambit)
+[<img class="archive-float-right" src="https://i.ormos.uk/4d/db/4ddbe29c4d9d44b5147935629e04c7519ab69f2941935f92974d45de96fcf529.jpg" width="300" height="240" alt="Desperate Gambit">](https://web.archive.org/web/20070212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Desperate%2BGambit)
 
 "There is still you." Maraxus swung a vicious but inelegant blow at Gerrard's head, a decapitating strike if not for its sloppiness. Gerrard backpedaled, sword in parry position, and waited for Maraxus to close again. When he did, Gerrard stabbed at his belly. The warlord deflected the blow but the tip touched high and cut him just the same. Blood running down his chest, Maraxus batted his enemy's thinner blade aside, slashing twice across Gerrard's middle. The first blow nicked Gerrard's chest; the second neatly sliced open his shirt sleeve and cut a great gash across his upper arm. Sidestepping Maraxus's next swing, Gerrard landed a clean cut across the warlord's sword arm. Maraxus hesitated, surprised, and the strength seemed to go out of his body. He sagged as if worn from a long march.
 
@@ -253,3 +245,9 @@ Starke sighed as if insulted, amused, and tired all at once. The last scheme was
 Gerrard looked up as the *Weatherlight* drew closer. "I have no reason at all to trust you, Starke. But I need you to get us to Rath. So if you help us, we'll help you—but we'll know where you are and what you're doing every moment. *I'll* know."
 
 Starke nodded as if in complete agreement.
+
+<div class="archive-note">
+
+We couldn’t find the original image file for [Abduction](https://scryfall.com/card/wth/30/abduction). The illustration here comes from Scryfall’s card scan. The illustration of Desperate Gambit comes from [Weatherlight Two-Steppers](/en/articles/arcana/2007/12-05-weatherlight-two-steppers).
+
+</div>
