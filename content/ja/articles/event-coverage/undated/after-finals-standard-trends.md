@@ -356,6 +356,11 @@ render_recovery:
 ![](https://i.ormos.uk/be/13/be130454ebd4052e5b131f64c494e1ae0ebd78187d6db1faace61999f8d2f292.jpg)このデッキのコンセプトは、 《最後の儀式/Last Rites(OD)》と墓地再利用。 3 ターン目にこのカードをキャストし、《獣群の呼び声/Call of the Herd(OD)》や《ワームの咆哮/Roar of the Wurm(OD)》を捨てればそれだけでコンボとなる。相手の手札から除去やバウンス呪文を取り除いたあとでフラッシュバックすれば、相手は抵抗する手段を持たない。  
  もう一つのコンボカードは、《占骨術/Skeletal Scrying(OD)》。《最後の儀式/Last Rites》で大量のカードを捨てるときに、《占骨術/Skeletal Scrying》だけを手札に残しておけば、次のターンに大量のカードを補充することができる。
 
+<figure class="archive-missing-image-left">
+  <img src="/assets/missing-image.svg" width="40" height="32" alt="">
+  <figcaption>画像未収録</figcaption>
+</figure>
+
 6 / 6 クリーチャーを 7 ～ 11 体も生み出せるデッキなので、赤緑系のデッキに対しては相性がいいと思われるが、青系デッキに対してはどうなのだろう。クリーチャーのほとんどがトークンであることを考えると、バウンススペルがかなりきつそうだ。 8 枚の手札破壊をどれだけ引けるかが、勝負の分かれ目になるのかもしれない。
 
 ちなみに、岡本尋、塩津龍馬の両名がこのデッキを改良して、サンディエゴのマスターズ・ゲートウェイに参加している。

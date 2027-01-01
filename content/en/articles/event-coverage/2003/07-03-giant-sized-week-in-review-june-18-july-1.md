@@ -1291,6 +1291,11 @@ Say it Ain’t So Kats! As reported in Toby Wachter’s Japanese Nationals [summ
 
 Don’t go into the light, Katsuhiro! We need you! Breathe! Breathe!
 
+<figure class="archive-missing-image-right">
+  <img src="/assets/missing-image.svg" width="40" height="32" alt="">
+  <figcaption>Image unavailable</figcaption>
+</figure>
+
 A Sorry! State of Affairs: At the weekend before last’s Canadian Nationals, Josh Bennett hosted a prison-rules Sorry! tournament featuring many of Canada’s premier **Magic** internet writers. A self proclaimed Sorry! master, Josh offered to take all comers in a do-or-die match. In the end, he managed to defend his title, but not without a few extremely close calls. Expect a summary of the exciting game from Bennett on Starcitygames.com later this week.
 
 **Et Tu Budde?** It seems recently there’s been a backlash against the Cunningham Camp, with hate-articles on StarCityGames, and Misetings.com. Now, the mean-spirited jibes have reached Sideboard.com, with the opening sentence of Kai’s latest article: “Jeff Cunningham wrote that I was going to post the decklists from Italy Nationals. Well, I didn't really plan to do that, but as Jeff already has enough work to clean up the “few” errors in his Week in Review, I'll just go ahead and save him some of that time.” 

@@ -75,6 +75,7 @@ SITE_ASSETS = (
     "crossword.css",
     "word-puzzle.js",
     "image-map.js",
+    "missing-image.svg",
     "crossword.js",
     "acrostic.js",
     "ormos-home-preview.png",

@@ -309,8 +309,20 @@ h3 { font-size: 1.33rem; }
 .article-body:has(.archive-float-left, .archive-float-right) :is(h2, h3, hr),
 .article-body p:has(.archive-float-left, .archive-float-right) { clear: both; }
 .article-body :is(.archive-float-left, .archive-float-right) { max-width: 43%; }
-.archive-float-left { float: left; margin: .2rem .85rem .5rem 0; }
-.archive-float-right { float: right; margin: .2rem 0 .5rem .85rem; }
+.archive-float-left, figure.archive-missing-image-left { float: left; margin: .2rem .85rem .5rem 0; }
+.archive-float-right, figure.archive-missing-image-right { float: right; margin: .2rem 0 .5rem .85rem; }
+.article-body :is(.archive-missing-image-left, .archive-missing-image-right) {
+  display: grid;
+  justify-items: center;
+  gap: .4rem;
+  width: min(10rem, 43%);
+  padding: 1rem .5rem;
+  background: #f2ede3;
+  border: 1px dashed var(--line);
+  color: var(--muted);
+  font: .875rem/1.4 var(--sans);
+  text-align: center;
+}
 /* Keep each Tempest nameplate beside its portrait. */
 .article-body span > .archive-float-left + img { max-width: calc(57% - 1rem); }
 /* Visions places illustrations on both sides of the same passage. */

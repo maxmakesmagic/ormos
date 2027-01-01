@@ -5,6 +5,7 @@ from textwrap import dedent
 
 from ormos.content import ArticleSource, Document, render_body
 from ormos.html import PUBLIC_ARCHIVE_ORIGIN, render_page
+from ormos.sqlite_search import page_text
 
 
 def test_article_audio_player() -> None:
@@ -165,6 +166,32 @@ def test_illustrated_links_and_wrapped_images() -> None:
     assert 'alt="Mana"> Cost' in html
     assert "unrelated" not in html
     assert "display:none" not in html
+
+
+def test_missing_image_captions_stay_out_of_search(tmp_path: Path) -> None:
+    """Show the placeholder in the article without changing the searchable text."""
+    document = Document.read(
+        {
+            "id": "coverage",
+            "kind": "article",
+            "path": "/en/articles/feature/2003/coverage",
+            "title": "Coverage",
+        }
+    )
+    article = tmp_path / "index.html"
+    article.write_text(ArticleSource(document, "The finals.").render())
+    expected = page_text(article)
+    for side, caption in (("left", "画像未収録"), ("right", "Image unavailable")):
+        body = (
+            f'<figure class="archive-missing-image-{side}">'
+            '<img src="/assets/missing-image.svg" alt="">'
+            f"<figcaption>{caption}</figcaption></figure>\n\nThe finals."
+        )
+        page = ArticleSource(document, body).render()
+        assert f'class="archive-missing-image-{side}"' in page
+        assert f"<figcaption>{caption}</figcaption>" in page
+        article.write_text(page)
+        assert page_text(article) == expected
 
 
 def test_illustrated_story_preserves_the_sidebar_and_renders_markdown() -> None:
