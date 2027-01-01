@@ -49,11 +49,6 @@ archive_source:
   captured_at: '2022-01-21 08:08:14+00'
   template: drupal
   sha256: 744634491b1ba1a6ecee4503a93f0e476cb3d482faef04234ab57da6d11268dc
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In some ways, it almost feels a bit early for this match. Like pitting the Yankees versus the Red Sox in the divisional round, or Manchester City and Bayern Munich meeting in the first knockout round of the UEFA cup. It would have been a fitting championship match, a clash of titans.
 
@@ -118,6 +113,8 @@ Things started so well for the Slovaks...
 Floch managed Oliver's early plays with a [Bile Blight](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), then stole [Chandra, Pyromaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) out of Oliver's grip with [Thoughtseize](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). He had an opportunity to take [Jeskai Ascendancy](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), but declined—a decision which would prove fateful.
 
 However, Floch was still in excellent shape to start. [Dissolve](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) handled [Goblin Rabblemaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), and a pair of [Dismal Backwater](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Backwater) plus a [Radiant Fountain](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Fountain) kept his lift total high. It was, in essence, exactly how Floch wanted the match to start.
+
+![Oliver and Ivan Floch in the World Magic Cup quarterfinals](https://i.ormos.uk/fb/48/fb48ae0a8abf1863acbf1add0cb65ffd54de9ff8e26a0dc8f90450a1f15afde4.jpg)
 
 *Oliver and his team knew his match-up against Slovak juggernaut Ivan Floch was going to be an uphill battle.* 
 

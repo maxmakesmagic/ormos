@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 15:45:40+00'
   template: drupal
   sha256: 69fd5da1803db1ad2d86cc07e9634233c1d0e4bc3bb0c837f103fe9dc808b018
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4TbfRXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjEzIDA4OjAwO…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 These two—Frenchman Pierre Dagen and Croatia's Vjeran Horvat—had made it this far without a loss, but one of them would surely lose now. Dagen could boast three previous Grand Prix Top 8s, including a finals appearance just two weeks ago, whereas Horvat's major accomplishment so far was winning a Modern Grand Prix in Prague earlier this year.
 
@@ -63,6 +57,8 @@ Back then, Horvat had been playing a blue-white-red aggro-control deck featuring
 **Game 1**
 
 The match began with Dagen cycling through some cards via [Peek](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peek), [Thought Scour](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour), and [Izzet Charm](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm) discarding [Fatestitcher](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher). When Horvat made his first move and cast [Snapcaster Mage](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) at the end of Dagen's third turn, Dagen even increased his card selecting and resolved [Dig Through Time](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time).
+
+![Pierre Dagen and Vjeran Horvat’s round five match](https://i.ormos.uk/30/12/3012803409429707870d3447199d02b4779534d2af17afb5aafadbc392a92f3a.jpg)
 
 Unsatisfied with the development of the game so far, Horvat finally decided to get something done on his turn four: he played [Celestial Colonnade](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) and tapped out for [Geist of Saint Traft](https://web.archive.org/web/20141213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). Now it was all in Dagen's hand. If Dagen had the combo, all would be lost for Horvat, but if Horvat would be able to untap with 8 power worth of attackers, things would quickly go downhill for Dagen.
 

@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 14:43:12+00'
   template: drupal
   sha256: b4b5a5826b280ba6060e5ea27a9fd9e4532593d7a5808ca92768e36b5eabe3d3
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4TjJRXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjE0IDAzOjIzO…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 Going into the tournament, these two players already had two Grand Prix Top 8s their name each, now they were looking to add a third to their résumé. With two wins so far, neither one was in immediate danger of being eliminated from Top 8 contention yet, though even a single loss today could spell trouble for such ambitious plans.
 
@@ -63,6 +57,8 @@ Mayer was playing Affinity with Chalice of the Void main deck; Boussaud had brou
 **Game 1**
 
 Mayer started with a pair of Memnites, Ornithopter, Springleaf Drum, and Chalice of the Void (X=1) all on the first two turns. At that point, Boussaud had only summoned one Martyr of Sands and he wouldn't be resolving anymore.
+
+![Round twelve at Grand Prix Milan, Eliott Boussaud vs. Manuel Mayer](https://i.ormos.uk/32/ab/32ab291ba0fa5ab847f7eaa68c70155e787a8e46fa5598274c3b3ebda5cd20f9.jpg)
 
 What Mayer didn't have was a reasonable offense yet, but he soon changed that with Master of etherium and Etched Champion. He attacked, had his Master blocked, and then saw Boussaud's hand via Martyr of Sands. What he saw included two copies of Wrath of God. "Well, that's unfortunate."
 

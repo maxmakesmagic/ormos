@@ -58,13 +58,6 @@ archive_source:
   captured_at: '2024-05-18 01:25:54+00'
   template: contentful
   sha256: facd5ae20ea75a2d7a50fc97bb4bc005e8bf05ffa370544c9b749067d1a49bc4
-render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  labels:
-  - Forgehammer Centurion
-  occurrences: 1
 ---
 Document last modified January 23, 2023 
 
@@ -715,6 +708,8 @@ General Proliferate Notes:
 *   If a permanent has {X} in its mana cost, X is 0 when determining its mana value.
 
 * * *
+
+<img src="https://i.ormos.uk/3f/3f/3f3fc6adf3f23a560522fcf7e41a5bb13bb1bbbfe5c32d380167e62f1135d4b2.png" alt="Forgehammer Centurion" width="265">
 
 **Forgehammer Centurion**  
  {2}{R}  

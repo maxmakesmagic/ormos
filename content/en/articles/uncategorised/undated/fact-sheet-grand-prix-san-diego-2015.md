@@ -35,10 +35,6 @@ archive_source:
   template: drupal
   sha256: 9bda0c4841312c92b61ce588d530353e4fab63ac1c4e78bc1accec63c89d550f
 render_recovery:
-- code: image_without_source
-  element: img
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 - code: unsupported_link
   element: a
   target: mailto:questions@cascadegames.com
@@ -232,11 +228,15 @@ Jason Felix is an creator of original stories, illustrator, and concept designer
 
 ### KEN MEYER JR
 
+![Ken Meyer Jr. at his drawing board](https://i.ormos.uk/c4/a6/c4a6517dba93e72b6795592af223a54ac0bd93457fdbbbab556538342330f1a9.jpg)
+
 Ken Meyer Jr. has been working as an artist for over 30 years. He has illustrated books, magazines, comics, games, programs, and more for entities such as Wizards of the Coast, White Wolf Games, Sony Online, Tori Amos, Marvel Comics, and more. He even designed a logo that was on the side of the Stealth Fighter jet!
 
 [ART BY KEN MEYER](https://web.archive.org/web/20160629145607/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5Bmeyer%5D)
 
 ### KIERAN YANNER
+
+![Kieran Yanner](https://i.ormos.uk/6a/40/6a4065e4038e30f2edee343deb6be2553698565e318258ebb99b9d8ed4944317.jpg)
 
 Kieran Yanner will not be attending the Grand Prix as previously announced.
 

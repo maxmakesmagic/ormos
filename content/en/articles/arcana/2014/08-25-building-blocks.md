@@ -58,12 +58,6 @@ archive_source:
   captured_at: '2016-08-26 15:13:40+00'
   template: drupal
   sha256: 54ab1eb6fdfe0313b53461087bc4a7e2308d02a7b0feab1ee1e3fa158babbb77
-render_recovery:
-- code: image_without_source
-  element: img
-  target: http://media.wizards.com%5C2014%5Cimages%5Ccardart/cardart_sift.jpg
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 If you haven't read today's [Making Magic](/en/articles/makingmagic/2014/08-25-metamorphosis) on the changes coming to *Magic*'s block structure, stop reading right here, go read that, and come back when you're done.
 
@@ -74,6 +68,8 @@ Wow, right? That's *huge* news and a massive change to how we make *Magic* sets 
 That said, this isn't the first time we've tinkered with the block structure. In fact, for more than half of *Magic*'s history, we've been messing with the block structure formula, both at the beginning and for the last seven or so years.
 
 Let's take a trip through blocks of yore to see what I mean and maybe get a bit more background on how we arrived at the "[Metamorphosis](/en/articles/makingmagic/2014/08-25-metamorphosis)" Rosewater wrote about today.
+
+![Sift by Jeremy Jarvis](https://i.ormos.uk/e2/c4/e2c494496e22e2f72e94d4cf03cf3aab01d727ad6ff8c8a0606f54c098a745c7.jpg)
 
 [Sift](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift) | Art by [Jeremy Jarvis](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Jeremy%20Jarvis%22%5D)
 

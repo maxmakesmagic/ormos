@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 15:49:31+00'
   template: drupal
   sha256: 74ed985c1425f6427fc3f479491f5d4a0d7617b72528cae289d1f40fc256ebcc
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4TdSRXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjE0IDEwOjQwO…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In this semifinal, France's Louis Deltour, veteran of two previous Grand Prix Top 8s, met the Italian newcomer Niccolo Bellini. Going by those stats, Deltour was the clear favorite, though Bellini was just as eager to win, of course.
 
@@ -63,6 +57,8 @@ To do so Bellini's [Birthing Pod](https://web.archive.org/web/20141214000000/htt
 # Game 1
 
 Deltour opened with [Serum \[autocard\]Visions](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+%5Bautocard%5DVisions)\[/autocard\], [Thought Scour](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour), and [Serum \[autocard\]Visions](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+%5Bautocard%5DVisions)\[/autocard\], while Bellini had [Birds of Paradise](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Kitchen Finks](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). On turn three, Deltour cast [Jeskai Ascendancy](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), but immediately lost it to [Qasali Pridemage](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage). He subsequently lost a second to [Abrupt Decay](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), then lost a cast [Fatestitcher](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher) to [Shriekmaw](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw).
+
+![The semifinal between Louis Deltour and Niccolò Bellini](https://i.ormos.uk/a4/cb/a4cb49dbca0050c707f253b5a2c349293ddd12e6d70025f39f76278d44845b0c.jpg)
 
 Trying to recover from losing all of these Ascendancies, Deltour used a lot of card-draw spells, trying to find a third copy. And he did—at the last possible moment before Bellini's creatures would take the game! However, he didn't have any noncreature spell anymore to actually start his combo.
 

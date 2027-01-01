@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 15:52:49+00'
   template: drupal
   sha256: 85ae922d9a8b7a73fb2831edefe74abdcb77a372b6db55eb58540b0320ec8568
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAAKAAD/4QMDaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvM…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 2
 ---
 One match, nine turns in total. One quarterfinal was somewhat more explosive than the others when Polish Piotr Głogowski and his [Amulet of Vigor](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) deck took on Italian Dario Parazzoli, who turned up in Milan with the most explosive of Affinity Decks. It even has Contested Warzone, for the full all in attack strategy!  
   
@@ -68,8 +62,8 @@ One match, nine turns in total. One quarterfinal was somewhat more explosive tha
   
 **Turn four:** Attack for lethal.
 
-  
-  
+![Piotr Głogowski and Dario Parazzoli play their quarterfinal](https://i.ormos.uk/36/3d/363dd1c981c4482cf8a54c27ee5d3669887ed79aa65d88d2e4bf657a8de5e683.jpg)
+
  As it turns out Affinity with fast draws is one of the hardest decks to fight for Głogowski's deck. He did however come prepared, and sideboarded in 3 [Pyroclasm](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), 3 Seal of Primordial and 1 [Engineered Explosives](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives), taking out 2 [Hive Mind](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind), 2 [Pact of Negation](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation) 2 [Sleight of Hand](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand) and 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking).  
   
  For game two, his opening hand was “slightly” less explosive, with 2 [Amulet of Vigor](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor), [Radiant Fountain](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Fountain), [Cavern of Souls](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls), [Simic Growth Chamber](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber), [Serum Visions](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) and [Azusa, Lost but Seeking](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking).  
@@ -88,8 +82,8 @@ One match, nine turns in total. One quarterfinal was somewhat more explosive tha
 
 Parazzoli was first out with [Memnit](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnit)e, [Welding Jar](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) and a [Mox Opal](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), lacking a land to cast the [Arcbound Ravager](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) in his hand or enough artifacts to fuel out a [Myr Enforcer](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer).
 
-  
-  
+![The battlefield during the quarterfinal between Głogowski and Parazzoli](https://i.ormos.uk/2a/27/2a279126a8a16e561758afac3618fc308f072911b6437f8c8bf9688034a0aaae.jpg)
+
  Głogowski however, had the most explosive start possible:  
   
 **Turn one:** [Radiant Fountain](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Fountain), [Amulet of Vigor](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor)

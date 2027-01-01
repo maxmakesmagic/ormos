@@ -49,12 +49,6 @@ archive_source:
   captured_at: '2022-01-22 16:07:43+00'
   template: drupal
   sha256: 2c68bb26a4d103a879d12ceba58757d6f91a6616d895ccbfac417801592497bd
-render_recovery:
-- code: image_without_source
-  element: img
-  target: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4TbtRXhpZgAASUkqAAgAAAAJAA8BAgAGAAAAegAAABABAgAXAAAAgAAAABIBAwABAAAAAQAAABoBBQABAAAAoAAAABsBBQABAAAAqAAAACgBAwABAAAAAgAAADIBAgAUAAAAsAAAABMCAwABAAAAAgAAAGmHBAABAAAAxAAAALQWAABDYW5vbgBDYW5vbiBFT1MgNDAwRCBESUdJVEFMAAAAAAAAAAAAAEgAAAABAAAASAAAAAEAAAAyMDE0OjEyOjE0IDExOjMzO…
-  reason: The preview omitted the image because it had no usable source address.
-  occurrences: 1
 ---
 In this football crazy country, what better way to reference the final match than with a classic  match. The finals of the Grand Prix this weekend would be a game between Italy and Sweden. Very much like when they met in the group stage of the European Championships in 2004, and Italy took the lead, but a beautiful goal by Zlatan Ibrahimovic tied the match. This time however, Sweden wouldn't be able to draw 2-2 with Denmark to keep Italy out of competition after their match.
 
@@ -75,6 +69,8 @@ Lantto packed up his cards and went to sideboarding.
 “The key decision in the mirror is how many discard spells you decide to play,” he explained before the match. In Lantto's case, that meant 2 [Thoughtseize](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and an [Entomber Exarch](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomber+Exarch), as a multi purpose discard outlet.
 
 The Swedish restaurant manager went first again in the second game. This time with a first turn [Birds of Paradise](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). Bellini matched it, and Lantto [Thoughtseize](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)d him, stripping a Path to [Exile](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile) from a hand of [Siege Rhino](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), [Wall of Roots](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and [Kitchen Finks](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) before adding a second [Birds of Paradise](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) to his squad.
+
+![The final between Niccolò Bellini and Magnus Lantto](https://i.ormos.uk/eb/d1/ebd12032e4d4f430fe2ebfd05272afd55e088fdf917d2808ddc5afb7c736d8e3.jpg)
 
 Bellini cast a [Wall of Roots](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and passed the turn, and Lantto had a killer – Linvala Keeper of [Silence](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence). A card of Ibrahimovic strength in the mirror match according to both football and [Birthing Pod](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) fans worldwide. Bellini had no response, and when [Shriekmaw](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) took out his [Wall of Roots](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) he scooped in the face of Lantto growing his team with [Gavony](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony) Township.
 
