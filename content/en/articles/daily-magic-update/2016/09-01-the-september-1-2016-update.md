@@ -81,7 +81,7 @@ What does this mean for you, Daily Update reader? Well, for one, this is the las
 
 It's here! It's finally here. After a long Pro Tour season capped with Owen Turtenwald's stunning Player of the Year win, we're finally to the World Championship. And after a year of doom and gloom under the gaze (do they gaze?) of the Eldrazi, we're moving on to the bright, sunny world of possibility—*Kaladesh*!
 
-We'll be at PAX West all weekend, where we've brought a bit of Kaladesh to this world. We'll be covering the World Championship, broadcasting panels, and holding an Inventors' Fair right on the street outside! You can find [the whole schedule here](http://media.wizards.com/2016/downloads/Mobile_Schedule_v2.pdf), and you can watch everything on [twitch.tv/magic](https://www.twitch.tv/magic)!
+We'll be at PAX West all weekend, where we've brought a bit of Kaladesh to this world. We'll be covering the World Championship, broadcasting panels, and holding an Inventors' Fair right on the street outside! You can find [the whole schedule here](https://media.ormos.uk/ff/04/ff042cebe1a0b3c2d71754f9e169fef993ee96b66a6e9f38260f48fa8182a030.pdf), and you can watch everything on [twitch.tv/magic](https://www.twitch.tv/magic)!
 
 1.  [StarCityGames.com Richmond Open Weekend](http://www.starcitygames.com/events/030916_richmond_fact_sheet.html)
 

@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Rakdos Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Rakdos.zip)
+[Download the Rakdos Fan Kit](https://media.ormos.uk/54/99/5499403e196786aa3eb07bcab27fc423d124a518b98cf704657fc4b6175e1fed.zip)
 
 Rakdos:EN
 

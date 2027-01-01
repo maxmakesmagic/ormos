@@ -58,7 +58,7 @@ Please read the following instructions carefully. You must complete the followin
 
 1.  **Complete all of the required documentation:**
     *   **Tax Form** (W-9 for US citizens/residents, W-8BEN for Non-US Citizens). If you did not receive this form at the qualifying event, you can find it at [www.irs.gov](http://www.irs.gov/) by searching for W-9 or W-8BEN respectively. Include your name, full address, SSN (for W-9 only) and your signature. No electronic signatures will be accepted.
-    *   **Consent and Release Agreement:** Please return both pages. The player must sign this form regardless of age. A parent or guardian signature is also required for players under 18 years of age. If you did not receive this form at the qualifying event, please click [here](http://media.wizards.com/2014/docs/OP_Consent_and_Release.pdf).
+    *   **Consent and Release Agreement:** Please return both pages. The player must sign this form regardless of age. A parent or guardian signature is also required for players under 18 years of age. If you did not receive this form at the qualifying event, please click [here](https://media.ormos.uk/98/27/9827fa4572eb15e695a535617bb6773e6f17683efac7c87c63be9beeabd2727c.pdf).
     *   **Identification:** Please include a copy of an age verification document. (Examples: driver’s license, passport, government ID or birth certificate.)
 2.  **Send all three completed documents by one of the following methods:**
     *   Fax to +1-425-254-2924, or

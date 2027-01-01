@@ -41,7 +41,7 @@ render_recovery:
 
 If you're looking for a basic introduction to the rules of *Magic*, check out our [strategy guide for newer players](https://web.archive.org/web/20160620135321/http://magic.wizards.com/en/game-info/gameplay/how-to-play) or download the Basic Rules PDF by clicking the link below. If you have questions regarding rules or a specific moment in a game, you can also [ask a *Magic* judge](http://chat.magicjudges.org/mtgrules/)!
 
-[DOWNLOAD THE BASIC RULES PDF](http://media.wizards.com/2014/docs/EN_M15_QckStrtBklt_LR_Crop.pdf) 
+[DOWNLOAD THE BASIC RULES PDF](https://media.ormos.uk/36/a1/36a1cfc8a5996e45de88b47758169387e937a76dfad433c6e432b160f03d4f14.pdf)
 
 ![](https://i.ormos.uk/7d/41/7d41bbf841e79402e90151f6aeb3e3849a73e6672d31ef650a88b287a139afc0.png)
 

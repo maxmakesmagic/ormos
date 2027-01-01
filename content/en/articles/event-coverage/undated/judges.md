@@ -118,7 +118,7 @@ Qualities and process for becoming Level Three.
 
 ## TOURNAMENT RULES AND POLICIES
 
-[Premier-Level Tournament Information](http://media.wizards.com/2015/images/daily/Professional_Tournament_Rules_2015-01-13.pdf)
+[Premier-Level Tournament Information](https://media.ormos.uk/19/b4/19b4e01480fb31a4ae3bac6e22afe2445f154c913ac788a5f9b54e936e3cda11.pdf)
 
 [*Magic* Tournament Rules](https://web.archive.org/web/20200130023036/http://wpn.wizards.com/en/document/magic-gathering-tournament-rules)
 

@@ -65,7 +65,7 @@ Compiled by Jess Dunks
 Document last modified Date June 22, 2023
 
 **PDF Download Links:**  
- [English](http://media.wizards.com/2023/downloads/WHO_Release_Notes_d82nmhwn23Ed/EN_WHO_Release_Notes_20231011.pdf) | [Français](http://media.wizards.com/2023/downloads/WHO_Release_Notes_d82nmhwn23Ed/FR_WHO_Release_Notes_20231011.pdf) | [Deutsch](http://media.wizards.com/2023/downloads/WHO_Release_Notes_d82nmhwn23Ed/DE_WHO_Release_Notes_20231011.pdf) | [日本語](http://media.wizards.com/2023/downloads/WHO_Release_Notes_d82nmhwn23Ed/JP_MTGWHO_ReleaseNotes_20231109.pdf)
+ [English](https://media.ormos.uk/06/6b/066b10bcffd4760b8d2acc22da2b951ec605dc859478191c2163525e684de2fc.pdf) | [Français](https://media.ormos.uk/33/b6/33b69e40d6e6a124781face7b028e64f226e3ba10598c126aac617358d3965e1.pdf) | [Deutsch](https://media.ormos.uk/a8/40/a8409d1f4e7645804e913d97e0fe52f3c33efdfe14929b8131da108007e5d5ec.pdf) | [日本語](https://media.ormos.uk/3d/de/3dde03f1be408a64fd127ef44e1853c2100fbba5aff48c6441b92b302165c211.pdf)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. Go to [Magic.Wizards.com/Rules](https://web.archive.org/web/20231009000000/http://magic.wizards.com/rules) to find the most up-to-date rules.
 

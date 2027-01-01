@@ -87,7 +87,7 @@ Be sure to stop by, because nothing makes some of the weekend's biggest and best
 
 On Saturday, local vendor Toylynx will be hosting on-demand and scheduled events all day for spectators to participate in. Be sure to bring your Standard deck or some sleeves for the day's Limited action!
 
-On-demand events will begin at 10 a.m. and scheduled events begin at 11 a.m., with new scheduled events firing on the hour, every, hour until the hall closes that night. You can download a schedule of events [here](http://media.wizards.com/2014/images/daily/ToyLynx_Public_Events.pdf).
+On-demand events will begin at 10 a.m. and scheduled events begin at 11 a.m., with new scheduled events firing on the hour, every, hour until the hall closes that night. You can download a schedule of events [here](https://media.ormos.uk/f7/b1/f7b149ec832eda1bd2835dcff97b7f524b64a31e35991f7ce24db320a69f544f.pdf).
 
 # Pro Tour Exclusives
 

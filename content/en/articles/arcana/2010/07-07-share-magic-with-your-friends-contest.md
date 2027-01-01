@@ -91,7 +91,7 @@ Along with your deck design and signed waiver, please provide your contact infor
 
 Winners will be notified by July 15, 2010. Entries will be judged on creativity, uniqueness, and relevancy.
 
-READ THE [OFFICIAL RULES](https://media.ormos.uk/ba/60/ba60acf882a4454eb2450d7449dea3e9ae069dca8ca76a80390046527687d2f0.doc) AND FILL OUT THE [PARTICIPANT AGREEMENT](http://media.wizards.com/images/magic/SA/ShareMagic_Agreement.pdf) BEFORE YOU ENTER. 
+READ THE [OFFICIAL RULES](https://media.ormos.uk/ba/60/ba60acf882a4454eb2450d7449dea3e9ae069dca8ca76a80390046527687d2f0.doc) AND FILL OUT THE [PARTICIPANT AGREEMENT](https://media.ormos.uk/f1/05/f10568ec36074631f6feb4d726e432a3a9ac509f3deae52e0b80eafe347f62d6.pdf) BEFORE YOU ENTER.
 
 By submitting this information, you acknowledge that you have read and agree to be subject to the Official Rules. You also agree to be contacted by Wizards of the Coast and/or its representatives throughout this contest.
 

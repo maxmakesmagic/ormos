@@ -160,7 +160,7 @@ Taking place in Albuquerque, New Mexico, the weekend of November 3–5, this Pro
 
 Pro Tour *Ixalan* marks a chance to see not what the top players build, but how they adapt to an already-established metagame. We're also excited to have Simon Görtzen, Pro Tour Champion and all-star color commentator from Europe's Grand Prix scene, at this tournament!
 
-This Pro Tour also marks the beginning of the 2017–18 Pro Tour Team Series, where we'll see this season's teams in action for the very first time. Teams will be revealed in the weeks leading up to this Pro Tour, [and applications are due by October 6](http://media.wizards.com/2017/downloads/2017-18_Team_Series_Eligibility_and_Rules.pdf), so we'll begin to see who emerges on which team very soon!
+This Pro Tour also marks the beginning of the 2017–18 Pro Tour Team Series, where we'll see this season's teams in action for the very first time. Teams will be revealed in the weeks leading up to this Pro Tour, [and applications are due by October 6](https://media.ormos.uk/61/cb/61cb5d2d456aafa87831a6ea70091ac16f8790768fa669c68f37f580489d1068.pdf), so we'll begin to see who emerges on which team very soon!
 
 # In Other News: GP Singapore Weekend Shifts Later
 

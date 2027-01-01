@@ -56,13 +56,7 @@ At the conclusion of the 2018-2019 Team Series season, the Top 4 teams will win 
 
    
 
-*   [  
-
-    ![](https://i.ormos.uk/cd/3a/cd3aca2916746f21720efc4ddaf539b7840f651366990cb2a295f67ffc1cbd37.png)
-
-    ###
-
-    2018-19 Rules](https://media.wizards.com/2018/downloads/2018-19_Team_Series_Eligibility_and_Rules_2019-04-16.pdf)
+*   [![](https://i.ormos.uk/cd/3a/cd3aca2916746f21720efc4ddaf539b7840f651366990cb2a295f67ffc1cbd37.png) 2018-19 Rules](https://media.ormos.uk/cb/5f/cb5f87ba2ba6a03318635c501397552288a3ac63a35ff8a9fa5d2075a2b9cb2d.pdf)
 
 *   [  
 

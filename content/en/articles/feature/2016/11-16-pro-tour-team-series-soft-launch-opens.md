@@ -81,7 +81,7 @@ We'll be closely monitoring feedback on the Team Series from participants and vi
 
 # Apply for the Pro Tour Team Series Soft Launch
 
-[![](https://i.ormos.uk/b7/7d/b77da8a18972d64a81c93988ae3f53ded0d99c976d00f22a68ae879361019433.png)](http://media.wizards.com/2016/downloads/Pro%20Tour%20Team%20Series%20Eligibility%20and%20Rules.pdf)
+[![](https://i.ormos.uk/b7/7d/b77da8a18972d64a81c93988ae3f53ded0d99c976d00f22a68ae879361019433.png)](https://media.ormos.uk/4a/0b/4a0b4ca2788d7bf07d711e7dd4834bb2a6ddfa7ae6115d08444beb61cb8d67fa.pdf)
 
 Teams can apply to participate in the *Magic: The Gathering* Pro Tour Team Series soft launch starting with Pro Tour *Aether Revolt* by having the team captain email premierplay@wizards.com with their team roster (names and DCI numbers), team name, and team logo by **January 13, 2017**. Any submissions after that date will be considered late registrations for Pro Tour *Amonkhet*, and the team will not score points through results at Pro Tour *Aether Revolt*.
 
@@ -89,7 +89,7 @@ For all application requirements, please read the Pro Tour Team Series Eligibili
 
 Upon approval of a team application, we will email all members of the team with a confirmation letter. Once that's done, that's it! You're approved and ready to go for the 2016–17 soft launch.
 
-By participating in the *Magic* Pro Tour Team Series, you acknowledge that you have read, understand and will comply with the [*Magic* Pro Tour Team Series Eligibility and Rules document](http://media.wizards.com/2016/downloads/Pro%20Tour%20Team%20Series%20Eligibility%20and%20Rules.pdf), and will continue to comply with the [*Magic* Tournament Rules](https://web.archive.org/web/20161116000000/http://wpn.wizards.com/en/document/magic-gathering-tournament-rules) and Wizards of the Coast's [Code of Conduct](https://web.archive.org/web/20161116000000/http://company.wizards.com/legal/code-conduct), [Terms of Use](https://web.archive.org/web/20161116000000/http://company.wizards.com/legal/terms-use), and [Privacy Policy](https://web.archive.org/web/20161116000000/http://company.wizards.com/legal/wizards-coasts-privacy-policy).
+By participating in the *Magic* Pro Tour Team Series, you acknowledge that you have read, understand and will comply with the [*Magic* Pro Tour Team Series Eligibility and Rules document](https://media.ormos.uk/4a/0b/4a0b4ca2788d7bf07d711e7dd4834bb2a6ddfa7ae6115d08444beb61cb8d67fa.pdf), and will continue to comply with the [*Magic* Tournament Rules](https://web.archive.org/web/20161116000000/http://wpn.wizards.com/en/document/magic-gathering-tournament-rules) and Wizards of the Coast's [Code of Conduct](https://web.archive.org/web/20161116000000/http://company.wizards.com/legal/code-conduct), [Terms of Use](https://web.archive.org/web/20161116000000/http://company.wizards.com/legal/terms-use), and [Privacy Policy](https://web.archive.org/web/20161116000000/http://company.wizards.com/legal/wizards-coasts-privacy-policy).
 
 For the soft launch, we are aware that the window between this registration and when the Pro Tour takes place is a narrow one. We acknowledge that the time it may take to fully prepare for the Team Series in accordance to the Eligibility and Rules may not be reasonable, so any applications we receive for the soft launch will also have some relaxed enforcement of the following:
 

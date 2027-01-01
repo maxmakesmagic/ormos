@@ -113,7 +113,7 @@ All weekend
 
 We've packed PAX Prime full of awesome panels! Come check out live recordings of *Magic* podcasts Drive to Work and Limited Resources*,* learn how you can get a job at Wizards, get a crash course in deck building from World Championship deck builders, join a Q&A about *Magic* story, learn about how characters go from design to cosplay, and so much more. Panels are happening throughout the weekend at the Seagate Theater in the Annex on the lower level.
 
-For a more detailed look at the panels, download the [panel schedule](http://media.wizards.com/2015/downloads/pax_prime_panel_schedule.pdf).
+For a more detailed look at the panels, download the [panel schedule](https://media.ormos.uk/7c/b4/7cb4199a84f228fbda8d2cdf1f0d5484360424eb557b71989ee257d8ccd1a7a2.pdf).
 
 # ART PORTFOLIO REVIEWS AT PAX
 

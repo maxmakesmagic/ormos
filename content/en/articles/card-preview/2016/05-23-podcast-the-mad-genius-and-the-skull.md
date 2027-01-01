@@ -67,4 +67,4 @@ That was the reaction of Erik "Mad Genius" Lauer when he first saw today's previ
 
 Lauer—a member of the *Magic: The Gathering* Hall of Fame and current principle game designer in R&D—sat down with me to discuss the history of Necropotence. In this short podcast, he lets us know why "the skull" is one of the best cards ever printed.
 
-[Podcast: The Mad Genius and the Skull](http://media.wizards.com/2016/podcasts/magic/lauer_on_necro.mp3)
+[Podcast: The Mad Genius and the Skull](https://media.ormos.uk/f7/f1/f7f144714c24dba8941bd0a1ec2673c88569b320df74c358b909f09c8dc640b2.mp3)

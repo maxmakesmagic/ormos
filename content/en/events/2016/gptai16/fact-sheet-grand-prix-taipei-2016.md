@@ -94,7 +94,7 @@ Registration for the Grand Prix main event closes Friday night. There will be no
 
 The main tournament at Grand Prix Taipei is open to *Magic* players of all ages.
 
-Players must have a signed waiver and consent form to compete at Grand Prix Taipei. Forms can be [downloaded here](http://media.wizards.com/2014/docs/MTG_GP_Waiver_2015.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
+Players must have a signed waiver and consent form to compete at Grand Prix Taipei. Forms can be [downloaded here](https://media.ormos.uk/53/d1/53d1fb06664aebcf4212c00d28c4d6df75e6081c47244ea9847aedcfede6ce22.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
 
 *   [Standard Constructed](https://web.archive.org/web/20221101043126/http://magic.wizards.com/en/content/standard-formats-magic-gathering)
 *   Deck lists are required

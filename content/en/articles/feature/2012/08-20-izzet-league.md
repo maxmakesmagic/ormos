@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Izzet Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Izzet.zip)
+[Download the Izzet Fan Kit](https://media.ormos.uk/0e/9a/0e9a12766c31a6cb6f083f79b10d2eafadfe5c39fe2acbfe1ad04e62c3f62afc.zip)
 
 Izzet:EN
 

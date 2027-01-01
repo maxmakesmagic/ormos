@@ -157,7 +157,7 @@ The cut-off to adjust your team order is 10:00 PM Friday, August 14. After that 
 
 The main tournament at Grand Prix Detroit is open to *Magic* players of all ages.
 
-Players must have a signed waiver and consent form to compete at Grand Prix Detroit. Forms can be [downloaded here](http://media.wizards.com/2014/docs/MTG_GP_Waiver_2015.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
+Players must have a signed waiver and consent form to compete at Grand Prix Detroit. Forms can be [downloaded here](https://media.ormos.uk/53/d1/53d1fb06664aebcf4212c00d28c4d6df75e6081c47244ea9847aedcfede6ce22.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
 
 Players should review the [*Magic* Tournament Rules](https://web.archive.org/web/20160604144636/http://archive.wizards.com/wpn/Document.aspx?x=Magic_The_Gathering_Tournament_Rules) for the rules specific to Team Tournaments, paying particular attention to the following sections:
 

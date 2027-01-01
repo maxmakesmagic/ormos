@@ -66,7 +66,7 @@ Magic is complicated. No, really. When you have more than 13,000 interchangeable
 
 The Comprehensive Rules are, well, comprehensive…but they're also obtuse, unfriendly, and looooong. They're not intended to be a player resource—they're a judge resource, a rules guru resource, and a place to store definitive answers. In fact, I honestly recommend never reading them.
 
-For a much friendlier rulebook that is intended to be a player resource, check out the [Rules Page](https://web.archive.org/web/20150716000000/http://magic.wizards.com/en/rules) and download the [Basic Rulebook](http://media.wizards.com/2014/docs/EN_M15_QckStrtBklt_LR_Crop.pdf) (4.37 MB PDF). It doesn't have sections about phasing or subgames…but you'll never miss them.
+For a much friendlier rulebook that is intended to be a player resource, check out the [Rules Page](https://web.archive.org/web/20150716000000/http://magic.wizards.com/en/rules) and download the [Basic Rulebook](https://media.ormos.uk/36/a1/36a1cfc8a5996e45de88b47758169387e937a76dfad433c6e432b160f03d4f14.pdf) (4.37 MB PDF). It doesn't have sections about phasing or subgames…but you'll never miss them.
 
 **106.10a**
 

@@ -73,4 +73,4 @@ One last reminder from Wizards' legal. We love to see all the amazingly creative
 
 Thank you in advance for your cooperation with this Policy.
 
-[ACCEPT AND DOWNLOAD](http://media.wizards.com/images/magic/resources/JOUFanKit.zip)
+[ACCEPT AND DOWNLOAD](https://media.ormos.uk/ac/3a/ac3af0f7c7c9c2b53f7af1ae85d59b0da6c043fde040970f2ab4acd491d90603.zip)

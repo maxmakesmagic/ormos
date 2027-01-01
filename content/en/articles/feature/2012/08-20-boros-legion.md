@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Boros Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Boros.zip)
+[Download the Boros Fan Kit](https://media.ormos.uk/49/b8/49b80c9d0e57bea34383d256574f16e07f6ff36da112cd882d567024dddf9def.zip)
 
 Boros:EN
 

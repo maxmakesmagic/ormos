@@ -117,7 +117,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Selesnya Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Selesnya.zip)
+[Download the Selesnya Fan Kit](https://media.ormos.uk/16/83/16834d4663c01904ce97e05dc7dcb7c26e76d3843d6acf7786c0c84246377e16.zip)
 
 Selesnya:EN
 

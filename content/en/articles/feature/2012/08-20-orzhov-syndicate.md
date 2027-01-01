@@ -115,7 +115,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Orzhov Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Orzhov.zip)
+[Download the Orzhov Fan Kit](https://media.ormos.uk/cf/8f/cf8ffe3f97517c64907525fa3effa773474b8cd1755f6e22da7d006c5e783763.zip)
 
 Orzhov:EN
 

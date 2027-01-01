@@ -62,4 +62,4 @@ render_recovery: []
 ---
 It's Teams Week here at DailyMTG, and we're jumping in the wayback machine to take a look at the first (and only) Pro Tour to feature a Two-Headed Giant format. [Pro Tour San Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2) in 2007 featured 2HG Limited battles, and who better to talk about the event than Jacob Van Lunen, one of the winners of that Pro Tour! I sat down with him to chat about that Pro Tour and what it was like to battle on a team on *Magic*'s biggest stage.
 
-[Listen to the Podcast](http://media.wizards.com/2015/podcasts/magic/JVLInterview2.mp3)
+[Listen to the Podcast](https://media.ormos.uk/29/9b/299bf0ed33bc68f0d4a01ae5df6cbd11ca829287585f8c72fdf92b19bfcf17c6.mp3)

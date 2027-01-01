@@ -66,4 +66,4 @@ The sixth challenge on the [Hero's Path](http://www.mtgherospath.com/) is to "Ba
 
 ![](https://i.ormos.uk/c3/ab/c3ab6923dfa82e37d70805dd2614cc37f50aaa00b924720faabb4b4f951b28bb.jpg)  
   
-[![](https://i.ormos.uk/fa/a6/faa6a2c644c029b0c0e906e955a92c3089e8a66dcc6b0247710c2c49f6ff88c6.jpg)](http://media.wizards.com/images/magic/daily/arcana/EN_9lakm7zfyxoe.pdf)
+[![](https://i.ormos.uk/fa/a6/faa6a2c644c029b0c0e906e955a92c3089e8a66dcc6b0247710c2c49f6ff88c6.jpg)](https://media.ormos.uk/5e/4a/5e4a47d1512e43fb7d40c6ce676c2ce5174d04c56b37539e642e08907ed28d16.pdf)

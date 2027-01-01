@@ -69,11 +69,11 @@ render_recovery:
 ---
 In today's episode, hosts Trick, Tifa, and Gavin talk to none other than **Magic** Head Designer Mark Rosewater! They talk to Mark about top-down design in general and the design of *Theros* in particular.
 
-**[Episode 23 - Talking to Maro](http://media.wizards.com/podcasts/magic/DailyMTGCastEp23.mp3)** - *(26:38)* (12.1 MB)
+**[Episode 23 - Talking to Maro](https://media.ormos.uk/06/50/0650003f00d3861d5c846530dd4c6337574706fd08a989ba10d2f461abf01826.mp3)** - *(26:38)* (12.1 MB)
 
 The DailyMTG Podcast is on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20131203000000/http://www.wizards.com/dailymtgpodcast.xml).
 
-[**DailyMTG.com Podcast #23**](http://media.wizards.com/podcasts/magic/DailyMTGCastEp23.mp3) *by Daily MTG* (12.2MB)  
+[**DailyMTG.com Podcast #23**](https://media.ormos.uk/06/50/0650003f00d3861d5c846530dd4c6337574706fd08a989ba10d2f461abf01826.mp3) *by Daily MTG* (12.2MB)\
 [**DailyMTG.com Podcast #22**](https://media.ormos.uk/25/a0/25a0616074665c438f2bae06845ae3cc4bc551008c430cfdeb1d358606d34377.mp3) *by Daily MTG* (8.9MB)  
 [**DailyMTG.com Podcast #21**](https://media.ormos.uk/a1/15/a1155c4bcba4308c4f153040763536c8d9816d86d00b791a056d11db14bd738f.mp3) *by Daily MTG* (5.7MB)  
 [**DailyMTG.com Podcast #20**](https://media.ormos.uk/ef/e2/efe2b91a946e55fa78d89346fedec792d449ca763ae195698e6a3d836db44902.mp3) *by Daily MTG* (10.3MB)  

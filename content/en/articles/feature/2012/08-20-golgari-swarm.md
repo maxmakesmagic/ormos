@@ -117,7 +117,7 @@ Wizards invites you to ask us whatever questions you may have about using the Wi
 
 Thank you in advance for your cooperation with this Guild Kit Policy.
 
-[Download the Golgari Fan Kit](http://media.wizards.com/images/magic/tcg/resources/fankits/Golgari.zip)
+[Download the Golgari Fan Kit](https://media.ormos.uk/d0/f8/d0f8b94ee273da6bb49642efc8822edfa4e618e39a5fc5ee59ea23f707058600.zip)
 
 Golgari:EN
 

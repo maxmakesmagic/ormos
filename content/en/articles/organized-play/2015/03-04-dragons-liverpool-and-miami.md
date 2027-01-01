@@ -100,7 +100,7 @@ In order to claim your travel award, you must first take care of the following:
 
 **Complete all required documentation**
 
-This includes your tax form ([W-9 for citizens and residents of the United States](http://www.irs.gov/pub/irs-pdf/fw9.pdf), [W-8BEN for all non-US persons](http://www.irs.gov/pub/irs-pdf/fw8ben.pdf)), as well as a consent and release agreement which you can download [here](http://media.wizards.com/2014/docs/OP_Consent_and_Release.pdf).
+This includes your tax form ([W-9 for citizens and residents of the United States](http://www.irs.gov/pub/irs-pdf/fw9.pdf), [W-8BEN for all non-US persons](http://www.irs.gov/pub/irs-pdf/fw8ben.pdf)), as well as a consent and release agreement which you can download [here](https://media.ormos.uk/98/27/9827fa4572eb15e695a535617bb6773e6f17683efac7c87c63be9beeabd2727c.pdf).
 
 In addition, you'll need to provide a copy of identification that verifies your age, such as a driver's license, passport, government ID, or birth certificate.
 

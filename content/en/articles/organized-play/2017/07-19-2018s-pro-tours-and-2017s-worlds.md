@@ -118,7 +118,7 @@ As announced back in October of 2016, the top-finishing teams after the third Pr
 
 We're upping the benefit for this one, however. We previously announced that the Top 8 teams would receive invitations, but because this is going to be a Team Trios Pro Tour, we're increasing it! Instead, the Top 16 teams after Pro Tour *Dominaria* in the Pro Tour Team Series will be invited to compete in Pro Tour 25th Anniversary, *if those teams compete in trios made up only of their Team Series team members.*
 
-Players who are interested in this path to Pro Tour 25th Anniversary should [take a look at the 2017–18 Team Series Rules & Eligibility now](http://media.wizards.com/2017/downloads/2017-18_Team%20Series_Eligibility_and_Rules.pdf). The deadline to apply isn't until October, but it's still important to think about now!
+Players who are interested in this path to Pro Tour 25th Anniversary should [take a look at the 2017–18 Team Series Rules & Eligibility now](https://media.ormos.uk/61/cb/61cb5d2d456aafa87831a6ea70091ac16f8790768fa669c68f37f580489d1068.pdf). The deadline to apply isn't until October, but it's still important to think about now!
 
 **Top 4 a Team Grand Prix from January 6 until May 27, 2018**
 

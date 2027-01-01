@@ -61,7 +61,7 @@ render_recovery: []
 ---
 Cookies are small text files that are placed on your device by websites that you visit. Cookies are widely used in order to make websites work, fulfill your preferences, and to provide information to the owners of websites.
 
-[![](https://i.ormos.uk/e1/f0/e1f04fa1e9fb26f8142ce8006f5b98e653b9eb407d77de2e73588d789cd8c9e3.png)](http://media.wizards.com/2015/web_privacy/Wizards_Magic_Cookies-06012014.pdf)
+[![](https://i.ormos.uk/e1/f0/e1f04fa1e9fb26f8142ce8006f5b98e653b9eb407d77de2e73588d789cd8c9e3.png)](https://media.ormos.uk/6d/ee/6dee1ee886a9444dd8a7b049229553f9ade1742a3f3d01a3b408a929bc3a8e73.pdf)
 
     PDF version of the Magic website cookie list.
 

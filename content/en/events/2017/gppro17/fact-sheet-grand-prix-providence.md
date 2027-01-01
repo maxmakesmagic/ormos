@@ -86,7 +86,7 @@ Registration for the Grand Prix main event closes Friday night. There will be no
 
 The main tournament at Grand Prix Providence is open to *Magic* players of all ages.
 
-Players must have a signed waiver and consent form to compete at Grand Prix Providence. Forms can be [downloaded here](http://media.wizards.com/2016/docs/MTG_GP_Waiver_2017.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
+Players must have a signed waiver and consent form to compete at Grand Prix Providence. Forms can be [downloaded here](https://media.ormos.uk/d5/0a/d50a98585c92441cb9784fc8242e6a9e409c5c370368050bc9a49337b2db697b.pdf) and will be available on-site. Minors must have a parent of guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions.
 
 Many Grand Prix offer additional services to participants, such as Sleep-In Specials and VIP packages. Sleep-In Specials allow players with byes to skip the player meeting on Saturday and arrive shortly before their first round begins. VIP packages provide various perks such as complimentary bottled water, special seating, and exclusive artist signings. Details of these services vary from event to event; please check the organizer's website for specifics.
 
